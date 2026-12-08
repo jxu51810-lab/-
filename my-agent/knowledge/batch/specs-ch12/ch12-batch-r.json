@@ -1,0 +1,1229 @@
+{
+  "batch": "ch12-r",
+  "cards": [
+    {
+      "slug": "peredvizhniki",
+      "candidate_id": "peredvizhniki-institution",
+      "type": "institution",
+      "title": "巡回画派",
+      "name_en": "Peredvizhniki",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L586",
+      "location": "第12章，`## ·俄罗斯`第一段",
+      "sentence_summary": "1863 年农奴解放后，圣彼得堡艺术学院一群自称『巡回画派』的艺术家首次绘制以农民为主题的作品。",
+      "description_zh": "源文记「随着1863年对农奴的解放，一群自称为『巡回画派』（Peredvizhniki）的圣彼得堡艺术学院（St. Petersburg Academy of Art）的艺术家首次开始绘制以农民为主题的作品」。[S1，L586]",
+      "description_en": "Peredvizhniki, artists of the St Petersburg Academy who after the 1863 emancipation first painted peasant subjects.",
+      "source_context": "俄罗斯民族浪漫主义与农民主题的源头；与英国工业化对照。",
+      "gaps": "源文未给成员名单与展览机制。",
+      "confidence": "medium",
+      "relations_note": "与 `st-petersburg-academy-of-art`、`abramtsevo` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Peredvizhniki",
+          "span": "L586",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "巡回画派”（Peredvizhniki）"
+        },
+        {
+          "name": "name_zh",
+          "value": "巡回画派",
+          "span": "L586",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "巡回画派"
+        },
+        {
+          "name": "institution_type",
+          "value": "艺术家群体",
+          "span": "L586",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "艺术家"
+        },
+        {
+          "name": "historical_context",
+          "value": "1863 年农奴解放后，圣彼得堡艺术学院艺术家首次绘制以农民为主题的作品",
+          "span": "L586",
+          "claim": "源文给出背景。",
+          "scope": "source_claim",
+          "quote": "随着1863年对农奴的解放，一群自称为“巡回画派”（Peredvizhniki）的圣彼得堡艺术学院"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成员名单与展览机制",
+          "span": "L586",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "巡回画派"
+        }
+      ]
+    },
+    {
+      "slug": "st-petersburg-academy-of-art",
+      "candidate_id": "st-petersburg-academy-of-art-institution",
+      "type": "institution",
+      "title": "圣彼得堡艺术学院",
+      "name_en": "St. Petersburg Academy of Art",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L586",
+      "location": "第12章，`## ·俄罗斯`第一段",
+      "sentence_summary": "巡回画派艺术家所属机构；1863 年后其艺术家首次绘制农民题材。",
+      "description_zh": "源文记「一群自称为『巡回画派』（Peredvizhniki）的圣彼得堡艺术学院（St. Petersburg Academy of Art）的艺术家首次开始绘制以农民为主题的作品」。[S1，L586]",
+      "description_en": "St. Petersburg Academy of Art, to which the Peredvizhniki artists belonged.",
+      "source_context": "俄罗斯艺术体制的核心机构。",
+      "gaps": "源文未给成立年与教学体系。",
+      "confidence": "low",
+      "relations_note": "与 `peredvizhniki` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "St. Petersburg Academy of Art",
+          "span": "L586",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "St. Petersburg Academy of Art"
+        },
+        {
+          "name": "name_zh",
+          "value": "圣彼得堡艺术学院",
+          "span": "L586",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "圣彼得堡艺术学院"
+        },
+        {
+          "name": "historical_context",
+          "value": "巡回画派艺术家所属机构，1863 年后首绘农民题材",
+          "span": "L586",
+          "claim": "源文给出关联。",
+          "scope": "source_claim",
+          "quote": "圣彼得堡艺术学院（St. Petersburg Academy of Art）的艺术家首次开始绘制以农民为主题的作品"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成立年与教学体系",
+          "span": "L586",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "圣彼得堡艺术学院"
+        }
+      ]
+    },
+    {
+      "slug": "abramtsevo",
+      "candidate_id": "abramtsevo-institution",
+      "type": "institution",
+      "title": "阿布拉姆采沃",
+      "name_en": "Abramtsevo",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L588",
+      "location": "第12章，`## ·俄罗斯`第二段",
+      "sentence_summary": "1876 年萨瓦·马蒙托夫在莫斯科附近庄园成立的木工工作室，训练附近年轻农民；泼勒诺娃任负责人。",
+      "description_zh": "源文记「1876年，萨瓦·马蒙托夫在他莫斯科附近的庄园中成立了一个木工工作室『阿布拉姆采沃』（Czas. II 721），他想在此训练附近的年轻农民」，「经过一段时间的试验，他让艺术家艾琳娜·泼勒诺娃（Elena Polenova, 1850—1898年）加入进来，成为工作室的负责人。她以俄罗斯民间艺术的例子为基础设计了一系列新家具」。[S1，L588]",
+      "description_en": "Abramtsevo, a woodworking workshop founded in 1876 by Savva Mamontov near Moscow to train young peasants.",
+      "source_context": "俄罗斯艺术与手工艺的核心据点；与塔拉什基诺并列。",
+      "gaps": "源文括号中混入图版权编号样式字样（Czas. II 721），照录不代改；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "创办者 `savva-mamontov`、负责人 `elena-polenova`、对照 `talashkino` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Abramtsevo",
+          "span": "L588",
+          "claim": "源文括注原名（括注中混入编号样式字样，照录）。",
+          "scope": "entity_identity_only",
+          "quote": "阿布拉姆采沃”（Czas. II 721）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1876年",
+          "span": "L588",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "1876年，萨瓦·马蒙托夫"
+        },
+        {
+          "name": "institution_type",
+          "value": "木工工作室",
+          "span": "L588",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "木工工作室"
+        },
+        {
+          "name": "location",
+          "value": "莫斯科附近的庄园",
+          "span": "L588",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "在他莫斯科附近的庄园中成立"
+        },
+        {
+          "name": "functions",
+          "value": "训练附近年轻农民；泼勒诺娃以俄罗斯民间艺术为基础设计新家具；先设女孩工作室补充男孩工作室",
+          "span": "L588",
+          "claim": "源文给出功能。",
+          "scope": "source_claim",
+          "quote": "他想在此训练附近的年轻农民"
+        },
+        {
+          "name": "historical_context",
+          "value": "俄罗斯艺术与民间工艺结合的早期实践；与塔拉什基诺紧密追随",
+          "span": "L590",
+          "claim": "源文给出关联。",
+          "scope": "source_claim",
+          "quote": "紧密追随阿布拉姆采沃的是另一个复杂的工 作室“塔拉什基诺”"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给解散年；括号中编号样式字样照录",
+          "span": "L588",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Czas. II 721"
+        }
+      ]
+    },
+    {
+      "slug": "savva-mamontov",
+      "candidate_id": "savva-mamontov-person",
+      "type": "person",
+      "title": "萨瓦·马蒙托夫",
+      "name_en": "Savva Mamontov",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L588、L592",
+      "location": "第12章，`## ·俄罗斯`第二段",
+      "sentence_summary": "阿布拉姆采沃木工工作室创办人（1876 年）；与台尼舍娃公主同为《世界艺术》杂志最初赞助者。",
+      "description_zh": "源文记「1876年，萨瓦·马蒙托夫在他莫斯科附近的庄园中成立了一个木工工作室『阿布拉姆采沃』」；L592 记「萨瓦·马蒙托夫和台尼舍娃公主都是一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva）的最初赞助者」。[S1，L588、L592]",
+      "description_en": "Savva Mamontov, founder of the Abramtsevo workshop and an early sponsor of Mir Iskusstva.",
+      "source_context": "俄罗斯艺术赞助人；连接阿布拉姆采沃与《世界艺术》。",
+      "gaps": "源文未给生卒年与商业背景；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `abramtsevo`、`maria-tenisheva`、`mir-iskusstva` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Savva Mamontov",
+          "span": "L588",
+          "claim": "源文原名。",
+          "scope": "entity_identity_only",
+          "quote": "萨瓦·马蒙托夫"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1876 年创办阿布拉姆采沃木工工作室；《世界艺术》杂志最初赞助者",
+          "span": "L588",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "1876年，萨瓦·马蒙托夫在他莫斯科附近的庄园中成立了一个木工工作室“阿布拉姆采沃”"
+        },
+        {
+          "name": "business_practice",
+          "value": "与台尼舍娃公主同为《世界艺术》杂志最初赞助者",
+          "span": "L592",
+          "claim": "源文给出赞助角色。",
+          "scope": "source_claim",
+          "quote": "萨瓦·马蒙托夫和台尼舍娃公主都是一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva）的最初赞助者"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年与商业背景",
+          "span": "L588",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "萨瓦·马蒙托夫"
+        }
+      ]
+    },
+    {
+      "slug": "elena-polenova",
+      "candidate_id": "elena-polenova-person",
+      "type": "person",
+      "title": "艾琳娜·泼勒诺娃",
+      "name_en": "Elena Polenova",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L588",
+      "location": "第12章，`## ·俄罗斯`第二段",
+      "sentence_summary": "1850—1898 年艺术家，阿布拉姆采沃工作室负责人；以俄罗斯民间艺术为基础设计新家具，并设女孩工作室。",
+      "description_zh": "源文记「经过一段时间的试验，他让艺术家艾琳娜·泼勒诺娃（Elena Polenova, 1850—1898年）加入进来，成为工作室的负责人。她以俄罗斯民间艺术的例子为基础设计了一系列新家具。最初，泼勒诺娃成立了一个由女孩组成的工作室，以补充男孩的工作室」。[S1，L588]",
+      "description_en": "Elena Polenova (1850–1898), artist and head of the Abramtsevo workshop, designing furniture from Russian folk art.",
+      "source_context": "俄罗斯民间工艺现代转化的关键人物。",
+      "gaps": "源文未给完整作品表。",
+      "confidence": "high",
+      "relations_note": "与 `abramtsevo`、`savva-mamontov` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Elena Polenova",
+          "span": "L588",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Elena Polenova, 1850—1898年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1850—1898年",
+          "span": "L588",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1850—1898年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家",
+          "span": "L588",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "艺术家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "阿布拉姆采沃工作室负责人；以俄罗斯民间艺术为基础设计新家具；设女孩工作室",
+          "span": "L588",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "她以俄罗斯民间艺术的例子为基础设计了一系列新家具"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L588",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "艾琳娜·泼勒诺娃"
+        }
+      ]
+    },
+    {
+      "slug": "talashkino",
+      "candidate_id": "talashkino-institution",
+      "type": "institution",
+      "title": "塔拉什基诺",
+      "name_en": "Talashkino",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L590",
+      "location": "第12章，`## ·俄罗斯`第三段",
+      "sentence_summary": "约 1898 年由玛利亚·台尼舍娃公主在斯摩棱斯克城外庄园创建的工作室综合体；含木工、刺绣、陶瓷工作室与莫斯科零售店。",
+      "description_zh": "源文记「紧密追随阿布拉姆采沃的是另一个复杂的工 作室『塔拉什基诺』（Talashkino），由玛利亚·台尼舍娃公主（Princess Maria Tenisheva, 1867—1928）大约于1898年在她斯摩棱斯克（Smolensk）城外的庄园中创建。塔拉什基诺中有木工、刺绣和陶瓷工作室以及一个在莫斯科的零售店」。[S1，L590]",
+      "description_en": "Talashkino, a workshop complex founded c.1898 by Princess Maria Tenisheva near Smolensk, with woodworking, embroidery and ceramics workshops.",
+      "source_context": "俄罗斯艺术与手工艺的第二据点；与阿布拉姆采沃并列。",
+      "gaps": "源文未给解散年；『工 作室』版面空格照录。",
+      "confidence": "high",
+      "relations_note": "创办者 `maria-tenisheva`、指导者 `sergei-maliutin`、对照 `abramtsevo`、赞助 `mir-iskusstva` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Talashkino",
+          "span": "L590",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "塔拉什基诺”（Talashkino）"
+        },
+        {
+          "name": "founding_year",
+          "value": "大约于1898年",
+          "span": "L590",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "大约于1898年在她斯摩棱斯克"
+        },
+        {
+          "name": "location",
+          "value": "斯摩棱斯克城外庄园",
+          "span": "L590",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "在她斯摩棱斯克（Smolensk）城外的庄园中创建"
+        },
+        {
+          "name": "functions",
+          "value": "含木工、刺绣和陶瓷工作室以及一个在莫斯科的零售店",
+          "span": "L590",
+          "claim": "源文给出构成。",
+          "scope": "source_claim",
+          "quote": "塔拉什基诺中有木工、刺绣和陶瓷工作室以及一个在莫斯科的零售店"
+        },
+        {
+          "name": "historical_context",
+          "value": "紧密追随阿布拉姆采沃的另一复杂工作室",
+          "span": "L590",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "紧密追随阿布拉姆采沃的是另一个复杂的工 作室"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给解散年；『工 作室』版面空格照录",
+          "span": "L590",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "复杂的工 作室"
+        }
+      ]
+    },
+    {
+      "slug": "maria-tenisheva",
+      "candidate_id": "maria-tenisheva-person",
+      "type": "person",
+      "title": "玛利亚·台尼舍娃公主",
+      "name_en": "Maria Tenisheva",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L590、L592",
+      "location": "第12章，`## ·俄罗斯`第三、四段",
+      "sentence_summary": "1867—1928 年公主，约 1898 年创建塔拉什基诺工作室；与马蒙托夫同为《世界艺术》最初赞助者。",
+      "description_zh": "源文记「由玛利亚·台尼舍娃公主（Princess Maria Tenisheva, 1867—1928）大约于1898年在她斯摩棱斯克（Smolensk）城外的庄园中创建」塔拉什基诺；L592 记其与马蒙托夫同为《世界艺术》最初赞助者。[S1，L590、L592]",
+      "description_en": "Princess Maria Tenisheva (1867–1928), founder of Talashkino and early sponsor of Mir Iskusstva.",
+      "source_context": "俄罗斯艺术赞助人；连接塔拉什基诺与《世界艺术》。",
+      "gaps": "源文未给完整生平；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `talashkino`、`savva-mamontov`、`mir-iskusstva` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Princess Maria Tenisheva",
+          "span": "L590",
+          "claim": "源文括注原名与头衔。",
+          "scope": "entity_identity_only",
+          "quote": "Princess Maria Tenisheva, 1867—1928"
+        },
+        {
+          "name": "birth_death",
+          "value": "1867—1928",
+          "span": "L590",
+          "claim": "源文给出生卒年（无「年」字，照录）。",
+          "scope": "basic_fact",
+          "quote": "1867—1928"
+        },
+        {
+          "name": "occupation",
+          "value": "公主、艺术赞助人",
+          "span": "L590",
+          "claim": "源文给出头衔与角色。",
+          "scope": "source_claim",
+          "quote": "玛利亚·台尼舍娃公主"
+        },
+        {
+          "name": "major_contributions",
+          "value": "约 1898 年创建塔拉什基诺；《世界艺术》杂志最初赞助者",
+          "span": "L590",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "大约于1898年在她斯摩棱斯克（Smolensk）城外的庄园中创建"
+        },
+        {
+          "name": "business_practice",
+          "value": "与马蒙托夫同为《世界艺术》杂志最初赞助者",
+          "span": "L592",
+          "claim": "源文给出赞助角色。",
+          "scope": "source_claim",
+          "quote": "萨瓦·马蒙托夫和台尼舍娃公主都是一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva）的最初赞助者"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整生平",
+          "span": "L590",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "玛利亚·台尼舍娃"
+        }
+      ]
+    },
+    {
+      "slug": "sergei-maliutin",
+      "candidate_id": "sergei-maliutin-person",
+      "type": "person",
+      "title": "谢尔盖·马留汀",
+      "name_en": "Sergei Maliutin",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L590",
+      "location": "第12章，`## ·俄罗斯`第三段",
+      "sentence_summary": "1859— 年生艺术家，受台尼舍娃公主引入指导塔拉什基诺工作室（源文卒年空缺）。",
+      "description_zh": "源文记「为指导工作室，台尼舍娃公主引入了艺术家谢尔盖·马留汀（Sergei Maliutin, 1859—…」；源文卒年字段未给完整，不代补。[S1，L590]",
+      "description_en": "Sergei Maliutin (b.1859), artist brought in by Princess Tenisheva to direct the Talashkino workshops.",
+      "source_context": "塔拉什基诺的艺术指导；生卒年源文不全。",
+      "gaps": "源文生卒年缺卒年（L590 作「1859—」），不代补。",
+      "confidence": "medium",
+      "relations_note": "与 `talashkino`、`maria-tenisheva` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Sergei Maliutin",
+          "span": "L590",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "谢尔盖·马留汀（Sergei Maliutin, 1859—"
+        },
+        {
+          "name": "birth_death",
+          "value": "1859—（源文缺卒年）",
+          "span": "L590",
+          "claim": "源文生卒年不全，不代补。",
+          "scope": "source_claim",
+          "quote": "Sergei Maliutin, 1859—"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家",
+          "span": "L590",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "艺术家谢尔盖·马留汀"
+        },
+        {
+          "name": "major_contributions",
+          "value": "受台尼舍娃公主引入指导塔拉什基诺工作室",
+          "span": "L590",
+          "claim": "源文给出角色。",
+          "scope": "source_claim",
+          "quote": "为指导工作室，台尼舍娃公主引入了艺术家谢尔盖·马留汀"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文生卒年缺卒年，不代补",
+          "span": "L590",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "1859—"
+        }
+      ]
+    },
+    {
+      "slug": "mir-iskusstva",
+      "candidate_id": "mir-iskusstva-publication",
+      "type": "publication",
+      "title": "《世界艺术》",
+      "name_en": "Mir Iskusstva",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L592",
+      "location": "第12章，`## ·俄罗斯`第四段",
+      "sentence_summary": "1898 年发行的新艺术杂志，由同名艺术家团体发行；创办人贝诺斯与佳吉列夫旨在消除美术与应用艺术边界。",
+      "description_zh": "源文记「一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva），该杂志是由一个采用相同名字的艺术家团体发行的。以亚历山大·贝诺斯（Alexander Benois, 1870—1960年）和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人的抱负是消除美术和应用艺术的边界，推动一种俄罗斯式的为艺术而艺…」。[S1，L592]",
+      "description_en": "Mir Iskusstva, an Art Nouveau magazine launched in 1898 by an eponymous artists' group led by Benois and Diaghilev.",
+      "source_context": "俄罗斯新艺术的核心刊物；与佳吉列夫芭蕾舞相连。",
+      "gaps": "源文未给出版社、卷期与停刊年；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "创办人 `alexander-benois`/`sergei-diaghilev`、赞助者 `savva-mamontov`/`maria-tenisheva` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Mir Iskusstva",
+          "span": "L592",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《世界艺术》（Mir Iskusstva）"
+        },
+        {
+          "name": "publication_type",
+          "value": "新艺术杂志",
+          "span": "L592",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "新艺术杂志"
+        },
+        {
+          "name": "year",
+          "value": "1898年",
+          "span": "L592",
+          "claim": "源文给出发行年。",
+          "scope": "basic_fact",
+          "quote": "发行于1898年"
+        },
+        {
+          "name": "historical_context",
+          "value": "由一个采用相同名字的艺术家团体发行；马蒙托夫与台尼舍娃为最初赞助者",
+          "span": "L592",
+          "claim": "源文给出背景。",
+          "scope": "source_claim",
+          "quote": "该杂志是由一个采用相同名字的艺术家团体发行的"
+        },
+        {
+          "name": "core_arguments",
+          "value": "创办人抱负是消除美术和应用艺术的边界，推动一种俄罗斯式的为艺术而艺术",
+          "span": "L592",
+          "claim": "源文给出主张。",
+          "scope": "source_claim",
+          "quote": "抱负是消除美术和应用艺术的边界，推动一种俄罗斯式的为艺术而艺"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给出版社、卷期与停刊年；创办语义归关系层",
+          "span": "L592",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "世界艺术"
+        }
+      ]
+    },
+    {
+      "slug": "alexander-benois",
+      "candidate_id": "alexander-benois-person",
+      "type": "person",
+      "title": "亚历山大·贝诺斯",
+      "name_en": "Alexander Benois",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L592",
+      "location": "第12章，`## ·俄罗斯`第四段",
+      "sentence_summary": "1870—1960 年，《世界艺术》杂志创办人之一（与佳吉列夫为首），主张消除美术与应用艺术边界。",
+      "description_zh": "源文记「以亚历山大·贝诺斯（Alexander Benois, 1870—1960年）和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人的抱负是消除美术和应用艺术的边界」。[S1，L592]",
+      "description_en": "Alexander Benois (1870–1960), leading founder of Mir Iskusstva, seeking to erase the boundary between fine and applied art.",
+      "source_context": "俄罗斯新艺术的理论与组织核心。",
+      "gaps": "源文未给完整作品表；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `mir-iskusstva`、`sergei-diaghilev` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Alexander Benois",
+          "span": "L592",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Alexander Benois, 1870—1960年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1870—1960年",
+          "span": "L592",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1870—1960年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《世界艺术》杂志创办人之一（为首）",
+          "span": "L592",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "以亚历山大·贝诺斯（Alexander Benois, 1870—1960年）和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L592",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "亚历山大·贝诺斯"
+        }
+      ]
+    },
+    {
+      "slug": "sergei-diaghilev",
+      "candidate_id": "sergei-diaghilev-person",
+      "type": "person",
+      "title": "谢尔盖·佳吉列夫",
+      "name_en": "Sergei Diaghilev",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L592、L594",
+      "location": "第12章，`## ·俄罗斯`第四、五段",
+      "sentence_summary": "1872—1929 年，《世界艺术》创办人之一；推出芭蕾舞剧并在巴黎首演，将俄罗斯民间传说与装饰introduce 法国。",
+      "description_zh": "源文记「以亚历山大·贝诺斯……和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人」；L594 记「比杂志更重要的是由谢尔盖·佳吉列夫推出并由他的公司上演的芭蕾舞……当佳吉列夫1909年在巴黎首演芭蕾舞剧《露西斯》（Russes）时，他将一种将很快被法国装饰家…」。[S1，L592、L594]",
+      "description_en": "Sergei Diaghilev (1872–1929), co-founder of Mir Iskusstva and impresario whose ballet company brought Russian folk subjects to Paris.",
+      "source_context": "俄罗斯新艺术走向欧洲的关键人物；连接杂志与芭蕾。",
+      "gaps": "源文未给完整生平；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `mir-iskusstva`、`alexander-benois`、`leon-bakst`、`petrouchka`、`the-firebird` 互指；创办/推出语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Sergei Diaghilev",
+          "span": "L592",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Sergei Diaghilev, 1872—1929年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1872—1929年",
+          "span": "L592",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1872—1929年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与贝诺斯同为《世界艺术》杂志创办人（创办语义归关系层）",
+          "span": "L592",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "以亚历山大·贝诺斯（Alexander Benois, 1870—1960年）和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "1909 年在巴黎首演芭蕾舞剧《露西斯》（Russes），将很快被法国装饰家接受",
+          "span": "L594",
+          "claim": "源文给出传播。",
+          "scope": "source_claim",
+          "quote": "当佳吉列夫1909年在巴黎首演芭蕾舞剧《露西斯》（Russes）时"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整生平",
+          "span": "L592",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "谢尔盖·佳吉列夫"
+        }
+      ]
+    },
+    {
+      "slug": "leon-bakst",
+      "candidate_id": "leon-bakst-person",
+      "type": "person",
+      "title": "雷奥·巴克斯特",
+      "name_en": "Léon Bakst",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L594",
+      "location": "第12章，`## ·俄罗斯`第五段",
+      "sentence_summary": "1866—1924 年俄罗斯艺术家，为佳吉列夫芭蕾设计舞台布景和服装。",
+      "description_zh": "源文记「舞台布景和服装是由俄罗斯艺术家如雷奥·巴克斯特（Léon Bakst, 1866—1924）设计，芭蕾舞剧如《彼得鲁什卡》（Petrouchka）和《火鸟》（The Firebird）等，经常是以俄罗斯民间传说为基础的」。[S1，L594]",
+      "description_en": "Léon Bakst (1866–1924), Russian artist who designed sets and costumes for Diaghilev's ballets.",
+      "source_context": "俄罗斯芭蕾的视觉设计者；民间传说主题。",
+      "gaps": "源文未给具体芭蕾设计清单。",
+      "confidence": "high",
+      "relations_note": "与 `sergei-diaghilev`、`petrouchka`、`the-firebird` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Léon Bakst",
+          "span": "L594",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Léon Bakst, 1866—1924"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1924",
+          "span": "L594",
+          "claim": "源文给出生卒年（无「年」字，照录）。",
+          "scope": "basic_fact",
+          "quote": "1866—1924"
+        },
+        {
+          "name": "nationality",
+          "value": "俄罗斯",
+          "span": "L594",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "俄罗斯艺术家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为佳吉列夫芭蕾设计舞台布景和服装",
+          "span": "L594",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "舞台布景和服装是由俄罗斯艺术家如雷奥·巴克斯特（Léon Bakst, 1866—1924）设计"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体芭蕾设计清单",
+          "span": "L594",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "雷奥·巴克斯特"
+        }
+      ]
+    },
+    {
+      "slug": "petrouchka",
+      "candidate_id": "petrouchka-work",
+      "type": "work",
+      "title": "《彼得鲁什卡》",
+      "name_en": "Petrouchka",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L594",
+      "location": "第12章，`## ·俄罗斯`第五段",
+      "sentence_summary": "佳吉列夫公司上演的芭蕾舞剧，常以俄罗斯民间传说为基础。",
+      "description_zh": "源文记「芭蕾舞剧如《彼得鲁什卡》（Petrouchka）和《火鸟》（The Firebird）等，经常是以俄罗斯民间传说为基础的」。[S1，L594]",
+      "description_en": "Petrouchka, a ballet staged by Diaghilev's company, based on Russian folk material.",
+      "source_context": "俄罗斯芭蕾的民间传说主题；与《火鸟》并列。",
+      "gaps": "源文未给作曲、编舞、首演年与设计细节。",
+      "confidence": "medium",
+      "relations_note": "与 `sergei-diaghilev`、`leon-bakst`、`the-firebird` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Petrouchka",
+          "span": "L594",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《彼得鲁什卡》（Petrouchka）"
+        },
+        {
+          "name": "format",
+          "value": "芭蕾舞剧",
+          "span": "L594",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "芭蕾舞剧"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "以俄罗斯民间传说为基础",
+          "span": "L594",
+          "claim": "源文给出题材。",
+          "scope": "source_claim",
+          "quote": "芭蕾舞剧如《彼得鲁什卡》（Petrouchka）和《火鸟》（The Firebird）等，经常是以俄罗斯民间传说为基础的"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给作曲、编舞、首演年与设计细节",
+          "span": "L594",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "彼得鲁什卡"
+        }
+      ]
+    },
+    {
+      "slug": "the-firebird",
+      "candidate_id": "the-firebird-work",
+      "type": "work",
+      "title": "《火鸟》",
+      "name_en": "The Firebird",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L594",
+      "location": "第12章，`## ·俄罗斯`第五段",
+      "sentence_summary": "佳吉列夫公司上演的芭蕾舞剧，常以俄罗斯民间传说为基础。",
+      "description_zh": "源文记「芭蕾舞剧如《彼得鲁什卡》（Petrouchka）和《火鸟》（The Firebird）等，经常是以俄罗斯民间传说为基础的」。[S1，L594]",
+      "description_en": "The Firebird, a ballet staged by Diaghilev's company, based on Russian folk material.",
+      "source_context": "俄罗斯芭蕾的民间传说主题；与《彼得鲁什卡》并列。",
+      "gaps": "源文未给作曲、编舞、首演年与设计细节。",
+      "confidence": "medium",
+      "relations_note": "与 `sergei-diaghilev`、`leon-bakst`、`petrouchka` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Firebird",
+          "span": "L594",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《火鸟》（The Firebird）"
+        },
+        {
+          "name": "format",
+          "value": "芭蕾舞剧",
+          "span": "L594",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "芭蕾舞剧"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "以俄罗斯民间传说为基础",
+          "span": "L594",
+          "claim": "源文给出题材。",
+          "scope": "source_claim",
+          "quote": "芭蕾舞剧如《彼得鲁什卡》（Petrouchka）和《火鸟》（The Firebird）等，经常是以俄罗斯民间传说为基础的"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给作曲、编舞、首演年与设计细节",
+          "span": "L594",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "火鸟"
+        }
+      ]
+    },
+    {
+      "slug": "torvald-bindesboll",
+      "candidate_id": "torvald-bindesboll-person",
+      "type": "person",
+      "title": "托瓦尔·宾德斯波尔",
+      "name_en": "Torvald Bindesbøll",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L598",
+      "location": "第12章，`## · 斯堪的纳维亚`第一段",
+      "sentence_summary": "1846—1908 年丹麦设计师，创作强烈颜色的粗犷旋曲陶器，挑战餐具典雅传统；先后在乌特斯莱乌与渥尔比陶器厂。",
+      "description_zh": "源文记「在 丹麦，托瓦尔·宾德斯波尔（Torvald Bindesbøll, 1846—1908年）创作出有着强烈颜色的粗犷旋曲陶器样式，挑战了餐具的典雅传统。他开始是在乌特斯莱乌（Utterslev）的沃曼陶器厂，后来是在渥尔比（Valby）的科本哈文·莱沃瑞法布里克（København…」。[S1，L598]",
+      "description_en": "Torvald Bindesbøll (1846–1908), Danish designer of bold, brightly coloured ceramics challenging elegant tableware traditions.",
+      "source_context": "丹麦民族浪漫主义的陶瓷代表。",
+      "gaps": "源文工厂名在 L598 行末被截断（København…），不代补。",
+      "confidence": "high",
+      "relations_note": "与 `denmark`、斯堪的纳维亚民族浪漫主义互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Torvald Bindesbøll",
+          "span": "L598",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Torvald Bindesbøll, 1846—1908年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1846—1908年",
+          "span": "L598",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1846—1908年"
+        },
+        {
+          "name": "nationality",
+          "value": "丹麦",
+          "span": "L598",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "在 丹麦"
+        },
+        {
+          "name": "occupation",
+          "value": "陶器样式创作者",
+          "span": "L598",
+          "claim": "源文以创作陶器样式描述身份。",
+          "scope": "basic_fact",
+          "quote": "创作出有着强烈颜色的粗犷旋曲陶器样式"
+        },
+        {
+          "name": "major_contributions",
+          "value": "创作强烈颜色的粗犷旋曲陶器样式，挑战餐具典雅传统",
+          "span": "L598",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "创作出有着强烈颜色的粗犷旋曲陶器样式，挑战了餐具的典雅传统"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "乌特斯莱乌的沃曼陶器厂；后至渥尔比的科本哈文·莱沃瑞法布里克（源文行末截断）",
+          "span": "L598",
+          "claim": "源文给出工厂；截断处不代补。",
+          "scope": "source_claim",
+          "quote": "他开始是在乌特斯莱乌（Utterslev）的沃曼陶器厂"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文工厂名行末截断，不代补；『在 丹麦』版面空格照录",
+          "span": "L598",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "在 丹麦"
+        }
+      ]
+    },
+    {
+      "slug": "denmark",
+      "candidate_id": "denmark-place",
+      "type": "place",
+      "title": "丹麦",
+      "name_en": "Denmark",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L598",
+      "location": "第12章，`## · 斯堪的纳维亚`第一段",
+      "sentence_summary": "北欧国家之一；19 世纪后期建立许多生产瓷器、玻璃和银器的成功工厂。",
+      "description_zh": "源文记「在19世纪后期，许多生产瓷器、玻璃和银器的成功工厂在北欧国家中建立起来。在 丹麦，托瓦尔·宾德斯波尔……创作出有着强烈颜色的粗犷旋曲陶器样式」。[S1，L598]",
+      "description_en": "Denmark, a Nordic country with successful ceramics, glass and silver factories in the late 19th century.",
+      "source_context": "斯堪的纳维亚民族浪漫主义的地理节点；与芬兰并列。",
+      "gaps": "源文未给工厂清单。",
+      "confidence": "low",
+      "relations_note": "与 `torvald-bindesboll` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "historical_names",
+          "value": "Danmark（丹麦）",
+          "span": "L598",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "丹麦"
+        },
+        {
+          "name": "historical_context",
+          "value": "19 世纪后期建立许多生产瓷器、玻璃和银器的成功工厂",
+          "span": "L598",
+          "claim": "源文给出背景。",
+          "scope": "source_claim",
+          "quote": "在19世纪后期，许多生产瓷器、玻璃和银器的成功工厂在北欧国家中建立起来"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给工厂清单",
+          "span": "L598",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "北欧国家"
+        }
+      ]
+    },
+    {
+      "slug": "herman-gesellius",
+      "candidate_id": "herman-gesellius-person",
+      "type": "person",
+      "title": "赫曼·格——塞利乌斯",
+      "name_en": "Herman Gesellius",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L600、L613",
+      "location": "第12章，`## · 斯堪的纳维亚`第二、三段",
+      "sentence_summary": "1874—1916 年芬兰建筑师，与林格伦、沙里宁在巴黎国际博览会展示民族浪漫主义；共建维特拉斯科住所与工作室。",
+      "description_zh": "源文记「『民族浪漫主义』风格在巴黎首次展现于国际观众面前是在赫曼·格——塞利乌斯（Herman Gesellius, 1874—1916年）、阿勒玛斯·林格伦（Armas Lindgren, 1874—1929…」；L613 记三人「在他们1902年为自己在赫尔辛基城外修建的被称作『维特拉斯科』（Hvitrask）的复杂住所和工作室中」受艺术与手工艺运动、尤其韦伯『红屋』影响。[S1，L600、L613]",
+      "description_en": "Herman Gesellius (1874–1916), Finnish architect of the National Romantic style, co-builder of Hvitrask.",
+      "source_context": "芬兰民族浪漫主义的核心人物；与林格伦、沙里宁并列。",
+      "gaps": "源文 L600 行末截断；『格——塞利乌斯』/『格塞利乌斯』同章异写，并列保留。",
+      "confidence": "high",
+      "relations_note": "与 `armas-lindgren`、`eliel-saarinen`、`hvitrask`、ch10 `red-house` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Herman Gesellius",
+          "span": "L600",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Herman Gesellius, 1874—1916年"
+        },
+        {
+          "name": "aliases",
+          "value": "赫曼·格——塞利乌斯（L600）／格塞利乌斯（L613）同章异写",
+          "span": "L613",
+          "claim": "源文异写并列，不统一。",
+          "scope": "entity_identity_only",
+          "quote": "格塞利乌斯"
+        },
+        {
+          "name": "birth_death",
+          "value": "1874—1916年",
+          "span": "L600",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1874—1916年"
+        },
+        {
+          "name": "nationality",
+          "value": "芬兰",
+          "span": "L600",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "芬兰，建筑师展现"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与林格伦、沙里宁在巴黎国际博览会展示民族浪漫主义；1902 年共建维特拉斯科住所与工作室",
+          "span": "L600",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "“民族浪漫主义”风格在巴黎首次展现于国际观众面前"
+        },
+        {
+          "name": "influences",
+          "value": "受艺术与手工艺运动、尤其韦伯『红屋』影响",
+          "span": "L613",
+          "claim": "源文给出影响源。",
+          "scope": "source_claim",
+          "quote": "可以看到格塞利乌斯、林格伦和沙里宁受到了“艺术与手工艺运动”，尤其是韦伯“红屋”的影响"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文 L600 行末截断；异写并列保留",
+          "span": "L600",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "赫曼·格——塞利乌斯"
+        }
+      ]
+    },
+    {
+      "slug": "armas-lindgren",
+      "candidate_id": "armas-lindgren-person",
+      "type": "person",
+      "title": "阿勒玛斯·林格伦",
+      "name_en": "Armas Lindgren",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L600、L613",
+      "location": "第12章，`## · 斯堪的纳维亚`第二、三段",
+      "sentence_summary": "1874—1929 年芬兰建筑师，与格塞利乌斯、沙里宁共创民族浪漫主义并共建维特拉斯科。",
+      "description_zh": "源文记「阿勒玛斯·林格伦（Armas Lindgren, 1874—1929…」为在巴黎国际博览会展示民族浪漫主义的建筑师之一；L613 记三人共建维特拉斯科住所与工作室。[S1，L600、L613]",
+      "description_en": "Armas Lindgren (1874–1929), Finnish architect of the National Romantic style, co-builder of Hvitrask.",
+      "source_context": "芬兰民族浪漫主义的核心人物。",
+      "gaps": "源文 L600 生卒年行末截断（卒年 1929 后缺），不代补完整。",
+      "confidence": "high",
+      "relations_note": "与 `herman-gesellius`、`eliel-saarinen`、`hvitrask`、ch10 `red-house` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Armas Lindgren",
+          "span": "L600",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Armas Lindgren, 1874—1929"
+        },
+        {
+          "name": "birth_death",
+          "value": "1874—1929（源文行末截断）",
+          "span": "L600",
+          "claim": "源文生卒年行末截断，不代补。",
+          "scope": "source_claim",
+          "quote": "Armas Lindgren, 1874—1929"
+        },
+        {
+          "name": "nationality",
+          "value": "芬兰",
+          "span": "L600",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "芬兰，建筑师展现"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与格塞利乌斯、沙里宁在巴黎国际博览会展示民族浪漫主义；1902 年共建维特拉斯科",
+          "span": "L600",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "阿勒玛斯·林格伦（Armas Lindgren, 1874—1929"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文行末截断，不代补完整生卒年",
+          "span": "L600",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "1874—1929"
+        }
+      ]
+    },
+    {
+      "slug": "eliel-saarinen",
+      "candidate_id": "eliel-saarinen-person",
+      "type": "person",
+      "title": "沙里宁",
+      "name_en": "Eliel Saarinen",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L600、L613",
+      "location": "第12章，`## · 斯堪的纳维亚`第二、三段",
+      "sentence_summary": "芬兰建筑师，与格塞利乌斯、林格伦共创民族浪漫主义并共建维特拉斯科；受艺术与手工艺运动影响。",
+      "description_zh": "源文记「『民族浪漫主义』风格在巴黎首次展现于国际观众面前是在赫曼·格——塞利乌斯……阿勒玛斯·林格伦……和……沙里宁」；L613 记「格塞利乌斯、林格伦和沙里宁受到了『艺术与手工艺运动』，尤其是韦伯『红屋』的影响」。[S1，L600、L613]",
+      "description_en": "Eliel Saarinen, Finnish architect of the National Romantic trio, co-builder of Hvitrask.",
+      "source_context": "芬兰民族浪漫主义的核心人物。",
+      "gaps": "源文未给生卒年（本段），不代补。",
+      "confidence": "high",
+      "relations_note": "与 `herman-gesellius`、`armas-lindgren`、`hvitrask`、ch10 `red-house` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Saarinen",
+          "span": "L600",
+          "claim": "源文仅作姓氏。",
+          "scope": "entity_identity_only",
+          "quote": "沙里宁"
+        },
+        {
+          "name": "nationality",
+          "value": "芬兰",
+          "span": "L600",
+          "claim": "源文给出国籍（由建筑师群体推得）。",
+          "scope": "source_claim",
+          "quote": "芬兰，建筑师展现 “民族浪漫主义” 运动"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L600",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "建筑师"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与格塞利乌斯、林格伦在巴黎国际博览会展示民族浪漫主义；1902 年共建维特拉斯科",
+          "span": "L600",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "“民族浪漫主义”风格在巴黎首次展现于国际观众面前"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年，不代补",
+          "span": "L600",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "沙里宁"
+        }
+      ]
+    },
+    {
+      "slug": "hvitrask",
+      "candidate_id": "hvitrask-work",
+      "type": "work",
+      "title": "维特拉斯科",
+      "name_en": "Hvitrask",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L613",
+      "location": "第12章，`## · 斯堪的纳维亚`第三段",
+      "sentence_summary": "1902 年格塞利乌斯、林格伦、沙里宁在赫尔辛基城外自建的复杂住所与工作室；受艺术与手工艺运动与红屋影响。",
+      "description_zh": "源文记「在他们1902年为自己在赫尔辛基城外修建的被称作『维特拉斯科』（Hvitrask）的复杂住所和工作室中，可以看到格塞利乌斯、林格伦和沙里宁受到了『艺术与手工艺运动』，尤其是韦伯『红屋』的影响。在组建一个工作社区的意图指导下， 建筑师们设计了一系列连接在一起的建筑，这些建筑被用于居住和他们自己的建筑练习」。[S1，L613]",
+      "description_en": "Hvitrask, the 1902 house and studio complex outside Helsinki built by Gesellius, Lindgren and Saarinen.",
+      "source_context": "芬兰民族浪漫主义的代表作；与红屋的工作社区理念相连。",
+      "gaps": "源文未给现存状况与完整建筑清单；『指导下， 建筑师们』版面空格照录。",
+      "confidence": "high",
+      "relations_note": "设计者 `herman-gesellius`/`armas-lindgren`/`eliel-saarinen`、影响源 ch10 `red-house` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Hvitrask",
+          "span": "L613",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "维特拉斯科”（Hvitrask）"
+        },
+        {
+          "name": "year",
+          "value": "1902年",
+          "span": "L613",
+          "claim": "源文给出建造年。",
+          "scope": "basic_fact",
+          "quote": "1902年为自己在赫尔辛基城外修建"
+        },
+        {
+          "name": "current_location",
+          "value": "赫尔辛基城外",
+          "span": "L613",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "在赫尔辛基城外"
+        },
+        {
+          "name": "cultural_context",
+          "value": "复杂住所和工作室；一系列连接在一起的建筑，用于居住和建筑师自己的建筑练习",
+          "span": "L613",
+          "claim": "源文给出功能与工作社区语境。",
+          "scope": "source_claim",
+          "quote": "在组建一个工作社区的意图指导下， 建筑师们设计了一系列连接在一起的建筑，这些建筑被用于居住和他们自己的建筑练习"
+        },
+        {
+          "name": "design_analysis",
+          "value": "受艺术与手工艺运动、尤其韦伯『红屋』影响；在组建工作社区的意图指导下",
+          "span": "L613",
+          "claim": "源文给出设计取向。",
+          "scope": "source_claim",
+          "quote": "可以看到格塞利乌斯、林格伦和沙里宁受到了“艺术与手工艺运动”，尤其是韦伯“红屋”的影响"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给现存状况与完整建筑清单；『指导下， 建筑师们』版面空格照录",
+          "span": "L613",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "指导下， 建筑师们"
+        }
+      ]
+    }
+  ]
+}

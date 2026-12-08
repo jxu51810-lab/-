@@ -1,0 +1,115 @@
+# 机器可读分类表
+# source_span: 《知识蒸馏系统搭建手册》§4.1（L213–L231）
+# 与 01-taxonomy.md 逐项同源；改动必须同步两侧。
+
+version: 1
+
+types:
+
+  - id: person
+    dir: persons
+    label: 人物
+    question: X 是谁，做了什么？
+    test: 可指认到单个自然人，且来源有实质陈述
+
+  - id: family
+    dir: families
+    label: 家族
+    question: 这个亲缘群体是谁？
+    test: 成员资格由血缘／婚姻／收养决定
+
+  - id: institution
+    dir: institutions
+    label: 机构
+    question: 这个组织是什么？
+    test: 成员资格由章程／职务／加入程序决定，不行使公共权力
+
+  - id: political-entity
+    dir: political-entities
+    label: 政治主体
+    question: 这个统治实体如何统治？
+    test: 可立法／征税／司法／外交／行政强制
+
+  - id: civilization
+    dir: civilizations
+    label: 文明
+    question: 这个文明综合体是什么？
+    test: 已进入国家阶段的最大社会文化单位
+
+  - id: culture
+    dir: cultures
+    label: 文化
+    question: 这种文化形态是什么？
+    test: 弥散共享的实践／形态／传统／运动，无固定组织边界
+
+  - id: place
+    dir: places
+    label: 地点
+    question: 这个地理实体在哪？
+    test: 可说「在……之内」
+
+  - id: building
+    dir: buildings
+    label: 建筑
+    question: 这栋建筑是什么？
+    test: 被建造、不可移动、可进入
+
+  - id: work
+    dir: works
+    label: 作品
+    question: 这件东西是什么？
+    test: 被制作、可移动、可观看／触摸
+
+  - id: publication
+    dir: publications
+    label: 出版物
+    question: 这部出版物是什么？
+    test: 经刊行、具书目身份
+
+  - id: archive
+    dir: archives
+    label: 档案
+    question: 这份文献是什么？
+    test: 未刊、文献形态
+
+  - id: term
+    dir: terms
+    label: 术语
+    question: 这个词是什么意思？
+    test: 可下定义，指向一个具体词
+
+  - id: concept
+    dir: concepts
+    label: 观念
+    question: 这个观念主张什么？
+    test: 需一个以上术语才能说清的思想整体
+
+  - id: event
+    dir: events
+    label: 事件
+    question: 发生了什么？
+    test: 一次性、有起止时间与参与者
+
+  - id: procedure
+    dir: procedures
+    label: 工序
+    question: 一般怎么做？
+    test: 可重复、有角色与步骤
+
+roles_buildable: [subject, actor, context, source_document]
+roles_rejected: [mention_only, subject_matter, apparatus]
+
+claim_scopes:
+  - entity_identity_only
+  - basic_fact
+  - bibliographic_fact
+  - source_claim
+  - interpretive_claim
+
+independence_groups_declared:
+  - wikimedia
+  - authority_record
+  - scholarly_independent
+  - archive_original
+  - independent_web
+# book_<doc_id> 为模式化分组，由脚本按前缀校验

@@ -1,0 +1,10 @@
+# 证据表：The Chinese Economy, ca. 1870—1911
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-feuerwerker-chinese-economy-001 | units/publications/feuerwerker-chinese-economy | title_original | world-design-history-ch15 | L630 | Feuerwerker, Albert. The Chinese Economy, ca. 1870—1911. Ann Arbor: Michigan Papers in Chinese Studies 5 (1969). | bibliographic_fact | book_world-design-history | — |
+| evd-feuerwerker-chinese-economy-002 | units/publications/feuerwerker-chinese-economy | publication_type | world-design-history-ch15 | L630 | Feuerwerker, Albert. The Chinese Economy, ca. 1870—1911. Ann Arbor: Michigan Papers in Chinese Studies 5 (1969). | entity_identity_only | book_world-design-history | — |
+| evd-feuerwerker-chinese-economy-003 | units/publications/feuerwerker-chinese-economy | chicago_citation | world-design-history-ch15 | L630 | Feuerwerker, Albert. The Chinese Economy, ca. 1870—1911. Ann Arbor: Michigan Papers in Chinese Studies 5 (1969). | bibliographic_fact | book_world-design-history | — |
+| evd-feuerwerker-chinese-economy-004 | units/publications/feuerwerker-chinese-economy | bibliographic_boundary | world-design-history-ch15 | L630 | Feuerwerker, Albert. The Chinese Economy, ca. 1870—1911. Ann Arbor: Michigan Papers in Chinese Studies 5 (1969). | entity_identity_only | book_world-design-history | — |
+| evd-feuerwerker-chinese-economy-005 | units/publications/feuerwerker-chinese-economy | publisher | world-design-history-ch15 | L630 | Feuerwerker, Albert. The Chinese Economy, ca. 1870—1911. Ann Arbor: Michigan Papers in Chinese Studies 5 (1969). | bibliographic_fact | book_world-design-history | — |
+| evd-feuerwerker-chinese-economy-006 | units/publications/feuerwerker-chinese-economy | publication_year | world-design-history-ch15 | L630 | Feuerwerker, Albert. The Chinese Economy, ca. 1870—1911. Ann Arbor: Michigan Papers in Chinese Studies 5 (1969). | bibliographic_fact | book_world-design-history | — |

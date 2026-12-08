@@ -1,0 +1,10 @@
+# 证据表：Harvest Triumphant: The Story of Massey-Harris
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-denison-harvest-triumphant-the-story-001 | units/publications/denison-harvest-triumphant-the-story | title_original | world-design-history-ch14 | L461 | Denison, Merrill. Harvest Triumphant: The Story of Massey-Harris. New York: Dodd, Mead & Co., 1949. | bibliographic_fact | book_world-design-history | — |
+| evd-denison-harvest-triumphant-the-story-002 | units/publications/denison-harvest-triumphant-the-story | publication_type | world-design-history-ch14 | L461 | Denison, Merrill. Harvest Triumphant: The Story of Massey-Harris. New York: Dodd, Mead & Co., 1949. | entity_identity_only | book_world-design-history | — |
+| evd-denison-harvest-triumphant-the-story-003 | units/publications/denison-harvest-triumphant-the-story | chicago_citation | world-design-history-ch14 | L461 | Denison, Merrill. Harvest Triumphant: The Story of Massey-Harris. New York: Dodd, Mead & Co., 1949. | bibliographic_fact | book_world-design-history | — |
+| evd-denison-harvest-triumphant-the-story-004 | units/publications/denison-harvest-triumphant-the-story | bibliographic_boundary | world-design-history-ch14 | L461 | Denison, Merrill. Harvest Triumphant: The Story of Massey-Harris. New York: Dodd, Mead & Co., 1949. | entity_identity_only | book_world-design-history | — |
+| evd-denison-harvest-triumphant-the-story-005 | units/publications/denison-harvest-triumphant-the-story | publisher | world-design-history-ch14 | L461 | Denison, Merrill. Harvest Triumphant: The Story of Massey-Harris. New York: Dodd, Mead & Co., 1949. | bibliographic_fact | book_world-design-history | — |
+| evd-denison-harvest-triumphant-the-story-006 | units/publications/denison-harvest-triumphant-the-story | publication_year | world-design-history-ch14 | L461 | Denison, Merrill. Harvest Triumphant: The Story of Massey-Harris. New York: Dodd, Mead & Co., 1949. | bibliographic_fact | book_world-design-history | — |

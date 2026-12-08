@@ -1,0 +1,298 @@
+{
+  "generated_at": "2026-12-04T03:21:29+00:00",
+  "source_digest": "d747f1640a44af1a7401350c1766560e88eaeb36092f4d9289bcdd81d3bf5a9e",
+  "count": 20,
+  "by_type": {
+    "culture": 5,
+    "person": 7,
+    "place": 4,
+    "procedure": 1,
+    "term": 1,
+    "work": 2
+  },
+  "by_status": {
+    "source_backed": 20
+  },
+  "units": [
+    {
+      "ku_id": "units/cultures/acheulean",
+      "title": "阿舍利文化（Acheulean）",
+      "name_en": "Acheulean",
+      "type": "culture",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 8,
+      "path": "03-knowledge/units/cultures/acheulean.md"
+    },
+    {
+      "ku_id": "units/cultures/aurignacian",
+      "title": "奥瑞纳文化（Aurignacian）",
+      "name_en": "Aurignacian",
+      "type": "culture",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 7,
+      "path": "03-knowledge/units/cultures/aurignacian.md"
+    },
+    {
+      "ku_id": "units/cultures/jomon",
+      "title": "绳文文化（Jomon）",
+      "name_en": "Jomon",
+      "type": "culture",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 6,
+      "path": "03-knowledge/units/cultures/jomon.md"
+    },
+    {
+      "ku_id": "units/cultures/mousterian",
+      "title": "莫斯特文化（Mousterian）",
+      "name_en": "Mousterian",
+      "type": "culture",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 4,
+      "path": "03-knowledge/units/cultures/mousterian.md"
+    },
+    {
+      "ku_id": "units/cultures/oldowan",
+      "title": "奥杜韦文化（Oldowan）",
+      "name_en": "Oldowan",
+      "type": "culture",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 7,
+      "path": "03-knowledge/units/cultures/oldowan.md"
+    },
+    {
+      "ku_id": "units/persons/christopher-stringer",
+      "title": "克里斯托弗·斯特林格（Christopher Stringer）",
+      "name_en": "Christopher Stringer",
+      "type": "person",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 4,
+      "path": "03-knowledge/units/persons/christopher-stringer.md"
+    },
+    {
+      "ku_id": "units/persons/daniel-wilson",
+      "title": "丹尼尔·威尔逊（Daniel Wilson）",
+      "name_en": "Daniel Wilson",
+      "type": "person",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 6,
+      "path": "03-knowledge/units/persons/daniel-wilson.md"
+    },
+    {
+      "ku_id": "units/persons/louis-leakey",
+      "title": "路易斯·利基（Louis Leakey）",
+      "name_en": "Louis Leakey",
+      "type": "person",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 2,
+      "path": "03-knowledge/units/persons/louis-leakey.md"
+    },
+    {
+      "ku_id": "units/persons/marek-kohn",
+      "title": "马雷克·科恩（Marek Kohn）",
+      "name_en": "Marek Kohn",
+      "type": "person",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 5,
+      "path": "03-knowledge/units/persons/marek-kohn.md"
+    },
+    {
+      "ku_id": "units/persons/milford-wolpoff",
+      "title": "米尔福德·沃尔波夫（Milford Wolpoff）",
+      "name_en": "Milford Wolpoff",
+      "type": "person",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 2,
+      "path": "03-knowledge/units/persons/milford-wolpoff.md"
+    },
+    {
+      "ku_id": "units/persons/steven-mithen",
+      "title": "史蒂芬·米森（Steven Mithen）",
+      "name_en": "Steven Mithen",
+      "type": "person",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 5,
+      "path": "03-knowledge/units/persons/steven-mithen.md"
+    },
+    {
+      "ku_id": "units/persons/thomsen",
+      "title": "托姆森（Jurgensen Thomsen）",
+      "name_en": "Jurgensen Thomsen",
+      "type": "person",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 6,
+      "path": "03-knowledge/units/persons/thomsen.md"
+    },
+    {
+      "ku_id": "units/places/altamira",
+      "title": "阿尔塔米拉洞窟（Altamira）",
+      "name_en": "Altamira",
+      "type": "place",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 4,
+      "path": "03-knowledge/units/places/altamira.md"
+    },
+    {
+      "ku_id": "units/places/langdale-pike",
+      "title": "兰代尔派克斧头工场（Langdale Pike）",
+      "name_en": "Langdale Pike",
+      "type": "place",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 5,
+      "path": "03-knowledge/units/places/langdale-pike.md"
+    },
+    {
+      "ku_id": "units/places/lascaux",
+      "title": "拉斯科洞窟（Lascaux）",
+      "name_en": "Lascaux",
+      "type": "place",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 4,
+      "path": "03-knowledge/units/places/lascaux.md"
+    },
+    {
+      "ku_id": "units/places/tassili-n-ajjer",
+      "title": "阿杰尔高原（Tassili n'Ajjer）",
+      "name_en": "Tassili n'Ajjer",
+      "type": "place",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 5,
+      "path": "03-knowledge/units/places/tassili-n-ajjer.md"
+    },
+    {
+      "ku_id": "units/procedures/levallois-technique",
+      "title": "勒瓦卢瓦技术（Levallois technique）",
+      "name_en": "Levallois technique",
+      "type": "procedure",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 3,
+      "path": "03-knowledge/units/procedures/levallois-technique.md"
+    },
+    {
+      "ku_id": "units/terms/three-age-system",
+      "title": "三时代体系（three-age system）",
+      "name_en": "three-age system",
+      "type": "term",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 6,
+      "path": "03-knowledge/units/terms/three-age-system.md"
+    },
+    {
+      "ku_id": "units/works/holmgaard-bow",
+      "title": "候姆皋弓（Holmgaard bow）",
+      "name_en": "Holmgaard bow",
+      "type": "work",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 7,
+      "path": "03-knowledge/units/works/holmgaard-bow.md"
+    },
+    {
+      "ku_id": "units/works/langdale-greenstone-axe",
+      "title": "兰代尔绿岩斧（Langdale greenstone axe）",
+      "name_en": "Langdale greenstone axe",
+      "type": "work",
+      "sub_type": null,
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "wdh-ch01"
+      ],
+      "claims": 5,
+      "path": "03-knowledge/units/works/langdale-greenstone-axe.md"
+    }
+  ]
+}

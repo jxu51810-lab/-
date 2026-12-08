@@ -1,0 +1,296 @@
+{
+  "doc_id": "2026-mineru-ch01-prehistoric",
+  "registered_at": "2026-12-01",
+  "register_basis": "COPYS ingest v4.3 / Step 1 Register；02-sources 只追加、不改写、不删除",
+  "source_origin": {
+    "absolute_path": "E:\\知识库\\MinerU_markdown_5第1章史前时代_2127739786100846592.md",
+    "filename": "MinerU_markdown_5第1章史前时代_2127739786100846592.md",
+    "producer": "MinerU markdown 转写（据文件名与图片 CDN 路径判定）",
+    "snapshot_path": "02-sources/2026-mineru-ch01-prehistoric/original.md",
+    "read_only": true,
+    "source_file_modified": false,
+    "snapshot_byte_identical_to_origin": true,
+    "verification": "cmp 逐字节一致"
+  },
+  "identity": {
+    "chapter_title_in_text": "第1章 史前时代",
+    "book_title": "pending_source",
+    "author": "pending_source",
+    "publication_year": "pending_source",
+    "volume_or_part": "pending_source",
+    "isbn": "pending_source",
+    "page_numbers": "pending_source",
+    "language": "zh-CN，含英文专名、书名与书目条目",
+    "doc_id_year_basis": "2026 取自 MinerU 输出日期（图片 CDN 路径含 2026-12-01），不是出版年；出版年仍 pending_source",
+    "note": "文件名前缀 5 与尾部数字 2127739786100846592 为 MinerU 批次标识，含义未在来源内说明，不做推断"
+  },
+  "fingerprint": {
+    "fingerprint_mode": "text_crlf_to_lf_v1",
+    "raw_sha256": "8256b655bfaeacc66f72b4c054f89b8c3e2efdd7dc990745335432585ab54eb9",
+    "canonical_sha256": "8256b655bfaeacc66f72b4c054f89b8c3e2efdd7dc990745335432585ab54eb9",
+    "raw_equals_canonical": true,
+    "has_crlf": false,
+    "has_bom": false,
+    "trailing_newline": false,
+    "byte_count": 25077,
+    "line_count_splitlines": 145,
+    "line_count_wc_l": 144,
+    "note": "wc -l=144 因末行无换行符；校验器与本工作流统一按 splitlines()=145 计"
+  },
+  "structure": {
+    "h1_count": 0,
+    "h2_count": 7,
+    "h2_headings": [
+      {
+        "line": 6,
+        "text": "## ·简介"
+      },
+      {
+        "line": 20,
+        "text": "## ·语言的发端"
+      },
+      {
+        "line": 28,
+        "text": "## · 石器时代的迁徙"
+      },
+      {
+        "line": 34,
+        "text": "## · 最早的工具"
+      },
+      {
+        "line": 112,
+        "text": "## ·洞穴和岩石绘画"
+      },
+      {
+        "line": 122,
+        "text": "## · 参考文献"
+      },
+      {
+        "line": 124,
+        "text": "## 文献综述"
+      }
+    ],
+    "image_asset_lines": [
+      1,
+      52,
+      60,
+      67,
+      85,
+      102
+    ],
+    "image_asset_count": 6,
+    "figure_caption_lines": [
+      56,
+      64,
+      71,
+      89,
+      106
+    ],
+    "figure_caption_count": 5,
+    "rights_lines": [
+      49,
+      57,
+      72,
+      93,
+      107
+    ],
+    "rights_line_count": 5,
+    "bibliography_entry_lines": [
+      133,
+      135,
+      139,
+      143,
+      145
+    ],
+    "bibliography_entries": 4,
+    "heading_markdown_note": "6 个小节标题带「·」前缀，1 个（文献综述）不带；全部为 h2，章标题『第1章 史前时代』是纯文本行而非 h1"
+  },
+  "quality_findings": [
+    {
+      "id": "QF-01",
+      "kind": "cross_page_sentence_break",
+      "lines": [
+        12,
+        14
+      ],
+      "evidence": "L12 以『就像我』结束，L14 直接以『术语 “史前”』另起论述，中间缺失内容",
+      "impact": "该处论述未闭合，不得当作完整陈述抽取为 semantic unit 或 claim",
+      "required_action": "needs_precise_source_file：回 PDF 原页核对跨页文本",
+      "reconciliation": {
+        "status": "reconciled",
+        "evidence_ref": "02-sources/2026-mineru-ch01-prehistoric/pdf-reconciliation.json",
+        "finding_kind": "cross_column_text_loss",
+        "reclassified_kind": null,
+        "gap": "同页跨栏丢段（原判跨页），p2 左栏末 → 右栏首",
+        "action_taken": "给出逐字补文，见 pdf-reconciliation.json 的 missing_text / joined_sentence",
+        "chars_lost": 70
+      }
+    },
+    {
+      "id": "QF-02",
+      "kind": "orphan_sentence_fragment",
+      "lines": [
+        24,
+        26
+      ],
+      "evidence": "L26 以『统相区分，从而使听众能直观地把握说话者的确切含义』开头，为无主语残句，与 L24 不连续",
+      "impact": "前段缺失；该残句不可独立成义",
+      "required_action": "needs_precise_source_file",
+      "reconciliation": {
+        "status": "reconciled",
+        "evidence_ref": "02-sources/2026-mineru-ch01-prehistoric/pdf-reconciliation.json",
+        "finding_kind": "cross_column_text_loss",
+        "reclassified_kind": null,
+        "gap": "同页跨栏丢整块（原判无主语残句），p3 左栏末约 60 字被丢弃",
+        "action_taken": "给出逐字补文，恢复主语",
+        "chars_lost": 68
+      }
+    },
+    {
+      "id": "QF-03",
+      "kind": "cross_page_sentence_break",
+      "lines": [
+        120
+      ],
+      "evidence": "L120『尽管这些图像并不是写实的绘画，它们是根』后即断，下一非空行是 L122 的『## · 参考文献』",
+      "impact": "洞穴与岩石绘画一节的论述被截断",
+      "required_action": "needs_precise_source_file",
+      "reconciliation": {
+        "status": "reconciled",
+        "evidence_ref": "02-sources/2026-mineru-ch01-prehistoric/pdf-reconciliation.json",
+        "finding_kind": "cross_column_misplacement",
+        "reclassified_kind": "layout_wrap_no_loss",
+        "gap": "跨栏错位，非丢失：p9 右栏首句『据富有想象力的形式组合而来，也就是我们今天所说的看图说话的形式。』被 MinerU 缝接到 L126 的文献综述开头",
+        "action_taken": "该句在 MinerU 中确实存在（见 L126），属 block 换栏造成的错位；QF-04 重建阅读顺序后该句回到正文末段，无需补字",
+        "chars_lost": 0
+      }
+    },
+    {
+      "id": "QF-04",
+      "kind": "block_misordering",
+      "lines": [
+        120,
+        122,
+        124,
+        126
+      ],
+      "evidence": "L126『…以便证实石器时代、青铜时代和铁器时代的据富有想象力的形式组合而来，也就是我们今天所说的看图说话的形式』把疑似 L120 的后半句与文献综述开头拼接；『## · 参考文献』(L122) 与『## 文献综述』(L124) 同级并列，且书目条目出现在 L133 之后",
+      "impact": "正文、小节标题与参考文献段发生乱序，Map 阶段必须按行如实登记，不得按语义重排源文件",
+      "required_action": "needs_precise_source_file；不得改写 02-sources 原件",
+      "reconciliation": {
+        "status": "reconciled",
+        "evidence_ref": "02-sources/2026-mineru-ch01-prehistoric/pdf-reconciliation.json",
+        "finding_kind": "block_misordering",
+        "reclassified_kind": null,
+        "gap": "p9 四区块换栏导致错序（左上半→右上半→左下半→右下半），『•参考文献』被插入正文",
+        "action_taken": "重建正确阅读顺序；『•参考文献』归属已裁决为章末参考文献节总标题（含『文献综述』『著作』两个子节），原 open_question 关闭",
+        "chars_lost": null
+      }
+    },
+    {
+      "id": "QF-05",
+      "kind": "external_image_assets",
+      "lines": [
+        1,
+        52,
+        60,
+        67,
+        85,
+        102
+      ],
+      "evidence": "6 个图片均为 https://cdn-mineru.openxlab.org.cn/... 外链，本地无图片本体",
+      "impact": "图注与版权信息可登记，但图片内容未离线核验，不得升级为视觉证据",
+      "required_action": "image_assets_not_verified：待本地资产或原件核对",
+      "reconciliation": {
+        "status": "reconciled",
+        "evidence_ref": "02-sources/2026-mineru-ch01-prehistoric/image-reconciliation.json",
+        "finding_kind": "external_image_assets",
+        "reclassified_kind": null,
+        "gap": "6 个外链图片，本地无本体；已全部取回并入库",
+        "action_taken": "6 张全部 HTTP 200 / image/jpeg 取回，存于 02-sources/2026-mineru-ch01-prehistoric/external-assets/；5 张与 PDF 内嵌插图逐一对应（MAD 6.76–18.58，次优 ≥44.18），第 1 张为章首页整版渲染块（与 p1 深色内容区裁剪 MAD=1.55）",
+        "assets_verified": 6,
+        "assets_matched_to_pdf": 5,
+        "page_render_assets": 1
+      }
+    },
+    {
+      "id": "QF-06",
+      "kind": "caption_rights_interleaving",
+      "lines": [
+        49,
+        56,
+        57,
+        64,
+        71,
+        72,
+        89,
+        93,
+        106,
+        107
+      ],
+      "evidence": "图注、版权行与正文交替出现；L49 为孤立版权行，其上无对应图注",
+      "impact": "正文—图注关联需按行跨度显式登记，不能按视觉顺序猜测",
+      "required_action": "body_caption_link 由 semantic unit 显式记录",
+      "reconciliation": {
+        "status": "reconciled",
+        "evidence_ref": "02-sources/2026-mineru-ch01-prehistoric/image-reconciliation.json",
+        "finding_kind": "caption_rights_interleaving",
+        "reclassified_kind": "layout_wrap_no_loss",
+        "gap": "L49 孤立版权行；5 条图注与 5 条版权行分散在正文之间",
+        "action_taken": "按 PDF p5–p8 坐标逐条定位：图1.01（y=321）/图1.02（y=579）/图1.03（y=170）/图1.04（y=570）/图1.05（y=263）各带独立版权行；L49 的孤立行按坐标归属图1.02。图注文本 5 条比对：2 条逐字一致、3 条差异经原图目视裁定",
+        "captions_checked": 5,
+        "captions_identical": 2
+      }
+    },
+    {
+      "id": "QF-07",
+      "kind": "ocr_typo",
+      "lines": [
+        130
+      ],
+      "evidence": "L130 作『Historyof the World』（缺空格），而 L143 书目作『History of the World』",
+      "impact": "同一书名两种写法，消歧前不得静默统一",
+      "required_action": "记录为潜在重复/异文，交由语义裁决",
+      "reconciliation": {
+        "status": "confirmed",
+        "evidence_ref": "02-sources/2026-mineru-ch01-prehistoric/pdf-reconciliation.json",
+        "finding_kind": "ocr_typo",
+        "reclassified_kind": null,
+        "gap": "MinerU 丢失空格：『Historyof the World』",
+        "action_taken": "已确认 PDF 原件为『History of the World』，属转写缺陷，不涉及文字增删",
+        "chars_lost": 0
+      }
+    }
+  ],
+  "citation": "pending_source",
+  "citation_note": "书名、作者、出版年、页码均未知，不得伪造 Chicago 17th 条目；L130/L133-145 出现的是本书作者引用的他人著作，不是本书自身的出版信息",
+  "pending_source_fields": [
+    "book_title",
+    "author",
+    "publication_year",
+    "volume_or_part",
+    "isbn",
+    "page_numbers",
+    "citation",
+    "image_assets_local",
+    "Domain",
+    "Dimension",
+    "Theme",
+    "Topic"
+  ],
+  "boundary_note": "本登记只记录真实可核验事实与缺陷；不含任何知识元实例、claim、relation 或领域取值。",
+  "reconciliation_index": {
+    "checked_against": "PDF 原件（PyMuPDF block 模式提取 + 300dpi 区域渲染目视核验）",
+    "evidence_files": [
+      "02-sources/2026-mineru-ch01-prehistoric/pdf-reconciliation.json"
+    ],
+    "covered_qf_ids": [
+      "QF-01",
+      "QF-02",
+      "QF-03",
+      "QF-04",
+      "QF-07"
+    ],
+    "note": "原始 kind / evidence / impact / required_action 全部保留，未删改。reconciliation.status 取值：reconciled（已闭合）/ partially_reconciled（部分闭合）/ reclassified（重分类，原登记不成立）/ confirmed（确认，无需补文）。"
+  }
+}

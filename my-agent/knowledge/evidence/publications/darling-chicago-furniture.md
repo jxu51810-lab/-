@@ -1,0 +1,11 @@
+# 证据表：Chicago Furniture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-darling-chicago-furniture-001 | units/publications/darling-chicago-furniture | title_original | world-design-history-ch13 | L1119 | Darling, Sharon. Chicago Furniture: Art, Craft & Industry, 1833—1933. New York and London: W. | bibliographic_fact | book_world-design-history | — |
+| evd-darling-chicago-furniture-002 | units/publications/darling-chicago-furniture | author | world-design-history-ch13 | L1119 | Darling, Sharon. Chicago Furniture: Art, Craft & Industry, 1833—1933. New York and London: W. | bibliographic_fact | book_world-design-history | — |
+| evd-darling-chicago-furniture-003 | units/publications/darling-chicago-furniture | publisher | world-design-history-ch13 | L1119 | Darling, Sharon. Chicago Furniture: Art, Craft & Industry, 1833—1933. New York and London: W. | bibliographic_fact | book_world-design-history | — |
+| evd-darling-chicago-furniture-004 | units/publications/darling-chicago-furniture | publication_place | world-design-history-ch13 | L1119 | Darling, Sharon. Chicago Furniture: Art, Craft & Industry, 1833—1933. New York and London: W. | bibliographic_fact | book_world-design-history | — |
+| evd-darling-chicago-furniture-005 | units/publications/darling-chicago-furniture | publication_type | world-design-history-ch13 | L1119 | Darling, Sharon. Chicago Furniture: Art, Craft & Industry, 1833—1933. New York and London: W. | entity_identity_only | book_world-design-history | — |
+| evd-darling-chicago-furniture-006 | units/publications/darling-chicago-furniture | chicago_citation | world-design-history-ch13 | L1119 | Darling, Sharon. Chicago Furniture: Art, Craft & Industry, 1833—1933. New York and London: W. | bibliographic_fact | book_world-design-history | — |
+| evd-darling-chicago-furniture-007 | units/publications/darling-chicago-furniture | bibliographic_boundary | world-design-history-ch13 | L1119 | Darling, Sharon. Chicago Furniture: Art, Craft & Industry, 1833—1933. New York and London: W. | entity_identity_only | book_world-design-history | — |

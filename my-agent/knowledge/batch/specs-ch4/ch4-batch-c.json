@@ -1,0 +1,1310 @@
+{
+  "batch": "2026-12-04-ch4-c",
+  "cards": [
+    {
+      "slug": "gothic-cathedral",
+      "candidate_id": "gothic-cathedral-term",
+      "type": "term",
+      "title": "哥特式教堂",
+      "name_en": "Gothic cathedral",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L97",
+      "location": "第4章，中世纪欧洲，艺术集大成之作——大教堂",
+      "sentence_summary": "哥特式教堂以高耸尖塔、雕刻圣徒肖像的外墙与宏大内部空间为特征，其建筑黄金时代始于12世纪、持续超过150年。",
+      "description_zh": "哥特式（Gothic）教堂以高耸入云的尖塔、雕刻精美圣徒肖像的外墙以及令人惊叹的内部空间为特征，源文称其“无一不展现了真正的中世纪美学”。教堂建筑黄金时代有时亦称“教堂的十字军东征”，最早始于12世纪，持续时间超过150年；这一时期建造的大教堂包括巴黎圣母院、沙特尔大教堂及鲁昂大教堂。[S1，L97]",
+      "description_en": "The Gothic cathedral is characterised by soaring spires, exteriors carved with the portraits of saints, and an awe-inspiring interior; the source says it displays true medieval aesthetics. The golden age of cathedral building, sometimes called the 'cathedral crusade', began in the twelfth century and lasted more than 150 years; cathedrals built in this period include Notre-Dame de Paris, Chartres and Rouen. [S1, L97]",
+      "source_context": "源文以大教堂作为中世纪美学的集大成之作，本节随后展开设计团队的等级、绘图与模板流程。",
+      "gaps": "源文未载英文名（只括注 Gothic）、结构体系（尖券、飞扶壁）、建造工期与造价；法国以外实例未举。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与巴黎圣母院、沙特尔、鲁昂三座教堂的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Gothic",
+          "span": "L97",
+          "claim": "哥特式的原文名为 Gothic。",
+          "scope": "basic_fact",
+          "quote": "哥特式（Gothic）教堂"
+        },
+        {
+          "name": "term_zh",
+          "value": "哥特式教堂",
+          "span": "L97",
+          "claim": "源文的中文名为“哥特式教堂”。",
+          "scope": "basic_fact",
+          "quote": "哥特式（Gothic）教堂高耸入云的尖塔"
+        },
+        {
+          "name": "definition",
+          "value": "以高耸入云的尖塔、雕刻圣徒肖像的外墙和令人惊叹的内部空间为特征的教堂。",
+          "span": "L97",
+          "claim": "源文以三项形制特征界定哥特式教堂。",
+          "scope": "source_claim",
+          "quote": "哥特式（Gothic）教堂高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间，无一不展现了真正的中世纪美学。"
+        },
+        {
+          "name": "historical_context",
+          "value": "教堂建筑黄金时代亦称“教堂的十字军东征”，最早始于12世纪，持续超过150年。",
+          "span": "L97",
+          "claim": "源文给出该风格的兴盛时段与别称。",
+          "scope": "source_claim",
+          "quote": "教堂建筑黄金时代，有时亦称为“教堂的十字军东征”（cathedral crusade），最早始于12世纪，持续时间超过150年。"
+        },
+        {
+          "name": "examples",
+          "value": "巴黎圣母院（Notre-Dame de Paris）、沙特尔大教堂（Chartres）、鲁昂大教堂（Rouen）。",
+          "span": "L97",
+          "claim": "源文列出这一时期建造的三座大教堂。",
+          "scope": "source_claim",
+          "quote": "这一时期建造的大教堂包括巴黎圣母院（Notre-Dame de Paris）、沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）。"
+        }
+      ]
+    },
+    {
+      "slug": "notre-dame-de-paris",
+      "candidate_id": "notre-dame-de-paris-work",
+      "type": "work",
+      "title": "巴黎圣母院（Notre-Dame de Paris）",
+      "name_en": "Notre-Dame de Paris",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L97",
+      "location": "第4章，中世纪欧洲，艺术集大成之作——大教堂",
+      "sentence_summary": "巴黎圣母院是哥特式教堂建筑黄金时代（12世纪起、逾150年）建造的大教堂之一。",
+      "description_zh": "巴黎圣母院（Notre-Dame de Paris）是源文所列哥特式教堂建筑黄金时代建造的大教堂之一，该时期最早始于12世纪、持续超过150年。[S1，L97]",
+      "description_en": "Notre-Dame de Paris is named by the source as one of the cathedrals built during the golden age of Gothic cathedral building, which began in the twelfth century and lasted more than 150 years. [S1, L97]",
+      "source_context": "源文在界定哥特式教堂之后，以三座法国大教堂为例说明该时期的具体建造活动。",
+      "gaps": "源文只列其名与建造时期；形制、尺寸、建造者、开工与完工年代均未载，也未把它与图版对应。",
+      "confidence": "low",
+      "relations_note": "创作者与营造信息未载，按契约层口径不进内容字段；与哥特式教堂的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Notre-Dame de Paris",
+          "span": "L97",
+          "claim": "源文括注其原文名为 Notre-Dame de Paris。",
+          "scope": "bibliographic_fact",
+          "quote": "巴黎圣母院（Notre-Dame de Paris）"
+        },
+        {
+          "name": "date",
+          "value": "源文只系于教堂建筑黄金时代：最早始于12世纪，持续超过150年。",
+          "span": "L97",
+          "claim": "源文以该时期的起讫概括其建造时间，未给具体年份。",
+          "scope": "source_claim",
+          "quote": "最早始于12世纪，持续时间超过150年。这一时期建造的大教堂包括巴黎圣母院（Notre-Dame de Paris）"
+        },
+        {
+          "name": "format",
+          "value": "哥特式大教堂。",
+          "span": "L97",
+          "claim": "源文把它归入哥特式教堂。",
+          "scope": "source_claim",
+          "quote": "哥特式（Gothic）教堂高耸入云的尖塔"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "形制、尺寸、建造者、开工与完工年代均未载；源文只在一句中被列举。",
+          "span": "L97",
+          "claim": "源文对该教堂只有列举性提及。",
+          "scope": "source_claim",
+          "quote": "这一时期建造的大教堂包括巴黎圣母院（Notre-Dame de Paris）、沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）。"
+        }
+      ]
+    },
+    {
+      "slug": "chartres-cathedral",
+      "candidate_id": "chartres-cathedral-work",
+      "type": "work",
+      "title": "沙特尔大教堂（Chartres）",
+      "name_en": "Chartres Cathedral",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L97",
+      "location": "第4章，中世纪欧洲，艺术集大成之作——大教堂",
+      "sentence_summary": "沙特尔大教堂是哥特式教堂建筑黄金时代建造的大教堂之一。",
+      "description_zh": "沙特尔大教堂（Chartres）是源文所列哥特式教堂建筑黄金时代建造的大教堂之一，该时期最早始于12世纪、持续超过150年。[S1，L97]",
+      "description_en": "Chartres is named by the source as one of the cathedrals built during the golden age of Gothic cathedral building, which began in the twelfth century and lasted more than 150 years. [S1, L97]",
+      "source_context": "源文在与巴黎圣母院、鲁昂大教堂并列的句子中提及它。",
+      "gaps": "源文只列其名；形制、尺寸、彩色玻璃、建造者与年代均未载，也未与图版对应。",
+      "confidence": "low",
+      "relations_note": "营造信息未载，按契约层口径不进内容字段；与哥特式教堂的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Chartres",
+          "span": "L97",
+          "claim": "源文括注其原文名为 Chartres。",
+          "scope": "bibliographic_fact",
+          "quote": "沙特尔大教堂（Chartres）"
+        },
+        {
+          "name": "date",
+          "value": "源文只系于教堂建筑黄金时代：最早始于12世纪，持续超过150年。",
+          "span": "L97",
+          "claim": "源文以该时期的起讫概括其建造时间。",
+          "scope": "source_claim",
+          "quote": "持续时间超过150年。这一时期建造的大教堂包括"
+        },
+        {
+          "name": "format",
+          "value": "哥特式大教堂。",
+          "span": "L97",
+          "claim": "源文把它归入哥特式教堂。",
+          "scope": "source_claim",
+          "quote": "无一不展现了真正的中世纪美学"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文只在一句中被列举，未给任何形制、尺寸或建造信息。",
+          "span": "L97",
+          "claim": "源文对该教堂只有列举性提及。",
+          "scope": "source_claim",
+          "quote": "沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）"
+        }
+      ]
+    },
+    {
+      "slug": "rouen-cathedral",
+      "candidate_id": "rouen-cathedral-work",
+      "type": "work",
+      "title": "鲁昂大教堂（Rouen）",
+      "name_en": "Rouen Cathedral",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L97",
+      "location": "第4章，中世纪欧洲，艺术集大成之作——大教堂",
+      "sentence_summary": "鲁昂大教堂是哥特式教堂建筑黄金时代建造的大教堂之一。",
+      "description_zh": "鲁昂大教堂（Rouen）是源文所列哥特式教堂建筑黄金时代建造的大教堂之一，该时期最早始于12世纪、持续超过150年。[S1，L97]",
+      "description_en": "Rouen is named by the source as one of the cathedrals built during the golden age of Gothic cathedral building, which began in the twelfth century and lasted more than 150 years. [S1, L97]",
+      "source_context": "源文在与巴黎圣母院、沙特尔大教堂并列的句子中提及它。",
+      "gaps": "源文只列其名；形制、尺寸、立面、建造者与年代均未载，也未与图版对应。",
+      "confidence": "low",
+      "relations_note": "营造信息未载，按契约层口径不进内容字段；与哥特式教堂的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Rouen",
+          "span": "L97",
+          "claim": "源文括注其原文名为 Rouen。",
+          "scope": "bibliographic_fact",
+          "quote": "鲁昂大教堂（Rouen）"
+        },
+        {
+          "name": "date",
+          "value": "源文只系于教堂建筑黄金时代：最早始于12世纪，持续超过150年。",
+          "span": "L97",
+          "claim": "源文以该时期的起讫概括其建造时间。",
+          "scope": "source_claim",
+          "quote": "持续时间超过150年。这一时期建造的大教堂包括巴黎圣母院"
+        },
+        {
+          "name": "format",
+          "value": "哥特式大教堂。",
+          "span": "L97",
+          "claim": "源文把它归入哥特式教堂。",
+          "scope": "source_claim",
+          "quote": "以及令人惊叹的内部空间，无一不展现了真正的中世纪美学"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文只在一句中被列举，未给任何形制、尺寸或建造信息。",
+          "span": "L97",
+          "claim": "源文对该教堂只有列举性提及。",
+          "scope": "source_claim",
+          "quote": "沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）"
+        }
+      ]
+    },
+    {
+      "slug": "pugin",
+      "candidate_id": "pugin-person",
+      "type": "person",
+      "title": "A. W. N. 普金（A. W. N. Pugin）",
+      "name_en": "A. W. N. Pugin",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L101",
+      "location": "第4章，中世纪欧洲，艺术集大成之作——大教堂",
+      "sentence_summary": "普金是源文所述受大教堂建造启发的后世建筑师及设计师之一。",
+      "description_zh": "A. W. N. 普金（A. W. N. Pugin）是源文所列受大教堂建造启发的后世建筑师及设计师之一，与威廉·莫里斯、沃尔特·格罗皮乌斯并举。[S1，L101]",
+      "description_en": "A. W. N. Pugin is named by the source among the later architects and designers inspired by cathedral building, together with William Morris and Walter Gropius. [S1, L101]",
+      "source_context": "源文在说明大教堂为后世建筑师及设计师带来灵感时列出普金。",
+      "gaps": "源文未载其生卒、国籍、具体作品与思想；也未说明他从大教堂中吸取了什么。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与哥特式教堂的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "A. W. N. Pugin",
+          "span": "L101",
+          "claim": "普金的原文名为 A. W. N. Pugin。",
+          "scope": "basic_fact",
+          "quote": "A. W. N. 普金(A. W. N. Pugin)"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师及设计师。",
+          "span": "L101",
+          "claim": "源文把其列入“建筑师及设计师”。",
+          "scope": "source_claim",
+          "quote": "大教堂的建造为后世建筑师及设计师"
+        },
+        {
+          "name": "major_contributions",
+          "value": "受大教堂建造的启发（源文未说明具体启发内容）。",
+          "span": "L101",
+          "claim": "源文把他列为受大教堂启发的后世设计者。",
+          "scope": "source_claim",
+          "quote": "A. W. N. 普金(A. W. N. Pugin)"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文只在“带来灵感”的列举中提及；生卒、作品与思想未载。",
+          "span": "L101",
+          "claim": "源文对普金只有列举性提及。",
+          "scope": "source_claim",
+          "quote": "大教堂的建造为后世建筑师及设计师, 如 A. W. N. 普金(A. W. N. Pugin)"
+        }
+      ]
+    },
+    {
+      "slug": "william-morris",
+      "candidate_id": "william-morris-person",
+      "type": "person",
+      "title": "威廉·莫里斯（William Morris）",
+      "name_en": "William Morris",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L101、L131",
+      "location": "第4章，中世纪欧洲，艺术集大成之作——大教堂（L101）；泥金手抄本（L131）",
+      "sentence_summary": "威廉·莫里斯是受大教堂建造启发的后世设计师，也是工艺美术设计师，主管凯姆斯科特出版社并从早期泥金写本设计中取材。",
+      "description_zh": "威廉·莫里斯（William Morris）是源文所列受大教堂建造启发的后世建筑师及设计师之一。源文另称其为工艺美术设计师，主管凯姆斯科特出版社，该社在19世纪晚期从早期泥金写本的设计中吸取了大量养分。[S1，L101、L131]",
+      "description_en": "William Morris is named among the later architects and designers inspired by cathedral building. The source also calls him an Arts and Crafts designer and notes that the Kelmscott Press, which he directed, drew heavily on early manuscript design in the late nineteenth century. [S1, L101, L131]",
+      "source_context": "源文两处提到莫里斯：一处是大教堂的后续影响，一处是泥金手抄本装饰美学的接受史。",
+      "gaps": "源文未载其生卒、国籍、具体作品与运动主张；原文名在 L101/L103 被插图断行切开为“William”与“Morris)”。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与凯姆斯科特出版社、哥特式教堂的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "William Morris（源文 L101 作“William”、L103 作“Morris)”，被插图断行切开）",
+          "span": "L101",
+          "claim": "莫里斯的原文名被插图断行切开，分见 L101 与 L103。",
+          "scope": "entity_identity_only",
+          "quote": "威廉·莫里斯(William"
+        },
+        {
+          "name": "occupation",
+          "value": "工艺美术设计师（源文另列入“建筑师及设计师”）。",
+          "span": "L131",
+          "claim": "源文称其为工艺美术设计师。",
+          "scope": "source_claim",
+          "quote": "不仅包括工艺美术设计师，如威廉·莫里斯"
+        },
+        {
+          "name": "major_contributions",
+          "value": "受大教堂建造启发；主管的凯姆斯科特出版社在19世纪晚期从早期泥金写本设计中吸取大量养分。",
+          "span": "L131",
+          "claim": "源文把大教堂与泥金写本两条影响线都连到莫里斯。",
+          "scope": "source_claim",
+          "quote": "他主管的凯姆斯科特（Kelmscott）出版社在 19 世纪晚期就从早期设计中吸取了大量养分"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "凯姆斯科特出版社（由其主管）。",
+          "span": "L131",
+          "claim": "源文称莫里斯主管该出版社。",
+          "scope": "source_claim",
+          "quote": "他主管的凯姆斯科特（Kelmscott）出版社"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文只在两条影响脉络中提及；生卒、作品与思想未载。",
+          "span": "L103",
+          "claim": "源文未给莫里斯的生平与作品信息。",
+          "scope": "source_claim",
+          "quote": "Morris) 和沃尔特·格罗皮乌斯 (Walter Gropius) 等带来灵感"
+        }
+      ]
+    },
+    {
+      "slug": "walter-gropius",
+      "candidate_id": "walter-gropius-person",
+      "type": "person",
+      "title": "沃尔特·格罗皮乌斯（Walter Gropius）",
+      "name_en": "Walter Gropius",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L103",
+      "location": "第4章，中世纪欧洲，艺术集大成之作——大教堂",
+      "sentence_summary": "格罗皮乌斯是德国包豪斯的第一位代表人物，在学院宣言中把教堂视作匠人为崇高目标合作的典范。",
+      "description_zh": "沃尔特·格罗皮乌斯（Walter Gropius）是源文所述德国包豪斯的第一位代表人物。他在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范。[S1，L103]",
+      "description_en": "Walter Gropius is named by the source as the first representative figure of the German Bauhaus. In the school's manifesto he treated the cathedral as the model of craftsmen cooperating for a lofty goal. [S1, L103]",
+      "source_context": "源文用格罗皮乌斯的宣言说明大教堂的建造组织对现代设计教育仍有影响，并接续讨论教堂团队管理的贡献。",
+      "gaps": "源文未载其生卒、国籍与建筑作品；宣言原文未引。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与包豪斯、哥特式教堂的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Walter Gropius",
+          "span": "L103",
+          "claim": "格罗皮乌斯的原文名为 Walter Gropius。",
+          "scope": "basic_fact",
+          "quote": "沃尔特·格罗皮乌斯 (Walter Gropius)"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "德国包豪斯（第一位代表人物）。",
+          "span": "L103",
+          "claim": "源文称其为德国包豪斯的第一位代表人物。",
+          "scope": "source_claim",
+          "quote": "作为德国包豪斯的第一位代表人物，格罗皮乌斯"
+        },
+        {
+          "name": "major_contributions",
+          "value": "在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范。",
+          "span": "L103",
+          "claim": "源文把该宣言中的判断归于格罗皮乌斯。",
+          "scope": "source_claim",
+          "quote": "格罗皮乌斯在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文只在其宣言与包豪斯身份处提及；生卒、建筑作品未载。",
+          "span": "L103",
+          "claim": "源文未给格罗皮乌斯的生平信息。",
+          "scope": "source_claim",
+          "quote": "作为德国包豪斯的第一位代表人物"
+        }
+      ]
+    },
+    {
+      "slug": "bauhaus",
+      "candidate_id": "bauhaus-institution",
+      "type": "institution",
+      "title": "包豪斯（Bauhaus）",
+      "name_en": "Bauhaus",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L103",
+      "location": "第4章，中世纪欧洲，艺术集大成之作——大教堂",
+      "sentence_summary": "包豪斯是德国的设计学院，格罗皮乌斯为其第一位代表人物，并在学院宣言中把教堂视作匠人合作的典范。",
+      "description_zh": "包豪斯是源文所述德国（的）学院，格罗皮乌斯为其第一位代表人物；他在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范。[S1，L103]",
+      "description_en": "The Bauhaus is the German school named by the source; Gropius was its first representative figure, and in its manifesto he treated the cathedral as the model of craftsmen cooperating for a lofty goal. [S1, L103]",
+      "source_context": "源文以包豪斯宣言为例，说明大教堂的建造理念在20世纪设计教育中被重新援引。",
+      "gaps": "源文未载其创立年、校址、学制、课程与关闭时间；“德国包豪斯”是源文唯一的定性。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与格罗皮乌斯的候选关系待判读。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Bauhaus（源文作“德国包豪斯”）",
+          "span": "L103",
+          "claim": "源文的中文名为“包豪斯”。",
+          "scope": "basic_fact",
+          "quote": "作为德国包豪斯的第一位代表人物"
+        },
+        {
+          "name": "name_zh",
+          "value": "包豪斯",
+          "span": "L103",
+          "claim": "源文以“包豪斯”称该机构。",
+          "scope": "basic_fact",
+          "quote": "德国包豪斯"
+        },
+        {
+          "name": "institution_type",
+          "value": "学院（源文提到“学院宣言”）。",
+          "span": "L103",
+          "claim": "源文以“学院宣言”暗示其学院性质。",
+          "scope": "source_claim",
+          "quote": "格罗皮乌斯在学院宣言中"
+        },
+        {
+          "name": "location",
+          "value": "德国。",
+          "span": "L103",
+          "claim": "源文称其为德国包豪斯。",
+          "scope": "source_claim",
+          "quote": "作为德国包豪斯的第一位代表人物"
+        },
+        {
+          "name": "associated_persons",
+          "value": "格罗皮乌斯为第一位代表人物。",
+          "span": "L103",
+          "claim": "源文把格罗皮乌斯系于包豪斯。",
+          "scope": "source_claim",
+          "quote": "作为德国包豪斯的第一位代表人物，格罗皮乌斯在学院宣言中"
+        }
+      ]
+    },
+    {
+      "slug": "villard-sketchbook",
+      "candidate_id": "villard-sketchbook-work",
+      "type": "work",
+      "title": "维拉尔·德·奥内库尔的绘画集",
+      "name_en": "portfolio of Villard de Honnecourt",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L105、L107",
+      "location": "第4章，中世纪欧洲，艺术集大成之作——大教堂",
+      "sentence_summary": "这是13世纪维拉尔的绘画集，内容从建筑平面图、立面图、装饰物、雕刻品、家具设计到机械装置，是建筑草稿得以保存的形式之一。",
+      "description_zh": "这是13世纪艺术家维拉尔·德·奥内库尔的绘画集。由于建筑草稿无法流传，其中一些以其他形式得以保存，该绘画集即为一例。其素描内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置，还包括为教堂装置所绘的图纸（如机械鹰）、升降重物的机器与永动机（图4.04）。[S1，L105、L107]",
+      "description_en": "This is the thirteenth-century portfolio of Villard de Honnecourt. Since architectural drawings did not survive, some were preserved in other forms, and this portfolio is one example. Its drawings range from plans and elevations to ornament, church sculpture, furniture design and mechanical devices, and include designs for church fittings such as a mechanical eagle, machines for lifting weights, and a perpetual-motion machine (fig. 4.04). [S1, L105, L107]",
+      "source_context": "源文用该绘画集说明大教堂设计过程的图纸为何失传，以及匠人的兴趣如何扩展到工程与自然观察。",
+      "gaps": "源文未载页数、材质、现存地点与制作年代的具体范围；“绘画集”的原文题名未给。",
+      "confidence": "medium",
+      "relations_note": "创作者按契约层口径只进关系层；与维拉尔、永动机图（图4.04）的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "无（源文作“绘画集”）",
+          "span": "L105",
+          "claim": "源文未给该绘画集的专名。",
+          "scope": "entity_identity_only",
+          "quote": "13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集"
+        },
+        {
+          "name": "date",
+          "value": "13世纪。",
+          "span": "L105",
+          "claim": "源文称其为13世纪的绘画集。",
+          "scope": "source_claim",
+          "quote": "一个例子是13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集"
+        },
+        {
+          "name": "visual_features",
+          "value": "素描内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置；含机械鹰图纸、螺丝杠杆升降机与永动机（图4.04）。",
+          "span": "L105",
+          "claim": "源文列举绘画集的内容范围。",
+          "scope": "source_claim",
+          "quote": "他的素描描绘的内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置。"
+        },
+        {
+          "name": "academic_significance",
+          "value": "建筑草稿无法流传，其中一些以此类其他形式得以保存。",
+          "span": "L105",
+          "claim": "源文说明该绘画集在图纸保存史上的位置。",
+          "scope": "interpretive_claim",
+          "quote": "由于特殊的绘制过程，建筑草稿无法流传下来，但其中一些以其他形式得以保存。"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "页数、材质、现存地点与具体年代范围未载；图4.04 只以图注标明为永动机。",
+          "span": "L107",
+          "claim": "源文未给该绘画集的物质与技术信息。",
+          "scope": "source_claim",
+          "quote": "图 4.04：维拉尔·德·奥内库尔永动机。"
+        }
+      ]
+    },
+    {
+      "slug": "illuminated-manuscript",
+      "candidate_id": "illuminated-manuscript-term",
+      "type": "term",
+      "title": "泥金手抄本（精装插图本）",
+      "name_en": "illuminated manuscript",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L116、L118",
+      "location": "第4章，中世纪欧洲，泥金手抄本",
+      "sentence_summary": "泥金手抄本是以复杂书法与插图为特征的精装插图本，在缮写室中按抄写、饰稿、排版分工制作。",
+      "description_zh": "泥金手抄本是源文所述以复杂书法和插图为特征的精装插图本，体现了中世纪美学。它在修道院的写作室或缮写室中制作，有人员的基本分工。装饰精美的圣经尤其是福音书，是中世纪早期最突出的艺术表达案例；到11世纪和12世纪，随着天主教会在欧洲影响力增强，手抄本产量急剧增加。[S1，L116、L118]",
+      "description_en": "The illuminated manuscript is the decorated book that, according to the source, embodies medieval aesthetics through complex calligraphy and illustration. It was made in the writing room or scriptorium of a monastery with a division of labour. Decorated Bibles, especially Gospels, are the most prominent examples of early medieval artistic expression; in the eleventh and twelfth centuries, as the Catholic Church's influence grew, manuscript production rose sharply. [S1, L116, L118]",
+      "source_context": "源文以泥金手抄本为专节，依次讨论制作分工、代表作品、需求增长与字体改革。",
+      "gaps": "源文未载英文名、装帧材料、开本与颜料配方；“泥金”所指的金箔工艺未描述。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与缮写室、抄本制作、凯尔经的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "泥金手抄本（源文另作“精装插图本”“泥金手绘本”）",
+          "span": "L116",
+          "claim": "源文以“精装插图本”称之，后文作“泥金手抄本”。",
+          "scope": "basic_fact",
+          "quote": "中世纪美学还体现于精装插图本中复杂的书法和插图。"
+        },
+        {
+          "name": "definition",
+          "value": "以复杂的书法和插图为特征的精装插图本。",
+          "span": "L116",
+          "claim": "源文以书法与插图界定该类书籍。",
+          "scope": "source_claim",
+          "quote": "中世纪美学还体现于精装插图本中复杂的书法和插图。"
+        },
+        {
+          "name": "characteristics",
+          "value": "在修道院写作室或缮写室中制作，有抄写员、饰稿员或插图师、作家三类工种的基本分工。",
+          "span": "L116",
+          "claim": "源文说明其制作场所与分工。",
+          "scope": "source_claim",
+          "quote": "大部分书籍在修道院的写作室或缮写室（scriptoria）中制作，那里有人员的基本分工。"
+        },
+        {
+          "name": "historical_context",
+          "value": "到11世纪和12世纪，随着天主教会在欧洲影响力的增强，手抄本的产量急剧增加。",
+          "span": "L118",
+          "claim": "源文给出产量增长的时间与原因。",
+          "scope": "source_claim",
+          "quote": "到11世纪和12世纪，随着天主教会在欧洲影响力的增强，手抄本的产量急剧增加。"
+        },
+        {
+          "name": "examples",
+          "value": "《凯尔经》《杜若经》《林迪斯法恩福音书》等凯尔特福音书；《贝里公爵的豪华时祷书》。",
+          "span": "L118",
+          "claim": "源文列出该传统的代表作品。",
+          "scope": "source_claim",
+          "quote": "在《凯尔经》《杜若经》（Book of Durrow）和《林迪斯法恩福音书》（Lindisfarne Gospels）等其他凯尔特福音书中，饰稿员达到了他们艺术水平的顶峰。"
+        }
+      ]
+    },
+    {
+      "slug": "manuscript-production",
+      "candidate_id": "manuscript-production-procedure",
+      "type": "procedure",
+      "title": "缮写室书籍制作（抄写—饰稿—排版分工）",
+      "name_en": "manuscript production in the scriptorium",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L116、L120、L133",
+      "location": "第4章，中世纪欧洲，泥金手抄本",
+      "sentence_summary": "这是缮写室中制作手抄本的流程，分工为抄写员按预定格式书写、饰稿员绘制装饰与配图、作家负责编辑排版并指定配图位置。",
+      "description_zh": "这是源文所述缮写室中制作手抄本的流程。抄写员是花费大量时间按照预定格式制作手写文本的修士和修女；饰稿员或插图师负责绘制装饰和文本配图；第三类工种作家（scrittore）兼有编辑和书稿制作负责人的职责，另一项任务是排版及指出哪些地方需要添加配图。抄写员还需统一字母样式，以便快速构建文本并提高书写流畅度。[S1，L116、L133]",
+      "description_en": "This is the process of making manuscripts in the scriptorium as described by the source. Scribes—monks and nuns—spent long hours producing handwritten text in a set format; illuminators or illustrators made the ornament and images; and the third role, the scrittore, acted as editor and head of book production, with the further task of laying out the text and marking where images were needed. Scribes also had to standardise letterforms so that text could be built quickly and written fluently. [S1, L116, L133]",
+      "source_context": "源文在泥金手抄本一节开头交代制作分工，随后讨论字体统一与查理曼的字体改革。",
+      "gaps": "源文未给严格的操作顺序、工时、材料（羊皮纸、颜料）与质量控制方法；“作家”与后世作者概念的区别未讨论。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与缮写室、泥金手抄本的候选关系待判读。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "缮写室书籍制作",
+          "span": "L116",
+          "claim": "源文所述活动为在缮写室中制作书籍。",
+          "scope": "basic_fact",
+          "quote": "大部分书籍在修道院的写作室或缮写室（scriptoria）中制作"
+        },
+        {
+          "name": "roles",
+          "value": "抄写员（修士和修女，按预定格式制作手写文本）；饰稿员或插图师（绘制装饰和文本配图）；作家 scrittore（编辑、书稿制作负责人、排版并指出需配图处）。",
+          "span": "L116",
+          "claim": "源文列出三类工种及其职责。",
+          "scope": "source_claim",
+          "quote": "除了抄写员——花费大量时间按照预定格式制作手写文本的修士和修女，饰稿员或插图师负责绘制装饰和文本配图。另外，第三类工种——作家（scrittore），兼有编辑和书稿制作负责人的职责。作家的另一项任务则是排版及指出哪些地方需要添加配图。"
+        },
+        {
+          "name": "process_steps",
+          "value": "源文未给严格顺序，只按工种分述：书写文本、绘制装饰与配图、排版与指定配图位置。",
+          "span": "L116",
+          "claim": "源文按工种而非时序描述流程。",
+          "scope": "source_claim",
+          "quote": "那里有人员的基本分工"
+        },
+        {
+          "name": "outputs",
+          "value": "装饰精美的圣经与福音书等手抄本。",
+          "span": "L118",
+          "claim": "源文以福音书为这类制作的成品。",
+          "scope": "source_claim",
+          "quote": "装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例。"
+        },
+        {
+          "name": "constraints",
+          "value": "抄写员需要统一字母样式，以便于快速构建文本和提高书写流畅度。",
+          "span": "L133",
+          "claim": "源文指出字体统一是书写的效率约束。",
+          "scope": "source_claim",
+          "quote": "泥金手抄本的抄写员需要统一字母样式，以便于快速构建文本和提高书写流畅度。"
+        },
+        {
+          "name": "historical_context",
+          "value": "需求增长后，缮写室开始雇佣大批非专业工匠，其中有些人辗转于各修道院之间。",
+          "span": "L120",
+          "claim": "源文记载制作规模扩大后的人力变化。",
+          "scope": "source_claim",
+          "quote": "为了满足人们日益增长的图书需求，修道院的缮写室开始雇佣大批非专业工匠。他们中某些人辗转于各修道院之间，这主要取决于在哪能找到工作。"
+        }
+      ]
+    },
+    {
+      "slug": "book-of-kells",
+      "candidate_id": "book-of-kells-work",
+      "type": "work",
+      "title": "《凯尔经》（Book of Kells）",
+      "name_en": "Book of Kells",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L118",
+      "location": "第4章，中世纪欧洲，泥金手抄本",
+      "sentence_summary": "《凯尔经》是可能于8世纪在苏格兰爱奥那岛修道院编撰的福音书，其Chi Rho Iota页以复杂精巧的大写字母著称。",
+      "description_zh": "《凯尔经》（Book of Kells）是源文所称令人印象最深刻的图书之一。它可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成，并于一个世纪后传入凯尔斯的爱尔兰修道院。这本福音书介绍马太福音的Chi Rho Iota那页，以复杂且精巧的大写字母为特色，其复杂程度堪比伊斯兰教的地毯（彩图7）；书页上的文字用小写字母书写并辅以装饰。[S1，L118]",
+      "description_en": "The Book of Kells is called the most impressive of books by the source. It may have been compiled in the eighth century at the monastery on Iona in Scotland and was brought a century later to the Irish monastery at Kells. Its page introducing the Chi Rho Iota of Matthew's Gospel features complex, intricate capitals comparable in complexity to Islamic carpets (pl. 7); the text on the page is written in smaller letters with ornament. [S1, L118]",
+      "source_context": "源文把它列为凯尔特福音书的代表，并称在这类福音书中饰稿员达到了艺术水平的顶峰。",
+      "gaps": "源文未载现藏地、页数、尺寸与制作的具体修道院工坊；“可能于8世纪”是推测语气。",
+      "confidence": "medium",
+      "relations_note": "创作者与收藏信息按契约层口径不进内容字段；与泥金手抄本的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Book of Kells",
+          "span": "L118",
+          "claim": "源文只作《凯尔经》，未括注原文名；Book of Kells 为通行英文名回填。",
+          "scope": "entity_identity_only",
+          "quote": "令人印象最为深刻的一本图书是《凯尔经》"
+        },
+        {
+          "name": "date",
+          "value": "可能于8世纪编撰完成。",
+          "span": "L118",
+          "claim": "源文以推测语气给出8世纪。",
+          "scope": "source_claim",
+          "quote": "这本书可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成"
+        },
+        {
+          "name": "format",
+          "value": "福音书。",
+          "span": "L118",
+          "claim": "源文称其为福音书。",
+          "scope": "source_claim",
+          "quote": "这本福音书介绍马太福音的Chi Rho Iota那页"
+        },
+        {
+          "name": "visual_features",
+          "value": "马太福音 Chi Rho Iota 页以复杂且精巧的大写字母为特色，复杂程度堪比伊斯兰教的地毯；文字用小写字母书写并辅以装饰。",
+          "span": "L118",
+          "claim": "源文描述该页的字体与装饰。",
+          "scope": "source_claim",
+          "quote": "以复杂且精巧的大写字母为特色，其复杂程度堪比伊斯兰教的地毯（彩图7）"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "现藏地、页数、尺寸与制作工坊未载；另有“一个世纪后传入凯尔斯的爱尔兰修道院”的递藏叙述。",
+          "span": "L118",
+          "claim": "源文只给递藏线索，未给现藏与技术信息。",
+          "scope": "source_claim",
+          "quote": "并于一个世纪后传入凯尔斯的爱尔兰修道院"
+        }
+      ]
+    },
+    {
+      "slug": "books-of-hours",
+      "candidate_id": "books-of-hours-term",
+      "type": "term",
+      "title": "《祈祷书》（Books of Hours）",
+      "name_en": "Books of Hours",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L122",
+      "location": "第4章，中世纪欧洲，泥金手抄本",
+      "sentence_summary": "《祈祷书》是私人祷告书，含每日每时诵读的宗教文章、祷告词与圣徒日历，13世纪晚期起流行并促成修道院外的书写编辑室。",
+      "description_zh": "《祈祷书》（Books of Hours）是源文所述的私人祷告书。13世纪晚期开始，随着个人读写能力的提升和财富的增加，这类书越来越受欢迎。它们包含每日每时诵读的宗教文章、祷告词以及圣徒日历。源文指出，从传播天主教教义到提供私人服务，这一转变促使修道院之外的书写编辑室出现。[S1，L122]",
+      "description_en": "Books of Hours are the private prayer books described by the source. From the late thirteenth century, as literacy and wealth increased, they became increasingly popular. They contain religious texts to be read at each hour of the day, prayers and a calendar of saints. The source notes that this shift—from spreading Catholic doctrine to providing a private service—led to the emergence of writing workshops outside monasteries. [S1, L122]",
+      "source_context": "源文以《祈祷书》说明手抄本从教会用途转向私人用途，并由此解释生产组织的变化。",
+      "gaps": "源文未载其标准内容结构、开本、插图类型与价格；也未给具体实例。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与《贝里公爵的豪华时祷书》的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Books of Hours",
+          "span": "L122",
+          "claim": "源文括注其原文名为 Books of Hours。",
+          "scope": "basic_fact",
+          "quote": "被称为《祈祷书》（Books of Hours）的私人祷告书"
+        },
+        {
+          "name": "term_zh",
+          "value": "祈祷书",
+          "span": "L122",
+          "claim": "源文的中文名为“祈祷书”。",
+          "scope": "basic_fact",
+          "quote": "被称为《祈祷书》（Books of Hours）"
+        },
+        {
+          "name": "definition",
+          "value": "私人祷告书，包含每日每时诵读的宗教文章、祷告词以及圣徒日历。",
+          "span": "L122",
+          "claim": "源文以内容界定祈祷书。",
+          "scope": "source_claim",
+          "quote": "这些祷告书包含每日每时诵读的宗教文章、祷告词以及圣徒日历。"
+        },
+        {
+          "name": "historical_context",
+          "value": "13世纪晚期开始，随着个人读写能力提升与财富增加而流行；促使修道院之外的书写编辑室出现。",
+          "span": "L122",
+          "claim": "源文给出流行时段与生产组织的变化。",
+          "scope": "source_claim",
+          "quote": "13世纪晚期开始，随着个人读写能力的提升和财富的增加，被称为《祈祷书》（Books of Hours）的私人祷告书变得越来越受欢迎。"
+        }
+      ]
+    },
+    {
+      "slug": "tres-riches-heures",
+      "candidate_id": "tres-riches-heures-work",
+      "type": "work",
+      "title": "《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）",
+      "name_en": "Les Très Riches Heures du Duc de Berry",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L128、L131",
+      "location": "第4章，中世纪欧洲，泥金手抄本",
+      "sentence_summary": "这是1412—1416年间创作的泥金手抄本杰作，插画比重远超文本，每月插画配天文图表，作者去世前未完成。",
+      "description_zh": "《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）是源文所述的泥金手抄本杰作，1412至1416年间创作，但作者没能在去世前完成该著作（图4.05）。从体量及重要性看，书中插画的比重远超文本；每个月份的插画中都有一个天文图表，描述星座和月相。文本字体经过精心修饰，植物画面占据大量版面，文字与插图相互穿插交错，不同类型的视觉及文本信息有条不紊地组织在一起，表现出插画手稿的最终形态。[S1，L128、L131]",
+      "description_en": "Les Très Riches Heures du Duc de Berry is the manuscript masterpiece described by the source, made between 1412 and 1416 but left unfinished at the makers' deaths (fig. 4.05). In bulk and importance the illustrations far outweigh the text; each month's illustration includes an astronomical chart describing the constellations and phases of the moon. The script is carefully refined, plant imagery occupies much of the page, and text and image interlace, organising visual and textual information in an orderly way that represents the final form of the illuminated manuscript. [S1, L128, L131]",
+      "source_context": "源文以该书为15世纪早期法国贵族书写室的产物，并把它列为后世印刷书与书籍设计的模板之一。",
+      "gaps": "正文记创作于1412—1416年，图4.05 图注却记 1485—1489 年，两处年代不一致，本卡并列保留；现藏地、页数与尺寸未载。",
+      "confidence": "medium",
+      "conflicts": "正文 L131 记该书写本创作于1412—1416年；图4.05 图注（L128）记 1485—1489 年。源内年代不一致，并列保留，不裁断。",
+      "relations_note": "创作者（林堡兄弟）与委托人（贝里公爵）按契约层口径只进关系层；与《祈祷书》的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Les Très Riches Heures du Duc de Berry",
+          "span": "L131",
+          "claim": "源文括注其原文题名。",
+          "scope": "bibliographic_fact",
+          "quote": "《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）"
+        },
+        {
+          "name": "date",
+          "value": "正文记1412至1416年间创作；图4.05 图注记1485—1489年（不一致，并列保留）。",
+          "span": "L131",
+          "claim": "源文正文与图注给出两个不同年代。",
+          "scope": "source_claim",
+          "quote": "1412 至 1416 年间他们创作了《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）这一杰作"
+        },
+        {
+          "name": "material_medium",
+          "value": "泥金手抄本。",
+          "span": "L128",
+          "claim": "图注标明其为泥金手抄本。",
+          "scope": "basic_fact",
+          "quote": "摘自《贝里公爵的豪华时祷书》的福利奥（十月），泥金手抄本，1485—1489 年。"
+        },
+        {
+          "name": "visual_features",
+          "value": "插画比重远超文本；每月插画含描述星座与月相的天文图表；字体经过精心修饰，植物画面占据大量版面，文字与插图穿插交错。",
+          "span": "L131",
+          "claim": "源文描述该书的版面与插画组织。",
+          "scope": "source_claim",
+          "quote": "从体量及重要性方面讲，这本书中插画的比重远超文本。每个月份的插画中都有一个天文图表，描述星座和月相。"
+        },
+        {
+          "name": "academic_significance",
+          "value": "被视为插画手稿的最终形态；与古腾堡版《圣经》一样成为首批印制书的模板之一。",
+          "span": "L131",
+          "claim": "源文给出该书在书籍史上的位置。",
+          "scope": "interpretive_claim",
+          "quote": "表现出了插画手稿的最终形态"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "作者去世前未完成；现藏地、页数、尺寸未载；正文与图注年代不一致。",
+          "span": "L131",
+          "claim": "源文记载其未完成状态并留下年代矛盾。",
+          "scope": "source_claim",
+          "quote": "但不幸的是，他们没能在去世前完成该著作（图 4.05）"
+        }
+      ]
+    },
+    {
+      "slug": "duc-du-berry",
+      "candidate_id": "duc-du-berry-person",
+      "type": "person",
+      "title": "贝里公爵（Duc du Berry）",
+      "name_en": "Duc du Berry",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L131",
+      "location": "第4章，中世纪欧洲，泥金手抄本",
+      "sentence_summary": "贝里公爵是15世纪早期法国贵族，开办书写室并招募林堡家三兄弟，后者创作了《贝里公爵的豪华时祷书》。",
+      "description_zh": "贝里公爵（Duc du Berry）是源文所述15世纪早期法国开办书写室的贵族。他招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作；1412至1416年间，这三兄弟创作了《贝里公爵的豪华时祷书》。[S1，L131]",
+      "description_en": "The Duc du Berry is the early fifteenth-century French nobleman whose writing workshop is described by the source. He recruited three brothers of the Limbourg family from the Netherlands to work there; between 1412 and 1416 they produced Les Très Riches Heures du Duc de Berry. [S1, L131]",
+      "source_context": "源文以他的书写室作为修道院之外贵族赞助书籍制作的例子。",
+      "gaps": "源文未载其生卒、领地与政治身份；“公爵”身份只由称谓与“法国”得知。",
+      "confidence": "low",
+      "relations_note": "委托关系按契约层口径只进关系层；与《贝里公爵的豪华时祷书》、林堡兄弟的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Duc du Berry",
+          "span": "L131",
+          "claim": "其原文称谓为 Duc du Berry。",
+          "scope": "basic_fact",
+          "quote": "法国贝里公爵（Duc du Berry）"
+        },
+        {
+          "name": "nationality",
+          "value": "法国（源文作“15世纪早期法国”）。",
+          "span": "L131",
+          "claim": "源文把他系于法国。",
+          "scope": "source_claim",
+          "quote": "15 世纪早期法国贝里公爵"
+        },
+        {
+          "name": "period",
+          "value": "15世纪早期。",
+          "span": "L131",
+          "claim": "源文把其活动定在15世纪早期。",
+          "scope": "source_claim",
+          "quote": "15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室"
+        },
+        {
+          "name": "major_contributions",
+          "value": "开办书写室；招募荷兰林堡家三兄弟在其书写室工作。",
+          "span": "L131",
+          "claim": "源文记载其书写室与招募行为。",
+          "scope": "source_claim",
+          "quote": "贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作。"
+        },
+        {
+          "name": "research_boundary",
+          "value": "生卒、领地与政治身份未载；源文只以书籍赞助者身份提及。",
+          "span": "L131",
+          "claim": "源文未给其生平信息。",
+          "scope": "source_claim",
+          "quote": "开办的书写室便是一个很好的例子"
+        }
+      ]
+    },
+    {
+      "slug": "limbourg-brothers",
+      "candidate_id": "limbourg-brothers-person",
+      "type": "person",
+      "title": "林堡兄弟（Limbourgs）",
+      "name_en": "the Limbourg brothers",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L131",
+      "location": "第4章，中世纪欧洲，泥金手抄本",
+      "sentence_summary": "林堡兄弟是来自荷兰的三兄弟，在贝里公爵书写室工作，1412—1416年创作《贝里公爵的豪华时祷书》，去世前未完成。",
+      "description_zh": "林堡兄弟是源文所述来自荷兰林堡家（Limbourgs）的三兄弟，受贝里公爵招募在其书写室工作。1412至1416年间他们创作了《贝里公爵的豪华时祷书》这一杰作，但没能在去世前完成该著作（图4.05）。[S1，L131]",
+      "description_en": "The Limbourgs are the three brothers from the Netherlands named by the source, recruited by the Duc du Berry to work in his writing workshop. Between 1412 and 1416 they produced Les Très Riches Heures du Duc de Berry, but did not finish it before their deaths (fig. 4.05). [S1, L131]",
+      "source_context": "源文用他们说明贵族书写室的组织方式，并把该书的未完成状态系于他们的去世。",
+      "gaps": "源文未载三人的名字、生卒、师承与分工；只以“三兄弟”整体指称。",
+      "confidence": "medium",
+      "relations_note": "创作关系按契约层口径只进关系层；与《贝里公爵的豪华时祷书》、贝里公爵的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Limbourgs（源文作“林堡家”）",
+          "span": "L131",
+          "claim": "其原文名为 Limbourgs。",
+          "scope": "basic_fact",
+          "quote": "来自荷兰林堡家（Limbourgs）的三兄弟"
+        },
+        {
+          "name": "aliases",
+          "value": "林堡兄弟、林堡家三兄弟。",
+          "span": "L131",
+          "claim": "源文以“林堡家（Limbourgs）的三兄弟”指称。",
+          "scope": "basic_fact",
+          "quote": "贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作。"
+        },
+        {
+          "name": "nationality",
+          "value": "荷兰（源文作“来自荷兰”）。",
+          "span": "L131",
+          "claim": "源文称其来自荷兰。",
+          "scope": "source_claim",
+          "quote": "来自荷兰林堡家（Limbourgs）的三兄弟"
+        },
+        {
+          "name": "family",
+          "value": "三兄弟。",
+          "span": "L131",
+          "claim": "源文称其为三兄弟。",
+          "scope": "source_claim",
+          "quote": "的三兄弟在其书写室工作"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1412至1416年间创作《贝里公爵的豪华时祷书》，去世前未完成。",
+          "span": "L131",
+          "claim": "源文把该书的创作与未完成系于三人。",
+          "scope": "source_claim",
+          "quote": "1412 至 1416 年间他们创作了《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）这一杰作，但不幸的是，他们没能在去世前完成该著作（图 4.05）。"
+        },
+        {
+          "name": "research_boundary",
+          "value": "三人姓名、生卒、师承与分工未载；只以“三兄弟”整体指称。",
+          "span": "L131",
+          "claim": "源文未给三人各自的资料。",
+          "scope": "source_claim",
+          "quote": "贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟"
+        }
+      ]
+    },
+    {
+      "slug": "kelmscott-press",
+      "candidate_id": "kelmscott-press-institution",
+      "type": "institution",
+      "title": "凯姆斯科特出版社（Kelmscott Press）",
+      "name_en": "Kelmscott Press",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L131",
+      "location": "第4章，中世纪欧洲，泥金手抄本",
+      "sentence_summary": "凯姆斯科特出版社是莫里斯主管的出版社，19世纪晚期从早期泥金写本的设计中吸取了大量养分。",
+      "description_zh": "凯姆斯科特（Kelmscott）出版社是源文所述由威廉·莫里斯主管的出版社，在19世纪晚期从早期泥金写本的设计中吸取了大量养分。[S1，L131]",
+      "description_en": "The Kelmscott Press is the press directed by William Morris, according to the source; in the late nineteenth century it drew heavily on early manuscript design. [S1, L131]",
+      "source_context": "源文在说明泥金写本装饰美学的后世影响时提到该社，作为工艺美术运动的接受者。",
+      "gaps": "源文未载其创立年、地点、出版书目与停业时间；“出版社”是源文的译称。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与威廉·莫里斯的候选关系待判读。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Kelmscott Press",
+          "span": "L131",
+          "claim": "其原文名为 Kelmscott Press。",
+          "scope": "basic_fact",
+          "quote": "凯姆斯科特（Kelmscott）出版社"
+        },
+        {
+          "name": "name_zh",
+          "value": "凯姆斯科特出版社",
+          "span": "L131",
+          "claim": "源文的中文名为“凯姆斯科特出版社”。",
+          "scope": "basic_fact",
+          "quote": "凯姆斯科特（Kelmscott）出版社"
+        },
+        {
+          "name": "institution_type",
+          "value": "出版社。",
+          "span": "L131",
+          "claim": "源文称其为出版社。",
+          "scope": "basic_fact",
+          "quote": "出版社在 19 世纪晚期就从早期设计中吸取了大量养分"
+        },
+        {
+          "name": "active_period",
+          "value": "19世纪晚期。",
+          "span": "L131",
+          "claim": "源文把其取材的时间定在19世纪晚期。",
+          "scope": "source_claim",
+          "quote": "在 19 世纪晚期就从早期设计中吸取了大量养分"
+        },
+        {
+          "name": "associated_persons",
+          "value": "威廉·莫里斯主管。",
+          "span": "L131",
+          "claim": "源文称莫里斯主管该社。",
+          "scope": "source_claim",
+          "quote": "他主管的凯姆斯科特（Kelmscott）出版社"
+        }
+      ]
+    },
+    {
+      "slug": "uncial",
+      "candidate_id": "uncial-term",
+      "type": "term",
+      "title": "安色尔字体",
+      "name_en": "uncial",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L133",
+      "location": "第4章，中世纪欧洲，泥金手抄本，字体改革段落",
+      "sentence_summary": "安色尔字体是约3世纪由希腊人发明的随性绘制大写字母，比罗马方正字体和粗糙大写体更适合书写。",
+      "description_zh": "安色尔字体是约3世纪左右出现的新样式之一，由希腊人发明并开始复兴。它是一种随性绘制的大写字母，比罗马方正字体（roman square）和粗糙的大写体更适合书写。[S1，L133]",
+      "description_en": "Uncial is one of the two new scripts that appeared around the third century; it was invented by the Greeks and revived. It is a freely drawn majuscule, better suited to writing than Roman square capitals and the rougher capitals. [S1, L133]",
+      "source_context": "源文在说明抄写员需要统一字母样式之后，列出约3世纪出现的两种新样式，安色尔为第一种。",
+      "gaps": "源文未载英文名（只给中译）、字形细节、使用地域与存世写本；“复兴”所指的时段未说明。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与半安色尔字体、卡洛林小草书体的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "安色尔字体",
+          "span": "L133",
+          "claim": "源文的中文名为“安色尔字体”。",
+          "scope": "basic_fact",
+          "quote": "一是希腊人发明的安色尔字体开始复兴"
+        },
+        {
+          "name": "definition",
+          "value": "随性绘制的大写字母，比罗马方正字体和粗糙的大写体更适合书写。",
+          "span": "L133",
+          "claim": "源文以大写字母与书写适用性界定安色尔字体。",
+          "scope": "source_claim",
+          "quote": "它是一种随性绘制的大写字母，比罗马方正字体（roman square）和粗糙的大写体更适合书写"
+        },
+        {
+          "name": "proposed_by",
+          "value": "希腊人（源文作“希腊人发明”）。",
+          "span": "L133",
+          "claim": "源文把发明归于希腊人。",
+          "scope": "source_claim",
+          "quote": "一是希腊人发明的安色尔字体"
+        },
+        {
+          "name": "historical_context",
+          "value": "约3世纪左右出现，属两种新样式之一。",
+          "span": "L133",
+          "claim": "源文给出其出现时段。",
+          "scope": "source_claim",
+          "quote": "约3世纪左右出现了两种新样式"
+        },
+        {
+          "name": "distinctions",
+          "value": "与罗马方正字体（roman square）及粗糙的大写体相对，更适于书写。",
+          "span": "L133",
+          "claim": "源文以对比说明其优势。",
+          "scope": "source_claim",
+          "quote": "比罗马方正字体（roman square）和粗糙的大写体更适合书写"
+        }
+      ]
+    },
+    {
+      "slug": "carolingian-minuscule",
+      "candidate_id": "carolingian-minuscule-term",
+      "type": "term",
+      "title": "卡洛林小草书体",
+      "name_en": "Carolingian minuscule",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L133",
+      "location": "第4章，中世纪欧洲，泥金手抄本，字体改革段落",
+      "sentence_summary": "卡洛林小草书体是查理曼支持下创造的字体，被视为现今小写字母的鼻祖，一度成为欧洲书写规范。",
+      "description_zh": "卡洛林小草书体是源文所述现今小写字母的鼻祖，在法兰克国王查理曼大帝的支持下创造。它旨在取代罗马时代开始使用、容易混淆且不易书写的字体：字母分离开来而不是合在一起，连写字母数量减少，罗马大写体被用于重要文本章节的开头。该字体一度成为欧洲的书写规范，但最终书写仍受区域特点影响。[S1，L133]",
+      "description_en": "Carolingian minuscule is called the ancestor of today's lowercase letters by the source; it was created with the support of Charlemagne, king of the Franks. It was meant to replace the confusing and hard-to-write scripts in use since Roman times: letters were separated rather than joined, ligatures were reduced, and Roman capitals were used to open important passages. The script once became the writing standard of Europe, though regional features eventually reasserted themselves. [S1, L133]",
+      "source_context": "源文把该书体与安色尔、半安色尔并列，作为抄写员统一字母样式的历史结果，并连到查理曼的政治统一。",
+      "gaps": "源文未载英文名（括注作 miniscule）、创制年代、具体书手与推广机构。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与查理曼、安色尔字体的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "minuscule（源文括注作 miniscule）",
+          "span": "L133",
+          "claim": "源文括注作 miniscule，通行拼写为 minuscule。",
+          "scope": "basic_fact",
+          "quote": "小草书体（miniscule）"
+        },
+        {
+          "name": "term_zh",
+          "value": "卡洛林小草书体",
+          "span": "L133",
+          "claim": "源文的中文名为“卡洛林王朝的小草书体”。",
+          "scope": "basic_fact",
+          "quote": "现今小写字母的鼻祖便是卡洛林王朝（Carolingian）的小草书体（miniscule）"
+        },
+        {
+          "name": "definition",
+          "value": "现今小写字母的鼻祖，在查理曼大帝支持下创造的字体。",
+          "span": "L133",
+          "claim": "源文以“小写字母鼻祖”与创造者界定该书体。",
+          "scope": "source_claim",
+          "quote": "现今小写字母的鼻祖便是卡洛林王朝（Carolingian）的小草书体（miniscule），这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的。"
+        },
+        {
+          "name": "characteristics",
+          "value": "字母分离开来而不是合在一起；连写字母数量减少；罗马大写体用于重要文本章节的开头。",
+          "span": "L133",
+          "claim": "源文列出该书体的三项字形特征。",
+          "scope": "source_claim",
+          "quote": "字母分离开来而不是合在一起，连写字母的数量也有所减少，同时罗马大写体被用于重要的文本章节的开头。"
+        },
+        {
+          "name": "historical_context",
+          "value": "源文称其旨在取代罗马时代开始使用的、容易混淆且不易书写的字体；一度成为欧洲书写规范，最终仍受区域特点影响。",
+          "span": "L133",
+          "claim": "源文给出改革动机与后续命运。",
+          "scope": "source_claim",
+          "quote": "查理曼大帝推动了一种易读新型字体的发展，旨在取代从罗马时代开始使用的、容易混淆且不易书写的字体。"
+        },
+        {
+          "name": "proposed_by",
+          "value": "在法兰克国王查理曼大帝的支持下创造。",
+          "span": "L133",
+          "claim": "源文把创制系于查理曼的支持。",
+          "scope": "source_claim",
+          "quote": "这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的"
+        }
+      ]
+    },
+    {
+      "slug": "charlemagne",
+      "candidate_id": "charlemagne-person",
+      "type": "person",
+      "title": "查理曼大帝（Charlemagne）",
+      "name_en": "Charlemagne",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L133",
+      "location": "第4章，中世纪欧洲，泥金手抄本，字体改革段落",
+      "sentence_summary": "查理曼是法兰克国王，源文称其在750至900年间统一中欧，并推动易读新型字体（卡洛林小草书体）的发展。",
+      "description_zh": "查理曼大帝（Charlemagne）是源文所述法兰克国王。源文称他从750到900年这一时期将中欧国家统一在一个政治联邦下，并试图重塑罗马帝国的辉煌与团结（图4.06）；他推动了卡洛林小草书体的发展，该字体旨在取代罗马时代使用、容易混淆且不易书写的字体。[S1，L133]",
+      "description_en": "Charlemagne is named by the source as king of the Franks. The source says that between 750 and 900 he united the countries of central Europe in a political federation and sought to restore the glory and unity of the Roman Empire (fig. 4.06); he promoted the development of Carolingian minuscule, intended to replace the confusing and hard-to-write scripts used since Roman times. [S1, L133]",
+      "source_context": "源文以查理曼的政治统一解释字体改革的动因，把书写标准化与帝国重建联系起来。",
+      "gaps": "源文未载其生卒、加冕年代与帝国范围；“从750到900年”是源文对统一过程的表述，未区分其在位年。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与卡洛林小草书体的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Charlemagne",
+          "span": "L133",
+          "claim": "查理曼的原文名为 Charlemagne。",
+          "scope": "basic_fact",
+          "quote": "查理曼大帝（Charlemagne）"
+        },
+        {
+          "name": "occupation",
+          "value": "法兰克国王。",
+          "span": "L133",
+          "claim": "源文称其为法兰克国王。",
+          "scope": "source_claim",
+          "quote": "法兰克国王查理曼大帝（Charlemagne）"
+        },
+        {
+          "name": "period",
+          "value": "源文称其在750到900年这一时期将中欧国家统一在一个政治联邦下。",
+          "span": "L133",
+          "claim": "源文以该时段概括其统一过程，未给具体在位年。",
+          "scope": "source_claim",
+          "quote": "查理曼大帝从750到900年这一时期内将中欧国家统一在一个政治联邦下，并试图重塑罗马帝国的辉煌与团结（图4.06）。"
+        },
+        {
+          "name": "major_contributions",
+          "value": "统一中欧国家于一个政治联邦；推动易读新型字体（卡洛林小草书体）的发展。",
+          "span": "L133",
+          "claim": "源文把他的政治统一与字体推动并列。",
+          "scope": "source_claim",
+          "quote": "查理曼大帝推动了一种易读新型字体的发展"
+        },
+        {
+          "name": "research_boundary",
+          "value": "生卒、加冕年代与帝国范围未载；“750到900年”不是其在位年，源文只以此描述统一过程。",
+          "span": "L133",
+          "claim": "源文未给查理曼的生平年表。",
+          "scope": "source_claim",
+          "quote": "并试图重塑罗马帝国的辉煌与团结"
+        }
+      ]
+    },
+    {
+      "slug": "heraldry",
+      "candidate_id": "heraldry-term",
+      "type": "term",
+      "title": "纹章与徽章",
+      "name_en": "heraldry",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L145",
+      "location": "第4章，中世纪欧洲，公共标志和徽章",
+      "sentence_summary": "纹章与徽章是代表封建等级制度中地位较高家族的标志，印于盔甲或所有物上，使用范围后扩及行会、辖区、教堂与学院。",
+      "description_zh": "纹章与徽章是源文所述代表封建等级制度中地位较高家族的标志。徽章从一开始就同上流社会联系在一起，佩戴徽章是绅士或淑女的标志；它像早期的印章一样被印在盔甲或其他所有物上。其使用范围从私人或家族扩大到机构和协会，例如行会、辖区、教堂及学院，对徽章的新应用促进了公司公章和其他认证方式的发展。[S1，L145]",
+      "description_en": "Heraldic arms and badges are the marks that, according to the source, represented families of high standing in the feudal hierarchy. Badges were tied to high society from the outset, and wearing one marked a gentleman or lady; like early seals they were stamped on armour and other possessions. Their use extended from persons and families to institutions and associations—guilds, jurisdictions, churches and colleges—and this new application promoted corporate seals and other forms of authentication. [S1, L145]",
+      "source_context": "源文由城镇公共标志（旅馆、工坊）转入贵族纹章，再说明徽章的机构化使用。",
+      "gaps": "源文未载英文名、纹章规则（色彩、构成）、授予制度与具体家族实例。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与客栈招牌的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "纹章与徽章",
+          "span": "L145",
+          "claim": "源文的中文名为“纹章和徽章”。",
+          "scope": "basic_fact",
+          "quote": "人们用纹章和徽章来代表封建等级制度中地位较高的家族"
+        },
+        {
+          "name": "definition",
+          "value": "代表封建等级制度中地位较高家族的标志。",
+          "span": "L145",
+          "claim": "源文以家族等级代表功能界定纹章与徽章。",
+          "scope": "source_claim",
+          "quote": "中世纪时期，人们用纹章和徽章来代表封建等级制度中地位较高的家族。"
+        },
+        {
+          "name": "characteristics",
+          "value": "像早期印章一样被印在盔甲或其他所有物上；佩戴徽章是绅士或淑女的标志。",
+          "span": "L145",
+          "claim": "源文说明其载体与身份标记功能。",
+          "scope": "source_claim",
+          "quote": "徽章就像早期的印章一样被印在盔甲或其他所有物上。"
+        },
+        {
+          "name": "applications",
+          "value": "使用范围从私人或家族扩大到机构和协会，例如行会、辖区、教堂及学院；促进了公司公章和其他认证方式的发展。",
+          "span": "L145",
+          "claim": "源文记载徽章用途的机构化扩展。",
+          "scope": "source_claim",
+          "quote": "其使用范围也从私人或家族扩大到了机构和协会，例如行会、辖区、教堂及学院。对徽章的新应用促进了公司公章和其他认证方式的发展。"
+        },
+        {
+          "name": "historical_context",
+          "value": "中世纪城镇延续罗马时代做法，用公共标志辨别旅馆或手工艺人工坊，该做法在中世纪进一步发展。",
+          "span": "L145",
+          "claim": "源文把纹章置于公共标志传统的延长线上。",
+          "scope": "source_claim",
+          "quote": "中世纪城镇延续了罗马时代的做法，用公共标志来辨别旅馆或手工艺人工坊，实际上这种做法在该时期得到了进一步的发展。"
+        }
+      ]
+    },
+    {
+      "slug": "inn-sign",
+      "candidate_id": "inn-sign-term",
+      "type": "term",
+      "title": "客栈招牌",
+      "name_en": "inn sign",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L147",
+      "location": "第4章，中世纪欧洲，公共标志和徽章",
+      "sentence_summary": "客栈招牌是绘制或雕刻并以铁条附着于建筑的标志，名称参照贵族家徽（如红色狮子、绿色的龙、国王的力量）。",
+      "description_zh": "客栈招牌是源文所述商业领域的徽章应用。客栈老板参考名门贵族开设的客栈带有家徽标志的做法，因此有些客栈取名为红色狮子（the Red Lion）、绿色的龙（the Green Dragon）或国王的力量（the King's Arms）。这些标志往往被绘制或雕刻出来，并用铁条附着在某一建筑上；由于标志逐渐远离原意，其指称的机构名称与形象也愈发多样。[S1，L147]",
+      "description_en": "The inn sign is the commercial application of heraldic badges described by the source. Innkeepers followed the practice of noble families whose inns carried family arms, so some inns were named the Red Lion, the Green Dragon or the King's Arms. Such signs were usually painted or carved and fixed to a building with iron bars; as the signs drifted from their original meaning, the names and images they referred to became increasingly varied. [S1, L147]",
+      "source_context": "源文在公共标志一节末尾说明徽章如何进入商业命名，并指出专职标志绘制者人数很少。",
+      "gaps": "源文未载英文名、招牌尺寸、材质与存世实例；“铁条附着”的具体构造未描述。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与纹章徽章的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "客栈招牌（标志）",
+          "span": "L147",
+          "claim": "源文以“标志”“客栈取名”叙述其用途。",
+          "scope": "basic_fact",
+          "quote": "有些客栈取名为红色狮子（the Red Lion）、绿色的龙（the Green Dragon）或国王的力量（the King's Arms）"
+        },
+        {
+          "name": "definition",
+          "value": "被绘制或雕刻、并用铁条附着在建筑上的标志。",
+          "span": "L147",
+          "claim": "源文以制作方式与安装方式界定招牌。",
+          "scope": "source_claim",
+          "quote": "这些标志往往是被绘制或雕刻出来的，并被用铁条附着在某一建筑上。"
+        },
+        {
+          "name": "examples",
+          "value": "红色狮子（the Red Lion）、绿色的龙（the Green Dragon）、国王的力量（the King's Arms）。",
+          "span": "L147",
+          "claim": "源文举出三个招牌名称。",
+          "scope": "source_claim",
+          "quote": "因此，有些客栈取名为红色狮子（the Red Lion）、绿色的龙（the Green Dragon）或国王的力量（the King's Arms）。"
+        },
+        {
+          "name": "historical_context",
+          "value": "客栈老板参考名门贵族开设的客栈带有家徽标志的做法；数量不多的标志绘制者需承接和创作整个城镇中的所有标志。",
+          "span": "L147",
+          "claim": "源文说明招牌的贵族来源与绘制者规模。",
+          "scope": "source_claim",
+          "quote": "客栈老板参考了名门贵族开设的客栈带有家徽标志的做法。"
+        },
+        {
+          "name": "scope_note",
+          "value": "由于使用的标志逐渐远离其原意，标志指称的机构名称和标志形象愈发多样。",
+          "span": "L147",
+          "claim": "源文指出招牌语义与原意的脱离。",
+          "scope": "interpretive_claim",
+          "quote": "由于使用的标志逐渐远离其原意，这些标志指称的机构名称和标志形象也愈发多样。"
+        }
+      ]
+    }
+  ]
+}

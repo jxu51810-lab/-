@@ -1,0 +1,801 @@
+{
+  "batch": "2026-12-04-ch5-b",
+  "cards": [
+    {
+      "slug": "gunpowder",
+      "candidate_id": "gunpowder-term",
+      "type": "term",
+      "title": "火药与火器",
+      "name_en": "gunpowder",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L72、L74",
+      "location": "第5章，中国，早期系列生产和发明，火药与火器段落",
+      "sentence_summary": "火药配方最早记录于1044年《武经总要》，早于培根1250年的记载；宋代有生产火器的大型制造厂，产品含火长矛、火箭、火焰喷射器、炸弹、信号弹、手榴弹与青铜大炮。",
+      "description_zh": "火药是源文所述宋代最具突破性的发明所依附的技术：其配方最早记录于1044年出版的《武经总要》，早于罗吉尔·培根1250年论著中提到的火药成分。宋代出现生产使用火药的“火器”的大型制造厂，产品包括火长矛、火箭、火焰喷射器和火攻船；其他火药驱动的装备有炸弹、信号弹、早期手榴弹和青铜大炮。[S1，L72、L74]",
+      "description_en": "Gunpowder is the technology behind the Song's most decisive inventions. Its formula is first recorded in the 1044 Wujing Zongyao, earlier than Roger Bacon's 1250 mention. Song arsenals produced fire lances, rockets, flame throwers, fire ships, bombs, signal flares, early grenades and bronze cannon. [S1, L72, L74]",
+      "source_context": "源文以火药为宋代武器发明的基础，并把配方年代与欧洲记载作对比。",
+      "gaps": "源文未载配方比例、硝石来源与制造工序；「大型制造厂」的规模与地点亦未说明。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "火药",
+          "span": "L72",
+          "claim": "源文以火药称该物。",
+          "scope": "basic_fact",
+          "quote": "而各种武器的发明则建立于火药的发明之上"
+        },
+        {
+          "name": "definition",
+          "value": "记录于1044年《武经总要》的配方，早于培根1250年提到的火药成分。",
+          "span": "L72",
+          "claim": "源文给出火药配方的最早文献与年代对比。",
+          "scope": "source_claim",
+          "quote": "火药的配方最早被记录于1044年出版的《武经总要》"
+        },
+        {
+          "name": "applications",
+          "value": "火长矛、火箭、火焰喷射器、火攻船；炸弹、信号弹、早期手榴弹、青铜大炮。",
+          "span": "L74",
+          "claim": "源文列出火药驱动的装备种类。",
+          "scope": "source_claim",
+          "quote": "其他火药驱动的装备包括装满炸药和铸铁外壳的炸弹、在空中爆炸的信号弹、扔向敌人的装满火药的陶瓷或金属容器的早期手榴弹和发射小型炮弹的青铜大炮"
+        },
+        {
+          "name": "historical_context",
+          "value": "宋代设有生产“火器”的大型制造厂；五代十国时期已在战斗中使用活塞泵喷火器。",
+          "span": "L74",
+          "claim": "源文说明火药武器的生产与更早的使用。",
+          "scope": "source_claim",
+          "quote": "在宋代，有生产使用火药的“火器”大型制造厂"
+        }
+      ]
+    },
+    {
+      "slug": "song-navy",
+      "candidate_id": "song-navy-institution",
+      "type": "institution",
+      "title": "宋朝海军",
+      "name_en": "Song navy",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L76",
+      "location": "第5章，中国，早期系列生产和发明，海上贸易段落",
+      "sentence_summary": "常设海军的建立源于海上活动兴起，既保护商船也保卫宋朝；1161年对金战役中建造明轮快船，装备发射火药炸弹的弹射器。",
+      "description_zh": "宋朝海军是源文所述因海上活动兴起而建立的常设海军，职责是保护商船并保卫宋朝免受外部攻击。1161年北方对金战役中，海军建造了由明轮驱动的快船，均装备发射火药炸弹的弹射器；李约瑟认为1162至1183年间海军建造了大量不同大小的明轮船只。[S1，L76]",
+      "description_en": "The Song navy is the standing force the source says arose with maritime trade, protecting merchant ships and the dynasty. In the 1161 campaign against Jin it built paddle-wheel fast ships armed with catapults for gunpowder bombs; Joseph Needham is cited for large numbers of paddle-wheel vessels between 1162 and 1183. [S1, L76]",
+      "source_context": "源文把海军建设与造船业、海港兴起放在同一因果链中叙述。",
+      "gaps": "源文未载海军编制、基地与舰船数量；明轮船只的尺寸与航速亦未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "宋朝海军（常设海军）",
+          "span": "L76",
+          "claim": "源文以常设海军称该机构。",
+          "scope": "basic_fact",
+          "quote": "海上活动的兴起是建立常设海军的一个原因"
+        },
+        {
+          "name": "functions",
+          "value": "保护商船，同时保卫繁荣的宋朝免受外部攻击。",
+          "span": "L76",
+          "claim": "源文给出海军的双重职能。",
+          "scope": "source_claim",
+          "quote": "保护商船的同时也保卫着繁荣的宋朝免受外部攻击"
+        },
+        {
+          "name": "representative_holdings",
+          "value": "1161年建造的明轮快船，装备发射火药炸弹的弹射器。",
+          "span": "L76",
+          "claim": "源文记载该军的明轮战船与武器。",
+          "scope": "source_claim",
+          "quote": "宋朝海军建造了由明轮驱动的快船"
+        },
+        {
+          "name": "associated_persons",
+          "value": "乔瑟芬·李约瑟认为1162至1183年间海军建造了大量不同大小的明轮船只，有的单边就有十一个桨轮。",
+          "span": "L76",
+          "claim": "源文引李约瑟说明明轮船只的规模。",
+          "scope": "source_claim",
+          "quote": "一些船只仅一边就有十一个桨轮"
+        }
+      ]
+    },
+    {
+      "slug": "paper",
+      "candidate_id": "paper-term",
+      "type": "term",
+      "title": "纸",
+      "name_en": "paper",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L80",
+      "location": "第5章，中国，印刷和书法，造纸段落",
+      "sentence_summary": "纸是汉朝的主要创新发明，归功于蔡伦105年的发明；以天然纤维浸泡捣浆、筛取淋干制成，卷轴由纸张黏合而成。",
+      "description_zh": "纸是源文所述汉朝的一项主要创新发明，归功于汉和帝时期官员蔡伦在105年的发明。制法是把不同种类的天然纤维浸泡、捣碎成浆稀释，用筛子浸入纸浆提取一定量后淋去水份并晾干；书写的卷轴由纸张黏合而成，类似埃及人此前制作的纸莎草卷轴。[S1，L80]",
+      "description_en": "Paper is the major Han innovation the source credits to Cai Lun, an official under Emperor He, in 105 CE. Fibres were soaked, pounded into pulp, scooped with a screen, drained and dried; scrolls were made by pasting sheets together, like earlier Egyptian papyrus scrolls. [S1, L80]",
+      "source_context": "源文以纸作为中国印刷业机械化倾向的前提。",
+      "gaps": "源文未载原料配比、抄纸帘的形制与产地；亦未说明纸在此前是否已存在。",
+      "confidence": "medium",
+      "relations_note": "蔡伦与纸的发明关系未建边：KDS 16 条谓词中 creation 的 range 只到 work/publication，纸属 term，契约无对应项。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "纸",
+          "span": "L80",
+          "claim": "源文以纸称该材料。",
+          "scope": "basic_fact",
+          "quote": "中国在汉朝的一项主要创新发明是纸"
+        },
+        {
+          "name": "historical_context",
+          "value": "归功于汉和帝时期官员蔡伦在105年的发明。",
+          "span": "L80",
+          "claim": "源文给出纸的发明人与年代。",
+          "scope": "source_claim",
+          "quote": "这要归功于汉和帝时期的一位官员蔡伦（50-121年）在105年的发明"
+        },
+        {
+          "name": "characteristics",
+          "value": "天然纤维浸泡捣浆稀释，筛取纸浆淋去水份后晾干。",
+          "span": "L80",
+          "claim": "源文描述造纸的操作过程。",
+          "scope": "source_claim",
+          "quote": "将不同种类的天然纤维浸泡在大水桶里，然后捣碎成浆稀释"
+        },
+        {
+          "name": "related_terms",
+          "value": "书写卷轴由纸张黏合而成，类似埃及的纸莎草卷轴。",
+          "span": "L80",
+          "claim": "源文以纸莎草卷轴作类比。",
+          "scope": "source_claim",
+          "quote": "书写的卷轴是由纸张黏合而成，类似于埃及人之前制作的纸莎草卷轴"
+        }
+      ]
+    },
+    {
+      "slug": "cai-lun",
+      "candidate_id": "cai-lun-person",
+      "type": "person",
+      "title": "蔡伦",
+      "name_en": "Cai Lun",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L80",
+      "location": "第5章，中国，印刷和书法，造纸段落",
+      "sentence_summary": "蔡伦（50—121年）是汉和帝时期的官员，105年发明纸。",
+      "description_zh": "蔡伦是汉和帝时期的一位官员，源文把纸的发明归功于他在105年的工作。其生卒年由源文括注为50—121年。[S1，L80]",
+      "description_en": "Cai Lun was an official under Emperor He of Han; the source credits him with the invention of paper in 105 CE. His dates are given in parentheses as 50–121. [S1, L80]",
+      "source_context": "源文只在造纸段落提及蔡伦一人。",
+      "gaps": "源文未载其籍贯、官职名称与造纸动机；未说明他是改进还是首创。",
+      "confidence": "medium",
+      "relations_note": "与纸的关系未建边：creation 的 range 不含 term，契约无 person→term 的「发明」谓词。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "蔡伦",
+          "span": "L80",
+          "claim": "源文称其为蔡伦。",
+          "scope": "basic_fact",
+          "quote": "一位官员蔡伦（50-121年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "50—121年。",
+          "span": "L80",
+          "claim": "源文括注其生卒年。",
+          "scope": "basic_fact",
+          "quote": "蔡伦（50-121年）"
+        },
+        {
+          "name": "occupation",
+          "value": "汉和帝时期的官员。",
+          "span": "L80",
+          "claim": "源文给出其身份。",
+          "scope": "basic_fact",
+          "quote": "汉和帝时期的一位官员"
+        },
+        {
+          "name": "major_contributions",
+          "value": "105年发明纸。",
+          "span": "L80",
+          "claim": "源文把纸的发明归于蔡伦。",
+          "scope": "source_claim",
+          "quote": "在105年的发明"
+        }
+      ]
+    },
+    {
+      "slug": "woodblock-printing",
+      "candidate_id": "woodblock-printing-procedure",
+      "type": "procedure",
+      "title": "雕版印刷",
+      "name_en": "woodblock printing",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L82、L89",
+      "location": "第5章，中国，印刷和书法，雕版印刷段落",
+      "sentence_summary": "约公元770年凸版印刷已很发达：书画或工匠在宣纸上用毛笔作书画，雕镌于木板，上墨印刷；用于印《金刚经》与日历。",
+      "description_zh": "雕版印刷是源文所述中国的凸版印刷方式：书画家或工匠先在宣纸上用毛笔和墨作书作画，再雕镌在木板上，上墨后即可印刷，类似欧洲几个世纪后的木版印刷。它被用于印刷最古老的书籍《金刚经》（868年），中国的日历也大约在这时被印刷出来。[S1，L82、L89]",
+      "description_en": "Woodblock printing is the relief process described by the source: calligraphy or painting is brushed on paper, carved into a wooden block, inked and printed — similar to Europe's later woodcut. It was used for the Diamond Sutra (868) and, about the same time, for calendars. [S1, L82, L89]",
+      "source_context": "源文以雕版印刷说明中国在印刷上早有大规模机械化生产的倾向。",
+      "gaps": "源文未载版材、刻工分工、印数与用纸；「约公元770年」为「据说」，无出处。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "雕版印刷（凸版印刷）",
+          "span": "L82",
+          "claim": "源文以雕版印刷与凸版印刷称该工艺。",
+          "scope": "basic_fact",
+          "quote": "据说大约在公元770年，凸版印刷已经非常发达"
+        },
+        {
+          "name": "process_steps",
+          "value": "在宣纸上以毛笔和墨作书画，雕镌在木板上，上墨后印刷。",
+          "span": "L82",
+          "claim": "源文给出雕版印刷的三步流程。",
+          "scope": "source_claim",
+          "quote": "书画家或工匠先在宣纸上用毛笔和墨绘画作品和书法，然后将其雕镌在木板上，上墨后就可以印刷"
+        },
+        {
+          "name": "outputs",
+          "value": "《金刚经》与日历。",
+          "span": "L82",
+          "claim": "源文列出雕版印刷的两项产品。",
+          "scope": "source_claim",
+          "quote": "雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》（Diamond Sutra）"
+        },
+        {
+          "name": "historical_context",
+          "value": "中国的日历也大约在这时被印刷出来。",
+          "span": "L89",
+          "claim": "源文补记日历的印刷时间。",
+          "scope": "source_claim",
+          "quote": "历也是大约这个时候被印刷出来"
+        }
+      ]
+    },
+    {
+      "slug": "diamond-sutra",
+      "candidate_id": "diamond-sutra-publication",
+      "type": "publication",
+      "title": "《金刚经》（Diamond Sutra）",
+      "name_en": "Diamond Sutra",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L82",
+      "location": "第5章，中国，印刷和书法，雕版印刷段落",
+      "sentence_summary": "中国版《金刚经》是868年唐朝出版的最古老的书籍，为早期手卷形式的佛教文本，以雕版印刷制成。",
+      "description_zh": "《金刚经》是源文所述最古老的书籍，即中国版《金刚经》（Diamond Sutra）。它是一本早期手卷形式的佛教文本，在868年的唐朝时期出版，以雕版印刷制成。[S1，L82]",
+      "description_en": "The Diamond Sutra is the oldest printed book named by the source — the Chinese edition, an early scroll-format Buddhist text published in 868 during the Tang, produced by woodblock printing. [S1, L82]",
+      "source_context": "源文以《金刚经》作为雕版印刷的第一个重要实例。",
+      "gaps": "源文未载刻印者、发现地与现存收藏；亦未述其版本与卷数。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《金刚经》（Diamond Sutra）",
+          "span": "L82",
+          "claim": "源文给出中文名与英文名。",
+          "scope": "basic_fact",
+          "quote": "中国版的《金刚经》（Diamond Sutra）"
+        },
+        {
+          "name": "publication_type",
+          "value": "佛教文本，早期手卷形式。",
+          "span": "L82",
+          "claim": "源文界定其性质与装帧形式。",
+          "scope": "source_claim",
+          "quote": "这是一本早期手卷形式的佛教文本"
+        },
+        {
+          "name": "publication_year",
+          "value": "868年（唐朝）。",
+          "span": "L82",
+          "claim": "源文给出出版年代。",
+          "scope": "basic_fact",
+          "quote": "在868年的唐朝（图5.04）时期出版"
+        },
+        {
+          "name": "impact",
+          "value": "被称为最古老的书籍。",
+          "span": "L82",
+          "claim": "源文以「最古老的书籍」定位该书。",
+          "scope": "source_claim",
+          "quote": "雕版印刷被用于印刷最古老的书籍"
+        }
+      ]
+    },
+    {
+      "slug": "shen-kuo",
+      "candidate_id": "shen-kuo-person",
+      "type": "person",
+      "title": "沈括",
+      "name_en": "Shen Kuo",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L93",
+      "location": "第5章，中国，印刷和书法，活字印刷段落",
+      "sentence_summary": "沈括（1031—1095年）是宋代科学家和官员，在1088年出版的《梦溪笔谈》手稿中记载毕昇约1045年发明的活字印刷术。",
+      "description_zh": "沈括是宋代的科学家和官员。他在1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，源文称这项技术早早领先于欧洲的古腾堡。[S1，L93]",
+      "description_en": "Shen Kuo was a Song scientist and official. In his 1088 Dream Pool Essays he recorded the movable-type printing invented by Bi Sheng (990–1051) around 1045 — a technique the source says long anticipated Gutenberg. [S1, L93]",
+      "source_context": "源文把沈括记为活字印刷术得以传世的关键记录者。",
+      "gaps": "源文未载其官职、籍贯与其他著作；亦未说明他与毕昇的关系。",
+      "confidence": "medium",
+      "relations_note": "与《梦溪笔谈》的创作关系为原文直述，已建 creation 正式边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "沈括",
+          "span": "L93",
+          "claim": "源文称其为沈括。",
+          "scope": "basic_fact",
+          "quote": "宋代的科学家和官员沈括（1031—1095年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1031—1095年。",
+          "span": "L93",
+          "claim": "源文括注其生卒年。",
+          "scope": "basic_fact",
+          "quote": "沈括（1031—1095年）"
+        },
+        {
+          "name": "occupation",
+          "value": "宋代的科学家和官员。",
+          "span": "L93",
+          "claim": "源文给出其身份。",
+          "scope": "basic_fact",
+          "quote": "宋代的科学家和官员沈括"
+        },
+        {
+          "name": "major_contributions",
+          "value": "在1088年出版的《梦溪笔谈》中记载毕昇1045年左右的活字印刷术。",
+          "span": "L93",
+          "claim": "源文以这段记载界定其贡献。",
+          "scope": "source_claim",
+          "quote": "在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术"
+        }
+      ]
+    },
+    {
+      "slug": "mengxi-bitan",
+      "candidate_id": "mengxi-bitan-publication",
+      "type": "publication",
+      "title": "《梦溪笔谈》",
+      "name_en": "Dream Pool Essays",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L93",
+      "location": "第5章，中国，印刷和书法，活字印刷段落",
+      "sentence_summary": "《梦溪笔谈》是沈括1088年出版的手稿，记载毕昇约1045年的活字印刷术，早于欧洲古腾堡。",
+      "description_zh": "《梦溪笔谈》是沈括在1088年出版的手稿。其中记载了毕昇在1045年左右发明的活字印刷术，源文称这项技术早早领先于欧洲的古腾堡。[S1，L93]",
+      "description_en": "The Dream Pool Essays is Shen Kuo's manuscript published in 1088. It records Bi Sheng's movable-type printing of about 1045, which the source says long preceded Gutenberg in Europe. [S1, L93]",
+      "source_context": "源文以该书作为活字印刷术年代的最早依据。",
+      "gaps": "源文未载卷数、刊刻地与版本；只称其为「手稿」并给出年份。",
+      "confidence": "medium",
+      "relations_note": "与沈括的创作关系为原文直述，已建 creation 正式边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《梦溪笔谈》",
+          "span": "L93",
+          "claim": "源文以《梦溪笔谈》称该书。",
+          "scope": "basic_fact",
+          "quote": "在其1088年出版的《梦溪笔谈》手稿中"
+        },
+        {
+          "name": "publication_type",
+          "value": "手稿。",
+          "span": "L93",
+          "claim": "源文称其为手稿。",
+          "scope": "basic_fact",
+          "quote": "《梦溪笔谈》手稿"
+        },
+        {
+          "name": "publication_year",
+          "value": "1088年。",
+          "span": "L93",
+          "claim": "源文给出出版年。",
+          "scope": "basic_fact",
+          "quote": "1088年出版"
+        },
+        {
+          "name": "contents",
+          "value": "记载毕昇1045年左右发明的活字印刷术。",
+          "span": "L93",
+          "claim": "源文给出该书的记载内容。",
+          "scope": "source_claim",
+          "quote": "记载了毕昇（990—1051年）在1045年左右发明的活字印刷术"
+        },
+        {
+          "name": "impact",
+          "value": "所记技术早早领先于欧洲的古腾堡。",
+          "span": "L93",
+          "claim": "源文以欧洲古腾堡为比较对象。",
+          "scope": "interpretive_claim",
+          "quote": "这项技术早早领先于欧洲的古腾堡"
+        }
+      ]
+    },
+    {
+      "slug": "bi-sheng",
+      "candidate_id": "bi-sheng-person",
+      "type": "person",
+      "title": "毕昇",
+      "name_en": "Bi Sheng",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L93、L95",
+      "location": "第5章，中国，印刷和书法，活字印刷段落",
+      "sentence_summary": "毕昇（990—1051年）原为雕版工，约1045年发明活字印刷：胶泥刻字烧成陶，一字一印，按需编排，字模可重复使用。",
+      "description_zh": "毕昇是源文所述活字印刷术的发明者，生卒年为990—1051年，原为印刷的雕版工。他因雕版费时费力、仅能使用一次而发明活字：用胶泥片刻字，烧制成陶，一字一印，按需要编排，字模可重复使用。[S1，L93、L95]",
+      "description_en": "Bi Sheng (990–1051) was originally a block carver and is credited by the source with movable type around 1045. Finding blocks slow and single-use, he cut characters in clay, fired them, and set them for printing, reusing the type. [S1, L93, L95]",
+      "source_context": "源文以毕昇的动机解释活字印刷为何被发明。",
+      "gaps": "源文未载其籍贯、生平均无；亦未载他所印的具体书籍与字模数量。",
+      "confidence": "medium",
+      "relations_note": "与活字印刷的关系未建边：creation 的 range 只到 work/publication，procedure 不在契约范围内。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "毕昇",
+          "span": "L93",
+          "claim": "源文称其为毕昇。",
+          "scope": "basic_fact",
+          "quote": "毕昇（990—1051年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "990—1051年。",
+          "span": "L93",
+          "claim": "源文括注其生卒年。",
+          "scope": "basic_fact",
+          "quote": "毕昇（990—1051年）"
+        },
+        {
+          "name": "occupation",
+          "value": "印刷的雕版工。",
+          "span": "L95",
+          "claim": "源文说明其原职业。",
+          "scope": "basic_fact",
+          "quote": "毕昇原为印刷的雕版工"
+        },
+        {
+          "name": "major_contributions",
+          "value": "约1045年发明活字印刷：胶泥刻字、烧成陶、一字一印、可重复编排。",
+          "span": "L95",
+          "claim": "源文描述其发明内容与动机。",
+          "scope": "source_claim",
+          "quote": "从而启发了他发明了活字版印刷的方法"
+        }
+      ]
+    },
+    {
+      "slug": "movable-type",
+      "candidate_id": "movable-type-procedure",
+      "type": "procedure",
+      "title": "活字印刷",
+      "name_en": "movable type",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L93、L95",
+      "location": "第5章，中国，印刷和书法，活字印刷段落",
+      "sentence_summary": "活字印刷以胶泥刻字烧成陶、一字一印、按需编排、字模重复使用，毕昇约1045年发明。",
+      "description_zh": "活字印刷是源文所述毕昇在1045年左右发明的印刷方法：用胶泥片刻字，烧制成陶，一字一印，使用时按需编排，字模可以重复使用。源文把它与雕版对比——雕版费时费力且仅能使用一次，新书就需雕新版。[S1，L93、L95]",
+      "description_en": "Movable type is the method the source attributes to Bi Sheng around 1045: characters cut in clay and fired, one per piece, assembled as needed and reused. The source contrasts it with woodblocks, which were slow and single-use. [S1, L93, L95]",
+      "source_context": "源文以雕版的缺点反衬活字的优点。",
+      "gaps": "源文未载排版工具、固版材料与印刷质量；亦未载字模数量与制作效率。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系（同 bi-sheng 卡：契约无 person→procedure 的发明谓词）。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "活字印刷（活字版印刷）",
+          "span": "L95",
+          "claim": "源文以活字版印刷称该方法。",
+          "scope": "basic_fact",
+          "quote": "发明了活字版印刷的方法"
+        },
+        {
+          "name": "process_steps",
+          "value": "胶泥刻字，烧制成陶，一字一印，按需要编排。",
+          "span": "L95",
+          "claim": "源文给出制字与编排步骤。",
+          "scope": "source_claim",
+          "quote": "毕昇使用胶泥片刻字，然后烧制成陶一字一印，使用时根据需要的文字编排"
+        },
+        {
+          "name": "operating_mechanism",
+          "value": "字模可以重复使用。",
+          "span": "L95",
+          "claim": "源文指出活字可重复使用的机制。",
+          "scope": "source_claim",
+          "quote": "字模可以重复使用"
+        },
+        {
+          "name": "constraints",
+          "value": "雕版费时费力，仅能使用一次，新书须雕新版。",
+          "span": "L95",
+          "claim": "源文以雕版局限说明活字的动因。",
+          "scope": "source_claim",
+          "quote": "他发现雕版费时费力，仅能使用一次，新书就需要雕新版"
+        }
+      ]
+    },
+    {
+      "slug": "wang-zhen",
+      "candidate_id": "wang-zhen-person",
+      "type": "person",
+      "title": "王祯",
+      "name_en": "Wang Zhen",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L97、L98",
+      "location": "第5章，中国，印刷和书法，木活字段落",
+      "sentence_summary": "王祯（1290—1333年）是元代官员，1298年左右以木块刻字并设计固定排列的框架，创造旋转台字盘，按韵表与常用字表编号检字，锡字试验失败。",
+      "description_zh": "王祯是元代的一位官员。他在1298年左右开发了替代毕昇胶泥制字的方法：把文字刻在木块上，并设计固定排列文字的框架；他最重要的贡献也许是旋转台上的字盘，可按官方韵书的音调与常用字表编号检字。他还试过锡制字符，因吸墨性差而终止。[S1，L97、L98]",
+      "description_en": "Wang Zhen, a Yuan official, developed around 1298 an alternative to Bi Sheng's clay type: characters cut in wood, held in a frame he designed, with a rotating table of trays indexed by rhyme and frequency for faster setting. A tin-type experiment was abandoned because tin took ink poorly. [S1, L97, L98]",
+      "source_context": "源文以王祯说明活字技术在中国的后续改良。",
+      "gaps": "源文未载其官职、著作与字盘尺寸；只述方法要点。",
+      "confidence": "medium",
+      "relations_note": "与转轮排字盘的关系未建边：契约无 person→term/work 的「设计」谓词。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "王祯",
+          "span": "L97",
+          "claim": "源文称其为王祯。",
+          "scope": "basic_fact",
+          "quote": "元代的一位官员王祯（1290—1333年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1290—1333年。",
+          "span": "L97",
+          "claim": "源文括注其生卒年。",
+          "scope": "basic_fact",
+          "quote": "王祯（1290—1333年）"
+        },
+        {
+          "name": "occupation",
+          "value": "元代官员。",
+          "span": "L97",
+          "claim": "源文给出其身份。",
+          "scope": "basic_fact",
+          "quote": "元代的一位官员王祯"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1298年左右以木块刻字并设计固定框架；创造旋转台字盘；按韵表与常用字表编号检字；锡字试验失败。",
+          "span": "L97",
+          "claim": "源文列举其三项技术贡献。",
+          "scope": "source_claim",
+          "quote": "他对中国印刷术最重要的贡献也许是旋转台上的字盘，这可以更有效地储存字符"
+        }
+      ]
+    },
+    {
+      "slug": "zhang-xu",
+      "candidate_id": "zhang-xu-person",
+      "type": "person",
+      "title": "张旭",
+      "name_en": "Zhang Xu",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L91",
+      "location": "第5章，中国，印刷和书法，唐代书法段落",
+      "sentence_summary": "张旭是唐玄宗时期官员、饮中八仙之一，楷书大师而以草书最著名，风格据说受舞者启发。",
+      "description_zh": "张旭是唐代著名书法家，生卒年不详，为唐玄宗统治时期的一名官员，被誉为饮中八仙之一。他是楷书大师，但最出名的是草书；其草书风格据说是受一位舞者的启发。源文另提及和尚怀素，称其草书举世闻名。[S1，L91]",
+      "description_en": "Zhang Xu was a Tang calligrapher of unknown dates, an official under Emperor Xuanzong and one of the Eight Immortals of the Wine Cup. A master of regular script, he is best known for cursive script, said to be inspired by a dancer. The monk Huai Su is named alongside him. [S1, L91]",
+      "source_context": "源文以张旭与怀素说明雕版印刷盛行之后书法仍是受尊敬的艺术。",
+      "gaps": "源文未载其籍贯、官职与书迹流传；「受舞者启发」为传说性说法，源文用「据说」限定。",
+      "confidence": "medium",
+      "relations_note": "与《古诗四帖》的创作关系为「据传」，已建 creation 正式边并标 inferred_attributive。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "张旭",
+          "span": "L91",
+          "claim": "源文称其为张旭。",
+          "scope": "basic_fact",
+          "quote": "唐代著名的书法家有张旭（生卒年不详）和怀素（725—785年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "生卒年不详。",
+          "span": "L91",
+          "claim": "源文注明其生卒年不详。",
+          "scope": "basic_fact",
+          "quote": "张旭（生卒年不详）"
+        },
+        {
+          "name": "occupation",
+          "value": "唐玄宗统治时期的官员、书法家。",
+          "span": "L91",
+          "claim": "源文给出其身份。",
+          "scope": "basic_fact",
+          "quote": "张旭是唐玄宗统治时期的一名官员"
+        },
+        {
+          "name": "major_contributions",
+          "value": "楷书大师，以草书最著名；草书风格据说受舞者启发。",
+          "span": "L91",
+          "claim": "源文给出其书体成就与风格来源。",
+          "scope": "source_claim",
+          "quote": "其草书风格据说是受一位舞者的启发"
+        }
+      ]
+    },
+    {
+      "slug": "gushi-sitie",
+      "candidate_id": "gushi-sitie-work",
+      "type": "work",
+      "title": "《古诗四帖》",
+      "name_en": "Four Poems in Cursive Script",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L91",
+      "location": "第5章，中国，印刷和书法，唐代书法段落",
+      "sentence_summary": "《古诗四帖》是据传为张旭的书法作品，可见其笔法之韵律。",
+      "description_zh": "《古诗四帖》是源文所述据传为张旭的书法作品。源文以它为例说明张旭草书的风格——在书帖中可以看到他笔法之韵律，而该风格据说是受一位舞者的启发。[S1，L91]",
+      "description_en": "The Four Poems is the calligraphy attributed by tradition to Zhang Xu. The source uses it to show the rhythm of his brushwork, a style said to have been inspired by a dancer. [S1, L91]",
+      "source_context": "源文以该帖作为张旭草书风格的实证。",
+      "gaps": "源文未载其材质、尺寸、现存收藏与真伪；归属只用「据传」。",
+      "confidence": "low",
+      "relations_note": "与张旭的创作关系已建 creation 边，claim_scope 为 inferred_attributive（原文用「据传」）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《古诗四帖》",
+          "span": "L91",
+          "claim": "源文以《古诗四帖》称该作品。",
+          "scope": "basic_fact",
+          "quote": "这在其据传是他的书法作品《古诗四帖》中表现得十分明显"
+        },
+        {
+          "name": "format",
+          "value": "书法作品（书帖），草书。",
+          "span": "L91",
+          "claim": "源文以其为书法作品并系于草书之下。",
+          "scope": "source_claim",
+          "quote": "书法作品《古诗四帖》"
+        },
+        {
+          "name": "visual_features",
+          "value": "在书帖中可以看到他笔法之韵律。",
+          "span": "L91",
+          "claim": "源文描述该帖可见的笔法特征。",
+          "scope": "source_claim",
+          "quote": "在书帖中可以看到他笔法之韵律"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "归属张旭只用「据传」，源文未给出鉴定的依据。",
+          "span": "L91",
+          "claim": "源文以「据传」限定该帖的归属。",
+          "scope": "source_claim",
+          "quote": "据传是他的书法作品"
+        }
+      ]
+    },
+    {
+      "slug": "huang-tingjian",
+      "candidate_id": "huang-tingjian-person",
+      "type": "person",
+      "title": "黄庭坚",
+      "name_en": "Huang Tingjian",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L100",
+      "location": "第5章，中国，印刷和书法，宋代书法段落",
+      "sentence_summary": "黄庭坚（1045—1105年）是宋代书法家、画家、诗人，主张书法是自我表达的媒介，主要作品为1095年的《廉颇蔺相如列传》。",
+      "description_zh": "黄庭坚是宋代杰出的书法家，生卒年为1045—1105年，同时是著名的画家和诗人。像前辈一样，他相信书法应该是一个自我表达的媒介。其主要作品是《廉颇蔺相如列传》（1095年），卷轴近60英尺长、近1,200个文字；因文中文字被解读为北宋党派相争，他因此被贬谪到南方城市。[S1，L100]",
+      "description_en": "Huang Tingjian (1045–1105) was a leading Song calligrapher, painter and poet who held that calligraphy should be a medium of self-expression. His major work, the 1095 Biographies of Lian Po and Lin Xiangru, is a scroll nearly 60 feet long with some 1,200 characters; its text was read as political factionalism, and he was banished to the south. [S1, L100]",
+      "source_context": "源文以黄庭坚说明印刷升级之后书法仍受欢迎，并兼作政治解读的载体。",
+      "gaps": "源文未载其籍贯、官职与书学主张的出处；「贬谪」的具体地点被断行切开，只到「南」。",
+      "confidence": "medium",
+      "relations_note": "与《廉颇蔺相如列传》的创作关系为原文直述，已建 creation 正式边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "黄庭坚",
+          "span": "L100",
+          "claim": "源文称其为黄庭坚。",
+          "scope": "basic_fact",
+          "quote": "黄庭坚（1045—1105年）是宋代杰出的书法家"
+        },
+        {
+          "name": "birth_death",
+          "value": "1045—1105年。",
+          "span": "L100",
+          "claim": "源文括注其生卒年。",
+          "scope": "basic_fact",
+          "quote": "黄庭坚（1045—1105年）"
+        },
+        {
+          "name": "occupation",
+          "value": "书法家、画家、诗人。",
+          "span": "L100",
+          "claim": "源文给出其三重身份。",
+          "scope": "basic_fact",
+          "quote": "也是一位著名的画家和诗人"
+        },
+        {
+          "name": "major_contributions",
+          "value": "主张书法是自我表达的媒介；主要作品《廉颇蔺相如列传》卷轴近60英尺、近1,200字。",
+          "span": "L100",
+          "claim": "源文给出其书学主张与代表作规模。",
+          "scope": "source_claim",
+          "quote": "他相信书法应该是一个自我表达的媒介"
+        }
+      ]
+    },
+    {
+      "slug": "lianpo-linxiangru",
+      "candidate_id": "lianpo-linxiangru-work",
+      "type": "work",
+      "title": "《廉颇蔺相如列传》",
+      "name_en": "Biographies of Lian Po and Lin Xiangru",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L100",
+      "location": "第5章，中国，印刷和书法，宋代书法段落",
+      "sentence_summary": "《廉颇蔺相如列传》是黄庭坚1095年的主要作品，卷轴近60英尺长、近1,200字，述公元前3世纪赵国两名官员的竞争，被解读为北宋党派相争。",
+      "description_zh": "《廉颇蔺相如列传》是黄庭坚的主要作品，作于1095年，卷轴近60英尺长、有近1,200个文字。它描述公元前3世纪赵国两名官员的竞争，然而其中的文字被解读为北宋政治的党派相争，诠释了北宋的政治背景，由此导致黄庭坚被贬谪到南方城市。[S1，L100]",
+      "description_en": "The Biographies of Lian Po and Lin Xiangru is Huang Tingjian's major work of 1095: a scroll nearly 60 feet long with almost 1,200 characters. It recounts a third-century BCE rivalry between two Zhao officials, but its text was read as Northern Song factional politics, and the reading led to Huang's banishment. [S1, L100]",
+      "source_context": "源文以该卷说明书法作品如何被当作政治文本解读。",
+      "gaps": "源文未载材质、现存收藏与书写时间的具体月份；「被解读」的主语亦未给出。",
+      "confidence": "medium",
+      "relations_note": "与黄庭坚的创作关系已建 creation 正式边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《廉颇蔺相如列传》",
+          "span": "L100",
+          "claim": "源文以《廉颇蔺相如列传》称该作品。",
+          "scope": "basic_fact",
+          "quote": "他的主要作品是《廉颇蔺相如列传》（1095年）"
+        },
+        {
+          "name": "date",
+          "value": "1095年。",
+          "span": "L100",
+          "claim": "源文括注其年代。",
+          "scope": "basic_fact",
+          "quote": "《廉颇蔺相如列传》（1095年）"
+        },
+        {
+          "name": "format",
+          "value": "卷轴，近60英尺长，有近1,200个文字。",
+          "span": "L100",
+          "claim": "源文给出形制与字数。",
+          "scope": "source_claim",
+          "quote": "卷轴近60英尺长，有近1,200个文字"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "公元前3世纪赵国两名官员的竞争。",
+          "span": "L100",
+          "claim": "源文说明该卷所写的内容。",
+          "scope": "source_claim",
+          "quote": "它描述了公元前3世纪赵国两名官员的竞争"
+        },
+        {
+          "name": "cultural_context",
+          "value": "文字被解读为北宋政治的党派相争，黄庭坚因此被贬谪到南方城市。",
+          "span": "L100",
+          "claim": "源文记录该作品的接受史后果。",
+          "scope": "source_claim",
+          "quote": "然而其中的文字却被解读为北宋政治的党派相争"
+        }
+      ]
+    }
+  ]
+}

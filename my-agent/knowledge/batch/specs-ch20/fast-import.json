@@ -1,0 +1,501 @@
+{
+  "batch": "ch20-fast-import",
+  "cards": [
+    {
+      "slug": "ch20-section-01",
+      "candidate_id": "ch20-section-01-term",
+      "type": "term",
+      "title": "年革命",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L6",
+      "location": "第20章，`## · 1905 年革命`",
+      "sentence_summary": "第 20 章「年革命」小节（源文 L6）。",
+      "description_zh": "第 20 章「年革命」小节，机械导入条目：20世纪初期，因为沙皇不愿意放弃对国家的独裁统治，愤怒的俄国工人和农民联合策划了一场反抗沙皇尼古拉斯二世（Czar Nicholas II）统治的运动。1905年1月，抗议的人们成群结队游行到沙皇的住所，遭到了沙皇士兵的扫射，这就是著名的“",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L6）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "年革命",
+          "span": "L6",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 1905 年革命"
+        },
+        {
+          "name": "definition",
+          "value": "20世纪初期，因为沙皇不愿意放弃对国家的独裁统治，愤怒的俄国工人和农民联合策划了一场反抗沙皇尼古拉斯二世（Czar Nicholas II）统治的运动。1905年1月，抗议的人们成群结队游行到沙皇的住所，遭到了沙皇士兵的扫射，这就是著名的“血腥周日”（Bloody Sunday）事件，由此一场大规模的反沙皇运动暴发了。",
+          "span": "L8",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "20世纪初期，因为沙皇不愿意放弃对国家的独裁统治，愤怒的俄国工人和农民联合策划了一场反抗沙皇尼古拉斯二世（Czar Nicholas II）统治的运动。1905年1月，抗议的人们成群结队游行到沙皇的住所，遭到了沙皇士兵的扫射，这就是著名的“血腥周日”（Bloody Sunday）事件，由此一场大规模的反沙皇运动暴发了。"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-02",
+      "candidate_id": "ch20-section-02-term",
+      "type": "term",
+      "title": "十月革命与内战",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L29",
+      "location": "第20章，`## ·十月革命与内战`",
+      "sentence_summary": "第 20 章「十月革命与内战」小节（源文 L29）。",
+      "description_zh": "第 20 章「十月革命与内战」小节，机械导入条目：1905年的示威抗议运动后，尽管沙皇尼古拉斯二世继续在位，但多场起义引起了他的不安，导致他最终于1917年2月退位。10月，临时政府垮台了，随后由弗拉基米尔·伊里奇·列宁（Vladimir Ilyich Lenin）领导的布尔什维克掌握了政",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L29）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "十月革命与内战",
+          "span": "L29",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·十月革命与内战"
+        },
+        {
+          "name": "definition",
+          "value": "1905年的示威抗议运动后，尽管沙皇尼古拉斯二世继续在位，但多场起义引起了他的不安，导致他最终于1917年2月退位。10月，临时政府垮台了，随后由弗拉基米尔·伊里奇·列宁（Vladimir Ilyich Lenin）领导的布尔什维克掌握了政权。直到1921年春，经过一场布尔什维克红军与大批部队（其中包括曾效忠于沙皇还有",
+          "span": "L31",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "1905年的示威抗议运动后，尽管沙皇尼古拉斯二世继续在位，但多场起义引起了他的不安，导致他最终于1917年2月退位。10月，临时政府垮台了，随后由弗拉基米尔·伊里奇·列宁（Vladimir Ilyich Lenin）领导的布尔什维克掌握了政权。直到1921年春，经过一场布尔什维克红军与大批部队（其中包括曾效忠于沙皇还有外国政府军队的司令官和士兵）对垒的血腥内战，布尔什维克人建立了行使权力的共产党组织，最终得以完全掌控国家。"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-03",
+      "candidate_id": "ch20-section-03-term",
+      "type": "term",
+      "title": "维特伯斯克艺术学院",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L104",
+      "location": "第20章，`## · 维特伯斯克艺术学院`",
+      "sentence_summary": "第 20 章「维特伯斯克艺术学院」小节（源文 L104）。",
+      "description_zh": "第 20 章「维特伯斯克艺术学院」小节，机械导入条目：十月革命后，列宁把所有先锋派艺术家统称为“未来主义者”（Futurist），而不仅仅只是那些与战前俄国未来主义（Russian Futurist）团体有关的艺术家。他不欣赏先锋派艺术，相反偏爱19世纪欧洲传统的现实主义艺术与文学。然而，先锋",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L104）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "维特伯斯克艺术学院",
+          "span": "L104",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 维特伯斯克艺术学院"
+        },
+        {
+          "name": "definition",
+          "value": "十月革命后，列宁把所有先锋派艺术家统称为“未来主义者”（Futurist），而不仅仅只是那些与战前俄国未来主义（Russian Futurist）团体有关的艺术家。他不欣赏先锋派艺术，相反偏爱19世纪欧洲传统的现实主义艺术与文学。然而，先锋派艺术家们活跃在政府部门、艺术院校和文化组织中，他们在那里寻求推行一种新的视觉语",
+          "span": "L106",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "十月革命后，列宁把所有先锋派艺术家统称为“未来主义者”（Futurist），而不仅仅只是那些与战前俄国未来主义（Russian Futurist）团体有关的艺术家。他不欣赏先锋派艺术，相反偏爱19世纪欧洲传统的现实主义艺术与文学。然而，先锋派艺术家们活跃在政府部门、艺术院校和文化组织中，他们在那里寻求推行一种新的视觉语言来表达政治理想。内战期间，践行先锋派画风的两大重要中心一个是位于大规模犹太人居住地——栅栏区（Pale of Settlement）的维特伯斯克艺术学院（The Vitebsk Art Institute），另一个是人民教育委员会的艺术部（IZO）。"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-04",
+      "candidate_id": "ch20-section-04-term",
+      "type": "term",
+      "title": "艺术部、人民教育委员会",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L125",
+      "location": "第20章，`## · 艺术部、人民教育委员会`",
+      "sentence_summary": "第 20 章「艺术部、人民教育委员会」小节（源文 L125）。",
+      "description_zh": "第 20 章「艺术部、人民教育委员会」小节，机械导入条目：人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。为了完成广泛的教育任务，委员会设立了艺术部。该部的责任包括组织各种美术展会，设立新博物馆并且推行应用艺术。它的分部之一负责设计了1200多张革命纪念日海报和组织了",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L125）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "艺术部、人民教育委员会",
+          "span": "L125",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 艺术部、人民教育委员会"
+        },
+        {
+          "name": "definition",
+          "value": "人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。为了完成广泛的教育任务，委员会设立了艺术部。该部的责任包括组织各种美术展会，设立新博物馆并且推行应用艺术。它的分部之一负责设计了1200多张革命纪念日海报和组织了近2000场扫盲活动。奥尔加·罗扎诺瓦（Olga Rozanova, 1886—",
+          "span": "L127",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。为了完成广泛的教育任务，委员会设立了艺术部。该部的责任包括组织各种美术展会，设立新博物馆并且推行应用艺术。它的分部之一负责设计了1200多张革命纪念日海报和组织了近2000场扫盲活动。奥尔加·罗扎诺瓦（Olga Rozanova, 1886—1981）领导艺术与生产分部（Art and Production Subsection），她之前与俄国未来主义关系密切。后来成为构成主义运动中心人物的亚历山大·罗德琴科（Alexander Rodchenko, 1891—1956）曾协助她的工作。他们的成就之一就是重建了某些在内战期间停止运转的工艺车间并开设了一些新车间。另一个成就是组织召开了1919年的第一届全俄艺术与生产会议（First All-Russian Conferenc"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-05",
+      "candidate_id": "ch20-section-05-term",
+      "type": "term",
+      "title": "1921—1928年新经济政策(NEP)",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L166",
+      "location": "第20章，`## ·1921—1928年新经济政策(NEP)`",
+      "sentence_summary": "第 20 章「1921—1928年新经济政策(NEP)」小节（源文 L166）。",
+      "description_zh": "第 20 章「1921—1928年新经济政策(NEP)」小节，机械导入条目：内战结束时，俄国经济举步维艰。为了促进经济复苏，列宁实行了新经济政策（New Economic Policy，简称NEP），为了使经济再次流动，它允许资本主义的小幅度回归。该政策在农业领域的成效最为显著，因为农民可以耕种自己的土地并取得收入",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L166）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "1921—1928年新经济政策(NEP)",
+          "span": "L166",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·1921—1928年新经济政策(NEP)"
+        },
+        {
+          "name": "definition",
+          "value": "内战结束时，俄国经济举步维艰。为了促进经济复苏，列宁实行了新经济政策（New Economic Policy，简称NEP），为了使经济再次流动，它允许资本主义的小幅度回归。该政策在农业领域的成效最为显著，因为农民可以耕种自己的土地并取得收入。另外，一些被称为“耐普曼”（Nepmen）的小商贩为农民和其他可以消费得起的人",
+          "span": "L168",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "内战结束时，俄国经济举步维艰。为了促进经济复苏，列宁实行了新经济政策（New Economic Policy，简称NEP），为了使经济再次流动，它允许资本主义的小幅度回归。该政策在农业领域的成效最为显著，因为农民可以耕种自己的土地并取得收入。另外，一些被称为“耐普曼”（Nepmen）的小商贩为农民和其他可以消费得起的人提供消费品。"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-06",
+      "candidate_id": "ch20-section-06-term",
+      "type": "term",
+      "title": "莫斯科高等艺术暨技术学院",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L176",
+      "location": "第20章，`## ·莫斯科高等艺术暨技术学院`",
+      "sentence_summary": "第 20 章「莫斯科高等艺术暨技术学院」小节（源文 L176）。",
+      "description_zh": "第 20 章「莫斯科高等艺术暨技术学院」小节，机械导入条目：1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas），这是一所为工业行业培养艺术和设计大师的新式学校。莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室（SVOMAS）的基础上建立起来的，1",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L176）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "莫斯科高等艺术暨技术学院",
+          "span": "L176",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·莫斯科高等艺术暨技术学院"
+        },
+        {
+          "name": "definition",
+          "value": "1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas），这是一所为工业行业培养艺术和设计大师的新式学校。莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室（SVOMAS）的基础上建立起来的，1918年这两间工作室在沙皇统治之下由两所主要的艺术学校——莫斯科绘画雕塑建筑学院",
+          "span": "L178",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas），这是一所为工业行业培养艺术和设计大师的新式学校。莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室（SVOMAS）的基础上建立起来的，1918年这两间工作室在沙皇统治之下由两所主要的艺术学校——莫斯科绘画雕塑建筑学院（Moscow School of Painting, Sculpture, and Architecture）和斯特罗加诺夫应用艺术学院（Stroganov School of Applied Art）合并而成。"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-07",
+      "candidate_id": "ch20-section-07-term",
+      "type": "term",
+      "title": "服装、家具和陶瓷",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L213",
+      "location": "第20章，`## ·服装、家具和陶瓷`",
+      "sentence_summary": "第 20 章「服装、家具和陶瓷」小节（源文 L213）。",
+      "description_zh": "第 20 章「服装、家具和陶瓷」小节，机械导入条目：像十月革命不久后的大多数行业一样，纺织工业由于缺乏原材料而不得不主要依赖廉价纤维。设计师们反对使用革命前纺织品上的花卉图案，并寻求一种更能代表新苏联国家的设计。1923年，随着工业状况稳定下来，共产党的官方报纸《真理报》（Pravda）发表",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L213）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "服装、家具和陶瓷",
+          "span": "L213",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·服装、家具和陶瓷"
+        },
+        {
+          "name": "definition",
+          "value": "像十月革命不久后的大多数行业一样，纺织工业由于缺乏原材料而不得不主要依赖廉价纤维。设计师们反对使用革命前纺织品上的花卉图案，并寻求一种更能代表新苏联国家的设计。1923年，随着工业状况稳定下来，共产党的官方报纸《真理报》（Pravda）发表了一篇文章呼吁艺术家们去纺织厂工作。瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召",
+          "span": "L215",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "像十月革命不久后的大多数行业一样，纺织工业由于缺乏原材料而不得不主要依赖廉价纤维。设计师们反对使用革命前纺织品上的花卉图案，并寻求一种更能代表新苏联国家的设计。1923年，随着工业状况稳定下来，共产党的官方报纸《真理报》（Pravda）发表了一篇文章呼吁艺术家们去纺织厂工作。瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召在莫斯科国立第一纺织品印花厂成立了一个设计车间，她们过去都曾参与过艺术文化学院关于构成主义的辩论。她们当初在艺术文化学院决定拒绝单纯绘画而是要为工业服务，因此产生了对设计织物的兴趣。"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-08",
+      "candidate_id": "ch20-section-08-term",
+      "type": "term",
+      "title": "电影、戏剧和展览",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L241",
+      "location": "第20章，`## ·电影、戏剧和展览`",
+      "sentence_summary": "第 20 章「电影、戏剧和展览」小节（源文 L241）。",
+      "description_zh": "第 20 章「电影、戏剧和展览」小节，机械导入条目：列宁很清楚电影可以作为一种政治宣传工具。在内战期间，电影在火车、轮船和公共广场上放映，这是政治教育活动必不可少的一部分。吉加·维尔托夫（Dziga Vertov, 1896—1954）是新闻短片导演界的一位前辈，同时也是苏联最重要的电影理论",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L241）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "电影、戏剧和展览",
+          "span": "L241",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·电影、戏剧和展览"
+        },
+        {
+          "name": "definition",
+          "value": "列宁很清楚电影可以作为一种政治宣传工具。在内战期间，电影在火车、轮船和公共广场上放映，这是政治教育活动必不可少的一部分。吉加·维尔托夫（Dziga Vertov, 1896—1954）是新闻短片导演界的一位前辈，同时也是苏联最重要的电影理论家之一。他在1917年担任苏联第一部新闻短片的编辑，后来又在1922年至1925",
+          "span": "L243",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "列宁很清楚电影可以作为一种政治宣传工具。在内战期间，电影在火车、轮船和公共广场上放映，这是政治教育活动必不可少的一部分。吉加·维尔托夫（Dziga Vertov, 1896—1954）是新闻短片导演界的一位前辈，同时也是苏联最重要的电影理论家之一。他在1917年担任苏联第一部新闻短片的编辑，后来又在1922年至1925年间制作了自己的月刊新闻电影《电影真理》（Kino Pravda）。维尔托夫相信摄像机可以以一种人眼无法做到的方式来揭露世界。在1923年在一份题为《我们》（We）的重要讲话中，他这样描述相机镜头：“我全速切入人群，我跑在飞奔的士兵前面，我在背上翻转，我在飞机上翱翔……这就是我，一台可以在混乱的运动中操纵的机器，用最复杂的组合形式记录一个又一个运动。”从《电影真理》的第13部续集开始，罗德琴科开始为电影加入字幕，每部影片的字幕都是电影独"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-09",
+      "candidate_id": "ch20-section-09-term",
+      "type": "term",
+      "title": "交通运输",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L277",
+      "location": "第20章，`## · 交通运输`",
+      "sentence_summary": "第 20 章「交通运输」小节（源文 L277）。",
+      "description_zh": "第 20 章「交通运输」小节，机械导入条目：在20世纪初西方国家为了设计汽车和飞机而激烈竞争的时候，沙俄政府仍然不为所动。当时普提洛夫工厂（Putilov Factory）是火车头和军事设备的主要生产商，但是沙俄政府没能营造发明创造的文化氛围，还是继续依赖大量进口的各种商品。在这个政",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L277）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "交通运输",
+          "span": "L277",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 交通运输"
+        },
+        {
+          "name": "definition",
+          "value": "在20世纪初西方国家为了设计汽车和飞机而激烈竞争的时候，沙俄政府仍然不为所动。当时普提洛夫工厂（Putilov Factory）是火车头和军事设备的主要生产商，但是沙俄政府没能营造发明创造的文化氛围，还是继续依赖大量进口的各种商品。在这个政策之下，一名叫伊戈尔·西科斯基（Igor Sikorsky, 1889—1972",
+          "span": "L279",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在20世纪初西方国家为了设计汽车和飞机而激烈竞争的时候，沙俄政府仍然不为所动。当时普提洛夫工厂（Putilov Factory）是火车头和军事设备的主要生产商，但是沙俄政府没能营造发明创造的文化氛围，还是继续依赖大量进口的各种商品。在这个政策之下，一名叫伊戈尔·西科斯基（Igor Sikorsky, 1889—1972）的工程师是个例外，1909年他建造了第一架试验性的双叶旋翼直升机。在这架直升机和第二个模型接连失败后，西科斯基集中研究固定翼飞机，并在1911年制造出了比外国飞机还要快的S-5型飞机。因此西科斯基被任命为俄国波罗的海铁路车辆厂（Russian Baltic Railroad Car Factory）飞机子公司总工程师，并且公司还批准了他制造第一架四引擎飞机的建议。这架被命名为S-21的四引擎飞机，在1913年5月进行了第一次试飞。随后"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-10",
+      "candidate_id": "ch20-section-10-term",
+      "type": "term",
+      "title": "广告和包装",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L289",
+      "location": "第20章，`## ·广告和包装`",
+      "sentence_summary": "第 20 章「广告和包装」小节（源文 L289）。",
+      "description_zh": "第 20 章「广告和包装」小节，机械导入条目：在十月革命以前，很多面向俄国人的广告都是在海外制作的，特别是那些为海外商品做广告的海报。因此俄国本土的商业美术和排版印刷技术无法同国外的水准相比较。布尔什维克掌权之后很快便聚焦于政治宣传，没有针对商品广告业提出类似有效的策略。",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L289）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "广告和包装",
+          "span": "L289",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·广告和包装"
+        },
+        {
+          "name": "definition",
+          "value": "在十月革命以前，很多面向俄国人的广告都是在海外制作的，特别是那些为海外商品做广告的海报。因此俄国本土的商业美术和排版印刷技术无法同国外的水准相比较。布尔什维克掌权之后很快便聚焦于政治宣传，没有针对商品广告业提出类似有效的策略。",
+          "span": "L291",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在十月革命以前，很多面向俄国人的广告都是在海外制作的，特别是那些为海外商品做广告的海报。因此俄国本土的商业美术和排版印刷技术无法同国外的水准相比较。布尔什维克掌权之后很快便聚焦于政治宣传，没有针对商品广告业提出类似有效的策略。"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-11",
+      "candidate_id": "ch20-section-11-term",
+      "type": "term",
+      "title": "书籍和杂志",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L334",
+      "location": "第20章，`## ·书籍和杂志`",
+      "sentence_summary": "第 20 章「书籍和杂志」小节（源文 L334）。",
+      "description_zh": "第 20 章「书籍和杂志」小节，机械导入条目：虽然俄国有大量的文盲，但是它在第一次世界大战初期是位居德国之后的书籍年出版量第二大的国家。十月革命后不久，尽管战争引起的经济问题导致了纸张极度短缺和印刷机备用配件不足，接管政权的布尔什维克还是从这完善的印刷和配置体系中获益良多。",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L334）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "书籍和杂志",
+          "span": "L334",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·书籍和杂志"
+        },
+        {
+          "name": "definition",
+          "value": "虽然俄国有大量的文盲，但是它在第一次世界大战初期是位居德国之后的书籍年出版量第二大的国家。十月革命后不久，尽管战争引起的经济问题导致了纸张极度短缺和印刷机备用配件不足，接管政权的布尔什维克还是从这完善的印刷和配置体系中获益良多。",
+          "span": "L336",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "虽然俄国有大量的文盲，但是它在第一次世界大战初期是位居德国之后的书籍年出版量第二大的国家。十月革命后不久，尽管战争引起的经济问题导致了纸张极度短缺和印刷机备用配件不足，接管政权的布尔什维克还是从这完善的印刷和配置体系中获益良多。"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-12",
+      "candidate_id": "ch20-section-12-term",
+      "type": "term",
+      "title": "参考文献",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L404",
+      "location": "第20章，`## · 参考文献`",
+      "sentence_summary": "第 20 章「参考文献」小节（源文 L404）。",
+      "description_zh": "第 20 章「参考文献」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L404）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "参考文献",
+          "span": "L404",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 参考文献"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-13",
+      "candidate_id": "ch20-section-13-term",
+      "type": "term",
+      "title": "文献综述",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L406",
+      "location": "第20章，`## 文献综述`",
+      "sentence_summary": "第 20 章「文献综述」小节（源文 L406）。",
+      "description_zh": "第 20 章「文献综述」小节，机械导入条目：俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪的俄罗斯》（Twentieth Century Russia），彼得·凯内兹（P",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L406）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "文献综述",
+          "span": "L406",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 文献综述"
+        },
+        {
+          "name": "definition",
+          "value": "俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪的俄罗斯》（Twentieth Century Russia），彼得·凯内兹（Peter Kenez）的《苏联通史》（A History of the Sovi",
+          "span": "L408",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪的俄罗斯》（Twentieth Century Russia），彼得·凯内兹（Peter Kenez）的《苏联通史》（A History of the Soviet Union from the Beginning to the End）和亚力克·诺夫（Alec Nove）的《苏联经济史，1917—1991》（An Economic History of the USSR, 1917—1991）。威廉·布莱克威尔（William Blackwell）的《俄罗斯工业化：历史视角》（The Industrialization of Russia: An Historical Perspective"
+        }
+      ]
+    },
+    {
+      "slug": "ch20-section-14",
+      "candidate_id": "ch20-section-14-term",
+      "type": "term",
+      "title": "著作",
+      "name_en": null,
+      "doc_id": "world-design-history-ch20",
+      "chapter_id": "ch20",
+      "citation": "《世界设计史》第20章，L420",
+      "location": "第20章，`## 著作`",
+      "sentence_summary": "第 20 章「著作」小节（源文 L420）。",
+      "description_zh": "第 20 章「著作」小节，机械导入条目：Anikst, Mikhail, ed. Soviet Commercial Design of the Twenties. Introduction and Texts by Elena Chernevich. New York: Abb",
+      "description_en": null,
+      "source_context": "第 20 章小节级导入条目（源文 L420）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "著作",
+          "span": "L420",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 著作"
+        },
+        {
+          "name": "definition",
+          "value": "Anikst, Mikhail, ed. Soviet Commercial Design of the Twenties. Introduction and Texts by Elena Chernevich. New York: Abbeville Press, 1987.",
+          "span": "L424",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Anikst, Mikhail, ed. Soviet Commercial Design of the Twenties. Introduction and Texts by Elena Chernevich. New York: Abbeville Press, 1987."
+        }
+      ]
+    }
+  ]
+}

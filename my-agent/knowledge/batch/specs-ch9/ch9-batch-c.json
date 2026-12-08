@@ -1,0 +1,497 @@
+{
+  "batch": "ch9-C",
+  "cards": [
+    {
+      "slug": "gothic-revival",
+      "candidate_id": "gothic-revival-term",
+      "type": "term",
+      "title": "哥特风格复兴",
+      "name_en": "Gothic Revival",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L52、L59、L61",
+      "location": "第9章，`## · A. W. N. 普金与哥特风格的复兴`全节",
+      "sentence_summary": "19 世纪英国的建筑与装饰潮流：制造商多把它当装饰手法使用，普金则主张整体回归，认为哥特形式蕴含精神内涵、装饰应丰富结构。",
+      "description_zh": "哥特风格复兴在源文中以两种形态出现：一是制造商的用法——「倾向于以装饰的手法使用复兴风格」；二是普金的主张——「提倡哥特风格的整体回归」，理由是「从高耸的哥特式天主教堂提炼出的建筑形式蕴藏着精神内涵」，且这种形式与内涵的联系「很早就存在，且至今不变」。普金并强调「装饰应被用来丰富结构而不是简单充当装饰的功能」。源文把这一主张的传播归到 1841 年《尖顶或基督教建筑的真正原理》之后，并称其影响及于拉斯金、伊斯特莱克与莫里斯。[S1，L52、L59、L61]",
+      "description_en": "Gothic Revival appears in two forms in the source: manufacturers using revived styles ornamentally, and Pugin's call for a wholehearted return to Gothic on the ground that forms drawn from the Gothic cathedral carry spiritual content, with ornament enriching structure rather than merely decorating it.",
+      "source_context": "本节以普金为中心，把哥特复兴与「装饰手法化」的用法对立起来，是全书讨论复兴风格的第一个理论段落。",
+      "gaps": "源文未给该术语的英文原词、起源年代与代表人物谱系（只提普金一人），也未讨论 1830—1900 年间哥特复兴在建筑类型上的分布。",
+      "confidence": "medium",
+      "relations_note": "无。普金与本节各作品的关系在关系层用 `creation` 边表示。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "哥特风格复兴",
+          "span": "L52",
+          "claim": "源文使用该中文表述。",
+          "scope": "entity_identity_only",
+          "quote": "却提倡哥特风格的整体回归"
+        },
+        {
+          "name": "definition",
+          "value": "以中世纪哥特形式为当代建筑与装饰艺术源泉的潮流",
+          "span": "L61",
+          "claim": "源文给出其主张的核心。",
+          "scope": "source_claim",
+          "quote": "他清楚地表明了将中世纪的形式作为当代建筑和装饰艺术源泉的主张"
+        },
+        {
+          "name": "distinctions",
+          "value": "制造商的「以装饰的手法使用复兴风格」 vs 普金的「整体回归」",
+          "span": "L52",
+          "claim": "源文并置两种用法。",
+          "scope": "source_claim",
+          "quote": "制造商们倾向于以装饰的手法使用复兴风格"
+        },
+        {
+          "name": "characteristics",
+          "value": "认为哥特建筑形式蕴含精神内涵，形式与内涵的联系恒久不变",
+          "span": "L52",
+          "claim": "源文给出普金式的理由。",
+          "scope": "source_claim",
+          "quote": "他认为从高耸的哥特式天主教堂提炼出的建筑形式蕴藏着精神内涵"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "普金 1841 年《尖顶或基督教建筑的真正原理》为纲领文本",
+          "span": "L61",
+          "claim": "源文给出理论文本与年份。",
+          "scope": "source_claim",
+          "quote": "在普金1841年出版的《尖顶或基督教建筑的真正原理》"
+        },
+        {
+          "name": "critiques",
+          "value": "装饰应丰富结构，而非充当装饰本身",
+          "span": "L59",
+          "claim": "源文给出普金对装饰的限定。",
+          "scope": "source_claim",
+          "quote": "主张装饰应被用来丰富结构而不是简单充当装饰的功能"
+        }
+      ]
+    },
+    {
+      "slug": "contrasts-pugin",
+      "candidate_id": "contrasts-pugin-publication",
+      "type": "publication",
+      "title": "《对照》",
+      "name_en": "Contrasts",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L52、L61",
+      "location": "第9章，`## · A. W. N. 普金与哥特风格的复兴`第二段与图 9.02 图注",
+      "sentence_summary": "普金 1836 年出版的蚀刻版画合集，逐项对比中世纪城镇与现代工业城市，以图版论证中世纪作品的优势。",
+      "description_zh": "《对照》（Contrasts）是普金 1836 年出版的蚀刻版画合集（图 9.02），「对中世纪城镇与现代工业城市的优点进行了对比」。在一系列图片中，普金把现代教堂、门庭、圣坛、纪念碑甚至公共喷水池的缺陷与中世纪作品的优势并列对照。源文未给版数、图版数量与出版社。[S1，L61、L52]",
+      "description_en": "Contrasts (1836) is Pugin's collection of etchings comparing medieval towns with modern industrial cities, setting the defects of modern churches, porches, altars, monuments and even public fountains against medieval achievements.",
+      "source_context": "《对照》是普金视觉论证的工具，图 9.02 即取自该书。",
+      "gaps": "源文未给该书的全名、版数、图版数、出版地与出版社；也未说明书中对比图是否成对编排。",
+      "confidence": "medium",
+      "relations_note": "源文明写「普金出版」，建 `creation` 边（普金→《对照》，direct）。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "蚀刻版画合集",
+          "span": "L61",
+          "claim": "源文自述其体裁。",
+          "scope": "source_claim",
+          "quote": "一本蚀刻版画合集"
+        },
+        {
+          "name": "title_original",
+          "value": "《对照》（Contrasts）",
+          "span": "L52",
+          "claim": "图注与正文给出中英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "A. W. N. 普金，《对照》，1836 年"
+        },
+        {
+          "name": "publication_year",
+          "value": "1836 年",
+          "span": "L61",
+          "claim": "源文给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "1836年，普金出版了一本蚀刻版画合集"
+        },
+        {
+          "name": "contents",
+          "value": "中世纪城镇与现代工业城市的优点对比；现代教堂、门庭、圣坛、纪念碑、公共喷水池的缺陷对照中世纪作品",
+          "span": "L61",
+          "claim": "源文给出内容与对照项。",
+          "scope": "source_claim",
+          "quote": "对中世纪城镇与现代工业城市的优点进行了对比"
+        },
+        {
+          "name": "core_arguments",
+          "value": "以图版论证中世纪作品优于现代工业城市作品",
+          "span": "L61",
+          "claim": "源文给出论证方向。",
+          "scope": "source_claim",
+          "quote": "他将他所认为的现代教堂、门庭、圣坛、纪念碑甚至公共喷水池存在的缺陷，与中世纪作品的优势进行了对比"
+        }
+      ]
+    },
+    {
+      "slug": "true-principles-of-pointed-or-christian-architecture",
+      "candidate_id": "true-principles-of-pointed-or-christian-architecture-publication",
+      "type": "publication",
+      "title": "《尖顶或基督教建筑的真正原理》",
+      "name_en": "The True Principles of Pointed or Christian Architecture",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L61",
+      "location": "第9章，`## · A. W. N. 普金与哥特风格的复兴`第三段",
+      "sentence_summary": "普金 1841 年出版的著作，明确主张以中世纪形式作为当代建筑与装饰艺术的源泉，其原则获拉斯金、伊斯特莱克、莫里斯支持。",
+      "description_zh": "《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture）出版于 1841 年。源文记其核心主张是「将中世纪的形式作为当代建筑和装饰艺术源泉」；书中提倡的几点原则也得到其他维多利亚时代设计评论家的支持，如约翰·拉斯金、查尔斯·伊斯特莱克和威廉·莫里斯。源文同时指出一个限定：普金在书中「并没有明确地提倡哥特式建筑的回归」。[S1，L61]",
+      "description_en": "Published in 1841, The True Principles of Pointed or Christian Architecture argued for medieval forms as the source of contemporary architecture and ornament; its principles were supported by Ruskin, Eastlake and Morris. The source notes that Pugin did not in this book explicitly call for a return to Gothic building.",
+      "source_context": "本书是普金从图版对比转向原则陈述的文本，也是源文讨论「影响」时唯一给出三个人名的地方。",
+      "gaps": "源文未给出版社、版数、篇幅与插图数；「几点原则」具体是哪几点，源文未逐条列出。",
+      "confidence": "medium",
+      "relations_note": "源文明写「普金出版」，建 `creation` 边（普金→本书，direct）。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "建筑与装饰理论著作",
+          "span": "L61",
+          "claim": "源文称其为「出版的」书并述其主张。",
+          "scope": "interpretive_claim",
+          "quote": "在普金1841年出版的《尖顶或基督教建筑的真正原理》"
+        },
+        {
+          "name": "title_original",
+          "value": "《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture）",
+          "span": "L61",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1841 年",
+          "span": "L61",
+          "claim": "源文给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "普金1841年出版"
+        },
+        {
+          "name": "core_arguments",
+          "value": "以中世纪形式作为当代建筑和装饰艺术的源泉；建筑室内与外观应与建筑目的相一致",
+          "span": "L61",
+          "claim": "源文给出两项主张。",
+          "scope": "source_claim",
+          "quote": "他清楚地表明了将中世纪的形式作为当代建筑和装饰艺术源泉的主张"
+        },
+        {
+          "name": "impact",
+          "value": "原则获约翰·拉斯金、查尔斯·伊斯特莱克、威廉·莫里斯支持",
+          "span": "L61",
+          "claim": "源文点名三位支持者。",
+          "scope": "source_claim",
+          "quote": "如约翰·拉斯金、查尔斯·伊斯特莱克（Charles Eastlake）和威廉·莫里斯"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "书中并未明确提倡哥特式建筑的回归",
+          "span": "L61",
+          "claim": "源文特别声明的限定，不得反读。",
+          "scope": "interpretive_claim",
+          "quote": "但是在《真正原理》一书中他并没有明确地提倡哥特式建筑的回归"
+        }
+      ]
+    },
+    {
+      "slug": "houses-of-parliament",
+      "candidate_id": "houses-of-parliament-work",
+      "type": "work",
+      "title": "议会大厦",
+      "name_en": "Houses of Parliament",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L65、L83",
+      "location": "第9章，`## · A. W. N. 普金与哥特风格的复兴`末段；`## ·水晶宫展览`第二段",
+      "sentence_summary": "巴里与普金合作设计的哥特复兴风格建筑，1837 年始建、1860 年完工；普金负责正面哥特式装潢与上议院室内，从宝座到彩窗细节繁复。",
+      "description_zh": "议会大厦（Houses of Parliament）由查尔斯·巴里爵士与普金合作设计，是哥特复兴风格的代表建筑，「充分展示了普金如何将设计理念应用在建筑的内外装饰上」。始建于 1837 年，直到 1860 年才完工，即普金辞世之后。源文判断普金当年负责的部分「很可能是建筑正面的哥特式装潢，以及上议院的室内装修部分——从华丽的宝座到彩色玻璃窗户都蕴含着丰富绝伦的细节刻画」。内饰风格的统一要求大量工匠协同合作。[S1，L65]",
+      "description_en": "The Houses of Parliament were designed by Charles Barry with Pugin in the Gothic Revival manner, begun in 1837 and finished only in 1860, after Pugin's death. The source judges that Pugin's share was probably the Gothic detailing of the facade and the House of Lords interiors, from the throne to the stained glass.",
+      "source_context": "议会大厦是本节唯一的大型建筑案例，用来说明普金把设计原则贯彻到内外装饰的能力。",
+      "gaps": "源文未给建筑的平面、面积、造价与竞标过程；「很可能」表明普金的具体分工在源文中也只是推测，本库照录这一限定。",
+      "confidence": "medium",
+      "relations_note": "源文明写巴里「与普金合作设计」，二人均为创作者，各建一条 `creation` 边（direct_with_generalization：合作设计，无法切分具体部分）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "议会大厦（Houses of Parliament）",
+          "span": "L65",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "议会大厦（Houses of Parliament）"
+        },
+        {
+          "name": "date",
+          "value": "1837 年始建，1860 年完工",
+          "span": "L65",
+          "claim": "源文给出起止年。",
+          "scope": "basic_fact",
+          "quote": "议会大厦始建于1837年，但直到1860年才完工"
+        },
+        {
+          "name": "visual_features",
+          "value": "哥特复兴风格；正面哥特式装潢；上议院室内从宝座到彩色玻璃窗",
+          "span": "L65",
+          "claim": "源文给出风格与重点部位。",
+          "scope": "source_claim",
+          "quote": "从华丽的宝座到彩色玻璃窗户都蕴含着丰富绝伦的细节刻画"
+        },
+        {
+          "name": "design_analysis",
+          "value": "内外装饰贯彻同一设计原则；内饰统一要求大量工匠协同",
+          "span": "L65",
+          "claim": "源文给出设计意图与施工组织。",
+          "scope": "interpretive_claim",
+          "quote": "内饰风格的统一要求大量工匠的协同合作"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "普金负责的具体范围源文只能推测（「很可能」）",
+          "span": "L65",
+          "claim": "源文自述不确定，须照录限定。",
+          "scope": "interpretive_claim",
+          "quote": "当年普金所负责的部分很可能是建筑正面的哥特式装潢"
+        }
+      ]
+    },
+    {
+      "slug": "charles-barry",
+      "candidate_id": "charles-barry-person",
+      "type": "person",
+      "title": "查尔斯·巴里爵士",
+      "name_en": "Sir Charles Barry",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L65、L83",
+      "location": "第9章，`## · A. W. N. 普金与哥特风格的复兴`末段；`## ·水晶宫展览`第二段",
+      "sentence_summary": "英国建筑师，与普金合作设计哥特复兴风格的议会大厦，并任 1851 年世博会展览委员会成员。",
+      "description_zh": "查尔斯·巴里爵士（Sir Charles Barry）在源文中是建筑师，与普金合作设计了议会大厦；1851 年世博会展览委员会的成员名单里也列有「设计了议会大厦的建筑师查尔斯·巴里」。源文未给其生卒年与其它作品。[S1，L65、L83]",
+      "description_en": "Sir Charles Barry, an architect, designed the Houses of Parliament with Pugin and sat on the 1851 exhibition committee. The source gives neither dates nor other works.",
+      "source_context": "巴里在源文中两度出现，均与议会大厦相关。",
+      "gaps": "源文未给其生卒年（1795—1860）、国籍、爵位授予年份与其他建筑作品。",
+      "confidence": "medium",
+      "relations_note": "建 `creation` 边（巴里→议会大厦，direct_with_generalization，合作设计）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Sir Charles Barry",
+          "span": "L65",
+          "claim": "源文给出拉丁字母原名与爵位。",
+          "scope": "entity_identity_only",
+          "quote": "查尔斯·巴里爵士（Sir Charles Barry）"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L83",
+          "claim": "源文两处均称其为建筑师。",
+          "scope": "source_claim",
+          "quote": "设计了议会大厦的建筑师查尔斯·巴里"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与普金合作设计哥特复兴风格的议会大厦",
+          "span": "L65",
+          "claim": "源文给出合作事实。",
+          "scope": "source_claim",
+          "quote": "查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "1851 年世博会展览委员会",
+          "span": "L83",
+          "claim": "源文列入委员会成员。",
+          "scope": "source_claim",
+          "quote": "展览委员会的成员包括有：设计了议会大厦的建筑师查尔斯·巴里"
+        }
+      ]
+    },
+    {
+      "slug": "john-hardman",
+      "candidate_id": "john-hardman-person",
+      "type": "person",
+      "title": "约翰·哈德曼",
+      "name_en": "John Hardman",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L63",
+      "location": "第9章，`## · A. W. N. 普金与哥特风格的复兴`末段前",
+      "sentence_summary": "普金的合伙人，二人合办一家面向普通大众销售的金属工艺品加工厂，生产普金设计的锁、铰链、钉子及宗教用具等。",
+      "description_zh": "约翰·哈德曼（John Hardman）在源文中只以普金合伙人的身份出现：「他与约翰·哈德曼（John Hardman）合伙开办了一家面向普通大众销售的金属工艺品加工厂」。源文未给工厂名称、所在地与产品清单，只说普金与雇员创作的玻璃制品、墙画、瓷砖、书夹与刺绣品「基本都遵循普金本人的设计手稿」。[S1，L63]",
+      "description_en": "John Hardman appears only as Pugin's partner in a metalwork manufactory selling to the general public; the source gives no firm name, place or product list.",
+      "source_context": "哈德曼是普金把设计转化为批量产品的渠道，与克瑞斯（墙纸、纺织品、家具）并列。",
+      "gaps": "源文未给哈德曼的生卒年、职业背景与工厂规模；「金属工艺品加工厂」也未给厂名（通行的 Hardman & Co. 之名源文不载，不补写）。",
+      "confidence": "low",
+      "relations_note": "源文明写「合伙开办」，属合伙语义，KDS 16 条谓词无对应项，记谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "John Hardman",
+          "span": "L63",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "他与约翰·哈德曼（John Hardman）合伙开办"
+        },
+        {
+          "name": "occupation",
+          "value": "普金的合伙人、金属工艺品厂经营者",
+          "span": "L63",
+          "claim": "源文只给合伙关系与厂的性质。",
+          "scope": "interpretive_claim",
+          "quote": "合伙开办了一家面向普通大众销售的金属工艺品加工厂"
+        },
+        {
+          "name": "business_practice",
+          "value": "与普金合办面向普通大众销售的金属工艺品加工厂",
+          "span": "L63",
+          "claim": "源文给出经营方式。",
+          "scope": "source_claim",
+          "quote": "合伙开办了一家面向普通大众销售的金属工艺品加工厂"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "金属工艺品加工厂（厂名源文未载）",
+          "span": "L63",
+          "claim": "源文只给厂的性质。",
+          "scope": "source_claim",
+          "quote": "一家面向普通大众销售的金属工艺品加工厂"
+        }
+      ]
+    },
+    {
+      "slug": "j-g-crace",
+      "candidate_id": "j-g-crace-person",
+      "type": "person",
+      "title": "J. G. 克瑞斯",
+      "name_en": "J. G. Crace",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L63",
+      "location": "第9章，`## · A. W. N. 普金与哥特风格的复兴`末段前",
+      "sentence_summary": "与普金共同设计墙纸、纺织品和家具，并合作完成装潢设计生意的合伙人式合作者。",
+      "description_zh": "J. G. 克瑞斯（J.G.Crace）在源文中与普金「共同设计墙纸、纺织品和家具等产品，并且合作完成装潢设计生意」。源文未给其生卒年、公司名称与具体项目。[S1，L63]",
+      "description_en": "J. G. Crace co-designed wallpapers, textiles and furniture with Pugin and shared in his interior-decoration business; the source gives no dates or firm name.",
+      "source_context": "克瑞斯代表普金在平面与室内装饰材料方面的合作渠道。",
+      "gaps": "源文未给其全名展开、生卒年与公司（通行的 Crace & Son 之名源文不载，不补写）。",
+      "confidence": "low",
+      "relations_note": "源文写「共同设计」，属合作创作，无法切分具体作品，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "J.G.Crace",
+          "span": "L63",
+          "claim": "源文给出拉丁字母名（无空格）。",
+          "scope": "entity_identity_only",
+          "quote": "与J.G.克瑞斯（J.G.Crace）共同设计墙纸、纺织品和家具等产品"
+        },
+        {
+          "name": "occupation",
+          "value": "装饰设计与装潢业合作者",
+          "span": "L63",
+          "claim": "源文只给合作内容。",
+          "scope": "interpretive_claim",
+          "quote": "并且合作完成装潢设计生意"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与普金共同设计墙纸、纺织品和家具，合作完成装潢设计生意",
+          "span": "L63",
+          "claim": "源文给出合作范围。",
+          "scope": "source_claim",
+          "quote": "共同设计墙纸、纺织品和家具等产品，并且合作完成装潢设计生意"
+        }
+      ]
+    },
+    {
+      "slug": "strawberry-hill",
+      "candidate_id": "strawberry-hill-work",
+      "type": "work",
+      "title": "草莓山庄",
+      "name_en": "Strawberry Hill",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L59",
+      "location": "第9章，`## · A. W. N. 普金与哥特风格的复兴`第二段",
+      "sentence_summary": "贺瑞斯·沃普尔的宅邸，充斥着对哥特样式的仿制，被源文用作与普金「结构优先」主张相对照的反例。",
+      "description_zh": "草莓山庄（Strawberry Hill）是贺瑞斯·沃普尔的宅邸，源文说它「就充斥着对哥特样式的仿制」，用来反衬普金的主张：普金强调的是建筑结构的重要性，而不是把哥特当作表皮样式。源文未给其建造年代、建筑师与房间数。[S1，L59]",
+      "description_en": "Strawberry Hill, Horace Walpole's house, is described as full of imitations of Gothic forms, set against Pugin's insistence on structure rather than stylistic surface.",
+      "source_context": "草莓山庄是本节唯一被批评的建筑物，功能是对照而非介绍。",
+      "gaps": "源文未给其建造与改建年代、建筑师（通行的 Walpole 与 Bentley 合作之说源文不载）、规模与室内细节。",
+      "confidence": "medium",
+      "relations_note": "源文未写设计者，不建边；与沃普尔的关系属所有，谓词表无对应项。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "草莓山庄（Strawberry Hill）",
+          "span": "L59",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "后者的宅邸草莓山庄（Strawberry Hill）"
+        },
+        {
+          "name": "visual_features",
+          "value": "充斥着对哥特样式的仿制",
+          "span": "L59",
+          "claim": "源文给出风格特征。",
+          "scope": "source_claim",
+          "quote": "就充斥着对哥特样式的仿制"
+        },
+        {
+          "name": "cultural_context",
+          "value": "作为普金「结构优先」主张的反例出现",
+          "span": "L59",
+          "claim": "源文用它作对照。",
+          "scope": "interpretive_claim",
+          "quote": "相反，普金强调的是建筑结构的重要性"
+        }
+      ]
+    },
+    {
+      "slug": "horace-walpole",
+      "candidate_id": "horace-walpole-person",
+      "type": "person",
+      "title": "贺瑞斯·沃普尔",
+      "name_en": "Horace Walpole",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L59",
+      "location": "第9章，`## · A. W. N. 普金与哥特风格的复兴`第二段",
+      "sentence_summary": "草莓山庄的主人，其早期观点与普金相左：把哥特当作可仿制的样式，而非结构原则。",
+      "description_zh": "贺瑞斯·沃普尔（Horace Walpole）在源文中以草莓山庄主人的身份出现，其「早期的观点」与普金相左。源文用他的宅邸说明「把哥特当样式仿制」的做法，与普金强调结构的主张形成对照。源文未给其生卒年与身份。[S1，L59]",
+      "description_en": "Horace Walpole, owner of Strawberry Hill, held views opposed to Pugin's: Gothic as a style to be imitated rather than a structural principle.",
+      "source_context": "沃普尔是本节唯一的对立面人物，出现仅一处。",
+      "gaps": "源文未给其生卒年（1717—1797）、政治身份、写作与草莓山庄的建造过程。",
+      "confidence": "low",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Horace Walpole",
+          "span": "L59",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "贺瑞斯·沃普尔（Horace Walpole）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "早期观点与普金相左，把哥特样式用于宅邸仿制",
+          "span": "L59",
+          "claim": "源文给出观点对立与做法。",
+          "scope": "source_claim",
+          "quote": "这与贺瑞斯·沃普尔（Horace Walpole）早期的观点相左"
+        },
+        {
+          "name": "representative_works",
+          "value": "草莓山庄",
+          "span": "L59",
+          "claim": "源文点明其宅邸。",
+          "scope": "source_claim",
+          "quote": "后者的宅邸草莓山庄（Strawberry Hill）"
+        }
+      ]
+    }
+  ]
+}

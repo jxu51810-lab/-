@@ -1,0 +1,937 @@
+{
+  "batch": "ch10-f",
+  "cards": [
+    {
+      "slug": "golden-type",
+      "candidate_id": "golden-type-term",
+      "type": "term",
+      "title": "「金色」字体",
+      "name_en": "Golden type",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L314",
+      "location": "第10章，`## · 木马行会…`第九段",
+      "sentence_summary": "莫里斯为凯尔姆斯哥特印刷厂设计的第一种字体，因用于印制《金色传说》得名；形式取自鲁伯斯字母，减少粗细反差。",
+      "description_zh": "「金色」（GOLDEN）是莫里斯为凯尔姆斯哥特印刷厂设计的第一种字体，命名是因为他想用它印制《贾科布·德·沃罗根的金色传说》。这部书把他带进 15 世纪的威尼斯字体，如尼古拉斯·简森所设计的那些；一个明确的灵感来源是意大利诗人彼得罗·阿尔蒂诺的手稿，贾科布·鲁伯斯 1476 年在威尼斯用与简森非常相近的字体把它印出。莫里斯获得「金色」基本形式的方式是描画照相放大版的鲁伯斯字母，并减少粗体与细体之间的反差——他认为过大的反差妨碍易辨性，也因此特别不喜欢波多尼字体。[S1，L314]",
+      "description_en": "Golden was the first type Morris designed for the Kelmscott Press, named because he wanted it for The Golden Legend. That book led him to fifteenth-century Venetian types such as Jenson's; a clear source of inspiration was a manuscript by Pietro Aretino, printed at Venice in 1476 by Jacobus Rubeus in a type very close to Jenson's. Morris derived Golden's basic forms by drawing photographically enlarged Rubeus letters and reducing the contrast between thick and thin strokes, which he thought hindered legibility — hence his particular dislike of Bodoni.",
+      "source_context": "「金色」是本章字体设计一节的起点，后两种字体（特洛伊、乔叟）都相对它定位。",
+      "gaps": "源文未给字号的磅值、字模数量、刻工姓名与设计起止时间；「描画照相放大版」的具体工艺未展开。",
+      "confidence": "high",
+      "relations_note": "现代概念/字体，不建边；设计者与印刷厂的关系见 `kelmscott-press`（第 4 章已建）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "GOLDEN",
+          "span": "L314",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（GOLDEN）"
+        },
+        {
+          "name": "term_zh",
+          "value": "金色",
+          "span": "L314",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "他称其为"
+        },
+        {
+          "name": "definition",
+          "value": "莫里斯为凯尔姆斯哥特印刷厂设计的第一种字体",
+          "span": "L314",
+          "claim": "源文给出序次与用途。",
+          "scope": "source_claim",
+          "quote": "作为莫里斯第一种字体的典范"
+        },
+        {
+          "name": "proposed_by",
+          "value": "威廉·莫里斯",
+          "span": "L314",
+          "claim": "源文以「他称其为」指莫里斯。",
+          "scope": "basic_fact",
+          "quote": "他称其为"
+        },
+        {
+          "name": "distinctions",
+          "value": "减少粗体与细体之间的反差，认为过大反差妨碍易辨性",
+          "span": "L314",
+          "claim": "源文给出设计判断。",
+          "scope": "source_claim",
+          "quote": "减少了粗体和细体之间的反差，他认为这阻碍了二者的易辨性"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "形式取自鲁伯斯 1476 年威尼斯印本的字母；属 15 世纪威尼斯字体一脉",
+          "span": "L314",
+          "claim": "源文给出形式来源。",
+          "scope": "source_claim",
+          "quote": "莫里斯获得金色的基本形式源自于描画照"
+        }
+      ]
+    },
+    {
+      "slug": "troy-type",
+      "candidate_id": "troy-type-term",
+      "type": "term",
+      "title": "「特洛伊」字体",
+      "name_en": "Troy type",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L316",
+      "location": "第10章，`## · 木马行会…`第十段",
+      "sentence_summary": "莫里斯为再版《特洛伊史》设计的字体，受德国早期黑体字（Fraktur）吸引，故又称哥特体。",
+      "description_zh": "「特洛伊」是莫里斯在「金色」之后设计的两种附属字体之一，命名是因为他用它排再版的卡克斯顿译本《特洛伊史》（1475 年首次以英语排版印行）。对于这种字体，莫里斯被德国第一位印刷人的早期德文黑体字（Fraktur font）所吸引，因此它也被称作哥特体。[S1，L316]",
+      "description_en": "Troy is one of the two subsidiary types Morris designed after Golden, named for its use in a reprint of Caxton's translation of the Recuyell of the Histories of Troy (first printed in English in 1475). For it Morris was drawn to the early German Fraktur of Germany's first printer, so it is also called Gothic.",
+      "source_context": "特洛伊体是三种字体中唯一取法德国黑体的一支，与「金色」的威尼斯罗马体形成对照。",
+      "gaps": "源文未给字号、字模数与刻工；「德国第一位印刷工人」未点名（通行指 Gutenberg）。",
+      "confidence": "high",
+      "relations_note": "字体卡，不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Troy",
+          "span": "L316",
+          "claim": "源文给出中文名「特洛伊」，英文名未给。",
+          "scope": "entity_identity_only",
+          "quote": "“特洛伊”和“乔叟”"
+        },
+        {
+          "name": "term_zh",
+          "value": "特洛伊",
+          "span": "L316",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "特洛伊"
+        },
+        {
+          "name": "definition",
+          "value": "莫里斯为再版《特洛伊史》设计的字体，又称哥特体",
+          "span": "L316",
+          "claim": "源文给出用途与别名。",
+          "scope": "source_claim",
+          "quote": "这种字体也被称作哥特体"
+        },
+        {
+          "name": "proposed_by",
+          "value": "威廉·莫里斯",
+          "span": "L316",
+          "claim": "源文以「莫里斯被……所吸引」指其设计来源。",
+          "scope": "basic_fact",
+          "quote": "莫里斯被德国第一位印刷工人的早期德文黑体字（Fraktur font）所吸引"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "取法德国早期德文黑体字（Fraktur）",
+          "span": "L316",
+          "claim": "源文给出形式来源。",
+          "scope": "source_claim",
+          "quote": "早期德文黑体字（Fraktur font）"
+        }
+      ]
+    },
+    {
+      "slug": "chaucer-type",
+      "candidate_id": "chaucer-type-term",
+      "type": "term",
+      "title": "「乔叟」字体",
+      "name_en": "Chaucer type",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L316",
+      "location": "第10章，`## · 木马行会…`第十段",
+      "sentence_summary": "莫里斯第三种字体，为排《杰弗雷·乔叟作品集》而作，是特洛伊体的简化版；因字身较大需双栏、字母更小。",
+      "description_zh": "「乔叟」是莫里斯创造的第三种字体，为出版他的中世纪诗作《杰弗雷·乔叟作品集》而设计，是特洛伊体的简化版。因为该字体长度的原因，需要双栏版式，因此字母也更小。[S1，L316]",
+      "description_en": "Chaucer, Morris's third type, was made for his edition of The Works of Geoffrey Chaucer and is a simplified version of Troy. Because of the type's length it required a two-column setting, and the letters were therefore smaller.",
+      "source_context": "「乔叟」体是三种字体中唯一直接服务于单一大书的一支，其双栏要求影响了《乔叟作品集》的版面。",
+      "gaps": "源文未给字号、字模数与刻工；「因为该字体长度的原因」表述含混，未说明是字身宽度还是每行容量。",
+      "confidence": "high",
+      "relations_note": "字体卡，不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Chaucer",
+          "span": "L316",
+          "claim": "源文给出中文名，英文名未给。",
+          "scope": "entity_identity_only",
+          "quote": "“特洛伊”和“乔叟”"
+        },
+        {
+          "name": "term_zh",
+          "value": "乔叟",
+          "span": "L316",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "乔叟"
+        },
+        {
+          "name": "definition",
+          "value": "莫里斯第三种字体，特洛伊体的简化版，用于《杰弗雷·乔叟作品集》",
+          "span": "L316",
+          "claim": "源文给出序次、来源与用途。",
+          "scope": "source_claim",
+          "quote": "是特洛伊体的简化版"
+        },
+        {
+          "name": "proposed_by",
+          "value": "威廉·莫里斯",
+          "span": "L316",
+          "claim": "源文以「他创造的第三种字体」指莫里斯。",
+          "scope": "basic_fact",
+          "quote": "他创造的第三种字体"
+        },
+        {
+          "name": "distinctions",
+          "value": "因字身长度需双栏版式，字母更小",
+          "span": "L316",
+          "claim": "源文给出版面后果。",
+          "scope": "source_claim",
+          "quote": "因为该字体长度的原因，需要双栏版式，因此字母也更小"
+        }
+      ]
+    },
+    {
+      "slug": "works-of-geoffrey-chaucer",
+      "candidate_id": "works-of-geoffrey-chaucer-publication",
+      "type": "publication",
+      "title": "《杰弗雷·乔叟作品集》",
+      "name_en": "The Works of Geoffrey Chaucer",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L316、L324、L348",
+      "location": "第10章，`## · 木马行会…`第十段、第十三段与图 10.14 图注",
+      "sentence_summary": "凯尔姆斯哥特印刷厂 1896 年印本，556 页、87 套伯恩-琼斯木刻插图；莫里斯设计 14 个大框边、18 个小框边与 200 个首字母，去世前四个月完工。",
+      "description_zh": "《杰弗雷·乔叟作品集》是凯尔姆斯哥特印刷厂的「至高无上荣耀」，1896 年印行。这部 14 世纪后期的书包含一群英国朝圣者前往坎特伯雷托马斯·贝克特圣陵路上所讲的故事。556 页的书花了四年才完成，有 87 套由伯恩-琼斯绘制的木刻插图；莫里斯为插图设计了 14 个大的和 18 个较小的框边，并为正文开始部分设计了 200 个首字母和单词。对开页面上使用黑色和红色墨水。源文说这是莫里斯巧妙运用字体排印、插图、装饰、书页设计与高质量印制的作品，在他去世前四个月才完工。[S1，L316、L324]",
+      "description_en": "The Works of Geoffrey Chaucer, the Kelmscott Press's crowning achievement, was printed in 1896. The late fourteenth-century book contains the tales told by English pilgrims on the road to Thomas Becket's shrine at Canterbury. Its 556 pages took four years, with 87 woodcut illustrations drawn by Burne-Jones; Morris designed 14 large and 18 smaller borders and 200 initials and words for the opening of the text, printing in black and red on folio pages. The source calls it a masterly use of type, illustration, ornament, page design and fine printing, finished four months before Morris died.",
+      "source_context": "该书是本章私人印刷运动的顶点，也是「莫里斯把建筑学方法带入书籍设计」的最终成果。",
+      "gaps": "源文未给印数、纸种、售价与现存完整本数量；「14 个大的和 18 个较小的框边」与「87 套插图」为源文数字。",
+      "confidence": "high",
+      "relations_note": "现代印本，不建边；凯尔姆斯哥特印刷厂已在第 4 章建卡，本卡与其互指。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Works of Geoffrey Chaucer",
+          "span": "L316",
+          "claim": "源文给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "（The Works of Geoffrey Chaucer）"
+        },
+        {
+          "name": "publication_type",
+          "value": "印本（对开本）",
+          "span": "L324",
+          "claim": "源文称其为「书」，并在对开页面印刷。",
+          "scope": "bibliographic_fact",
+          "quote": "在对开尺寸的页面上"
+        },
+        {
+          "name": "publication_year",
+          "value": "1896",
+          "span": "L348",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "1896年"
+        },
+        {
+          "name": "publisher",
+          "value": "凯尔姆斯哥特印刷厂",
+          "span": "L324",
+          "claim": "源文称其为该厂印本。",
+          "scope": "bibliographic_fact",
+          "quote": "凯尔姆斯哥特印刷厂的至高无上荣耀是莫里斯版的"
+        },
+        {
+          "name": "contents",
+          "value": "乔叟的朝圣者故事集；87 套伯恩-琼斯木刻插图；14 个大框边、18 个小框边与 200 个首字母",
+          "span": "L324",
+          "claim": "源文给出内容与装帧数据。",
+          "scope": "source_claim",
+          "quote": "这本556页的书花了四年时间才完成，有87套由伯恩-琼斯绘画的木刻插图"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "正文 L316 称用于排《乔叟作品集》，图注 L348 记 1896 年；完工于莫里斯去世前四个月",
+          "span": "L324",
+          "claim": "源文给出完工时间。",
+          "scope": "basic_fact",
+          "quote": "在他去世前四个月才完工"
+        }
+      ]
+    },
+    {
+      "slug": "the-story-of-the-glittering-plain",
+      "candidate_id": "the-story-of-the-glittering-plain-publication",
+      "type": "publication",
+      "title": "《闪亮平原的故事》",
+      "name_en": "The Story of the Glittering Plain",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L320、L330",
+      "location": "第10章，`## · 木马行会…`第十一段与书影 L330—L337",
+      "sentence_summary": "莫里斯 1894 年的神话小说，凯尔姆斯哥特印本；源文用它说明莫里斯对跨页中文本与插图平衡的考虑。",
+      "description_zh": "《闪亮平原的故事》是莫里斯的一部神话小说，1894 年由凯尔姆斯哥特印刷厂印行（图 10.13）。源文用它说明莫里斯「对文本和插图在跨页幅面中平衡的深思熟虑」：书中无瑕疵的手工印刷、手工纸、手刻木版插图和装饰，是印刷厂试图复兴最初几十年印刷质量标准的具体例子。书影 L330—L337 保留该书的英文版面（章题与正文首段）。[S1，L320、L330]",
+      "description_en": "The Story of the Glittering Plain is a fantasy novel by Morris printed at the Kelmscott Press in 1894 (fig. 10.13). The source uses it to show his careful balancing of text and illustration across the opening: flawless hand printing, handmade paper, hand-cut woodcuts and ornament exemplify the press's attempt to revive the standards of the earliest decades of printing. The specimen at L330–L337 preserves the English page.",
+      "source_context": "该书在源文中同时承担两个功能：说明跨页设计，以及作为书影样本（含唯一的一级标题之一）。",
+      "gaps": "源文未给印数、页数与插图作者；书影 L330—L337 为英文排字，含一级标题 L330，建卡只作版面证据、不作事实来源。",
+      "confidence": "high",
+      "relations_note": "现代印本，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Story of the Glittering Plain",
+          "span": "L320",
+          "claim": "源文给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "（The Story of the Glittering Plain, 1894 年）"
+        },
+        {
+          "name": "publication_type",
+          "value": "小说",
+          "span": "L320",
+          "claim": "源文称其为「神话小说」。",
+          "scope": "bibliographic_fact",
+          "quote": "的神话小说"
+        },
+        {
+          "name": "publication_year",
+          "value": "1894",
+          "span": "L320",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1894 年"
+        },
+        {
+          "name": "publisher",
+          "value": "凯尔姆斯哥特印刷厂",
+          "span": "L320",
+          "claim": "源文将其置于该厂产品序列。",
+          "scope": "bibliographic_fact",
+          "quote": "凯尔姆斯哥特印刷厂试图复兴在最初几年的印刷中所流行的质量标准"
+        },
+        {
+          "name": "contents",
+          "value": "用于说明跨页中文本与插图的平衡；手工印刷、手工纸、手刻木版插图与装饰",
+          "span": "L320",
+          "claim": "源文给出设计要点。",
+          "scope": "source_claim",
+          "quote": "莫里斯对于文本和插图在跨页幅面中平衡的深思熟虑"
+        }
+      ]
+    },
+    {
+      "slug": "doves-press",
+      "candidate_id": "doves-press-institution",
+      "type": "institution",
+      "title": "丹弗印刷厂",
+      "name_en": "Doves Press",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L351、L353、L355",
+      "location": "第10章，`## · 木马行会…`第十二、十三段",
+      "sentence_summary": "1900 年由科布登-桑德森与沃克创办的私人印刷厂，追随莫里斯的装饰最少；出书约 50 部，最大成果为五卷本《丹弗圣经》。",
+      "description_zh": "丹弗印刷厂由书籍装订商科布登-桑德森和私人印刷厂运动的「灰衣主教」艾莫瑞·沃克于 1900 年创办。在所有把存在归功于莫里斯榜样的私人印刷厂中，它对莫里斯装饰性页面爱好的追随最少：所印书页有一种经典的纯洁，装帧新颖而优雅。沃克为印刷厂设计的罗马字体源于尼古拉斯·詹森 16 世纪的原型「普林尼」。它与凯尔姆斯哥特一样出版了约 50 部书，最大成果是五卷本《丹弗圣经》，发行于 1903 至 1905 年。[S1，L351、L353、L355]",
+      "description_en": "The Doves Press was founded in 1900 by the binder T. J. Cobden-Sanderson and Emery Walker, the 'éminence grise' of the private press movement. Of all the presses owing their existence to Morris's example it followed his love of decorated pages least: its pages have a classical purity and its bindings are fresh and elegant. Walker's roman type derived from Nicolas Jenson's sixteenth-century model 'Pliny'. Like Kelmscott it issued about fifty books; its greatest achievement was the five-volume Doves Bible of 1903–05.",
+      "source_context": "丹弗印刷厂是本章「反装饰」的一支：以字体与版面而非纹样取胜，直接指向现代字体排印。",
+      "gaps": "源文未给厂址、印数、纸种与 1913 年拆毁字模的事件（源文未提）；「约 50 部」为约数。",
+      "confidence": "high",
+      "relations_note": "「创办」属缺口；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Doves Press",
+          "span": "L328",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Doves Press）"
+        },
+        {
+          "name": "name_zh",
+          "value": "丹弗印刷厂",
+          "span": "L351",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "丹弗印刷厂"
+        },
+        {
+          "name": "institution_type",
+          "value": "私人印刷厂",
+          "span": "L351",
+          "claim": "源文称其为印刷厂。",
+          "scope": "basic_fact",
+          "quote": "该印刷厂由书籍装订商"
+        },
+        {
+          "name": "founding_year",
+          "value": "1900",
+          "span": "L351",
+          "claim": "源文给出创办年份。",
+          "scope": "basic_fact",
+          "quote": "艾莫瑞·沃克于1900年创办"
+        },
+        {
+          "name": "functions",
+          "value": "以字体与版面为核心的书籍印制；出版约 50 部书",
+          "span": "L353",
+          "claim": "源文给出出书规模。",
+          "scope": "source_claim",
+          "quote": "丹弗印刷厂出版了约50部书"
+        },
+        {
+          "name": "representative_holdings",
+          "value": "五卷本《丹弗圣经》（1903—1905）",
+          "span": "L353",
+          "claim": "源文给出最大成果。",
+          "scope": "source_claim",
+          "quote": "其最大成果是五卷本《丹弗圣经》"
+        },
+        {
+          "name": "associated_persons",
+          "value": "T. J. 科布登-桑德森；艾莫瑞·沃克（创办人）",
+          "span": "L351",
+          "claim": "源文给出两位创办人。",
+          "scope": "source_claim",
+          "quote": "该印刷厂由书籍装订商库布顿·桑德森（T. J. Cobden-Sanderson, 1840—1922年）和私人印刷厂运动的"
+        }
+      ]
+    },
+    {
+      "slug": "cobden-sanderson",
+      "candidate_id": "cobden-sanderson-person",
+      "type": "person",
+      "title": "T. J. 科布登-桑德森",
+      "name_en": "T. J. Cobden-Sanderson",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L33、L351、L355",
+      "location": "第10章，`## ·英国艺术与手工艺运动`首段；`## · 木马行会…`第十二、十三段",
+      "sentence_summary": "书籍装订商（1840—1922），1887 年提议把「艺术与手工艺」用于协会名；1900 年与沃克创办丹弗印刷厂，并为该厂书籍装帧。",
+      "description_zh": "T. J. 科布登-桑德森（1840—1922 年）是书籍装订商。1887 年 5 月，他提议把「艺术与手工艺」这一词汇吸收进新社团「艺术与手工艺展览协会」的名字里——源文把这一刻定为该术语开始被使用的时间。1900 年，他与艾莫瑞·沃克创办丹弗印刷厂；在为该厂工作期间，他还为私人收藏家做了非常杰出的装帧工作，《丹弗圣经》等书因他的华美装帧而增色。[S1，L33、L351、L355]",
+      "description_en": "T. J. Cobden-Sanderson (1840–1922) was a bookbinder. In May 1887 he proposed adopting 'Arts and Crafts' in the name of the new Arts and Crafts Exhibition Society — the moment the source gives for the term's coming into use. In 1900 he founded the Doves Press with Emery Walker, and while working for it he also did outstanding binding for private collectors; the Doves Bible and other books were enriched by his sumptuous bindings.",
+      "source_context": "科布登-桑德森一身二任：既是「艺术与手工艺」术语的提议者，又是私人印刷运动的核心创办人。",
+      "gaps": "源文未给其教育背景、转向装订的时间与装帧作品清单；「华美的装帧」为评价。",
+      "confidence": "high",
+      "relations_note": "「创办丹弗印刷厂」属缺口；不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "T. J. Cobden-Sanderson",
+          "span": "L351",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（T. J. Cobden-Sanderson, 1840—1922年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1840—1922",
+          "span": "L351",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1840—1922年"
+        },
+        {
+          "name": "occupation",
+          "value": "书籍装订商",
+          "span": "L351",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "该印刷厂由书籍装订商库布顿·桑德森"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1887 年提议「艺术与手工艺」用于协会名；1900 年创办丹弗印刷厂；书籍装帧",
+          "span": "L33",
+          "claim": "源文给出术语提议。",
+          "scope": "source_claim",
+          "quote": "装订商科布登-桑德森（T.J.Cobden-Sanderson）提议将这个词汇吸收到新社团的名字"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "艺术与手工艺展览协会；丹弗印刷厂",
+          "span": "L351",
+          "claim": "源文给出两处关系。",
+          "scope": "source_claim",
+          "quote": "艾莫瑞·沃克于1900年创办"
+        }
+      ]
+    },
+    {
+      "slug": "doves-bible",
+      "candidate_id": "doves-bible-publication",
+      "type": "publication",
+      "title": "《丹弗圣经》",
+      "name_en": "Doves Bible",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L353、L355",
+      "location": "第10章，`## · 木马行会…`第十三段",
+      "sentence_summary": "丹弗印刷厂 1903—1905 年印的五卷本圣经，以严格布局与对字体的依赖取胜，指明通向现代字体排印的道路。",
+      "description_zh": "《丹弗圣经》是丹弗印刷厂的最大成果，五卷本，发行于 1903 至 1905 年。源文说，因为它严格的布局和对字体的依赖（而不是传达文本观念的装饰），它「指明了通向现代字体排印风格的道路」。书中爱德华·约翰斯顿设计的首字母为它增色很多；科布登-桑德森的华美装帧也使其增色。[S1，L353、L355]",
+      "description_en": "The Doves Bible, the press's greatest achievement, appeared in five volumes between 1903 and 1905. Because of its strict layout and reliance on type rather than ornament that conveys the text's ideas, the source says it pointed the way to the modern typographic style. Edward Johnston's initials added much, as did Cobden-Sanderson's sumptuous bindings.",
+      "source_context": "该书是本章「从装饰性页面到现代排版」的转折点，与《乔叟作品集》形成两端。",
+      "gaps": "源文未给印数、开本、纸种与售价；「五卷本」与 1903—1905 为源文数据。",
+      "confidence": "high",
+      "relations_note": "现代印本，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Doves Bible",
+          "span": "L353",
+          "claim": "源文给出英文名（跨行拼合）。",
+          "scope": "entity_identity_only",
+          "quote": "（Doves"
+        },
+        {
+          "name": "publication_type",
+          "value": "印本（五卷本）",
+          "span": "L353",
+          "claim": "源文称其为五卷本。",
+          "scope": "bibliographic_fact",
+          "quote": "其最大成果是五卷本"
+        },
+        {
+          "name": "publisher",
+          "value": "丹弗印刷厂",
+          "span": "L353",
+          "claim": "源文将其列为该厂成果。",
+          "scope": "bibliographic_fact",
+          "quote": "丹弗印刷厂出版了约50部书"
+        },
+        {
+          "name": "publication_year",
+          "value": "1903—1905",
+          "span": "L355",
+          "claim": "源文给出发行年份。",
+          "scope": "basic_fact",
+          "quote": "发行于1903至1905年"
+        },
+        {
+          "name": "contents",
+          "value": "以严格布局与对字体的依赖为核心，不用传达文本观念的装饰",
+          "span": "L355",
+          "claim": "源文给出设计特征。",
+          "scope": "source_claim",
+          "quote": "因为其严格的布局和对字体的依赖而不是传达文本观念的装饰"
+        },
+        {
+          "name": "impact",
+          "value": "指明了通向现代字体排印风格的道路",
+          "span": "L355",
+          "claim": "源文给出字体排印史评价。",
+          "scope": "interpretive_claim",
+          "quote": "指明了通向现代字体排印风格的道路"
+        }
+      ]
+    },
+    {
+      "slug": "ashendene-press",
+      "candidate_id": "ashendene-press-institution",
+      "type": "institution",
+      "title": "艾什德尼印刷厂",
+      "name_en": "Ashendene Press",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L328、L342",
+      "location": "第10章，`## · 木马行会…`第十二段与书影后接续段",
+      "sentence_summary": "霍恩斯比 1895 年创办的私人印刷厂，产品质量可与凯尔姆斯哥特相比；以苏比亚科体著称。",
+      "description_zh": "艾什德尼印刷厂由查尔斯·亨利·圣约翰·霍恩斯比创办，他 1895 年在这里印了自己的第一本小书。源文把它与丹弗印刷厂并列，称为「在产品质量上最能够与凯尔姆斯哥特印刷厂相比」的两家。像莫里斯一样，霍恩斯比对能够提供激动人心可能性的字体处理的书籍更感兴趣，而非出版新文学作品；他倾向古典作品——修昔底德、贺拉斯、维吉尔、卢克来修、但丁、薄伽丘，也关注马洛礼、斯宾塞、弥尔顿、莫尔等英文作家。该厂常被认为等同于沃克与可可瑞尔设计的新版 15 世纪苏比亚科字体。[S1，L328、L342]",
+      "description_en": "The Ashendene Press was founded by C. H. St John Hornby, who printed his first small book there in 1895. The source names it with the Doves Press as the two presses whose product quality could best bear comparison with Kelmscott. Like Morris, Hornby cared more for books in which type offers exciting possibilities than for publishing new literature; he favoured the classics — Thucydides, Horace, Virgil, Lucretius, Dante, Boccaccio — and English writers such as Malory, Spenser, Milton and More. The press is often identified with a new version of the fifteenth-century Subiaco type designed for it by Walker and Cockerell.",
+      "source_context": "艾什德尼代表私人印刷运动中「古典文本 + 新制古体」的一支。",
+      "gaps": "源文未给厂址、出书总数、印数与停办时间；「经常被认为等同于」为源文的谨慎表述。",
+      "confidence": "high",
+      "relations_note": "「创办」属缺口；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Ashendene Press",
+          "span": "L328",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Ashendene Press）"
+        },
+        {
+          "name": "name_zh",
+          "value": "艾什德尼印刷厂",
+          "span": "L328",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "艾什德尼印刷厂"
+        },
+        {
+          "name": "institution_type",
+          "value": "私人印刷厂",
+          "span": "L328",
+          "claim": "源文称其为印刷厂。",
+          "scope": "basic_fact",
+          "quote": "艾什德尼印刷厂由"
+        },
+        {
+          "name": "founding_year",
+          "value": "1895（印第一本小书之年）",
+          "span": "L328",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "他1895年在这里印制了自己的第一本小书"
+        },
+        {
+          "name": "functions",
+          "value": "印制古典与英文名著，重视字体处理而非新文学作品",
+          "span": "L328",
+          "claim": "源文给出选题偏好。",
+          "scope": "source_claim",
+          "quote": "霍恩斯对于能够提供激动人心可能性的字体处理的书籍更感兴趣而非出版新文学作品"
+        },
+        {
+          "name": "associated_persons",
+          "value": "查尔斯·亨利·圣约翰·霍恩斯比（创办人）",
+          "span": "L328",
+          "claim": "源文给出创办关系。",
+          "scope": "source_claim",
+          "quote": "艾什德尼印刷厂由查尔斯·亨利·圣约翰·霍恩斯比（Charles Henry St. John Hornsby, 1867—1946年）创办"
+        }
+      ]
+    },
+    {
+      "slug": "hornsby",
+      "candidate_id": "charles-hornsby-person",
+      "type": "person",
+      "title": "查尔斯·亨利·圣约翰·霍恩斯比",
+      "name_en": "Charles Henry St. John Hornsby",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L328、L342",
+      "location": "第10章，`## · 木马行书…`第十二段与书影后接续段",
+      "sentence_summary": "英国私人印刷家（1867—1946），1895 年创办艾什德尼印刷厂，偏好古典与英文名著，重视字体处理。",
+      "description_zh": "查尔斯·亨利·圣约翰·霍恩斯比（1867—1946 年）于 1895 年创办艾什德尼印刷厂，并在此印了自己的第一本小书。他倾向古典作品——修昔底德、贺拉斯、维吉尔、卢克来修、但丁、薄伽丘，也关注马洛礼、斯宾塞、弥尔顿、莫尔等英文作家。源文引科林·富兰克林的话说，霍恩斯比「除了因为教育的原因而对拉丁语和意大利语产生兴趣外，只在普通的私人出版的小圈子里活动」。[S1，L328、L342]",
+      "description_en": "C. H. St John Hornby (1867–1946) founded the Ashendene Press in 1895 and printed his first small book there. He favoured the classics — Thucydides, Horace, Virgil, Lucretius, Dante, Boccaccio — and English writers such as Malory, Spenser, Milton and More. Quoting Colin Franklin, the source says Hornby 'moved only in the ordinary circle of private publishing, apart from an interest in Latin and Italian for educational reasons'.",
+      "source_context": "霍恩斯比是私人印刷运动中「业余爱好者—古典主义者」类型的代表。",
+      "gaps": "源文未给其职业（银行家/商人）、教育背景与藏书；引语出自富兰克林，非源文作者判断。",
+      "confidence": "high",
+      "relations_note": "现代人物，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Charles Henry St. John Hornsby",
+          "span": "L328",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Charles Henry St. John Hornsby, 1867—1946年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1867—1946",
+          "span": "L328",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1867—1946年"
+        },
+        {
+          "name": "occupation",
+          "value": "私人印刷家",
+          "span": "L328",
+          "claim": "源文以其创办印刷厂定位。",
+          "scope": "basic_fact",
+          "quote": "艾什德尼印刷厂由查尔斯·亨利·圣约翰·霍恩斯比"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1895 年创办艾什德尼印刷厂；以古典与英文名著为选题",
+          "span": "L328",
+          "claim": "源文给出创办与选题。",
+          "scope": "source_claim",
+          "quote": "他1895年在这里印制了自己的第一本小书"
+        },
+        {
+          "name": "key_publications",
+          "value": "修昔底德、贺拉斯、维吉尔、卢克来修、但丁、薄伽丘；马洛礼、斯宾塞、弥尔顿、莫尔",
+          "span": "L342",
+          "claim": "源文列出其印过的作者。",
+          "scope": "source_claim",
+          "quote": "昔底德（Tucydides）、贺拉斯（Horace），维吉尔（Virgil）；卢克来修（Lucretius）、但丁（Dante），以及薄伽丘（Boccaccio）等的作品"
+        }
+      ]
+    },
+    {
+      "slug": "subiaco-type",
+      "candidate_id": "subiaco-type-term",
+      "type": "term",
+      "title": "苏比亚科体",
+      "name_en": "Subiaco type",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L342",
+      "location": "第10章，`## · 木马行会…`书影后接续段",
+      "sentence_summary": "沃克与可可瑞尔为艾什德尼印刷厂设计的新版 15 世纪字体，遵循斯维恩海姆与斯纳尔茨在苏比亚科所用字体的最初字样。",
+      "description_zh": "苏比亚科体是艾莫瑞·沃克与西尼·可可瑞尔为艾什德尼印刷厂设计的一种新版 15 世纪字体。源文说，该字体遵循两位从德国移民至意大利的印刷匠康拉德·斯维恩海姆和阿诺德·斯纳尔茨所设计字体的最初字样；艾什德尼印刷厂经常被认为等同于这种字体。[S1，L342]",
+      "description_en": "The Subiaco type is a new version of a fifteenth-century type designed by Emery Walker and Sydney Cockerell for the Ashendene Press. It follows the earliest forms of the type made by the German printers Konrad Sweynheim and Arnold Pannartz, who emigrated to Italy; the press is often identified with it.",
+      "source_context": "苏比亚科体把私人印刷运动的「复古」路线推到最早的意大利印本（1465 年苏比亚科）。",
+      "gaps": "源文未给字号、字模数、刻工与首次使用书目；「15 世纪」未给具体年份。",
+      "confidence": "high",
+      "relations_note": "字体卡，不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Subiaco",
+          "span": "L342",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Subiaco）"
+        },
+        {
+          "name": "term_zh",
+          "value": "苏比亚科体",
+          "span": "L342",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "苏比亚科"
+        },
+        {
+          "name": "definition",
+          "value": "沃克与可可瑞尔为艾什德尼印刷厂设计的新版 15 世纪字体",
+          "span": "L342",
+          "claim": "源文给出设计者与用途。",
+          "scope": "source_claim",
+          "quote": "由艾莫瑞·沃克和西尼·可可瑞尔（Sydney Cockerell）为该印刷厂所设计的一种新版的15世纪苏比亚科（Subiaco）字体"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "遵循斯维恩海姆与斯纳尔茨在意大利所用字体的最初字样",
+          "span": "L342",
+          "claim": "源文给出源头。",
+          "scope": "source_claim",
+          "quote": "该字体遵循了由两位从德国移民至意大利的德国印刷匠康拉德·斯维恩海姆（Konrad Sweynheim）和阿诺德·斯纳尔茨（Arnold Pannartz）所设计字体的最初字样"
+        },
+        {
+          "name": "proposed_by",
+          "value": "艾莫瑞·沃克、西尼·可可瑞尔",
+          "span": "L342",
+          "claim": "源文给出两位设计者。",
+          "scope": "basic_fact",
+          "quote": "由艾莫瑞·沃克和西尼·可可瑞尔"
+        }
+      ]
+    },
+    {
+      "slug": "vale-press",
+      "candidate_id": "vale-press-institution",
+      "type": "institution",
+      "title": "维尔印刷厂",
+      "name_en": "Vale Press",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L365",
+      "location": "第10章，`## · 木马行会…`末段",
+      "sentence_summary": "查尔斯·里格特 1894 年创办的私人印刷厂，属私人出版运动中印制美观书籍的一支。",
+      "description_zh": "维尔印刷厂由查尔斯·里格特于 1894 年创办，是源文所列「其他所印制出的美观书籍成为私人出版运动一部分的印刷厂」之一，与厄哈格尼印刷厂并列。[S1，L365]",
+      "description_en": "The Vale Press was founded by Charles Ricketts in 1894, one of the presses the source lists as producing fine books within the private press movement, alongside the Eragny Press.",
+      "source_context": "维尔印刷厂是私人印刷运动在 1890 年代中期的又一家，源文只给创办人与年份。",
+      "gaps": "源文未给厂址、出书总数、印数与停办时间；「美观书籍」为评价。",
+      "confidence": "medium",
+      "relations_note": "「创办」属缺口；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Vale Press",
+          "span": "L365",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Vale Press）"
+        },
+        {
+          "name": "name_zh",
+          "value": "维尔印刷厂",
+          "span": "L365",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "维尔印刷厂"
+        },
+        {
+          "name": "institution_type",
+          "value": "私人印刷厂",
+          "span": "L365",
+          "claim": "源文将其列入印刷厂。",
+          "scope": "basic_fact",
+          "quote": "其他所印制出的美观书籍成为私人出版运动一部分的印刷厂"
+        },
+        {
+          "name": "founding_year",
+          "value": "1894",
+          "span": "L365",
+          "claim": "源文给出创办年份。",
+          "scope": "basic_fact",
+          "quote": "由查尔斯·里格特（Charles Ricketts, 1866—1931年）创办于1894年"
+        },
+        {
+          "name": "associated_persons",
+          "value": "查尔斯·里格特（创办人）",
+          "span": "L365",
+          "claim": "源文给出创办关系。",
+          "scope": "source_claim",
+          "quote": "由查尔斯·里格特（Charles Ricketts, 1866—1931年）创办于1894年"
+        }
+      ]
+    },
+    {
+      "slug": "charles-ricketts",
+      "candidate_id": "charles-ricketts-person",
+      "type": "person",
+      "title": "查尔斯·里格特",
+      "name_en": "Charles Ricketts",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L365",
+      "location": "第10章，`## · 木马行会…`末段",
+      "sentence_summary": "英国设计师（1866—1931），1894 年创办维尔印刷厂。",
+      "description_zh": "查尔斯·里格特（1866—1931 年）于 1894 年创办维尔印刷厂。源文只把他列为私人出版运动中印制美观书籍的印刷厂创办人之一，未展开其设计或著作。[S1，L365]",
+      "description_en": "Charles Ricketts (1866–1931) founded the Vale Press in 1894. The source lists him only among the founders of private presses producing fine books, without further detail.",
+      "source_context": "里格特在本章只有一句，材料极薄。",
+      "gaps": "源文未给其教育背景、其他设计工作与著作；仅姓名、生卒年与创办一事。",
+      "confidence": "low",
+      "relations_note": "「创办」属缺口；不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Charles Ricketts",
+          "span": "L365",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Charles Ricketts, 1866—1931年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1931",
+          "span": "L365",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1866—1931年"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师、印刷厂创办人",
+          "span": "L365",
+          "claim": "源文以创办印刷厂定位。",
+          "scope": "basic_fact",
+          "quote": "由查尔斯·里格特（Charles Ricketts, 1866—1931年）创办于1894年"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "维尔印刷厂（创办人）",
+          "span": "L365",
+          "claim": "源文给出创办关系。",
+          "scope": "source_claim",
+          "quote": "维尔印刷厂（Vale Press），由查尔斯·里格特"
+        }
+      ]
+    },
+    {
+      "slug": "eragny-press",
+      "candidate_id": "eragny-press-institution",
+      "type": "institution",
+      "title": "厄哈格尼印刷厂",
+      "name_en": "Eragny Press",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L365",
+      "location": "第10章，`## · 木马行会…`末段",
+      "sentence_summary": "卢森·毕沙罗 1894 年创办的私人印刷厂，与维尔印刷厂并列于私人出版运动。",
+      "description_zh": "厄哈格尼印刷厂由卢森·毕沙罗于 1894 年创办，与维尔印刷厂并列，是源文所列私人出版运动中印制美观书籍的印刷厂之一。[S1，L365]",
+      "description_en": "The Eragny Press was founded by Lucien Pissarro in 1894 and is listed with the Vale Press among the private presses producing fine books.",
+      "source_context": "厄哈格尼是私人印刷运动中唯一由法国印象派家族成员创办的一家（源文未展开这层关系）。",
+      "gaps": "源文未给厂址、出书总数与停办时间；也未提毕沙罗与卡米耶·毕沙罗的父子关系。",
+      "confidence": "medium",
+      "relations_note": "「创办」属缺口；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Eragny Press",
+          "span": "L365",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Eragny Press）"
+        },
+        {
+          "name": "name_zh",
+          "value": "厄哈格尼印刷厂",
+          "span": "L365",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "厄哈格尼印刷厂"
+        },
+        {
+          "name": "institution_type",
+          "value": "私人印刷厂",
+          "span": "L365",
+          "claim": "源文将其列入印刷厂。",
+          "scope": "basic_fact",
+          "quote": "其他所印制出的美观书籍成为私人出版运动一部分的印刷厂"
+        },
+        {
+          "name": "founding_year",
+          "value": "1894",
+          "span": "L365",
+          "claim": "源文给出创办年份。",
+          "scope": "basic_fact",
+          "quote": "由卢森·毕沙罗（Lucien Pissarro, 1863—1944年）创办于1894年"
+        },
+        {
+          "name": "associated_persons",
+          "value": "卢森·毕沙罗（创办人）",
+          "span": "L365",
+          "claim": "源文给出创办关系。",
+          "scope": "source_claim",
+          "quote": "由卢森·毕沙罗（Lucien Pissarro, 1863—1944年）创办于1894年"
+        }
+      ]
+    },
+    {
+      "slug": "lucien-pissarro",
+      "candidate_id": "lucien-pissarro-person",
+      "type": "person",
+      "title": "卢森·毕沙罗",
+      "name_en": "Lucien Pissarro",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L365",
+      "location": "第10章，`## · 木马行会…`末段",
+      "sentence_summary": "法国画家、印刷家（1863—1944），1894 年在英国创办厄哈格尼印刷厂。",
+      "description_zh": "卢森·毕沙罗（1863—1944 年）于 1894 年创办厄哈格尼印刷厂。源文只把他列为私人出版运动中印制美观书籍的印刷厂创办人之一，未给其他信息。[S1，L365]",
+      "description_en": "Lucien Pissarro (1863–1944) founded the Eragny Press in 1894. The source lists him only among the founders of private presses producing fine books, with no further information.",
+      "source_context": "毕沙罗在本章只有一句，材料极薄；其画家身份源文未提。",
+      "gaps": "源文未给其国籍、绘画作品与在英国的居所；「法国画家」为通行知识，未写入字段值以免超出源文。",
+      "confidence": "low",
+      "relations_note": "「创办」属缺口；不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Lucien Pissarro",
+          "span": "L365",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Lucien Pissarro, 1863—1944年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1863—1944",
+          "span": "L365",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1863—1944年"
+        },
+        {
+          "name": "occupation",
+          "value": "印刷厂创办人",
+          "span": "L365",
+          "claim": "源文只给这一身份。",
+          "scope": "basic_fact",
+          "quote": "由卢森·毕沙罗（Lucien Pissarro, 1863—1944年）创办于1894年"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "厄哈格尼印刷厂（创办人）",
+          "span": "L365",
+          "claim": "源文给出创办关系。",
+          "scope": "source_claim",
+          "quote": "厄哈格尼印刷厂（Eragny Press）"
+        }
+      ]
+    }
+  ]
+}

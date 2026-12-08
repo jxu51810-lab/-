@@ -1,0 +1,10 @@
+# 证据表："Photos of the Gods": The Printed Image and Political Struggle in India
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-pinney-photos-of-the-gods-001 | units/publications/pinney-photos-of-the-gods | title_original | world-design-history-ch16 | L403 | Pinney, Christopher. "Photos of the Gods": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004. | bibliographic_fact | book_world-design-history | — |
+| evd-pinney-photos-of-the-gods-002 | units/publications/pinney-photos-of-the-gods | publication_type | world-design-history-ch16 | L403 | Pinney, Christopher. "Photos of the Gods": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004. | entity_identity_only | book_world-design-history | — |
+| evd-pinney-photos-of-the-gods-003 | units/publications/pinney-photos-of-the-gods | chicago_citation | world-design-history-ch16 | L403 | Pinney, Christopher. "Photos of the Gods": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004. | bibliographic_fact | book_world-design-history | — |
+| evd-pinney-photos-of-the-gods-004 | units/publications/pinney-photos-of-the-gods | bibliographic_boundary | world-design-history-ch16 | L403 | Pinney, Christopher. "Photos of the Gods": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004. | entity_identity_only | book_world-design-history | — |
+| evd-pinney-photos-of-the-gods-005 | units/publications/pinney-photos-of-the-gods | publisher | world-design-history-ch16 | L403 | Pinney, Christopher. "Photos of the Gods": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004. | bibliographic_fact | book_world-design-history | — |
+| evd-pinney-photos-of-the-gods-006 | units/publications/pinney-photos-of-the-gods | publication_year | world-design-history-ch16 | L403 | Pinney, Christopher. "Photos of the Gods": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004. | bibliographic_fact | book_world-design-history | — |

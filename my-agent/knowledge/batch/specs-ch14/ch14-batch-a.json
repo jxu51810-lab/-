@@ -1,0 +1,1227 @@
+{
+  "batch": "ch14-a",
+  "cards": [
+    {
+      "slug": "settler-colony-distinction",
+      "candidate_id": "settler-colony-distinction-term",
+      "type": "term",
+      "title": "开拓型殖民地与占领型殖民地之分",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L5",
+      "location": "第14章，`## ·简介`",
+      "sentence_summary": "殖民研究中学者对开拓型殖民地（移民永久驻留并建立政权）与占领型殖民地（少量移民、政治构架用于剥削）的区分；加拿大、澳大利亚和新西兰属开拓型殖民地。",
+      "description_zh": "研究殖民主义的学者区分「开拓型殖民地」与「占领型殖民地」：前者移民永久驻留、建立政权统治先住的土著居民，后者移民较少、政权以剥削当地人力与自然资源为目的。加拿大、澳大利亚和新西兰都属开拓型殖民地。",
+      "source_context": "本章总纲概念；不指涉具体实体。",
+      "gaps": "源文未给出提出者与英文原词。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选（概念语境）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "开拓型殖民地／占领型殖民地",
+          "span": "L5",
+          "claim": "术语对（源文无英文原词）。",
+          "scope": "entity_identity_only",
+          "quote": "有些人会区分开拓型殖民地和占领型殖民地。他们宣称，在开拓型殖民地，那些移民会永久驻留，并在适当的地域建立政权，统治先于他们在那里居住的土著居民。而在占领型殖民地，移民的数量较少，殖民政权建立政治构架，用以剥削当地人力与自然资源"
+        },
+        {
+          "name": "definition",
+          "value": "开拓型殖民地：移民永久驻留并在适当地域建立政权、统治先住的土著居民；占领型殖民地：移民较少、政治构架用于剥削当地人力与自然资源。",
+          "span": "L5",
+          "claim": "源文给出的区分定义。",
+          "scope": "source_claim",
+          "quote": "他们宣称，在开拓型殖民地，那些移民会永久驻留，并在适当的地域建立政权，统治先于他们在那里居住的土著居民。而在占领型殖民地，移民的数量较少，殖民政权建立政治构架，用以剥削当地人力与自然资源"
+        },
+        {
+          "name": "applications",
+          "value": "加拿大、澳大利亚和新西兰都属于开拓型殖民地。",
+          "span": "L5",
+          "claim": "源文给出适用对象。",
+          "scope": "source_claim",
+          "quote": "根据这种区分，加拿大、澳大利亚和新西兰都属于开拓型殖民地"
+        }
+      ]
+    },
+    {
+      "slug": "jean-talon",
+      "candidate_id": "jean-talon-person",
+      "type": "person",
+      "title": "让·泰龙",
+      "name_en": "Jean Talon",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L9",
+      "location": "第14章，`## ·加拿大`第一段",
+      "sentence_summary": "法国军官（1625—1694），1665 年到加拿大，发展制造业经济、兴建工厂、鼓励家庭手工业并开展造船业；1672 年回法国后其企业衰落。",
+      "description_zh": "法国军官让·泰龙于 1665 年到达加拿大，兴建工厂生产满足定居者需求的产品及出口产品，鼓励家庭手工业并开展造船工业；1672 年回法国后，他开办的企业都衰落了。",
+      "source_context": "与 forges-st-maurice 另卡（本段同提）。不建边。",
+      "gaps": "源文未给职务头衔原文。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1625—1694 年",
+          "span": "L9",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "一位名叫让·泰龙（Jean Talon, 1625—1694年）的法国军官已于1665到了那里"
+        },
+        {
+          "name": "occupation",
+          "value": "法国军官",
+          "span": "L9",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "一位名叫让·泰龙（Jean Talon, 1625—1694年）的法国军官已于1665到了那里"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1665 年到加拿大后发展制造业经济：兴建工厂、鼓励家庭手工业、开展造船工业；1672 年回法国后企业衰落。",
+          "span": "L9",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "并开始发展制造业经济。他兴建工厂，生产可以满足定居者需求的产品以及出 口产品。此外，泰龙还鼓励家庭手工业并开展造船工业。在1672年回到法国后，他开办的企业都衰落了"
+        }
+      ]
+    },
+    {
+      "slug": "forges-st-maurice",
+      "candidate_id": "forges-st-maurice-institution",
+      "type": "institution",
+      "title": "福尔日·圣-莫里斯钢铁厂",
+      "name_en": "Forges St.-Maurice",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L9",
+      "location": "第14章，`## ·加拿大`第一段",
+      "sentence_summary": "这片土地上的第一家钢铁厂；至 18 世纪 40 年代已为法国定居者和军队生产铸铁炉子、锅碗瓢盆和枪支弹药。",
+      "description_zh": "福尔日·圣-莫里斯是这片土地上的第一家钢铁厂（泰龙企业衰落后的例外之一）；至 18 世纪 40 年代，它已经在为法国定居者和军队生产铸铁的炉子、锅碗瓢盆和枪支弹药。",
+      "source_context": "jean-talon 同段；不建边。",
+      "gaps": "源文未给创办年份与创办人。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "institution_type",
+          "value": "钢铁厂",
+          "span": "L9",
+          "claim": "源文给出类型。",
+          "scope": "basic_fact",
+          "quote": "包括福尔日·圣-莫里斯（Forges St.-Maurice）——这是这片土地上的第一家钢铁厂"
+        },
+        {
+          "name": "historical_context",
+          "value": "这片土地上的第一家钢铁厂；至 18 世纪 40 年代为法国定居者和军队生产铸铁炉子、锅碗瓢盆和枪支弹药。",
+          "span": "L9",
+          "claim": "源文给出地位与产品。",
+          "scope": "source_claim",
+          "quote": "至18世纪40年代，它已经在为法国定居者和军队生产铸铁的炉子、锅碗瓢盆和枪支弹药了"
+        }
+      ]
+    },
+    {
+      "slug": "canada-indigenous-crafts",
+      "candidate_id": "canada-indigenous-crafts-culture",
+      "type": "culture",
+      "title": "加拿大土著与先民的手工技艺",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L11",
+      "location": "第14章，`## ·加拿大`第二段",
+      "sentence_summary": "米克马克人麋鹿毛刺绣、豪猪毛装饰桦树皮与编筐；奥吉布瓦人桦树皮天书；因纽特人狩猎捕鱼工具、衣装居所与木架蒙皮船（图 14.01）。",
+      "description_zh": "法国人和英国人都未能充分欣赏加拿大土著和先民的设计：米克马克人用麋鹿毛刺绣、用豪猪毛装饰桦树皮以及编筐；奥吉布瓦人重要的宗教艺术形式是桦树皮天书（以细线技巧镌刻象征性图像）；因纽特人制造狩猎捕鱼工具、衣装与居所，乘单人划子或木架蒙皮船（图 14.01）。",
+      "source_context": "本段同提因纽特与米克马克、奥吉布瓦；不另立卡（源文未给群体英文与更多实体信息）。",
+      "gaps": "图 14.01 图注只给出「因纽特木架蒙皮船和单人划子，1877 年左右」，未立 work 卡。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "米克马克人／奥吉布瓦人／因纽特人（源文中文音译）",
+          "span": "L11",
+          "claim": "群体名照录。",
+          "scope": "entity_identity_only",
+          "quote": "人们都知道米克马克人会用麋鹿毛刺绣，用豪猪毛装饰桦树皮，以及编筐。在奥吉布瓦人中，一个重要的宗教艺术形式是桦树皮天书"
+        },
+        {
+          "name": "characteristics",
+          "value": "米克马克人：麋鹿毛刺绣、豪猪毛装饰桦树皮、编筐；奥吉布瓦人：桦树皮天书（几块桦树皮以细线技巧镌刻象征性图像）；因纽特人：狩猎捕鱼工具、衣装居所、单人划子与木架蒙皮船。",
+          "span": "L11",
+          "claim": "源文给出技艺清单。",
+          "scope": "source_claim",
+          "quote": "他们制造出许多工具，来进行这些活动，同时他们还制造衣装和居所来抵御漫长的寒冬"
+        }
+      ]
+    },
+    {
+      "slug": "french-and-indian-war",
+      "candidate_id": "french-and-indian-war-event",
+      "type": "event",
+      "title": "法国印第安人战争",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L13",
+      "location": "第14章，`## ·加拿大`第三段",
+      "sentence_summary": "1754—1763 年英法冲突，终结后英国人独掌北美殖民地；新法兰西变成讲法语、以农耕为主的魁北克殖民地。",
+      "description_zh": "英国人和法国人之间小规模冲突是家常便饭；法国印第安人战争（1754—1763 年）终结了两国冲突，使英国人独掌北美殖民地。被称为新法兰西的土地变成魁北克殖民地，并将一直是讲法语的以农耕为主的地区。",
+      "source_context": "1839 年英国人首次提出北美殖民地有限度自治（同段）；不另立卡。",
+      "gaps": "源文未给英文原词（French and Indian War 未出现）。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "date_range",
+          "value": "1754—1763 年",
+          "span": "L13",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "这场战争使英国人独掌北美殖民地"
+        },
+        {
+          "name": "result",
+          "value": "英国人独掌北美殖民地；新法兰西变成魁北克殖民地，将一直是讲法语的以农耕为主的地区。",
+          "span": "L13",
+          "claim": "源文给出结果。",
+          "scope": "source_claim",
+          "quote": "被称为新法兰西的土地变成了魁北克殖民地，并将一直是一个讲法语的以农耕为主的地区"
+        }
+      ]
+    },
+    {
+      "slug": "canadian-confederation",
+      "candidate_id": "canadian-confederation-event",
+      "type": "event",
+      "title": "加拿大联邦确立",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L23",
+      "location": "第14章，`## ·加拿大`第三段续",
+      "sentence_summary": "1867 年联邦确立，将安大略省、魁北克省和原先的一些省份还有其他几块殖民地统一，构成加拿大自治领地。",
+      "description_zh": "19 世纪 50 年代英国已决定支持殖民地获得完全独立；1867 年联邦得以确立，将安大略省、魁北克省和原先的一些省份还有其他几块殖民地统一起来，构成加拿大自治领地。",
+      "source_context": "french-and-indian-war 同一叙事链另卡；不建边。",
+      "gaps": "源文未给英文（Confederation 未出现）。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "date",
+          "value": "1867 年",
+          "span": "L23",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1867年，联邦得以确立"
+        },
+        {
+          "name": "outcome",
+          "value": "将安大略省、魁北克省和原先的一些省份还有其他几块殖民地统一起来，构成加拿大自治领地。",
+          "span": "L23",
+          "claim": "源文给出结果。",
+          "scope": "source_claim",
+          "quote": "它将安大略省、魁北克省和原先的一些省份还有其他几块殖民地统一起来，构成了加拿大自治领地"
+        }
+      ]
+    },
+    {
+      "slug": "canadian-wooden-shipbuilding",
+      "candidate_id": "canadian-wooden-shipbuilding-term",
+      "type": "term",
+      "title": "加拿大木船建造黄金时代",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L25",
+      "location": "第14章，`## ·加拿大`第四段",
+      "sentence_summary": "19 世纪早期新斯科舍造船业迅速发展；黄金时代 1849—1895 年；1878 年加拿大商业船队 7,196 艘、世界第四大船舶拥有国；1895 年后停造大型帆船。",
+      "description_zh": "19 世纪早期造船业在新斯科舍迅速发展，哥伦布号和仁弗鲁男爵号被认为是当时世界上最大的帆船；黄金时代出现在 1849 年至 1895 年之间，1878 年加拿大商业船队有 7,196 艘船只、成为世界第四大船舶拥有国。英德丹麦船厂转型铁甲帆船和蒸汽船后加拿大船厂无法竞争，到 1895 年不再生产大型帆船。",
+      "source_context": "西向扩张与 CPR 见 canadian-pacific-railway 另卡。",
+      "gaps": "「哥伦布号」「仁弗鲁男爵号」不另立卡（仅提及为最大帆船）。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "1849—1895 年加拿大造船业的黄金时代：装备完整的木船建造；1878 年商业船队 7,196 艘、世界第四大船舶拥有国。",
+          "span": "L25",
+          "claim": "源文给出时段与地位。",
+          "scope": "source_claim",
+          "quote": "加拿大造船业的黄金时代出现在1849年至1895年之间，在这一时期，人们已经造出装备完整的木船。1878年，加拿大商业船队有7,196艘船只，这使得加拿大成为世界第四大船舶拥有国"
+        },
+        {
+          "name": "historical_context",
+          "value": "加拿大船只在英国有现成市场（设计非常新颖）；英德丹麦船厂转型铁甲帆船与蒸汽船后无法竞争；1895 年后不再生产大型帆船。",
+          "span": "L25",
+          "claim": "源文给出兴衰原因。",
+          "scope": "source_claim",
+          "quote": "到了1895年，加拿大船厂不再生产大型帆船"
+        }
+      ]
+    },
+    {
+      "slug": "canadian-pacific-railway",
+      "candidate_id": "canadian-pacific-railway-institution",
+      "type": "institution",
+      "title": "加拿大太平洋铁路公司",
+      "name_en": "Canadian Pacific Railway",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L29",
+      "location": "第14章，`## ·加拿大`第五段",
+      "sentence_summary": "加拿大第一条横贯大陆铁路 1881 年开工、1885 年完工；为减少债务发展船运等副业；其宣传计划另见专节。",
+      "description_zh": "为连接分散省区、对抗美国扩张，加拿大第一条横贯大陆铁路于 1881 年开工、1885 年完工。加拿大太平洋铁路公司（CPR）为减少债务，1883 年决定建造三艘客货两用船（交苏格兰造船厂），建立始于五大湖区的加拿大太平洋线，数年后可驾船从加拿大驶往欧洲和亚洲。",
+      "source_context": "宣传计划见 L126—L136 专节（本库另建 van-horne/notman 等卡）；canadian-national-railways 竞争者另卡。",
+      "gaps": "苏格兰造船厂名称源文未给（L128 提到英国巴罗海军建设和军备公司但为后期环球船）。",
+      "confidence": "high",
+      "relations_note": "van-horne（任总经理/总裁）、notman（委托摄影）等关系在 B 批处理。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "加拿大太平洋铁路公司（Canadian Pacific Railway，简称CPR）",
+          "span": "L29",
+          "claim": "源文给出全名。",
+          "scope": "entity_identity_only",
+          "quote": "加拿大太平洋铁路公司（Canadian Pacific Railway，简称CPR），开始考察其他赚取收入的方法"
+        },
+        {
+          "name": "founding_year",
+          "value": "铁路 1881 年开工、1885 年完工",
+          "span": "L29",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "加拿大第一条横贯大陆的铁路在1881年开工并于1885年完工"
+        },
+        {
+          "name": "historical_context",
+          "value": "1883 年决定建造三艘客货两用船（项目交苏格兰造船厂）；建立始于五大湖区的加拿大太平洋线，数年后可驾船从加拿大驶往欧洲和亚洲；1918 年一些竞争对手并入政府下属的加拿大国家铁路公司。",
+          "span": "L29",
+          "claim": "源文给出经营史。",
+          "scope": "source_claim",
+          "quote": "1883年，该铁路公司决定建造三艘客货两用船，并将项目交给苏格兰造船厂"
+        }
+      ]
+    },
+    {
+      "slug": "canadian-national-railways",
+      "candidate_id": "canadian-national-railways-institution",
+      "type": "institution",
+      "title": "加拿大国家铁路公司",
+      "name_en": "Canadian National Railways",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L29",
+      "location": "第14章，`## ·加拿大`第五段",
+      "sentence_summary": "1918 年由一些与 CPR 竞争的小铁路公司并入政府下属实体而形成，构成第二条横贯大陆铁路。",
+      "description_zh": "一些路线有限的小铁路公司开始与加拿大太平洋铁路公司竞争；到了 1918 年，其中一些并入政府下属的加拿大国家铁路公司（Canadian National Railways），形成第二条横贯大陆的铁路，与加拿大太平洋铁路公司形成竞争。",
+      "source_context": "canadian-pacific-railway 另卡；不建边。",
+      "gaps": "源文未给创办细节。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "加拿大国家铁路公司（Canadian National Railways）",
+          "span": "L29",
+          "claim": "源文给出全名。",
+          "scope": "entity_identity_only",
+          "quote": "其中一些并入政府下属的加拿大国家铁路公司（Canadian National Railways）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1918 年（并入形成）",
+          "span": "L29",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "到了1918年， 其中一些并入政府下属的加拿大国家铁路公司（Canadian National Railways），形成了第二条横贯大陆的铁路"
+        }
+      ]
+    },
+    {
+      "slug": "great-western-railway",
+      "candidate_id": "great-western-railway-institution",
+      "type": "institution",
+      "title": "大西部铁路公司",
+      "name_en": "Great Western Railway",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L31",
+      "location": "第14章，`## ·加拿大`第六段",
+      "sentence_summary": "在安大略省汉密尔顿建机车和旅客车厢工厂，1854 年产第一台大火车机车；机车刹车系统早期产地（W.A.罗宾逊设计）；1867 年造豪华卧铺车厢、引入首批餐车之一。",
+      "description_zh": "大西部铁路公司在安大略省的汉密尔顿建起一家主力火车机车和旅客车厢工厂，机器车间 1854 年生产出第一台大火车机车；也是机车刹车系统的早期产地（车间主管 W.A.罗宾逊设计）；19 世纪 60 年代生产卧铺车厢，1867 年已建造有三层卧铺的豪华卧铺车厢，还引入了第一批餐车中的一种。",
+      "source_context": "james-goode、w-a-robinson 另卡；不建边。",
+      "gaps": "铂尔曼公司是否先于该车间引入卧铺车厢源文存疑（照录不取舍）。",
+      "confidence": "high",
+      "relations_note": "w-a-robinson（车间主管、刹车设计）候选 creation／雇佣谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "大西部铁路公司（Great Western Railway）",
+          "span": "L31",
+          "claim": "源文给出全名。",
+          "scope": "entity_identity_only",
+          "quote": "而大西部铁路公司（Great Western Railway）在安大略省的汉密尔顿建起了一家主力火车机车和旅客车厢工厂"
+        },
+        {
+          "name": "historical_context",
+          "value": "1854 年机器车间生产第一台大火车机车；机车刹车系统早期产地；19 世纪 60 年代生产卧铺车厢；1867 年建造豪华卧铺车厢并引入首批餐车之一。",
+          "span": "L31",
+          "claim": "源文给出经营史。",
+          "scope": "source_claim",
+          "quote": "1867年，大西部公司已在建造豪华卧铺车厢了，有着三层卧铺和带弹簧与棕毛床垫的舒适床榻。该公司还引入了第一批餐车中的一种"
+        }
+      ]
+    },
+    {
+      "slug": "james-goode",
+      "candidate_id": "james-goode-person",
+      "type": "person",
+      "title": "杰姆斯·古德",
+      "name_en": "James Goode",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L31",
+      "location": "第14章，`## ·加拿大`第六段",
+      "sentence_summary": "多伦多铸铁厂厂主（生卒年不详）；据 J.J.布朗所言第一台加拿大火车机车 1853 年建造于此。",
+      "description_zh": "J.J.布朗宣称，第一台加拿大火车机车于 1853 年建造于杰姆斯·古德（生卒年不详）的多伦多铸铁厂。",
+      "source_context": "「J.J.布朗」为转引史家，不立卡（其著作见书目 browncanadianhistory 卡）。",
+      "gaps": "生卒年不详（源文明示）。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选（转引史料）。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "多伦多铸铁厂厂主（生卒年不详）",
+          "span": "L31",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "第一台加拿大火车机车于1853年建造于杰姆斯·古德（James Goode，生卒年不详）的多伦多铸铁厂"
+        },
+        {
+          "name": "major_contributions",
+          "value": "其铸铁厂于 1853 年建造第一台加拿大火车机车（据 J.J.布朗宣称）。",
+          "span": "L31",
+          "claim": "源文转引给出。",
+          "scope": "source_claim",
+          "quote": "第一台加拿大火车机车于1853年建造于杰姆斯·古德（James Goode，生卒年不详）的多伦多铸铁厂"
+        }
+      ]
+    },
+    {
+      "slug": "w-a-robinson",
+      "candidate_id": "w-a-robinson-person",
+      "type": "person",
+      "title": "W.A.罗宾逊",
+      "name_en": "W.A. Robinson",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L31",
+      "location": "第14章，`## ·加拿大`第六段",
+      "sentence_summary": "大西部铁路公司车间主管（生卒年不详），设计了机车刹车系统。",
+      "description_zh": "大西部铁路公司也是机车刹车系统的早期产地，该系统由当时车间主管 W.A.罗宾逊（生卒年不详）设计。",
+      "source_context": "great-western-railway 另卡；关系候选在 B 批注入。",
+      "gaps": "生卒年不详（源文明示）。",
+      "confidence": "medium",
+      "relations_note": "great-western-railway 刹车系统 creation 候选（inferred_attributive）。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "大西部铁路公司车间主管（生卒年不详）",
+          "span": "L31",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "该系统由当时车间主管W.A.罗宾逊（W.A.Robinson，生卒年不详）设计"
+        },
+        {
+          "name": "major_contributions",
+          "value": "设计机车刹车系统（大西部铁路公司为该系统早期产地）。",
+          "span": "L31",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "该系统由当时车间主管W.A.罗宾逊（W.A.Robinson，生卒年不详）设计"
+        }
+      ]
+    },
+    {
+      "slug": "james-crossen",
+      "candidate_id": "james-crossen-person",
+      "type": "person",
+      "title": "杰姆斯·克罗森",
+      "name_en": "James Crossen",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L33",
+      "location": "第14章，`## ·加拿大`第七段",
+      "sentence_summary": "（1826—1890）19 世纪 60 年代中期起造货运车厢；1873 年其科堡车辆厂成加拿大最大木质客货车厢生产商；1879 年蒂利关税后兴旺。",
+      "description_zh": "杰姆斯·克罗森（1826—1890）在 60 年代中期开始建造运送铁矿石的货运车厢，利用自己铸铁工厂的资源结合附近木材资源制造车轮和其他金属部件；1873 年其新企业科堡车辆厂已日渐成为加拿大最大型的木质客运和货运车厢生产商；1878 年起建造头等客运车厢；1879 年蒂利关税法案限制进口后兴旺。",
+      "source_context": "cobourg-car-works 另卡；不建边。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "cobourg-car-works 创办 creation 候选（inferred_attributive）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1826—1890 年",
+          "span": "L33",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "杰姆斯·克罗森（James Crossen, 1826—1890年）开始建造货运车厢"
+        },
+        {
+          "name": "major_contributions",
+          "value": "60 年代中期起建造货运车厢；1873 年科堡车辆厂成加拿大最大木质客货车厢生产商；1878 年建造头等客运车厢。",
+          "span": "L33",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "到了1873年，克罗森的新企业——科堡车辆厂（Cobourg Car Works），已日渐成为加拿大最大型的木质客运 和货运车厢的生产商了"
+        }
+      ]
+    },
+    {
+      "slug": "cobourg-car-works",
+      "candidate_id": "cobourg-car-works-institution",
+      "type": "institution",
+      "title": "科堡车辆厂",
+      "name_en": "Cobourg Car Works",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L33",
+      "location": "第14章，`## ·加拿大`第七段",
+      "sentence_summary": "克罗森 1873 年前创立；加拿大最大木质客货车厢生产商；竞争对手为普尔曼与巴尼史密斯；1879 年蒂利关税后兴旺。",
+      "description_zh": "克罗森的新企业科堡车辆厂到 1873 年已日渐成为加拿大最大型的木质客运和货运车厢生产商；1878 年起建造头等客运车厢，竞争对手是普尔曼豪华车辆公司与巴尼史密斯车辆公司；1879 年加拿大政府通过蒂利关税法案限制进口后兴旺，因其产品可与美国竞争者媲美而价格更低。",
+      "source_context": "james-crossen 另卡（创办者）。",
+      "gaps": "源文未给确切创办年份（「到了1873年，克罗森的新企业」为间接表述）。",
+      "confidence": "high",
+      "relations_note": "james-crossen creation 候选。",
+      "fields": [
+        {
+          "name": "institution_type",
+          "value": "木质客运和货运车厢生产商",
+          "span": "L33",
+          "claim": "源文给出类型。",
+          "scope": "basic_fact",
+          "quote": "已日渐成为加拿大最大型的木质客运 和货运车厢的生产商了"
+        },
+        {
+          "name": "historical_context",
+          "value": "1878 年建造头等客运车厢；1879 年蒂利关税法案限制进口后兴旺，产品可与美国竞争者媲美而价格更低。",
+          "span": "L33",
+          "claim": "源文给出经营史。",
+          "scope": "source_claim",
+          "quote": "1879年，在加拿大政府通过蒂利关税法案并由此限制进口之后，科堡车辆厂兴旺起来"
+        }
+      ]
+    },
+    {
+      "slug": "pullman-palace-car-company",
+      "candidate_id": "pullman-palace-car-company-institution",
+      "type": "institution",
+      "title": "普尔曼豪华车辆公司",
+      "name_en": "Pullman Palace Car Company",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L33",
+      "location": "第14章，`## ·加拿大`第七段",
+      "sentence_summary": "美国头号车厢公司，科堡车辆厂 1878 年建造头等客运车厢时的竞争对手之一。",
+      "description_zh": "1878 年克罗森建造头等客运车厢，其竞争对手是那些头号美国公司——普尔曼豪华车辆公司与巴尼史密斯车辆公司。",
+      "source_context": "芝加哥铂尔曼公司另在 L31 提及（卧铺车厢引入先后存疑）；本卡不立 L31 内容。",
+      "gaps": "源文仅以竞争对手身份提及。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "institution_type",
+          "value": "美国头号车辆公司（源文称「头号美国公司」）",
+          "span": "L33",
+          "claim": "以源文称谓。",
+          "scope": "entity_identity_only",
+          "quote": "它的竞争对手是那些头号美国公司——普尔曼豪华车辆公司（Pullman Palace Car Company）与巴尼史密斯车辆公司"
+        }
+      ]
+    },
+    {
+      "slug": "henry-ruttan",
+      "candidate_id": "henry-ruttan-person",
+      "type": "person",
+      "title": "亨利·拉坦",
+      "name_en": "Henry Ruttan",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L35",
+      "location": "第14章，`## ·加拿大`第八段",
+      "sentence_summary": "（1792—1871）为火车车厢设计了早期空调系统，利用传统的水箱和散热器冷却空气。",
+      "description_zh": "加拿大的发明家亨利·拉坦（1792—1871）为火车车厢设计了早期的空调系统，利用传统的水箱和散热器冷却空气。1896 年一家铁路公司引进带玻璃瞭望圆顶的双层客车车厢（该公司后来成为加拿大国家铁路公司一部分），但这种车厢直到空调广泛使用后才变得实用。",
+      "source_context": "1896 年双层瞭望车厢的铁路公司未命名，不立卡。",
+      "gaps": "空调系统无作品名。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选（发明无作品卡）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1792—1871 年",
+          "span": "L35",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "亨利·拉坦（Henry Ruttan, 1792—1871年）为火车车厢设计了早期的空调系统"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为火车车厢设计早期空调系统，利用传统的水箱和散热器冷却空气。",
+          "span": "L35",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "他利用传统的水箱和散热器冷却空气"
+        }
+      ]
+    },
+    {
+      "slug": "rotary-snowplow",
+      "candidate_id": "rotary-snowplow-term",
+      "type": "term",
+      "title": "火车机车扶轮雪犁",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L37",
+      "location": "第14章，`## ·加拿大`第九段",
+      "sentence_summary": "基本专利 1869 年投入使用；莱斯利兄弟公司造出供 CPR 测试的工作模型；改进型带翻换式锄铲和排雪板或碎冰器；CPR 建更大型用于落基山。",
+      "description_zh": "火车机车扶轮雪犁的基本专利 1869 年投入使用，但安大略的莱斯利兄弟公司要造出 CPR 可以拿去测试的工作模型还得经过几个周期；一种带翻换式锄铲和排雪板或碎冰器的改进型模型首先试用于美国的火车机车，此后 CPR 建造更大的扶轮雪犁用于加拿大东部（车轮直径和部件需延长才能在落基山破冰除雪）。",
+      "source_context": "leslie-brothers 另卡；简化后成为旋转式清雪机（L55 提及，并入本卡语境）。",
+      "gaps": "英文原词源文未给。",
+      "confidence": "high",
+      "relations_note": "leslie-brothers／CPR 关系候选（B 批处理）。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "装于火车机车、用于破冰除雪的扶轮雪犁；基本专利 1869 年投入使用。",
+          "span": "L37",
+          "claim": "源文给出定义与年份。",
+          "scope": "source_claim",
+          "quote": "火车机车扶轮雪犁的基本专利是在1869年投入使用的"
+        },
+        {
+          "name": "historical_context",
+          "value": "莱斯利兄弟公司经几个周期造出工作模型；改进型首先试用于美国机车；CPR 建更大型用于加拿大东部与落基山。",
+          "span": "L37",
+          "claim": "源文给出应用史。",
+          "scope": "source_claim",
+          "quote": "此后，CPR建造了一些更大的扶轮雪犁，被用于加拿大东部的火车机车"
+        }
+      ]
+    },
+    {
+      "slug": "leslie-brothers",
+      "candidate_id": "leslie-brothers-institution",
+      "type": "institution",
+      "title": "莱斯利兄弟公司",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L37",
+      "location": "第14章，`## ·加拿大`第九段",
+      "sentence_summary": "安大略公司；造出供 CPR 测试的扶轮雪犁工作模型（经几个周期）。",
+      "description_zh": "安大略的莱斯利兄弟公司要造出 CPR 可以拿去测试的扶轮雪犁工作模型，还得经过几个周期。",
+      "source_context": "rotary-snowplow 另卡。",
+      "gaps": "源文未给英文原名与业务全貌。",
+      "confidence": "medium",
+      "relations_note": "rotary-snowplow creation 候选（inferred_attributive）。",
+      "fields": [
+        {
+          "name": "location",
+          "value": "安大略",
+          "span": "L37",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "但安大略的莱斯利兄弟公司要造出CPR可以拿去测试的工作模型还得要经过几个周期"
+        },
+        {
+          "name": "historical_context",
+          "value": "为扶轮雪犁造出供 CPR 测试的工作模型（经几个周期）。",
+          "span": "L37",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "但安大略的莱斯利兄弟公司要造出CPR可以拿去测试的工作模型还得要经过几个周期"
+        }
+      ]
+    },
+    {
+      "slug": "john-a-macdonald",
+      "candidate_id": "john-a-macdonald-person",
+      "type": "person",
+      "title": "约翰·A.麦克唐纳",
+      "name_en": "John A. MacDonald",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L39",
+      "location": "第14章，`## ·加拿大`第十段",
+      "sentence_summary": "保守党政府首脑；引入民族主义「发展方案」以发展加拿大工业生产替代进口，催生蒙特利尔－汉密尔顿走廊（后称加拿大制造业中心）。",
+      "description_zh": "为促进加拿大工业化，约翰·A.麦克唐纳的保守党政府引入民族主义的「发展方案」，以发展加拿大工业生产替代进口，使从西部和滨海区向中部运送原料比在原料产地生产商品更廉价；这正是蒙特利尔－汉密尔顿走廊得以发展、后来被称为加拿大制造业中心的原因。",
+      "source_context": "「格里普」讽刺画针对对象另见 john-bengough 卡（L118）。",
+      "gaps": "源文未给「发展方案」英文原词。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "保守党政府首脑（加拿大总理层面）",
+          "span": "L39",
+          "claim": "以源文称谓。",
+          "scope": "basic_fact",
+          "quote": "约翰·A.麦克唐纳（John A. MacDonald）的保守党政府引入了一种民族主义的“发展方案”"
+        },
+        {
+          "name": "major_contributions",
+          "value": "引入民族主义「发展方案」，以发展加拿大工业生产替代进口，催生蒙特利尔－汉密尔顿走廊（加拿大制造业中心）。",
+          "span": "L39",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "它使得从加拿大西部和滨海区向中部运送原料比在原料产地生产商品还要廉价，由此施惠于那里的工业生产"
+        }
+      ]
+    },
+    {
+      "slug": "wilfrid-laurier",
+      "candidate_id": "wilfrid-laurier-person",
+      "type": "person",
+      "title": "威尔弗里德·劳雷尔",
+      "name_en": "Wilfrid Laurier",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L41",
+      "location": "第14章，`## ·加拿大`第十一段",
+      "sentence_summary": "法裔加拿大人、1896—1911 年加拿大首相；执政期经济繁荣（小麦生产等）；1897—1911 年在伦敦国会会议上抵制减少加拿大自主权，促成「英联邦」概念。",
+      "description_zh": "1896 至 1911 年期间，法裔加拿大人威尔弗里德·劳雷尔任加拿大首相，经济繁荣来自各个方面（小麦生产等）。从 1897 年至 1911 年在英国举行的一系列国会会议上，他不断反对加拿大自主权的减少，对英帝国贪欲的抵制导致「英联邦」概念的形成（最终包括澳大利亚、新西兰、南非以及加拿大）；但未能在英语为主的国家为法国人划出令人满意的居住地。",
+      "source_context": "本段同提加拿大西部平原农民与农业机具（L41）；加拿大国家博览会政治含义见 L79。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "period",
+          "value": "1896—1911 年执政",
+          "span": "L41",
+          "claim": "源文给出执政期。",
+          "scope": "basic_fact",
+          "quote": "在 1896 至 1911 年期间，加拿大首相，法裔加拿大人威尔弗里德·劳雷尔（Wilfrid Laurier）执政期间"
+        },
+        {
+          "name": "major_contributions",
+          "value": "执政期经济繁荣（小麦生产等）；1897—1911 年在伦敦国会会议上抵制加拿大自主权减少，促成「英联邦」概念。",
+          "span": "L41",
+          "claim": "源文给出事迹（分两段，第二段见 L79 本卡并入）。",
+          "scope": "source_claim",
+          "quote": "如同在美国的中西部，加拿大西部平原省份的农民种植大片的小麦"
+        }
+      ]
+    },
+    {
+      "slug": "massey-company",
+      "candidate_id": "massey-company-institution",
+      "type": "institution",
+      "title": "梅西公司",
+      "name_en": "Massey",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L45",
+      "location": "第14章，`## ·加拿大`第十二段",
+      "sentence_summary": "1847 年建；初产犁耙；1851 年购凯旋式割草机与伯劳尔收割机制造权后飞速发展；后成加拿大最大农用设备生产商。",
+      "description_zh": "梅西是早期公司之一，最终成为加拿大最大的农用设备生产商。公司建于 1847 年，一开始生产犁、耙等简单工具，1851 年购买了凯旋式割草机和伯劳尔收割机两种美国产品的制造权后飞速发展。",
+      "source_context": "massey-harris（1891 合并后实体）另卡。",
+      "gaps": "「凯旋式割草机」「伯劳尔收割机」不另立卡（仅以制造权名义提及）。",
+      "confidence": "high",
+      "relations_note": "与 harris-company 合并候选（inferred_attributive，谓词缺口）。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1847 年",
+          "span": "L45",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "公司建于1847年，一开始生产的是犁、耙等简单工具"
+        },
+        {
+          "name": "historical_context",
+          "value": "1851 年购买凯旋式割草机和伯劳尔收割机两种美国产品制造权后飞速发展。",
+          "span": "L45",
+          "claim": "源文给出经营史。",
+          "scope": "source_claim",
+          "quote": "但在购买了两种美国产品的制造权后便得以飞速发展。那两种产品是凯旋式割草机和伯劳尔收割机，时间是在1851年"
+        }
+      ]
+    },
+    {
+      "slug": "massey-harris",
+      "candidate_id": "massey-harris-institution",
+      "type": "institution",
+      "title": "梅西-哈里斯公司",
+      "name_en": "Massey-Harris",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L47",
+      "location": "第14章，`## ·加拿大`第十三段",
+      "sentence_summary": "1891 年梅西与哈里斯合并而成；掌控加拿大农用机具产业大半；后收购帕特森-威斯纳、维里蒂股份、贝恩公司，多伦多总部整合生产；1888 年代理遍及全球。",
+      "description_zh": "1891 年梅西公司与其主要竞争对手哈里斯公司合并建立梅西-哈里斯公司，两家掌控加拿大农用机具产业大半；合并前后继续购买专利、收购公司（1891 年末收购帕特森-威斯纳、次年获维里蒂耕犁公司大量股份、1895 年收购贝恩公司）；19 世纪 80 年代起减少对美国专利依赖；到 1888 年在全世界设代理（南美洲、欧洲、俄罗斯、小亚细亚、南非和澳大利亚）。",
+      "source_context": "harris-company 开放式捆扎机另卡；paterson-wisner 另卡。",
+      "gaps": "「多伦多收割机割草机公司」为专利出售方，不立卡。",
+      "confidence": "high",
+      "relations_note": "合并（massey-company×harris）谓词缺口登记。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "梅西-哈里斯公司（Massey-Harris）",
+          "span": "L47",
+          "claim": "源文给出全名。",
+          "scope": "entity_identity_only",
+          "quote": "建立起梅西-哈里斯公司（Massey-Harris）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1891 年（合并）",
+          "span": "L47",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1891年，梅西公司与其主要竞争对手哈里斯公司合并，建立起梅西-哈里斯公司（Massey-Harris）"
+        },
+        {
+          "name": "historical_context",
+          "value": "1891 年末收购帕特森-威斯纳公司，掌控从播种到收获的全部农耕设备生产；1895 年收购贝恩公司；1888 年全球代理遍及南美洲、欧洲、俄罗斯、小亚细亚、南非和澳大利亚。",
+          "span": "L51",
+          "claim": "源文给出扩张史（L49/L51 同段并入）。",
+          "scope": "source_claim",
+          "quote": "到了1888年，公司在全世界都设有代理，包括南美洲、欧洲、俄罗斯、小亚细亚、南非和澳大利亚"
+        }
+      ]
+    },
+    {
+      "slug": "harris-open-tie-binder",
+      "candidate_id": "harris-open-tie-binder-work",
+      "type": "work",
+      "title": "开放式捆扎机",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L47",
+      "location": "第14章，`## ·加拿大`第十三段",
+      "sentence_summary": "哈里斯公司的革新之一，专为捆扎麦秆；在与梅西公司的竞赛中胜出，优于后部闭合式捆扎机。",
+      "description_zh": "哈里斯公司以自身的一些革新著称，例如专为捆扎麦秆的开放式捆扎机，它在与梅西公司的竞赛中胜出；其长处在于无论麦秆长度如何都可以对谷物进行切割，优于早先的后部闭合式捆扎机。",
+      "source_context": "harris-company 未另立卡（并入 massey-harris 叙事）；本卡挂其革新名下。",
+      "gaps": "源文未给英文原词与发明者个人。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选（发明者未指名）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "开放式捆扎机（源文无英文）",
+          "span": "L47",
+          "claim": "以内容指称。",
+          "scope": "entity_identity_only",
+          "quote": "哈里斯公司以自身的一些革新著称，例如专为捆扎麦秆的开放式捆扎机"
+        },
+        {
+          "name": "design_analysis",
+          "value": "无论麦秆长度如何都可以对谷物进行切割，优于早先的后部闭合式捆扎机。",
+          "span": "L47",
+          "claim": "源文给出设计长处。",
+          "scope": "source_claim",
+          "quote": "开放式捆扎机优于早先的后部闭合式捆扎机，其长处在于，无论麦秆的长度如何，它都可以对谷物进行切割"
+        }
+      ]
+    },
+    {
+      "slug": "paterson-wisner",
+      "candidate_id": "paterson-wisner-institution",
+      "type": "institution",
+      "title": "帕特森-威斯纳公司",
+      "name_en": "Paterson-Wisner",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L49",
+      "location": "第14章，`## ·加拿大`第十四段",
+      "sentence_summary": "由合并而来；梅西-哈里斯主要竞争对手；专事播种和耕耘机具；1891 年年末被梅西-哈里斯收购。",
+      "description_zh": "1891 年年末，合并数月之后，梅西-哈里斯收购了帕特森-威斯纳公司。这家公司也是合并而来的，曾是梅西-哈里斯主要竞争对手，专事播种和耕耘机具，使新近扩张的梅西-哈里斯公司掌控了从播种到收获的全部农耕设备的生产。",
+      "source_context": "massey-harris 另卡（收购方）；不建边。",
+      "gaps": "「帕特森-威斯纳」由哪两家合并源文未说。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "institution_type",
+          "value": "播种和耕耘机具生产商",
+          "span": "L49",
+          "claim": "源文给出类型。",
+          "scope": "basic_fact",
+          "quote": "帕特森-威斯纳公司专事播种和耕耘机具"
+        },
+        {
+          "name": "historical_context",
+          "value": "由合并而来；1891 年年末被梅西-哈里斯收购。",
+          "span": "L49",
+          "claim": "源文给出归属变化。",
+          "scope": "source_claim",
+          "quote": "1891年年末，在合并数月之后，梅西-哈里斯就收购了帕特森-威斯纳公司(Paterson-Wisner)"
+        }
+      ]
+    },
+    {
+      "slug": "samuel-mayfield",
+      "candidate_id": "samuel-mayfield-person",
+      "type": "person",
+      "title": "塞缪尔·梅菲尔德",
+      "name_en": "Samuel Mayfield",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L53",
+      "location": "第14章，`## ·加拿大`第十五段",
+      "sentence_summary": "（生卒年不详）生产的台球桌从美国样本仿制得来——19 世纪加拿大产品多衍生自美国专利的例证。",
+      "description_zh": "加拿大在 19 世纪生产的大多数产品都衍生于美国专利而非原创与发明：塞缪尔·梅菲尔德（生卒年不详）生产的台球桌从美国样本仿制得来；埃德加制造公司椅子的弹簧架同样如此（有纽约公司颁发的许可证）。",
+      "source_context": "edgar-manufacturing-company 同段另卡。",
+      "gaps": "生卒年不详（源文明示）。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "台球桌生产商（生卒年不详）",
+          "span": "L53",
+          "claim": "以源文内容称谓。",
+          "scope": "basic_fact",
+          "quote": "塞缪尔·梅菲尔德（Samuel Mayfield，生卒年不详）生产的台球桌是从美国样本仿制得来"
+        },
+        {
+          "name": "major_contributions",
+          "value": "生产仿美国样本的台球桌。",
+          "span": "L53",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "塞缪尔·梅菲尔德（Samuel Mayfield，生卒年不详）生产的台球桌是从美国样本仿制得来"
+        }
+      ]
+    },
+    {
+      "slug": "edgar-manufacturing-company",
+      "candidate_id": "edgar-manufacturing-company-institution",
+      "type": "institution",
+      "title": "埃德加制造公司",
+      "name_en": "Edgar Manufacturing Company",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L53",
+      "location": "第14章，`## ·加拿大`第十五段",
+      "sentence_summary": "生产的椅子弹簧架仿自美国，持有纽约一家公司颁发的许可证。",
+      "description_zh": "埃德加制造公司生产的椅子的弹簧架从美国仿制，他们还有纽约一家公司颁发的许可证——加拿大产品衍生自美国专利的又一例证。",
+      "source_context": "samuel-mayfield 同段另卡。",
+      "gaps": "发证纽约公司名称源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "products",
+          "value": "椅子（弹簧架仿自美国，持纽约公司许可证）",
+          "span": "L53",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "埃德加制造公司（Edgar Manufacturing Company）生产的椅子的弹簧架也是这样，他们还有纽约一家公司颁发的许可证"
+        }
+      ]
+    },
+    {
+      "slug": "canadian-cycle-and-motor-company",
+      "candidate_id": "canadian-cycle-and-motor-company-institution",
+      "type": "institution",
+      "title": "加拿大车轮与马达公司",
+      "name_en": "Canadian Cycle and Motor Company",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L53",
+      "location": "第14章，`## ·加拿大`第十五段",
+      "sentence_summary": "当时最大的自行车生产商（CCM）；吸纳四家小公司；1903 年收购一家失败的汽车生产商家当；1904 年开办罗素汽车公司。",
+      "description_zh": "加拿大自行车产业与美国同样成功，但所有加拿大车轮都以美国专利生产。当时最大的自行车生产商是加拿大车轮与马达公司（CCM），它吸纳了四家小公司，1903 年收购一家失败的汽车生产商的家当；1904 年开办设于多伦多的罗素汽车公司，一直生产自己的汽车直至 1916 年（图 14.02）。",
+      "source_context": "russell-motor-car-company 另卡。",
+      "gaps": "被收购汽车生产商名称源文未给。",
+      "confidence": "high",
+      "relations_note": "russell-motor-car-company 创办候选（inferred_attributive）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "加拿大车轮与马达公司（Canadian Cycle and Motor Company，简称CCM）",
+          "span": "L53",
+          "claim": "源文给出全名。",
+          "scope": "entity_identity_only",
+          "quote": "当时最大的自行车生产商是加拿大车轮与马达公司（Canadian Cycle and Motor Company，简称CCM）"
+        },
+        {
+          "name": "historical_context",
+          "value": "吸纳四家小公司；1903 年收购一家失败的汽车生产商家当；1904 年开办罗素汽车公司。",
+          "span": "L53",
+          "claim": "源文给出经营史。",
+          "scope": "source_claim",
+          "quote": "它吸纳了四家小公司，并且在1903年收购了一家失败的汽车生产商的家当。1904年，公司开办了设在多伦多的罗素汽车公司（Russell Motor Car Company）"
+        }
+      ]
+    },
+    {
+      "slug": "russell-motor-car-company",
+      "candidate_id": "russell-motor-car-company-institution",
+      "type": "institution",
+      "title": "罗素汽车公司",
+      "name_en": "Russell Motor Car Company",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L55",
+      "location": "第14章，`## ·加拿大`第十五段续（图 14.02）",
+      "sentence_summary": "CCM 1904 年设于多伦多；生产自己的汽车直至 1916 年（图 14.02：1910 年左右汽车）。",
+      "description_zh": "CCM 于 1904 年开办设在多伦多的罗素汽车公司，并一直生产自己的汽车，直至 1916 年（图 14.02 为罗素汽车公司生产的汽车，1910 年左右）。",
+      "source_context": "canadian-cycle-and-motor-company 另卡（母体）。",
+      "gaps": "图注仅给「罗素汽车公司生产的汽车，1910 年左右」。",
+      "confidence": "high",
+      "relations_note": "canadian-cycle-and-motor-company creation 候选。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1904 年（设于多伦多）",
+          "span": "L53",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1904年，公司开办了设在多伦多的罗素汽车公司（Russell Motor Car Company）"
+        },
+        {
+          "name": "historical_context",
+          "value": "一直生产自己的汽车直至 1916 年。",
+          "span": "L53",
+          "claim": "源文给出经营期。",
+          "scope": "basic_fact",
+          "quote": "并一直生产自己的汽车，直至1916年（图14.02）"
+        }
+      ]
+    },
+    {
+      "slug": "john-forbes",
+      "candidate_id": "john-forbes-person",
+      "type": "person",
+      "title": "约翰·福布斯",
+      "name_en": "John Forbes",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L55",
+      "location": "第14章，`## ·加拿大`第十六段",
+      "sentence_summary": "（生卒年不详）约 1854 年发明弹簧溜冰鞋，60 年代得到冰球运动员广泛采用。",
+      "description_zh": "加拿大原创产品中，约翰·福布斯（生卒年不详）在 1854 年左右发明了弹簧溜冰鞋，60 年代得到冰球运动员的广泛采用。",
+      "source_context": "rm-wanzer 同段另卡。",
+      "gaps": "生卒年不详（源文明示）。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选（发明无作品卡）。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "发明家（生卒年不详）",
+          "span": "L55",
+          "claim": "以源文内容称谓。",
+          "scope": "basic_fact",
+          "quote": "约 翰·福布斯（John Forbes，生卒年不详）发明了弹簧溜冰鞋"
+        },
+        {
+          "name": "major_contributions",
+          "value": "约 1854 年发明弹簧溜冰鞋，60 年代得到冰球运动员广泛采用。",
+          "span": "L55",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "在1854年左右，约 翰·福布斯（John Forbes，生卒年不详）发明了弹簧溜冰鞋，在60年代得到冰球运动员的广泛采用"
+        }
+      ]
+    },
+    {
+      "slug": "rm-wanzer",
+      "candidate_id": "rm-wanzer-person",
+      "type": "person",
+      "title": "R.M.万纳",
+      "name_en": "R.M. Wanzer",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L55",
+      "location": "第14章，`## ·加拿大`第十六段",
+      "sentence_summary": "（约 1818—1900）1860 年移民安大略汉密尔顿；创制万纳灯；1858 年起产缝纫机、1861 年周产 1,000 台；1889 年前已产百万台以上「小万纳」（1862 年投产）；1892 年公司破产。",
+      "description_zh": "R.M.万纳（约 1818—1900）是 1860 年移民到安大略省汉密尔顿的美国人。他创制火苗很旺、可用于烹调和照明的万纳灯，据说还制作出加拿大第一台缝纫机；1858 年开始生产缝纫机，1861 年周产量达 1,000 台，机器在几次国际展览会上获奖；1889 年之前已生产一百多万台自主型号「小万纳」（1862 年投产）；1892 年万纳公司破产停业。",
+      "source_context": "wanzer-lamp、wanzer-sewing-machine 另卡；立足辛格与惠勒威尔森制造原理（两公司复用 ch13 卡）。",
+      "gaps": "生卒「约 1818—1900」照录。",
+      "confidence": "high",
+      "relations_note": "wanzer-lamp／wanzer-sewing-machine creation 候选（A 批注入）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约 1818—1900 年",
+          "span": "L55",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "R.M.万纳(R.M.Wanzer,约1818—1900年)是一位在1860年移民到安大略省汉密尔顿的美国人"
+        },
+        {
+          "name": "nationality",
+          "value": "美国人（1860 年移民安大略省汉密尔顿）",
+          "span": "L55",
+          "claim": "源文给出。",
+          "scope": "basic_fact",
+          "quote": "是一位在1860年移民到安大略省汉密尔顿的美国人"
+        },
+        {
+          "name": "major_contributions",
+          "value": "创制万纳灯；据说制作加拿大第一台缝纫机；1858 年起生产缝纫机、1861 年周产 1,000 台；1889 年前产百万台以上「小万纳」。",
+          "span": "L55",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "他创制了一种灯具，名为万纳灯，火苗很旺，足以用于烹调和照明。据说万纳还制作出加拿大第一台缝纫机"
+        }
+      ]
+    },
+    {
+      "slug": "wanzer-lamp",
+      "candidate_id": "wanzer-lamp-work",
+      "type": "work",
+      "title": "万纳灯",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L55",
+      "location": "第14章，`## ·加拿大`第十六段",
+      "sentence_summary": "万纳创制的灯具，火苗很旺，足以用于烹调和照明。",
+      "description_zh": "万纳创制了一种灯具，名为万纳灯，火苗很旺，足以用于烹调和照明。",
+      "source_context": "rm-wanzer 另卡（创制者）。",
+      "gaps": "源文未给英文原词。",
+      "confidence": "high",
+      "relations_note": "rm-wanzer creation 候选。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "万纳灯（源文无英文）",
+          "span": "L55",
+          "claim": "以内容指称。",
+          "scope": "entity_identity_only",
+          "quote": "他创制了一种灯具，名为万纳灯，火苗很旺，足以用于烹调和照明"
+        },
+        {
+          "name": "design_analysis",
+          "value": "火苗很旺，足以用于烹调和照明。",
+          "span": "L55",
+          "claim": "源文给出功能。",
+          "scope": "source_claim",
+          "quote": "名为万纳灯，火苗很旺，足以用于烹调和照明"
+        }
+      ]
+    },
+    {
+      "slug": "wanzer-sewing-machine",
+      "candidate_id": "wanzer-sewing-machine-work",
+      "type": "work",
+      "title": "小万纳缝纫机",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L55",
+      "location": "第14章，`## ·加拿大`第十六段（图 14.03）",
+      "sentence_summary": "万纳公司自主型号（1862 年投产）；立足辛格与惠勒威尔森制造原理但有革新；1889 年前产逾百万台；图 14.03 为 1870 年左右万纳缝纫机。",
+      "description_zh": "万纳公司原先的缝纫机立足于辛格公司及惠勒威尔森公司的制造原理，但做了革新；1889 年之前已生产一百多万台自主型号的缝纫机，名为小万纳，该型缝纫机于 1862 年投入生产（图 14.03：万纳缝纫机，1870 年左右）。",
+      "source_context": "rm-wanzer 另卡；singer-company、wheeler-wilson-company 复用 ch13 卡。",
+      "gaps": "「小万纳」英文原词源文未给。",
+      "confidence": "high",
+      "relations_note": "rm-wanzer creation 候选。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "小万纳（万纳公司自主型号缝纫机）",
+          "span": "L55",
+          "claim": "源文给出名。",
+          "scope": "entity_identity_only",
+          "quote": "公司已生产出一百多万台自主型号的缝纫机，名为小万纳"
+        },
+        {
+          "name": "date",
+          "value": "1862 年投入生产；图 14.03 为 1870 年左右",
+          "span": "L55",
+          "claim": "源文与图注给出。",
+          "scope": "basic_fact",
+          "quote": "该型缝纫机于1862年投入生产（图14.03）"
+        },
+        {
+          "name": "cultural_context",
+          "value": "立足辛格公司及惠勒威尔森公司制造原理，但做了革新；机器在几次国际展览会上获奖。",
+          "span": "L55",
+          "claim": "源文给出技术脉络。",
+          "scope": "source_claim",
+          "quote": "万纳公司原先的缝纫机立足于美国公司的制造原理，包括辛格公司(Singer)以及惠勒威尔森公司(Wheeler and Wilson)，但他们也做了一些革新"
+        }
+      ]
+    },
+    {
+      "slug": "canadian-national-exhibition",
+      "candidate_id": "canadian-national-exhibition-institution",
+      "type": "institution",
+      "title": "多伦多工业展览会／加拿大国家博览会",
+      "name_en": "Canadian National Exhibition",
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L76",
+      "location": "第14章，`## ·加拿大`第十七段",
+      "sentence_summary": "19 世纪 50 年代起地区性博览会（金斯顿农业博览会等轮流举办）；1878 年多伦多主办吸引逾 10 万参观者；1879 年起多伦多为永久主办地；后成每年一次的加拿大国家博览会。",
+      "description_zh": "19 世纪 50 年代，加拿大的手工艺和装饰艺术在一些地区性博览会展出（如安大略省的金斯顿农业博览会，在安大略省不同城市轮流举办）。1878 年多伦多主办该博览会，共吸引 100,000 多名参观者；组织者游说各方使多伦多成为永久主办地，自 1879 年后实施；起初的多伦多工业展览会后来成为每年举办一次的加拿大国家博览会。加拿大直到 1967 年才举办世界性博览会（蒙特利尔博览会）。",
+      "source_context": "金斯顿农业博览会不另立卡（轮值展会之一）。",
+      "gaps": "源文未给 1878 年前展会总名。",
+      "confidence": "high",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1879 年起多伦多为永久主办地；前身为 19 世纪 50 年代起的地区性博览会",
+          "span": "L77",
+          "claim": "源文给出沿革。",
+          "scope": "basic_fact",
+          "quote": "游说各方，使多伦多成为永久主办地，自1879年后实施"
+        },
+        {
+          "name": "historical_context",
+          "value": "1878 年多伦多主办吸引 100,000 多名参观者；后成每年一次的加拿大国家博览会，充当各类产品（工艺和美术、农产品和工业产品）的秀场；加拿大 1967 年才办世界性博览会（蒙特利尔）。",
+          "span": "L77",
+          "claim": "源文给出沿革与职能。",
+          "scope": "source_claim",
+          "quote": "起初的多伦多工业展览会后来成为加拿大国家博览会，每年举办一次（图14.04）。加拿大直到1967年才举办了世界性博览会，这就是蒙特利尔博览会"
+        }
+      ]
+    },
+    {
+      "slug": "toronto-industrial-exhibition-prize-list",
+      "candidate_id": "toronto-industrial-exhibition-prize-list-work",
+      "type": "work",
+      "title": "多伦多工业展览会获奖名册封面",
+      "name_en": null,
+      "doc_id": "world-design-history-ch14",
+      "chapter_id": "ch14",
+      "citation": "《世界设计史》第14章，L76",
+      "location": "第14章，`## ·加拿大`第十七段（图 14.04）",
+      "sentence_summary": "图 14.04：多伦多工业展览会获奖名册封面，1885 年（Canadian National Exhibition Archives 藏）。",
+      "description_zh": "图 14.04 为多伦多工业展览会获奖名册封面（1885 年），版权信息 Canadian National Exhibition Archives, Prize List Collection, 1885。",
+      "source_context": "canadian-national-exhibition 另卡；书影页不立卡。",
+      "gaps": "设计者源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "多伦多工业展览会获奖名册封面（源文无正式作品名）",
+          "span": "L76",
+          "claim": "以图注内容指称。",
+          "scope": "entity_identity_only",
+          "quote": "图 14.04: 多伦多工业展览会，获奖名册封面，1885 年。"
+        },
+        {
+          "name": "date",
+          "value": "1885 年",
+          "span": "L76",
+          "claim": "图注给出。",
+          "scope": "bibliographic_fact",
+          "quote": "图 14.04: 多伦多工业展览会，获奖名册封面，1885 年。"
+        }
+      ]
+    }
+  ]
+}

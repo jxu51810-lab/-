@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知识图谱 · 早期设计与文明的形成</title>
+<style>
+  :root{
+    --ink:#12233d; --navy:#17365d; --navy2:#2a5c96; --blue:#3d7ab8;
+    --blue-soft:#dce9f6; --line:#b9cde3; --hair:#e3ebf4;
+    --bg:#f2f5fa; --card:#ffffff; --muted:#6b7f99; --aux:#b8792e;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+    background:var(--bg); color:var(--ink); display:flex; flex-direction:column; overflow:hidden;
+  }
+  header{padding:12px 20px 0; flex:0 0 auto}
+  .titlerow{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap}
+  h1{font-size:19px; margin:0; letter-spacing:.5px; font-weight:600}
+  .sub{font-size:12px; color:var(--muted)}
+  .stats{display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--muted); margin:6px 0 9px}
+  .stats b{color:var(--navy); font-weight:600}
+
+  .toolbar{display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:7px 10px;
+    background:var(--card); border:1px solid var(--hair); border-radius:8px}
+  .search{position:relative}
+  .search input{width:230px; padding:6px 10px 6px 28px; font-size:12px; color:var(--ink);
+    border:1px solid var(--line); border-radius:6px; background:#fbfcfe; outline:none}
+  .search input:focus{border-color:var(--blue); box-shadow:0 0 0 3px rgba(61,122,184,.12)}
+  .search svg{position:absolute; left:8px; top:7px; width:14px; height:14px; stroke:var(--muted); fill:none; stroke-width:1.6}
+  .toggles{display:flex; gap:11px; font-size:12px; color:#33506f; flex-wrap:wrap}
+  .toggles label{display:flex; align-items:center; gap:5px; cursor:pointer; user-select:none}
+  .toggles input{accent-color:var(--blue); width:13px; height:13px; cursor:pointer}
+  .btn{font-size:12px; padding:5px 11px; border-radius:6px; cursor:pointer;
+    border:1px solid var(--line); background:#fff; color:#33506f}
+  .btn:hover{border-color:var(--blue); color:var(--blue)}
+  .btn.on{background:var(--blue-soft); border-color:var(--blue); color:var(--navy)}
+  .legend{display:flex; gap:15px; font-size:11.5px; color:var(--muted); padding:6px 2px 8px; flex-wrap:wrap}
+  .legend i{display:inline-block; width:24px; height:0; border-top-width:1.5px; margin-right:6px; vertical-align:3px}
+
+  main{flex:1 1 auto; display:flex; min-height:0; padding:0 20px}
+  #stage{position:relative; flex:1 1 auto; min-width:0; background:
+      radial-gradient(circle at 1px 1px, #dae3ef 1px, transparent 0) 0 0/22px 22px, var(--card);
+    border:1px solid var(--hair); border-radius:8px; overflow:hidden; cursor:grab}
+  #stage.dragging{cursor:grabbing}
+  svg{width:100%; height:100%; display:block; touch-action:none}
+  .node{cursor:pointer}
+  .node text{pointer-events:none; user-select:none}
+  .dim{opacity:.14}
+  .hl .box{stroke:#d08a2e; stroke-width:2.2}
+  .toggle rect{fill:#eef4fb; stroke:#bcd3ea; stroke-width:1}
+  .toggle text{fill:#2a5c96; font-weight:600}
+  .toggle:hover rect{fill:#dceaf8; stroke:var(--blue)}
+
+  aside{flex:0 0 318px; margin-left:14px; background:var(--card); border:1px solid var(--hair);
+    border-radius:8px; padding:15px 15px 20px; overflow-y:auto; font-size:12.5px; line-height:1.66}
+  aside h2{font-size:15px; margin:0 0 6px; color:var(--navy)}
+  aside h3{font-size:12px; margin:15px 0 5px; color:var(--muted); font-weight:600; letter-spacing:.4px}
+  aside p{margin:0 0 7px}
+  .hint{color:var(--muted); font-size:12px}
+  .badge{display:inline-block; padding:1px 7px; border-radius:20px; font-size:11px;
+    background:var(--blue-soft); color:var(--navy2); margin:0 4px 4px 0}
+  .kv{display:grid; grid-template-columns:76px 1fr; gap:3px 8px; font-size:12px; margin:0}
+  .kv dt{color:var(--muted)}
+  .kv dd{margin:0; color:#20364f; word-break:break-word}
+  .reledge{border-left:2px solid var(--line); padding:3px 0 3px 9px; margin:0 0 7px}
+  .reledge .p{color:var(--navy2); font-weight:600}
+  .reledge .s{color:var(--muted); font-size:11px}
+  .link{color:var(--blue); cursor:pointer; text-decoration:none; border-bottom:1px dotted var(--blue)}
+  .muted{color:var(--muted)}
+  code{font-family:"Cascadia Code",Consolas,monospace; font-size:11.5px; background:#eef3f9; padding:0 3px; border-radius:3px}
+
+  footer{flex:0 0 auto; padding:7px 20px 11px; font-size:11.5px; color:var(--muted)}
+  footer .unmounted{background:var(--card); border:1px dashed var(--line); border-radius:6px; padding:5px 10px; display:inline-block}
+  .zoomtag{position:absolute; right:10px; bottom:8px; font-size:11px; color:var(--muted);
+    background:rgba(255,255,255,.86); border:1px solid var(--hair); border-radius:5px; padding:2px 7px}
+  .stagefoot{position:absolute; left:12px; bottom:8px; font-size:11px; color:var(--muted);
+    background:rgba(255,255,255,.9); border:1px dashed var(--line); border-radius:5px; padding:2px 8px}
+</style>
+</head>
+<body>
+<header>
+  <div class="titlerow">
+    <h1>知识图谱 · 早期设计与文明的形成</h1>
+    <span class="sub">my-agent 本地知识库 · <span id="chapRange">全部章节</span> · 数据生成于 <span id="genDate"></span></span>
+  </div>
+  <div class="stats" id="stats"></div>
+
+  <div class="toolbar">
+    <div class="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      <input id="q" type="search" placeholder="搜索知识元、类型、主题…">
+    </div>
+    <div class="toggles">
+      <label><input type="checkbox" id="tgEdge" checked> 正式关系</label>
+      <label><input type="checkbox" id="tgMember" checked> 主题归属</label>
+      <label><input type="checkbox" id="tgAux" checked> 辅助归属</label>
+      <label><input type="checkbox" id="tgLayer" checked> 层级挂接</label>
+    </div>
+    <button class="btn" id="btnExpand">全部展开</button>
+    <button class="btn" id="btnFit">重置视图</button>
+  </div>
+
+  <div class="legend">
+    <span><i style="border-top:1.5px solid var(--navy); opacity:.75"></i>正式关系</span>
+    <span><i style="border-top:1.5px dashed #9db9d6"></i>主题归属</span>
+    <span><i style="border-top:1.5px dotted var(--aux)"></i>辅助归属（跨主题）</span>
+    <span><i style="border-top:1px solid #cfdcea"></i>层级挂接</span>
+    <span class="muted">每个主题默认列 8 张，点下方「+N」展开全部 · 主题分多行排布，拖空白处可上下查看 · 滚轮缩放 · 点节点看详情</span>
+  </div>
+</header>
+
+<main>
+  <div id="stage">
+    <svg id="svg"><g id="vp"></g></svg>
+    <div class="zoomtag" id="zoomtag">100%</div>
+    <div class="stagefoot" id="stagefoot"></div>
+  </div>
+  <aside id="panel"></aside>
+</main>
+
+<footer><span class="unmounted" id="unmounted"></span></footer>
+
+<script>
+const DATA = /*__DATA__*/;
+
+// 标题跟着 Domain 走：第 4 章入库时 domain 改名，硬编码的 <title>/<h1> 会留在旧名上
+document.title = `知识图谱 · ${DATA.domain.title}`;
+// 章节范围从数据派生：第 4 章入库后此处自动变成「第 1–4 章」，不再写死
+(() => {
+  const el = document.getElementById("chapRange");
+  const chs = (DATA.stats && DATA.stats.chapters) || [];
+  if (!el || !chs.length) return;
+  const nums = chs.map(c => parseInt(String(c).replace(/\D/g, ""), 10)).filter(n => !isNaN(n));
+  if (!nums.length) { el.textContent = "全部章节"; return; }
+  const lo = Math.min(...nums), hi = Math.max(...nums);
+  el.textContent = lo === hi ? `第 ${lo} 章` : `第 ${lo}–${hi} 章`;
+})();
+document.addEventListener("DOMContentLoaded", () => {
+  const h1 = document.querySelector("#side h1, h1");
+  if (h1) h1.textContent = `知识图谱 · ${DATA.domain.title}`;
+});
+
+const TYPE_LABEL = {term:"术语",person:"人物",work:"作品",place:"地点",procedure:"工艺",
+  publication:"出版物",event:"事件",culture:"文化",polity:"政体",institution:"机构"};
+const TYPE_COLOR = {term:"#7a8fa6",person:"#c2703f",work:"#8a6fae",place:"#4f8f6a",
+  procedure:"#a8863c",publication:"#2f7f8f",event:"#b4574f",culture:"#7a9a3d",
+  polity:"#4a6fa5",institution:"#8a5a7a"};
+// 主题顺序从结构层派生：dimension → theme → topic 的声明顺序。
+// 原先这里是一份写死的 7 项清单，第 4 章新增 9 个主题后，分层视图只画得出前 7 个，
+// 而页眉仍显示 16 —— 计数与画面不一致却都不报错。
+const TOPIC_ORDER = (() => {
+  const order = [];
+  for (const d of DATA.dimensions || []) {
+    for (const th of d.members || []) {
+      const theme = (DATA.themes || []).find(x => x.id === th.id);
+      if (!theme) continue;
+      for (const tp of theme.members || []) if (!order.includes(tp.id)) order.push(tp.id);
+    }
+  }
+  for (const t of DATA.topics) if (!order.includes(t.id)) order.push(t.id);
+  return order;
+})();
+
+const NS = "http://www.w3.org/2000/svg";
+const svg = document.getElementById("svg");
+const vp = document.getElementById("vp");
+const stage = document.getElementById("stage");
+
+const topics = TOPIC_ORDER.map(id => DATA.topics.find(t => t.id === id)).filter(Boolean);
+const cardById = Object.fromEntries(DATA.cards.map(c => [c.id, c]));
+const topicById = Object.fromEntries(DATA.topics.map(t => [t.id, t]));
+const primaryOf = DATA.primary;
+
+// 每张卡只在其「主归属」主题下列出，避免跨主题卡被重复写入坐标
+for (const t of DATA.topics){
+  t.members = t.members.filter(m => cardById[m.id] && primaryOf[m.id] === t.id);
+}
+
+const SHOW = 8;
+const CW = 134, ROW_H = 40, COL_GAP = 18, CLUSTER_GAP = 38;
+const state = { expanded: new Set(), selected: null };
+const geometry = {};
+let VW = 0, VH = 0;
+
+function visibleMembers(t){
+  return state.expanded.has(t.id) ? t.members : t.members.slice(0, SHOW);
+}
+
+/* ---------- 布局 ---------- */
+// 多行排布：16 个主题若排成一行，按宽适配后字号会被压到不可读（约 35%）。
+// 每行 TREES_PER_ROW 个主题，纵向堆叠，并按「行内最高一列」决定行高（展开后可能超过 8 行）。
+const TREES_PER_ROW = 8;
+const BAND_HEAD = 212;   // 行内：主题框到首行卡片的距离
+const BAND_TAIL = 62;    // 行尾留白（展开按钮 + 行间距）
+const BAND_REF = BAND_HEAD + SHOW * ROW_H + BAND_TAIL;   // 单行标准高度，用于默认缩放
+const MAX_BAND_W = 1720; // 行宽上限：只按「每行 8 个」切会让宽主题扎堆的行宽到 2800+，默认缩放被压到 54%
+
+// 主题框宽度：成员超过 SHOW 个就横向再起一列，最少 156 宽
+function topicBoxWidth(t){
+  const mem = visibleMembers(t);
+  const cols = Math.max(1, Math.ceil(mem.length / SHOW));
+  return { cols, gridW: cols * CW + (cols - 1) * COL_GAP, bw: Math.max(cols * CW + (cols - 1) * COL_GAP, 156) };
+}
+
+// 分行：每行至多 TREES_PER_ROW 个题目，且行宽不超过 MAX_BAND_W（至少放 1 个，否则宽主题会独占一行空转）。
+// 只按个数切的时候，第 6 章 42 个主题里有一行恰好挤了 3 个三列主题，行宽 2816，整张图默认缩放到 54%，文字难读。
+function packRows(){
+  const rows = [];
+  let cur = [], curW = 44;
+  for (const t of topics){
+    const { bw } = topicBoxWidth(t);
+    if (cur.length && (cur.length >= TREES_PER_ROW || curW + bw + CLUSTER_GAP > MAX_BAND_W)){
+      rows.push(cur); cur = []; curW = 44;
+    }
+    cur.push(t); curW += bw + CLUSTER_GAP;
+  }
+  if (cur.length) rows.push(cur);
+  return rows;
+}
+
+function layout(){
+  for (const c of DATA.cards){ c.x = null; c.y = null; }
+  geometry.topics = {};
+  let bandTop = 0, maxX = 0;
+
+  for (const rowTopics of packRows()){
+    const rowsInBand = Math.max(1, ...rowTopics.map(t => Math.min(visibleMembers(t).length, SHOW)));
+    let x = 44;
+
+    for (const t of rowTopics){
+      const mem = visibleMembers(t);
+      const { gridW, bw } = topicBoxWidth(t);
+      const cx = x + bw / 2;
+      const startX = cx - gridW / 2;
+      const topicY = bandTop + 140, cardTop = bandTop + BAND_HEAD;
+
+      mem.forEach((m, k) => {
+        const c = cardById[m.id];
+        c.x = startX + Math.floor(k / SHOW) * (CW + COL_GAP) + CW / 2;
+        c.y = cardTop + (k % SHOW) * ROW_H;
+        c.role = m.role;
+      });
+
+      const toggleY = cardTop + Math.min(mem.length, SHOW) * ROW_H + 8;
+      geometry.topics[t.id] = { x: cx, y: topicY, w: bw, gridW, toggleY, bandTop };
+      x += bw + CLUSTER_GAP;
+    }
+
+    maxX = Math.max(maxX, x - CLUSTER_GAP);
+    bandTop += BAND_HEAD + rowsInBand * ROW_H + BAND_TAIL;
+  }
+
+  VW = maxX + 44;
+  VH = bandTop + 16;
+  geometry.domain = { x: VW / 2, y: 34 };
+}
+
+/* ---------- 绘制 ---------- */
+function el(name, attrs = {}, parent = vp){
+  const e = document.createElementNS(NS, name);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  parent.appendChild(e);
+  return e;
+}
+const layer = {};
+for (const id of ["layer-line","layer-member","layer-aux","layer-edge","layer-node"]){
+  const g = document.createElementNS(NS, "g");
+  g.setAttribute("id", id);
+  vp.appendChild(g);
+  layer[id] = g;
+}
+const lineEls = [];
+const nodeEls = {};
+
+function curve(x1,y1,x2,y2){
+  const dy = Math.max(26, Math.abs(y2 - y1) * 0.34);
+  return `M${x1},${y1} C${x1},${y1 + dy} ${x2},${y2 - dy} ${x2},${y2}`;
+}
+function truncate(s, n){ return s.length > n ? s.slice(0, n) + "…" : s; }
+
+function drawLinks(){
+  for (const t of topics){
+    const tp = geometry.topics[t.id];
+    // 多行布局：第一行直连；其余行沿「左侧留白」下行，再在行间空隙横移到目标列。
+    // 不能从领域框直接垂直下穿 —— 那条主干会从第一行的主题框和卡片中间穿过。
+    const d = tp.bandTop > 0
+      ? `M${geometry.domain.x - 122},${geometry.domain.y} H14 V${tp.bandTop - 30} H${tp.x} V${tp.y - 19}`
+      : `M${geometry.domain.x},${geometry.domain.y + 22} L${tp.x},${tp.y - 19}`;
+    const p = el("path", {
+      d,
+      fill: "none", stroke: "#cfdcea", "stroke-width": 1
+    }, layer["layer-line"]);
+    lineEls.push({ el: p, kind: "level", s: "__domain", t: t.id });
+  }
+  for (const t of topics){
+    const tp = geometry.topics[t.id];
+    visibleMembers(t).forEach((m, i) => {
+      const c = cardById[m.id];
+      // 起点沿主题节点下沿左右交替偏移，避免多条线重叠成一根竖线
+      const fan = (i % 3 - 1) * 34;
+      const p = el("path", {
+        d: curve(tp.x + fan, tp.y + 16, c.x, c.y - 12),
+        fill: "none", stroke: "#9db9d6", "stroke-width": 1, "stroke-dasharray": "3 3", opacity: .55
+      }, layer["layer-member"]);
+      lineEls.push({ el: p, kind: "member", s: t.id, t: m.id });
+    });
+  }
+  const visible = new Set();
+  for (const t of topics) visibleMembers(t).forEach(m => visible.add(m.id));
+  for (const a of DATA.aux){
+    if (!visible.has(a.ku)) continue;
+    const tp = geometry.topics[a.topic]; const c = cardById[a.ku];
+    if (!tp || !c || c.x == null) continue;
+    const p = el("path", {
+      d: curve(tp.x, tp.y + 19, c.x, c.y - 12),
+      fill: "none", stroke: "#b8792e", "stroke-width": 1, "stroke-dasharray": "1.5 3.5", opacity: .7
+    }, layer["layer-aux"]);
+    lineEls.push({ el: p, kind: "aux", s: a.topic, t: a.ku });
+  }
+  for (const e of DATA.edges){
+    const s = cardById[e.s], o = cardById[e.o];
+    if (!s || !o || s.x == null || o.x == null) continue;
+    const p = el("path", {
+      d: curve(s.x, s.y + 10, o.x, o.y - 10),
+      fill: "none", stroke: "#17365d", "stroke-width": 1.1, opacity: .34
+    }, layer["layer-edge"]);
+    p.setAttribute("data-edge", e.id);
+    lineEls.push({ el: p, kind: "edge", s: e.s, t: e.o });
+  }
+}
+
+function drawNodes(){
+  const d = geometry.domain;
+  const gD = el("g", { class: "node", "data-id": DATA.domain.id, "data-kind": "domain" }, layer["layer-node"]);
+  el("rect", { class: "box", x: d.x - 122, y: d.y - 22, width: 244, height: 44, rx: 10, fill: "#17365d" }, gD);
+  el("text", { x: d.x, y: d.y + 5, "text-anchor": "middle", "font-size": 14,
+    "font-weight": 600, fill: "#fff" }, gD).textContent = DATA.domain.title;
+  nodeEls[DATA.domain.id] = { g: gD, kind: "domain", data: DATA.domain };
+
+  for (const t of topics){
+    const p = geometry.topics[t.id];
+    const g = el("g", { class: "node", "data-id": t.id, "data-kind": "topic" }, layer["layer-node"]);
+    el("rect", { class: "box", x: p.x - 78, y: p.y - 19, width: 156, height: 38, rx: 8, fill: "#2a5c96" }, g);
+    el("text", { x: p.x, y: p.y + 2, "text-anchor": "middle", "font-size": 10.8,
+      "font-weight": 600, fill: "#fff" }, g).textContent = truncate(t.title, 13);
+    el("text", { x: p.x, y: p.y + 14.5, "text-anchor": "middle", "font-size": 8.6,
+      fill: "#c9dcf0" }, g).textContent = t.members.length + " 张";
+    nodeEls[t.id] = { g, kind: "topic", data: t };
+
+    const rest = t.members.length - visibleMembers(t).length;
+    if (rest > 0 || state.expanded.has(t.id)){
+      const gT = el("g", { class: "node toggle", "data-id": t.id, "data-kind": "toggle" }, layer["layer-node"]);
+      const label = state.expanded.has(t.id) ? `− 收起（${t.members.length}）` : `+${rest} 展开`;
+      const w = Math.max(74, label.length * 7.4 + 12);
+      el("rect", { x: p.x - w / 2, y: p.toggleY - 9, width: w, height: 19, rx: 9 }, gT);
+      el("text", { x: p.x, y: p.toggleY + 3.6, "text-anchor": "middle", "font-size": 9.2 }, gT)
+        .textContent = label;
+      nodeEls["toggle:" + t.id] = { g: gT, kind: "toggle", data: t };
+    }
+  }
+
+  for (const c of DATA.cards){
+    if (c.x == null) continue;
+    const g = el("g", { class: "node", "data-id": c.id, "data-kind": "card" }, layer["layer-node"]);
+    el("circle", { class: "box", cx: c.x - CW / 2 + 4, cy: c.y + 1, r: 3.6,
+      fill: TYPE_COLOR[c.type] || "#999" }, g);
+    el("text", { x: c.x - CW / 2 + 13, y: c.y - 2, "font-size": 10.2,
+      fill: "#1d3350" }, g).textContent = truncate(c.title.replace(/（.*?）/g, ""), 15);
+    el("text", { x: c.x - CW / 2 + 13, y: c.y + 11, "font-size": 8.4,
+      fill: "#8b9cb0" }, g).textContent =
+      (TYPE_LABEL[c.type] || c.type) + " · " + String(c.span || "").split("、")[0];
+    nodeEls[c.id] = { g, kind: "card", data: c };
+  }
+}
+
+function render(){
+  for (const k in layer) layer[k].innerHTML = "";
+  lineEls.length = 0;
+  for (const k in nodeEls) delete nodeEls[k];
+  layout();
+  drawLinks();
+  drawNodes();
+  applyToggles();
+  applyFilter();
+  if (state.selected) select(state.selected); else panelDefault();
+}
+
+/* ---------- 视图变换 ---------- */
+let scale = 1, tx = 0, ty = 0;
+function apply(){
+  vp.setAttribute("transform", `translate(${tx},${ty}) scale(${scale})`);
+  document.getElementById("zoomtag").textContent = Math.round(scale * 100) + "%";
+}
+function fit(){
+  const r = stage.getBoundingClientRect();
+  // 两个约束同时成立才算合理默认：
+  // ① 横向不溢出（否则右侧被裁）；② 至少完整放下一整行主题（否则连一屏都读不完整）。
+  // 剩下的行靠拖动查看 —— 把 16 个主题硬塞进一屏会压到约 35%，文字不可读。
+  const byW = r.width / VW * 0.96;
+  const byBand = (r.height - 16) / BAND_REF;
+  scale = Math.max(0.2, Math.min(1.34, byW, byBand));
+  tx = (r.width - VW * scale) / 2;
+  ty = VH * scale <= r.height - 8 ? (r.height - VH * scale) / 2 : 10;
+  apply();
+}
+function zoomAt(cx, cy, factor){
+  const ns = Math.max(0.2, Math.min(2.6, scale * factor));
+  const k = ns / scale;
+  tx = cx - (cx - tx) * k; ty = cy - (cy - ty) * k; scale = ns; apply();
+}
+
+/* ---------- 交互 ---------- */
+let drag = null, pendingToggle = null;
+svg.addEventListener("wheel", ev => {
+  ev.preventDefault();
+  const r = stage.getBoundingClientRect();
+  zoomAt(ev.clientX - r.left, ev.clientY - r.top, ev.deltaY < 0 ? 1.12 : 0.89);
+}, { passive: false });
+
+svg.addEventListener("pointerdown", ev => {
+  const tg = ev.target.closest("[data-kind='toggle']");
+  if (tg){ pendingToggle = tg.dataset.id; stage.classList.remove("dragging"); return; }
+  const nodeEl = ev.target.closest(".node");
+  if (nodeEl){
+    const id = nodeEl.dataset.id;
+    const obj = cardById[id] || geometry.topics[id];
+    if (!obj) return;
+    drag = { mode: "node", id, sx: ev.clientX, sy: ev.clientY, ox: obj.x, oy: obj.y, moved: false };
+  } else {
+    drag = { mode: "pan", sx: ev.clientX, sy: ev.clientY, ox: tx, oy: ty, moved: false };
+    stage.classList.add("dragging");
+  }
+  svg.setPointerCapture(ev.pointerId);
+});
+
+svg.addEventListener("pointermove", ev => {
+  if (!drag) return;
+  const dx = ev.clientX - drag.sx, dy = ev.clientY - drag.sy;
+  if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true;
+  if (drag.mode === "pan"){ tx = drag.ox + dx; ty = drag.oy + dy; apply(); return; }
+
+  const obj = cardById[drag.id] || geometry.topics[drag.id];
+  const n = nodeEls[drag.id];
+  if (!obj || !n) return;
+  obj.x = drag.ox + dx / scale; obj.y = drag.oy + dy / scale;
+  const ts = n.g.querySelectorAll("text");
+  if (n.kind === "card"){
+    const dot = n.g.querySelector("circle.box");
+    if (dot){ dot.setAttribute("cx", obj.x - CW / 2 + 4); dot.setAttribute("cy", obj.y + 1); }
+    ts[0].setAttribute("x", obj.x - CW / 2 + 13); ts[0].setAttribute("y", obj.y - 2);
+    ts[1].setAttribute("x", obj.x - CW / 2 + 13); ts[1].setAttribute("y", obj.y + 11);
+  } else {
+    const rect = n.g.querySelector("rect.box");
+    if (rect){ rect.setAttribute("x", obj.x - 78); rect.setAttribute("y", obj.y - 19); }
+    ts.forEach(t => t.setAttribute("x", obj.x));
+    ts[0].setAttribute("y", obj.y + 2); ts[1].setAttribute("y", obj.y + 14.5);
+  }
+  updateLines();
+});
+
+function updateLines(){
+  for (const l of lineEls){
+    const a = l.s === "__domain" ? geometry.domain : (cardById[l.s] || geometry.topics[l.s]);
+    const b = cardById[l.t] || geometry.topics[l.t];
+    if (!a || !b || a.x == null || b.x == null) continue;
+    let d;
+    if (l.kind === "level") d = `M${a.x},${a.y + 22} L${b.x},${b.y - 19}`;
+    else if (l.kind === "edge") d = curve(a.x, a.y + 10, b.x, b.y - 10);
+    else d = curve(a.x, a.y + 19, b.x, b.y - 12);
+    l.el.setAttribute("d", d);
+  }
+}
+
+svg.addEventListener("pointerup", () => {
+  if (pendingToggle){
+    const id = pendingToggle; pendingToggle = null;
+    state.expanded.has(id) ? state.expanded.delete(id) : state.expanded.add(id);
+    state.selected = id;
+    render(); fit();
+    return;
+  }
+  if (!drag) return;
+  const d = drag; drag = null;
+  stage.classList.remove("dragging");
+  if (d.mode === "node" && !d.moved) select(d.id);
+  else if (d.mode === "pan" && !d.moved) select(null);
+});
+
+/* ---------- 详情面板 ---------- */
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, c =>
+  ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+function panelDefault(){
+  const scopes = {};
+  DATA.edges.forEach(e => { const k = e.scope || "未标"; scopes[k] = (scopes[k] || 0) + 1; });
+  const scopeTxt = Object.entries(scopes).map(([k,v]) => `${k} ${v}`).join(" · ");
+  document.getElementById("panel").innerHTML = `
+    <h2>选择一个节点</h2>
+    <p class="hint">上方按研究主题排列知识元；每个主题默认列 8 张，点「+N」展开。同一知识元若属于多个主题，跨主题的额外归属用点线标出。</p>
+    <p class="hint">主题归属只用于导航，<b>不代表知识元之间相互引用或结论相互支撑</b>。真正的关系只由「正式关系」那 ${DATA.stats.edges} 条边承载，而它们的宣示强度并不相同：</p>
+    <p class="hint">${esc(scopeTxt)}</p>
+    <h3>本库口径</h3>
+    <p class="hint">${DATA.stats.cards} 张知识元全部为单源 <code>source_backed</code>，没有一张升到 <code>partially_verified</code> 或 <code>externally_verified</code>。${DATA.stats.aux} 条辅助归属是同一张卡进了第二个主题，不是新证据。</p>
+    <p class="hint">未被任何主题收录：<b>${DATA.stats.unmounted}</b> 张（结构层由 <code>check_structure</code> 强制全覆盖）。</p>`;
+}
+
+function highlightEdges(id){
+  for (const l of lineEls){
+    if (l.kind !== "edge") continue;
+    const on = id && (l.s === id || l.t === id);
+    l.el.setAttribute("opacity", on ? ".95" : (id ? ".1" : ".34"));
+    l.el.setAttribute("stroke-width", on ? "2" : "1.1");
+  }
+}
+
+function select(id){
+  document.querySelectorAll(".node.hl").forEach(n => n.classList.remove("hl"));
+  state.selected = id;
+  highlightEdges(id);
+  if (!id){ panelDefault(); return; }
+  (nodeEls[id] || nodeEls["toggle:" + id])?.g.classList.add("hl");
+
+  const panel = document.getElementById("panel");
+
+  if (topicById[id]){
+    const t = topicById[id];
+    const themes = DATA.themes.filter(th => th.members.some(m => m.id === id));
+    const dims = DATA.dimensions.filter(d => themes.some(th => d.members.some(m => m.id === th.id)));
+    panel.innerHTML = `
+      <h2>${esc(t.title)}</h2>
+      <div><span class="badge">研究主题</span><span class="badge">${t.members.length} 张知识元</span></div>
+      <h3>研究问题</h3><p>${esc(t.research_question || "—")}</p>
+      <h3>所属</h3>
+      <dl class="kv">
+        <dt>主题群</dt><dd>${themes.map(x => esc(x.title)).join("、") || "—"}</dd>
+        <dt>分析轴</dt><dd>${dims.map(x => esc(x.title)).join("、") || "—"}</dd>
+        <dt>领域</dt><dd>${esc(DATA.domain.title)}</dd>
+      </dl>
+      <h3>成员（${t.members.length}）</h3>
+      ${t.members.map(m => {
+        const c = cardById[m.id];
+        return c ? `<p><a class="link" data-goto="${esc(m.id)}">${esc(c.title)}</a>
+          <span class="muted">· ${esc(TYPE_LABEL[c.type] || c.type)} · ${esc(m.role)}</span></p>` : "";
+      }).join("")}
+      <h3>操作</h3>
+      <p><a class="link" data-expand="${esc(id)}">${state.expanded.has(id) ? "收起此主题" : "展开此主题"}</a></p>`;
+    return;
+  }
+
+  if (id === DATA.domain.id){
+    panel.innerHTML = `
+      <h2>${esc(DATA.domain.title)}</h2>
+      <div><span class="badge">领域</span><span class="badge">${DATA.stats.dimensions} 条分析轴</span>
+        <span class="badge">${DATA.stats.themes} 个主题群</span><span class="badge">${DATA.stats.topics} 个研究主题</span></div>
+      <p class="hint">本库唯一的领域节点。它下接 ${DATA.stats.dimensions} 条分析轴，再分 ${DATA.stats.themes} 个主题群、${DATA.stats.topics} 个研究主题。</p>
+      <h3>分析轴</h3>
+      ${DATA.dimensions.map(d => `<p>${esc(d.title)} <span class="muted">· ${d.members.length} 个主题群</span></p>`).join("")}
+      <h3>主题群</h3>
+      ${DATA.themes.map(th => `<p>${esc(th.title)}</p>`).join("")}`;
+    return;
+  }
+
+  const c = cardById[id];
+  if (!c){ panelDefault(); return; }
+  const ts = DATA.topics.filter(t => t.members.some(m => m.id === id));
+  const auxTopics = DATA.aux.filter(a => a.ku === id).map(a => topicById[a.topic]).filter(Boolean);
+  const out = DATA.edges.filter(e => e.s === id);
+  const inc = DATA.edges.filter(e => e.o === id);
+  panel.innerHTML = `
+    <h2>${esc(c.title)}</h2>
+    <div>
+      <span class="badge" style="background:${TYPE_COLOR[c.type]}1a; color:${TYPE_COLOR[c.type]}">${esc(TYPE_LABEL[c.type] || c.type)}</span>
+      <span class="badge">${esc(c.evidence_status)}</span>
+      <span class="badge">confidence ${esc(c.confidence)}</span>
+    </div>
+    ${c.name_en ? `<p class="muted" style="margin-top:2px">${esc(c.name_en)}</p>` : ""}
+    <h3>记载边界</h3>
+    <dl class="kv">
+      <dt>来源</dt><dd>${esc(c.span)}</dd>
+      <dt>证据行</dt><dd>${c.evidence_count} 条</dd>
+      <dt>来源数</dt><dd>单源</dd>
+      <dt>建立</dt><dd>${esc(c.created)}${c.updated !== c.created ? " · 改 " + esc(c.updated) : ""}</dd>
+    </dl>
+    ${c.desc ? `<h3>描述</h3><p>${esc(c.desc)}</p>` : ""}
+    <h3>所属主题（${ts.length}${auxTopics.length ? " + " + auxTopics.length + " 辅助" : ""}）</h3>
+    ${ts.map(t => {
+      const m = t.members.find(x => x.id === id);
+      return `<p><a class="link" data-goto="${esc(t.id)}">${esc(t.title)}</a>
+        <span class="muted">· ${esc(m.role)}</span></p>`;
+    }).join("") || `<p class="muted">未挂载任何主题</p>`}
+    ${auxTopics.map(t => `<p class="muted">↳ 辅助归属：${esc(t.title)}</p>`).join("")}
+    <h3>正式关系（${out.length + inc.length}）</h3>
+    ${out.map(e => {
+      const o = cardById[e.o];
+      return `<div class="reledge"><span class="p">—${esc(e.p)}→</span>
+        <a class="link" data-goto="${esc(e.o)}">${esc(o ? o.title : e.o)}</a>
+        <div class="s">${esc(e.scope || "")} · ${esc(e.confidence)} · ${esc(e.span)}</div></div>`;
+    }).join("")}
+    ${inc.map(e => {
+      const s = cardById[e.s];
+      return `<div class="reledge"><span class="p">←${esc(e.p)}—</span>
+        <a class="link" data-goto="${esc(e.s)}">${esc(s ? s.title : e.s)}</a>
+        <div class="s">${esc(e.scope || "")} · ${esc(e.confidence)} · ${esc(e.span)}</div></div>`;
+    }).join("")}
+    ${out.length + inc.length === 0
+      ? `<p class="muted">无正式关系。本库 ${DATA.stats.edges} 条边集中在少数卡上，多数卡目前只有主题归属、没有关系边——这是已知的内容层缺口，不是显示问题。</p>`
+      : ""}`;
+}
+
+document.getElementById("panel").addEventListener("click", ev => {
+  const goto = ev.target.closest("[data-goto]");
+  if (goto){
+    const id = goto.dataset.goto;
+    const p = cardById[id] ? primaryOf[id] : null;
+    if (p && !state.expanded.has(p)){ state.expanded.add(p); render(); fit(); }
+    select(id);
+    return;
+  }
+  const ex = ev.target.closest("[data-expand]");
+  if (ex){
+    const id = ex.dataset.expand;
+    state.expanded.has(id) ? state.expanded.delete(id) : state.expanded.add(id);
+    render(); fit();
+  }
+});
+
+/* ---------- 搜索与开关 ---------- */
+const q = document.getElementById("q");
+function matchCard(c, kw){
+  return [c.title, c.name_en, TYPE_LABEL[c.type], c.type, c.id].join(" ").toLowerCase().includes(kw);
+}
+function applyFilter(){
+  const kw = q.value.trim().toLowerCase();
+  const hits = new Set();
+  if (kw){
+    // 命中若落在被折叠的主题里，先展开该主题，否则搜到了也看不见
+    let need = false;
+    for (const c of DATA.cards){
+      if (matchCard(c, kw)){
+        const p = primaryOf[c.id];
+        if (p && !state.expanded.has(p)){ state.expanded.add(p); need = true; }
+      }
+    }
+    if (need){ render(); fit(); return; }
+    for (const c of DATA.cards){
+      if (matchCard(c, kw)){ hits.add(c.id); if (primaryOf[c.id]) hits.add(primaryOf[c.id]); }
+    }
+    for (const t of DATA.topics){
+      if ([t.title, t.research_question].join(" ").toLowerCase().includes(kw)) hits.add(t.id);
+    }
+  }
+  for (const [id, n] of Object.entries(nodeEls)){
+    if (n.kind === "toggle") continue;
+    n.g.classList.toggle("dim", kw ? !hits.has(id) : false);
+  }
+  for (const l of lineEls){
+    if (kw){
+      const on = hits.has(l.s) || hits.has(l.t);
+      l.el.style.opacity = on ? .8 : .04;
+    } else {
+      l.el.style.opacity = l.kind === "level" ? 1 : (l.kind === "edge" ? .34 : (l.kind === "aux" ? .7 : .75));
+    }
+  }
+}
+q.addEventListener("input", applyFilter);
+
+function applyToggles(){
+  layer["layer-edge"].style.display = document.getElementById("tgEdge").checked ? "" : "none";
+  layer["layer-member"].style.display = document.getElementById("tgMember").checked ? "" : "none";
+  layer["layer-aux"].style.display = document.getElementById("tgAux").checked ? "" : "none";
+  layer["layer-line"].style.display = document.getElementById("tgLayer").checked ? "" : "none";
+}
+["tgEdge","tgMember","tgAux","tgLayer"].forEach(id =>
+  document.getElementById(id).addEventListener("change", applyToggles));
+
+document.getElementById("btnFit").addEventListener("click", fit);
+document.getElementById("btnExpand").addEventListener("click", ev => {
+  const allOpen = topics.every(t => state.expanded.has(t.id));
+  state.expanded.clear();
+  if (!allOpen) topics.forEach(t => state.expanded.add(t.id));
+  ev.target.classList.toggle("on", !allOpen);
+  ev.target.textContent = allOpen ? "全部展开" : "全部收起";
+  render(); fit();
+});
+
+/* ---------- 启动 ---------- */
+document.getElementById("genDate").textContent = DATA.generated;
+document.getElementById("stats").innerHTML = `
+  <span><b>${DATA.stats.cards}</b> 张知识元</span>
+  <span><b>${DATA.stats.topics}</b> 个研究主题</span>
+  <span><b>${DATA.stats.themes}</b> 个主题群</span>
+  <span><b>${DATA.stats.dimensions}</b> 条分析轴</span>
+  <span><b>${DATA.stats.domains}</b> 个领域</span>
+  <span><b>${DATA.stats.edges}</b> 条正式关系</span>
+  <span><b>${DATA.stats.memberships}</b> 条主题归属</span>
+  <span><b>${DATA.stats.aux}</b> 条辅助归属</span>
+  <span><b>${DATA.stats.evidence_rows}</b> 行证据</span>`;
+const unmountedTxt = DATA.stats.unmounted === 0
+  ? `尚未挂载主题的知识元：<b>0</b>　·　结构层已全覆盖（check_structure 强制）`
+  : `尚未挂载主题的知识元：<b>${DATA.stats.unmounted}</b>`;
+document.getElementById("stagefoot").innerHTML = unmountedTxt;
+document.getElementById("unmounted").innerHTML = DATA.stats.unmounted === 0
+  ? `数据全部来自 my-agent/knowledge 的卡片、结构层与关系层文件；节点位置为语义分区，不代表数值距离。`
+  : `尚有 ${DATA.stats.unmounted} 张卡未被任何主题收录。`;
+
+render();
+panelDefault();
+fit();
+</script>
+</body>
+</html>

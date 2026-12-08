@@ -1,0 +1,10 @@
+# 证据表：Turkey in the Great Exhibition of 1851
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-turan-turkey-great-exhibition-1851-001 | units/publications/turan-turkey-great-exhibition-1851 | title_original | world-design-history-ch15 | L690 | Turan, Gülname, “Turkey in the Great Exhibition of 1851,” Design Issues 25, no. 1 (Winter 2009). | bibliographic_fact | book_world-design-history | — |
+| evd-turan-turkey-great-exhibition-1851-002 | units/publications/turan-turkey-great-exhibition-1851 | publication_type | world-design-history-ch15 | L690 | Turan, Gülname, “Turkey in the Great Exhibition of 1851,” Design Issues 25, no. 1 (Winter 2009). | entity_identity_only | book_world-design-history | — |
+| evd-turan-turkey-great-exhibition-1851-003 | units/publications/turan-turkey-great-exhibition-1851 | chicago_citation | world-design-history-ch15 | L690 | Turan, Gülname, “Turkey in the Great Exhibition of 1851,” Design Issues 25, no. 1 (Winter 2009). | bibliographic_fact | book_world-design-history | — |
+| evd-turan-turkey-great-exhibition-1851-004 | units/publications/turan-turkey-great-exhibition-1851 | bibliographic_boundary | world-design-history-ch15 | L690 | Turan, Gülname, “Turkey in the Great Exhibition of 1851,” Design Issues 25, no. 1 (Winter 2009). | entity_identity_only | book_world-design-history | — |
+| evd-turan-turkey-great-exhibition-1851-005 | units/publications/turan-turkey-great-exhibition-1851 | publisher | world-design-history-ch15 | L690 | Turan, Gülname, “Turkey in the Great Exhibition of 1851,” Design Issues 25, no. 1 (Winter 2009). | bibliographic_fact | book_world-design-history | — |
+| evd-turan-turkey-great-exhibition-1851-006 | units/publications/turan-turkey-great-exhibition-1851 | publication_year | world-design-history-ch15 | L690 | Turan, Gülname, “Turkey in the Great Exhibition of 1851,” Design Issues 25, no. 1 (Winter 2009). | bibliographic_fact | book_world-design-history | — |

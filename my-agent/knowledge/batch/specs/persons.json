@@ -1,0 +1,296 @@
+{
+  "cards": [
+    {
+      "slug": "croesus",
+      "candidate_id": "croesus-person",
+      "type": "person",
+      "title": "克利萨斯王（Croesus）",
+      "name_en": "Croesus",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L63",
+      "location": "第2章，美索不达米亚，吕底亚铸币段落",
+      "sentence_summary": "克利萨斯王是公元前560—546年在位的吕底亚国王；其统治时期铸造了最早的硬币之一，币面为牛与狮子面对面。",
+      "description_zh": "克利萨斯王（Croesus）是源文所述的吕底亚国王，统治时期为公元前560—546年；其统治时期铸造了最早的硬币之一，币面描绘牛与狮子面对面。狮子是否代表他本人，源文只作推测。[S1，L63]",
+      "description_en": "Croesus was the Lydian king dated by the source to 560–546 BCE; coins from his reign are among the earliest, showing a bull and a lion facing each other. The source only suggests that the lion may represent Croesus himself. [S1, L63]",
+      "source_context": "源文在讨论硬币作为价值符号时提到克利萨斯王，并用图2.04说明币面图像。",
+      "gaps": "生卒、登基过程、其他事迹与货币制度细节均未载；狮子象征为推测。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与吕底亚、图2.04金币等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Croesus",
+          "span": "L63",
+          "claim": "克利萨斯王的原文名为 Croesus。",
+          "scope": "basic_fact",
+          "quote": "吕底亚国王克利萨斯王（Croesus）"
+        },
+        {
+          "name": "occupation",
+          "value": "吕底亚国王",
+          "span": "L63",
+          "claim": "克利萨斯王是吕底亚国王。",
+          "scope": "basic_fact",
+          "quote": "吕底亚国王克利萨斯王（Croesus）"
+        },
+        {
+          "name": "period",
+          "value": "公元前560—公元前546年（源文所给铸币/统治时期）",
+          "span": "L63",
+          "claim": "克利萨斯王的统治时期为公元前560—公元前546年。",
+          "scope": "basic_fact",
+          "quote": "公元前560年到公元前546年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "其统治时期铸造了最早的硬币之一，币面描绘牛与狮子面对面。",
+          "span": "L63",
+          "claim": "克利萨斯王统治时期铸造了最早的硬币之一，币面描绘牛与狮子面对面。",
+          "scope": "source_claim",
+          "quote": "它描绘了一头牛和一头狮子面对面的情景（图2.04）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "狮子是否代表克利萨斯王仅为源文推测；生卒与其他事迹未载。",
+          "span": "L63",
+          "claim": "源文只说狮子可能是克利萨斯王自己的代表，未作断定。",
+          "scope": "source_claim",
+          "quote": "这两只动物在一起的含义还未明确，但狮子可能是代表克利萨斯王自己"
+        }
+      ]
+    },
+    {
+      "slug": "ahiram",
+      "candidate_id": "ahiram-person",
+      "type": "person",
+      "title": "阿希雷姆（Ahiram）",
+      "name_en": "Ahiram",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L119、L124",
+      "location": "第2章，腓尼基，阿希雷姆石棺段落",
+      "sentence_summary": "阿希雷姆是比布鲁斯国王，其石棺刻有现存最早的腓尼基字母，石棺可追溯至公元前11世纪。",
+      "description_zh": "阿希雷姆（Ahiram）是源文所述的比布鲁斯国王；其石棺刻有现存最早的腓尼基字母，铭文可追溯至公元前11世纪（图2.06）。在位年代与事迹未载。[S1，L119、L124]",
+      "description_en": "Ahiram was the king of Byblos according to the source; his sarcophagus bears the earliest surviving Phoenician alphabet inscription, dated to the eleventh century BCE (fig. 2.06). The source does not give his reign dates or other deeds. [S1, L119, L124]",
+      "source_context": "源文用阿希雷姆石棺说明腓尼基字母的最早实物例证；图注另给石棺年代为公元前10世纪。",
+      "gaps": "在位年代、政治事迹、生卒均未载；石棺年代在图注与正文之间有差异。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与阿希雷姆石棺、腓尼基字母等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Ahiram（阿希雷姆）",
+          "span": "L124",
+          "claim": "国王名为 Ahiram（阿希雷姆）。",
+          "scope": "basic_fact",
+          "quote": "比布鲁斯（Byblos）国王阿希雷姆（Ahiram）"
+        },
+        {
+          "name": "occupation",
+          "value": "比布鲁斯国王",
+          "span": "L124",
+          "claim": "阿希雷姆是比布鲁斯国王。",
+          "scope": "basic_fact",
+          "quote": "比布鲁斯（Byblos）国王阿希雷姆（Ahiram）"
+        },
+        {
+          "name": "period",
+          "value": "公元前11世纪（石棺铭文年代，不等于在位年代）",
+          "span": "L124",
+          "claim": "阿希雷姆石棺上的铭文可追溯至公元前11世纪。",
+          "scope": "source_claim",
+          "quote": "它可以追溯到公元前11世纪（图2.06）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "仅由石棺铭文语境提及；在位年代与事迹未载。",
+          "span": "L124",
+          "claim": "源文只由石棺铭文语境提到阿希雷姆，未给在位年代或事迹。",
+          "scope": "source_claim",
+          "quote": "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上"
+        }
+      ]
+    },
+    {
+      "slug": "tutankhamen",
+      "candidate_id": "tutankhamen-person",
+      "type": "person",
+      "title": "图坦卡蒙（Tutankhamen）",
+      "name_en": "Tutankhamen",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L148",
+      "location": "第2章，埃及，皇室家具与图坦卡蒙段落",
+      "sentence_summary": "图坦卡蒙是统治新王朝（公元前1333—1323年）的法老；其陵墓于1922年被发现，出土大量家具与物品。",
+      "description_zh": "图坦卡蒙（Tutankhamen）是源文所述新王朝的法老，统治时期为公元前1333—1323年；其陵墓于1922年被发现，出土大量家具与其他物品。本章只在家具与随葬品语境中提到他。[S1，L148]",
+      "description_en": "Tutankhamen was a pharaoh of the New Kingdom dated by the source to 1333–1323 BCE; his tomb, discovered in 1922, contained abundant furniture and other objects. The chapter mentions him only in the context of furniture and burial goods. [S1, L148]",
+      "source_context": "源文在讨论埃及皇室家具风格延续时提到图坦卡蒙的统治年代与陵墓发现。",
+      "gaps": "政治事迹、生卒、王位继承等未载；不能由随葬品反推完整生平。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与图坦卡蒙木质王座、折叠椅等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Tutankhamen（图坦卡蒙）",
+          "span": "L148",
+          "claim": "法老名为 Tutankhamen（图坦卡蒙）。",
+          "scope": "basic_fact",
+          "quote": "法老图坦卡蒙（Tutankhamen）"
+        },
+        {
+          "name": "occupation",
+          "value": "法老",
+          "span": "L148",
+          "claim": "图坦卡蒙是法老。",
+          "scope": "basic_fact",
+          "quote": "法老图坦卡蒙（Tutankhamen）统治的新王朝（公元前1333—公元前1323年）"
+        },
+        {
+          "name": "period",
+          "value": "公元前1333—公元前1323年",
+          "span": "L148",
+          "claim": "图坦卡蒙的统治时期为公元前1333—公元前1323年。",
+          "scope": "basic_fact",
+          "quote": "公元前1333—公元前1323年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "其陵墓于1922年被发现，出土大量家具与其他物品。",
+          "span": "L148",
+          "claim": "图坦卡蒙陵墓于1922年被发现，内有大量家具和其他物品。",
+          "scope": "basic_fact",
+          "quote": "于1922年发现的图坦卡蒙陵墓中满是家具和其他物品"
+        },
+        {
+          "name": "research_boundary",
+          "value": "本章只涉及其统治年代、陵墓发现与随葬家具；政治事迹未载。",
+          "span": "L148",
+          "claim": "源文只在皇室家具语境中提到图坦卡蒙，未展开政治事迹。",
+          "scope": "source_claim",
+          "quote": "在王后赫特弗瑞丝生活的第四王朝（公元前2686—公元前2613年）和法老图坦卡蒙（Tutankhamen）统治的新王朝（公元前1333—公元前1323年）之间的千年时间里，皇室家具的风格基本没有变化"
+        }
+      ]
+    },
+    {
+      "slug": "sarah-allan",
+      "candidate_id": "sarah-allan-person",
+      "type": "person",
+      "title": "莎拉·艾兰（Sarah Allan）",
+      "name_en": "Sarah Allan",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L220、L222、L224、L290",
+      "location": "第2章，中国，夏商周与二里头段落；文献综述",
+      "sentence_summary": "莎拉·艾兰是研究中国早期文明的学者，对夏朝存在提出争议，并解释二里头城市结构与青铜器用途；其2007年文章见文献综述。",
+      "description_zh": "莎拉·艾兰（Sarah Allan）是源文引用的学者，被称为“艾兰教授”。她对夏朝的存在提出争议，认为商朝是考古发现能证实存在的第一个朝代；她还解释二里头城市结构与部分青铜器的用途。其2007年文章《二里头和中国文明的形成：新的范例》见文献综述。[S1，L220、L222、L224、L290]",
+      "description_en": "Sarah Allan is a scholar cited by the source and referred to as “Professor Allan.” She disputes the existence of the Xia dynasty, arguing that the Shang is the first dynasty archaeologically attested, and she interprets Erlitou's urban structure and the use of some bronzes. Her 2007 article “Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm” appears in the bibliography. [S1, L220, L222, L224, L290]",
+      "source_context": "源文在讨论夏朝争议、二里头城市结构与青铜器用途时引用艾兰；文献综述另列其文章。",
+      "gaps": "本章只转述其观点，未展开论证；中文译名在正文与文献综述中分别作“艾兰/艾伦”。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与夏朝、商朝、二里头文化等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Sarah Allan（莎拉·艾兰/艾伦）",
+          "span": "L220",
+          "claim": "学者原文名为 Sarah Allan，正文译作莎拉·艾兰。",
+          "scope": "basic_fact",
+          "quote": "莎拉·艾兰（Sarah Allan）"
+        },
+        {
+          "name": "occupation",
+          "value": "学者/教授（源文称“艾兰教授”）",
+          "span": "L220",
+          "claim": "源文称其为“艾兰教授”，属于学者身份。",
+          "scope": "source_claim",
+          "quote": "艾兰教授认为"
+        },
+        {
+          "name": "major_contributions",
+          "value": "对夏朝存在提出争议，主张商朝是考古能证实的第一个朝代；解释二里头城市结构与部分青铜器用途。",
+          "span": "L220",
+          "claim": "艾兰对夏朝存在提出争议，并认为商朝是考古发现能证实存在的第一个朝代。",
+          "scope": "source_claim",
+          "quote": "诸多学者如莎拉·艾兰（Sarah Allan）对夏朝的存在还有很大争议，艾兰教授认为，商朝即夏商周年表工程中推断年代为公元前1600到公元前1046年的时期，是考古发现能证实存在的第一个朝代"
+        },
+        {
+          "name": "key_publications",
+          "value": "《二里头和中国文明的形成：新的范例》，Journal of Asian Studies 66, no. 2 (May 2007)。",
+          "span": "L290",
+          "claim": "艾兰2007年5月在 Journal of Asian Studies 66卷2期发表《二里头和中国文明的形成：新的范例》。",
+          "scope": "bibliographic_fact",
+          "quote": "莎拉·艾伦（Sarah Allan）的文章《二里头和中国文明的形成：新的范例》（“Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm”）发表于2007年5月的《亚洲研究期刊》（Journal of Asian Studies）第66期第二卷上"
+        },
+        {
+          "name": "research_boundary",
+          "value": "本章只转述其观点，未展开论证；中译名在正文与文献综述中不一致。",
+          "span": "L290",
+          "claim": "同一章正文作“艾兰”，文献综述作“艾伦”，译名不一致。",
+          "scope": "source_claim",
+          "quote": "莎拉·艾伦（Sarah Allan）"
+        }
+      ]
+    },
+    {
+      "slug": "qin-shihuang",
+      "candidate_id": "qin-shihuang-person",
+      "type": "person",
+      "title": "秦始皇",
+      "name_en": "Qin Shi Huang",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L266",
+      "location": "第2章，中国汉字",
+      "sentence_summary": "源文只提到秦始皇在公元前2世纪统一文字。",
+      "description_zh": "秦始皇是源文在中国汉字段落提到的统治者；源文只记载他在公元前2世纪统一文字。其生卒、其他事迹与统一文字的具体过程未载。[S1，L266]",
+      "description_en": "Qin Shi Huang is mentioned in the source's section on Chinese writing; the source records only that he unified writing in the second century BCE. His dates, other deeds, and the details of the unification are not given. [S1, L266]",
+      "source_context": "源文在说明中国各地字体差异与秦统一文字时提到秦始皇。",
+      "gaps": "除“统一文字”外，生卒、即位、其他政策与统一过程均未载。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与小篆、秦朝等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "秦始皇",
+          "span": "L266",
+          "claim": "源文称其为秦始皇。",
+          "scope": "basic_fact",
+          "quote": "直到公元前2世纪秦始皇统一文字"
+        },
+        {
+          "name": "occupation",
+          "value": "未载（源文只称秦始皇，未说明职务）",
+          "span": "L266",
+          "claim": "源文只称秦始皇，未说明其职务或政权名称。",
+          "scope": "entity_identity_only",
+          "quote": "直到公元前2世纪秦始皇统一文字"
+        },
+        {
+          "name": "period",
+          "value": "公元前2世纪（统一文字时期）",
+          "span": "L266",
+          "claim": "秦始皇统一文字发生在公元前2世纪。",
+          "scope": "basic_fact",
+          "quote": "直到公元前2世纪秦始皇统一文字"
+        },
+        {
+          "name": "major_contributions",
+          "value": "统一文字。",
+          "span": "L266",
+          "claim": "秦始皇统一了文字。",
+          "scope": "basic_fact",
+          "quote": "直到公元前2世纪秦始皇统一文字"
+        },
+        {
+          "name": "research_boundary",
+          "value": "仅就统一文字提及；生卒、其他事迹与统一过程未载。",
+          "span": "L266",
+          "claim": "源文只在字体演变语境中提到秦始皇统一文字。",
+          "scope": "source_claim",
+          "quote": "中国各地发展出不同的字体，直到公元前2世纪秦始皇统一文字"
+        }
+      ]
+    }
+  ]
+}

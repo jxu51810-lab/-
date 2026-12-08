@@ -1,0 +1,889 @@
+{
+  "batch": "ch9-G",
+  "cards": [
+    {
+      "slug": "rover-safety-bicycle",
+      "candidate_id": "rover-safety-bicycle-work",
+      "type": "work",
+      "title": "“安全漫游者”自行车",
+      "name_en": "the Rover Safety",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L147、L161",
+      "location": "第9章，`## · 自行车革命`正文与图 9.05 图注",
+      "sentence_summary": "斯塔里与萨顿公司 1885 年推出的安全型自行车，前后轮近似等大、靠背座椅、车把与连接前后轮的铰链，取代了便士法辛车。",
+      "description_zh": "“安全漫游者”（the Rover Safety）由坐落在考文垂的斯塔里与萨顿公司于 1885 年推出，取代“便士法辛车”。其代表性特点是：「前后相似的轮子、靠背座椅、车把以及一根连接了前后轮的铰链」（图 9.05）。图注把广告上的车型写作「安全浸游者」（源文如此，疑为「漫游者」之误，本库照录不改）。[S1，L147、L161]",
+      "description_en": "The Rover Safety, launched by Starley & Sutton of Coventry in 1885, replaced the penny farthing with similar-sized wheels, a backrest saddle, handlebars and a hinged frame linking the wheels (fig. 9.05).",
+      "source_context": "该车是自行车革命一节的落点，也是「小型工坊机械师的作品」这一论点的例证。",
+      "gaps": "源文未给车重、轮径、齿比与产量；图注「安全浸游者」与正文「安全漫游者」不一致，源文未作说明。",
+      "confidence": "medium",
+      "relations_note": "源文明写由约翰·肯普·斯塔里设计、斯塔里与萨顿公司推出，建 `creation` 边（斯塔里→该车，direct）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "“安全漫游者”（the Rover Safety）",
+          "span": "L147",
+          "claim": "源文给出中英文名（图注另作「安全浸游者」）。",
+          "scope": "entity_identity_only",
+          "quote": "在 1885 年推出“安全漫游者”自行车（the Rover Safety）"
+        },
+        {
+          "name": "date",
+          "value": "1885 年",
+          "span": "L147",
+          "claim": "源文给出推出年份。",
+          "scope": "basic_fact",
+          "quote": "在 1885 年推出“安全漫游者”自行车"
+        },
+        {
+          "name": "visual_features",
+          "value": "前后相似的轮子、靠背座椅、车把、连接前后轮的铰链",
+          "span": "L147",
+          "claim": "源文列出四项特征。",
+          "scope": "source_claim",
+          "quote": "前后相似的轮子、靠背座椅、车把以及一根连接了前后轮的铰链"
+        },
+        {
+          "name": "design_analysis",
+          "value": "以近似等大的前后轮与铰链车架取代高轮车的不安全结构",
+          "span": "L147",
+          "claim": "源文以「比高轮车更安全」给出设计意图。",
+          "scope": "interpretive_claim",
+          "quote": "他开始制造一种比高轮车更安全的两轮车"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "广告图注作「安全浸游者」，与正文名不一致",
+          "span": "L161",
+          "claim": "源文两写并存，照录不改。",
+          "scope": "source_claim",
+          "quote": "图 9.05: “安全浸游者” 自行车，广告，1885 年"
+        }
+      ]
+    },
+    {
+      "slug": "john-kemp-starley",
+      "candidate_id": "john-kemp-starley-person",
+      "type": "person",
+      "title": "约翰·肯普·斯塔里",
+      "name_en": "John Kemp Starley",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L147",
+      "location": "第9章，`## · 自行车革命`正文",
+      "sentence_summary": "斯塔里（1854—1901）是“漫游者”自行车的设计者，与萨顿在考文垂开办公司，1885 年推出“安全漫游者”。",
+      "description_zh": "约翰·肯普·斯塔里（John Kemp Starley，1854—1901 年）在源文中是「现代自行车的原型」——「漫游者」（the Rover）——的设计者。他与萨顿在考文垂开办斯塔里与萨顿公司，1885 年推出“安全漫游者”取代便士法辛车。源文未给其教育、学徒经历与其它发明。[S1，L147]",
+      "description_en": "John Kemp Starley (1854–1901) designed the Rover, prototype of the modern bicycle; his firm Starley & Sutton of Coventry launched the Rover Safety in 1885.",
+      "source_context": "斯塔里是自行车革命一节的主角，也是源文所说「小型工坊中独立的机械师」的代表。",
+      "gaps": "源文未给其出生地、学徒经历与专利号；他与叔叔约翰·斯塔里的合伙关系细节亦未写。",
+      "confidence": "medium",
+      "relations_note": "建 `creation` 边（斯塔里→“安全漫游者”，direct）；与约翰·斯塔里的叔侄关系属 kinship，可与 `john-starley` 卡建边（源文明写「他的叔叔」）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "John Kemp Starley",
+          "span": "L147",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1854—1901 年",
+          "span": "L147",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "John Kemp Starley, 1854—1901 年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "设计“漫游者”（现代自行车原型）；1885 年推出“安全漫游者”",
+          "span": "L147",
+          "claim": "源文给出两项成果。",
+          "scope": "source_claim",
+          "quote": "由约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）设计的“漫游者”（the Rover）"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "斯塔里与萨顿公司（考文垂）",
+          "span": "L147",
+          "claim": "源文记其公司所在地。",
+          "scope": "source_claim",
+          "quote": "坐落在考文垂的斯塔里与萨顿公司（Starley & Sutton）"
+        },
+        {
+          "name": "family",
+          "value": "约翰·斯塔里（叔叔，纺织机械制造商）",
+          "span": "L147",
+          "claim": "源文点明叔侄关系。",
+          "scope": "source_claim",
+          "quote": "他的叔叔约翰·斯塔里（John Starley，生卒年不详）"
+        }
+      ]
+    },
+    {
+      "slug": "starley-and-sutton",
+      "candidate_id": "starley-and-sutton-institution",
+      "type": "institution",
+      "title": "斯塔里与萨顿公司",
+      "name_en": "Starley & Sutton",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L147、L156、L161",
+      "location": "第9章，`## · 自行车革命`正文与图 9.05 广告",
+      "sentence_summary": "考文垂的自行车公司，1885 年推出“安全漫游者”；广告署「Meteor Works, West Orchard, Coventry」。",
+      "description_zh": "斯塔里与萨顿公司（Starley & Sutton）坐落在考文垂，1885 年推出“安全漫游者”自行车，取代便士法辛车。图 9.05 的广告排字给出厂址「METEOR WORKS, WEST ORCHARD, COVENTRY, ENGLAND」，并列出「Meteer」「Rover」「Deepatch」「Sociable」等车型与「Coventry Chair」的价目表——该段为书影英文排字，本库只引其行号作位置，不据其拼写作事实来源。[S1，L147、L156]",
+      "description_en": "Starley & Sutton of Coventry launched the Rover Safety in 1885. Its advertisement (fig. 9.05) gives the Meteor Works address and lists models including 'Rover' and 'Sociable' — a facsimile whose spellings are not used as facts here.",
+      "source_context": "该公司是自行车革命一节中唯一被点名的整车厂，其广告书影同时是本章的版面噪声之一。",
+      "gaps": "源文未给公司成立年份、合伙条款与产量；广告书影中的车型拼写（Meteer、Deepatch）明显有误，不据此建卡。",
+      "confidence": "medium",
+      "relations_note": "源文未写公司的设计行为，产品归于斯塔里，不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "斯塔里与萨顿公司（Starley & Sutton）",
+          "span": "L147",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "斯塔里与萨顿公司（Starley & Sutton）"
+        },
+        {
+          "name": "location",
+          "value": "考文垂（广告作 West Orchard, Coventry）",
+          "span": "L147",
+          "claim": "源文点明城市，广告给出厂址。",
+          "scope": "source_claim",
+          "quote": "坐落在考文垂的斯塔里与萨顿公司"
+        },
+        {
+          "name": "institution_type",
+          "value": "自行车制造公司",
+          "span": "L147",
+          "claim": "源文以其产品表明行业。",
+          "scope": "interpretive_claim",
+          "quote": "在 1885 年推出“安全漫游者”自行车"
+        },
+        {
+          "name": "products",
+          "value": "“安全漫游者”（1885）；广告列有 Rover、Sociable 等车型",
+          "span": "L147",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "推出“安全漫游者”自行车（the Rover Safety）"
+        },
+        {
+          "name": "business_practice",
+          "value": "以广告与价目表推销多车型（广告书影 L152—L159）",
+          "span": "L159",
+          "claim": "图注与广告排字给出依据。",
+          "scope": "interpretive_claim",
+          "quote": "Price Lists of \"Meteer,\" \"Rover,\" \"Deepatch,\" and \"Sociable\""
+        }
+      ]
+    },
+    {
+      "slug": "penny-farthing",
+      "candidate_id": "penny-farthing-term",
+      "type": "term",
+      "title": "便士法辛车",
+      "name_en": "Penny farthing",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L147",
+      "location": "第9章，`## · 自行车革命`正文",
+      "sentence_summary": "前轮远大于后轮、脚踏板直接焊在前轮上的早期自行车，因两轮大小对比像英国便士与法辛两种硬币并置而得名，1885 年被安全型取代。",
+      "description_zh": "便士法辛车（penny farthing）是源文所述高轮车的通称：「顾名思义，它的轮子看起来就像是英国硬币『便士』（penny）和『法辛』（farthing）被放在一起；脚踏板被焊在车子的前轮上，这一点与之前包括高轮车在内的自行车如出一辙」。其不安全处在于「高轮车巨大的前轮和高座椅」，1885 年“安全漫游者”上市后它被取代。[S1，L147]",
+      "description_en": "The penny farthing is the high-wheel bicycle named after two British coins: a large front wheel with pedals welded directly to it, and a small rear wheel. Its high seat made riding unsafe, and the Rover Safety replaced it in 1885.",
+      "source_context": "该词是自行车一节的类型学起点，用来解释「为何要造安全型」。",
+      "gaps": "源文未给轮径、材质、生产年份与制造商；「便士」「法辛」的面值关系也未说明。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "便士法辛车",
+          "span": "L147",
+          "claim": "源文给出中文译名。",
+          "scope": "entity_identity_only",
+          "quote": "这就是人们所知的“便士法辛车”（penny farthing）"
+        },
+        {
+          "name": "term_original",
+          "value": "penny farthing",
+          "span": "L147",
+          "claim": "源文附英文原词。",
+          "scope": "entity_identity_only",
+          "quote": "“便士法辛车”（penny farthing）"
+        },
+        {
+          "name": "definition",
+          "value": "前轮大后轮小、脚踏板焊在前轮上的高轮自行车",
+          "span": "L147",
+          "claim": "源文给出结构与得名。",
+          "scope": "source_claim",
+          "quote": "脚踏板被焊在车子的前轮上"
+        },
+        {
+          "name": "characteristics",
+          "value": "前轮巨大、座椅高，骑行不安全",
+          "span": "L147",
+          "claim": "源文给出缺陷。",
+          "scope": "source_claim",
+          "quote": "由于高轮车巨大的前轮和高座椅使得骑行非常不安全"
+        },
+        {
+          "name": "historical_context",
+          "value": "1885 年被“安全漫游者”取代",
+          "span": "L147",
+          "claim": "源文给出替代关系。",
+          "scope": "source_claim",
+          "quote": "在 1885 年推出“安全漫游者”自行车（the Rover Safety）取代了“便士法辛车”"
+        }
+      ]
+    },
+    {
+      "slug": "john-starley",
+      "candidate_id": "john-starley-person",
+      "type": "person",
+      "title": "约翰·斯塔里",
+      "name_en": "John Starley",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L147",
+      "location": "第9章，`## · 自行车革命`正文",
+      "sentence_summary": "约翰·肯普·斯塔里的叔叔，纺织机械制造商，1876 年申请第一辆三轮车专利并投入生产，也是便士法辛车的制造者。",
+      "description_zh": "约翰·斯塔里（John Starley，生卒年不详）在源文中是「一位纺织机械制造商」，也是约翰·肯普·斯塔里的叔叔；他「在 1876 年申请了第一辆三轮车的专利并投入生产」。源文随后叙述的便士法辛车制造（「他开始制造一种比高轮车更安全的两轮车」）也归于他。源文明确记其生卒年不详。[S1，L147]",
+      "description_en": "John Starley, dates unknown, was a textile-machinery maker, uncle of John Kemp Starley, who patented and produced the first tricycle in 1876 and began building a safer two-wheeler than the high-wheel bicycle.",
+      "source_context": "约翰·斯塔里是自行车谱系的前一环，其专利与制造为侄子的事业提供了基础。",
+      "gaps": "源文未给其生卒年（明记不详）、公司名与三轮车结构；他与侄子是否合伙，源文只说「他的叔叔」。",
+      "confidence": "low",
+      "relations_note": "与约翰·肯普·斯塔里的叔侄关系建 kinship 边（源文明写「他的叔叔」，端点卡齐）；三轮车专利属发明，`creation` 的 range 不覆盖 procedure/term，记缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "John Starley",
+          "span": "L147",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "约翰·斯塔里（John Starley，生卒年不详）"
+        },
+        {
+          "name": "birth_death",
+          "value": "生卒年不详",
+          "span": "L147",
+          "claim": "源文明记不详，不得回填。",
+          "scope": "interpretive_claim",
+          "quote": "John Starley，生卒年不详"
+        },
+        {
+          "name": "occupation",
+          "value": "纺织机械制造商",
+          "span": "L147",
+          "claim": "源文给出的身份。",
+          "scope": "source_claim",
+          "quote": "是一位纺织机械制造商"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1876 年申请第一辆三轮车专利并投入生产",
+          "span": "L147",
+          "claim": "源文给出年份与专利事实。",
+          "scope": "source_claim",
+          "quote": "在 1876 年申请了第一辆三轮车的专利并投入生产"
+        },
+        {
+          "name": "family",
+          "value": "约翰·肯普·斯塔里的叔叔",
+          "span": "L147",
+          "claim": "源文点明亲属关系。",
+          "scope": "source_claim",
+          "quote": "他的叔叔约翰·斯塔里"
+        }
+      ]
+    },
+    {
+      "slug": "j-j-larson",
+      "candidate_id": "j-j-larson-person",
+      "type": "person",
+      "title": "J. J. 拉尔森",
+      "name_en": "J. J. Larson",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L147",
+      "location": "第9章，`## · 自行车革命`正文",
+      "sentence_summary": "英国人，发明第一辆连接前后轮的链传动自行车，但该设计未获普及。",
+      "description_zh": "J. J. 拉尔森（J. J. Larson，生卒年不详）在源文中是「另一位英国人」，发明了「第一辆连接前后轮的链传动自行车，但是并未得到普及」。源文未给其年份、地点与专利信息。[S1，L147]",
+      "description_en": "J. J. Larson, another Englishman, built the first chain-driven bicycle linking front and rear wheels, but it did not become widespread.",
+      "source_context": "拉尔森的链传动是自行车技术谱系中被源文单列的一步，尽管商业上失败。",
+      "gaps": "源文未给其生卒年、专利号与链传动结构细节。",
+      "confidence": "low",
+      "relations_note": "「发明」属发明者→procedure/term 语义，`creation` 的 range 只到 work/publication，记谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "J. J. Larson",
+          "span": "L147",
+          "claim": "源文给出拉丁字母名。",
+          "scope": "entity_identity_only",
+          "quote": "J. J. 拉尔森（J. J. Larson，生卒年不详）"
+        },
+        {
+          "name": "birth_death",
+          "value": "生卒年不详",
+          "span": "L147",
+          "claim": "源文明记不详。",
+          "scope": "interpretive_claim",
+          "quote": "J. J. Larson，生卒年不详"
+        },
+        {
+          "name": "nationality",
+          "value": "英国",
+          "span": "L147",
+          "claim": "源文写作「另一位英国人」。",
+          "scope": "source_claim",
+          "quote": "由另一位英国人 J. J. 拉尔森"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发明第一辆连接前后轮的链传动自行车",
+          "span": "L147",
+          "claim": "源文给出其发明。",
+          "scope": "source_claim",
+          "quote": "第一辆连接前后轮的链传动自行车由另一位英国人 J. J. 拉尔森（J. J. Larson，生卒年不详）发明"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "该链传动自行车未获普及",
+          "span": "L147",
+          "claim": "源文给出接受结果。",
+          "scope": "source_claim",
+          "quote": "但是并未得到普及"
+        }
+      ]
+    },
+    {
+      "slug": "raleigh-company",
+      "candidate_id": "raleigh-company-institution",
+      "type": "institution",
+      "title": "雷利公司",
+      "name_en": "Raleigh Company",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L147",
+      "location": "第9章，`## · 自行车革命`正文",
+      "sentence_summary": "诺丁汉的自行车公司，斯塔里与萨顿的竞争对手，其设计的宝石型车架一直沿用至今。",
+      "description_zh": "雷利公司（Raleigh Company）在源文中是「诺丁汉的一家竞争公司」，其「设计的宝石型车架一直沿用至今」。源文未给其成立年份、创始人（Frank Bowden）与产量。[S1，L147]",
+      "description_en": "The Raleigh Company of Nottingham, a competitor, designed the diamond frame that is still in use.",
+      "source_context": "雷利是自行车一节的竞争参照，说明车架形式在竞争中被固化。",
+      "gaps": "源文未给公司成立年份、创始人、厂址与宝石型车架的结构说明。",
+      "confidence": "low",
+      "relations_note": "源文未写具体设计者，不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "雷利公司（Raleigh Company）",
+          "span": "L147",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "现在的雷利公司（Raleigh Company）"
+        },
+        {
+          "name": "location",
+          "value": "诺丁汉",
+          "span": "L147",
+          "claim": "源文点明地点。",
+          "scope": "basic_fact",
+          "quote": "诺丁汉的一家竞争公司"
+        },
+        {
+          "name": "institution_type",
+          "value": "自行车制造公司",
+          "span": "L147",
+          "claim": "源文以「竞争公司」与车架表明行业。",
+          "scope": "interpretive_claim",
+          "quote": "一家竞争公司"
+        },
+        {
+          "name": "products",
+          "value": "宝石型车架（沿用至今）",
+          "span": "L147",
+          "claim": "源文给出产品与其持久性。",
+          "scope": "source_claim",
+          "quote": "设计的宝石型车架一直沿用至今"
+        }
+      ]
+    },
+    {
+      "slug": "pneumatic-tyre",
+      "candidate_id": "pneumatic-tyre-term",
+      "type": "term",
+      "title": "充气轮胎",
+      "name_en": "Pneumatic tyre",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L147",
+      "location": "第9章，`## · 自行车革命`末句",
+      "sentence_summary": "1888 年由贝尔法斯特的邓禄普发明的自行车轮胎，与轻质车架并列为自行车革命的后期改进。",
+      "description_zh": "充气轮胎在源文中作为自行车的「后来的改进」出现：「1888 年贝尔法斯特（Belfast）的 J. B. 邓禄普（J. B. Dunlop, 1840—1921 年）发明的充气轮胎」。源文未给其结构、气压与专利信息。[S1，L147]",
+      "description_en": "The pneumatic tyre appears as a later improvement: invented in 1888 by J. B. Dunlop of Belfast.",
+      "source_context": "充气轮胎是自行车一节的最后一项技术改进，与轻质车架并列。",
+      "gaps": "源文未给轮胎结构（内胎/外胎）、气压、材料与专利年份。",
+      "confidence": "medium",
+      "relations_note": "「发明」属发明者→procedure/term 语义，`creation` 的 range 不覆盖 term，记谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "充气轮胎",
+          "span": "L147",
+          "claim": "源文使用该中文名。",
+          "scope": "entity_identity_only",
+          "quote": "发明的充气轮胎"
+        },
+        {
+          "name": "proposed_by",
+          "value": "J. B. 邓禄普（贝尔法斯特）",
+          "span": "L147",
+          "claim": "源文给出发明天与地点。",
+          "scope": "source_claim",
+          "quote": "1888 年贝尔法斯特（Belfast）的 J. B. 邓禄普（J. B. Dunlop, 1840—1921 年）发明的充气轮胎"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1888 年",
+          "span": "L147",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1888 年"
+        },
+        {
+          "name": "historical_context",
+          "value": "与轻质车架并列为自行车的后期改进",
+          "span": "L147",
+          "claim": "源文把它列入「后来的改进」。",
+          "scope": "source_claim",
+          "quote": "后来的改进还包括轻质车架以及 1888 年"
+        }
+      ]
+    },
+    {
+      "slug": "john-boyd-dunlop",
+      "candidate_id": "john-boyd-dunlop-person",
+      "type": "person",
+      "title": "J. B. 邓禄普",
+      "name_en": "J. B. Dunlop",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L147",
+      "location": "第9章，`## · 自行车革命`末句",
+      "sentence_summary": "邓禄普（1840—1921）是贝尔法斯特人，1888 年发明充气轮胎。",
+      "description_zh": "J. B. 邓禄普（J. B. Dunlop，1840—1921 年）在源文中只与一件事相关：1888 年在贝尔法斯特发明充气轮胎。源文未给其职业（兽医）与公司。[S1，L147]",
+      "description_en": "J. B. Dunlop (1840–1921) of Belfast invented the pneumatic tyre in 1888.",
+      "source_context": "邓禄普是自行车一节最后出现的人物，只记其发明。",
+      "gaps": "源文未给其职业、教育与其后成立的轮胎公司。",
+      "confidence": "low",
+      "relations_note": "发明关系属谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "J. B. Dunlop",
+          "span": "L147",
+          "claim": "源文给出拉丁字母名。",
+          "scope": "entity_identity_only",
+          "quote": "J. B. 邓禄普（J. B. Dunlop, 1840—1921 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1840—1921 年",
+          "span": "L147",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "J. B. Dunlop, 1840—1921 年"
+        },
+        {
+          "name": "birthplace",
+          "value": "贝尔法斯特",
+          "span": "L147",
+          "claim": "源文以「贝尔法斯特的」表明其所在。",
+          "scope": "source_claim",
+          "quote": "贝尔法斯特（Belfast）的 J. B. 邓禄普"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1888 年发明充气轮胎",
+          "span": "L147",
+          "claim": "源文给出年份与发明物。",
+          "scope": "source_claim",
+          "quote": "1888 年贝尔法斯特（Belfast）的 J. B. 邓禄普（J. B. Dunlop, 1840—1921 年）发明的充气轮胎"
+        }
+      ]
+    },
+    {
+      "slug": "thames-ironworks",
+      "candidate_id": "thames-ironworks-institution",
+      "type": "institution",
+      "title": "泰晤士钢铁与造船公司",
+      "name_en": "Thames Ironworks and Ship Building Company",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L169、L171",
+      "location": "第9章，`## ·造船与武器`第二、三段",
+      "sentence_summary": "1857 年成立、曾为英国最大造船厂之一，建造商船与皇家海军战船，工种分工类似大型工厂，客户远及丹麦、希腊、俄国、奥斯曼与日本。",
+      "description_zh": "泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）成立于 1857 年，「曾是英国最大的造船厂之一，设计建造了很多商用船只以及皇家海军的新式战船」。其组织「类似于大型工厂，由相互独立的不同部门协同工作，如车间、铸造厂和设计办公室等等」；军舰由「大批的木工、接合工、铁匠、画工和船帆索具装配工相互配合」制造。海军部的首批订单是 1860 年“勇士号”与 1863 年“牛头人号”；1890 年建成“绝伦号”；还为日本海军建造“敷岛号”（1898 年下水）。[S1，L169、L171]",
+      "description_en": "Founded in 1857 and once among Britain's largest yards, the Thames Ironworks built merchant ships and new warships for the Royal Navy, organised like a large factory into workshops, foundry and drawing office. Its Admiralty orders included Warrior (1860) and Minotaur (1863); it completed Sans Pareil in 1890 and built Japan's first battleship Shikishima, launched 1898.",
+      "source_context": "该公司是造船一节的主体，用以说明军舰建造的组织化与出口。",
+      "gaps": "源文未给厂址（通行的 Blackwall 之说源文不载）、员工数、吨位与关闭年份；「曾是英国最大的造船厂之一」未给排名依据。",
+      "confidence": "medium",
+      "relations_note": "源文未写公司「设计」某艘船的具体设计者，只记建造，故不建 `creation` 边（creation 的 subject 应为设计者）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）",
+          "span": "L169",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1857 年",
+          "span": "L169",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "成立于1857年"
+        },
+        {
+          "name": "institution_type",
+          "value": "造船厂",
+          "span": "L169",
+          "claim": "源文自述其行业与地位。",
+          "scope": "source_claim",
+          "quote": "曾是英国最大的造船厂之一"
+        },
+        {
+          "name": "functions",
+          "value": "建造商用船只与皇家海军新式战船",
+          "span": "L169",
+          "claim": "源文给出业务范围。",
+          "scope": "source_claim",
+          "quote": "设计建造了很多商用船只以及皇家海军的新式战船"
+        },
+        {
+          "name": "business_practice",
+          "value": "按车间、铸造厂、设计办公室分部门协同，工种细分",
+          "span": "L169",
+          "claim": "源文给出组织方式。",
+          "scope": "source_claim",
+          "quote": "船厂的组织类似于大型工厂，由相互独立的不同部门协同工作"
+        },
+        {
+          "name": "products",
+          "value": "勇士号（1860）、牛头人号（1863）、绝伦号（1890）、敷岛号（1898）",
+          "span": "L171",
+          "claim": "源文列举四艘船与年份。",
+          "scope": "source_claim",
+          "quote": "英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”"
+        },
+        {
+          "name": "geographic_boundary",
+          "value": "客户含丹麦、希腊、葡萄牙、俄罗斯、西班牙、奥斯曼帝国与日本",
+          "span": "L171",
+          "claim": "源文列举海外订单国。",
+          "scope": "source_claim",
+          "quote": "如丹麦、希腊、葡萄牙、俄罗斯、西班牙和奥斯曼帝国"
+        }
+      ]
+    },
+    {
+      "slug": "hms-warrior",
+      "candidate_id": "hms-warrior-work",
+      "type": "work",
+      "title": "“勇士号”（HMS Warrior）",
+      "name_en": "HMS Warrior",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L171",
+      "location": "第9章，`## ·造船与武器`第三段",
+      "sentence_summary": "1860 年由泰晤士钢铁与造船公司为英国海军部建造的铁制船身三桅帆船，是该厂承接的第一项海军订单。",
+      "description_zh": "“勇士号”（HMS Warrior）是「英国海军部对造船厂下达的第一项生产任务」，1860 年建成，「是一艘铁制船身的三桅帆船」。源文把它与 1863 年的“牛头人号”并称为引来各国订单的成功案例。源文未给其排水量、航速与武备。[S1，L171]",
+      "description_en": "HMS Warrior, the Admiralty's first order to the yard, was completed in 1860 as an iron-hulled three-masted sailing ship; with Minotaur it brought orders from many countries.",
+      "source_context": "勇士号是造船一节的第一个产品案例，标志铁壳军舰的起点。",
+      "gaps": "源文未给排水量、航速、装甲厚度与火炮数量；「铁制船身的三桅帆船」是其全部技术描述。",
+      "confidence": "medium",
+      "relations_note": "源文未写设计者，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "“勇士号”（HMS Warrior）",
+          "span": "L171",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "英国皇家海军舰艇“勇士号”（HMS Warrior）"
+        },
+        {
+          "name": "date",
+          "value": "1860 年",
+          "span": "L171",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1860年的英国皇家海军舰艇“勇士号”"
+        },
+        {
+          "name": "material_medium",
+          "value": "铁制船身",
+          "span": "L171",
+          "claim": "源文点明船体材料。",
+          "scope": "source_claim",
+          "quote": "这是一艘铁制船身的三桅帆船"
+        },
+        {
+          "name": "design_analysis",
+          "value": "铁壳＋三桅帆装，属蒸汽时代过渡型军舰",
+          "span": "L171",
+          "claim": "源文只给「铁制船身的三桅帆船」这一并置描述。",
+          "scope": "interpretive_claim",
+          "quote": "铁制船身的三桅帆船"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "英国海军部下达给该厂的第一项生产任务",
+          "span": "L171",
+          "claim": "源文给出其订单地位。",
+          "scope": "source_claim",
+          "quote": "英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”"
+        }
+      ]
+    },
+    {
+      "slug": "sans-pareil",
+      "candidate_id": "sans-pareil-work",
+      "type": "work",
+      "title": "“绝伦号”（Sans Pareil）",
+      "name_en": "HMS Sans Pareil",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L171",
+      "location": "第9章，`## ·造船与武器`第三段",
+      "sentence_summary": "1890 年完工的皇家海军战舰，装两门 111 吨 16.25 英寸炮，直到一战结束都是英国战船上口径最大的火炮。",
+      "description_zh": "“绝伦号”（Sans Pareil）1890 年完工，「装配了跨时代的重型火炮」：装载两门 111 吨 16.25 英寸炮，「直到第一次世界大战结束之前都是英国战船上口径最大的火炮」。源文未给其排水量与舰级。[S1，L171]",
+      "description_en": "Completed in 1890, HMS Sans Pareil carried two 111-ton 16.25-inch guns — the largest calibre on a British warship until the end of the First World War.",
+      "source_context": "绝伦号是造船一节中火炮口径的记录保持者，用以说明「重型火炮」的竞赛。",
+      "gaps": "源文未给排水量、舰级、装甲与航速；「跨时代」是源文的评价词。",
+      "confidence": "medium",
+      "relations_note": "源文未写设计者，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "“绝伦号”（Sans Pareil）",
+          "span": "L171",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "1890年完工的“绝伦号”（Sans Pareil）"
+        },
+        {
+          "name": "date",
+          "value": "1890 年完工",
+          "span": "L171",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1890年完工"
+        },
+        {
+          "name": "technical_specification",
+          "value": "两门 111 吨 16.25 英寸炮；一战结束前为英国战船最大口径",
+          "span": "L171",
+          "claim": "源文给出火炮重量、口径与纪录。",
+          "scope": "source_claim",
+          "quote": "“绝伦号”装载了两门111吨16.25英寸炮"
+        },
+        {
+          "name": "design_analysis",
+          "value": "以超大口径舰炮为设计核心",
+          "span": "L171",
+          "claim": "源文以「装配了跨时代的重型火炮」概括。",
+          "scope": "interpretive_claim",
+          "quote": "装配了跨时代的重型火炮"
+        }
+      ]
+    },
+    {
+      "slug": "wg-armstrong",
+      "candidate_id": "wg-armstrong-institution",
+      "type": "institution",
+      "title": "W. G. 阿姆斯特朗公司",
+      "name_en": "W. G. Armstrong",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L173、L179",
+      "location": "第9章，`## ·造船与武器`末两段",
+      "sentence_summary": "1847 年成立的机械制造厂，原产液压机器，受军方委托转产火炮，1859 年制成后膛装填野战加农炮，并扩展到舰船与多类军备。",
+      "description_zh": "W. G. 阿姆斯特朗公司（W. G. Armstrong）成立于 1847 年，「原先是一家生产液压机器的机械制造厂」，成立不久即受英国军队委托改进火炮；到 1859 年成功生产出一门后膛装填野战加农炮（图 9.06）。源文记其为美国内战南北双方都提供军火，19 世纪末在弹道与抛射剂研究上赢得声誉，产品从步枪延伸到 110 吨重战船火炮。它是泰晤士钢铁公司在 1890 年代进入军舰领域后的竞争对手。[S1，L173、L179]",
+      "description_en": "W. G. Armstrong, founded in 1847 as a hydraulic-machinery works, was soon commissioned by the army to improve ordnance and by 1859 produced a breech-loading field gun. It sold to both sides in the American Civil War, built a reputation in ballistics and propellants, and extended from rifles to 110-ton naval guns, becoming a rival to the Thames Ironworks in the 1890s.",
+      "source_context": "阿姆斯特朗公司代表「机械厂转军工」的路径，与泰晤士的「造船厂造军舰」形成对照。",
+      "gaps": "源文未给公司所在地（纽卡斯尔）、创始人全名与规模；「受英国军队委托」的具体条款未写。",
+      "confidence": "medium",
+      "relations_note": "源文未写具体设计者；公司转产属 business_practice，不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "W. G. 阿姆斯特朗公司（W. G. Armstrong）",
+          "span": "L173",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "W. G. 阿姆斯特朗公司（W. G. Armstrong）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1847 年",
+          "span": "L173",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "该公司成立于1847年"
+        },
+        {
+          "name": "institution_type",
+          "value": "机械制造厂（后转军工）",
+          "span": "L173",
+          "claim": "源文自述其原行业。",
+          "scope": "source_claim",
+          "quote": "原先是一家生产液压机器的机械制造厂"
+        },
+        {
+          "name": "products",
+          "value": "后膛装填野战加农炮（1859）；步枪至 110 吨重战船火炮",
+          "span": "L179",
+          "claim": "源文给出产品谱系。",
+          "scope": "source_claim",
+          "quote": "还推出了从来复枪到110吨重战船火炮等多类型的军事装备产品"
+        },
+        {
+          "name": "business_practice",
+          "value": "受军方委托改进火炮；向交战双方供货",
+          "span": "L179",
+          "claim": "源文给出委托与销售事实。",
+          "scope": "source_claim",
+          "quote": "阿姆斯特朗为美国内战时期的南北双方都提供了军火"
+        },
+        {
+          "name": "academic_significance",
+          "value": "19 世纪末在弹道与抛射剂研究上赢得声誉",
+          "span": "L179",
+          "claim": "源文给出技术声誉来源。",
+          "scope": "source_claim",
+          "quote": "该公司在弹道和抛射剂上的深入研究为其赢得了声誉"
+        }
+      ]
+    },
+    {
+      "slug": "armstrong-breechloading-cannon",
+      "candidate_id": "armstrong-breechloading-cannon-work",
+      "type": "work",
+      "title": "阿姆斯特朗后膛装填野战加农炮",
+      "name_en": "Armstrong breech-loading field gun",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L173、L179",
+      "location": "第9章，`## ·造船与武器`末两段与图 9.06 图注",
+      "sentence_summary": "1859 年制成的后膛装填野战加农炮，钢制炮筒可发射榴霰弹、霰弹或开花弹，各国军队竞相购买。",
+      "description_zh": "这门后膛装填野战加农炮于 1859 年由阿姆斯特朗公司制成（图 9.06，图注记为 1862 年），「可以从钢制炮筒发射榴霰弹、霰弹或开花弹」。「从日本到美国，世界各处的军队竞相购买这种火炮」。图注年份与正文年份不一致，本库并列照录。[S1，L179、L173]",
+      "description_en": "The Armstrong breech-loading field gun of 1859 (fig. 9.06 is captioned 1862) fired shrapnel, canister or shell from a steel barrel, and armies from Japan to America bought it.",
+      "source_context": "该炮是造船与武器一节的收束案例，说明军工产品的出口规模。",
+      "gaps": "源文未给口径、射程、重量与产量；正文 1859 年与图注 1862 年的差异未作说明。",
+      "confidence": "medium",
+      "relations_note": "源文未写设计者（公司名即产品名），不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "后膛装填野战加农炮",
+          "span": "L179",
+          "claim": "源文只作类型名。",
+          "scope": "entity_identity_only",
+          "quote": "一门后膛装填野战加农炮"
+        },
+        {
+          "name": "date",
+          "value": "1859 年制成（图注作 1862 年）",
+          "span": "L179",
+          "claim": "正文与图注年份不一致，并列照录。",
+          "scope": "basic_fact",
+          "quote": "到1859年，阿姆斯特朗公司成功生产出一门后膛装填野战加农炮"
+        },
+        {
+          "name": "material_medium",
+          "value": "钢制炮筒",
+          "span": "L179",
+          "claim": "源文点明炮筒材料。",
+          "scope": "source_claim",
+          "quote": "它可以从钢制炮筒发射榴霰弹、霰弹或开花弹"
+        },
+        {
+          "name": "technical_specification",
+          "value": "可发射榴霰弹、霰弹或开花弹",
+          "span": "L179",
+          "claim": "源文给出弹种。",
+          "scope": "source_claim",
+          "quote": "发射榴霰弹、霰弹或开花弹"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "正文 1859 年与图 9.06 图注 1862 年不一致",
+          "span": "L173",
+          "claim": "源文两说并存。",
+          "scope": "source_claim",
+          "quote": "图 9.06：阿姆斯特朗火炮，1862 年"
+        }
+      ]
+    },
+    {
+      "slug": "shikishima",
+      "candidate_id": "shikishima-work",
+      "type": "work",
+      "title": "“敷岛号”（Shikishima）",
+      "name_en": "Shikishima",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L171",
+      "location": "第9章，`## ·造船与武器`第三段末",
+      "sentence_summary": "泰晤士钢铁公司为日本海军建造的战列舰，1898 年下水，是日本第一艘战列舰。",
+      "description_zh": "“敷岛号”（Shikishima）由泰晤士钢铁公司为日本海军建造，「是日本的第一艘战列舰，于1898年下水」。源文未给其排水量、武备与建造周期。[S1，L171]",
+      "description_en": "Shikishima, built by the Thames Ironworks for the Japanese navy and launched in 1898, was Japan's first battleship.",
+      "source_context": "敷岛号是造船一节中英国出口军舰到东亚的唯一例证。",
+      "gaps": "源文未给排水量、主炮口径、装甲与造价；「第一艘战列舰」的判断源文未给依据。",
+      "confidence": "medium",
+      "relations_note": "源文未写设计者，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "“敷岛号”（Shikishima）",
+          "span": "L171",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "“敷岛号”（Shikishima）"
+        },
+        {
+          "name": "date",
+          "value": "1898 年下水",
+          "span": "L171",
+          "claim": "源文给出下水年。",
+          "scope": "basic_fact",
+          "quote": "于1898年下水"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "日本的第一艘战列舰",
+          "span": "L171",
+          "claim": "源文给出其地位判断。",
+          "scope": "source_claim",
+          "quote": "是日本的第一艘战列舰"
+        },
+        {
+          "name": "design_analysis",
+          "value": "由英国船厂为日本海军建造，属军舰出口",
+          "span": "L171",
+          "claim": "源文给出建造方与买方。",
+          "scope": "interpretive_claim",
+          "quote": "泰晤士钢铁公司还为日本海军建造了多艘战船"
+        }
+      ]
+    }
+  ]
+}

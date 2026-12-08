@@ -1,0 +1,1285 @@
+{
+  "batch": "ch13-i",
+  "cards": [
+    {
+      "slug": "lawrence-godkin",
+      "candidate_id": "lawrence-godkin-person",
+      "type": "person",
+      "title": "劳伦斯·戈德金",
+      "name_en": "Lawrence Godkin",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L517",
+      "location": "第13章，`## · 大众传播`第一段",
+      "sentence_summary": "《民族报》编辑；1874 年创造「多彩文明」一词描述美国文化的没落。",
+      "description_zh": "《民族报》（The Nation）编辑劳伦斯·戈德金在 1874 年的一篇文章里创造了「多彩文明」（chromo-civilization）一词，描述美国文化的没落。对他来说，印刷图像的生产、尤其是美术图像的生产，在标示着社会的堕落。",
+      "source_context": "chromo-civilization、the-nation 另卡。",
+      "gaps": "源文未给生卒年。",
+      "confidence": "high",
+      "relations_note": "chromo-civilization（word_coined 语义，无对应谓词→谓词缺口）另卡；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "《民族报》（The Nation）编辑",
+          "span": "L517",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civilization）这个词"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1874 年在文章里创造「多彩文明」一词描述美国文化的没落",
+          "span": "L517",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "在1874年的一篇文章里，《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civilization）这个词"
+        }
+      ]
+    },
+    {
+      "slug": "the-nation",
+      "candidate_id": "the-nation-publication",
+      "type": "publication",
+      "title": "民族报",
+      "name_en": "The Nation",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L517",
+      "location": "第13章，`## · 大众传播`第一段",
+      "sentence_summary": "劳伦斯·戈德金任编辑的刊物；1874 年刊出创造「多彩文明」一词的文章。",
+      "description_zh": "《民族报》（The Nation），劳伦斯·戈德金任编辑；戈德金 1874 年在该刊文章中创造了「多彩文明」一词。",
+      "source_context": "报刊类出版物。",
+      "gaps": "源文未给刊期与出版信息。",
+      "confidence": "high",
+      "relations_note": "lawrence-godkin 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《民族报》（The Nation）",
+          "span": "L517",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）"
+        },
+        {
+          "name": "editor",
+          "value": "劳伦斯·戈德金",
+          "span": "L517",
+          "claim": "源文给出编辑。",
+          "scope": "entity_identity_only",
+          "quote": "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）"
+        }
+      ]
+    },
+    {
+      "slug": "chromo-civilization",
+      "candidate_id": "chromo-civilization-term",
+      "type": "term",
+      "title": "多彩文明",
+      "name_en": "chromo-civilization",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L517",
+      "location": "第13章，`## · 大众传播`第一段",
+      "sentence_summary": "戈德金 1874 年创造的词，描述美国文化的没落；衍生于彩色平版印刷。",
+      "description_zh": "「多彩文明」（chromo-civilization）：戈德金 1874 年创造、描述美国文化没落的词。它衍生于彩色平版印刷或「多彩石印版」——一种因平版印刷术而成为可能的批量生产的彩色印刷。对戈德金来说，印刷图像尤其是美术图像的生产标示着社会的堕落。",
+      "source_context": "大众传播批判的标志性概念。",
+      "gaps": "「多彩石印版」未给英文对应词。",
+      "confidence": "high",
+      "relations_note": "chromolithography 复用 ch8 卡；不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "戈德金 1874 年创造的词，描述美国文化的没落；衍生于彩色平版印刷或「多彩石印版」",
+          "span": "L517",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "创造了“多彩文明”（chromo-civilization）这个词，描述美国文化的没落"
+        },
+        {
+          "name": "proposed_by",
+          "value": "劳伦斯·戈德金（《民族报》编辑）",
+          "span": "L517",
+          "claim": "源文给出创造者。",
+          "scope": "entity_identity_only",
+          "quote": "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civilization）这个词"
+        }
+      ]
+    },
+    {
+      "slug": "ottmar-mergenthaler",
+      "candidate_id": "ottmar-mergenthaler-person",
+      "type": "person",
+      "title": "沃特玛·马金撒勒",
+      "name_en": "Ottmar Mergenthaler",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L521",
+      "location": "第13章，`## · 大众传播`第三段",
+      "sentence_summary": "（1854—1899）1866 年发明整行铸排机，以机器排字取代手工排字。",
+      "description_zh": "沃特玛·马金撒勒（1854—1899年），1866 年发明整行铸排机，以机器排字取代手工排字，使印刷工序大幅提速。",
+      "source_context": "linotype-machine 另卡。",
+      "gaps": "源文未给国籍。",
+      "confidence": "high",
+      "relations_note": "linotype-machine 另卡（person→work creation 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1854—1899年",
+          "span": "L521",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "沃特玛·马金撒勒（Ottmar Mergenthaler, 1854—1899年）在1866年发明了整行铸排机"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1866 年发明整行铸排机，以机器排字取代手工排字",
+          "span": "L521",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "沃特玛·马金撒勒（Ottmar Mergenthaler, 1854—1899年）在1866年发明了整行铸排机"
+        }
+      ]
+    },
+    {
+      "slug": "linotype-machine",
+      "candidate_id": "linotype-machine-work",
+      "type": "work",
+      "title": "整行铸排机",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L521",
+      "location": "第13章，`## · 大众传播`第三段",
+      "sentence_summary": "1866 年发明的机器排字设备；操作员一次排一行字，大幅提速印刷工序。",
+      "description_zh": "马金撒勒 1866 年发明的整行铸排机：以机器排字取代手工排字，使印刷工序大幅提速。他将铜制铸模与熔化了的快干金属合金贴合在一起找到生产金属字符的方法；采用打字机键盘，操作员可通过从键盘上激活铸模排字，并将字符分布于文章各行之中。操作员一次排一行字。",
+      "source_context": "与自动铸字机（monotype-machine）并列的排字革新。",
+      "gaps": "源文未给英文（通称 Linotype，不录）；creator 归关系层（ottmar-mergenthaler 另卡）。",
+      "confidence": "high",
+      "relations_note": "ottmar-mergenthaler、monotype-machine 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "整行铸排机",
+          "span": "L521",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "在1866年发明了整行铸排机，以机器排字取代了手工排字"
+        },
+        {
+          "name": "date",
+          "value": "1866 年发明",
+          "span": "L521",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "沃特玛·马金撒勒（Ottmar Mergenthaler, 1854—1899年）在1866年发明了整行铸排机"
+        },
+        {
+          "name": "technical_specification",
+          "value": "铜制铸模与熔化的快干金属合金贴合生产金属字符；采用打字机键盘，操作员从键盘激活铸模排字并将字符分布于各行；一次排一行字",
+          "span": "L521",
+          "claim": "源文给出原理。",
+          "scope": "source_claim",
+          "quote": "马金撒勒将铜制铸模与熔化了的快干金属合金贴合在一起，由此找到了生产金属字符的方法"
+        }
+      ]
+    },
+    {
+      "slug": "tolbert-lanston",
+      "candidate_id": "tolbert-lanston-person",
+      "type": "person",
+      "title": "托尔伯·蓝斯顿",
+      "name_en": "Tolbert Lanston",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L523",
+      "location": "第13章，`## · 大众传播`第四段",
+      "sentence_summary": "（1844—1913）英国人；1885 年获得自动铸字机专利。",
+      "description_zh": "英国人托尔伯·蓝斯顿（1844—1913年），1885 年获得自动铸字机的发明专利。",
+      "source_context": "monotype-machine 另卡。",
+      "gaps": "源文「于1885获得此项发明的专利」无「年」字照录。",
+      "confidence": "high",
+      "relations_note": "monotype-machine 另卡（person→work creation 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1844—1913年",
+          "span": "L523",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "英国人托尔伯·蓝斯顿（Tolbert Lanston, 1844—1913年）于1885获得此项发明的专利"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1885 年获得自动铸字机专利",
+          "span": "L523",
+          "claim": "源文给出事迹。",
+          "scope": "basic_fact",
+          "quote": "英国人托尔伯·蓝斯顿（Tolbert Lanston, 1844—1913年）于1885获得此项发明的专利"
+        }
+      ]
+    },
+    {
+      "slug": "monotype-machine",
+      "candidate_id": "monotype-machine-work",
+      "type": "work",
+      "title": "自动铸字机",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L523",
+      "location": "第13章，`## · 大众传播`第四段",
+      "sentence_summary": "蓝斯顿 1885 年专利；可做单个字符版面、四种字体，更适于复杂版面。",
+      "description_zh": "效率更高的自动铸字机可以像打字机一样做出单个字符的版面，蓝斯顿于 1885 年获得专利。这种机器有更大的键盘，操作员可用四种字体而不只一种；虽比整行铸排机速度慢，但更适于复杂版面（含「特 殊的符号」——版面空格照录——如数学方程式和化学公式）。",
+      "source_context": "与整行铸排机并列。",
+      "gaps": "源文未给英文（通称 Monotype，不录）；creator 归关系层（tolbert-lanston 另卡）。",
+      "confidence": "high",
+      "relations_note": "tolbert-lanston、linotype-machine 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "自动铸字机",
+          "span": "L523",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "而效率更高的自动铸字机可以像打字机一样做出单个字符的版面"
+        },
+        {
+          "name": "date",
+          "value": "1885 年获得专利",
+          "span": "L523",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "英国人托尔伯·蓝斯顿（Tolbert Lanston, 1844—1913年）于1885获得此项发明的专利"
+        },
+        {
+          "name": "technical_specification",
+          "value": "更大的键盘，可用四种字体；更适于含数学方程式、化学公式的复杂版面",
+          "span": "L523",
+          "claim": "源文给出性能。",
+          "scope": "source_claim",
+          "quote": "这种机器有更大的键盘，使得操作员可以用四种字体，而不仅仅是一种"
+        }
+      ]
+    },
+    {
+      "slug": "alexander-anderson",
+      "candidate_id": "alexander-anderson-person",
+      "type": "person",
+      "title": "亚历山大·安德森",
+      "name_en": "Alexander Anderson",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L527",
+      "location": "第13章，`## · 大众传播`第六段",
+      "sentence_summary": "（1775—1870）比尤伊克木版技术在美国的第一个推广者；一生为木版印刷领域翘楚。",
+      "description_zh": "亚历山大·安德森（1775—1870年）是比尤伊克木版印刷技术在美国的第一个推广者。为在 1804 年印制美国版《四足动物通史》，他复制了 200 多张比尤伊克木版并制作了 100 多种补白图案花饰；一生都是木版印刷领域的翘楚，印过「歌谣、启蒙读物、商业名片、烟盒、扑克牌包装、文凭、各类报纸，乃至杂志、严肃的科学论文和大开本的《圣经》」（印刷史学家 W.J.林登语）。",
+      "source_context": "general-history-of-quadrupeds 复用 ch8 卡；W.J.林登一句提及不立卡，登记于本卡。",
+      "confidence": "high",
+      "relations_note": "thomas-bewick 复用 ch8 卡、woodblock-printing 复用 ch5 卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1775—1870年",
+          "span": "L527",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "其在美国的第一个推广者是亚历山大·安德森（Alexander Anderson, 1775—1870年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "比尤伊克技术在美国的第一个推广者；复制 200 多张比尤伊克木版并制作 100 多种补白图案花饰；一生为木版印刷领域翘楚",
+          "span": "L527",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "安德森复制了200多张比尤伊克木版并制作了100多种补白图案花饰"
+        }
+      ]
+    },
+    {
+      "slug": "montgomery-ward",
+      "candidate_id": "montgomery-ward-institution",
+      "type": "institution",
+      "title": "蒙哥马利－沃德公司",
+      "name_en": "Montgomery Ward",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L529",
+      "location": "第13章，`## · 大众传播`第七段",
+      "sentence_summary": "邮购销售先驱；1875 年首次将货物木刻插图纳入产品目录，80 年代目录近 4,000 种产品。",
+      "description_zh": "蒙哥马利－沃德公司与西尔斯·罗巴克公司都在芝加哥，将货品通过邮寄销售给乡下人，在这方面是先驱者。蒙哥马利－沃德公司 1875 年首次将货物的木刻插图纳入其产品目录，到了 80 年代该目录已有将近 4,000 种产品。",
+      "source_context": "产品目录插图为木刻师重要业务。",
+      "gaps": "源文未给创办人。",
+      "confidence": "high",
+      "relations_note": "sears-roebuck 另卡；woodblock-printing 复用 ch5 卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "蒙哥马利－沃德公司",
+          "span": "L529",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "如蒙哥马利－沃德公司（Montgomery Ward）和西尔斯·罗巴克公司（Sears Roebuck）"
+        },
+        {
+          "name": "business_practice",
+          "value": "与西尔斯同为邮寄销售先驱；1875 年首次将货物木刻插图纳入产品目录；80 年代目录近 4,000 种产品",
+          "span": "L529",
+          "claim": "源文给出经营。",
+          "scope": "source_claim",
+          "quote": "蒙哥马利－沃德公司在1875年首次将货物的木刻插图纳入其产品目录"
+        }
+      ]
+    },
+    {
+      "slug": "sears-roebuck",
+      "candidate_id": "sears-roebuck-institution",
+      "type": "institution",
+      "title": "西尔斯·罗巴克公司",
+      "name_en": "Sears Roebuck",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L529",
+      "location": "第13章，`## · 大众传播`第七段",
+      "sentence_summary": "1900 年超越沃德公司成为全国最大邮购商行；产品目录成为美国文化的一部分。",
+      "description_zh": "西尔斯·罗巴克公司（Sears Roebuck）也是木刻插图的使用者。到了 1900 年，已超越沃德公司成为全国最大的邮购商行，其产品目录也成为美国文化的一部分（图 13.17：《消费者指南》，1898 年）。",
+      "source_context": "图 13.17 图注混排于 L533 行首。",
+      "gaps": "源文未给创办年份。",
+      "confidence": "high",
+      "relations_note": "montgomery-ward 另卡；woodblock-printing 复用 ch5 卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "西尔斯·罗巴克公司",
+          "span": "L529",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "如蒙哥马利－沃德公司（Montgomery Ward）和西尔斯·罗巴克公司（Sears Roebuck）"
+        },
+        {
+          "name": "business_practice",
+          "value": "木刻插图的使用者；1900 年超越沃德公司成为全国最大的邮购商行",
+          "span": "L529",
+          "claim": "源文给出经营。",
+          "scope": "source_claim",
+          "quote": "到了1900年，西尔斯·罗巴克公司已超越了沃德公司，成为全国最大的邮购商行"
+        }
+      ]
+    },
+    {
+      "slug": "steel-engraving",
+      "candidate_id": "steel-engraving-term",
+      "type": "term",
+      "title": "钢版印刷",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L525",
+      "location": "第13章，`## · 大众传播`第五段（另见 L531）",
+      "sentence_summary": "大众性图像复制三法之一，主要用于印钞和股票等官方文件；由铜板转用钢板；南方纸币曾长期描绘奴隶。",
+      "description_zh": "大众性图像复制三法之一：钢版印刷主要用于印钞和股票之类的官方文件。19 世纪中叶美国钞票制版享誉世界，国内刻版公司也为外国政府做大量工作；最初刻在铜板上，不久转用更耐久的钢板。南方纸币自 19 世纪中期至 20 世纪早期描绘奴隶，即便在 1863 年解放奴隶宣言之后也还是这样；刻版也是鲜有黑人画家参与的技术。",
+      "source_context": "american-bank-note-company、patrick-henry-reason 等另卡。",
+      "gaps": "源文未给英文术语。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "大众性图像复制三法之一，主要用于印钞和股票之类的官方文件",
+          "span": "L525",
+          "claim": "源文给出定义与用途。",
+          "scope": "source_claim",
+          "quote": "钢版印刷主要用于印钞和股票之类的官方文件"
+        },
+        {
+          "name": "technical_specification",
+          "value": "最初刻在铜板上，不久后刻版师转用更为耐久的钢板",
+          "span": "L531",
+          "claim": "源文给出工艺演变。",
+          "scope": "source_claim",
+          "quote": "最初是刻在铜板上，但不久以后刻版师就转用更为耐久的钢板了"
+        },
+        {
+          "name": "historical_context",
+          "value": "南方纸币描绘奴隶始于 19 世纪中期直至 20 世纪早期，1863 年解放奴隶宣言之后依旧；刻版是鲜有黑人画家参与的技术",
+          "span": "L531",
+          "claim": "源文给出批判性评述。",
+          "scope": "source_claim",
+          "quote": "南方的纸币还是会描绘奴隶，这始于19世纪中期，直至20世纪早期"
+        }
+      ]
+    },
+    {
+      "slug": "american-bank-note-company",
+      "candidate_id": "american-bank-note-company-institution",
+      "type": "institution",
+      "title": "美国钞票公司",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L531",
+      "location": "第13章，`## · 大众传播`第八段",
+      "sentence_summary": "1858 年建立；促使众多刻版公司合并。",
+      "description_zh": "19 世纪早期美国有很多刻版公司（如杜兰德公司 Durand & Co.），但随着 1858 年美国钞票公司的建立，有一些合并了。",
+      "source_context": "杜兰德公司一句提及不立卡，登记于本卡。",
+      "gaps": "源文未给英文正式名与创办人。",
+      "confidence": "high",
+      "relations_note": "steel-engraving、asher-b-durand 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "美国钞票公司",
+          "span": "L531",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "但随着1858年美国钞票公司的建立，有一些合并了"
+        },
+        {
+          "name": "founding_year",
+          "value": "1858",
+          "span": "L531",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "但随着1858年美国钞票公司的建立，有一些合并了"
+        }
+      ]
+    },
+    {
+      "slug": "asher-b-durand",
+      "candidate_id": "asher-b-durand-person",
+      "type": "person",
+      "title": "阿舍·B. 杜兰德",
+      "name_en": "Asher B. Durand",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L531",
+      "location": "第13章，`## · 大众传播`第八段",
+      "sentence_summary": "（1796—1886）日后成为哈德逊画派领军人物；钞票刻版行业首要画家和刻版师。",
+      "description_zh": "阿舍·B. 杜兰德（1796—1886年）日后成为哈德逊画派领军人物，与克鲁姆、达利、舍洛同属刻版行业首要画家和刻版师之列。",
+      "source_context": "哈德逊画派另一章展开（不回写他章卡）。",
+      "gaps": "「B.」与姓之间空格照录。",
+      "confidence": "high",
+      "relations_note": "steel-engraving、american-bank-note-company 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1796—1886年",
+          "span": "L531",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "日后成为哈德逊画派领军人物的阿舍·B. 杜兰德（Asher B. Durand, 1796—1886年）"
+        },
+        {
+          "name": "occupation",
+          "value": "画家、刻版师；日后成为哈德逊画派领军人物",
+          "span": "L531",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "日后成为哈德逊画派领军人物的阿舍·B. 杜兰德（Asher B. Durand, 1796—1886年）"
+        }
+      ]
+    },
+    {
+      "slug": "william-croome",
+      "candidate_id": "william-croome-person",
+      "type": "person",
+      "title": "威廉·克鲁姆",
+      "name_en": "William Croome",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L531",
+      "location": "第13章，`## · 大众传播`第八段",
+      "sentence_summary": "（1790—1860）刻版行业首要画家和刻版师。",
+      "description_zh": "威廉·克鲁姆（1790—1860年），美国刻版行业首要画家和刻版师之列。",
+      "source_context": "与杜兰德、达利、舍洛并列提及。",
+      "gaps": "源文未给其他事迹。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1790—1860年",
+          "span": "L531",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "威廉·克鲁姆（William Croome, 1790—1860年）、画家和插图画家F.O.C.达利"
+        },
+        {
+          "name": "occupation",
+          "value": "刻版行业首要画家和刻版师",
+          "span": "L531",
+          "claim": "源文给出身份（并列句）。",
+          "scope": "entity_identity_only",
+          "quote": "都在该行业首要画家和刻版师之列"
+        }
+      ]
+    },
+    {
+      "slug": "f-o-c-darley",
+      "candidate_id": "f-o-c-darley-person",
+      "type": "person",
+      "title": "F.O.C.达利",
+      "name_en": "F.O.C. Darley",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L531",
+      "location": "第13章，`## · 大众传播`第八段",
+      "sentence_summary": "（1822—1888）画家和插图画家；刻版行业首要画家和刻版师。",
+      "description_zh": "F.O.C.达利（1822—1888年），画家和插图画家，属刻版行业首要画家和刻版师之列。",
+      "source_context": "与杜兰德、克鲁姆、舍洛并列提及。",
+      "gaps": "名字缩写连写「F.O.C.达利」照录。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1822—1888年",
+          "span": "L531",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "画家和插图画家F.O.C.达利（F.O.C. Darley, 1822—1888年）"
+        },
+        {
+          "name": "occupation",
+          "value": "画家和插图画家；刻版行业首要画家和刻版师",
+          "span": "L531",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "画家和插图画家F.O.C.达利（F.O.C. Darley, 1822—1888年）"
+        }
+      ]
+    },
+    {
+      "slug": "walter-shirlaw",
+      "candidate_id": "walter-shirlaw-person",
+      "type": "person",
+      "title": "沃尔特·舍洛",
+      "name_en": "Walter Shirlaw",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L531",
+      "location": "第13章，`## · 大众传播`第八段",
+      "sentence_summary": "（1838—1909）画家；刻版行业首要画家和刻版师。",
+      "description_zh": "沃尔特·舍洛（1838—1909年），画家，属刻版行业首要画家和刻版师之列。",
+      "source_context": "与杜兰德、克鲁姆、达利并列提及。",
+      "gaps": "源文未给其他事迹。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1838—1909年",
+          "span": "L531",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "画家沃尔特·舍洛（Walter Shirlaw, 1838—1909年）"
+        },
+        {
+          "name": "occupation",
+          "value": "画家；刻版行业首要画家和刻版师",
+          "span": "L531",
+          "claim": "源文给出身份（并列句）。",
+          "scope": "entity_identity_only",
+          "quote": "都在该行业首要画家和刻版师之列"
+        }
+      ]
+    },
+    {
+      "slug": "patrick-henry-reason",
+      "candidate_id": "patrick-henry-reason-person",
+      "type": "person",
+      "title": "帕特里克·亨利·里曾",
+      "name_en": "Patrick Henry Reason",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L531",
+      "location": "第13章，`## · 大众传播`第八段",
+      "sentence_summary": "（1816—1898）铜版画家和石版画家；废奴标志铜版画作者；曾因种族被公司拒雇。",
+      "description_zh": "帕特里克·亨利·里曾（1816—1898年）是一位铜版画家和石版画家，作品出现在期刊和书籍的扉页上，尤其是有关奴隶的故事。他以一幅描绘下跪戴镣铐男性奴隶的铜版画闻名（成为废奴运动的标志）。里曾为政府刻版，但有些公司因他的种族拒绝雇佣他。",
+      "source_context": "reason-kneeling-slave-print 另卡。",
+      "gaps": "源文未给教育背景。",
+      "confidence": "high",
+      "relations_note": "reason-kneeling-slave-print 另卡（person→work creation 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1816—1898年",
+          "span": "L531",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "帕特里克·亨利·里曾（Patrick Henry Reason, 1816—1898年）是一位铜版画家和石版画家"
+        },
+        {
+          "name": "occupation",
+          "value": "铜版画家和石版画家",
+          "span": "L531",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "帕特里克·亨利·里曾（Patrick Henry Reason, 1816—1898年）是一位铜版画家和石版画家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "作品见于期刊和书籍扉页（尤其奴隶故事）；创作废奴运动标志铜版画；为政府刻版",
+          "span": "L531",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "他的作品出现在期刊和书籍的扉页上，尤其是有关奴隶的故事"
+        }
+      ]
+    },
+    {
+      "slug": "reason-kneeling-slave-print",
+      "candidate_id": "reason-kneeling-slave-print-work",
+      "type": "work",
+      "title": "下跪奴隶铜版画",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L531",
+      "location": "第13章，`## · 大众传播`第八段",
+      "sentence_summary": "里曾所绘下跪戴镣铐奴隶铜版画，画中人问「难道我不是一个人和一个上帝的子民吗？」；成为废奴运动的标志。",
+      "description_zh": "里曾以一幅铜版画闻名：描绘一个下跪的戴着镣铐的男性奴隶，他悲凉地问道「难道我不是一个人和一个上帝的子民吗？」。这幅画成为废奴运动的标志。",
+      "source_context": "creator 归关系层（patrick-henry-reason 另卡）。",
+      "gaps": "源文未给作品名与年份。",
+      "confidence": "high",
+      "relations_note": "patrick-henry-reason 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "描绘下跪戴镣铐男性奴隶的铜版画（画中语：「难道我不是一个人和一个上帝的子民吗？」）",
+          "span": "L531",
+          "claim": "源文无作品专名，以描述指称。",
+          "scope": "entity_identity_only",
+          "quote": "这幅画描绘了一个下跪的戴着镣铐的男性奴隶"
+        },
+        {
+          "name": "academic_significance",
+          "value": "成为废奴运动的标志",
+          "span": "L531",
+          "claim": "源文给出地位。",
+          "scope": "source_claim",
+          "quote": "这幅画成为废奴运动的标志"
+        }
+      ]
+    },
+    {
+      "slug": "richard-hoe",
+      "candidate_id": "richard-hoe-person",
+      "type": "person",
+      "title": "理查德·霍",
+      "name_en": "Richard Hoe",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L534",
+      "location": "第13章，`## · 大众传播`第十段",
+      "sentence_summary": "1846 年发明轮转印刷机，加速印刷品生产。",
+      "description_zh": "理查德·霍在 1846 年发明轮转印刷机，与锌板的使用共同加速了印刷品的生产，使彩色平版印刷品的规模化生产在经济上成为可能。",
+      "source_context": "lithography、chromolithography 复用 ch8 卡。",
+      "gaps": "源文未给生卒年。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "1846 年发明轮转印刷机，加速印刷品生产",
+          "span": "L534",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "理查德·霍（Richard Hoe）在1846年发明的轮转印刷机加速了印刷品的生产"
+        }
+      ]
+    },
+    {
+      "slug": "currier-and-ives",
+      "candidate_id": "currier-and-ives-institution",
+      "type": "institution",
+      "title": "柯里尔和艾伍兹公司",
+      "name_en": "Currier and Ives",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L539",
+      "location": "第13章，`## · 大众传播`第十一、十二段",
+      "sentence_summary": "早期平版印刷公司佼佼者；出版 7,000 多幅平版印刷品，成为 19 世纪美国社会生活的百科全书。",
+      "description_zh": "早期平版印刷公司中的佼佼者柯里尔和艾伍兹公司：主要生产黑白版画，由大批妇女手工染色（报酬微薄，一张约一便士）。出版了 7,000 多幅平版印刷品——名画复制、风俗画、新闻传单（如刺杀林肯总统）、城市景观、赛马与火车轮船图册等——成为一部 19 世纪美国社会生活的百科全书；其版画取代了客厅墙壁上的原创绘画，价位几乎人人买得起。",
+      "source_context": "手工染色女工一句描述登记于本卡；fanny-palmer、charles-parsons 另卡。",
+      "gaps": "黑白版画妇女手工染色的具体人数未给。",
+      "confidence": "high",
+      "relations_note": "nathaniel-currier、james-ives、fanny-palmer、charles-parsons 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "柯里尔和艾伍兹公司",
+          "span": "L539",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "早期平版印刷公司中的佼佼者是柯里尔和艾伍兹公司（Currier and Ives）"
+        },
+        {
+          "name": "business_practice",
+          "value": "主要生产黑白版画再由大批妇女手工染色（一张约一便士）；出版 7,000 多幅平版印刷品",
+          "span": "L539",
+          "claim": "源文给出经营。",
+          "scope": "source_claim",
+          "quote": "尽管他们主要生产的是黑白版画，这些版画再由大批妇女手工染色"
+        },
+        {
+          "name": "historical_context",
+          "value": "其图像成为一部 19 世纪美国社会生活的百科全书；取代了客厅墙壁上的原创绘画，价位几乎人人买得起",
+          "span": "L539",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "它们成为一部19世纪美国社会生活的百科全书"
+        }
+      ]
+    },
+    {
+      "slug": "nathaniel-currier",
+      "candidate_id": "nathaniel-currier-person",
+      "type": "person",
+      "title": "纳撒尼尔·柯里尔",
+      "name_en": "Nathaniel Currier",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L539",
+      "location": "第13章，`## · 大众传播`第十一段",
+      "sentence_summary": "（1813—1888）1834 年在纽约创业；1857 年与艾伍兹合伙。",
+      "description_zh": "纳撒尼尔·柯里尔（1813—1888年）于 1834 年在纽约创业，而后在 1857 年与詹姆斯·艾伍兹合伙，组成柯里尔和艾伍兹公司。",
+      "source_context": "currier-and-ives 另卡。",
+      "gaps": "创业前的经历未给。",
+      "confidence": "high",
+      "relations_note": "currier-and-ives、james-ives 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1813—1888年",
+          "span": "L539",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "纳撒尼尔·柯里尔（Nathaniel Currier, 1813—1888年）于1834年在纽约创业"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1834 年在纽约创业；1857 年与艾伍兹合伙",
+          "span": "L539",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "纳撒尼尔·柯里尔（Nathaniel Currier, 1813—1888年）于1834年在纽约创业"
+        }
+      ]
+    },
+    {
+      "slug": "james-ives",
+      "candidate_id": "james-ives-person",
+      "type": "person",
+      "title": "詹姆斯·艾伍兹",
+      "name_en": "James Ives",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L539",
+      "location": "第13章，`## · 大众传播`第十一段",
+      "sentence_summary": "（1824—1895）1857 年与柯里尔合伙。",
+      "description_zh": "詹姆斯·艾伍兹（1824—1895年），1857 年与纳撒尼尔·柯里尔合伙，组成柯里尔和艾伍兹公司。",
+      "source_context": "currier-and-ives 另卡。",
+      "gaps": "合伙前的经历未给。",
+      "confidence": "high",
+      "relations_note": "currier-and-ives、nathaniel-currier 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1824—1895年",
+          "span": "L539",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "而后在1857年与詹姆斯·艾伍兹（James Ives, 1824—1895年）合伙"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1857 年与柯里尔合伙",
+          "span": "L539",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "而后在1857年与詹姆斯·艾伍兹（James Ives, 1824—1895年）合伙"
+        }
+      ]
+    },
+    {
+      "slug": "charles-parsons",
+      "candidate_id": "charles-parsons-person",
+      "type": "person",
+      "title": "查尔斯·帕森斯",
+      "name_en": "Charles Parsons",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L541",
+      "location": "第13章，`## · 大众传播`第十二段",
+      "sentence_summary": "（1821—1910）柯里尔和艾伍兹的合作画家。",
+      "description_zh": "查尔斯·帕森斯（1821—1910年）是柯里尔和艾伍兹的合作画家之一，与帕尔莫一样想创作自己的作品而后进行彩色复制。",
+      "source_context": "currier-and-ives、fanny-palmer 另卡。",
+      "gaps": "源文未给代表作。",
+      "confidence": "high",
+      "relations_note": "currier-and-ives 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1821—1910年",
+          "span": "L541",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "如查尔斯·帕森斯（Charles Parsons, 1821—1910年）或凡尼·帕尔莫"
+        },
+        {
+          "name": "occupation",
+          "value": "柯里尔和艾伍兹的合作画家",
+          "span": "L541",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "而他们自己的合作画家，如查尔斯·帕森斯（Charles Parsons, 1821—1910年）或凡尼·帕尔莫（Fanny Palmer, 1812—1876年）"
+        }
+      ]
+    },
+    {
+      "slug": "fanny-palmer",
+      "candidate_id": "fanny-palmer-person",
+      "type": "person",
+      "title": "凡尼·帕尔莫",
+      "name_en": "Fanny Palmer",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L541",
+      "location": "第13章，`## · 大众传播`第十二段（图 13.18）",
+      "sentence_summary": "（1812—1876）英国女性石版画家；画过 200 多幅石版画原画，场景涵盖柯里尔和艾伍兹各类版画。",
+      "description_zh": "凡尼·帕尔莫（1812—1876年）是一位英国女性，画过 200 多幅石版画的原画；所画场景涵盖柯里尔和艾伍兹出版的各类版画，如城景、狩猎场面、火车等（图 13.18：《美国农耕场景：1 号》，1853 年）。",
+      "source_context": "currier-and-ives 的合作画家。",
+      "gaps": "图注「凡尼·帕尔莫，美国农耕场景：1 号，柯里尔和艾伍兹，1853 年」——图注把 1853 系于出版方；正文未给作品年份。",
+      "confidence": "high",
+      "relations_note": "currier-and-ives 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1812—1876年",
+          "span": "L541",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "如查尔斯·帕森斯（Charles Parsons, 1821—1910年）或凡尼·帕尔莫（Fanny Palmer, 1812—1876年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "画过 200 多幅石版画的原画；场景涵盖城景、狩猎场面、火车等",
+          "span": "L541",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "她画过200多幅石版画的原画"
+        }
+      ]
+    },
+    {
+      "slug": "louis-prang",
+      "candidate_id": "louis-prang-person",
+      "type": "person",
+      "title": "路易斯·普朗",
+      "name_en": "Louis Prang",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L543",
+      "location": "第13章，`## · 大众传播`第十三段",
+      "sentence_summary": "（1824—1909）德国移民；1860 年在波士顿创建 L.普朗公司；使节日卡片在美国流行。",
+      "description_zh": "路易斯·普朗（1824—1909年）是德国人，十年前（约 1850 年）移民波士顿，与人合伙设计平版图样（手工印刷）。1860 年创建印刷旗舰公司 L.普朗公司；开发圣诞节、复活节、情人节、生日和新年等节日卡片生产序列——他不是第一个设计生产这些卡片的人，但使它们在美国流行起来。",
+      "source_context": "l-prang-company 另卡。",
+      "gaps": "「十年前」按 L543 照录，移民年推算约 1850（源文未直给）。",
+      "confidence": "high",
+      "relations_note": "l-prang-company 另卡（person→institution founded 语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1824—1909年",
+          "span": "L543",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1860 年在波士顿创建 L.普朗公司；开发节日卡片生产序列并使节日卡片在美国流行",
+          "span": "L543",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "他不是第一个设计生产这些卡片的人，但他使它们在美国流行起来"
+        }
+      ]
+    },
+    {
+      "slug": "l-prang-company",
+      "candidate_id": "l-prang-company-institution",
+      "type": "institution",
+      "title": "L.普朗公司",
+      "name_en": "L. Prang and Company",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L543",
+      "location": "第13章，`## · 大众传播`第十三段",
+      "sentence_summary": "1860 年普朗建于波士顿的平版印刷旗舰公司；专项内战场景与地图，出品「小纸片」与节日卡片。",
+      "description_zh": "L.普朗公司（L. Prang and Company）：普朗 1860 年在波士顿创建的印刷旗舰公司。像柯里尔和艾伍兹一样出版美术复制品，专项是内战场景和地图；还生产印有精炼花卉、动物、儿童和鸟类图样的小型成套卡片——「小纸片」，众人搜集，成为 19 世纪大众文化的主要工艺品之一；开发圣诞节、复活节、情人节、生日和新年等节日卡片序列。",
+      "source_context": "「小纸片」未给英文，登记于本卡。",
+      "gaps": "源文「于1860在那里」漏字照录（应为「于 1860 年在那里」）。",
+      "confidence": "high",
+      "relations_note": "louis-prang、currier-and-ives 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "L.普朗公司",
+          "span": "L543",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "名为L.普朗公司（L. Prang and Company）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1860 年（波士顿）",
+          "span": "L543",
+          "claim": "源文给出年份与地点。",
+          "scope": "basic_fact",
+          "quote": "路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司"
+        },
+        {
+          "name": "functions",
+          "value": "出版美术复制品；专项内战场景和地图；生产「小纸片」成套卡片与节日卡片序列",
+          "span": "L543",
+          "claim": "源文给出业务。",
+          "scope": "source_claim",
+          "quote": "像柯里尔和艾伍兹一样，普朗出版了一些美术复制品，但他也有专项，那就是内战场景和地图"
+        }
+      ]
+    },
+    {
+      "slug": "grafton-tyler-brown",
+      "candidate_id": "grafton-tyler-brown-person",
+      "type": "person",
+      "title": "格拉夫顿·泰勒·布朗",
+      "name_en": "Grafton Tyler Brown",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L545",
+      "location": "第13章，`## · 大众传播`第十四段",
+      "sentence_summary": "（1841—1918）黑人平版印刷师，父母为宾夕法尼亚获自由奴隶；1867 年建立 G.T.布朗公司。",
+      "description_zh": "格拉夫顿·泰勒·布朗（1841—1918年），黑人，父母是宾夕法尼亚获得自由的奴隶。1867 年在西海岸建立自己的平版印刷公司 G.T.布朗公司。他加入黑人向加利福尼亚移民的队伍；很可能与德国出生的石版画家 C.C.基克尔（C.C.Kuchel, 1820—约1865年）一起去了旧金山地区，并且是为基克尔工作的第一位黑人职业画家。他乐于描画荒野及城市和农场，也做石版公司的典型商业业务。",
+      "source_context": "g-t-brown-company、illustrated-history-san-mateo-county 另卡；C.C.基克尔一句提及不立卡，登记于本卡（「C.C.Kuchel」连写照录）。",
+      "gaps": "「很可能」为源文推测语气照录。",
+      "confidence": "high",
+      "relations_note": "g-t-brown-company 另卡（person→institution founded 语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1841—1918年",
+          "span": "L545",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "格拉夫顿·泰勒·布朗（Grafton Tyler Brown, 1841—1918年）在1867年建立了自己的平版印刷公司"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1867 年建立自己的平版印刷公司；很可能是为基克尔工作的第一位黑人职业画家",
+          "span": "L545",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "在1867年建立了自己的平版印刷公司"
+        }
+      ]
+    },
+    {
+      "slug": "g-t-brown-company",
+      "candidate_id": "g-t-brown-company-institution",
+      "type": "institution",
+      "title": "G.T.布朗公司",
+      "name_en": "G.T. Brown & Co.",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L545",
+      "location": "第13章，`## · 大众传播`第十四段",
+      "sentence_summary": "布朗 1867 年建立的平版印刷公司；业务含空白单据、股票、标签、乐谱、信纸与地图等。",
+      "description_zh": "G.T.布朗公司（G.T. Brown & Co.）：格拉夫顿·泰勒·布朗 1867 年建立的平版印刷公司。除描画荒野与城市农场外，也做石版印刷公司典型的商业性业务：空白单据、股票、标签、乐谱、信纸以及采矿地图和街道地图等。",
+      "source_context": "最雄心勃勃的项目为《圣马特奥县历史图册》（另卡）。",
+      "gaps": "运营终止信息未给。",
+      "confidence": "high",
+      "relations_note": "grafton-tyler-brown 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "G.T.布朗公司",
+          "span": "L545",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "名为G.T.布朗公司（G.T. Brown & Co.）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1867 年（建立）",
+          "span": "L545",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "在1867年建立了自己的平版印刷公司，名为G.T.布朗公司（G.T. Brown & Co.）"
+        },
+        {
+          "name": "functions",
+          "value": "空白单据、股票、标签、乐谱、信纸以及采矿地图和街道地图等典型商业性业务",
+          "span": "L545",
+          "claim": "源文给出业务。",
+          "scope": "source_claim",
+          "quote": "但他也做石版印刷公司的典型的商业性业务，如空白单据、股票、标签、乐谱、信纸以及采矿地图和街道地图等"
+        }
+      ]
+    },
+    {
+      "slug": "illustrated-history-san-mateo-county",
+      "candidate_id": "illustrated-history-san-mateo-county-publication",
+      "type": "publication",
+      "title": "圣马特奥县历史图册",
+      "name_en": "Illustrated History of San Mateo County",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L545",
+      "location": "第13章，`## · 大众传播`第十四段（跨页接 L555）",
+      "sentence_summary": "布朗最雄心勃勃的项目；为该书绘制许多农场和城镇风景画。",
+      "description_zh": "布朗最为雄心勃勃的项目是《圣马特奥县历史图册》（Illustrated History of San Mateo County），他为这本书画了许多农场和城镇的风景画。",
+      "source_context": "版面切裂：书名英文「Illustrated」在 L545 行尾、「History of San Mateo County）」在 L555 行首，照录。",
+      "gaps": "出版年与出版商未给。",
+      "confidence": "high",
+      "relations_note": "g-t-brown-company、grafton-tyler-brown 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《圣马特奥县历史图册》（Illustrated History of San Mateo County）",
+          "span": "L545",
+          "claim": "源文书名（英文跨 L545/L555 切裂照录）。",
+          "scope": "entity_identity_only",
+          "quote": "他最为雄心勃勃的项目是《圣马特奥县历史图册》（Illustrated"
+        },
+        {
+          "name": "contents",
+          "value": "布朗为该书绘制许多农场和城镇的风景画",
+          "span": "L555",
+          "claim": "源文给出内容。",
+          "scope": "source_claim",
+          "quote": "他为这本书画了许多农场和城镇的风景画"
+        }
+      ]
+    },
+    {
+      "slug": "halftone-printing",
+      "candidate_id": "halftone-printing-term",
+      "type": "term",
+      "title": "网版印刷",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L557",
+      "location": "第13章，`## · 大众传播`第十六段（另见 L559）",
+      "sentence_summary": "印刷照片的新技术，取代木刻师与平版技师；1878 年艾夫斯开发首个实用性网版工序，1880 年印出第一张黑白照片。",
+      "description_zh": "网版印刷：使木刻师和平版技师到 19 世纪末期找不到活儿干的新印刷照片技术（图像复制深刻改变）。1878 年弗里德里克·艾夫斯开发出第一个实用性网版工序；《纽约每日画报》1880 年用网版印刷出第一张黑白照片——将图像分解成大大小小的点以营造色调；蚀刻玻璃屏的引入又改进了品质。第一张出自照相软片的全彩图像 1881 年印出，但像样的图像要几十年后，其改进得益于 20 世纪早期的平版胶印术。",
+      "source_context": "john-calvin-moss、fermin-gillot、charles-gillot、frederic-ives、new-york-daily-graphic 另卡。",
+      "gaps": "源文未给英文术语（通称 halftone，不录）；「加尔文·莫斯」英文作 John Calvin Moss（中文名漏「约翰」照录）。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "取代木刻师与平版技师技术的新印刷照片技术；机器排字同时取代手工排字",
+          "span": "L557",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "这是因为他们的技术已经被新的印刷照片的技术所取代，如网版印刷"
+        },
+        {
+          "name": "historical_context",
+          "value": "1878 年艾夫斯开发第一个实用性网版工序；1880 年《纽约每日画报》印出第一张黑白照片；1881 年印出第一张出自照相软片的全彩图像",
+          "span": "L559",
+          "claim": "源文给出时间线。",
+          "scope": "source_claim",
+          "quote": "1878年，弗里德里克·艾夫斯（Frederic Ives, 1856—1937年）开发出第一个实用性网版工序"
+        },
+        {
+          "name": "technical_specification",
+          "value": "将图像分解成大大小小的点以营造色调；蚀刻玻璃屏的引入改进了网版印刷的品质",
+          "span": "L559",
+          "claim": "源文给出原理。",
+          "scope": "source_claim",
+          "quote": "这张照片将图像分解成为大大小小的点，以营造色调"
+        }
+      ]
+    },
+    {
+      "slug": "john-calvin-moss",
+      "candidate_id": "john-calvin-moss-person",
+      "type": "person",
+      "title": "加尔文·莫斯",
+      "name_en": "John Calvin Moss",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L559",
+      "location": "第13章，`## · 大众传播`第十七段",
+      "sentence_summary": "（1838—1892）照相凸版术发明者之一。",
+      "description_zh": "加尔文·莫斯（1838—1892年）：一系列使照片凸版印刷成为可能的发明之一——他的照相凸版术促进了图样向金属印刷版的复转。",
+      "source_context": "halftone-printing 另卡；中文名漏「约翰」（源文作「加尔文·莫斯」）照录。",
+      "gaps": "源文未给国籍与详细信息。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1838—1892年",
+          "span": "L559",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "这有赖于依据加尔文·莫斯（John Calvin Moss, 1838—1892年）的照相凸版术"
+        },
+        {
+          "name": "major_contributions",
+          "value": "照相凸版术（促进图样向金属印刷版复转）",
+          "span": "L559",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "这有赖于依据加尔文·莫斯（John Calvin Moss, 1838—1892年）的照相凸版术"
+        }
+      ]
+    },
+    {
+      "slug": "fermin-gillot",
+      "candidate_id": "fermin-gillot-person",
+      "type": "person",
+      "title": "费尔明·吉洛特",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L559",
+      "location": "第13章，`## · 大众传播`第十七段",
+      "sentence_summary": "（1820—1872）照相浮雕技术发明者（与其子查尔斯合作）。",
+      "description_zh": "费尔明·吉洛特（1820—1872年）与其子查尔斯·吉洛特发展照相浮雕技术，促进了图样向金属印刷版的复转。",
+      "source_context": "charles-gillot、halftone-printing 另卡。",
+      "gaps": "源文未给英文名。",
+      "confidence": "high",
+      "relations_note": "charles-gillot 另卡（kinship 父子 + 合作语义）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1820—1872年",
+          "span": "L559",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "费尔明·吉洛特（1820—1872年）与其子查尔斯·吉洛特"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与其子共同发展照相浮雕技术",
+          "span": "L559",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "费尔明·吉洛特（1820—1872年）与其子查尔斯·吉洛特"
+        }
+      ]
+    },
+    {
+      "slug": "charles-gillot",
+      "candidate_id": "charles-gillot-person",
+      "type": "person",
+      "title": "查尔斯·吉洛特",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L559",
+      "location": "第13章，`## · 大众传播`第十七段",
+      "sentence_summary": "（1853—1903）费尔明·吉洛特之子；照相浮雕技术合作者。",
+      "description_zh": "查尔斯·吉洛特（1853—1903年），费尔明·吉洛特之子，与父共同发展照相浮雕技术。",
+      "source_context": "fermin-gillot 另卡。",
+      "gaps": "源文未给英文名。",
+      "confidence": "high",
+      "relations_note": "fermin-gillot 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1853—1903年",
+          "span": "L559",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "其子查尔斯·吉洛特 （1853—1903年）的照相浮雕技术"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与父共同发展照相浮雕技术",
+          "span": "L559",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "费尔明·吉洛特（1820—1872年）与其子查尔斯·吉洛特 （1853—1903年）的照相浮雕技术"
+        }
+      ]
+    },
+    {
+      "slug": "frederic-ives",
+      "candidate_id": "frederic-ives-person",
+      "type": "person",
+      "title": "弗里德里克·艾夫斯",
+      "name_en": "Frederic Ives",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L559",
+      "location": "第13章，`## · 大众传播`第十七段",
+      "sentence_summary": "（1856—1937）1878 年开发出第一个实用性网版工序。",
+      "description_zh": "弗里德里克·艾夫斯（1856—1937年）于 1878 年开发出第一个实用性网版工序。",
+      "source_context": "halftone-printing 另卡。",
+      "gaps": "与柯里尔和艾伍兹的「艾伍兹」无亲属关系说明（源文未提）。",
+      "confidence": "high",
+      "relations_note": "halftone-printing 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1856—1937年",
+          "span": "L559",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1878年，弗里德里克·艾夫斯（Frederic Ives, 1856—1937年）开发出第一个实用性网版工序"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1878 年开发出第一个实用性网版工序",
+          "span": "L559",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "1878年，弗里德里克·艾夫斯（Frederic Ives, 1856—1937年）开发出第一个实用性网版工序"
+        }
+      ]
+    },
+    {
+      "slug": "new-york-daily-graphic",
+      "candidate_id": "new-york-daily-graphic-publication",
+      "type": "publication",
+      "title": "纽约每日画报",
+      "name_en": "New York Daily Graphic",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L559",
+      "location": "第13章，`## · 大众传播`第十七段",
+      "sentence_summary": "1880 年用网版印刷出第一张黑白照片的刊物。",
+      "description_zh": "《纽约每日画报》（New York Daily Graphic）于 1880 年用网版印刷出第一张黑白照片——这张照片将图像分解成为大大小小的点，以营造色调。",
+      "source_context": "halftone-printing 另卡。",
+      "gaps": "出版信息未给。",
+      "confidence": "high",
+      "relations_note": "halftone-printing 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《纽约每日画报》（New York Daily Graphic）",
+          "span": "L559",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "而《纽约每日画报》（New York Daily Graphic）又于1880年用网版印刷出第一张黑白照片"
+        },
+        {
+          "name": "publication_year",
+          "value": "1880 年（第一张网版黑白照片）",
+          "span": "L559",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "而《纽约每日画报》（New York Daily Graphic）又于1880年用网版印刷出第一张黑白照片"
+        }
+      ]
+    }
+  ]
+}

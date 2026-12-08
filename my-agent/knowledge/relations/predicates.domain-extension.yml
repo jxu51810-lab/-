@@ -1,0 +1,224 @@
+version: "domain-ext-44"
+status: "provisional_domain_extension"
+scope: "本地领域扩展，用于 my-agent 的 9 条边；KDS 原始 44 条清单缺失（G-01），本文件不是 KDS 契约，禁止当作原 predicates.yml 使用。"
+predicates:
+  part_of:
+    domain: [place, term, work, event, institution, culture, polity]
+    range: [term, place, institution, event]
+    inverse: null
+    note: "部分—整体；用于城市属于文明/文化整体，不表示地理包含。"
+  member_of:
+    domain: [person, culture, polity]
+    range: [institution, culture, polity]
+    inverse: null
+    note: "成员关系；成员资格须有来源。"
+  instance_of:
+    domain: [work, person, place, institution, event, culture, polity]
+    range: [term]
+    inverse: null
+    note: "实例属于某一术语/类别；不等同于 part_of。"
+  parent_of:
+    domain: [person]
+    range: [person]
+    inverse: child_of
+    note: "亲缘；生父母、养父母、继父母须在关系 note 中区分。"
+  child_of:
+    domain: [person]
+    range: [person]
+    inverse: parent_of
+    note: "亲缘；与 parent_of 互逆。"
+  spouse_of:
+    domain: [person]
+    range: [person]
+    inverse: spouse_of
+    note: "婚姻关系；不推定其他亲缘。"
+  sibling_of:
+    domain: [person]
+    range: [person]
+    inverse: sibling_of
+    note: "兄弟姐妹；须区分全/半/继。"
+  relative_of:
+    domain: [person]
+    range: [person]
+    inverse: relative_of
+    note: "泛亲缘；不得替代更具体的亲缘谓词。"
+  student_of:
+    domain: [person]
+    range: [person]
+    inverse: teacher_of
+    note: "师承；不等同于机构教育。"
+  teacher_of:
+    domain: [person]
+    range: [person]
+    inverse: student_of
+    note: "师承；与 student_of 互逆。"
+  founder_of:
+    domain: [person]
+    range: [institution, culture, polity]
+    inverse: null
+    note: "创立者；须区分建立、改组与资助。"
+  leader_of:
+    domain: [person]
+    range: [institution, polity]
+    inverse: null
+    note: "领导/统治；职位与任期须在 note 中写明。"
+  employed_by:
+    domain: [person]
+    range: [institution]
+    inverse: null
+    note: "受雇/任职；不等同于成员资格。"
+  patron_of:
+    domain: [person]
+    range: [person, institution, work]
+    inverse: null
+    note: "赞助；与委托、购买、收藏分开。"
+  created_by:
+    domain: [work]
+    range: [person, culture, institution]
+    inverse: null
+    note: "创作/制作；具体职责与部位须在 note 中限定。"
+  commissioned_by:
+    domain: [work]
+    range: [person, institution]
+    inverse: null
+    note: "委托；不等于创作或所有权。"
+  owned_by:
+    domain: [work, publication]
+    range: [person, institution, culture]
+    inverse: null
+    note: "所有权/归属；与保管、安放、委托分开。"
+  located_in:
+    domain: [work, institution, event]
+    range: [place]
+    inverse: null
+    note: "物理/地理所在；不等同于 part_of 或所有权。"
+  depicts:
+    domain: [work]
+    range: [person, event, place, term]
+    inverse: null
+    note: "图像表现；须区分表现对象与用途。"
+  bears_inscription_in:
+    domain: [work]
+    range: [term]
+    inverse: null
+    note: "作品承载某一文字系统的铭文。"
+  made_with:
+    domain: [work]
+    range: [procedure]
+    inverse: null
+    note: "以某一工艺制作；须有直接制作证据。"
+  made_by_culture:
+    domain: [work]
+    range: [culture, term]
+    inverse: null
+    note: "文化归属；不自动指定具体作者。"
+  version_of:
+    domain: [work, publication]
+    range: [work, publication]
+    inverse: null
+    note: "版本关系；须区分原作、复制、修订、重印。"
+  exhibited_at:
+    domain: [work]
+    range: [institution, place]
+    inverse: null
+    note: "展出；不等于收藏或所有权。"
+  authored_by:
+    domain: [publication]
+    range: [person]
+    inverse: null
+    note: "著作责任；与编者、译者、出版者分开。"
+  published_by:
+    domain: [publication]
+    range: [institution]
+    inverse: null
+    note: "出版机构；不等于印刷者或编制机关。"
+  cites:
+    domain: [publication]
+    range: [publication]
+    inverse: null
+    note: "引用；须区分直接引用、转引与仅列书目。"
+  reviews:
+    domain: [publication]
+    range: [work, publication]
+    inverse: null
+    note: "评论/评述；须区分书评、研究文献与展览评论。"
+  defined_by:
+    domain: [term]
+    range: [publication, person]
+    inverse: null
+    note: "定义来源；不等于唯一提出者。"
+  named_after:
+    domain: [term, place, institution, work]
+    range: [person, place, term]
+    inverse: null
+    note: "命名来源；须区分得名、纪念与象征。"
+  identified:
+    domain: [person]
+    range: [term, culture]
+    inverse: null
+    note: "人物识别/命名某一文化或技术；不等同于发现具体器物。"
+  broader_than:
+    domain: [term]
+    range: [term]
+    inverse: narrower_than
+    note: "上位概念；须有分类依据。"
+  narrower_than:
+    domain: [term]
+    range: [term]
+    inverse: broader_than
+    note: "下位概念；与 broader_than 互逆。"
+  used_procedure:
+    domain: [term, place, culture, polity]
+    range: [procedure]
+    inverse: null
+    note: "使用某一工艺；强度按证据限定。"
+  used_in:
+    domain: [procedure]
+    range: [place, culture, polity]
+    inverse: null
+    note: "工艺在某一地点/文化/政治体使用。"
+  produces:
+    domain: [procedure]
+    range: [work, term]
+    inverse: null
+    note: "工艺产物；预期输出与实际产物分开。"
+  occurred_at:
+    domain: [event]
+    range: [place]
+    inverse: null
+    note: "事件发生地；不等于参与者所在地。"
+  participated_in:
+    domain: [person, institution, polity, culture]
+    range: [event]
+    inverse: null
+    note: "参与事件；角色与阶段须在 note 中写明。"
+  involved:
+    domain: [event]
+    range: [person, institution, polity, culture, place]
+    inverse: null
+    note: "事件涉及对象；不自动表示因果或参与。"
+  caused:
+    domain: [event, person, institution]
+    range: [event, work, procedure]
+    inverse: null
+    note: "因果；须与时间先后、叙事归因区分。"
+  resulted_in:
+    domain: [event]
+    range: [event, work, institution]
+    inverse: null
+    note: "结果；即时结果与后续影响分开。"
+  preceded_by:
+    domain: [event, term, polity]
+    range: [event, term, polity]
+    inverse: succeeded
+    note: "时间上先于；不自动表示继承或因果。"
+  succeeded:
+    domain: [event, term, polity]
+    range: [event, term, polity]
+    inverse: preceded_by
+    note: "时间上后于；不自动表示政治或族群继承。"
+  copy_of:
+    domain: [work]
+    range: [work]
+    inverse: null
+    note: "复制/摹本；与原作、版本、仿制品区分。"

@@ -1,0 +1,1625 @@
+{
+  "batch": "ch16-batch-p",
+  "cards": [
+    {
+      "slug": "auerbach-great-exhibition-1851",
+      "candidate_id": "auerbach-great-exhibition-1851-publication",
+      "type": "publication",
+      "title": "The Great Exhibition of 1851: A Nation on Display",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Great Exhibition of 1851: A Nation on Display",
+          "span": "L303",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Auerbach, Jeffrey A. The Great Exhibition of 1851: A Nation on Display. New Haven and London: Yale University Press, 1999."
+        },
+        {
+          "name": "publication_type",
+          "value": "综合",
+          "span": "L303",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Auerbach, Jeffrey A. The Great Exhibition of 1851: A Nation on Display. New Haven and London: Yale University Press, 1999."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Auerbach, Jeffrey A. The Great Exhibition of 1851: A Nation on Display. New Haven and London: Yale University Press, 1999.",
+          "span": "L303",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Auerbach, Jeffrey A. The Great Exhibition of 1851: A Nation on Display. New Haven and London: Yale University Press, 1999."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "综合条目（源文 L303）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L303",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Auerbach, Jeffrey A. The Great Exhibition of 1851: A Nation on Display. New Haven and London: Yale University Press, 1999."
+        },
+        {
+          "name": "publisher",
+          "value": "Yale University Press",
+          "span": "L303",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Auerbach, Jeffrey A. The Great Exhibition of 1851: A Nation on Display. New Haven and London: Yale University Press, 1999."
+        },
+        {
+          "name": "publication_year",
+          "value": "1999",
+          "span": "L303",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Auerbach, Jeffrey A. The Great Exhibition of 1851: A Nation on Display. New Haven and London: Yale University Press, 1999."
+        }
+      ]
+    },
+    {
+      "slug": "bachollet-negri-pub",
+      "candidate_id": "bachollet-negri-pub-publication",
+      "type": "publication",
+      "title": "Négri Pub: L'Image des Noirs dans la Publicité",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Négri Pub: L'Image des Noirs dans la Publicité",
+          "span": "L309",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Bachollet, Raymond, Jean-Barthélmi Debost, Anne-Claude Lelieur, and Marie-Christine Peyrière. Négri Pub: L'Image des Noirs dans la Publicité. Paris: Somogy, 1992."
+        },
+        {
+          "name": "publication_type",
+          "value": "综合",
+          "span": "L309",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Bachollet, Raymond, Jean-Barthélmi Debost, Anne-Claude Lelieur, and Marie-Christine Peyrière. Négri Pub: L'Image des Noirs dans la Publicité. Paris: Somogy, 1992."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Bachollet, Raymond, Jean-Barthélmi Debost, Anne-Claude Lelieur, and Marie-Christine Peyrière. Négri Pub: L'Image des Noirs dans la Publicité. Paris: Somogy, 1992.",
+          "span": "L309",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Bachollet, Raymond, Jean-Barthélmi Debost, Anne-Claude Lelieur, and Marie-Christine Peyrière. Négri Pub: L'Image des Noirs dans la Publicité. Paris: Somogy, 1992."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "综合条目（源文 L309）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L309",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Bachollet, Raymond, Jean-Barthélmi Debost, Anne-Claude Lelieur, and Marie-Christine Peyrière. Négri Pub: L'Image des Noirs dans la Publicité. Paris: Somogy, 1992."
+        },
+        {
+          "name": "publisher",
+          "value": "Somogy",
+          "span": "L309",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Bachollet, Raymond, Jean-Barthélmi Debost, Anne-Claude Lelieur, and Marie-Christine Peyrière. Négri Pub: L'Image des Noirs dans la Publicité. Paris: Somogy, 1992."
+        },
+        {
+          "name": "publication_year",
+          "value": "1992",
+          "span": "L309",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Bachollet, Raymond, Jean-Barthélmi Debost, Anne-Claude Lelieur, and Marie-Christine Peyrière. Négri Pub: L'Image des Noirs dans la Publicité. Paris: Somogy, 1992."
+        }
+      ]
+    },
+    {
+      "slug": "greenhalgh-ephemeral-vistas",
+      "candidate_id": "greenhalgh-ephemeral-vistas-publication",
+      "type": "publication",
+      "title": "Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and World's Fairs, 1851—1939",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and World's Fairs, 1851—1939",
+          "span": "L315",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Greenhalgh, Paul. Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and World's Fairs, 1851—1939. Manchester and New York: Manchester University Press, 1988."
+        },
+        {
+          "name": "publication_type",
+          "value": "综合",
+          "span": "L315",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Greenhalgh, Paul. Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and World's Fairs, 1851—1939. Manchester and New York: Manchester University Press, 1988."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Greenhalgh, Paul. Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and World's Fairs, 1851—1939. Manchester and New York: Manchester University Press, 1988.",
+          "span": "L315",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Greenhalgh, Paul. Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and World's Fairs, 1851—1939. Manchester and New York: Manchester University Press, 1988."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "综合条目（源文 L315）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L315",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Greenhalgh, Paul. Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and World's Fairs, 1851—1939. Manchester and New York: Manchester University Press, 1988."
+        },
+        {
+          "name": "publisher",
+          "value": "Manchester University Press",
+          "span": "L315",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Greenhalgh, Paul. Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and World's Fairs, 1851—1939. Manchester and New York: Manchester University Press, 1988."
+        },
+        {
+          "name": "publication_year",
+          "value": "1988",
+          "span": "L315",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Greenhalgh, Paul. Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and World's Fairs, 1851—1939. Manchester and New York: Manchester University Press, 1988."
+        }
+      ]
+    },
+    {
+      "slug": "hobsbawm-industry-and-empire",
+      "candidate_id": "hobsbawm-industry-and-empire-publication",
+      "type": "publication",
+      "title": "Industry and Empire: From 1750 to the Present Day",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Industry and Empire: From 1750 to the Present Day",
+          "span": "L321",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968."
+        },
+        {
+          "name": "publication_type",
+          "value": "综合",
+          "span": "L321",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968.",
+          "span": "L321",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "综合条目（源文 L321）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L321",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968."
+        },
+        {
+          "name": "publisher",
+          "value": "Penguin Books",
+          "span": "L321",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968."
+        },
+        {
+          "name": "publication_year",
+          "value": "1968",
+          "span": "L321",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968."
+        }
+      ]
+    },
+    {
+      "slug": "hoffenberg-empire-on-display",
+      "candidate_id": "hoffenberg-empire-on-display-publication",
+      "type": "publication",
+      "title": "An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War",
+          "span": "L327",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Hoffenberg, Peter H. An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War. Berkeley, Los Angeles, and London: University of California Press, 2001."
+        },
+        {
+          "name": "publication_type",
+          "value": "综合",
+          "span": "L327",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Hoffenberg, Peter H. An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War. Berkeley, Los Angeles, and London: University of California Press, 2001."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Hoffenberg, Peter H. An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War. Berkeley, Los Angeles, and London: University of California Press, 2001.",
+          "span": "L327",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Hoffenberg, Peter H. An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War. Berkeley, Los Angeles, and London: University of California Press, 2001."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "综合条目（源文 L327）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L327",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Hoffenberg, Peter H. An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War. Berkeley, Los Angeles, and London: University of California Press, 2001."
+        },
+        {
+          "name": "publisher",
+          "value": "University of California Press",
+          "span": "L327",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Hoffenberg, Peter H. An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War. Berkeley, Los Angeles, and London: University of California Press, 2001."
+        },
+        {
+          "name": "publication_year",
+          "value": "2001",
+          "span": "L327",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Hoffenberg, Peter H. An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War. Berkeley, Los Angeles, and London: University of California Press, 2001."
+        }
+      ]
+    },
+    {
+      "slug": "obrien-railways-western-europe",
+      "candidate_id": "obrien-railways-western-europe-publication",
+      "type": "publication",
+      "title": "Railways and the Economic Development of Western Europe, 1830—1914",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Railways and the Economic Development of Western Europe, 1830—1914",
+          "span": "L333",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "O'Brien, Patrick, ed. Railways and the Economic Development of Western Europe, 1830—1914. New York: St. Martin's Press, 1983."
+        },
+        {
+          "name": "publication_type",
+          "value": "综合",
+          "span": "L333",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "O'Brien, Patrick, ed. Railways and the Economic Development of Western Europe, 1830—1914. New York: St. Martin's Press, 1983."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "O'Brien, Patrick, ed. Railways and the Economic Development of Western Europe, 1830—1914. New York: St. Martin's Press, 1983.",
+          "span": "L333",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "O'Brien, Patrick, ed. Railways and the Economic Development of Western Europe, 1830—1914. New York: St. Martin's Press, 1983."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "综合条目（源文 L333）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L333",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "O'Brien, Patrick, ed. Railways and the Economic Development of Western Europe, 1830—1914. New York: St. Martin's Press, 1983."
+        },
+        {
+          "name": "publisher",
+          "value": "St. Martin's Press",
+          "span": "L333",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "O'Brien, Patrick, ed. Railways and the Economic Development of Western Europe, 1830—1914. New York: St. Martin's Press, 1983."
+        },
+        {
+          "name": "publication_year",
+          "value": "1983",
+          "span": "L333",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "O'Brien, Patrick, ed. Railways and the Economic Development of Western Europe, 1830—1914. New York: St. Martin's Press, 1983."
+        }
+      ]
+    },
+    {
+      "slug": "purbrick-great-exhibition-1851-essays",
+      "candidate_id": "purbrick-great-exhibition-1851-essays-publication",
+      "type": "publication",
+      "title": "The Great Exhibition of 1851: New Interdisciplinary Essays",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Great Exhibition of 1851: New Interdisciplinary Essays",
+          "span": "L339",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Purbrick, Louise, ed. The Great Exhibition of"
+        },
+        {
+          "name": "publication_type",
+          "value": "综合",
+          "span": "L339",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Purbrick, Louise, ed. The Great Exhibition of"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Purbrick, Louise, ed. The Great Exhibition of 1851: New Interdisciplinary Essays. Manchester and New York: Manchester University Press, 2001.",
+          "span": "L339",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Purbrick, Louise, ed. The Great Exhibition of"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "综合条目（源文 L339）；仅登记书目信息，不作内容概括；跨行条目，引文照录拼合文本。",
+          "span": "L339",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Purbrick, Louise, ed. The Great Exhibition of"
+        },
+        {
+          "name": "publisher",
+          "value": "Manchester University Press",
+          "span": "L339",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Purbrick, Louise, ed. The Great Exhibition of"
+        },
+        {
+          "name": "publication_year",
+          "value": "2001",
+          "span": "L339",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Purbrick, Louise, ed. The Great Exhibition of"
+        }
+      ]
+    },
+    {
+      "slug": "richards-commodity-culture",
+      "candidate_id": "richards-commodity-culture-publication",
+      "type": "publication",
+      "title": "The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914",
+          "span": "L351",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Richards, Thomas. The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914. Stanford, CA: Stanford University Press, 1990."
+        },
+        {
+          "name": "publication_type",
+          "value": "综合",
+          "span": "L351",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Richards, Thomas. The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914. Stanford, CA: Stanford University Press, 1990."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Richards, Thomas. The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914. Stanford, CA: Stanford University Press, 1990.",
+          "span": "L351",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Richards, Thomas. The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914. Stanford, CA: Stanford University Press, 1990."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "综合条目（源文 L351）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L351",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Richards, Thomas. The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914. Stanford, CA: Stanford University Press, 1990."
+        },
+        {
+          "name": "publisher",
+          "value": "Stanford University Press",
+          "span": "L351",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Richards, Thomas. The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914. Stanford, CA: Stanford University Press, 1990."
+        },
+        {
+          "name": "publication_year",
+          "value": "1990",
+          "span": "L351",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Richards, Thomas. The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914. Stanford, CA: Stanford University Press, 1990."
+        }
+      ]
+    },
+    {
+      "slug": "chandra-economic-nationalism-india",
+      "candidate_id": "chandra-economic-nationalism-india-publication",
+      "type": "publication",
+      "title": "The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905",
+          "span": "L359",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Chandra, Bipan. The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905. New Delhi: People's Publishing House, 1966."
+        },
+        {
+          "name": "publication_type",
+          "value": "印度",
+          "span": "L359",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Chandra, Bipan. The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905. New Delhi: People's Publishing House, 1966."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Chandra, Bipan. The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905. New Delhi: People's Publishing House, 1966.",
+          "span": "L359",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Chandra, Bipan. The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905. New Delhi: People's Publishing House, 1966."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "印度条目（源文 L359）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L359",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Chandra, Bipan. The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905. New Delhi: People's Publishing House, 1966."
+        },
+        {
+          "name": "publisher",
+          "value": "People's Publishing House",
+          "span": "L359",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Chandra, Bipan. The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905. New Delhi: People's Publishing House, 1966."
+        },
+        {
+          "name": "publication_year",
+          "value": "1966",
+          "span": "L359",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Chandra, Bipan. The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905. New Delhi: People's Publishing House, 1966."
+        }
+      ]
+    },
+    {
+      "slug": "deschweinitz-rise-fall-british-india",
+      "candidate_id": "deschweinitz-rise-fall-british-india-publication",
+      "type": "publication",
+      "title": "The Rise & Fall of British India: Imperialism as Inequality",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Rise & Fall of British India: Imperialism as Inequality",
+          "span": "L365",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "de Schweinitz Jr., Karl. The Rise & Fall of British India: Imperialism as Inequality. London and New York: Methuen, 1983."
+        },
+        {
+          "name": "publication_type",
+          "value": "印度",
+          "span": "L365",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "de Schweinitz Jr., Karl. The Rise & Fall of British India: Imperialism as Inequality. London and New York: Methuen, 1983."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "de Schweinitz Jr., Karl. The Rise & Fall of British India: Imperialism as Inequality. London and New York: Methuen, 1983.",
+          "span": "L365",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "de Schweinitz Jr., Karl. The Rise & Fall of British India: Imperialism as Inequality. London and New York: Methuen, 1983."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "印度条目（源文 L365）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L365",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "de Schweinitz Jr., Karl. The Rise & Fall of British India: Imperialism as Inequality. London and New York: Methuen, 1983."
+        },
+        {
+          "name": "publisher",
+          "value": "源文末段未见可提取的出版方",
+          "span": "L365",
+          "claim": "出版方缺失，照录不补。",
+          "scope": "bibliographic_fact",
+          "quote": "de Schweinitz Jr., Karl. The Rise & Fall of British India: Imperialism as Inequality. London and New York: Methuen, 1983."
+        },
+        {
+          "name": "publication_year",
+          "value": "1983",
+          "span": "L365",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "de Schweinitz Jr., Karl. The Rise & Fall of British India: Imperialism as Inequality. London and New York: Methuen, 1983."
+        }
+      ]
+    },
+    {
+      "slug": "ghosh-power-in-print",
+      "candidate_id": "ghosh-power-in-print-publication",
+      "type": "publication",
+      "title": "Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society",
+          "span": "L371",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Ghosh, Anindita. Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society. New Delhi: Oxford University Press, 2006."
+        },
+        {
+          "name": "publication_type",
+          "value": "印度",
+          "span": "L371",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Ghosh, Anindita. Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society. New Delhi: Oxford University Press, 2006."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Ghosh, Anindita. Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society. New Delhi: Oxford University Press, 2006.",
+          "span": "L371",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Ghosh, Anindita. Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society. New Delhi: Oxford University Press, 2006."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "印度条目（源文 L371）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L371",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Ghosh, Anindita. Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society. New Delhi: Oxford University Press, 2006."
+        },
+        {
+          "name": "publisher",
+          "value": "Oxford University Press",
+          "span": "L371",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Ghosh, Anindita. Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society. New Delhi: Oxford University Press, 2006."
+        },
+        {
+          "name": "publication_year",
+          "value": "2006",
+          "span": "L371",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Ghosh, Anindita. Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society. New Delhi: Oxford University Press, 2006."
+        }
+      ]
+    },
+    {
+      "slug": "guha-thakurta-new-indian-art",
+      "candidate_id": "guha-thakurta-new-indian-art-publication",
+      "type": "publication",
+      "title": "The Making of a New \"Indian\" Art: Artists, Aesthetics, and Nationalism in Bengal, c. 1850—1920",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Making of a New \"Indian\" Art: Artists, Aesthetics, and Nationalism in Bengal, c. 1850—1920",
+          "span": "L377",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Guha-Thakurta, Tapati. The Making of a New \"Indian\" Art: Artists, Aesthetics, and Nationalism in Bengal, c. 1850—1920. Cambridge: Cambridge University Press, 1992."
+        },
+        {
+          "name": "publication_type",
+          "value": "印度",
+          "span": "L377",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Guha-Thakurta, Tapati. The Making of a New \"Indian\" Art: Artists, Aesthetics, and Nationalism in Bengal, c. 1850—1920. Cambridge: Cambridge University Press, 1992."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Guha-Thakurta, Tapati. The Making of a New \"Indian\" Art: Artists, Aesthetics, and Nationalism in Bengal, c. 1850—1920. Cambridge: Cambridge University Press, 1992.",
+          "span": "L377",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Guha-Thakurta, Tapati. The Making of a New \"Indian\" Art: Artists, Aesthetics, and Nationalism in Bengal, c. 1850—1920. Cambridge: Cambridge University Press, 1992."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "印度条目（源文 L377）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L377",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Guha-Thakurta, Tapati. The Making of a New \"Indian\" Art: Artists, Aesthetics, and Nationalism in Bengal, c. 1850—1920. Cambridge: Cambridge University Press, 1992."
+        },
+        {
+          "name": "publisher",
+          "value": "Cambridge University Press",
+          "span": "L377",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Guha-Thakurta, Tapati. The Making of a New \"Indian\" Art: Artists, Aesthetics, and Nationalism in Bengal, c. 1850—1920. Cambridge: Cambridge University Press, 1992."
+        },
+        {
+          "name": "publication_year",
+          "value": "1992",
+          "span": "L377",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Guha-Thakurta, Tapati. The Making of a New \"Indian\" Art: Artists, Aesthetics, and Nationalism in Bengal, c. 1850—1920. Cambridge: Cambridge University Press, 1992."
+        }
+      ]
+    },
+    {
+      "slug": "mathur-india-by-design",
+      "candidate_id": "mathur-india-by-design-publication",
+      "type": "publication",
+      "title": "India by Design: Colonial History and Cultural Display",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "India by Design: Colonial History and Cultural Display",
+          "span": "L383",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Mathur, Saloni. India by Design: Colonial History and Cultural Display. Berkeley, Los Angeles, and London: University of California Press, 2007."
+        },
+        {
+          "name": "publication_type",
+          "value": "印度",
+          "span": "L383",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Mathur, Saloni. India by Design: Colonial History and Cultural Display. Berkeley, Los Angeles, and London: University of California Press, 2007."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Mathur, Saloni. India by Design: Colonial History and Cultural Display. Berkeley, Los Angeles, and London: University of California Press, 2007.",
+          "span": "L383",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Mathur, Saloni. India by Design: Colonial History and Cultural Display. Berkeley, Los Angeles, and London: University of California Press, 2007."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "印度条目（源文 L383）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L383",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Mathur, Saloni. India by Design: Colonial History and Cultural Display. Berkeley, Los Angeles, and London: University of California Press, 2007."
+        },
+        {
+          "name": "publisher",
+          "value": "University of California Press",
+          "span": "L383",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Mathur, Saloni. India by Design: Colonial History and Cultural Display. Berkeley, Los Angeles, and London: University of California Press, 2007."
+        },
+        {
+          "name": "publication_year",
+          "value": "2007",
+          "span": "L383",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Mathur, Saloni. India by Design: Colonial History and Cultural Display. Berkeley, Los Angeles, and London: University of California Press, 2007."
+        }
+      ]
+    },
+    {
+      "slug": "mitter-art-nationalism-colonial-india",
+      "candidate_id": "mitter-art-nationalism-colonial-india-publication",
+      "type": "publication",
+      "title": "Art and Nationalism in Colonial India, 1850—1922: Occidental Orientations",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Art and Nationalism in Colonial India, 1850—1922: Occidental Orientations",
+          "span": "L389",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Mitter, Partha. Art and Nationalism in Colonial India, 1850—1922: Occidental Orientations. Cambridge: Cambridge University Press, 1994."
+        },
+        {
+          "name": "publication_type",
+          "value": "印度",
+          "span": "L389",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Mitter, Partha. Art and Nationalism in Colonial India, 1850—1922: Occidental Orientations. Cambridge: Cambridge University Press, 1994."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Mitter, Partha. Art and Nationalism in Colonial India, 1850—1922: Occidental Orientations. Cambridge: Cambridge University Press, 1994.",
+          "span": "L389",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Mitter, Partha. Art and Nationalism in Colonial India, 1850—1922: Occidental Orientations. Cambridge: Cambridge University Press, 1994."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "印度条目（源文 L389）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L389",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Mitter, Partha. Art and Nationalism in Colonial India, 1850—1922: Occidental Orientations. Cambridge: Cambridge University Press, 1994."
+        },
+        {
+          "name": "publisher",
+          "value": "Cambridge University Press",
+          "span": "L389",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Mitter, Partha. Art and Nationalism in Colonial India, 1850—1922: Occidental Orientations. Cambridge: Cambridge University Press, 1994."
+        },
+        {
+          "name": "publication_year",
+          "value": "1994",
+          "span": "L389",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Mitter, Partha. Art and Nationalism in Colonial India, 1850—1922: Occidental Orientations. Cambridge: Cambridge University Press, 1994."
+        }
+      ]
+    },
+    {
+      "slug": "mitter-much-maligned-monsters",
+      "candidate_id": "mitter-much-maligned-monsters-publication",
+      "type": "publication",
+      "title": "Much Maligned Monsters: History of European Reactions to Indian Art",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Much Maligned Monsters: History of European Reactions to Indian Art",
+          "span": "L393",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "—Much Maligned Monsters: History of"
+        },
+        {
+          "name": "publication_type",
+          "value": "印度",
+          "span": "L393",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "—Much Maligned Monsters: History of"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "—Much Maligned Monsters: History of European Reactions to Indian Art. Oxford: Clarendon Press, 1977.",
+          "span": "L393",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "—Much Maligned Monsters: History of"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "印度条目（源文 L393）；仅登记书目信息，不作内容概括；跨行条目，引文照录拼合文本。该条目无作者行（承接上条作者），照录不补。",
+          "span": "L393",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "—Much Maligned Monsters: History of"
+        },
+        {
+          "name": "publisher",
+          "value": "Clarendon Press",
+          "span": "L393",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "—Much Maligned Monsters: History of"
+        },
+        {
+          "name": "publication_year",
+          "value": "1977",
+          "span": "L393",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "—Much Maligned Monsters: History of"
+        }
+      ]
+    },
+    {
+      "slug": "pinney-photos-of-the-gods",
+      "candidate_id": "pinney-photos-of-the-gods-publication",
+      "type": "publication",
+      "title": "\"Photos of the Gods\": The Printed Image and Political Struggle in India",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "\"Photos of the Gods\": The Printed Image and Political Struggle in India",
+          "span": "L403",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Pinney, Christopher. \"Photos of the Gods\": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004."
+        },
+        {
+          "name": "publication_type",
+          "value": "印度",
+          "span": "L403",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Pinney, Christopher. \"Photos of the Gods\": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Pinney, Christopher. \"Photos of the Gods\": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004.",
+          "span": "L403",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Pinney, Christopher. \"Photos of the Gods\": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "印度条目（源文 L403）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L403",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Pinney, Christopher. \"Photos of the Gods\": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004."
+        },
+        {
+          "name": "publisher",
+          "value": "Reaktion Books",
+          "span": "L403",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Pinney, Christopher. \"Photos of the Gods\": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004."
+        },
+        {
+          "name": "publication_year",
+          "value": "2004",
+          "span": "L403",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Pinney, Christopher. \"Photos of the Gods\": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004."
+        }
+      ]
+    },
+    {
+      "slug": "sarkar-swadeshi-movement-bengal",
+      "candidate_id": "sarkar-swadeshi-movement-bengal-publication",
+      "type": "publication",
+      "title": "The Swadeshi Movement in Bengal, 1903—1908",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Swadeshi Movement in Bengal, 1903—1908",
+          "span": "L409",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973."
+        },
+        {
+          "name": "publication_type",
+          "value": "印度",
+          "span": "L409",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973.",
+          "span": "L409",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "印度条目（源文 L409）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L409",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973."
+        },
+        {
+          "name": "publisher",
+          "value": "People's Publishing House",
+          "span": "L409",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973."
+        },
+        {
+          "name": "publication_year",
+          "value": "1973",
+          "span": "L409",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973."
+        }
+      ]
+    },
+    {
+      "slug": "sen-economic-policy-development-india",
+      "candidate_id": "sen-economic-policy-development-india-publication",
+      "type": "publication",
+      "title": "Economic Policy and Development of India, 1848—1939",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Economic Policy and Development of India, 1848—1939",
+          "span": "L415",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Sen, Sunil Kumar. Economic Policy and Development of India, 1848—1939. Calcutta: Progressive Publishers, 1972."
+        },
+        {
+          "name": "publication_type",
+          "value": "印度",
+          "span": "L415",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Sen, Sunil Kumar. Economic Policy and Development of India, 1848—1939. Calcutta: Progressive Publishers, 1972."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Sen, Sunil Kumar. Economic Policy and Development of India, 1848—1939. Calcutta: Progressive Publishers, 1972.",
+          "span": "L415",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Sen, Sunil Kumar. Economic Policy and Development of India, 1848—1939. Calcutta: Progressive Publishers, 1972."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "印度条目（源文 L415）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L415",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Sen, Sunil Kumar. Economic Policy and Development of India, 1848—1939. Calcutta: Progressive Publishers, 1972."
+        },
+        {
+          "name": "publisher",
+          "value": "Progressive Publishers",
+          "span": "L415",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Sen, Sunil Kumar. Economic Policy and Development of India, 1848—1939. Calcutta: Progressive Publishers, 1972."
+        },
+        {
+          "name": "publication_year",
+          "value": "1972",
+          "span": "L415",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Sen, Sunil Kumar. Economic Policy and Development of India, 1848—1939. Calcutta: Progressive Publishers, 1972."
+        }
+      ]
+    },
+    {
+      "slug": "austen-african-economic-history",
+      "candidate_id": "austen-african-economic-history-publication",
+      "type": "publication",
+      "title": "African Economic History: Internal Development and External Dependency",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "African Economic History: Internal Development and External Dependency",
+          "span": "L423",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Austen, Ralph. African Economic History: Internal Development and External Dependency. London: James Currey; and Portsmouth, NH: Heinemann, 1987."
+        },
+        {
+          "name": "publication_type",
+          "value": "非洲",
+          "span": "L423",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Austen, Ralph. African Economic History: Internal Development and External Dependency. London: James Currey; and Portsmouth, NH: Heinemann, 1987."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Austen, Ralph. African Economic History: Internal Development and External Dependency. London: James Currey; and Portsmouth, NH: Heinemann, 1987.",
+          "span": "L423",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Austen, Ralph. African Economic History: Internal Development and External Dependency. London: James Currey; and Portsmouth, NH: Heinemann, 1987."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "非洲条目（源文 L423）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L423",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Austen, Ralph. African Economic History: Internal Development and External Dependency. London: James Currey; and Portsmouth, NH: Heinemann, 1987."
+        },
+        {
+          "name": "publisher",
+          "value": "Heinemann",
+          "span": "L423",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Austen, Ralph. African Economic History: Internal Development and External Dependency. London: James Currey; and Portsmouth, NH: Heinemann, 1987."
+        },
+        {
+          "name": "publication_year",
+          "value": "1987",
+          "span": "L423",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Austen, Ralph. African Economic History: Internal Development and External Dependency. London: James Currey; and Portsmouth, NH: Heinemann, 1987."
+        }
+      ]
+    },
+    {
+      "slug": "munro-africa-international-economy",
+      "candidate_id": "munro-africa-international-economy-publication",
+      "type": "publication",
+      "title": "Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara",
+          "span": "L427",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Munro, J. Forbes. Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara. London: J. M. Dent; and Totowa, NJ: Rowman and Littlefield, 1976."
+        },
+        {
+          "name": "publication_type",
+          "value": "非洲",
+          "span": "L427",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Munro, J. Forbes. Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara. London: J. M. Dent; and Totowa, NJ: Rowman and Littlefield, 1976."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Munro, J. Forbes. Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara. London: J. M. Dent; and Totowa, NJ: Rowman and Littlefield, 1976.",
+          "span": "L427",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Munro, J. Forbes. Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara. London: J. M. Dent; and Totowa, NJ: Rowman and Littlefield, 1976."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "非洲条目（源文 L427）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L427",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Munro, J. Forbes. Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara. London: J. M. Dent; and Totowa, NJ: Rowman and Littlefield, 1976."
+        },
+        {
+          "name": "publisher",
+          "value": "Rowman and Littlefield",
+          "span": "L427",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Munro, J. Forbes. Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara. London: J. M. Dent; and Totowa, NJ: Rowman and Littlefield, 1976."
+        },
+        {
+          "name": "publication_year",
+          "value": "1976",
+          "span": "L427",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Munro, J. Forbes. Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara. London: J. M. Dent; and Totowa, NJ: Rowman and Littlefield, 1976."
+        }
+      ]
+    },
+    {
+      "slug": "sieber-african-furniture-household",
+      "candidate_id": "sieber-african-furniture-household-publication",
+      "type": "publication",
+      "title": "African Furniture and Household Objects",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "African Furniture and Household Objects",
+          "span": "L431",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Sieber, Roy. African Furniture and Household Objects. New York: The American Federation of Arts; Bloomington and London: Indiana University Press, 1980."
+        },
+        {
+          "name": "publication_type",
+          "value": "非洲",
+          "span": "L431",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Sieber, Roy. African Furniture and Household Objects. New York: The American Federation of Arts; Bloomington and London: Indiana University Press, 1980."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Sieber, Roy. African Furniture and Household Objects. New York: The American Federation of Arts; Bloomington and London: Indiana University Press, 1980.",
+          "span": "L431",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Sieber, Roy. African Furniture and Household Objects. New York: The American Federation of Arts; Bloomington and London: Indiana University Press, 1980."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "非洲条目（源文 L431）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L431",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Sieber, Roy. African Furniture and Household Objects. New York: The American Federation of Arts; Bloomington and London: Indiana University Press, 1980."
+        },
+        {
+          "name": "publisher",
+          "value": "Indiana University Press",
+          "span": "L431",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Sieber, Roy. African Furniture and Household Objects. New York: The American Federation of Arts; Bloomington and London: Indiana University Press, 1980."
+        },
+        {
+          "name": "publication_year",
+          "value": "1980",
+          "span": "L431",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Sieber, Roy. African Furniture and Household Objects. New York: The American Federation of Arts; Bloomington and London: Indiana University Press, 1980."
+        }
+      ]
+    },
+    {
+      "slug": "bloembergen-colonial-spectacles",
+      "candidate_id": "bloembergen-colonial-spectacles-publication",
+      "type": "publication",
+      "title": "Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931",
+          "span": "L437",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Bloembergen, Marieke. Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931. Translated by Beverley Jackson. Singapore: Singapore University"
+        },
+        {
+          "name": "publication_type",
+          "value": "荷属东印度群岛",
+          "span": "L437",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Bloembergen, Marieke. Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931. Translated by Beverley Jackson. Singapore: Singapore University"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Bloembergen, Marieke. Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931. Translated by Beverley Jackson. Singapore: Singapore University",
+          "span": "L437",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Bloembergen, Marieke. Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931. Translated by Beverley Jackson. Singapore: Singapore University"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "荷属东印度群岛条目（源文 L437）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。该条目为残条（被「暹罗」节标题截断），出版方与年份缺失照录不补。",
+          "span": "L437",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Bloembergen, Marieke. Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931. Translated by Beverley Jackson. Singapore: Singapore University"
+        },
+        {
+          "name": "publisher",
+          "value": "源文末段未见可提取的出版方",
+          "span": "L437",
+          "claim": "出版方缺失，照录不补。",
+          "scope": "bibliographic_fact",
+          "quote": "Bloembergen, Marieke. Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931. Translated by Beverley Jackson. Singapore: Singapore University"
+        },
+        {
+          "name": "publication_year",
+          "value": "1931",
+          "span": "L437",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Bloembergen, Marieke. Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931. Translated by Beverley Jackson. Singapore: Singapore University"
+        }
+      ]
+    },
+    {
+      "slug": "nawigamune-century-thai-graphic-design",
+      "candidate_id": "nawigamune-century-thai-graphic-design-publication",
+      "type": "publication",
+      "title": "A Century of Thai Graphic Design",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "A Century of Thai Graphic Design",
+          "span": "L441",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000."
+        },
+        {
+          "name": "publication_type",
+          "value": "暹罗",
+          "span": "L441",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000.",
+          "span": "L441",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "暹罗条目（源文 L441）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L441",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000."
+        },
+        {
+          "name": "publisher",
+          "value": "River Books",
+          "span": "L441",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000."
+        },
+        {
+          "name": "publication_year",
+          "value": "2000",
+          "span": "L441",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000."
+        }
+      ]
+    },
+    {
+      "slug": "levell-reproducing-india",
+      "candidate_id": "levell-reproducing-india-publication",
+      "type": "publication",
+      "title": "“Reproducing India; International Exhibitions and Victorian Tourism",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "“Reproducing India; International Exhibitions and Victorian Tourism",
+          "span": "L445",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Levell, Nicky, “Reproducing India; International Exhibitions and Victorian Tourism,” in Michael Hitchcock and Ken Teague, Souvenirs: The Material Culture of Tourism. Aldershot and Burlington, VT: Ashgate, 2000."
+        },
+        {
+          "name": "publication_type",
+          "value": "著作章节",
+          "span": "L445",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Levell, Nicky, “Reproducing India; International Exhibitions and Victorian Tourism,” in Michael Hitchcock and Ken Teague, Souvenirs: The Material Culture of Tourism. Aldershot and Burlington, VT: Ashgate, 2000."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Levell, Nicky, “Reproducing India; International Exhibitions and Victorian Tourism,” in Michael Hitchcock and Ken Teague, Souvenirs: The Material Culture of Tourism. Aldershot and Burlington, VT: Ashgate, 2000.",
+          "span": "L445",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Levell, Nicky, “Reproducing India; International Exhibitions and Victorian Tourism,” in Michael Hitchcock and Ken Teague, Souvenirs: The Material Culture of Tourism. Aldershot and Burlington, VT: Ashgate, 2000."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "著作章节条目（源文 L445）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L445",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Levell, Nicky, “Reproducing India; International Exhibitions and Victorian Tourism,” in Michael Hitchcock and Ken Teague, Souvenirs: The Material Culture of Tourism. Aldershot and Burlington, VT: Ashgate, 2000."
+        },
+        {
+          "name": "publisher",
+          "value": "Ashgate",
+          "span": "L445",
+          "claim": "出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Levell, Nicky, “Reproducing India; International Exhibitions and Victorian Tourism,” in Michael Hitchcock and Ken Teague, Souvenirs: The Material Culture of Tourism. Aldershot and Burlington, VT: Ashgate, 2000."
+        },
+        {
+          "name": "publication_year",
+          "value": "2000",
+          "span": "L445",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Levell, Nicky, “Reproducing India; International Exhibitions and Victorian Tourism,” in Michael Hitchcock and Ken Teague, Souvenirs: The Material Culture of Tourism. Aldershot and Burlington, VT: Ashgate, 2000."
+        }
+      ]
+    },
+    {
+      "slug": "spear-south-kensington-gateway-gwalior",
+      "candidate_id": "spear-south-kensington-gateway-gwalior-publication",
+      "type": "publication",
+      "title": "“A South Kensington Gateway from Gwalior to Nowhere",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "“A South Kensington Gateway from Gwalior to Nowhere",
+          "span": "L447",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        },
+        {
+          "name": "publication_type",
+          "value": "著作章节",
+          "span": "L447",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008).",
+          "span": "L447",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "著作章节条目（源文 L447）；仅登记书目信息，不作内容概括；跨行条目，引文照录拼合文本。该行同含两条目（Spear 与 Tillotson），本卡仅取其中一条，硬拆处照录。",
+          "span": "L447",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        },
+        {
+          "name": "publisher",
+          "value": "源文末段未见可提取的出版方",
+          "span": "L447",
+          "claim": "出版方缺失，照录不补。",
+          "scope": "bibliographic_fact",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        },
+        {
+          "name": "publication_year",
+          "value": "2008",
+          "span": "L447",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        }
+      ]
+    },
+    {
+      "slug": "tillotson-jaipur-exhibition-1883",
+      "candidate_id": "tillotson-jaipur-exhibition-1883-publication",
+      "type": "publication",
+      "title": "“The Jaipur Exhibition of 1883",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "“The Jaipur Exhibition of 1883",
+          "span": "L447",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        },
+        {
+          "name": "publication_type",
+          "value": "著作章节",
+          "span": "L447",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004).",
+          "span": "L447",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "著作章节条目（源文 L447）；仅登记书目信息，不作内容概括；跨行条目，引文照录拼合文本。该行同含两条目（Spear 与 Tillotson），本卡仅取其中一条，硬拆处照录。",
+          "span": "L447",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        },
+        {
+          "name": "publisher",
+          "value": "源文末段未见可提取的出版方",
+          "span": "L447",
+          "claim": "出版方缺失，照录不补。",
+          "scope": "bibliographic_fact",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        },
+        {
+          "name": "publication_year",
+          "value": "2004",
+          "span": "L447",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior to Nowhere,” Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles, “The Jaipur Exhibition of 1883,” Journal of the Royal Asiatic Society 14, no. 2 (2004)."
+        }
+      ]
+    },
+    {
+      "slug": "roy-typography-in-bengal",
+      "candidate_id": "roy-typography-in-bengal-publication",
+      "type": "publication",
+      "title": "“Typography in Bengal: Part I",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "gaps": "书目信息照录；作者一律不立字段（CC-01），作者信息只进 chicago_citation 引文。",
+      "confidence": "medium",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "“Typography in Bengal: Part I",
+          "span": "L451",
+          "claim": "题名（逐字子串）。",
+          "scope": "bibliographic_fact",
+          "quote": "Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011)."
+        },
+        {
+          "name": "publication_type",
+          "value": "网络资料",
+          "span": "L451",
+          "claim": "著录类型。",
+          "scope": "entity_identity_only",
+          "quote": "Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011)."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011).",
+          "span": "L451",
+          "claim": "条目全文照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011)."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "网络资料条目（源文 L451）；仅登记书目信息，不作内容概括；单行条目，引文照录整行。",
+          "span": "L451",
+          "claim": "登记边界。",
+          "scope": "entity_identity_only",
+          "quote": "Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011)."
+        },
+        {
+          "name": "publisher",
+          "value": "源文末段未见可提取的出版方",
+          "span": "L451",
+          "claim": "出版方缺失，照录不补。",
+          "scope": "bibliographic_fact",
+          "quote": "Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011)."
+        },
+        {
+          "name": "publication_year",
+          "value": "2011",
+          "span": "L451",
+          "claim": "出版年（照录）。",
+          "scope": "bibliographic_fact",
+          "quote": "Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011)."
+        }
+      ]
+    }
+  ]
+}

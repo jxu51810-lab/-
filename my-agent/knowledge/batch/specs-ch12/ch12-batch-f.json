@@ -1,0 +1,1093 @@
+{
+  "batch": "ch12-f",
+  "cards": [
+    {
+      "slug": "delftsche-slaolie",
+      "candidate_id": "delftsche-slaolie-term",
+      "type": "term",
+      "title": "代尔夫特色拉油",
+      "name_en": "Delftsche Slaolie",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L274、L278",
+      "location": "第12章，`## 书籍设计`第一段",
+      "sentence_summary": "荷兰色拉油商品；托岁普为其设计新艺术海报，源文称该海报是其神秘主义兴趣在商业上的罕见表现。",
+      "description_zh": "源文括注「代尔夫特色拉油（Delftsche Slaolie）」，说「最为人知的新艺术范例或许是由艺术家扬·托岁普（Jan Toorop）为代尔夫特色拉油（Delftsche Slaolie）所设计的海报」，并评「代尔夫特色拉油是特罗普对于神秘主义的兴趣在商业上的罕见表现」。L278 又作「代尔夫特沙拉油海报」，用字不同，并列保留。本卡只记商品/商标层，海报本身另立 `delftsche-slaolie-poster`。[S1，L274、L278]",
+      "description_en": "Delftsche Slaolie, a Dutch salad-oil product for which Jan Toorop designed a celebrated Art Nouveau poster; the chapter calls the poster a rare commercial expression of his mysticism. The same name is written differently at L278.",
+      "source_context": "把「荷兰东印度蜡染启发」与「商业委托」两条线接到具体商品上。",
+      "gaps": "源文未给生产商、年代、包装与销售范围；「色拉／沙拉」两写未作说明。",
+      "confidence": "high",
+      "relations_note": "与 `delftsche-slaolie-poster`、`jan-toorop`（E 批）在文字中互指；「为…设计」不硬凑边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "代尔夫特色拉油",
+          "span": "L274",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "代尔夫特色拉油（Delftsche Slaolie）"
+        },
+        {
+          "name": "term_original",
+          "value": "Delftsche Slaolie",
+          "span": "L274",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Delftsche Slaolie"
+        },
+        {
+          "name": "definition",
+          "value": "被用作新艺术海报主题的色拉油商品",
+          "span": "L274",
+          "claim": "由「为…所设计的海报」归纳。",
+          "scope": "basic_fact",
+          "quote": "为代尔夫特色拉油（Delftsche Slaolie）所设计的海报"
+        },
+        {
+          "name": "scope_note",
+          "value": "L278 另作「代尔夫特沙拉油海报」，同章异写并存",
+          "span": "L278",
+          "claim": "编辑处置说明：用字差异。",
+          "scope": "entity_identity_only",
+          "quote": "代尔夫特沙拉油海报"
+        },
+        {
+          "name": "historical_context",
+          "value": "代尔夫特色拉油是特罗普对于神秘主义的兴趣在商业上的罕见表现",
+          "span": "L274",
+          "claim": "源文给出商业定位。",
+          "scope": "interpretive_claim",
+          "quote": "代尔夫特色拉油是特罗普对于神秘主义的兴趣在商业上的罕见表现"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生产商、年代、包装与销售范围",
+          "span": "L274",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Delftsche Slaolie"
+        }
+      ]
+    },
+    {
+      "slug": "delftsche-slaolie-poster",
+      "candidate_id": "delftsche-slaolie-poster-work",
+      "type": "work",
+      "title": "代尔夫特色拉油海报",
+      "name_en": "Delftsche Slaolie poster",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L274、L278",
+      "location": "第12章，`## 书籍设计`第一段",
+      "sentence_summary": "托岁普为代尔夫特色拉油设计的海报；以弯曲的线组合拉长的爪哇木偶人物，被源文称为最著名的新艺术范例之一。",
+      "description_zh": "源文说「他的海报以弯曲的线将拉长的爪哇木偶人物组合起来，这样的方式可能源于他对象征主义的兴趣」，并描述「画面上两个女人飘逸的长发和拖地的长袍是海报的主导图案，她们内省的目光和将色拉油泼在一碗莴苣上面这种更为生活化的行为形成奇怪的对比（彩图40）」。作者「生于爪哇，年轻时就吸收了那里的文化」。L278 以「这在他的海报代尔夫特沙拉油海报中很明显」回指本作，用字与 L274 不同。设计者信息按 CC-01 不进内容层受监视字段。[S1，L274、L278]",
+      "description_en": "Toorop's Delftsche Slaolie poster combines elongated Javanese puppet figures with curving lines; two women with flowing hair pour salad oil over a bowl of lettuce, a strange contrast between introspective gazes and a domestic act.",
+      "source_context": "书籍设计段的开场例证，把爪哇视觉资源、象征主义与商业海报连起来。",
+      "gaps": "源文未给海报年份、尺寸、材质、印刷厂与现存地点；「彩图40」为图注编号。",
+      "confidence": "high",
+      "relations_note": "与 `delftsche-slaolie`、`jan-toorop`（E 批）、`wayang`（E 批）、`symbolism`（A 批）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Delftsche Slaolie 海报",
+          "span": "L274",
+          "claim": "源文以「为代尔夫特色拉油…所设计的海报」指称。",
+          "scope": "entity_identity_only",
+          "quote": "为代尔夫特色拉油（Delftsche Slaolie）所设计的海报"
+        },
+        {
+          "name": "aliases",
+          "value": "代尔夫特沙拉油海报（L278）",
+          "span": "L274",
+          "claim": "源文 L278 用字不同，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "代尔夫特色拉油（Delftsche Slaolie）所设计的海报"
+        },
+        {
+          "name": "visual_features",
+          "value": "以弯曲的线将拉长的爪哇木偶人物组合起来",
+          "span": "L274",
+          "claim": "源文给出构图手法。",
+          "scope": "source_claim",
+          "quote": "他的海报以弯曲的线将拉长的爪哇木偶人物组合起来"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "两个女人飘逸的长发和拖地的长袍是海报的主导图案",
+          "span": "L274",
+          "claim": "源文给出主导图案。",
+          "scope": "source_claim",
+          "quote": "画面上两个女人飘逸的长发和拖地的长袍是海报的主导图案"
+        },
+        {
+          "name": "design_analysis",
+          "value": "这样的方式可能源于他对象征主义的兴趣",
+          "span": "L274",
+          "claim": "源文给出风格归因（带「可能」）。",
+          "scope": "interpretive_claim",
+          "quote": "这样的方式可能源于他对象征主义的兴趣"
+        },
+        {
+          "name": "critiques",
+          "value": "她们内省的目光和将色拉油泼在一碗莴苣上面这种更为生活化的行为形成奇怪的对比",
+          "span": "L274",
+          "claim": "源文给出画面评价。",
+          "scope": "interpretive_claim",
+          "quote": "她们内省的目光和将色拉油泼在一碗莴苣上面这种更为生活化的行为形成奇怪的对比"
+        },
+        {
+          "name": "cultural_context",
+          "value": "他生于爪哇，年轻时就吸收了那里的文化",
+          "span": "L274",
+          "claim": "源文给出作者背景。",
+          "scope": "source_claim",
+          "quote": "他生于爪哇，年轻时就吸收了那里的文化"
+        },
+        {
+          "name": "academic_significance",
+          "value": "最为人知的新艺术范例或许是由艺术家扬·托岁普为代尔夫特色拉油所设计的海报",
+          "span": "L274",
+          "claim": "源文给出地位（带「或许」）。",
+          "scope": "interpretive_claim",
+          "quote": "最为人知的新艺术范例或许是由艺术家扬·托岁普"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "「（彩图40）」为源文彩图编号，不归本卡；L278「代尔夫特沙拉油海报」为本作回指",
+          "span": "L274",
+          "claim": "编辑处置说明：图注与异写。",
+          "scope": "source_claim",
+          "quote": "（彩图40）"
+        }
+      ]
+    },
+    {
+      "slug": "the-tree-brides",
+      "candidate_id": "the-tree-brides-work",
+      "type": "work",
+      "title": "《三座桥》",
+      "name_en": "The Tree Brides",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L274",
+      "location": "第12章，`## 书籍设计`第一段",
+      "sentence_summary": "托岁普 1893 年发表于《工作室》的神秘绘画；源文称其推动艺术与手工艺运动在欧洲大陆的影响。",
+      "description_zh": "源文记「1893年，特鲁普的神秘绘画《三座桥》（The Tree Brides）发表在英国设计杂志《工作室》（The Studio）中，这幅作品推动了艺术与手工艺运动在欧洲大陆产生了颇大的影响，特别是对格拉斯哥的查尔斯·雷尼·麦金托什和玛格丽特·麦克唐纳产生了强烈影响」。英文名 The Tree Brides 与中文《三座桥》并不对应（疑为 Three Brides 之误），按纪律照录、不代改。[S1，L274]",
+      "description_en": "The Tree Brides, Toorop's mystical painting published in The Studio in 1893, is credited with spreading Arts and Crafts influence on the continent, notably on Mackintosh and Margaret Macdonald. The English title and Chinese title do not correspond; both are retained as printed.",
+      "source_context": "连接荷兰新艺术与格拉斯哥的关键传播节点；`margaret-macdonald` 见 G 批。",
+      "gaps": "源文未给媒材、尺寸、现存地点；中英题名不对应的原因未说明。",
+      "confidence": "high",
+      "relations_note": "与 `jan-toorop`（E 批）、`the-studio-magazine`、`charles-rennie-mackintosh`（跨章复用）、`margaret-macdonald`（G 批）在文字中互指；「发表」「影响」谓词表无合适项，不硬凑边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Tree Brides",
+          "span": "L274",
+          "claim": "源文括注英文题名。",
+          "scope": "entity_identity_only",
+          "quote": "The Tree Brides"
+        },
+        {
+          "name": "aliases",
+          "value": "《三座桥》",
+          "span": "L274",
+          "claim": "源文中文题名。",
+          "scope": "entity_identity_only",
+          "quote": "《三座桥》（The Tree Brides）"
+        },
+        {
+          "name": "date",
+          "value": "1893年",
+          "span": "L274",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1893年，特鲁普的神秘绘画《三座桥》"
+        },
+        {
+          "name": "format",
+          "value": "神秘绘画",
+          "span": "L274",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "特鲁普的神秘绘画《三座桥》"
+        },
+        {
+          "name": "cultural_context",
+          "value": "发表在英国设计杂志《工作室》（The Studio）中",
+          "span": "L274",
+          "claim": "源文给出发表载体。",
+          "scope": "basic_fact",
+          "quote": "发表在英国设计杂志《工作室》（The Studio）中"
+        },
+        {
+          "name": "academic_significance",
+          "value": "这幅作品推动了艺术与手工艺运动在欧洲大陆产生了颇大的影响，特别是对格拉斯哥的查尔斯·雷尼·麦金托什和玛格丽特·麦克唐纳产生了强烈影响",
+          "span": "L274",
+          "claim": "源文给出影响判断。",
+          "scope": "interpretive_claim",
+          "quote": "这幅作品推动了艺术与手工艺运动在欧洲大陆产生了颇大的影响"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "英文名 The Tree Brides 与中文《三座桥》不对应，源文未说明，照录不代改",
+          "span": "L274",
+          "claim": "编辑处置说明：题名冲突。",
+          "scope": "source_claim",
+          "quote": "The Tree Brides"
+        }
+      ]
+    },
+    {
+      "slug": "klaas-groesbeek",
+      "candidate_id": "klaas-groesbeek-person",
+      "type": "person",
+      "title": "卡拉斯·格罗斯伯格",
+      "name_en": "Klaas Groesbeek",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L276、L278",
+      "location": "第12章，`## 书籍设计`第二段（跨 L276/L278）",
+      "sentence_summary": "19 世纪 90 年代荷兰书籍艺术复兴的中心人物（1858—1936）；主持两家机构，委托迪塞霍夫设计克兰之书。",
+      "description_zh": "源文括注「卡拉斯·格罗斯伯格（Klaas Groesbeek, 1858—1936 年）」，称其为「在 19 世纪 90 年代荷兰书籍艺术复兴中的中心人物」，并说他「是阿姆斯特丹一家出版公司舍特曼·恩·豪克玛图书公司（Scheltema en / Holkema's Boekhandel）以及凡·韦斯林（Van Wisselingh）艺术商店的负责人」。L278 记「他委托迪塞霍夫对克兰的《装饰艺术的主张》（Clains of Decorative Art）进行设计，他对书籍设计的一体化方法成为其他新艺术风格设计师的范本」。[S1，L276、L278]",
+      "description_en": "Klaas Groesbeek (1858–1936), central figure of the 1890s Dutch book-art revival, head of Scheltema en Holkema's Boekhandel and the Van Wisselingh art shop, who commissioned Dijsselhof to design Crane's book.",
+      "source_context": "书籍设计段的组织者，把出版公司、艺术商店与设计师串成委托链。",
+      "gaps": "源文未给其生卒地、教育、著作与两家机构的任职年表；书名跨行切裂。",
+      "confidence": "high",
+      "relations_note": "与 `scheltema-en-holkema`、`gerrit-willem-dijsselhof`（E 批）、`the-claims-of-decorative-art`（E 批）、`van-wisselingh-and-co`（E 批）在文字中互指；「委托」「任负责人」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Klaas Groesbeek",
+          "span": "L276",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Klaas Groesbeek"
+        },
+        {
+          "name": "birth_death",
+          "value": "1858—1936 年",
+          "span": "L276",
+          "claim": "源文括注生卒年（行内「1936 年」有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1858—1936 年"
+        },
+        {
+          "name": "occupation",
+          "value": "19 世纪 90 年代荷兰书籍艺术复兴中的中心人物",
+          "span": "L276",
+          "claim": "源文给出定位。",
+          "scope": "basic_fact",
+          "quote": "在 19 世纪 90 年代荷兰书籍艺术复兴中的中心人物是卡拉斯·格罗斯伯格"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "舍特曼·恩·豪克玛图书公司、凡·韦斯林艺术商店的负责人",
+          "span": "L278",
+          "claim": "源文给出两家机构关联。",
+          "scope": "basic_fact",
+          "quote": "以及凡·韦斯林（Van Wisselingh）艺术商店的负责人"
+        },
+        {
+          "name": "business_practice",
+          "value": "委托迪塞霍夫对克兰的《装饰艺术的主张》进行设计",
+          "span": "L278",
+          "claim": "源文给出委托行为。",
+          "scope": "source_claim",
+          "quote": "他委托迪塞霍夫对克兰的《装饰艺术的主张》（Clains of Decorative Art）进行设计"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "他对书籍设计的一体化方法成为其他新艺术风格设计师的范本",
+          "span": "L278",
+          "claim": "源文给出方法影响。",
+          "scope": "interpretive_claim",
+          "quote": "他对书籍设计的一体化方法成为其他新艺术风格设计师的范本"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L278 作 Clains of Decorative Art，与 L270 的 The Claims of Decorative Art 拼写不同；书名 Scheltema en / Holkema's Boekhandel 跨 L276 行末与 L278 行首",
+          "span": "L278",
+          "claim": "编辑处置说明：异写与版面切裂。",
+          "scope": "source_claim",
+          "quote": "Clains of Decorative Art"
+        }
+      ]
+    },
+    {
+      "slug": "scheltema-en-holkema",
+      "candidate_id": "scheltema-en-holkema-institution",
+      "type": "institution",
+      "title": "舍特曼·恩·豪克玛图书公司",
+      "name_en": "Scheltema en Holkema's Boekhandel",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L276、L278",
+      "location": "第12章，`## 书籍设计`第二段（跨 L276/L278）",
+      "sentence_summary": "阿姆斯特丹的出版公司；原名跨 L276 行末与 L278 行首，由格罗斯伯格主持。",
+      "description_zh": "源文记「他是阿姆斯特丹一家出版公司舍特曼·恩·豪克玛图书公司（Scheltema en」于 L276 行末断行，L278 行首接「Holkema's Boekhandel）以及凡·韦斯林（Van Wisselingh）艺术商店的负责人」。原名跨行为版面切裂，按行内逐字取引文，拼合结果写进本说明，不代改源文。[S1，L276、L278]",
+      "description_en": "Scheltema en Holkema's Boekhandel, an Amsterdam publishing company headed by Klaas Groesbeek; its original name is split across the L276/L278 line break in the source.",
+      "source_context": "与凡·韦斯林艺术商店并列为格罗斯伯格主持的两家机构。",
+      "gaps": "源文未给成立年份、地址、出版目录与存续时间；原名跨行切裂。",
+      "confidence": "medium",
+      "relations_note": "与 `klaas-groesbeek`、`van-wisselingh-and-co`（E 批）在文字中互指；「任负责人」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Scheltema en Holkema's Boekhandel（跨 L276/L278 拼合）",
+          "span": "L276",
+          "claim": "源文原名跨行，行内逐字取前半。",
+          "scope": "entity_identity_only",
+          "quote": "Scheltema en"
+        },
+        {
+          "name": "name_zh",
+          "value": "舍特曼·恩·豪克玛图书公司",
+          "span": "L276",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "舍特曼·恩·豪克玛图书公司"
+        },
+        {
+          "name": "institution_type",
+          "value": "出版公司",
+          "span": "L276",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "阿姆斯特丹一家出版公司"
+        },
+        {
+          "name": "location",
+          "value": "阿姆斯特丹",
+          "span": "L276",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "他是阿姆斯特丹一家出版公司"
+        },
+        {
+          "name": "associated_persons",
+          "value": "卡拉斯·格罗斯伯格任负责人",
+          "span": "L278",
+          "claim": "源文给出主持人。",
+          "scope": "basic_fact",
+          "quote": "以及凡·韦斯林（Van Wisselingh）艺术商店的负责人"
+        },
+        {
+          "name": "research_boundary",
+          "value": "原名跨 L276 行末「Scheltema en」与 L278 行首「Holkema's Boekhandel」；按行内逐字取引文，跨行拼合写进本说明，不代改源文",
+          "span": "L278",
+          "claim": "编辑处置说明：版面切裂。",
+          "scope": "source_claim",
+          "quote": "Holkema's Boekhandel"
+        }
+      ]
+    },
+    {
+      "slug": "chris-lebeau",
+      "candidate_id": "chris-lebeau-person",
+      "type": "person",
+      "title": "科里斯·勒博",
+      "name_en": "Chris Lebeau",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L278",
+      "location": "第12章，`## 书籍设计`第二段",
+      "sentence_summary": "书籍设计师（1878—1945）；受爪哇蜡染有机设计启发，为《隐藏的力量》做蜡染封面和装帧。",
+      "description_zh": "源文括注「科里斯·勒博（Chris Lebeau, 1878—1945年）」，说「爪哇蜡染中的有机设计也启发了书籍设计师，如科里斯·勒博」，并记他「为荷兰自由作家路易斯·库普勒斯（Louis Couperus）以荷兰东印度公司为背景的小说《隐藏的力量》（De Stille Kracht）做了蜡染封面和装帧」。[S1，L278]",
+      "description_en": "Chris Lebeau (1878–1945), book designer inspired by organic Javanese batik design, who made the batik cover and binding for Louis Couperus's De Stille Kracht.",
+      "source_context": "把 E 批 `batik` 的工艺线索落到具体书籍装帧。",
+      "gaps": "源文未给其他作品、教育与生平。",
+      "confidence": "high",
+      "relations_note": "与 `de-stille-kracht`、`louis-couperus`、`batik`（E 批）在文字中互指；「做封面和装帧」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Chris Lebeau",
+          "span": "L278",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Chris Lebeau"
+        },
+        {
+          "name": "birth_death",
+          "value": "1878—1945年",
+          "span": "L278",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1878—1945年"
+        },
+        {
+          "name": "occupation",
+          "value": "书籍设计师",
+          "span": "L278",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "启发了书籍设计师，如科里斯·勒博"
+        },
+        {
+          "name": "influenced_by",
+          "value": "爪哇蜡染中的有机设计",
+          "span": "L278",
+          "claim": "源文给出启发来源。",
+          "scope": "source_claim",
+          "quote": "爪哇蜡染中的有机设计也启发了书籍设计师"
+        },
+        {
+          "name": "representative_works",
+          "value": "为《隐藏的力量》（De Stille Kracht）做了蜡染封面和装帧",
+          "span": "L278",
+          "claim": "源文给出具体工作。",
+          "scope": "source_claim",
+          "quote": "做了蜡染封面和装帧"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给其他作品、教育与生平",
+          "span": "L278",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "科里斯·勒博"
+        }
+      ]
+    },
+    {
+      "slug": "louis-couperus",
+      "candidate_id": "louis-couperus-person",
+      "type": "person",
+      "title": "路易斯·库普勒斯",
+      "name_en": "Louis Couperus",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L278",
+      "location": "第12章，`## 书籍设计`第二段",
+      "sentence_summary": "荷兰自由作家；《隐藏的力量》《心智》等小说的作者，其作品成为新艺术书籍装帧的对象。",
+      "description_zh": "源文括注「荷兰自由作家路易斯·库普勒斯（Louis Couperus）」，说其小说《隐藏的力量》「以荷兰东印度公司为背景」；又记「库普勒斯的情色神话小说《心智》（Psyche）」。同段另有「路易斯的《想象力之书》」一语，是否指同一人源文未明说，按纪律照录、不代断。[S1，L278]",
+      "description_en": "Louis Couperus, Dutch 'free writer', author of De Stille Kracht (set in the Dutch East India Company) and the erotic-mythological novel Psyche; his books became objects of Art Nouveau binding design.",
+      "source_context": "书籍设计段被装帧的小说作者，与 `chris-lebeau`、`jan-toorop`、`hendrik-petrus-berlage` 三位设计者对应。",
+      "gaps": "源文未给生卒年、生平与著作目录；「路易斯」是否即库普勒斯未明说。",
+      "confidence": "medium",
+      "relations_note": "与 `de-stille-kracht`、`psyche-couperus`、`een-boek-van-verbeelding` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Louis Couperus",
+          "span": "L278",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Louis Couperus"
+        },
+        {
+          "name": "occupation",
+          "value": "荷兰自由作家",
+          "span": "L278",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "荷兰自由作家路易斯·库普勒斯（Louis Couperus）"
+        },
+        {
+          "name": "representative_works",
+          "value": "《隐藏的力量》（De Stille Kracht）、《心智》（Psyche）",
+          "span": "L278",
+          "claim": "源文点名两部小说。",
+          "scope": "basic_fact",
+          "quote": "以荷兰东印度公司为背景的小说《隐藏的力量》（De Stille Kracht）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "《隐藏的力量》以荷兰东印度公司为背景",
+          "span": "L278",
+          "claim": "源文给出题材背景。",
+          "scope": "source_claim",
+          "quote": "以荷兰东印度公司为背景的小说"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L278 另以「路易斯的《想象力之书》」称著者，是否同一人源文未明说，照录不代断；源文未给生卒年",
+          "span": "L278",
+          "claim": "编辑处置说明：同名归属未定。",
+          "scope": "source_claim",
+          "quote": "路易斯的《想象力之书》"
+        }
+      ]
+    },
+    {
+      "slug": "de-stille-kracht",
+      "candidate_id": "de-stille-kracht-work",
+      "type": "work",
+      "title": "《隐藏的力量》",
+      "name_en": "De Stille Kracht",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L278",
+      "location": "第12章，`## 书籍设计`第二段",
+      "sentence_summary": "以荷兰东印度公司为背景的小说；科里斯·勒博为其做蜡染封面和装帧。",
+      "description_zh": "源文括注「《隐藏的力量》（De Stille Kracht）」，说它是「以荷兰东印度公司为背景的小说」，并记「做了蜡染封面和装帧」。著者与设计者信息按 CC-01 不进内容层受监视字段，见 design_analysis。[S1，L278]",
+      "description_en": "De Stille Kracht, a novel set against the Dutch East India Company, given a batik cover and binding by Chris Lebeau.",
+      "source_context": "L278 三本被装帧小说之一，对应勒博的蜡染封面。",
+      "gaps": "源文未给出版年、出版社、页数与版次。",
+      "confidence": "high",
+      "relations_note": "与 `chris-lebeau`、`louis-couperus`、`batik`（E 批）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "De Stille Kracht",
+          "span": "L278",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "De Stille Kracht"
+        },
+        {
+          "name": "aliases",
+          "value": "《隐藏的力量》",
+          "span": "L278",
+          "claim": "源文中文题名。",
+          "scope": "entity_identity_only",
+          "quote": "《隐藏的力量》（De Stille Kracht）"
+        },
+        {
+          "name": "format",
+          "value": "小说",
+          "span": "L278",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "的小说《隐藏的力量》"
+        },
+        {
+          "name": "cultural_context",
+          "value": "以荷兰东印度公司为背景",
+          "span": "L278",
+          "claim": "源文给出题材背景。",
+          "scope": "source_claim",
+          "quote": "以荷兰东印度公司为背景的小说"
+        },
+        {
+          "name": "design_analysis",
+          "value": "科里斯·勒博为其做了蜡染封面和装帧",
+          "span": "L278",
+          "claim": "源文给出装帧；设计者写进本字段，避开受监视字段。",
+          "scope": "source_claim",
+          "quote": "做了蜡染封面和装帧"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "著者信息不进内容层（CC-01 裁决 B）",
+          "span": "L278",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "《隐藏的力量》"
+        }
+      ]
+    },
+    {
+      "slug": "psyche-couperus",
+      "candidate_id": "psyche-couperus-work",
+      "type": "work",
+      "title": "《心智》",
+      "name_en": "Psyche",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L278",
+      "location": "第12章，`## 书籍设计`第二段",
+      "sentence_summary": "库普勒斯的情色神话小说；让·特罗普为其做封面，显示源于爪哇蜡染和影子木偶的装饰的发展。",
+      "description_zh": "源文括注「《心智》（Psyche）」，称其为「库普勒斯的情色神话小说」，并记「让·特罗普为库普勒斯的情色神话小说《心智》（Psyche）和路易斯的《想象力之书》所做的封面显示了同样的源于爪哇蜡染和影子木偶的装饰的发展」。[S1，L278]",
+      "description_en": "Psyche, Couperus's erotic-mythological novel, whose cover by 'Jean Toorop' shows the same development of ornament derived from Javanese batik and shadow puppets.",
+      "source_context": "L278 三本被装帧小说之一，对应托岁普的封面。",
+      "gaps": "源文未给出版年、出版社、页数与版次。",
+      "confidence": "high",
+      "relations_note": "与 `jan-toorop`（E 批）、`louis-couperus`、`een-boek-van-verbeelding`、`batik`（E 批）、`wayang`（E 批）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Psyche",
+          "span": "L278",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Psyche"
+        },
+        {
+          "name": "aliases",
+          "value": "《心智》",
+          "span": "L278",
+          "claim": "源文中文题名。",
+          "scope": "entity_identity_only",
+          "quote": "《心智》（Psyche）"
+        },
+        {
+          "name": "format",
+          "value": "情色神话小说",
+          "span": "L278",
+          "claim": "源文用语，照录。",
+          "scope": "basic_fact",
+          "quote": "库普勒斯的情色神话小说《心智》（Psyche）"
+        },
+        {
+          "name": "design_analysis",
+          "value": "让·特罗普为其做封面，显示源于爪哇蜡染和影子木偶的装饰的发展",
+          "span": "L278",
+          "claim": "源文给出封面与装饰来源；设计者写进本字段。",
+          "scope": "source_claim",
+          "quote": "所做的封面显示了同样的源于爪哇蜡染和影子木偶的装饰的发展"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L278 作「让·特罗普」，与 L266「扬·托岁普」同章异译，见 E 批 jan-toorop，不重建",
+          "span": "L278",
+          "claim": "编辑处置说明：跨批译名。",
+          "scope": "source_claim",
+          "quote": "让·特罗普"
+        }
+      ]
+    },
+    {
+      "slug": "een-boek-van-verbeelding",
+      "candidate_id": "een-boek-van-verbeelding-work",
+      "type": "work",
+      "title": "《想象力之书》",
+      "name_en": "Ahn-de Jongh's Een Boek van Verbeelding",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L278",
+      "location": "第12章，`## 书籍设计`第二段",
+      "sentence_summary": "源文作「路易斯的《想象力之书》（Ahn-de Jongh's Een Boek van Verbeelding）」；让·特罗普为其做封面。",
+      "description_zh": "源文括注「《想象力之书》（Ahn-de Jongh's Een Boek van Verbeelding）」，把著者写作「路易斯」，并把它与《心智》并列，说两者封面「显示了同样的源于爪哇蜡染和影子木偶的装饰的发展」。原文题名前缀 Ahn-de Jongh's 与「路易斯」的关系未说明，按纪律照录、不代断。[S1，L278]",
+      "description_en": "Ahn-de Jongh's Een Boek van Verbeelding ('The Book of Imagination'), attributed in the source to 'Louis'; its cover by Toorop shows the same batik- and wayang-derived ornament as Psyche.",
+      "source_context": "L278 三本被装帧小说之一，著者归属存疑的显式样例。",
+      "gaps": "源文未给出版年、出版社、页数；「路易斯」身份与题名前缀 Ahn-de Jongh's 的关系未说明。",
+      "confidence": "medium",
+      "relations_note": "与 `psyche-couperus`、`jan-toorop`（E 批）、`louis-couperus` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Ahn-de Jongh's Een Boek van Verbeelding",
+          "span": "L278",
+          "claim": "源文括注原文题名。",
+          "scope": "entity_identity_only",
+          "quote": "Ahn-de Jongh's Een Boek van Verbeelding"
+        },
+        {
+          "name": "aliases",
+          "value": "《想象力之书》",
+          "span": "L278",
+          "claim": "源文中文题名。",
+          "scope": "entity_identity_only",
+          "quote": "《想象力之书》（Ahn-de Jongh's Een Boek van Verbeelding）"
+        },
+        {
+          "name": "design_analysis",
+          "value": "让·特罗普为其做封面，显示源于爪哇蜡染和影子木偶的装饰的发展",
+          "span": "L278",
+          "claim": "源文给出封面与装饰来源。",
+          "scope": "source_claim",
+          "quote": "所做的封面显示了同样的源于爪哇蜡染和影子木偶的装饰的发展"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文作「路易斯的《想象力之书》」，著者身份与题名前缀 Ahn-de Jongh's 的关系未说明，照录不代断",
+          "span": "L278",
+          "claim": "编辑处置说明：著者归属未定。",
+          "scope": "source_claim",
+          "quote": "路易斯的《想象力之书》"
+        }
+      ]
+    },
+    {
+      "slug": "hooge-troeven",
+      "candidate_id": "hooge-troeven-work",
+      "type": "work",
+      "title": "《高王牌》",
+      "name_en": "Hooge Troeven",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L278",
+      "location": "第12章，`## 书籍设计`第二段",
+      "sentence_summary": "源文称「库帕斯的历史小说」；建筑师贝尔拉格为其设计封面和装帧。",
+      "description_zh": "源文括注「《高王牌》（Hooge Troeven）」，记「甚至建筑师贝尔拉格为库帕斯的历史小说《高王牌》（Hooge Troeven）设计了封面和装帧。尽管对他来说，标题字体和受蜡染启发的设计比特罗普的做法更能有机地联系在一起」。源文在此称「库帕斯的历史小说」，与 L266 的建筑师库帕斯同中文名，是否同一人未说明，按纪律并列保留、不代断。[S1，L278]",
+      "description_en": "Hooge Troeven, called 'Cuypers's historical novel' in the source, with cover and binding by the architect Berlage; whether this 'Cuypers' is the architect of L266 is left unresolved.",
+      "source_context": "L278 三本被装帧小说之一，对应贝尔拉格的封面。",
+      "gaps": "源文未给出版年、出版社、页数；「库帕斯」身份未说明。",
+      "confidence": "medium",
+      "relations_note": "与 `hendrik-petrus-berlage`（E 批）、`pjh-cuypers`（E 批）在文字中互指；「设计封面」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Hooge Troeven",
+          "span": "L278",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Hooge Troeven"
+        },
+        {
+          "name": "aliases",
+          "value": "《高王牌》",
+          "span": "L278",
+          "claim": "源文中文题名。",
+          "scope": "entity_identity_only",
+          "quote": "《高王牌》（Hooge Troeven）"
+        },
+        {
+          "name": "format",
+          "value": "历史小说",
+          "span": "L278",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "库帕斯的历史小说《高王牌》"
+        },
+        {
+          "name": "design_analysis",
+          "value": "建筑师贝尔拉格为其设计了封面和装帧；标题字体和受蜡染启发的设计更能有机地联系在一起",
+          "span": "L278",
+          "claim": "源文给出装帧与取向；设计者写进本字段。",
+          "scope": "source_claim",
+          "quote": "甚至建筑师贝尔拉格为库帕斯的历史小说《高王牌》（Hooge Troeven）设计了封面和装帧"
+        },
+        {
+          "name": "critiques",
+          "value": "特罗普对鞭形线的强调表现为被扭曲以适应于他的装饰性图案的字体",
+          "span": "L278",
+          "claim": "源文给出与托岁普做法的对照。",
+          "scope": "interpretive_claim",
+          "quote": "特罗普对鞭形线的强调表现为被扭曲以适应于他的装饰性图案的字体"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文称「库帕斯的历史小说」，与 L266 建筑师库帕斯同中文名，是否同一人未说明，不代断",
+          "span": "L278",
+          "claim": "编辑处置说明：同名归属未定。",
+          "scope": "source_claim",
+          "quote": "库帕斯的历史小说"
+        }
+      ]
+    },
+    {
+      "slug": "sjoerd-de-roos",
+      "candidate_id": "sjoerd-de-roos-person",
+      "type": "person",
+      "title": "德·罗斯",
+      "name_en": "Sjoerd H. De Roos",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L280",
+      "location": "第12章，`## 书籍设计`第三段",
+      "sentence_summary": "书籍设计师（1877—1962）；重字体排印与书页设计甚于封面，被视为荷兰现代风格奠基者之一。",
+      "description_zh": "源文括注「德·罗斯（Sjoerd H. De Roos, 1877—1962年）」，说「一种较少对书进行装饰的方法以德·罗斯…的作品为例，对他而言，字体排印和书页设计要比封面重要」，并记「他的第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》（Kunst en Maatschappij）的荷兰语转译版」。源文又说他「舍弃他的中世纪主义，取而代之以一种对于书籍设计而言更为现代的方式」，且「由于这些影响，一些学者把德·罗斯看作是为荷兰现代风格建立基础的书籍设计师」。[S1，L280]",
+      "description_en": "Sjoerd H. De Roos (1877–1962), Dutch book designer who prioritised typography and page design over covers; his first major book was the 1903 Dutch translation of William Morris's Kunst en Maatschappij.",
+      "source_context": "L280「较少装饰」路线的代表，与 L278 的封面装帧路线形成对照。",
+      "gaps": "源文未给教育、机构任职与其他作品目录；「法国格罗塞体」与 D 批格拉谢特字体用字不同。",
+      "confidence": "high",
+      "relations_note": "与 `kunst-en-maatschappij`、`bruce-rogers`、`db-updike`、`emory-walker`、`william-morris`（跨章复用）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Sjoerd H. De Roos",
+          "span": "L280",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Sjoerd H. De Roos"
+        },
+        {
+          "name": "birth_death",
+          "value": "1877—1962年",
+          "span": "L280",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1877—1962年"
+        },
+        {
+          "name": "occupation",
+          "value": "新艺术风格的书籍设计师",
+          "span": "L280",
+          "claim": "由段首定位归纳。",
+          "scope": "basic_fact",
+          "quote": "除迪塞霍夫之外，新艺术风格的书籍设计师只设计封面和装帧而不是书页的设计"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "对他而言，字体排印和书页设计要比封面重要",
+          "span": "L280",
+          "claim": "源文给出设计取向。",
+          "scope": "source_claim",
+          "quote": "对他而言，字体排印和书页设计要比封面重要"
+        },
+        {
+          "name": "representative_works",
+          "value": "第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》（Kunst en Maatschappij）的荷兰语转译版",
+          "span": "L280",
+          "claim": "源文给出首本重要书籍。",
+          "scope": "basic_fact",
+          "quote": "他的第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》（Kunst en Maatschappij）的荷兰语转译版"
+        },
+        {
+          "name": "critiques",
+          "value": "舍弃他的中世纪主义，取而代之以一种对于书籍设计而言更为现代的方式；由于这些影响，一些学者把德·罗斯看作是为荷兰现代风格建立基础的书籍设计师",
+          "span": "L280",
+          "claim": "源文给出转向与学界定位；person 类型无 academic_significance，按 C 批 hector-guimard 先例合并入 critiques。",
+          "scope": "interpretive_claim",
+          "quote": "德·罗斯舍弃他的中世纪主义，取而代之以一种对于书籍设计而言更为现代的方式"
+        },
+        {
+          "name": "influenced_by",
+          "value": "莫里斯的高标准；美国的布鲁斯·罗杰斯和乌普代克、英格兰的艾莫瑞·沃克提出的更现代方式",
+          "span": "L280",
+          "claim": "源文列出影响来源。",
+          "scope": "source_claim",
+          "quote": "这种方式由美国的布鲁斯·罗杰斯（Bruce Rogers）和乌普代克（D. B. Updike）和英格兰的艾莫瑞·沃克（Emory Walker）提出"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L280「佩格诺公司的法国格罗塞体」与 D 批 grasset-type（格拉谢特字体）用字不同，并列保留不合并",
+          "span": "L280",
+          "claim": "编辑处置说明：跨批字体异名。",
+          "scope": "source_claim",
+          "quote": "法国格罗塞体"
+        }
+      ]
+    },
+    {
+      "slug": "kunst-en-maatschappij",
+      "candidate_id": "kunst-en-maatschappij-publication",
+      "type": "publication",
+      "title": "《艺术与社会》",
+      "name_en": "Kunst en Maatschappij",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L280",
+      "location": "第12章，`## 书籍设计`第三段",
+      "sentence_summary": "威廉·莫里斯著作的 1903 年荷兰语转译版；德·罗斯的首本重要书籍，出版商选佩格诺公司的法国格罗塞体。",
+      "description_zh": "源文括注「《艺术与社会》（Kunst en Maatschappij）」，说它是「1903年威廉·莫里斯的…荷兰语转译版」，是德·罗斯「第一本重要书籍」。又记「当时，荷兰印刷厂没有多少现代字体，莫里斯书籍的出版商选择了佩格诺公司的法国格罗塞体，这种字体被德·罗斯在后来的设计项目中放弃」。著者信息按史料层纪律与 CC-01 不立 `author` 字段。[S1，L280]",
+      "description_en": "Kunst en Maatschappij, the 1903 Dutch translation of William Morris's work and De Roos's first major book; its publisher chose a French typeface from Peignot et Cie, later abandoned by De Roos.",
+      "source_context": "连接 `william-morris`、`sjoerd-de-roos` 与 D 批培诺特/字体线。",
+      "gaps": "源文未给出版社、出版地、页数与原版年份；「法国格罗塞体」的具体所指未说明。",
+      "confidence": "high",
+      "relations_note": "与 `sjoerd-de-roos`、`william-morris`（跨章复用）、`peignot-et-cie`（D 批）、`grasset-type`（D 批）在文字中互指；著者不进内容层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Kunst en Maatschappij",
+          "span": "L280",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Kunst en Maatschappij"
+        },
+        {
+          "name": "aliases",
+          "value": "《艺术与社会》",
+          "span": "L280",
+          "claim": "源文中文题名。",
+          "scope": "entity_identity_only",
+          "quote": "《艺术与社会》（Kunst en Maatschappij）"
+        },
+        {
+          "name": "publication_type",
+          "value": "威廉·莫里斯著作的荷兰语转译版",
+          "span": "L280",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "威廉·莫里斯的《艺术与社会》（Kunst en Maatschappij）的荷兰语转译版"
+        },
+        {
+          "name": "year",
+          "value": "1903年",
+          "span": "L280",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1903年威廉·莫里斯的《艺术与社会》"
+        },
+        {
+          "name": "language",
+          "value": "荷兰语",
+          "span": "L280",
+          "claim": "源文给出译入语。",
+          "scope": "basic_fact",
+          "quote": "的荷兰语转译版"
+        },
+        {
+          "name": "contents",
+          "value": "出版商选择了佩格诺公司的法国格罗塞体，这种字体被德·罗斯在后来的设计项目中放弃",
+          "span": "L280",
+          "claim": "源文给出用字与后续处置。",
+          "scope": "source_claim",
+          "quote": "莫里斯书籍的出版商选择了佩格诺公司的法国格罗塞体"
+        },
+        {
+          "name": "historical_context",
+          "value": "当时，荷兰印刷厂没有多少现代字体",
+          "span": "L280",
+          "claim": "源文给出印刷背景。",
+          "scope": "source_claim",
+          "quote": "当时，荷兰印刷厂没有多少现代字体"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "著者威廉·莫里斯跨章复用，按 CC-01 裁决 B 不立 author 字段；源文未给出版社、出版地、页数与原版年份；「法国格罗塞体」与 D 批格拉谢特字体用字不同，并列保留",
+          "span": "L280",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "威廉·莫里斯的《艺术与社会》"
+        }
+      ]
+    },
+    {
+      "slug": "bruce-rogers",
+      "candidate_id": "bruce-rogers-person",
+      "type": "person",
+      "title": "布鲁斯·罗杰斯",
+      "name_en": "Bruce Rogers",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L280",
+      "location": "第12章，`## 书籍设计`第三段",
+      "sentence_summary": "美国书籍设计者；与乌普代克、艾莫瑞·沃克共同被源文列为更现代书籍设计方式的提出者。",
+      "description_zh": "源文括注「美国的布鲁斯·罗杰斯（Bruce Rogers）」，列于「这种方式由…提出」一句中，与乌普代克、艾莫瑞·沃克并列。[S1，L280]",
+      "description_en": "Bruce Rogers, American, named with Updike and Emory Walker as proposers of a more modern approach to book design that influenced De Roos.",
+      "source_context": "L280「更现代方式」的三位提出者之一。",
+      "gaps": "源文未给生卒年、著作、机构与具体主张。",
+      "confidence": "medium",
+      "relations_note": "与 `sjoerd-de-roos`、`db-updike`、`emory-walker` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Bruce Rogers",
+          "span": "L280",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Bruce Rogers"
+        },
+        {
+          "name": "nationality",
+          "value": "美国",
+          "span": "L280",
+          "claim": "源文明确标注。",
+          "scope": "basic_fact",
+          "quote": "美国的布鲁斯·罗杰斯（Bruce Rogers）"
+        },
+        {
+          "name": "occupation",
+          "value": "更现代书籍设计方式的提出者",
+          "span": "L280",
+          "claim": "由「这种方式由…提出」归纳。",
+          "scope": "basic_fact",
+          "quote": "这种方式由美国的布鲁斯·罗杰斯"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与乌普代克、艾莫瑞·沃克并列为更现代方式的提出者",
+          "span": "L280",
+          "claim": "源文给出并列关系。",
+          "scope": "source_claim",
+          "quote": "和乌普代克（D. B. Updike）和英格兰的艾莫瑞·沃克（Emory Walker）提出"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅一句提及，未给生卒年、著作、机构与具体主张",
+          "span": "L280",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Bruce Rogers"
+        }
+      ]
+    },
+    {
+      "slug": "db-updike",
+      "candidate_id": "db-updike-person",
+      "type": "person",
+      "title": "乌普代克",
+      "name_en": "D. B. Updike",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L280",
+      "location": "第12章，`## 书籍设计`第三段",
+      "sentence_summary": "美国书籍设计者；与布鲁斯·罗杰斯、艾莫瑞·沃克并列为更现代书籍设计方式的提出者。",
+      "description_zh": "源文括注「乌普代克（D. B. Updike）」，与「美国的布鲁斯·罗杰斯」同属「美国的」并列结构，随后接「英格兰的艾莫瑞·沃克」。[S1，L280]",
+      "description_en": "D. B. Updike, American, named alongside Bruce Rogers and Emory Walker as a proposer of a more modern approach to book design.",
+      "source_context": "L280「更现代方式」的三位提出者之一。",
+      "gaps": "源文未给全名展开、生卒年、著作与具体主张。",
+      "confidence": "medium",
+      "relations_note": "与 `sjoerd-de-roos`、`bruce-rogers`、`emory-walker` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "D. B. Updike",
+          "span": "L280",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "D. B. Updike"
+        },
+        {
+          "name": "nationality",
+          "value": "美国",
+          "span": "L280",
+          "claim": "由「美国的布鲁斯·罗杰斯…和乌普代克…和英格兰的」并列结构归纳。",
+          "scope": "basic_fact",
+          "quote": "美国的布鲁斯·罗杰斯（Bruce Rogers）和乌普代克（D. B. Updike）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与布鲁斯·罗杰斯、艾莫瑞·沃克并列为更现代方式的提出者",
+          "span": "L280",
+          "claim": "源文给出并列关系。",
+          "scope": "source_claim",
+          "quote": "和乌普代克（D. B. Updike）和英格兰的艾莫瑞·沃克（Emory Walker）提出"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给全名展开、生卒年、著作与具体主张",
+          "span": "L280",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "D. B. Updike"
+        }
+      ]
+    },
+    {
+      "slug": "emory-walker",
+      "candidate_id": "emory-walker-person",
+      "type": "person",
+      "title": "艾莫瑞·沃克",
+      "name_en": "Emory Walker",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L280",
+      "location": "第12章，`## 书籍设计`第三段",
+      "sentence_summary": "英格兰书籍设计者；与布鲁斯·罗杰斯、乌普代克并列为更现代书籍设计方式的提出者。",
+      "description_zh": "源文括注「英格兰的艾莫瑞·沃克（Emory Walker）」，为「这种方式由…提出」一句中的第三人。[S1，L280]",
+      "description_en": "Emory Walker, English, third of the three proposers of a more modern approach to book design influencing De Roos.",
+      "source_context": "L280「更现代方式」的三位提出者之一。",
+      "gaps": "源文未给生卒年、著作、机构与具体主张。",
+      "confidence": "medium",
+      "relations_note": "与 `sjoerd-de-roos`、`bruce-rogers`、`db-updike` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Emory Walker",
+          "span": "L280",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Emory Walker"
+        },
+        {
+          "name": "nationality",
+          "value": "英格兰",
+          "span": "L280",
+          "claim": "源文明确标注。",
+          "scope": "basic_fact",
+          "quote": "英格兰的艾莫瑞·沃克（Emory Walker）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与布鲁斯·罗杰斯、乌普代克并列为更现代方式的提出者",
+          "span": "L280",
+          "claim": "源文给出并列关系。",
+          "scope": "source_claim",
+          "quote": "和英格兰的艾莫瑞·沃克（Emory Walker）提出"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年、著作、机构与具体主张",
+          "span": "L280",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Emory Walker"
+        }
+      ]
+    }
+  ]
+}

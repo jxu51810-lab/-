@@ -1,0 +1,633 @@
+sources:
+  world-design-history-ch3:
+    kind: text
+    path: sources/world-design-history-ch3/full.md
+    original_path: ../世界设计史/世界设计史I_章节切分/第3章 古典时期和早期拜占庭.pdf
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-03"
+      status: provided_transcription_unreviewed
+      pages: 14
+      empty_text_pages: 0
+      line_count: 253
+      sha256: "ABEC005118F376D5258CF4A2CCCA340EC5253E268B12ECA2A936917D33FAD62A"
+    notes: "用户提供的 MinerU Markdown；保留原文；页码、图注与 OCR 仍需逐页校对；无页级行号映射。旧 pypdf 转写另存 full.pypdf-2026-12-03.md。"
+  world-design-history-ch4:
+    kind: text
+    path: sources/world-design-history-ch4/full.md
+    original_path: null
+    original_filename: MinerU_markdown_第4章_中世纪欧洲和伊斯兰世界_2128773421264621568.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-04"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 303
+      char_count: 22484
+      sha256: "17C981000D21A1BD952FD039B37EB2E0F9727FA6237CCC8E285254F730D9C973"
+    notes: "用户提供的 MinerU Markdown；按字节原样入库；未附 PDF 故无页数与页级映射；L207 有一行阿拉伯文乱码（图版残留），L101/L167/L177 被插图断行切开，图 4.06 与图 4.07 图注重复。"
+  world-design-history-ch5:
+    kind: text
+    path: sources/world-design-history-ch5/full.md
+    original_path: null
+    original_filename: MinerU_markdown_第5章亚洲、非洲和美洲_2128773914782969856.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-04"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 322
+      char_count: 20734
+      sha256: "8E7E9F8BF6707259DB121696D2273B1A32623A89E726A1FF241EB41D2E0BD151"
+    notes: "用户提供的 MinerU Markdown；按字节原样入库；未附 PDF 故无页数与页级映射；L33–L35/L41–L46 被插图与图版版权行切断，L82/L98 被图注切入正文，L244–L254 北美段被 L248–L252 参考文献段劈开；L182「1632年……穆罕默德去世」与史实不符（632 年），按原文照录并在卡片 gaps 标注。"
+  world-design-history-ch6:
+    kind: text
+    path: sources/world-design-history-ch6/full.md
+    original_path: null
+    original_filename: 6.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-05"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 879
+      char_count: 65278
+      sha256: "C7046FBE50DFDBB41586F065E578708AC40D1C7793C439C0C142CA92372E5649"
+    notes: "用户提供的 Markdown（微信接收 6.md）；按字节原样入库；未附 PDF 故无页数与页级映射；L217–L312、L344–L381、L389–L392、L398–L415、L425–L445、L467–L532、L548–L580 为大段书影拉丁文乱码，L604 混入英文书影 OCR；四个一级标题（Secunda eras mundi / Folium XII / OPPIANI DE VENATIONE / ALPHABETVM ARABICVM）是书影排字，不是小节。"
+  world-design-history-ch7:
+    kind: text
+    path: sources/world-design-history-ch7/full.md
+    original_path: null
+    original_filename: 7.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-05"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 640
+      char_count: 42212
+      sha256: "1D442012E2822C6F047A802F88F1C7323B431085DC39214E62FD6F33512AB2CD"
+    notes: "用户提供的 Markdown（微信接收 7.md）；按字节原样入库；未附 PDF 故无页数与页级映射；L105–L130 纳瓦特尔语书页、L137–L160 拉丁文题献页、L194–L204 弗吉尼亚独木舟拉丁文页、L252–L274 《海湾圣诗》标题页、L291–L363 《独立宣言》英文 OCR、L515–L526 日文书页均为书影乱码；无「非洲」小节，贝宁/刚果/阿桑特内容全在 `## ·简介`（L16–L54）。"
+  world-design-history-ch8:
+    kind: text
+    path: sources/world-design-history-ch8/full.md
+    original_path: null
+    original_filename: 8.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-05"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 984
+      char_count: 58456
+      sha256: "20E6F1CEC9374D8075C66B2B1846A47CB206AE5836857C962B0C4E464212034B"
+    notes: "用户提供的 Markdown（微信接收 8.md）；按字节原样入库；未附 PDF 故无页数与页级映射；章题 L1 是无 # 的纯文本行；46 个假 ## 标题（L165–L391 卡斯隆 1734 样张 43 条、L488/L495/L508 天文学演讲单页广告 3 条）；六个 # 标题（L153/L155/L457/L466/L475/L779）是书影排字；书目作「德国和奥地利」(L944)、正文作「德国与奥地利」(L639)。"
+  world-design-history-ch9:
+    kind: text
+    path: sources/world-design-history-ch9/full.md
+    original_path: null
+    original_filename: 9.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-05"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 477
+      char_count: 36899
+      sha256: "51413B38C16BE56702A4221C58613632DA9B37A9AA2734977972BAA17B066CB2"
+    notes: "用户提供的 Markdown（微信接收 9.md）；按字节原样入库；未附 PDF 故无页数与页级映射；L1 时段行与 L3 章题均为无 # 的纯文本行；18 个 ## 中 16 真 2 假（L214 `## OUR ADDRESS.`、L236 `## DESTRICTION OF THE CITY OF HAMBURCH BY FIRE.`），另有一级标题 L201 `# THE ILLUSTRATED`；L152–L159、L201–L244 为广告与《伦敦新闻画报》头版书影乱码；L9/L146/L173/L199/L251/L273/L286/L292 有版面切裂。"
+  world-design-history-ch10:
+    kind: text
+    path: sources/world-design-history-ch10/full.md
+    original_path: null
+    original_filename: 10.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-06"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 624
+      char_count: 45314
+      sha256: "95AEF8D6FB4D53EEDA872EF9D6DD466B19DA3B2E684CD13096FE3B7167507D76"
+    notes: "用户提供的 Markdown（微信接收 10.md）；按字节原样入库；未附 PDF 故无页数与页级映射；章题与时段同在一行且不在标题层（L1 纯文本）；16 个 ## 全部为真小节，两条 # 标题（L330《闪亮平原》章首、L361《丹弗圣经》创世记开篇）是书影排字；L330–L364 两页书影插在正文句子中间，L223/L225 连图号都被切成两行；图注 14 条，图 10.13 全缺、图 10.15 有引用无图注；同章异写（戈德温/古德温、塔伯特/塔波特、科布登-桑德森三种译名、Kendon/Kenton、Rosetti/Maddox/Tomas）并列照录。"
+  world-design-history-ch11:
+    kind: text
+    path: sources/world-design-history-ch11/full.md
+    original_path: null
+    original_filename: 11.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-06"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 544
+      char_count: 41730
+      sha256: "DA6916F4A74A614C365D9BD4C5E1A2CC7E77BE0811F8E3F3DC0FC63AFB226C20"
+    notes: "用户提供的 Markdown（微信接收 11.md）；按字节原样入库；未附 PDF 故无页数与页级映射；章题 L4 为纯文本（不在标题层）；`##` 27 条（真 27 / 假 0），`#` 1 条；图注 16 条。"
+  world-design-history-ch12:
+    kind: text
+    path: sources/world-design-history-ch12/full.md
+    original_path: null
+    original_filename: 12.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-06"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 952
+      char_count: 70514
+      sha256: "43E5EE9104F1924955A793CE972DC4FDB202607360C93ADB61BC32053FE62D6C"
+    notes: "用户提供的 Markdown（微信接收 12.md）；按字节原样入库；未附 PDF 故无页数与页级映射；章题 L1 为纯文本（不在标题层）；`##` 42 条（真 42 / 假 0），`#` 2 条；图注 27 条。"
+  world-design-history-ch13:
+    kind: text
+    path: sources/world-design-history-ch13/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020057111_5d9c7a1e.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-06"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 1483
+      char_count: 96846
+      sha256: "71290F413B3D3DB690A42D3951FE19A1222BD21DC0F9EAC8C840F4E4E6E3F606"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020057111_5d9c7a1e.md）；按字节原样入库；未附 PDF 故无页数与页级映射；章题 L4 为纯文本（不在标题层）；`##` 30 条（真 27 / 假 3），`#` 2 条；图注 25 条。"
+  world-design-history-ch14:
+    kind: text
+    path: sources/world-design-history-ch14/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020058496_3255b8ed.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-06"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 742
+      char_count: 47855
+      sha256: "E4C01A0B4455BB2F875D3F0CD501169AEC3FDFEF0457C52E7EFF6B2CBD0E879C"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020058496_3255b8ed.md）；按字节原样入库；未附 PDF 故无页数与页级映射；章题 L1 为一级标题；`##` 23 条（真 23 / 假 0），`#` 4 条；图注 14 条。"
+  world-design-history-ch15:
+    kind: text
+    path: sources/world-design-history-ch15/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020058181_c2e20972.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-06"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 700
+      char_count: 43047
+      sha256: "F2DBE9AD61595D2B5C9E3FD97E823633D946A50251C7B714D1BC061B4716ABD1"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020058181_c2e20972.md）；按字节原样入库；未附 PDF 故无页数与页级映射；章题 L4 为纯文本（不在标题层）；`##` 28 条（真 28 / 假 0），`#` 1 条；图注 8 条。"
+  world-design-history-ch16:
+    kind: text
+    path: sources/world-design-history-ch16/full.md
+    original_path: null
+    original_filename: 16.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-06"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 451
+      char_count: 30264
+      sha256: "1551DBC3C61FF4AD10884F35A70A09DE07C4F498EF45F0AB7AE457194EF5AAA4"
+    notes: "用户提供的 Markdown（微信接收 16.md）；按字节原样入库；未附 PDF 故无页数与页级映射；章题 L4 为一级标题；`##` 23 条（真 23 / 假 0），`#` 2 条；图注 12 条。"
+
+  world-design-history-ch17:
+    kind: text
+    path: sources/world-design-history-ch17/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020058805_580aaef9.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 1212
+      char_count: 79547
+      sha256: "C02BA312C41FD81D7637B868BE55F60F61FD5BBABD9B5D88FB2AD28406BA6609"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020058805_580aaef9.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch18:
+    kind: text
+    path: sources/world-design-history-ch18/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020059363_8b844fad.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 810
+      char_count: 50951
+      sha256: "911614B8A15CA866D5B49A5EF941C4085A5EE5FD53BE7D20069753818941891B"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020059363_8b844fad.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch19:
+    kind: text
+    path: sources/world-design-history-ch19/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020059836_9443e30b.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 169
+      char_count: 11518
+      sha256: "D98F3A8742057C0402F8D8B8F028180C96FCD209F66C65AA428F67F6505C33EE"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020059836_9443e30b.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch20:
+    kind: text
+    path: sources/world-design-history-ch20/full.md
+    original_path: null
+    original_filename: 20.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 667
+      char_count: 42176
+      sha256: "AEA39233E0429EE6B4ECD43EE71ADE992A323BA576A774D4FF0084C8DBEAB039"
+    notes: "用户提供的 Markdown（微信接收 20.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch21:
+    kind: text
+    path: sources/world-design-history-ch21/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020100007_ce02a577.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 854
+      char_count: 56213
+      sha256: "56393E79FF73038F3693B010ED811F42C997EE95691CCF099A6AAC506888C5FD"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020100007_ce02a577.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch22:
+    kind: text
+    path: sources/world-design-history-ch22/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020100166_cdc28c8f.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 621
+      char_count: 41017
+      sha256: "B0A9CFEB824CD7C4D0FE5FC44271EBE28535A9C9EB3F801493714A4ECCEC1D86"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020100166_cdc28c8f.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch23:
+    kind: text
+    path: sources/world-design-history-ch23/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020100854_1324bdf4.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 785
+      char_count: 51844
+      sha256: "C5A10EF4281D4B61E8E0F1F42ABE463A6C61942E6A29169D4657EBDC6459DF79"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020100854_1324bdf4.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch24:
+    kind: text
+    path: sources/world-design-history-ch24/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020100138_d8fefc9d.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 1220
+      char_count: 94725
+      sha256: "DCAAE3AD5376D0AC8A8D9D39E62DD46B7479F499B35FF631E500F343C068602D"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020100138_d8fefc9d.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch25:
+    kind: text
+    path: sources/world-design-history-ch25/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020100016_13a514ec.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 1134
+      char_count: 92677
+      sha256: "468F8D9D36F858E867FCCF9C4DA80112A713E021287CA811E680CEA111B95778"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020100016_13a514ec.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch26:
+    kind: text
+    path: sources/world-design-history-ch26/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020101086_3dd24d41.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 507
+      char_count: 40645
+      sha256: "93E367C9406081AEC0BDC397F61F1393870270B45845B219DA84740CFFF24FBC"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020101086_3dd24d41.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch27:
+    kind: text
+    path: sources/world-design-history-ch27/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020101708_86d53b71.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 1443
+      char_count: 87862
+      sha256: "0C5B384D662ECF41A5AEC756F2C92C07632E08967951182C58CAE82C5E34F552"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020101708_86d53b71.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch28:
+    kind: text
+    path: sources/world-design-history-ch28/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020101995_83a3ca43.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 2090
+      char_count: 136145
+      sha256: "4E35A88462A7818406CD22BE4A4981AF1786F6CDD843A69A0E36DB1DE02FAF5D"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020101995_83a3ca43.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch29:
+    kind: text
+    path: sources/world-design-history-ch29/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020101461_3c26bc42.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 1396
+      char_count: 92541
+      sha256: "A6A56045B8E29CA5FEBAD40103A669679C6DF4366C7D045A8E7280825DDA34DE"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020101461_3c26bc42.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch30:
+    kind: text
+    path: sources/world-design-history-ch30/full.md
+    original_path: null
+    original_filename: 30.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 670
+      char_count: 57604
+      sha256: "E4037DDD85C4E576DADA3C6A401D3BA44D3C79F22BEB7709DD1F3273D5D8D05A"
+    notes: "用户提供的 Markdown（微信接收 30.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch31:
+    kind: text
+    path: sources/world-design-history-ch31/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020101795_61d41960.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 1233
+      char_count: 103962
+      sha256: "2C59AA31933FCF97FF5F1A1B23DE7434BBFA98A3FAE3F96BB98E71593250C2F5"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020101795_61d41960.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch32:
+    kind: text
+    path: sources/world-design-history-ch32/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020102283_31317bcc.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 1710
+      char_count: 112949
+      sha256: "747D07C4BAABCB669A45E3B1F61099EC20D2951D9EFCE8B212CD1F408CCAFAAF"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020102283_31317bcc.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch33:
+    kind: text
+    path: sources/world-design-history-ch33/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020102339_80b5f9db.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 1090
+      char_count: 66766
+      sha256: "45D96ECEADA64C504F978782E8E1868356B9CD2D3C0C5F31ED5F890017BD81C4"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020102339_80b5f9db.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch34:
+    kind: text
+    path: sources/world-design-history-ch34/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020102743_79073a17.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 708
+      char_count: 37960
+      sha256: "6565BC669D6027F4F1073B3A14B129CC44F1375BA7D5B2BE6DB2F15B9873F07F"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020102743_79073a17.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch35:
+    kind: text
+    path: sources/world-design-history-ch35/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020102615_e0e99b6d.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 672
+      char_count: 40449
+      sha256: "907336179BD89737C21FE719EE7500898BDD60862BEF445598DF261534F9E15E"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020102615_e0e99b6d.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch36:
+    kind: text
+    path: sources/world-design-history-ch36/full.md
+    original_path: null
+    original_filename: MinerU_markdown_202612020102892_1dfd59de.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 940
+      char_count: 63084
+      sha256: "E32E41B31873EF53A371FBF883387E6E6FA10B570C980CCB14157C1D13077DFC"
+    notes: "用户提供的 Markdown（微信接收 MinerU_markdown_202612020102892_1dfd59de.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡，未做实体级语义拆分）。"
+
+  world-design-history-ch1:
+    kind: text
+    path: sources/world-design-history-ch1/full.md
+    original_path: null
+    original_filename: MinerU_markdown_5第1章史前时代_2127739786100846592.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 145
+      char_count: 10113
+      sha256: "8256B655BFAEACC66F72B4C054F89B8C3E2EFDD7DC990745335432585AB54EB9"
+    notes: "用户提供的 Markdown（MinerU_markdown_5第1章史前时代_2127739786100846592.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡）。"
+
+  world-design-history-ch2:
+    kind: text
+    path: sources/world-design-history-ch2/full.md
+    original_path: null
+    original_filename: MinerU_markdown_6第2章早期文明_2127740409940889600.md
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    extraction:
+      tool: MinerU
+      version: "user-provided 2026-12-07"
+      status: provided_transcription_unreviewed
+      pages: null
+      empty_text_pages: null
+      line_count: 368
+      char_count: 22512
+      sha256: "74F0D1A9B1307207751C8116A0EE5EC8E86EC09990CF4691C0293525C66D8496"
+    notes: "用户提供的 Markdown（MinerU_markdown_6第2章早期文明_2127740409940889600.md）；按字节原样入库；未附 PDF 故无页数与页级映射；本轮为一步插入机械导入（仅小节级建卡）。"

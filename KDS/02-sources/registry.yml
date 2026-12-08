@@ -1,0 +1,21 @@
+# 来源登记表（只追加）
+# source_span: 《知识蒸馏系统搭建手册》§11 第 1 步（L586–L600）
+
+version: 1
+
+sources:
+
+  wdh-ch01:
+    kind: text
+    title: 世界设计史 I · 第 1 章 史前时代
+    path: 02-sources/wdh-ch01/full.md
+    original_path: E:/本地知识库/世界设计史/世界设计史I_章节切分/5第1章史前时代.pdf
+    original_readonly: true
+    work_id: world-design-history-i
+    independence_group: book_world-design-history-i
+    locale: zh-CN
+    lines: 145
+    sha256: 8256b655bfaeacc66f72b4c054f89b8c3e2efdd7dc990745335432585ab54eb9
+    transcription_checked: true
+    transcription_note: 本快照与 E:/本地知识库/MinerU_markdown_5第1章史前时代_*.md 逐字节一致
+    registered: 2026-12-03

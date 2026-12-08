@@ -1,0 +1,10 @@
+# 证据表：The Economic Development of China
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-lippit-economic-development-china-001 | units/publications/lippit-economic-development-china | title_original | world-design-history-ch15 | L634 | Lippit, Victor D. The Economic Development of China. Armonk and London: M. E. Sharpe, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-lippit-economic-development-china-002 | units/publications/lippit-economic-development-china | publication_type | world-design-history-ch15 | L634 | Lippit, Victor D. The Economic Development of China. Armonk and London: M. E. Sharpe, 1987. | entity_identity_only | book_world-design-history | — |
+| evd-lippit-economic-development-china-003 | units/publications/lippit-economic-development-china | chicago_citation | world-design-history-ch15 | L634 | Lippit, Victor D. The Economic Development of China. Armonk and London: M. E. Sharpe, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-lippit-economic-development-china-004 | units/publications/lippit-economic-development-china | bibliographic_boundary | world-design-history-ch15 | L634 | Lippit, Victor D. The Economic Development of China. Armonk and London: M. E. Sharpe, 1987. | entity_identity_only | book_world-design-history | — |
+| evd-lippit-economic-development-china-005 | units/publications/lippit-economic-development-china | publisher | world-design-history-ch15 | L634 | Lippit, Victor D. The Economic Development of China. Armonk and London: M. E. Sharpe, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-lippit-economic-development-china-006 | units/publications/lippit-economic-development-china | publication_year | world-design-history-ch15 | L634 | Lippit, Victor D. The Economic Development of China. Armonk and London: M. E. Sharpe, 1987. | bibliographic_fact | book_world-design-history | — |

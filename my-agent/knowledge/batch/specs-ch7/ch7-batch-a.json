@@ -1,0 +1,677 @@
+{
+  "batch": "ch7-a",
+  "cards": [
+    {
+      "slug": "benin-kingdom",
+      "candidate_id": "benin-kingdom-polity",
+      "type": "polity",
+      "title": "贝宁王国",
+      "name_en": "Benin Kingdom",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L18、L20",
+      "location": "第7章，简介（非洲段），工艺文化段落",
+      "sentence_summary": "埃多语族贝宁王国位于今尼日利亚南部，西非政治影响可追溯至10世纪并延续到19世纪；其首要政治人物称奥巴，工匠被编入行会并为奥巴服务。",
+      "description_zh": "贝宁王国是源文所述埃多语（Edo-speaking）王国，位于今天的尼日利亚南部地区。其西非政治影响可追溯到10世纪，延续到19世纪。国家首要政治人物称奥巴（Oba），掌握政权、经济与臣民；王位据传自伊瓦尔（Ewuare）传子奥佐拉（Ozolua），再传奥佐拉之子埃希基（Esigie）。众多工匠被编入行会，象牙雕工、木雕工、黄铜工、青铜铸工、织工、皮匠与绣工使贝宁闻名，所有工匠都为奥巴服务，制品归奥巴所有。[S1，L18、L20]",
+      "description_en": "The Benin Kingdom is the Edo-speaking polity located in what is now southern Nigeria, with political influence in West Africa traced to the tenth century and lasting into the nineteenth. Its paramount ruler was the Oba, who held political and economic power over his subjects; craft specialists were organized into guilds and worked for the Oba, who owned their products. [S1, L18, L20]",
+      "source_context": "源文在讲大西洋奴隶贸易与殖民之前，先说明非洲本土已存在高度组织化的工艺国家，贝宁是第一个例子。",
+      "gaps": "源文未给贝宁的疆域面积、人口、行会数量与具体工艺流程；王位传承用「据传」限定，非确证世系。",
+      "confidence": "medium",
+      "relations_note": "贝宁与奥巴、行会的关系在源文是制度性描述，不构成 KDS 16 条谓词中的任何一条（`member_of` 的 domain 是 person），故不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "埃多语（Edo-speaking）王国贝宁",
+          "span": "L18",
+          "claim": "源文给出其语言族属与国名。",
+          "scope": "source_claim",
+          "quote": "埃多语（Edo-speaking）王国贝宁"
+        },
+        {
+          "name": "territory",
+          "value": "今尼日利亚南部地区。",
+          "span": "L18",
+          "claim": "源文给出其现代对应位置。",
+          "scope": "source_claim",
+          "quote": "它位于今天的尼日利亚南部地区"
+        },
+        {
+          "name": "active_period",
+          "value": "政治影响可追溯到10世纪，延续到19世纪。",
+          "span": "L18",
+          "claim": "源文给出影响的时间跨度。",
+          "scope": "source_claim",
+          "quote": "贝宁在西非的政治影响可追溯到10世纪，并延续到19世纪"
+        },
+        {
+          "name": "rulers",
+          "value": "伊瓦尔（Ewuare）→ 奥佐拉（Ozolua）→ 埃希基（Esigie，16世纪早期至中期在位）。",
+          "span": "L18",
+          "claim": "源文以「据传」给出三代王位传承。",
+          "scope": "source_claim",
+          "quote": "据传，奥巴王位从伊瓦尔（Ewuare）开始传给他的儿子——征服者奥佐拉（Ozolua the Conqueror）"
+        },
+        {
+          "name": "governing_institutions",
+          "value": "奥巴（Oba）掌权；工匠按工种编入行会，行会住地与工作场所设在宫殿东侧专门区域。",
+          "span": "L20",
+          "claim": "源文描述行会的编制与驻地。",
+          "scope": "source_claim",
+          "quote": "行会的居住和工作场所全都设在宫殿东侧的专门区域内"
+        }
+      ]
+    },
+    {
+      "slug": "oba",
+      "candidate_id": "oba-term",
+      "type": "term",
+      "title": "奥巴",
+      "name_en": "Oba",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L18、L20",
+      "location": "第7章，简介（非洲段），贝宁政治制度",
+      "sentence_summary": "奥巴是贝宁王国的首要政治人物称号，掌握国家政权、经济和臣民，并占有工匠制造的几乎全部工艺品。",
+      "description_zh": "奥巴（Oba）是源文所述贝宁王国首要政治人物的称号，掌握国家政权、经济和臣民。其特殊地位从奢华宫殿可见。所有工匠都为奥巴服务，制品归奥巴所有；他占有几乎全部工艺品，但也允许他人按社会等级拥有数量可观的工艺品。[S1，L18、L20]",
+      "description_en": "Oba is the title of the paramount political figure of the Benin Kingdom in the source, holding state power, the economy, and the subject population. All craft specialists served the Oba and their products belonged to him, though he permitted others to possess goods according to social rank. [S1, L18, L20]",
+      "source_context": "源文用奥巴说明贝宁工艺生产的所有权结构：工匠技艺服务于王权而非市场。",
+      "gaps": "源文未给该称号的制度沿革、继承规则细节或宗教职能；「据传」的世系不能当作确证。",
+      "confidence": "medium",
+      "relations_note": "无人名可承接，不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Oba",
+          "span": "L18",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "被称为奥巴（Oba）"
+        },
+        {
+          "name": "definition",
+          "value": "贝宁王国首要政治人物的称号，掌握国家政权、经济和臣民。",
+          "span": "L18",
+          "claim": "源文给出其职权范围。",
+          "scope": "source_claim",
+          "quote": "这个国家的首要政治人物被称为奥巴（Oba），他掌握着国家政权、经济和臣民"
+        },
+        {
+          "name": "historical_context",
+          "value": "奥巴占有工匠制造的几乎全部工艺品，并允许他人按社会等级持有。",
+          "span": "L20",
+          "claim": "源文说明工艺品所有权归奥巴。",
+          "scope": "source_claim",
+          "quote": "他占据着几乎所有的工艺品，但也允许其他人按照社会等级拥有为数颇多的工艺品"
+        }
+      ]
+    },
+    {
+      "slug": "benin-craft-guilds",
+      "candidate_id": "benin-craft-guilds-term",
+      "type": "term",
+      "title": "贝宁工匠行会",
+      "name_en": "Benin craft guilds",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L20",
+      "location": "第7章，简介（非洲段），贝宁工匠组织",
+      "sentence_summary": "贝宁工匠按象牙、木、黄铜、青铜、织、皮、绣等工种编入行会，驻地集中在宫殿东侧，为奥巴及其扈从制造工艺品。",
+      "description_zh": "贝宁工匠被编入行会，工种包括象牙雕工、木雕工、黄铜工、青铜铸工、织工、皮匠和绣工，贝宁因此闻名于世。在伊瓦尔统治期间，行会的居住和工作场所全部设在宫殿东侧的专门区域内，住所与宫殿极为相似，反映其在伊瓦尔及其继承者心中的地位。行会首要任务是为奥巴和扈从制造工艺品。[S1，L20]",
+      "description_en": "Benin craft specialists were organized into guilds by material and trade — ivory carvers, wood carvers, brass workers, bronze casters, weavers, leather workers, and embroiderers — which made Benin famous. Under Ewuare their dwellings and workshops were placed in a dedicated zone east of the palace, and their primary task was producing objects for the Oba and his retinue. [S1, L20]",
+      "source_context": "源文以行会说明贝宁工艺生产的组织方式，与欧洲行会并置。",
+      "gaps": "源文未给行会数量、章程、学徒年限与产品分配细则。",
+      "confidence": "medium",
+      "relations_note": "不建边：行会与奥巴是制度隶属，非 16 条谓词可表达。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "按工种编制的工匠组织，为奥巴与扈从制造工艺品。",
+          "span": "L20",
+          "claim": "源文说明行会的首要任务。",
+          "scope": "source_claim",
+          "quote": "众多贝宁工匠的首要任务是为奥巴和他的扈从们制造工艺品"
+        },
+        {
+          "name": "characteristics",
+          "value": "工种含象牙雕工、木雕工、黄铜工、青铜铸工、织工、皮匠与绣工。",
+          "span": "L20",
+          "claim": "源文列举使贝宁闻名的工种。",
+          "scope": "source_claim",
+          "quote": "贝宁也因为这些象牙雕工、木雕工、黄铜工、青铜铸工、织工、皮匠和绣工闻名于世"
+        },
+        {
+          "name": "historical_context",
+          "value": "伊瓦尔统治期间，行会住地与工作场所设在宫殿东侧专门区域，住所与宫殿相似。",
+          "span": "L20",
+          "claim": "源文描述行会的空间位置与地位象征。",
+          "scope": "source_claim",
+          "quote": "他们的住所和宫殿极为相似，这反映了他们在伊瓦尔及其继承者心中的重要地位"
+        }
+      ]
+    },
+    {
+      "slug": "kongo-kingdom",
+      "candidate_id": "kongo-kingdom-polity",
+      "type": "polity",
+      "title": "刚果王国",
+      "name_en": "Kingdom of Kongo",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L16、L22",
+      "location": "第7章，简介（非洲段），葡萄牙接触与工艺",
+      "sentence_summary": "葡萄牙人1472年率先来到刚果王国，但到1553年才开始在非洲贸易；葡萄牙人到访之前，刚果已出现赤土陶器。",
+      "description_zh": "刚果王国是源文所述葡萄牙人1472年率先抵达的西非王国。葡萄牙人直到1553年才开始在非洲进行贸易。在葡萄牙人到访之前，刚果王国已经出现了赤土陶器。源文把刚果作为非洲本土工艺先于欧洲接触存在的例证之一。[S1，L16、L22]",
+      "description_en": "The Kingdom of Kongo is the West African polity the Portuguese first reached in 1472, though they only began trading in Africa in 1553. Terracotta had already appeared in Kongo before the Portuguese arrival, which the source uses as evidence of indigenous craft preceding European contact. [S1, L16, L22]",
+      "source_context": "源文用刚果与贝宁并置，说明非洲工艺文化在殖民势力控制之前已高度发展。",
+      "gaps": "源文只给两个年份与一句陶器判断，未给疆域、王朝、社会结构与工艺细节。",
+      "confidence": "medium",
+      "relations_note": "不建边：源文无具名工匠或作品可作端点。",
+      "fields": [
+        {
+          "name": "active_period",
+          "value": "1472年葡萄牙人抵达；1553年起葡萄牙人在非洲贸易。",
+          "span": "L16",
+          "claim": "源文给出两个关键年份。",
+          "scope": "source_claim",
+          "quote": "葡萄牙人在1472年率先来到刚果王国，但直到1553年才开始在非洲进行贸易"
+        },
+        {
+          "name": "historical_context",
+          "value": "葡萄牙人到访之前，刚果王国已出现赤土陶器。",
+          "span": "L22",
+          "claim": "源文以陶器说明本土工艺在先。",
+          "scope": "source_claim",
+          "quote": "在葡萄牙人到访之前，刚果王国已经出现了赤土陶器"
+        }
+      ]
+    },
+    {
+      "slug": "asante-kingdom",
+      "candidate_id": "asante-kingdom-polity",
+      "type": "polity",
+      "title": "阿桑特王国",
+      "name_en": "Asante Kingdom",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L37",
+      "location": "第7章，简介（非洲段），阿桑特与库马西",
+      "sentence_summary": "17世纪阿桑特王国控制今加纳中南部大部分地区，是西非工艺品生产中心，首都库马西划有专门的工艺作坊区。",
+      "description_zh": "阿桑特王国（源文写作 the Asenta kingdom）在17世纪控制着今西非加纳的中、南部大部分地区，是当时工艺品生产的一大中心。首都库马西（Kumasi）被分成若干城区，其中一部分即作为专门的工艺作坊区。居住在库马西的穆斯林生意人带来了黄铜容器与几何形砝码等新装饰样式。[S1，L37]",
+      "description_en": "The Asante Kingdom (given as \"the Asenta kingdom\" in the source) controlled most of central and southern present-day Ghana in the seventeenth century and was a major center of craft production. Its capital Kumasi was divided into districts, some dedicated to craft workshops, and Muslim traders living there introduced brass vessels and geometric weights. [S1, L37]",
+      "source_context": "源文以阿桑特说明非洲工艺生产在城市空间上的专门化。",
+      "gaps": "源文未给王朝年代、疆域边界与政治制度；国名拼写 Asenta 与通行的 Asante 不一致，按原文照录。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "active_period",
+          "value": "17世纪。",
+          "span": "L37",
+          "claim": "源文给出其鼎盛时间。",
+          "scope": "source_claim",
+          "quote": "17 世纪的阿桑特王国"
+        },
+        {
+          "name": "territory",
+          "value": "今西非加纳的中、南部大部分地区。",
+          "span": "L37",
+          "claim": "源文给出其地理范围。",
+          "scope": "source_claim",
+          "quote": "控制着如今西非加纳的中、南部大部分地区"
+        },
+        {
+          "name": "functions",
+          "value": "工艺品生产的一大中心；首都库马西设专门工艺作坊区。",
+          "span": "L37",
+          "claim": "源文说明其工艺生产地位与城市分区。",
+          "scope": "source_claim",
+          "quote": "首都库马西（Kumasi）被分成若干城区，其中有部分即作为专门的工艺作坊区"
+        }
+      ]
+    },
+    {
+      "slug": "kumasi",
+      "candidate_id": "kumasi-place",
+      "type": "place",
+      "title": "库马西",
+      "name_en": "Kumasi",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L37",
+      "location": "第7章，简介（非洲段），阿桑特首都",
+      "sentence_summary": "库马西是阿桑特王国首都，被分为若干城区，其中部分为专门的工艺作坊区，穆斯林商人带来了新的装饰样式。",
+      "description_zh": "库马西（Kumasi）是阿桑特王国的首都，被分成若干城区，其中部分作为专门的工艺作坊区。生活在库马西的穆斯林生意人带来了新的装饰样式和艺术形式，如黄铜质地的容器和几何形的砝码。[S1，L37]",
+      "description_en": "Kumasi is the capital of the Asante Kingdom, divided into districts of which some served as dedicated craft workshop zones. Muslim traders living in Kumasi introduced new decorative styles and art forms, such as brass vessels and geometric weights. [S1, L37]",
+      "source_context": "源文用库马西的城市分区说明工艺在空间上的集中。",
+      "gaps": "源文未给城市规模、人口与街区名称。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "place_type",
+          "value": "王国首都，含专门的工艺作坊区。",
+          "span": "L37",
+          "claim": "源文说明其性质与分区。",
+          "scope": "source_claim",
+          "quote": "首都库马西（Kumasi）被分成若干城区"
+        },
+        {
+          "name": "historical_context",
+          "value": "城中穆斯林商人带来黄铜容器与几何形砝码等新样式。",
+          "span": "L37",
+          "claim": "源文说明外来商人带来的影响。",
+          "scope": "source_claim",
+          "quote": "生活在库马西的穆斯林生意人带来了新的装饰样式和艺术形式"
+        }
+      ]
+    },
+    {
+      "slug": "asante-brass-weights",
+      "candidate_id": "asante-brass-weights-term",
+      "type": "term",
+      "title": "阿桑特黄铜砝码",
+      "name_en": "Asante brass weights",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L37、L28",
+      "location": "第7章，简介（非洲段），阿桑特砝码",
+      "sentence_summary": "阿桑特黄铜砝码最初为方形或长方形、单面刻几何图案，18世纪起出现器物造型与谚语中动物人物的造型，使用者按社会地位挑选成套砝码。",
+      "description_zh": "阿桑特黄铜砝码是源文所述西非称量用器。最早的形态是正方形或长方形，一侧刻绘几何图案。到18世纪，阿桑特工匠也开始制作实用器及贵重器物样式的砝码，其上出现相关谚语中的动物和人物造型（图7.01）。所有贸易参与者，或像收税人这类置身经济活动中的人士，都拥有或有渠道获取并挑选一组符合自己社会地位或个人品位的砝码。[S1，L37、L28]",
+      "description_en": "Asante brass weights are the weighing objects described in the source. The earliest were square or rectangular with geometric patterns incised on one side; by the eighteenth century Asante smiths also made weights in the shapes of utilitarian and prestige objects, decorated with animals and figures from proverbs (fig. 7.01). Every trade participant, including tax collectors, owned or could obtain a set matching social standing or personal taste. [S1, L37, L28]",
+      "source_context": "源文用砝码说明阿桑特工艺把称量工具同时做成身份标识与谚语载体。",
+      "gaps": "源文未给砝码的金属配比、重量标准与制作工序；图 7.01 图注定年为18至19世纪晚期，正文说18世纪起出现器物造型，二者不冲突但精度不同。",
+      "confidence": "medium",
+      "relations_note": "不建边：无具名制作者。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "源文未给英文原词，仅以「黄铜砝码」叙述，图注作「阿桑特砝码」。",
+          "span": "L28",
+          "claim": "图注给出中文定名与收藏地。",
+          "scope": "source_claim",
+          "quote": "图 7.01：阿桑特砝码，加纳，18 至 19 世纪晚期。"
+        },
+        {
+          "name": "characteristics",
+          "value": "最早为正方形或长方形，一侧刻绘几何图案。",
+          "span": "L37",
+          "claim": "源文描述早期形制。",
+          "scope": "source_claim",
+          "quote": "这些黄铜砝码最早的形态是正方形或长方形，一侧刻绘几何图案"
+        },
+        {
+          "name": "historical_context",
+          "value": "18世纪起出现实用器与贵重器物造型，并带谚语中的动物和人物造型。",
+          "span": "L37",
+          "claim": "源文说明形制的后期变化。",
+          "scope": "source_claim",
+          "quote": "到了 18 世纪，阿桑特的工匠也开始制作实用器及贵重器物样式的砝码"
+        },
+        {
+          "name": "applications",
+          "value": "使用者按社会地位或个人品位挑选成套砝码。",
+          "span": "L37",
+          "claim": "源文说明使用方式与身份关联。",
+          "scope": "source_claim",
+          "quote": "都拥有或者有渠道获取并挑选一组符合自己社会地位或个人品位的砝码"
+        }
+      ]
+    },
+    {
+      "slug": "african-headrest",
+      "candidate_id": "african-headrest-term",
+      "type": "term",
+      "title": "非洲头枕",
+      "name_en": "African headrest",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L39",
+      "location": "第7章，简介（非洲段），非洲家具",
+      "sentence_summary": "头枕是非洲历史悠久的家具，枕面不高、带弧度以承头，最早可追溯到11世纪，兼具宗教政治功能与保护发型的实用性。",
+      "description_zh": "头枕是非洲历史上一件非常流行的家具，枕面不高，带有一定弧度以支撑头部，历史最早可追溯到11世纪。它有多种功能：一是宗教或政治功能，使受尊敬的精神领袖或政治首脑的头部免于接触地面；二是实用性，用来避免弄乱精致的发型。[S1，L39]",
+      "description_en": "The headrest is a widely used African furniture form with a low, curved surface supporting the head, documented from the eleventh century. It served religious or political functions by keeping the head of a revered spiritual or political leader from touching the ground, and practical ones by protecting elaborate hairstyles. [S1, L39]",
+      "source_context": "源文在讲非洲家具时先举头枕，说明器物同时承担仪式与日常功能。",
+      "gaps": "源文未给材质、地域分布差异与具体形制分类；「11世纪」是上限，非连续年代序列。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "枕面不高、带弧度以支撑头部的非洲家具。",
+          "span": "L39",
+          "claim": "源文给出形制定义。",
+          "scope": "source_claim",
+          "quote": "头枕是非洲历史上一件非常流行的家具，它枕面不高，带有一定的弧度以支撑头部"
+        },
+        {
+          "name": "historical_context",
+          "value": "最早可追溯到11世纪；兼具宗教政治功能与保护发型之用。",
+          "span": "L39",
+          "claim": "源文给出年代上限与两类功能。",
+          "scope": "source_claim",
+          "quote": "头枕的历史最早可以追溯到11世纪"
+        }
+      ]
+    },
+    {
+      "slug": "elbow-chair",
+      "candidate_id": "elbow-chair-term",
+      "type": "term",
+      "title": "肘椅",
+      "name_en": "elbow chair",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L54",
+      "location": "第7章，简介（非洲段），椅子作为权力象征",
+      "sentence_summary": "1481年葡萄牙人把「肘椅」引入加纳，非洲人立即视其为名望与权力的象征并大量仿造，它可能是阿桑特埃斯皮孟座椅的雏形。",
+      "description_zh": "肘椅（elbow chair）是源文所述1481年由葡萄牙人引入加纳的坐具。非洲人立刻将其视作名望和权力的象征并进行大量仿造。许多非洲椅子流行于葡萄牙与西班牙，在意大利也有影响；这种椅子改造自一种装饰有黄铜饰钉、木头及皮革制的文艺复兴风格椅子。它可能是阿桑特王国特有的埃斯皮孟座椅（asipim）的雏形。[S1，L54]",
+      "description_en": "The elbow chair is the seating form the Portuguese introduced to Ghana in 1481, immediately adopted by Africans as a symbol of prestige and power and widely copied. Many African chairs circulated in Portugal and Spain and influenced Italy; the type derived from a Renaissance chair decorated with brass studs, wood, and leather, and may be the prototype of the Asante asipim. [S1, L54]",
+      "source_context": "源文用肘椅说明非洲与欧洲家具形制的双向流动，而非单向输入。",
+      "gaps": "源文未给肘椅的具体构造尺寸与传入路线；「可能是雏形」为推测语气，不作确证。",
+      "confidence": "medium",
+      "relations_note": "不建边：肘椅与埃斯皮孟的关系源文用「可能是……雏形」表述，属推测，且 16 条谓词无「原型/演化自」项。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "elbow chair",
+          "span": "L54",
+          "claim": "源文括注英文原词。",
+          "scope": "entity_identity_only",
+          "quote": "叫作“肘椅”（elbow chair）的坐具"
+        },
+        {
+          "name": "historical_context",
+          "value": "1481年由葡萄牙人引入加纳，被视作名望与权力象征并大量仿造。",
+          "span": "L54",
+          "claim": "源文给出传入年份与接受方式。",
+          "scope": "source_claim",
+          "quote": "早在1481年，葡萄牙人就把一种叫作“肘椅”（elbow chair）的坐具引入加纳"
+        },
+        {
+          "name": "related_terms",
+          "value": "可能是阿桑特埃斯皮孟座椅（asipim）的雏形。",
+          "span": "L54",
+          "claim": "源文用推测语气给出与埃斯皮孟的关系。",
+          "scope": "source_claim",
+          "quote": "这可能是阿桑特王国特有的埃斯皮孟座椅（asipim）的雏形"
+        }
+      ]
+    },
+    {
+      "slug": "asipim",
+      "candidate_id": "asipim-term",
+      "type": "term",
+      "title": "埃斯皮孟座椅",
+      "name_en": "asipim",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L54、L45",
+      "location": "第7章，简介（非洲段），阿桑特皇家座椅",
+      "sentence_summary": "埃斯皮孟是阿桑特王国特有的座椅，名称含「坚固的构造」与「稳定的政权」两层含义，图 7.02 所示为19世纪晚期至20世纪初的皇家座椅。",
+      "description_zh": "埃斯皮孟（asipim）是源文所述阿桑特王国特有的座椅，可能是肘椅的雏形。其名称含义包含坚固的构造和稳定的政权两层。图7.02 标为「皇家座椅（埃斯皮孟），阿桑特王国，加纳，19世纪晚期/20世纪早期」。[S1，L54、L45]",
+      "description_en": "Asipim is the chair type specific to the Asante Kingdom in the source, possibly derived from the elbow chair. Its name carries both \"sturdy construction\" and \"stable polity.\" Figure 7.02 labels a royal seat (asipim) from the Asante Kingdom, Ghana, late nineteenth to early twentieth century. [S1, L54, L45]",
+      "source_context": "源文以埃斯皮孟说明座椅在阿桑特兼具家具功能与政权象征。",
+      "gaps": "源文未给其构造、用材与制作工序；图注年代（19世纪末至20世纪初）晚于1481年的传入叙述，二者不是同一件物。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "asipim",
+          "span": "L54",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "阿桑特王国特有的埃斯皮孟座椅（asipim）"
+        },
+        {
+          "name": "definition",
+          "value": "阿桑特王国特有的座椅，名称含坚固构造与稳定政权两义。",
+          "span": "L54",
+          "claim": "源文解释名称的两层含义。",
+          "scope": "source_claim",
+          "quote": "埃斯皮孟这个名字的含义包含了坚固的构造和稳定的 政权这两层含义"
+        },
+        {
+          "name": "examples",
+          "value": "图 7.02 皇家座椅（埃斯皮孟），阿桑特王国，加纳，19世纪晚期/20世纪早期。",
+          "span": "L45",
+          "claim": "图注给出实例与年代。",
+          "scope": "source_claim",
+          "quote": "图 7.02：皇家座椅（埃斯皮孟），阿桑特王国，加纳，19世纪晚期 /20 世纪早期。"
+        }
+      ]
+    },
+    {
+      "slug": "aztec-empire",
+      "candidate_id": "aztec-empire-polity",
+      "type": "polity",
+      "title": "阿兹特克",
+      "name_en": "Aztecs",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L58",
+      "location": "第7章，·拉丁美洲，征服叙述",
+      "sentence_summary": "阿兹特克使用纳瓦特尔语，14至16世纪统治墨西哥中部大部分地区，1519年科尔蒂斯抵达，1521年首都特诺奇提特兰沦陷后被西班牙人征服。",
+      "description_zh": "阿兹特克是源文所述使用纳瓦特尔语（Nahuatl）的政权，14到16世纪统治墨西哥中部大部分地区。1519年西班牙将领荷南·科尔蒂斯（Hernán Cortés）率军抵达墨西哥；1521年首都特诺奇提特兰城（Tenochtitlan，即后来的墨西哥城）沦陷后，阿兹特克被西班牙人征服。[S1，L58]",
+      "description_en": "The Aztecs are the Nahuatl-speaking polity that dominated much of central Mexico from the fourteenth to sixteenth centuries. Hernán Cortés arrived in 1519, and after the fall of the capital Tenochtitlan (later Mexico City) in 1521 the Aztecs were conquered by the Spanish. [S1, L58]",
+      "source_context": "源文以阿兹特克、玛雅、印加三例说明西班牙征服的对象是长期独立发展的文明。",
+      "gaps": "源文未给其人口、行政结构与工艺组织；「14到16世纪」是统治时段，非王朝全部年代。",
+      "confidence": "high",
+      "relations_note": "不建边：源文未给具名工匠与作品的对应。",
+      "fields": [
+        {
+          "name": "name_zh",
+          "value": "阿兹特克（源文另注其自称「墨西卡」Mexica）。",
+          "span": "L58",
+          "claim": "源文给出原名与今名关系。",
+          "scope": "source_claim",
+          "quote": "起源于原被称作“墨西卡”（Mexica），现作“墨西哥”的玛雅（Maya）和阿兹特克（Aztecs）"
+        },
+        {
+          "name": "active_period",
+          "value": "14至16世纪统治墨西哥中部大部分地区。",
+          "span": "L58",
+          "claim": "源文给出统治时段与范围。",
+          "scope": "source_claim",
+          "quote": "它在14到16世纪统治了墨西哥中部的大部分地区"
+        },
+        {
+          "name": "historical_context",
+          "value": "1521年首都特诺奇提特兰沦陷后被西班牙人征服。",
+          "span": "L58",
+          "claim": "源文给出征服年份与关键城址。",
+          "scope": "source_claim",
+          "quote": "1521年，在首都特诺奇提特兰城（Tenochtitlan，即后来的墨西哥城）沦陷之后，阿兹特克被西班牙人征服"
+        }
+      ]
+    },
+    {
+      "slug": "inca-empire",
+      "candidate_id": "inca-empire-polity",
+      "type": "polity",
+      "title": "印加",
+      "name_en": "Inca",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L60",
+      "location": "第7章，·拉丁美洲，征服叙述",
+      "sentence_summary": "印加12世纪在库斯科建都，15世纪发展为超过1,200万人口的帝国，1533年被皮萨罗征服。",
+      "description_zh": "印加是源文所述安第斯山脉的帝国。12世纪在现今隶属秘鲁的库斯科（Cuzco）建都；到15世纪已发展成超过1,200万人口的帝国。1533年被西班牙探险家弗朗西斯科·皮萨罗（Francisco Pizarro）征服。次年巴西沦为葡萄牙殖民地。[S1，L60]",
+      "description_en": "The Inca are the Andean empire described in the source, founding its capital at Cuzco in the twelfth century and growing by the fifteenth century into an empire of more than twelve million people. It was conquered by Francisco Pizarro in 1533; the following year Brazil became a Portuguese colony. [S1, L60]",
+      "source_context": "源文把印加与阿兹特克并列为西班牙征服的两个主要对象。",
+      "gaps": "源文未给帝国行政制度、道路系统与工艺组织；1,200万为源文所给数字，未注出处。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "active_period",
+          "value": "12世纪建都库斯科；15世纪成为帝国；1533年被征服。",
+          "span": "L60",
+          "claim": "源文给出三个时间节点。",
+          "scope": "source_claim",
+          "quote": "12世纪，印加在现今隶属秘鲁的库斯科（Cuzco）建都"
+        },
+        {
+          "name": "territory",
+          "value": "安第斯山脉地区，都于库斯科。",
+          "span": "L58",
+          "claim": "源文点明其地理带。",
+          "scope": "source_claim",
+          "quote": "以及安第斯山脉的印加（Inca）"
+        },
+        {
+          "name": "historical_context",
+          "value": "15世纪人口超过1,200万；1533年被皮萨罗征服。",
+          "span": "L60",
+          "claim": "源文给出人口规模与被征服经过。",
+          "scope": "source_claim",
+          "quote": "到了15世纪，印加已经发展成为一个超过1,200万人口的帝国"
+        }
+      ]
+    },
+    {
+      "slug": "tenochtitlan",
+      "candidate_id": "tenochtitlan-place",
+      "type": "place",
+      "title": "特诺奇提特兰",
+      "name_en": "Tenochtitlan",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L58、L166",
+      "location": "第7章，·拉丁美洲，阿兹特克首都",
+      "sentence_summary": "特诺奇提特兰是阿兹特克首都，1521年沦陷后成为墨西哥城；18年前仍是阿兹特克首都的地方，1539年后成了新大陆第一家印刷企业的所在地。",
+      "description_zh": "特诺奇提特兰（Tenochtitlan）是阿兹特克首都，即后来的墨西哥城，1521年沦陷。源文在讲新大陆第一家印刷企业时特别指出：该公司设在墨西哥城，而仅仅18年前，这里还是阿兹特克的首都特诺奇提特兰。[S1，L58、L166]",
+      "description_en": "Tenochtitlan was the Aztec capital, later Mexico City, which fell in 1521. The source notes that the first printing enterprise in the New World was established in Mexico City only eighteen years after the site had still been the Aztec capital. [S1, L58, L166]",
+      "source_context": "源文用同一地点的两次身份说明征服与印刷传播在时间上几乎重叠。",
+      "gaps": "源文未给城市规模、布局与建筑；「18年前」按 1521 与 1539 推算，源文未明写 1539。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "墨西哥城。",
+          "span": "L58",
+          "claim": "源文括注其后身。",
+          "scope": "source_claim",
+          "quote": "特诺奇提特兰城（Tenochtitlan，即后来的墨西哥城）"
+        },
+        {
+          "name": "historical_context",
+          "value": "1521年沦陷；18年后同一地点成为新大陆第一家印刷企业所在地。",
+          "span": "L166",
+          "claim": "源文以时间差强调征服与印刷的接续。",
+          "scope": "source_claim",
+          "quote": "仅仅18年前，这里还是阿兹特克的首都特诺奇提特兰"
+        }
+      ]
+    },
+    {
+      "slug": "cuzco",
+      "candidate_id": "cuzco-place",
+      "type": "place",
+      "title": "库斯科",
+      "name_en": "Cuzco",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L60",
+      "location": "第7章，·拉丁美洲，印加都城",
+      "sentence_summary": "库斯科位于今秘鲁，是印加12世纪所建都城。",
+      "description_zh": "库斯科（Cuzco）位于现今秘鲁，是印加在12世纪建立的首都。[S1，L60]",
+      "description_en": "Cuzco, in present-day Peru, is the capital the Inca established in the twelfth century. [S1, L60]",
+      "source_context": "源文以建都说明印加国家的起点。",
+      "gaps": "源文只给建都时间与所在国，未给城市形制、人口与建筑。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "country",
+          "value": "秘鲁。",
+          "span": "L60",
+          "claim": "源文说明其所在国。",
+          "scope": "source_claim",
+          "quote": "在现今隶属秘鲁的库斯科（Cuzco）建都"
+        },
+        {
+          "name": "historical_context",
+          "value": "12世纪成为印加都城。",
+          "span": "L60",
+          "claim": "源文给出建都时间。",
+          "scope": "source_claim",
+          "quote": "12世纪，印加在现今隶属秘鲁的库斯科（Cuzco）建都"
+        }
+      ]
+    },
+    {
+      "slug": "hernan-cortes",
+      "candidate_id": "hernan-cortes-person",
+      "type": "person",
+      "title": "荷南·科尔蒂斯",
+      "name_en": "Hernán Cortés",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L58",
+      "location": "第7章，·拉丁美洲，征服叙述",
+      "sentence_summary": "科尔蒂斯是1519年率军抵达墨西哥的西班牙将领，其军队导致阿兹特克于1521年被征服。",
+      "description_zh": "荷南·科尔蒂斯（Hernán Cortés）是源文所述西班牙将领，1519年和他的军队乘船抵达墨西哥。1521年首都特诺奇提特兰沦陷后，阿兹特克被西班牙人征服。[S1，L58]",
+      "description_en": "Hernán Cortés is the Spanish commander who arrived in Mexico by ship with his army in 1519; after Tenochtitlan fell in 1521 the Aztecs were conquered by the Spanish. [S1, L58]",
+      "source_context": "源文以科尔蒂斯与皮萨罗两人概括西班牙对中美洲与南美洲的征服。",
+      "gaps": "源文未给其生卒年、军力规模与征服过程细节。",
+      "confidence": "high",
+      "relations_note": "不建边：源文无其著作或委托作品可接。",
+      "fields": [
+        {
+          "name": "nationality",
+          "value": "西班牙。",
+          "span": "L58",
+          "claim": "源文称其为西班牙将领。",
+          "scope": "source_claim",
+          "quote": "西班牙将领荷南·科尔蒂斯（Hernán Cortés）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1519年率军抵达墨西哥，1521年阿兹特克被征服。",
+          "span": "L58",
+          "claim": "源文把抵达与征服连在一起叙述。",
+          "scope": "source_claim",
+          "quote": "1519年，西班牙将领荷南·科尔蒂斯（Hernán Cortés）和他的军队乘船抵达墨西哥"
+        }
+      ]
+    },
+    {
+      "slug": "francisco-pizarro",
+      "candidate_id": "francisco-pizarro-person",
+      "type": "person",
+      "title": "弗朗西斯科·皮萨罗",
+      "name_en": "Francisco Pizarro",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L60",
+      "location": "第7章，·拉丁美洲，征服叙述",
+      "sentence_summary": "皮萨罗是1533年征服印加的西班牙探险家。",
+      "description_zh": "弗朗西斯科·皮萨罗（Francisco Pizarro）是源文所述西班牙探险家，1533年征服印加。[S1，L60]",
+      "description_en": "Francisco Pizarro is the Spanish explorer who conquered the Inca in 1533. [S1, L60]",
+      "source_context": "源文以皮萨罗与科尔蒂斯分别代表南、北两条征服路线。",
+      "gaps": "源文未给其生卒年与远征经过。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "nationality",
+          "value": "西班牙。",
+          "span": "L60",
+          "claim": "源文称其为西班牙探险家。",
+          "scope": "source_claim",
+          "quote": "另一位西班牙探险家弗朗西斯科·皮萨罗（Francisco Pizarro）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1533年征服印加。",
+          "span": "L60",
+          "claim": "源文给出征服年份与对象。",
+          "scope": "source_claim",
+          "quote": "1533年，它被另一位西班牙探险家弗朗西斯科·皮萨罗（Francisco Pizarro）征服"
+        }
+      ]
+    }
+  ]
+}

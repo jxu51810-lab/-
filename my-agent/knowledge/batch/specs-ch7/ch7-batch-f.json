@@ -1,0 +1,465 @@
+{
+  "batch": "ch7-f",
+  "cards": [
+    {
+      "slug": "african-furniture-household-objects",
+      "candidate_id": "african-furniture-household-objects-publication",
+      "type": "publication",
+      "title": "非洲家具与室内饰物",
+      "name_en": "African Furniture and Household Objects",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "西贝尔《非洲家具与室内饰物》对家具风格有出色论述，但未把风格与历史时期对应起来。",
+      "description_zh": "《非洲家具与室内饰物》（African Furniture and Household Objects）是罗伊·西贝尔（Roy Sieber）的著作。源文在文献综述中评价：该书关于家具风格有出色的论述，然而并没有将其与历史时期对应起来。[S1，L551]",
+      "description_en": "African Furniture and Household Objects is Roy Sieber's book, which the source's bibliographic essay praises for its treatment of furniture styles while noting that it does not tie them to historical periods. [S1, L551]",
+      "source_context": "源文以此书作为本章非洲家具段的主要二手依据，并在评价中点出它的方法局限。",
+      "gaps": "源文未给出版年、出版社与全书结构；该评价是源文的判断，非书评共识。",
+      "confidence": "medium",
+      "relations_note": "不建边：源文未给该书与本章具体卡片的支撑关系，仅作综述提及。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "African Furniture and Household Objects",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《非洲家具与室内饰物》（African Furniture and Household Objects）"
+        },
+        {
+          "name": "core_arguments",
+          "value": "家具风格论述出色，但未与历史时期对应。",
+          "span": "L551",
+          "claim": "源文概括其长处与缺口。",
+          "scope": "interpretive_claim",
+          "quote": "中关于家具风格有出色的论述，然而并没有将其与历史时期对应起来"
+        }
+      ]
+    },
+    {
+      "slug": "art-of-the-andes",
+      "candidate_id": "art-of-the-andes-publication",
+      "type": "publication",
+      "title": "安第斯艺术——从查文到印加",
+      "name_en": "Art of the Andes from Chavin to Inca",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "丽贝卡·斯通·米勒《安第斯艺术——从查文到印加》论述西班牙征服之前拉丁美洲的工艺与材料文明。",
+      "description_zh": "《安第斯艺术——从查文到印加》（Art of the Andes from Chavin to Inca）是丽贝卡·斯通·米勒（Rebecca Stone Miller）的著作，论述西班牙征服之前拉丁美洲的工艺与材料文明。源文在帕查灌洒器的象征解读处直接引用其研究。[S1，L551]",
+      "description_en": "Art of the Andes from Chavin to Inca by Rebecca Stone Miller treats the craft and material civilization of pre-conquest Latin America; the source cites her study directly in interpreting the Paccha vessel's symbolism. [S1, L551]",
+      "source_context": "源文引其研究解释印加陶器的象征结构，并在文献综述中标为其安第斯部分的依据。",
+      "gaps": "源文未给出版年与出版社；注意与玛丽·艾伦·米勒的《中美洲艺术》为两位不同作者，源文并列提及，勿混。",
+      "confidence": "high",
+      "relations_note": "不建边：著作与具体卡片之间是解释引用，非 16 条谓词可表达。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Art of the Andes from Chavin to Inca",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《安第斯艺术——从查文到印加》（Art of the Andes from Chavin to Inca）"
+        },
+        {
+          "name": "contents",
+          "value": "论述西班牙征服之前拉丁美洲的工艺与材料文明。",
+          "span": "L551",
+          "claim": "源文概括其内容。",
+          "scope": "interpretive_claim",
+          "quote": "中论述了西班牙征服之前拉丁美洲的工艺与材料文明"
+        }
+      ]
+    },
+    {
+      "slug": "grafica-e-identidad-nacional",
+      "candidate_id": "grafica-e-identidad-nacional-publication",
+      "type": "publication",
+      "title": "图形与国家风格",
+      "name_en": "Gráfica e Identidad Nacional",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "贝穆德斯《图形与国家风格》与奥斯瓦尔德《美洲出版印刷》一同介绍拉丁美洲早期印刷业的相关问题。",
+      "description_zh": "《图形与国家风格》（Gráfica e Identidad Nacional）是约格·贝穆德斯（Jorge Bermúdez）的著作。源文把它与奥斯瓦尔德《美洲出版印刷》并列，称二者介绍了拉丁美洲早期印刷业的相关问题。[S1，L551]",
+      "description_en": "Gráfica e Identidad Nacional by Jorge Bermúdez is paired in the source with Oswald's Printing in the Americas as introducing issues in early Latin American printing. [S1, L551]",
+      "source_context": "源文以两书合述拉丁美洲印刷史的研究现状。",
+      "gaps": "源文未给出版年、出版社与语言；书名原文为西班牙语，按源文转写照录。",
+      "confidence": "medium",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Gráfica e Identidad Nacional",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《图形与国家风格》（Gráfica e Identidad Nacional）"
+        },
+        {
+          "name": "contents",
+          "value": "介绍拉丁美洲早期印刷业的相关问题。",
+          "span": "L551",
+          "claim": "源文概括其内容。",
+          "scope": "interpretive_claim",
+          "quote": "介绍了拉丁美洲早期印刷业的相关问题"
+        }
+      ]
+    },
+    {
+      "slug": "printing-in-the-americas",
+      "candidate_id": "printing-in-the-americas-publication",
+      "type": "publication",
+      "title": "美洲出版印刷",
+      "name_en": "Printing in the Americas",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "奥斯瓦尔德《美洲出版印刷》介绍拉丁美洲早期印刷业的相关问题。",
+      "description_zh": "《美洲出版印刷》（Printing in the Americas）是约翰·克莱德·奥斯瓦尔德（John Clyde Oswald）的著作，介绍拉丁美洲早期印刷业的相关问题。源文将其与贝穆德斯《图形与国家风格》并列提及。[S1，L551]",
+      "description_en": "Printing in the Americas by John Clyde Oswald introduces issues in early Latin American printing and is paired with Bermúdez's study in the source. [S1, L551]",
+      "source_context": "源文以此书作为本章美洲印刷段的二手依据之一。",
+      "gaps": "源文未给出版年与出版社；书目部分另有一行「Oswald, John Clyde. Printing in the Americas, 2 vo」，为断行残条。",
+      "confidence": "medium",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Printing in the Americas",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《美洲出版印刷》（Printing in the Americas）"
+        }
+      ]
+    },
+    {
+      "slug": "modern-negro-art",
+      "candidate_id": "modern-negro-art-publication",
+      "type": "publication",
+      "title": "现代黑人艺术",
+      "name_en": "Modern Negro Art",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "波特《现代黑人艺术》介绍美国黑人艺术家，描述非洲奴隶在美国南方手工艺文化中的角色。",
+      "description_zh": "《现代黑人艺术》（Modern Negro Art）是詹姆斯·A. 波特（James A. Porter）的著作，介绍美国黑人艺术家，并描述非洲奴隶在美国南方手工艺文化中所扮演的角色。源文正文曾引波特的判断「黑奴是南方工业生产的支柱」。[S1，L551]",
+      "description_en": "Modern Negro Art by James A. Porter treats African American artists and describes the role of enslaved Africans in the craft culture of the American South; the source's main text cites Porter's judgment that slaves were the backbone of southern industrial production. [S1, L551]",
+      "source_context": "源文以该书支撑南方殖民地奴隶工匠段的论述。",
+      "gaps": "源文未给出版年与出版社；书名用词为当时通行语，按原书照录、不代以今语。",
+      "confidence": "high",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Modern Negro Art",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《现代黑人艺术》（Modern Negro Art）"
+        },
+        {
+          "name": "contents",
+          "value": "介绍美国黑人艺术家，描述非洲奴隶在美国南方手工艺文化中的角色。",
+          "span": "L551",
+          "claim": "源文概括其内容。",
+          "scope": "interpretive_claim",
+          "quote": "中介绍了美国黑人艺术家，描述了非洲奴隶在美国南方手工艺文化中所扮演的角色"
+        }
+      ]
+    },
+    {
+      "slug": "american-design-ethic",
+      "candidate_id": "american-design-ethic-publication",
+      "type": "publication",
+      "title": "美国设计伦理",
+      "name_en": "American Design Ethic",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "普罗斯《美国设计伦理》介绍美洲殖民地期间的手工艺发展。",
+      "description_zh": "《美国设计伦理》（American Design Ethic）是亚瑟·普罗斯（Arthur Pulos）的著作，介绍美洲殖民地期间的手工艺发展。[S1，L551]",
+      "description_en": "American Design Ethic by Arthur Pulos treats craft development during the American colonial period. [S1, L551]",
+      "source_context": "源文以此书作为殖民地工具改良与家具段的二手依据。",
+      "gaps": "源文未给出版年、副书名与出版社。",
+      "confidence": "medium",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "American Design Ethic",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《美国设计伦理》（American Design Ethic）"
+        },
+        {
+          "name": "contents",
+          "value": "介绍美洲殖民地期间的手工艺发展。",
+          "span": "L551",
+          "claim": "源文概括其内容。",
+          "scope": "interpretive_claim",
+          "quote": "中介绍了美洲殖民地期间的手工艺发展"
+        }
+      ]
+    },
+    {
+      "slug": "first-hundred-years-printing-british-north-america",
+      "candidate_id": "first-hundred-years-printing-british-north-america-publication",
+      "type": "publication",
+      "title": "英属北美印刷业的第一个百年：印刷商与收藏家",
+      "name_en": "The First Hundred Years of Printing in British North America: Printers and Collectors",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "瑞瑟的网络文章《英属北美印刷业的第一个百年：印刷商与收藏家》为美国印刷业情况提供有用材料。",
+      "description_zh": "《英属北美印刷业的第一个百年：印刷商与收藏家》（The First Hundred Years of Printing in British North America: Printers and Collectors）是威廉·S. 瑞瑟（William S. Reeser）的网络文章，为美国印刷业的情况提供有用材料。[S1，L551]",
+      "description_en": "The First Hundred Years of Printing in British North America: Printers and Collectors is William S. Reeser's online article, which the source credits with useful material on American printing. [S1, L551]",
+      "source_context": "源文以该网络文章作为北美印刷史的主要参考。",
+      "gaps": "源文未给网址与发布时间；书目部分的网络资料一节另有该条英文残条（姓名作 Reese, William S.），与正文拼写 Reeser 不一致，两者并列保留。",
+      "confidence": "medium",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The First Hundred Years of Printing in British North America: Printers and Collectors",
+          "span": "L551",
+          "claim": "源文括注原题。",
+          "scope": "entity_identity_only",
+          "quote": "《英属北美印刷业的第一个百年：印刷商与收藏家》（The First Hundred Years of Printing in British North America: Printers and Collectors）"
+        },
+        {
+          "name": "publication_type",
+          "value": "网络文章。",
+          "span": "L551",
+          "claim": "源文标明其载体类型。",
+          "scope": "source_claim",
+          "quote": "的网络文章"
+        }
+      ]
+    },
+    {
+      "slug": "art-history-stokstad",
+      "candidate_id": "art-history-stokstad-publication",
+      "type": "publication",
+      "title": "艺术史",
+      "name_en": "Art History",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "斯托克斯塔德《艺术史》介绍莫卧儿王朝的手工艺和应用艺术。",
+      "description_zh": "《艺术史》（Art History）是玛丽琳·斯托克斯塔德（Marilyn Stokstad）的著作，介绍莫卧儿王朝的手工艺和应用艺术。[S1，L551]",
+      "description_en": "Art History by Marilyn Stokstad treats Mughal craft and applied arts. [S1, L551]",
+      "source_context": "源文以此书作为莫卧儿工艺段的二手依据。",
+      "gaps": "源文未给版次与出版社；通行的同名教材版本众多，源文所指版次不明。",
+      "confidence": "medium",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Art History",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《艺术史》（Art History）"
+        },
+        {
+          "name": "contents",
+          "value": "介绍莫卧儿王朝的手工艺和应用艺术。",
+          "span": "L551",
+          "claim": "源文概括其内容。",
+          "scope": "interpretive_claim",
+          "quote": "中介绍了莫卧儿王朝的手工艺和应用艺术"
+        }
+      ]
+    },
+    {
+      "slug": "history-of-printing-publishing-india",
+      "candidate_id": "history-of-printing-publishing-india-publication",
+      "type": "publication",
+      "title": "印度印刷与出版史：一个文化觉醒的故事",
+      "name_en": "History of Printing and Publishing in India: A Story of Cultural Re-Awakening",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "柯沙文《印度印刷与出版史：一个文化觉醒的故事》与普里奥尔卡《印度出版社》一同描述果阿地区的印刷业活动。",
+      "description_zh": "《印度印刷与出版史：一个文化觉醒的故事》（History of Printing and Publishing in India: A Story of Cultural Re-Awakening）是 B.S. 柯沙文（B.S. Kesavan）的著作。源文把它与普里奥尔卡《印度出版社》并列，称二者描述了果阿地区的印刷业活动。[S1，L551]",
+      "description_en": "History of Printing and Publishing in India: A Story of Cultural Re-Awakening by B. S. Kesavan is paired in the source with Priolkar's The Printing Press in India as describing printing at Goa. [S1, L551]",
+      "source_context": "源文以两书合述印度印刷史的研究现状。",
+      "gaps": "源文未给出版年与出版社；作者名源文作 B.S.Kesavan，中间无空格，按原文照录。",
+      "confidence": "medium",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "History of Printing and Publishing in India: A Story of Cultural Re-Awakening",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《印度印刷与出版史：一个文化觉醒的故事》（History of Printing and Publishing in India: A Story of Cultural Re-Awakening）"
+        },
+        {
+          "name": "contents",
+          "value": "描述果阿地区的印刷业活动。",
+          "span": "L551",
+          "claim": "源文概括其内容。",
+          "scope": "interpretive_claim",
+          "quote": "中，描述了果阿地区的印刷业活动"
+        }
+      ]
+    },
+    {
+      "slug": "the-printing-press-in-india",
+      "candidate_id": "the-printing-press-in-india-publication",
+      "type": "publication",
+      "title": "印度出版社",
+      "name_en": "The Printing Press in India",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "普里奥尔卡《印度出版社》描述果阿地区的印刷业活动，与柯沙文的印度印刷出版史并列。",
+      "description_zh": "《印度出版社》（The Printing Press in India）是阿南特·卡克巴·普里奥尔卡（Anant Kakba Priolkar）的著作，描述果阿地区的印刷业活动。[S1，L551]",
+      "description_en": "The Printing Press in India by Anant Kakba Priolkar describes printing activity at Goa. [S1, L551]",
+      "source_context": "源文以此书支撑果阿印刷厂段的叙述。",
+      "gaps": "源文未给出版年与出版社；作者名在文献综述作 Priolkar、书目残条作 Priolkar，一致，但书目被断行切成两条。",
+      "confidence": "medium",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Printing Press in India",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《印度出版社》（The Printing Press in India）"
+        }
+      ]
+    },
+    {
+      "slug": "friends-of-the-house",
+      "candidate_id": "friends-of-the-house-publication",
+      "type": "publication",
+      "title": "住房的好伙伴：来自中国乡镇的家具",
+      "name_en": "Friends of the House: Furniture from China's Towns and Villages",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "波林纳与汉德勒《住房的好伙伴：来自中国乡镇的家具》与中国传统工艺一书提供中国家具的研究材料，后者兼及装饰艺术。",
+      "description_zh": "《住房的好伙伴：来自中国乡镇的家具》（Friends of the House: Furniture from China's Towns and Villages）是南希·波林纳（Nancy Berliner）和萨拉·汉德勒（Sarah Handler）的著作。源文称它与杭间、郭秋惠的《中国传统工艺》一同提供了中国家具的研究材料，后者还提供了装饰艺术的材料。[S1，L551]",
+      "description_en": "Friends of the House: Furniture from China's Towns and Villages by Nancy Berliner and Sarah Handler, together with Hang Jian and Guo Qiuhui's Chinese Arts & Crafts, supplies the source's material on Chinese furniture, the latter also on decorative arts. [S1, L551]",
+      "source_context": "源文以两书作为明清家具段的二手依据。",
+      "gaps": "源文未给出版年与出版社；《中国传统工艺》在本库已由第 5 章建卡（chinese-arts-crafts），本批不重复建。",
+      "confidence": "medium",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Friends of the House: Furniture from China's Towns and Villages",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《住房的好伙伴：来自中国乡镇的家具》（Friends of the House: Furniture from China's Towns and Villages）"
+        },
+        {
+          "name": "contents",
+          "value": "提供中国家具的研究材料。",
+          "span": "L551",
+          "claim": "源文说明其用途。",
+          "scope": "interpretive_claim",
+          "quote": "提供了中国家具的研究材料"
+        }
+      ]
+    },
+    {
+      "slug": "the-book-in-japan",
+      "candidate_id": "the-book-in-japan-publication",
+      "type": "publication",
+      "title": "日本图书：从初始到十九世纪的文化史",
+      "name_en": "The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Century",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551、L507",
+      "location": "第7章，文献综述",
+      "sentence_summary": "科尼克基《日本图书：从初始到十九世纪的文化史》涉及日本图书文化；其本人也是源文引用的日本印刷研究者。",
+      "description_zh": "《日本图书：从初始到十九世纪的文化史》（The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Century）是彼得·弗兰西斯·科尼克基（Peter Francis Kornicki）的著作，涉及日本的图书文化。源文正文另引科尼克基（作 Peter Kornicki）的判断，称此时日本个人也开始使用活字印刷。[S1，L551、L507]",
+      "description_en": "The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Century by Peter Francis Kornicki treats Japanese book culture; the source's main text also cites Kornicki's view that individuals in Japan had begun using movable type. [S1, L551, L507]",
+      "source_context": "源文既引其判断又列其著作，是本批中唯一正文与文献综述双重出现的学者。",
+      "gaps": "源文未给出版年与出版社；正文作 Peter Kornicki、综述作 Peter Francis Kornicki，同一人，两种写法并列保留。",
+      "confidence": "high",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Century",
+          "span": "L551",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《日本图书：从初始到十九世纪的文化史》（The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Century）"
+        },
+        {
+          "name": "contents",
+          "value": "涉及日本的图书文化。",
+          "span": "L551",
+          "claim": "源文概括其内容。",
+          "scope": "interpretive_claim",
+          "quote": "中涉及了日本的图书文化"
+        }
+      ]
+    },
+    {
+      "slug": "jesuit-press-in-japan",
+      "candidate_id": "jesuit-press-in-japan-publication",
+      "type": "publication",
+      "title": "耶稣会出版社在日本",
+      "name_en": "The Jesuit Press in Japan",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L551",
+      "location": "第7章，文献综述",
+      "sentence_summary": "罗兰《耶稣会出版社在日本》刊于《日本纪念馆》1957年4—6月刊，对日本耶稣会印刷的描述比源文正文更详细。",
+      "description_zh": "《耶稣会出版社在日本》（The Jesuit Press in Japan）是约翰内斯·罗兰（Johannes Laures）发表于《日本纪念馆》（Monumenta Nipponica 13 nos. 1/2，1957年4月—6月刊）的文章。源文称其对该问题的描述更为详细。[S1，L551]",
+      "description_en": "The Jesuit Press in Japan by Johannes Laures appeared in Monumenta Nipponica 13 nos. 1/2 (April–June 1957); the source says it describes the subject in greater detail. [S1, L551]",
+      "source_context": "源文以该文作为长崎耶稣会印刷所的进一步参考。",
+      "gaps": "源文未给页码；卷期为 13 nos. 1/2，年份 1957，按源文照录。",
+      "confidence": "high",
+      "relations_note": "不建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，作者关系登记为 endpoint_missing（现代学者作者未立卡）；作者信息保留在描述与登记表 CC-01/instances。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Jesuit Press in Japan",
+          "span": "L551",
+          "claim": "源文括注原题。",
+          "scope": "entity_identity_only",
+          "quote": "文章《耶稣会出版社在日本》（The Jesuit Press in Japan）"
+        },
+        {
+          "name": "volume_issue",
+          "value": "《日本纪念馆》（Monumenta Nipponica）13 nos. 1/2，1957年4月—6月刊。",
+          "span": "L551",
+          "claim": "源文给出刊名、卷期与出版月。",
+          "scope": "bibliographic_fact",
+          "quote": "《日本纪念馆》（Monumenta Nipponica 13 nos. 1/2）（1957年4月—6月刊）"
+        },
+        {
+          "name": "impact",
+          "value": "源文称其对该问题的描述更为详细。",
+          "span": "L551",
+          "claim": "源文给出其相对价值。",
+          "scope": "interpretive_claim",
+          "quote": "对于该问题的描述更为详细"
+        }
+      ]
+    }
+  ]
+}

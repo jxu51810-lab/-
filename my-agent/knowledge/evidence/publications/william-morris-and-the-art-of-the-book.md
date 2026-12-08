@@ -1,0 +1,12 @@
+# 证据表：《威廉·莫里斯与书籍艺术》
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-william-morris-and-the-art-of-the-book-001 | units/publications/william-morris-and-the-art-of-the-book | publication_type | world-design-history-ch10 | L403 | 关于凯尔姆斯哥特印刷厂的大量作品包括 | bibliographic_fact | book_world-design-history | — |
+| evd-william-morris-and-the-art-of-the-book-002 | units/publications/william-morris-and-the-art-of-the-book | title_original | world-design-history-ch10 | L598 | William Morris and the Art of the Book | entity_identity_only | book_world-design-history | — |
+| evd-william-morris-and-the-art-of-the-book-003 | units/publications/william-morris-and-the-art-of-the-book | publication_year | world-design-history-ch10 | L598 | 1976 | bibliographic_fact | book_world-design-history | — |
+| evd-william-morris-and-the-art-of-the-book-004 | units/publications/william-morris-and-the-art-of-the-book | publication_place | world-design-history-ch10 | L598 | New York: e Pierpont Morgan Library, and New York and Oxford: Oxford University Press | bibliographic_fact | book_world-design-history | — |
+| evd-william-morris-and-the-art-of-the-book-005 | units/publications/william-morris-and-the-art-of-the-book | publisher | world-design-history-ch10 | L598 | Pierpont Morgan Library | bibliographic_fact | book_world-design-history | — |
+| evd-william-morris-and-the-art-of-the-book-006 | units/publications/william-morris-and-the-art-of-the-book | contents | world-design-history-ch10 | L403 | 作为书籍收藏家的部分由保罗·尼德汉姆（Paul Needham）负责，作为书法家的是约瑟夫·邓拉普（Joseph Dunlap）负责，作为字体排印家的是约翰·德雷福斯（John Dreyfuss） | source_claim | book_world-design-history | — |
+| evd-william-morris-and-the-art-of-the-book-007 | units/publications/william-morris-and-the-art-of-the-book | chicago_citation | world-design-history-ch10 | L598 | William Morris and the Art of the Book: With Essays on William Morris as Book Collector by Paul Needham, as Calligrapher by Joseph Dunlap, and as Typographer by John Dreyfuss. | bibliographic_fact | book_world-design-history | — |
+| evd-william-morris-and-the-art-of-the-book-008 | units/publications/william-morris-and-the-art-of-the-book | bibliographic_boundary | world-design-history-ch10 | L598 | New York: e Pierpont Morgan Library | bibliographic_fact | book_world-design-history | — |

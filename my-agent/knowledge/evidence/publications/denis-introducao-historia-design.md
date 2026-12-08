@@ -1,0 +1,10 @@
+# 证据表：Uma Introdução à História do Design
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-denis-introducao-historia-design-001 | units/publications/denis-introducao-historia-design | title_original | world-design-history-ch15 | L579 | Denis, Rafael Cardoso. Uma Introdução à História do Design. São Paulo: Editora Edgard Blücher, 1999. | bibliographic_fact | book_world-design-history | — |
+| evd-denis-introducao-historia-design-002 | units/publications/denis-introducao-historia-design | publication_type | world-design-history-ch15 | L579 | Denis, Rafael Cardoso. Uma Introdução à História do Design. São Paulo: Editora Edgard Blücher, 1999. | entity_identity_only | book_world-design-history | — |
+| evd-denis-introducao-historia-design-003 | units/publications/denis-introducao-historia-design | chicago_citation | world-design-history-ch15 | L579 | Denis, Rafael Cardoso. Uma Introdução à História do Design. São Paulo: Editora Edgard Blücher, 1999. | bibliographic_fact | book_world-design-history | — |
+| evd-denis-introducao-historia-design-004 | units/publications/denis-introducao-historia-design | bibliographic_boundary | world-design-history-ch15 | L579 | Denis, Rafael Cardoso. Uma Introdução à História do Design. São Paulo: Editora Edgard Blücher, 1999. | entity_identity_only | book_world-design-history | — |
+| evd-denis-introducao-historia-design-005 | units/publications/denis-introducao-historia-design | publisher | world-design-history-ch15 | L579 | Denis, Rafael Cardoso. Uma Introdução à História do Design. São Paulo: Editora Edgard Blücher, 1999. | bibliographic_fact | book_world-design-history | — |
+| evd-denis-introducao-historia-design-006 | units/publications/denis-introducao-historia-design | publication_year | world-design-history-ch15 | L579 | Denis, Rafael Cardoso. Uma Introdução à História do Design. São Paulo: Editora Edgard Blücher, 1999. | bibliographic_fact | book_world-design-history | — |

@@ -1,0 +1,808 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch17/full.md",
+  "source_sha256": "C02BA312C41FD81D7637B868BE55F60F61FD5BBABD9B5D88FB2AD28406BA6609",
+  "source_line_count": 1212,
+  "note": "第 13 章：10 类共 40 张卡（term 40）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L424 # SKEGNESS",
+    "L445 # ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijk lmnopqrstuvwxyz £1234567890 &,,;:\"\"\"?!-*()",
+    "L508 # MASSIMO D'AZEGLIO DINAMOMETRI SICUREZZA ROMANI",
+    "L701 # Pallet"
+  ],
+  "candidates": [
+    {
+      "id": "ch17-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 5,
+          "line_end": 7,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 17 章「简介」小节（源文 L5）。（来源：L5—L7；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-01.md"
+    },
+    {
+      "id": "ch17-section-02-term",
+      "label": "汽车与飞机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 汽车与飞机",
+          "line_start": 19,
+          "line_end": 19,
+          "anchor": "## · 汽车与飞机"
+        }
+      ],
+      "decision_note": "第 17 章「汽车与飞机」小节（源文 L19）。（来源：L19—L19；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-02.md"
+    },
+    {
+      "id": "ch17-section-03-term",
+      "label": "欧洲汽车的起源",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 欧洲汽车的起源",
+          "line_start": 21,
+          "line_end": 23,
+          "anchor": "## 欧洲汽车的起源"
+        }
+      ],
+      "decision_note": "第 17 章「欧洲汽车的起源」小节（源文 L21）。（来源：L21—L23；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-03.md"
+    },
+    {
+      "id": "ch17-section-04-term",
+      "label": "早期美国汽车",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期美国汽车",
+          "line_start": 84,
+          "line_end": 86,
+          "anchor": "## 早期美国汽车"
+        }
+      ],
+      "decision_note": "第 17 章「早期美国汽车」小节（源文 L84）。（来源：L84—L86；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-04.md"
+    },
+    {
+      "id": "ch17-section-05-term",
+      "label": "亨利·福特与美式大规模生产",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 亨利·福特与美式大规模生产",
+          "line_start": 106,
+          "line_end": 108,
+          "anchor": "## 亨利·福特与美式大规模生产"
+        }
+      ],
+      "decision_note": "第 17 章「亨利·福特与美式大规模生产」小节（源文 L106）。（来源：L106—L108；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-05.md"
+    },
+    {
+      "id": "ch17-section-06-term",
+      "label": "汽车设计的其他改进",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 汽车设计的其他改进",
+          "line_start": 125,
+          "line_end": 127,
+          "anchor": "## 汽车设计的其他改进"
+        }
+      ],
+      "decision_note": "第 17 章「汽车设计的其他改进」小节（源文 L125）。（来源：L125—L127；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-06.md"
+    },
+    {
+      "id": "ch17-section-07-term",
+      "label": "飞机的发明",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 飞机的发明",
+          "line_start": 131,
+          "line_end": 133,
+          "anchor": "## 飞机的发明"
+        }
+      ],
+      "decision_note": "第 17 章「飞机的发明」小节（源文 L131）。（来源：L131—L133；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-07.md"
+    },
+    {
+      "id": "ch17-section-08-term",
+      "label": "德国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 147,
+          "line_end": 147,
+          "anchor": "## ·德国"
+        }
+      ],
+      "decision_note": "第 17 章「德国」小节（源文 L147）。（来源：L147—L147；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-08.md"
+    },
+    {
+      "id": "ch17-section-09-term",
+      "label": "德意志制造联盟及其影响",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 德意志制造联盟及其影响",
+          "line_start": 149,
+          "line_end": 151,
+          "anchor": "## 德意志制造联盟及其影响"
+        }
+      ],
+      "decision_note": "第 17 章「德意志制造联盟及其影响」小节（源文 L149）。（来源：L149—L151；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-09.md"
+    },
+    {
+      "id": "ch17-section-10-term",
+      "label": "商业艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 商业艺术",
+          "line_start": 250,
+          "line_end": 252,
+          "anchor": "## 商业艺术"
+        }
+      ],
+      "decision_note": "第 17 章「商业艺术」小节（源文 L250）。（来源：L250—L252；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-10.md"
+    },
+    {
+      "id": "ch17-section-11-term",
+      "label": "Dredolino et Dinko",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## Dredolino et Dinko",
+          "line_start": 326,
+          "line_end": 328,
+          "anchor": "## Dredolino et Dinko"
+        }
+      ],
+      "decision_note": "第 17 章「Dredolino et Dinko」小节（源文 L326）。（来源：L326—L328；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-11.md"
+    },
+    {
+      "id": "ch17-section-12-term",
+      "label": "法国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·法国",
+          "line_start": 344,
+          "line_end": 344,
+          "anchor": "## ·法国"
+        }
+      ],
+      "decision_note": "第 17 章「法国」小节（源文 L344）。（来源：L344—L344；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-12.md"
+    },
+    {
+      "id": "ch17-section-13-term",
+      "label": "装饰与纯艺术之间的相互作用",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 装饰与纯艺术之间的相互作用",
+          "line_start": 346,
+          "line_end": 348,
+          "anchor": "## 装饰与纯艺术之间的相互作用"
+        }
+      ],
+      "decision_note": "第 17 章「装饰与纯艺术之间的相互作用」小节（源文 L346）。（来源：L346—L348；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-13.md"
+    },
+    {
+      "id": "ch17-section-14-term",
+      "label": "英国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·英国",
+          "line_start": 383,
+          "line_end": 383,
+          "anchor": "## ·英国"
+        }
+      ],
+      "decision_note": "第 17 章「英国」小节（源文 L383）。（来源：L383—L383；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-14.md"
+    },
+    {
+      "id": "ch17-section-15-term",
+      "label": "适用性",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 适用性",
+          "line_start": 385,
+          "line_end": 387,
+          "anchor": "## 适用性"
+        }
+      ],
+      "decision_note": "第 17 章「适用性」小节（源文 L385）。（来源：L385—L387；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-15.md"
+    },
+    {
+      "id": "ch17-section-16-term",
+      "label": "伦敦地铁、海报和排版",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 伦敦地铁、海报和排版",
+          "line_start": 420,
+          "line_end": 422,
+          "anchor": "## 伦敦地铁、海报和排版"
+        }
+      ],
+      "decision_note": "第 17 章「伦敦地铁、海报和排版」小节（源文 L420）。（来源：L420—L422；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-16.md"
+    },
+    {
+      "id": "ch17-section-17-term",
+      "label": "意大利",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 456,
+          "line_end": 456,
+          "anchor": "## ·意大利"
+        }
+      ],
+      "decision_note": "第 17 章「意大利」小节（源文 L456）。（来源：L456—L456；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-17.md"
+    },
+    {
+      "id": "ch17-section-18-term",
+      "label": "工业的发展",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业的发展",
+          "line_start": 458,
+          "line_end": 460,
+          "anchor": "## 工业的发展"
+        }
+      ],
+      "decision_note": "第 17 章「工业的发展」小节（源文 L458）。（来源：L458—L460；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-18.md"
+    },
+    {
+      "id": "ch17-section-19-term",
+      "label": "海报与排版",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 海报与排版",
+          "line_start": 504,
+          "line_end": 506,
+          "anchor": "## 海报与排版"
+        }
+      ],
+      "decision_note": "第 17 章「海报与排版」小节（源文 L504）。（来源：L504—L506；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-19.md"
+    },
+    {
+      "id": "ch17-section-20-term",
+      "label": "批量生产与工艺品",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 批量生产与工艺品",
+          "line_start": 521,
+          "line_end": 523,
+          "anchor": "## · 批量生产与工艺品"
+        }
+      ],
+      "decision_note": "第 17 章「批量生产与工艺品」小节（源文 L521）。（来源：L521—L523；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-20.md"
+    },
+    {
+      "id": "ch17-section-21-term",
+      "label": "斯堪的纳维亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 斯堪的纳维亚",
+          "line_start": 525,
+          "line_end": 527,
+          "anchor": "## 斯堪的纳维亚"
+        }
+      ],
+      "decision_note": "第 17 章「斯堪的纳维亚」小节（源文 L525）。（来源：L525—L527；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-21.md"
+    },
+    {
+      "id": "ch17-section-22-term",
+      "label": "荷兰",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 荷兰",
+          "line_start": 541,
+          "line_end": 543,
+          "anchor": "## 荷兰"
+        }
+      ],
+      "decision_note": "第 17 章「荷兰」小节（源文 L541）。（来源：L541—L543；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-22.md"
+    },
+    {
+      "id": "ch17-section-23-term",
+      "label": "俄罗斯",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·俄罗斯",
+          "line_start": 545,
+          "line_end": 547,
+          "anchor": "## ·俄罗斯"
+        }
+      ],
+      "decision_note": "第 17 章「俄罗斯」小节（源文 L545）。（来源：L545—L547；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-23.md"
+    },
+    {
+      "id": "ch17-section-24-term",
+      "label": "美国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·美国",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "## ·美国"
+        }
+      ],
+      "decision_note": "第 17 章「美国」小节（源文 L551）。（来源：L551—L551；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-24.md"
+    },
+    {
+      "id": "ch17-section-25-term",
+      "label": "科学的管理",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 科学的管理",
+          "line_start": 553,
+          "line_end": 555,
+          "anchor": "## 科学的管理"
+        }
+      ],
+      "decision_note": "第 17 章「科学的管理」小节（源文 L553）。（来源：L553—L555；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-25.md"
+    },
+    {
+      "id": "ch17-section-26-term",
+      "label": "审美标准的缺乏",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 审美标准的缺乏",
+          "line_start": 624,
+          "line_end": 626,
+          "anchor": "## 审美标准的缺乏"
+        }
+      ],
+      "decision_note": "第 17 章「审美标准的缺乏」小节（源文 L624）。（来源：L624—L626；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-26.md"
+    },
+    {
+      "id": "ch17-section-27-term",
+      "label": "广告、商业艺术以及印刷",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告、商业艺术以及印刷",
+          "line_start": 636,
+          "line_end": 640,
+          "anchor": "## 广告、商业艺术以及印刷"
+        }
+      ],
+      "decision_note": "第 17 章「广告、商业艺术以及印刷」小节（源文 L636）。（来源：L636—L640；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-27.md"
+    },
+    {
+      "id": "ch17-section-28-term",
+      "label": "插图",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 插图",
+          "line_start": 650,
+          "line_end": 652,
+          "anchor": "## 插图"
+        }
+      ],
+      "decision_note": "第 17 章「插图」小节（源文 L650）。（来源：L650—L652；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-28.md"
+    },
+    {
+      "id": "ch17-section-29-term",
+      "label": "排版与印刷",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版与印刷",
+          "line_start": 656,
+          "line_end": 658,
+          "anchor": "## 排版与印刷"
+        }
+      ],
+      "decision_note": "第 17 章「排版与印刷」小节（源文 L656）。（来源：L656—L658；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-29.md"
+    },
+    {
+      "id": "ch17-section-30-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 742,
+          "line_end": 742,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 17 章「参考文献」小节（源文 L742）。（来源：L742—L742；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-30.md"
+    },
+    {
+      "id": "ch17-section-31-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 744,
+          "line_end": 746,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 17 章「文献综述」小节（源文 L744）。（来源：L744—L746；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-31.md"
+    },
+    {
+      "id": "ch17-section-32-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 766,
+          "line_end": 766,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 17 章「著作」小节（源文 L766）。（来源：L766—L766；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-32.md"
+    },
+    {
+      "id": "ch17-section-33-term",
+      "label": "综合",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 768,
+          "line_end": 772,
+          "anchor": "## 综合"
+        }
+      ],
+      "decision_note": "第 17 章「综合」小节（源文 L768）。（来源：L768—L772；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-33.md"
+    },
+    {
+      "id": "ch17-section-34-term",
+      "label": "德国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 842,
+          "line_end": 846,
+          "anchor": "## 德国"
+        }
+      ],
+      "decision_note": "第 17 章「德国」小节（源文 L842）。（来源：L842—L846；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-34.md"
+    },
+    {
+      "id": "ch17-section-35-term",
+      "label": "法国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 938,
+          "line_end": 942,
+          "anchor": "## 法国"
+        }
+      ],
+      "decision_note": "第 17 章「法国」小节（源文 L938）。（来源：L938—L942；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-35.md"
+    },
+    {
+      "id": "ch17-section-36-term",
+      "label": "英国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国",
+          "line_start": 970,
+          "line_end": 974,
+          "anchor": "## 英国"
+        }
+      ],
+      "decision_note": "第 17 章「英国」小节（源文 L970）。（来源：L970—L974；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-36.md"
+    },
+    {
+      "id": "ch17-section-37-term",
+      "label": "意大利",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 1036,
+          "line_end": 1040,
+          "anchor": "## 意大利"
+        }
+      ],
+      "decision_note": "第 17 章「意大利」小节（源文 L1036）。（来源：L1036—L1040；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-37.md"
+    },
+    {
+      "id": "ch17-section-38-term",
+      "label": "俄国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 俄国",
+          "line_start": 1070,
+          "line_end": 1072,
+          "anchor": "## 俄国"
+        }
+      ],
+      "decision_note": "第 17 章「俄国」小节（源文 L1070）。（来源：L1070—L1072；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-38.md"
+    },
+    {
+      "id": "ch17-section-39-term",
+      "label": "美国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国",
+          "line_start": 1074,
+          "line_end": 1076,
+          "anchor": "## 美国"
+        }
+      ],
+      "decision_note": "第 17 章「美国」小节（源文 L1074）。（来源：L1074—L1076；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-39.md"
+    },
+    {
+      "id": "ch17-section-40-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 1194,
+          "line_end": 1198,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 17 章「论文」小节（源文 L1194）。（来源：L1194—L1198；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch17-section-40.md"
+    }
+  ]
+}

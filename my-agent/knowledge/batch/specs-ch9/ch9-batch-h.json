@@ -1,0 +1,573 @@
+{
+  "batch": "ch9-H",
+  "cards": [
+    {
+      "slug": "illustrated-london-news",
+      "candidate_id": "illustrated-london-news-publication",
+      "type": "publication",
+      "title": "《伦敦新闻画报》",
+      "name_en": "The Illustrated London News",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L191、L193、L195、L247",
+      "location": "第9章，`## 大众传媒的成长`第三、四段与图 9.07 图注",
+      "sentence_summary": "1842 年起每周发行的伦敦第一份带插图周刊，以木刻印版与木刻活字印制图文，成为大西洋两岸图片新闻业的标杆。",
+      "description_zh": "《伦敦新闻画报》（The Illustrated London News）自 1842 年开始每周发行（图 9.07 记其第一期日期为 1842 年 5 月 14 日），是源文所称「这座城市的第一份带插图周刊」，并「成为大西洋两岸和其他地区逐渐兴起的图片新闻业的标杆」。技术上，它「第一次深入运用木刻印版和木刻活字技术来印制多幅图片和文字信息」。内容上，发行初期以英国社会生活为主，最终演变为把艺术家派往世界各地采集当地新闻，因而成为「研究19世纪伦敦人审视自己、观察世界的一份重要视觉档案」。它带来的图片需求还推动了木刻雕版组装线与艺术总监职位的出现。[S1，L191、L193、L195]",
+      "description_en": "The Illustrated London News began weekly publication in 1842 (fig. 9.07 dates the first issue 14 May 1842). The source calls it London's first illustrated weekly and the model for illustrated news on both sides of the Atlantic, the first deep use of wood-engraved blocks and wood type for pictures plus text. Its demand for images produced the wood-engraving assembly line and the art director.",
+      "source_context": "该刊是本节的技术与制度枢纽：向上接印刷设备，向下引出艺术总监与雕版分工。",
+      "gaps": "源文未给创办人、印量、售价（书影作 SIXPENCE，但那是书影排字）与编辑部规模；书影 L201–L244 为 OCR 乱码，不据其文字作事实来源。",
+      "confidence": "medium",
+      "relations_note": "源文未写创办者姓名，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "带插图周刊",
+          "span": "L191",
+          "claim": "源文自述其刊期与插图特征。",
+          "scope": "source_claim",
+          "quote": "却无疑是这座城市的第一份带插图周刊"
+        },
+        {
+          "name": "title_original",
+          "value": "《伦敦新闻画报》（The Illustrated London News）",
+          "span": "L191",
+          "claim": "源文给出中英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "《伦敦新闻画报》（The Illustrated London News）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1842 年起每周发行",
+          "span": "L191",
+          "claim": "源文给出起始年与刊期。",
+          "scope": "bibliographic_fact",
+          "quote": "自1842年开始实现每周发行"
+        },
+        {
+          "name": "publication_place",
+          "value": "伦敦",
+          "span": "L191",
+          "claim": "源文以「这座城市」指伦敦。",
+          "scope": "basic_fact",
+          "quote": "这座城市的第一份带插图周刊"
+        },
+        {
+          "name": "contents",
+          "value": "初期以英国社会生活为主，后派艺术家赴各地采集新闻",
+          "span": "L191",
+          "claim": "源文给出内容演变。",
+          "scope": "source_claim",
+          "quote": "发行初期，《画报》的主要内容是英国社会生活"
+        },
+        {
+          "name": "impact",
+          "value": "图片新闻业的标杆；19 世纪伦敦人观察世界的视觉档案",
+          "span": "L191",
+          "claim": "源文给出历史影响。",
+          "scope": "interpretive_claim",
+          "quote": "成为大西洋两岸和其他地区逐渐兴起的图片新闻业的标杆"
+        }
+      ]
+    },
+    {
+      "slug": "penny-magazine",
+      "candidate_id": "penny-magazine-publication",
+      "type": "publication",
+      "title": "《便士杂志》",
+      "name_en": "Penny Magazine",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L191",
+      "location": "第9章，`## 大众传媒的成长`第三段",
+      "sentence_summary": "1832—1846 年发行的伦敦第一份周刊出版物，早于《伦敦新闻画报》，但不带插图。",
+      "description_zh": "《便士杂志》（Penny Magazine）在源文中是「伦敦的第一份周刊出版物」，发行于 1832 年至 1846 年。源文用它作对照，说明《伦敦新闻画报》虽非伦敦第一份周刊，却是第一份带插图的周刊。[S1，L191]",
+      "description_en": "The Penny Magazine (1832–1846) was London's first weekly publication, though not illustrated — the contrast that makes the Illustrated London News the first illustrated weekly.",
+      "source_context": "该刊在源文中只作时间与类型的参照，没有内容描述。",
+      "gaps": "源文未给创办者（通行的 Society for the Diffusion of Useful Knowledge 之说源文不载）、印量与停刊原因。",
+      "confidence": "low",
+      "relations_note": "源文未写创办者，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "周刊",
+          "span": "L191",
+          "claim": "源文称其为周刊出版物。",
+          "scope": "source_claim",
+          "quote": "伦敦的第一份周刊出版物"
+        },
+        {
+          "name": "title_original",
+          "value": "《便士杂志》（Penny Magazine）",
+          "span": "L191",
+          "claim": "源文给出中英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "《便士杂志》（Penny Magazine）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1832 年至 1846 年",
+          "span": "L191",
+          "claim": "源文给出起止年。",
+          "scope": "bibliographic_fact",
+          "quote": "发行于1832年至1846年"
+        },
+        {
+          "name": "publication_place",
+          "value": "伦敦",
+          "span": "L191",
+          "claim": "源文以「伦敦的第一份」定位。",
+          "scope": "basic_fact",
+          "quote": "伦敦的第一份周刊出版物"
+        }
+      ]
+    },
+    {
+      "slug": "art-director",
+      "candidate_id": "art-director-term",
+      "type": "term",
+      "title": "艺术总监",
+      "name_en": "Art director",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L195、L197",
+      "location": "第9章，`## 大众传媒的成长`第五段",
+      "sentence_summary": "因每周画报需要协调艺术师、木刻工、排版工、排字工与出版人而出现的职位，1848 年首次被匿名英国出版商用于招聘，职责是监督指导图片准备。",
+      "description_zh": "艺术总监是源文所述因画报出版分工而「引出的」新职位：每周画报需要艺术师、木刻工、排版工、排字工和出版人等更多工种，「这就引出了艺术总监这一需要负责整个出版流程的新职位」。其起源「目前仍不清楚」，可知的是「早在1848年，一位匿名英国出版商开始使用『艺术总监』的职位名来招聘全职员工」，职责为「监督指导出版社的图片准备工作，并可以为此工作投入全部精力」。源文另记，相当数量的杂志把「艺术编辑」（ArtEditor）一职列在发行人一栏，但工作内容不明。后来这一角色「成为出版流程中不可或缺的一部分」。[S1，L195、L197]",
+      "description_en": "The art director emerged, the source says, from the division of labour in weekly illustrated papers, coordinating artists, engravers, compositors and publishers. Its origin is unclear; by 1848 an anonymous London publisher advertised the title for a full-time employee to supervise picture preparation. Some magazines listed an 'Art Editor' under the proprietor, with unclear duties.",
+      "source_context": "这一职位是本节从技术（印刷机）转向组织（分工）的关键概念，也是源文少数承认「起源不清楚」的地方。",
+      "gaps": "源文未给该职位的职责清单、薪资与首个任职者姓名；「艺术总监」与「艺术编辑」是否同一职务，源文明确说后者工作内容未知，本库不合并。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "艺术总监",
+          "span": "L195",
+          "claim": "源文使用该中文名。",
+          "scope": "entity_identity_only",
+          "quote": "一位匿名英国出版商开始使用“艺术总监”的职位名"
+        },
+        {
+          "name": "definition",
+          "value": "负责整个出版流程、监督指导图片准备工作的职位",
+          "span": "L195",
+          "claim": "源文给出职责。",
+          "scope": "source_claim",
+          "quote": "负责“监督指导出版社的图片准备工作，并可以为此工作投入全部精力”"
+        },
+        {
+          "name": "historical_context",
+          "value": "1848 年首次被匿名英国出版商用于招聘全职员工",
+          "span": "L195",
+          "claim": "源文给出现存最早的使用记录。",
+          "scope": "source_claim",
+          "quote": "只知道早在1848年，一位匿名英国出版商开始使用“艺术总监”的职位名来招聘全职员工"
+        },
+        {
+          "name": "characteristics",
+          "value": "因每周画报需要多工种协同而产生",
+          "span": "L195",
+          "claim": "源文给出成因。",
+          "scope": "source_claim",
+          "quote": "这就引出了艺术总监这一需要 负责整个出版流程的新职位"
+        },
+        {
+          "name": "distinctions",
+          "value": "与列在发行人栏下的「艺术编辑」（ArtEditor）并存，后者职责不明",
+          "span": "L195",
+          "claim": "源文把两者并置而不等同。",
+          "scope": "source_claim",
+          "quote": "相当数量的杂志将“艺术编辑”（ArtEditor）一职放置在发行人一栏"
+        },
+        {
+          "name": "critiques",
+          "value": "其专业化过程「目前仍不清楚」",
+          "span": "L195",
+          "claim": "源文自述知识缺口。",
+          "scope": "source_claim",
+          "quote": "艺术总监职位是如何演变成一门专业目前仍不清楚"
+        }
+      ]
+    },
+    {
+      "slug": "matthew-digby-wyatt",
+      "candidate_id": "matthew-digby-wyatt-person",
+      "type": "person",
+      "title": "马修·迪格比·怀亚特",
+      "name_en": "Matthew Digby Wyatt",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L197",
+      "location": "第9章，`## 大众传媒的成长`第六段",
+      "sentence_summary": "《十九世纪工业艺术》的编者与生产组织者，组织 20 名艺术家在水晶宫绘展品、协调平版转印与付印，自己处理绘图、印刷、排版细节。",
+      "description_zh": "马修·迪格比·怀亚特（Matthew Digby Wyatt）在源文中以《十九世纪工业艺术》的编者身份出现：他「维持着整个生产流程的正常运转，同时也要自己处理绘图、印刷和排版的细节问题」。源文未给其生卒年、职务与其它著作；「爵士」之称源文亦未加。[S1，L197]",
+      "description_en": "Matthew Digby Wyatt appears as the editor and production organiser of The Industrial Art of the Nineteenth Century, keeping the workflow running while handling drawing, printing and layout details himself.",
+      "source_context": "怀亚特是本节唯一被点名的出版物组织者，代表「艺术总监」职能的实际承担者。",
+      "gaps": "源文未给其生卒年（1820—1877）、爵士身份、职务与其它著作；他与世博会委员会的关系亦未写。",
+      "confidence": "medium",
+      "relations_note": "建 `creation` 边（怀亚特→《十九世纪工业艺术》，direct_with_generalization：编与组织生产，非全部图版作者）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Matthew Digby Wyatt",
+          "span": "L197",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "马修·迪格比·怀亚特（Matthew Digby Wyatt）"
+        },
+        {
+          "name": "occupation",
+          "value": "出版物编者与生产组织者",
+          "span": "L197",
+          "claim": "源文以其工作内容间接表明身份。",
+          "scope": "interpretive_claim",
+          "quote": "怀亚特维持着整个生产流程的正常运转"
+        },
+        {
+          "name": "major_contributions",
+          "value": "编成《十九世纪工业艺术》两卷，组织 20 名艺术家绘展品",
+          "span": "L197",
+          "claim": "源文给出其组织工作。",
+          "scope": "source_claim",
+          "quote": "20名艺术家组成的队伍在博览会上绘出展品"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "同时处理绘图、印刷与排版细节",
+          "span": "L197",
+          "claim": "源文给出其工作范围。",
+          "scope": "source_claim",
+          "quote": "同时也要自己处理绘图、印刷和排版的细节问题"
+        }
+      ]
+    },
+    {
+      "slug": "industrial-art-of-the-nineteenth-century",
+      "candidate_id": "industrial-art-of-the-nineteenth-century-publication",
+      "type": "publication",
+      "title": "《十九世纪工业艺术》",
+      "name_en": "The Industrial Art of the Nineteenth Century",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L197",
+      "location": "第9章，`## 大众传媒的成长`第六段",
+      "sentence_summary": "怀亚特编的两卷本水晶宫展品图集，1851—1853 年分部出版，以彩色平版复制展品，比博览会目录的木刻雕版更生动。",
+      "description_zh": "《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）是「一套两卷的作品集，收录了水晶宫博览会的产品图片」，在 1851 到 1853 年被分部出版，「每部分都依时发行来维持公众的兴趣」。制作方式是 20 名艺术家在博览会上绘出展品，平版印刷工把图画转印到石板上付印。源文评价它「成为评估水晶宫博览会展品的一个无价宝库」，其彩色雕版「相比博览会目录所用的木刻雕版……更为生动，细节的还原度也更高」。[S1，L197]",
+      "description_en": "Wyatt's two-volume Industrial Art of the Nineteenth Century (issued in parts 1851–53) reproduced Crystal Palace exhibits: twenty artists drew them on site, lithographers transferred the drawings to stone. The source calls it an invaluable record, its colour plates more vivid and detailed than the catalogue's wood engravings.",
+      "source_context": "该书是本节「艺术总监」职能的成品例证，也是世博会展品的第二种图像记录。",
+      "gaps": "源文未给出版社、分部数与总图版数；「彩色雕版」与「平版印刷」是否同一工艺，源文并用两词，未作区分。",
+      "confidence": "medium",
+      "relations_note": "建 `creation` 边（怀亚特→本书）；20 名艺术家姓名源文未载，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "展品图集（两卷）",
+          "span": "L197",
+          "claim": "源文自述其卷数与内容。",
+          "scope": "source_claim",
+          "quote": "这是一套两卷的作品集"
+        },
+        {
+          "name": "title_original",
+          "value": "《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）",
+          "span": "L197",
+          "claim": "源文给出中英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1851—1853 年（分部出版）",
+          "span": "L197",
+          "claim": "源文给出出版年与方式。",
+          "scope": "bibliographic_fact",
+          "quote": "这套书在1851年到1853年被分部出版"
+        },
+        {
+          "name": "contents",
+          "value": "水晶宫博览会的产品图片，由 20 名艺术家现场绘制",
+          "span": "L197",
+          "claim": "源文给出内容与制作。",
+          "scope": "source_claim",
+          "quote": "收录了水晶宫博览会的产品图片"
+        },
+        {
+          "name": "impact",
+          "value": "评估世博会展品的宝库；图像比目录木刻更生动、还原度更高",
+          "span": "L197",
+          "claim": "源文给出评价。",
+          "scope": "interpretive_claim",
+          "quote": "成为评估水晶宫博览会展品的一个无价宝库"
+        }
+      ]
+    },
+    {
+      "slug": "william-pickering",
+      "candidate_id": "william-pickering-person",
+      "type": "person",
+      "title": "威廉·皮克林",
+      "name_en": "William Pickering",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L189",
+      "location": "第9章，`## 大众传媒的成长`第二段",
+      "sentence_summary": "皮克林（1796—1854）是出版商，19 世纪 40 年代策动卡斯隆古体字复兴，将其广泛用于宗教书籍，并把仿哥特黑体用于篇章开头与标题。",
+      "description_zh": "威廉·皮克林（William Pickering，1796—1854 年）是源文所称「出版商」。他在 19 世纪 40 年代「策动了卡斯隆古体字的复兴运动，并将其广泛应用在宗教书籍中」；他偏好「使用仿哥特黑体字印制传统书籍」，并把这种字体用到篇章开头和标题上，其他宗教读物出版商也随加入。源文未给其出版书目与营业地点。[S1，L189]",
+      "description_en": "William Pickering (1796–1854), a publisher, led the revival of Caslon old-face in the 1840s, using it widely in religious books and applying a Gothic-blackletter imitation to chapter openings and titles; other religious publishers followed.",
+      "source_context": "皮克林是字体复古潮流的推手，与后文「1881 年纹章字型」同属一章内的复古线索。",
+      "gaps": "源文未给其出生地、学徒经历、出版书目与「卡斯隆古体字」的具体字号；他与卡斯隆铸造厂的关系也未写。",
+      "confidence": "medium",
+      "relations_note": "源文未写其设计字体，只写「策动复兴」与「使用」，故不建 `creation` 边（对象是既有字体，不是新作）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "William Pickering",
+          "span": "L189",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "出版商威廉·皮克林（William Pickering, 1796—1854年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1796—1854 年",
+          "span": "L189",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "William Pickering, 1796—1854年"
+        },
+        {
+          "name": "occupation",
+          "value": "出版商",
+          "span": "L189",
+          "claim": "源文自述其职业。",
+          "scope": "source_claim",
+          "quote": "出版商威廉·皮克林"
+        },
+        {
+          "name": "major_contributions",
+          "value": "19 世纪 40 年代策动卡斯隆古体字复兴，广泛用于宗教书籍",
+          "span": "L189",
+          "claim": "源文给出时间与做法。",
+          "scope": "source_claim",
+          "quote": "策动了卡斯隆古体字的复兴运动，并将其广泛应用在宗教书籍中"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "把仿哥特黑体用于篇章开头与标题，带动其他宗教读物出版商",
+          "span": "L189",
+          "claim": "源文给出用法与影响。",
+          "scope": "source_claim",
+          "quote": "并将这种字体用到了篇章开头和标题上"
+        }
+      ]
+    },
+    {
+      "slug": "miller-and-richard",
+      "candidate_id": "miller-and-richard-institution",
+      "type": "institution",
+      "title": "米勒和理查德",
+      "name_en": "Miller & Richard",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L189",
+      "location": "第9章，`## 大众传媒的成长`第二段末",
+      "sentence_summary": "字体铸造厂，其古都铎黑体呈现传统样式，唤起对手工印刷的记忆，在机械化高速印刷时代构成一种复古现象。",
+      "description_zh": "米勒和理查德（Miller & Richard）在源文中是一家字体铸造厂，其产品「古都铎黑体字（Old Tudor Black）呈现的传统样式唤起了人们对手工印刷的记忆」，源文随即评论：「对比已经实现现代机械化的高速印刷行业，这是一种奇怪的复古现象。」源文未给其所在地、成立年份与其它字型。[S1，L189]",
+      "description_en": "Miller & Richard, a type foundry, issued Old Tudor Black, whose traditional manner recalled hand printing — a strange revival, the source notes, in an age of mechanised high-speed printing.",
+      "source_context": "该公司与皮克林的卡斯隆复兴并列，构成 19 世纪英国字体复古的两例。",
+      "gaps": "源文未给厂址（爱丁堡）、成立年份与字型设计者；「古都铎黑体」的字号与用途亦未写。",
+      "confidence": "low",
+      "relations_note": "源文未写设计者，不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "米勒和理查德（Miller & Richard）",
+          "span": "L189",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "米勒和理查德（Miller & Richard）"
+        },
+        {
+          "name": "institution_type",
+          "value": "字体铸造厂",
+          "span": "L189",
+          "claim": "源文以其产品（字型）表明行业。",
+          "scope": "interpretive_claim",
+          "quote": "的古都铎黑体字（Old Tudor Black）"
+        },
+        {
+          "name": "products",
+          "value": "古都铎黑体字（Old Tudor Black）",
+          "span": "L189",
+          "claim": "源文给出产品名。",
+          "scope": "source_claim",
+          "quote": "古都铎黑体字（Old Tudor Black）"
+        },
+        {
+          "name": "business_practice",
+          "value": "以传统样式字型回应机械化印刷时代",
+          "span": "L189",
+          "claim": "源文给出「复古现象」的判断。",
+          "scope": "interpretive_claim",
+          "quote": "这是一种奇怪的复古现象"
+        }
+      ]
+    },
+    {
+      "slug": "old-tudor-black",
+      "candidate_id": "old-tudor-black-term",
+      "type": "term",
+      "title": "古都铎黑体",
+      "name_en": "Old Tudor Black",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L189",
+      "location": "第9章，`## 大众传媒的成长`第二段末",
+      "sentence_summary": "米勒和理查德出品的黑体字型，以传统样式唤起对手工印刷的记忆，在机械化印刷时代构成复古现象。",
+      "description_zh": "古都铎黑体（Old Tudor Black）是米勒和理查德出品的字型，源文说它「呈现的传统样式唤起了人们对手工印刷的记忆」，并把它与已经机械化的高速印刷行业对照，称之为「一种奇怪的复古现象」。[S1，L189]",
+      "description_en": "Old Tudor Black, issued by Miller & Richard, recalled hand printing by its traditional manner — a strange revival in the age of mechanised printing.",
+      "source_context": "该字型是本节「字体复古」线索的第二个例证。",
+      "gaps": "源文未给其设计者、年代、字号与字重；「都铎」所指的历史风格特征亦未描述。",
+      "confidence": "low",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "古都铎黑体",
+          "span": "L189",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "古都铎黑体字（Old Tudor Black）"
+        },
+        {
+          "name": "term_original",
+          "value": "Old Tudor Black",
+          "span": "L189",
+          "claim": "源文附英文原名。",
+          "scope": "entity_identity_only",
+          "quote": "（Old Tudor Black）"
+        },
+        {
+          "name": "definition",
+          "value": "以传统样式设计、唤起手工印刷记忆的黑体字型",
+          "span": "L189",
+          "claim": "源文给出其效果。",
+          "scope": "source_claim",
+          "quote": "呈现的传统样式唤起了人们对手工印刷的记忆"
+        },
+        {
+          "name": "historical_context",
+          "value": "出现于已实现机械化的高速印刷行业，被源文称为「奇怪的复古现象」",
+          "span": "L189",
+          "claim": "源文给出反差判断。",
+          "scope": "interpretive_claim",
+          "quote": "这是一种奇怪的复古现象"
+        }
+      ]
+    },
+    {
+      "slug": "heraldic-type",
+      "candidate_id": "heraldic-type-term",
+      "type": "term",
+      "title": "纹章字型",
+      "name_en": "Heraldic type",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L187",
+      "location": "第9章，`## 大众传媒的成长`第二段",
+      "sentence_summary": "1881 年卡斯隆铸造厂生产的字型，借鉴中世纪字型设计，是源文所说「新奇字体」潮流中复古倾向的一例。",
+      "description_zh": "纹章字型（Heraldic）是 1881 年卡斯隆铸造厂的产品，「即借鉴了中世纪的字型设计」。源文把它放在「1850 年之后字体铸造师集中投入新奇字体设计」的脉络里，并指出这类设计「在字体上加入过度的花体字或复杂的装饰，有时甚至扭曲了它们本身的形态和比例」。[S1，L187]",
+      "description_en": "Heraldic, issued by the Caslon foundry in 1881, borrowed from medieval letterforms — an instance of the post-1850 vogue for novelty types that overloaded letters with ornament and sometimes distorted their proportions.",
+      "source_context": "纹章字型是本节「新奇字体」与「复古」两条线索的交点。",
+      "gaps": "源文未给其设计者、字号与使用场景；「纹章」所指的具体纹样元素未描述。",
+      "confidence": "low",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "纹章字型",
+          "span": "L187",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "纹章（Heraldic）字型"
+        },
+        {
+          "name": "term_original",
+          "value": "Heraldic",
+          "span": "L187",
+          "claim": "源文附英文原名。",
+          "scope": "entity_identity_only",
+          "quote": "（Heraldic）"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1881 年",
+          "span": "L187",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1881年卡斯隆铸造厂生产的纹章（Heraldic）字型"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "借鉴中世纪的字型设计",
+          "span": "L187",
+          "claim": "源文给出风格来源。",
+          "scope": "source_claim",
+          "quote": "即借鉴了中世纪的字型设计"
+        },
+        {
+          "name": "critiques",
+          "value": "属「加入过度花体字或复杂装饰」的一类，有时扭曲字形比例",
+          "span": "L187",
+          "claim": "源文给出同类批评。",
+          "scope": "source_claim",
+          "quote": "有时甚至扭曲了它们本身的形态和比例"
+        }
+      ]
+    },
+    {
+      "slug": "caslon-foundry",
+      "candidate_id": "caslon-foundry-institution",
+      "type": "institution",
+      "title": "卡斯隆铸造厂",
+      "name_en": "Caslon foundry",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L187",
+      "location": "第9章，`## 大众传媒的成长`第二段",
+      "sentence_summary": "1881 年生产纹章字型的字体铸造厂，是卡斯隆字系在 19 世纪末的继承机构。",
+      "description_zh": "卡斯隆铸造厂在源文中只出现一次：1881 年生产纹章（Heraldic）字型，该字型借鉴中世纪的字型设计。源文未给其成立年份、所在地与经营者。[S1，L187]",
+      "description_en": "The Caslon foundry appears once, issuing the Heraldic type in 1881, which borrowed from medieval letterforms.",
+      "source_context": "该厂是「卡斯隆」字系在 19 世纪末的机构载体，与人物卡 `william-caslon`（第 7 章）区分：后者是人，本卡是厂。",
+      "gaps": "源文未给厂址、成立年份与历任经营者；该厂与威廉·卡斯隆本人的传承关系，源文未写。",
+      "confidence": "low",
+      "relations_note": "源文未写设计者，不建边；与 `william-caslon` 的关联只在文字中说明，不建 kinship/creation 边。",
+      "fields": [
+        {
+          "name": "name_zh",
+          "value": "卡斯隆铸造厂",
+          "span": "L187",
+          "claim": "源文只给中文名。",
+          "scope": "entity_identity_only",
+          "quote": "1881年卡斯隆铸造厂生产的纹章（Heraldic）字型"
+        },
+        {
+          "name": "institution_type",
+          "value": "字体铸造厂",
+          "span": "L187",
+          "claim": "源文以「铸造厂」表明行业。",
+          "scope": "source_claim",
+          "quote": "卡斯隆铸造厂"
+        },
+        {
+          "name": "products",
+          "value": "纹章（Heraldic）字型（1881）",
+          "span": "L187",
+          "claim": "源文给出产品与年份。",
+          "scope": "source_claim",
+          "quote": "生产的纹章（Heraldic）字型"
+        }
+      ]
+    }
+  ]
+}

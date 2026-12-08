@@ -1,0 +1,415 @@
+{
+  "batch": "2026-12-03",
+  "count": 51,
+  "cards": [
+    {
+      "candidate_id": "persian-conquest-babylon-event",
+      "slug": "persian-conquest-babylon",
+      "type": "event",
+      "ku_id": "units/events/persian-conquest-babylon",
+      "card": "knowledge/units/events/persian-conquest-babylon.md",
+      "evidence": "knowledge/evidence/events/persian-conquest-babylon.md"
+    },
+    {
+      "candidate_id": "croesus-person",
+      "slug": "croesus",
+      "type": "person",
+      "ku_id": "units/persons/croesus",
+      "card": "knowledge/units/persons/croesus.md",
+      "evidence": "knowledge/evidence/persons/croesus.md"
+    },
+    {
+      "candidate_id": "ahiram-person",
+      "slug": "ahiram",
+      "type": "person",
+      "ku_id": "units/persons/ahiram",
+      "card": "knowledge/units/persons/ahiram.md",
+      "evidence": "knowledge/evidence/persons/ahiram.md"
+    },
+    {
+      "candidate_id": "tutankhamen-person",
+      "slug": "tutankhamen",
+      "type": "person",
+      "ku_id": "units/persons/tutankhamen",
+      "card": "knowledge/units/persons/tutankhamen.md",
+      "evidence": "knowledge/evidence/persons/tutankhamen.md"
+    },
+    {
+      "candidate_id": "sarah-allan-person",
+      "slug": "sarah-allan",
+      "type": "person",
+      "ku_id": "units/persons/sarah-allan",
+      "card": "knowledge/units/persons/sarah-allan.md",
+      "evidence": "knowledge/evidence/persons/sarah-allan.md"
+    },
+    {
+      "candidate_id": "qin-shihuang-person",
+      "slug": "qin-shihuang",
+      "type": "person",
+      "ku_id": "units/persons/qin-shihuang",
+      "card": "knowledge/units/persons/qin-shihuang.md",
+      "evidence": "knowledge/evidence/persons/qin-shihuang.md"
+    },
+    {
+      "candidate_id": "olduvai-gorge-place",
+      "slug": "olduvai-gorge",
+      "type": "place",
+      "ku_id": "units/places/olduvai-gorge",
+      "card": "knowledge/units/places/olduvai-gorge.md",
+      "evidence": "knowledge/evidence/places/olduvai-gorge.md"
+    },
+    {
+      "candidate_id": "egypt-place",
+      "slug": "egypt",
+      "type": "place",
+      "ku_id": "units/places/egypt",
+      "card": "knowledge/units/places/egypt.md",
+      "evidence": "knowledge/evidence/places/egypt.md"
+    },
+    {
+      "candidate_id": "mohenjo-daro-place",
+      "slug": "mohenjo-daro",
+      "type": "place",
+      "ku_id": "units/places/mohenjo-daro",
+      "card": "knowledge/units/places/mohenjo-daro.md",
+      "evidence": "knowledge/evidence/places/mohenjo-daro.md"
+    },
+    {
+      "candidate_id": "papyrus-procedure",
+      "slug": "papyrus-making",
+      "type": "procedure",
+      "ku_id": "units/procedures/papyrus-making",
+      "card": "knowledge/units/procedures/papyrus-making.md",
+      "evidence": "knowledge/evidence/procedures/papyrus-making.md"
+    },
+    {
+      "candidate_id": "visual-arts-history-publication",
+      "slug": "visual-arts-history",
+      "type": "publication",
+      "ku_id": "units/publications/visual-arts-history",
+      "card": "knowledge/units/publications/visual-arts-history.md",
+      "evidence": "knowledge/evidence/publications/visual-arts-history.md"
+    },
+    {
+      "candidate_id": "phoenicians-term",
+      "slug": "phoenicians",
+      "type": "culture",
+      "ku_id": "units/cultures/phoenicians",
+      "card": "knowledge/units/cultures/phoenicians.md",
+      "evidence": "knowledge/evidence/cultures/phoenicians.md"
+    },
+    {
+      "candidate_id": "xia-dynasty-institution",
+      "slug": "xia-dynasty",
+      "type": "polity",
+      "ku_id": "units/polities/xia-dynasty",
+      "card": "knowledge/units/polities/xia-dynasty.md",
+      "evidence": "knowledge/evidence/polities/xia-dynasty.md"
+    },
+    {
+      "candidate_id": "shang-dynasty-institution",
+      "slug": "shang-dynasty",
+      "type": "polity",
+      "ku_id": "units/polities/shang-dynasty",
+      "card": "knowledge/units/polities/shang-dynasty.md",
+      "evidence": "knowledge/evidence/polities/shang-dynasty.md"
+    },
+    {
+      "candidate_id": "zhou-dynasty-institution",
+      "slug": "zhou-dynasty",
+      "type": "polity",
+      "ku_id": "units/polities/zhou-dynasty",
+      "card": "knowledge/units/polities/zhou-dynasty.md",
+      "evidence": "knowledge/evidence/polities/zhou-dynasty.md"
+    },
+    {
+      "candidate_id": "homo-habilis-taxonomic-term",
+      "slug": "homo-habilis",
+      "type": "term",
+      "ku_id": "units/terms/homo-habilis",
+      "card": "knowledge/units/terms/homo-habilis.md",
+      "evidence": "knowledge/evidence/terms/homo-habilis.md"
+    },
+    {
+      "candidate_id": "oldowan-archaeological-culture",
+      "slug": "oldowan",
+      "type": "term",
+      "ku_id": "units/terms/oldowan",
+      "card": "knowledge/units/terms/oldowan.md",
+      "evidence": "knowledge/evidence/terms/oldowan.md"
+    },
+    {
+      "candidate_id": "jomon-pottery-artifact",
+      "slug": "jomon-pottery",
+      "type": "term",
+      "ku_id": "units/terms/jomon-pottery",
+      "card": "knowledge/units/terms/jomon-pottery.md",
+      "evidence": "knowledge/evidence/terms/jomon-pottery.md"
+    },
+    {
+      "candidate_id": "civilization-term",
+      "slug": "civilization",
+      "type": "term",
+      "ku_id": "units/terms/civilization",
+      "card": "knowledge/units/terms/civilization.md",
+      "evidence": "knowledge/evidence/terms/civilization.md"
+    },
+    {
+      "candidate_id": "ubaid-culture-term",
+      "slug": "ubaid-culture",
+      "type": "term",
+      "ku_id": "units/terms/ubaid-culture",
+      "card": "knowledge/units/terms/ubaid-culture.md",
+      "evidence": "knowledge/evidence/terms/ubaid-culture.md"
+    },
+    {
+      "candidate_id": "bireme-term",
+      "slug": "bireme",
+      "type": "term",
+      "ku_id": "units/terms/bireme",
+      "card": "knowledge/units/terms/bireme.md",
+      "evidence": "knowledge/evidence/terms/bireme.md"
+    },
+    {
+      "candidate_id": "phoenician-alphabet-term",
+      "slug": "phoenician-alphabet",
+      "type": "term",
+      "ku_id": "units/terms/phoenician-alphabet",
+      "card": "knowledge/units/terms/phoenician-alphabet.md",
+      "evidence": "knowledge/evidence/terms/phoenician-alphabet.md"
+    },
+    {
+      "candidate_id": "hieroglyphs-term",
+      "slug": "hieroglyphs",
+      "type": "term",
+      "ku_id": "units/terms/hieroglyphs",
+      "card": "knowledge/units/terms/hieroglyphs.md",
+      "evidence": "knowledge/evidence/terms/hieroglyphs.md"
+    },
+    {
+      "candidate_id": "minoan-term",
+      "slug": "minoan",
+      "type": "term",
+      "ku_id": "units/terms/minoan",
+      "card": "knowledge/units/terms/minoan.md",
+      "evidence": "knowledge/evidence/terms/minoan.md"
+    },
+    {
+      "candidate_id": "linear-b-term",
+      "slug": "linear-b",
+      "type": "term",
+      "ku_id": "units/terms/linear-b",
+      "card": "knowledge/units/terms/linear-b.md",
+      "evidence": "knowledge/evidence/terms/linear-b.md"
+    },
+    {
+      "candidate_id": "indus-valley-civilization-term",
+      "slug": "indus-valley-civilization",
+      "type": "term",
+      "ku_id": "units/terms/indus-valley-civilization",
+      "card": "knowledge/units/terms/indus-valley-civilization.md",
+      "evidence": "knowledge/evidence/terms/indus-valley-civilization.md"
+    },
+    {
+      "candidate_id": "yangshao-culture-term",
+      "slug": "yangshao-culture",
+      "type": "term",
+      "ku_id": "units/terms/yangshao-culture",
+      "card": "knowledge/units/terms/yangshao-culture.md",
+      "evidence": "knowledge/evidence/terms/yangshao-culture.md"
+    },
+    {
+      "candidate_id": "longshan-culture-term",
+      "slug": "longshan-culture",
+      "type": "term",
+      "ku_id": "units/terms/longshan-culture",
+      "card": "knowledge/units/terms/longshan-culture.md",
+      "evidence": "knowledge/evidence/terms/longshan-culture.md"
+    },
+    {
+      "candidate_id": "erlitou-culture-term",
+      "slug": "erlitou-culture",
+      "type": "term",
+      "ku_id": "units/terms/erlitou-culture",
+      "card": "knowledge/units/terms/erlitou-culture.md",
+      "evidence": "knowledge/evidence/terms/erlitou-culture.md"
+    },
+    {
+      "candidate_id": "ding-term",
+      "slug": "ding",
+      "type": "term",
+      "ku_id": "units/terms/ding",
+      "card": "knowledge/units/terms/ding.md",
+      "evidence": "knowledge/evidence/terms/ding.md"
+    },
+    {
+      "candidate_id": "oracle-bone-script-term",
+      "slug": "oracle-bone-script",
+      "type": "term",
+      "ku_id": "units/terms/oracle-bone-script",
+      "card": "knowledge/units/terms/oracle-bone-script.md",
+      "evidence": "knowledge/evidence/terms/oracle-bone-script.md"
+    },
+    {
+      "candidate_id": "jomon-term",
+      "slug": "jomon",
+      "type": "term",
+      "ku_id": "units/terms/jomon",
+      "card": "knowledge/units/terms/jomon.md",
+      "evidence": "knowledge/evidence/terms/jomon.md"
+    },
+    {
+      "candidate_id": "olmec-term",
+      "slug": "olmec",
+      "type": "term",
+      "ku_id": "units/terms/olmec",
+      "card": "knowledge/units/terms/olmec.md",
+      "evidence": "knowledge/evidence/terms/olmec.md"
+    },
+    {
+      "candidate_id": "urnfield-culture-term",
+      "slug": "urnfield-culture",
+      "type": "term",
+      "ku_id": "units/terms/urnfield-culture",
+      "card": "knowledge/units/terms/urnfield-culture.md",
+      "evidence": "knowledge/evidence/terms/urnfield-culture.md"
+    },
+    {
+      "candidate_id": "xiaozhuan-term",
+      "slug": "xiaozhuan",
+      "type": "term",
+      "ku_id": "units/terms/xiaozhuan",
+      "card": "knowledge/units/terms/xiaozhuan.md",
+      "evidence": "knowledge/evidence/terms/xiaozhuan.md"
+    },
+    {
+      "candidate_id": "kaishu-term",
+      "slug": "kaishu",
+      "type": "term",
+      "ku_id": "units/terms/kaishu",
+      "card": "knowledge/units/terms/kaishu.md",
+      "evidence": "knowledge/evidence/terms/kaishu.md"
+    },
+    {
+      "candidate_id": "uruk-culture-term",
+      "slug": "uruk-culture",
+      "type": "term",
+      "ku_id": "units/terms/uruk-culture",
+      "card": "knowledge/units/terms/uruk-culture.md",
+      "evidence": "knowledge/evidence/terms/uruk-culture.md"
+    },
+    {
+      "candidate_id": "potters-wheel-term",
+      "slug": "potters-wheel",
+      "type": "term",
+      "ku_id": "units/terms/potters-wheel",
+      "card": "knowledge/units/terms/potters-wheel.md",
+      "evidence": "knowledge/evidence/terms/potters-wheel.md"
+    },
+    {
+      "candidate_id": "plow-term",
+      "slug": "plow",
+      "type": "term",
+      "ku_id": "units/terms/plow",
+      "card": "knowledge/units/terms/plow.md",
+      "evidence": "knowledge/evidence/terms/plow.md"
+    },
+    {
+      "candidate_id": "erligang-culture-term",
+      "slug": "erligang-culture",
+      "type": "term",
+      "ku_id": "units/terms/erligang-culture",
+      "card": "knowledge/units/terms/erligang-culture.md",
+      "evidence": "knowledge/evidence/terms/erligang-culture.md"
+    },
+    {
+      "candidate_id": "harappan-culture-term",
+      "slug": "harappan-culture",
+      "type": "term",
+      "ku_id": "units/terms/harappan-culture",
+      "card": "knowledge/units/terms/harappan-culture.md",
+      "evidence": "knowledge/evidence/terms/harappan-culture.md"
+    },
+    {
+      "candidate_id": "ubaid-bowl-work",
+      "slug": "ubaid-bowl",
+      "type": "term",
+      "ku_id": "units/terms/ubaid-bowl",
+      "card": "knowledge/units/terms/ubaid-bowl.md",
+      "evidence": "knowledge/evidence/terms/ubaid-bowl.md"
+    },
+    {
+      "candidate_id": "indus-seal-work",
+      "slug": "indus-seal",
+      "type": "term",
+      "ku_id": "units/terms/indus-seal",
+      "card": "knowledge/units/terms/indus-seal.md",
+      "evidence": "knowledge/evidence/terms/indus-seal.md"
+    },
+    {
+      "candidate_id": "bullock-cart-model-work",
+      "slug": "bullock-cart-model",
+      "type": "term",
+      "ku_id": "units/terms/bullock-cart-model",
+      "card": "knowledge/units/terms/bullock-cart-model.md",
+      "evidence": "knowledge/evidence/terms/bullock-cart-model.md"
+    },
+    {
+      "candidate_id": "ahiram-sarcophagus-work",
+      "slug": "ahiram-sarcophagus",
+      "type": "work",
+      "ku_id": "units/works/ahiram-sarcophagus",
+      "card": "knowledge/units/works/ahiram-sarcophagus.md",
+      "evidence": "knowledge/evidence/works/ahiram-sarcophagus.md"
+    },
+    {
+      "candidate_id": "tutankhamen-throne-work",
+      "slug": "tutankhamen-throne",
+      "type": "work",
+      "ku_id": "units/works/tutankhamen-throne",
+      "card": "knowledge/units/works/tutankhamen-throne.md",
+      "evidence": "knowledge/evidence/works/tutankhamen-throne.md"
+    },
+    {
+      "candidate_id": "harvester-vase-work",
+      "slug": "harvester-vase",
+      "type": "work",
+      "ku_id": "units/works/harvester-vase",
+      "card": "knowledge/units/works/harvester-vase.md",
+      "evidence": "knowledge/evidence/works/harvester-vase.md"
+    },
+    {
+      "candidate_id": "hugh-honour-person",
+      "slug": "hugh-honour",
+      "type": "person",
+      "ku_id": "units/persons/hugh-honour",
+      "card": "knowledge/units/persons/hugh-honour.md",
+      "evidence": "knowledge/evidence/persons/hugh-honour.md"
+    },
+    {
+      "candidate_id": "john-fleming-person",
+      "slug": "john-fleming",
+      "type": "person",
+      "ku_id": "units/persons/john-fleming",
+      "card": "knowledge/units/persons/john-fleming.md",
+      "evidence": "knowledge/evidence/persons/john-fleming.md"
+    },
+    {
+      "candidate_id": "metropolitan-museum-of-art-institution",
+      "slug": "metropolitan-museum-of-art",
+      "type": "institution",
+      "ku_id": "units/institutions/metropolitan-museum-of-art",
+      "card": "knowledge/units/institutions/metropolitan-museum-of-art.md",
+      "evidence": "knowledge/evidence/institutions/metropolitan-museum-of-art.md"
+    },
+    {
+      "candidate_id": "book-of-the-dead-publication",
+      "slug": "book-of-the-dead",
+      "type": "publication",
+      "ku_id": "units/publications/book-of-the-dead",
+      "card": "knowledge/units/publications/book-of-the-dead.md",
+      "evidence": "knowledge/evidence/publications/book-of-the-dead.md"
+    }
+  ],
+  "note_2026-12-04": "新增 3 张端点卡（2 位合著者 + 1 家机构）用于把 CC-01 的 2 条 endpoint_missing 实例转为 creation / collection 边；另新增 1 张《死亡之书》publication 卡，作为 commission 候选的对象端点。卡片均为手写，未经 build_batch.mjs 生成。"
+}

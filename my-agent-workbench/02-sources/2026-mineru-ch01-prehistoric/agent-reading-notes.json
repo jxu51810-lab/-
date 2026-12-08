@@ -1,0 +1,178 @@
+{
+  "doc_id": "2026-mineru-ch01-prehistoric",
+  "reading_basis": "Agent 完整逐行语义阅读（本轮），非正则/切块器/摘要替代。脚本仅负责逐字校验、结构化与 hash，不承担语义判断。",
+  "authority_note": "mentions 是「观察到的原文提及」，不是知识元、不是 KU 类型指派、不是事实核验结果。mention_kind 只是文本形式观察，与 8 类 KU 无关。所有候选在 ledger 中一律 knowledge_match=undetermined / decision=pending。",
+  "mention_kind_vocab": {
+    "proper_noun": "原文出现的专名（人/地/文化/器物/机构/理论名）",
+    "quoted_term": "原文出现并被引号或语境标记的术语/概念",
+    "dated_statement": "原文含明确年代或时间跨度的陈述片段",
+    "procedure_term": "原文描述的技术/工序/方法名",
+    "bibliographic_entry": "书目条目或书名/出版项",
+    "figure_reference": "对图版/彩图的引用",
+    "heading_text": "标题行文字"
+  },
+  "mentions": [
+    {"mid": "M001", "line": 4, "quote": "第1章 史前时代", "mention_kind": "heading_text"},
+    {"mid": "M002", "line": 8, "quote": "Homo habilis", "mention_kind": "proper_noun"},
+    {"mid": "M003", "line": 8, "quote": "能人", "mention_kind": "proper_noun"},
+    {"mid": "M004", "line": 8, "quote": "260万年到170万年前的旧石器时代早期", "mention_kind": "dated_statement"},
+    {"mid": "M005", "line": 10, "quote": "design", "mention_kind": "quoted_term"},
+    {"mid": "M006", "line": 10, "quote": "工业革命", "mention_kind": "quoted_term"},
+    {"mid": "M007", "line": 10, "quote": "16世纪", "mention_kind": "dated_statement"},
+    {"mid": "M008", "line": 14, "quote": "prehistoric", "mention_kind": "quoted_term"},
+    {"mid": "M009", "line": 14, "quote": "prehistory", "mention_kind": "quoted_term"},
+    {"mid": "M010", "line": 14, "quote": "新石器时期定居生活", "mention_kind": "quoted_term"},
+    {"mid": "M011", "line": 16, "quote": "石头、青铜、铁", "mention_kind": "quoted_term"},
+    {"mid": "M012", "line": 16, "quote": "刘易斯·芒福德", "mention_kind": "proper_noun"},
+    {"mid": "M013", "line": 16, "quote": "The Transformations of Man", "mention_kind": "bibliographic_entry"},
+    {"mid": "M014", "line": 18, "quote": "智人", "mention_kind": "proper_noun"},
+    {"mid": "M015", "line": 18, "quote": "设计的发端", "mention_kind": "quoted_term"},
+    {"mid": "M016", "line": 22, "quote": "音标符号", "mention_kind": "quoted_term"},
+    {"mid": "M017", "line": 24, "quote": "书写系统", "mention_kind": "quoted_term"},
+    {"mid": "M018", "line": 26, "quote": "公元前3200年左右出现在美索不达米亚", "mention_kind": "dated_statement"},
+    {"mid": "M019", "line": 26, "quote": "大约公元前1800年出现在中国", "mention_kind": "dated_statement"},
+    {"mid": "M020", "line": 30, "quote": "Christopher Stringer", "mention_kind": "proper_noun"},
+    {"mid": "M021", "line": 30, "quote": "Out of Africa", "mention_kind": "quoted_term"},
+    {"mid": "M022", "line": 30, "quote": "Milford Wolpoff", "mention_kind": "proper_noun"},
+    {"mid": "M023", "line": 32, "quote": "线性演变", "mention_kind": "quoted_term"},
+    {"mid": "M024", "line": 38, "quote": "Oldowan", "mention_kind": "proper_noun"},
+    {"mid": "M025", "line": 38, "quote": "奥杜韦峡谷", "mention_kind": "proper_noun"},
+    {"mid": "M026", "line": 38, "quote": "Louis Leakey", "mention_kind": "proper_noun"},
+    {"mid": "M027", "line": 40, "quote": "Mode 1", "mention_kind": "quoted_term"},
+    {"mid": "M028", "line": 40, "quote": "Acheulean", "mention_kind": "proper_noun"},
+    {"mid": "M029", "line": 40, "quote": "薄鳞片石", "mention_kind": "quoted_term"},
+    {"mid": "M030", "line": 42, "quote": "阿舍利工具", "mention_kind": "proper_noun"},
+    {"mid": "M031", "line": 42, "quote": "170万年前", "mention_kind": "dated_statement"},
+    {"mid": "M032", "line": 42, "quote": "圣阿舍利", "mention_kind": "proper_noun"},
+    {"mid": "M033", "line": 44, "quote": "两面器", "mention_kind": "quoted_term"},
+    {"mid": "M034", "line": 46, "quote": "Marek Kohn", "mention_kind": "proper_noun"},
+    {"mid": "M035", "line": 46, "quote": "Steven Mithen", "mention_kind": "proper_noun"},
+    {"mid": "M036", "line": 56, "quote": "Melka Kunrure", "mention_kind": "proper_noun"},
+    {"mid": "M037", "line": 64, "quote": "公元前500,000至公元前300,000年间", "mention_kind": "dated_statement"},
+    {"mid": "M038", "line": 75, "quote": "Levallois technique", "mention_kind": "procedure_term"},
+    {"mid": "M039", "line": 75, "quote": "Mousterian", "mention_kind": "proper_noun"},
+    {"mid": "M040", "line": 75, "quote": "穴居人", "mention_kind": "proper_noun"},
+    {"mid": "M041", "line": 77, "quote": "Aurignacian", "mention_kind": "proper_noun"},
+    {"mid": "M042", "line": 77, "quote": "身体装饰", "mention_kind": "quoted_term"},
+    {"mid": "M043", "line": 79, "quote": "Holmgaard bow", "mention_kind": "proper_noun"},
+    {"mid": "M044", "line": 79, "quote": "复合式工具", "mention_kind": "quoted_term"},
+    {"mid": "M045", "line": 81, "quote": "Jurgensen Thomsen", "mention_kind": "proper_noun"},
+    {"mid": "M046", "line": 81, "quote": "三时代系统", "mention_kind": "quoted_term"},
+    {"mid": "M047", "line": 81, "quote": "Daniel Wilson", "mention_kind": "proper_noun"},
+    {"mid": "M048", "line": 83, "quote": "旧石器时代、中石器时代和新石器时代", "mention_kind": "quoted_term"},
+    {"mid": "M049", "line": 89, "quote": "Langdale Pike", "mention_kind": "proper_noun"},
+    {"mid": "M050", "line": 98, "quote": "扁斧", "mention_kind": "quoted_term"},
+    {"mid": "M051", "line": 100, "quote": "镰刀", "mention_kind": "quoted_term"},
+    {"mid": "M052", "line": 106, "quote": "绳文文化", "mention_kind": "proper_noun"},
+    {"mid": "M053", "line": 110, "quote": "Jomon", "mention_kind": "proper_noun"},
+    {"mid": "M054", "line": 110, "quote": "陶罐", "mention_kind": "quoted_term"},
+    {"mid": "M055", "line": 110, "quote": "装盛器皿", "mention_kind": "quoted_term"},
+    {"mid": "M056", "line": 110, "quote": "湖南省", "mention_kind": "proper_noun"},
+    {"mid": "M057", "line": 114, "quote": "Auditorium Cave", "mention_kind": "proper_noun"},
+    {"mid": "M058", "line": 114, "quote": "碳年代测定技术", "mention_kind": "procedure_term"},
+    {"mid": "M059", "line": 114, "quote": "Arnhem Land", "mention_kind": "proper_noun"},
+    {"mid": "M060", "line": 116, "quote": "Lascaux", "mention_kind": "proper_noun"},
+    {"mid": "M061", "line": 116, "quote": "Altamira", "mention_kind": "proper_noun"},
+    {"mid": "M062", "line": 118, "quote": "彩图1", "mention_kind": "figure_reference"},
+    {"mid": "M063", "line": 126, "quote": "阿杰尔高原", "mention_kind": "proper_noun"},
+    {"mid": "M064", "line": 128, "quote": "第一个文字系统", "mention_kind": "quoted_term"},
+    {"mid": "M065", "line": 130, "quote": "Clive Ponting", "mention_kind": "proper_noun"},
+    {"mid": "M066", "line": 130, "quote": "World History: A New Perspective", "mention_kind": "bibliographic_entry"},
+    {"mid": "M067", "line": 130, "quote": "J. M. Roberts", "mention_kind": "proper_noun"},
+    {"mid": "M068", "line": 130, "quote": "Hugh Honour", "mention_kind": "proper_noun"},
+    {"mid": "M069", "line": 130, "quote": "Marilyn Stokstad", "mention_kind": "proper_noun"},
+    {"mid": "M070", "line": 135, "quote": "Prentice-Hall, 1995", "mention_kind": "bibliographic_entry"},
+    {"mid": "M071", "line": 139, "quote": "Chatto & Windus, 2000", "mention_kind": "bibliographic_entry"},
+    {"mid": "M072", "line": 143, "quote": "Oxford University Press, 1993", "mention_kind": "bibliographic_entry"},
+    {"mid": "M073", "line": 145, "quote": "Harry N. Abrams, 1995", "mention_kind": "bibliographic_entry"}
+  ],
+  "semantic_units": [
+    {
+      "sid": "SU01", "line_start": 6, "line_end": 8, "relation_kind": "section_opening",
+      "compression_note": "以『能人』与工具制造开篇，提出设计历程追溯至人类起源之前的作者主张",
+      "loss_note": "无", "uncertainty": "作者立场陈述，未作事实核验", "acceptance": "pending"
+    },
+    {
+      "sid": "SU02", "line_start": 10, "line_end": 12, "relation_kind": "cross_page_break",
+      "compression_note": "论证用『设计』概括工具制造的合法性，并与 16/18 世纪及工业革命对照",
+      "loss_note": "QF-01：L12 以『就像我』断句，L14 另起论述，中间内容缺失",
+      "uncertainty": "unresolved；缺口需回原件补齐", "acceptance": "pending"
+    },
+    {
+      "sid": "SU03", "line_start": 14, "line_end": 18, "relation_kind": "paragraph_merge",
+      "compression_note": "史前/历史定义之争、石—青铜—铁三时期系统、智人与视觉再现的出现合并为一个论述单元",
+      "loss_note": "承接 SU02 的断句缺口，但本段自身连续",
+      "uncertainty": "芒福德的文化定义属转述，未核验原文", "acceptance": "pending"
+    },
+    {
+      "sid": "SU04", "line_start": 20, "line_end": 24, "relation_kind": "section_opening",
+      "compression_note": "口语起源诸说、音标符号与书写系统的关系，以及洞穴/岩石艺术家的视觉描绘",
+      "loss_note": "无", "uncertainty": "多数学者主张并列，作者未裁决", "acceptance": "pending"
+    },
+    {
+      "sid": "SU05", "line_start": 26, "line_end": 26, "relation_kind": "orphan_fragment",
+      "compression_note": "残句后接书写系统首批例证的三地年代（美索不达米亚/中国/中美洲）",
+      "loss_note": "QF-02：L26 开头『统相区分』为无主语残句，与 L24 不连续；年代数据仍可按原文登记",
+      "uncertainty": "unresolved；年代为转述，未核验", "acceptance": "pending"
+    },
+    {
+      "sid": "SU06", "line_start": 28, "line_end": 32, "relation_kind": "section_opening",
+      "compression_note": "『走出非洲』与多地独立进化两理论竞争、DNA 比较结论，及对线性演变叙事的警惕",
+      "loss_note": "无", "uncertainty": "理论争议按原文并列，不裁决真伪", "acceptance": "pending"
+    },
+    {
+      "sid": "SU07", "line_start": 34, "line_end": 40, "relation_kind": "section_opening",
+      "compression_note": "工具作为身体延伸、奥杜韦文化命名与地理分布、Mode 1/2 区分、石锤击打岩心取薄鳞片石的工序",
+      "loss_note": "L40 引用『图1.01』，图版在 L52/L56",
+      "uncertainty": "工序描述为原文转述", "acceptance": "pending"
+    },
+    {
+      "sid": "SU08", "line_start": 42, "line_end": 46, "relation_kind": "body_caption_link",
+      "compression_note": "阿舍利工具、手斧形状分类、两面器与材料，以及科恩/米森关于象征性目的的推测",
+      "loss_note": "L42 引用『图1.02』（L60/L64）；L46 的展示品推测为学者观点而非事实",
+      "uncertainty": "unresolved：多种用途与象征目的均为推测", "acceptance": "pending"
+    },
+    {
+      "sid": "SU09", "line_start": 49, "line_end": 72, "relation_kind": "figure_group",
+      "compression_note": "图1.01–1.03 的图片外链、图注与版权行成组；L49 为无对应图注的孤立版权行",
+      "loss_note": "QF-05/QF-06：6 个图片本体为外链未离线核验；图注与正文关联需按行跨度登记",
+      "uncertainty": "image_assets_not_verified", "acceptance": "pending"
+    },
+    {
+      "sid": "SU10", "line_start": 75, "line_end": 83, "relation_kind": "continuation",
+      "compression_note": "Mode 3/4/5（莫斯特、奥瑞纳、细石器）、勒瓦卢瓦技术、穴居人与智人共存年代、托姆森三时代系统与石器时代三期划分",
+      "loss_note": "L77 引用『图1.03』（L67/L71）；年代数字密集，未核验",
+      "uncertainty": "source_backed_only", "acceptance": "pending"
+    },
+    {
+      "sid": "SU11", "line_start": 85, "line_end": 93, "relation_kind": "figure_group",
+      "compression_note": "图1.04 绿岩斧（兰代尔派克斧头工场）图片、图注与版权行",
+      "loss_note": "QF-05：图片本体外链未核验", "uncertainty": "image_assets_not_verified", "acceptance": "pending"
+    },
+    {
+      "sid": "SU12", "line_start": 96, "line_end": 110, "relation_kind": "body_caption_link",
+      "compression_note": "新石器定居转型、绿岩/玄武岩打磨、扁斧与复合型工具、镰刀、陶器与绳文陶罐『装盛器皿』性质",
+      "loss_note": "L102/L106 为图1.05 图片与图注；陶器年代（湖南 18,000 年、绳文约公元前 5000 年）为转述",
+      "uncertainty": "source_backed_only", "acceptance": "pending"
+    },
+    {
+      "sid": "SU13", "line_start": 112, "line_end": 120, "relation_kind": "cross_page_break",
+      "compression_note": "洞穴与岩石绘画：岩画地点谱系、旧石器晚期年代、对魔力/宗教解释的否定与风格化观察",
+      "loss_note": "QF-03：L120『它们是根』后断句，论述未闭合",
+      "uncertainty": "unresolved", "acceptance": "pending"
+    },
+    {
+      "sid": "SU14", "line_start": 122, "line_end": 130, "relation_kind": "block_misordering",
+      "compression_note": "『参考文献』与『文献综述』标题、疑似 L120 后半句残片、撒哈拉/阿杰尔高原岩画、文字系统关系、作者自述参考书目",
+      "loss_note": "QF-04：小节标题、正文残片与文献综述发生乱序拼接；QF-07：L130『Historyof the World』与 L143『History of the World』异文",
+      "uncertainty": "unresolved；needs_precise_source_file", "acceptance": "pending"
+    },
+    {
+      "sid": "SU15", "line_start": 133, "line_end": 145, "relation_kind": "bibliography_grouping",
+      "compression_note": "4 条西文书目条目（Honour & Fleming 1995、Ponting 2000、Roberts 1993、Stokstad 1995），其中首条跨 L133–L135 断行",
+      "loss_note": "L133 与 L135 属同一条目被空行分隔；按行如实登记，不合并改写",
+      "uncertainty": "书目为作者引用文献，不是本书出版信息", "acceptance": "pending"
+    }
+  ],
+  "boundary_note": "本文件不含任何 KU 实例、claim、relation、领域取值或事实裁决结论。"
+}

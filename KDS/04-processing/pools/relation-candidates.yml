@@ -1,0 +1,99 @@
+# 候选关系池（手册 §8.5「谓词缺口 → 进候选关系池」）
+# 用途：记录「原文确实陈述了关系，但当前不能建边」的条目，说明卡在哪一步。
+# 纪律：不得为清空此池而新建端点或猜谓词；条件满足（端点建卡/谓词登记）后再转正式边。
+# 生成日期：2026-12-03｜来源：wdh-ch01
+
+meta:
+  source: wdh-ch01
+  total_candidates: 8
+  # 阻断原因可叠加：8 条全部缺端点，其中 4 条同时缺谓词
+  blocked_by:
+    missing_endpoint: 8
+    missing_predicate_too: 4
+
+candidates:
+
+  - id: rc-001
+    subject: units/cultures/oldowan
+    predicate_candidate: named_after
+    object_text: 奥杜韦峡谷（坦桑尼亚）
+    source_span: wdh-ch01 L38
+    basis: 该文化得名于坦桑尼亚的奥杜韦峡谷
+    blocked_by: [missing_endpoint]
+    note: 谓词 named_after 已登记（C 层），仅缺 place 卡
+    unblock_action: 建 units/places/olduvai-gorge.md 后可建边
+
+  - id: rc-002
+    subject: units/cultures/acheulean
+    predicate_candidate: named_after
+    object_text: 圣阿舍利（法国亚眠郊区）
+    source_span: wdh-ch01 L42
+    basis: 它的名字起源于法国亚眠一个叫圣阿舍利的郊区
+    blocked_by: [missing_endpoint]
+    note: 谓词已登记，缺 place 卡
+    unblock_action: 建 place 卡后可建边
+
+  - id: rc-003
+    subject: units/cultures/aurignacian
+    predicate_candidate: named_after
+    object_text: 奥瑞纳克村（法国南部）
+    source_span: wdh-ch01 L77
+    basis: 对奥瑞纳期的命名源于其最早发现于法国南部的村庄奥瑞纳克
+    blocked_by: [missing_endpoint]
+    note: 谓词已登记，缺 place 卡
+    unblock_action: 建 place 卡后可建边
+
+  - id: rc-004
+    subject: units/persons/christopher-stringer
+    predicate_candidate: proposed
+    object_text: 走出非洲理论
+    source_span: wdh-ch01 L30
+    basis: 克里斯托弗·斯特林格（Christopher Stringer）的“走出非洲”（Out of Africa）理论得到了最广泛的支持
+    blocked_by: [missing_endpoint, missing_predicate]
+    note: object 为理论，无 term 卡；proposed 类谓词手册未给，不得造名
+    unblock_action: 先定「学术理论」是否建 term 卡，并登记提出类谓词，再评估
+
+  - id: rc-005
+    subject: units/persons/milford-wolpoff
+    predicate_candidate: proposed
+    object_text: 与走出非洲对抗的独立进化理论
+    source_span: wdh-ch01 L30
+    basis: 米尔福德·沃尔波夫（Milford Wolpoff）发表的与之对抗的理论宣称，人类在世界各地相互独立地由早期物种进化而来
+    blocked_by: [missing_endpoint, missing_predicate]
+    note: 同 rc-004；该理论在原文中无专名，建卡须先解决命名问题
+    unblock_action: 同 rc-004
+
+  - id: rc-006
+    subject: units/persons/marek-kohn
+    predicate_candidate: argued
+    object_text: 手斧具有象征性目的
+    source_span: wdh-ch01 L46
+    basis: 马雷克·科恩（Marek Kohn）和史蒂芬·米森（Steven Mithen）则认为许多手斧可能具有象征性的目的
+    blocked_by: [missing_endpoint, missing_predicate]
+    note: object 为「观点/主张」，既非 work 亦非 term，15 类中无对应类；argued 类谓词未登记
+    unblock_action: 先裁决「学术主张」是否入池为 Other 类，再评估
+
+  - id: rc-007
+    subject: units/persons/steven-mithen
+    predicate_candidate: argued
+    object_text: 手斧具有象征性目的
+    source_span: wdh-ch01 L46
+    basis: 马雷克·科恩（Marek Kohn）和史蒂芬·米森（Steven Mithen）则认为许多手斧可能具有象征性的目的
+    blocked_by: [missing_endpoint, missing_predicate]
+    note: 同 rc-006；原文为两人共同主张，分别建条以免合并掩盖独立性
+    unblock_action: 同 rc-006
+
+  - id: rc-008
+    subject: units/cultures/jomon
+    predicate_candidate: 未定
+    object_text: 绳文陶罐
+    source_span: wdh-ch01 L110
+    basis: 早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关……可以说绳文陶罐代表的是早期工艺
+    blocked_by: [missing_endpoint, missing_predicate]
+    note: 缺 work 卡「绳文陶罐」；「代表/属于该文化」类谓词未登记
+    unblock_action: 建 work 卡后评估；谓词需先登记
+
+# 已排除（原文无直接关系表述，不属候选池）
+excluded:
+  - 拉斯科 / 阿尔塔米拉 / 阿杰尔高原：原文并列提及，未陈述三者之间的直接关系
+  - 候姆皋弓：原文归入 Mode 5 细石器序列，该序列无独立卡；且未陈述与其他已建对象的关系

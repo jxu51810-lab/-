@@ -1,0 +1,1193 @@
+{
+  "batch": "ch7-b",
+  "cards": [
+    {
+      "slug": "sun-stone",
+      "candidate_id": "sun-stone-work",
+      "type": "work",
+      "title": "太阳石",
+      "name_en": "the Sun Stone",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L64",
+      "location": "第7章，·拉丁美洲，阿兹特克历法与石雕",
+      "sentence_summary": "太阳石是1479年刻成的圆形玄武岩石盘，直径12英尺、重约24吨，中心为太阳神托纳蒂乌的脸，四周刻月份与日期符号，用途未定，最可能用于宗教活动。",
+      "description_zh": "太阳石（the Sun Stone）是阿兹特克人把精密历法刻于其上的巨大圆形玄武岩石料，1479年刻成并在特诺奇提特兰向公众展示。直径12英尺（源文写作3.657,6米），重约24吨。考古学家尚未确定具体用途，最可能是宗教活动。正中心刻太阳神托纳蒂乌（Tonatiuh）的脸，周围为月份与日期符号；太阳神周围四个矩形可能代表神话年表中的四个纪元。有学者认为是把特诺奇提特兰确立为世界中心，也可能是角斗士献祭的典礼祭台。[S1，L64]",
+      "description_en": "The Sun Stone is the large circular basalt carving on which the Aztecs recorded a precise calendar, cut in 1479 and publicly displayed at Tenochtitlan, twelve feet in diameter and about twenty-four tons in weight. Its purpose remains unsettled, most likely religious: the center bears the face of the sun god Tonatiuh, ringed by month and day signs, with four rectangles possibly standing for four eras of the mythic chronology. [S1, L64]",
+      "source_context": "源文以太阳石说明阿兹特克在石作与历法上的精密程度，并明确其用途尚未定论。",
+      "gaps": "源文未给石料产地、雕刻工具与工匠；用途列了三种可能，均未确证；直径换算「3.657,6米」标点异常，按原文照录。",
+      "confidence": "high",
+      "relations_note": "不建边：源文未给制作者，`creation` 缺 subject 端点。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "the Sun Stone",
+          "span": "L64",
+          "claim": "源文括注英文名。",
+          "scope": "entity_identity_only",
+          "quote": "即现今为人所知的太阳石（the Sun Stone）"
+        },
+        {
+          "name": "date",
+          "value": "1479年刻成。",
+          "span": "L64",
+          "claim": "源文给出刻成年代。",
+          "scope": "source_claim",
+          "quote": "太阳石刻成于1479年，并在特诺奇提特兰向公众展示"
+        },
+        {
+          "name": "material_medium",
+          "value": "圆形玄武岩石料。",
+          "span": "L64",
+          "claim": "源文给出材质与形制。",
+          "scope": "source_claim",
+          "quote": "一块巨大的圆形玄武岩石料"
+        },
+        {
+          "name": "dimensions",
+          "value": "直径12英尺（源文注3.657,6米）。",
+          "span": "L64",
+          "claim": "源文给出直径。",
+          "scope": "source_claim",
+          "quote": "太阳石直径12英尺（3.657,6米）"
+        },
+        {
+          "name": "mass",
+          "value": "约24吨。",
+          "span": "L64",
+          "claim": "源文给出重量。",
+          "scope": "source_claim",
+          "quote": "重约24吨"
+        },
+        {
+          "name": "visual_features",
+          "value": "中心为太阳神托纳蒂乌的脸，四周刻月份与日期符号，另有四个矩形可能代表四个纪元。",
+          "span": "L64",
+          "claim": "源文描述图像内容。",
+          "scope": "source_claim",
+          "quote": "太阳石正中心刻着阿兹特克人的太阳神托纳蒂乌（Tonatiuh）的脸，周围刻着一些代表月份和日期的符号"
+        },
+        {
+          "name": "cultural_context",
+          "value": "用途未定，最可能用于宗教活动；也可能是确立世界中心的宣示或献祭祭台。",
+          "span": "L64",
+          "claim": "源文列出用途的三种可能并说明未定。",
+          "scope": "interpretive_claim",
+          "quote": "考古学家目前仍没确定它的具体用途，但最有可能的是用于宗教活动"
+        }
+      ]
+    },
+    {
+      "slug": "aztec-pottery",
+      "candidate_id": "aztec-pottery-term",
+      "type": "term",
+      "title": "阿兹特克陶器",
+      "name_en": "Aztec pottery",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L66",
+      "location": "第7章，·拉丁美洲，阿兹特克日常器用",
+      "sentence_summary": "阿兹特克日常用具多为黏土制，家庭普遍有水罐与煮食陶锅，富裕人家另有盘碗高脚杯与可可壶；制陶不使用轮制，靠学徒制培养专家。",
+      "description_zh": "阿兹特克陶器是源文所述其最早日常用具的主要门类。每个家庭都有几件陶器，最普遍的是水罐和煮豆子、泡玉米的黏土锅；富裕人家还有盘子、碗、高脚杯和可可壶；圣殿里另有熏香炉、礼器和骨灰盒。阿兹特克人制器不采用轮制，虽轮制在世界各地广泛使用，他们对此一无所知。从学徒一点点学起的专家制作出精美陶器，如球形器身、长颈广口、带把手、棕红色表面刻装饰花纹的罐子。[S1，L66]",
+      "description_en": "Aztec pottery is the main class of earliest household ware in the source. Every household had several vessels, most commonly water jars and clay pots for beans and maize; wealthier homes also had plates, bowls, goblets, and cocoa pots, while temples used censers, ritual vessels, and ossuaries. The Aztecs did not use the potter's wheel, and specialists trained from apprenticeship produced fine wares such as the spherical-bodied jar with long neck, wide mouth, handle, and incised decoration. [S1, L66]",
+      "source_context": "源文用陶器说明阿兹特克工艺的日常基础，并点明其技术选择（不用轮制）。",
+      "gaps": "源文未给陶土处理、烧成温度与器型分类体系；「对此一无所知」是源文判断，非技术史定论。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "阿兹特克以黏土制作日常容器的陶作门类。",
+          "span": "L66",
+          "claim": "源文说明其材质与用途。",
+          "scope": "source_claim",
+          "quote": "阿兹特克人最早的日常用具由黏土制成"
+        },
+        {
+          "name": "characteristics",
+          "value": "不使用轮制技术；由从学徒做起的专家制作。",
+          "span": "L66",
+          "claim": "源文点明其技术特征与培养方式。",
+          "scope": "source_claim",
+          "quote": "阿兹特克人在制作容器等器物时并不采用轮制这种技术"
+        },
+        {
+          "name": "examples",
+          "value": "球形器身、长颈广口、带把手、棕红色表面刻装饰花纹的罐子。",
+          "span": "L66",
+          "claim": "源文举出一种精美器型。",
+          "scope": "source_claim",
+          "quote": "球形器身，长颈广口，带有把手，棕红色的容器表面刻有装饰花纹"
+        }
+      ]
+    },
+    {
+      "slug": "urpu",
+      "candidate_id": "urpu-term",
+      "type": "term",
+      "title": "乌尔普罐",
+      "name_en": "Urpu",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L68",
+      "location": "第7章，·拉丁美洲，印加陶器",
+      "sentence_summary": "Urpu是印加特有的陶罐，器身大而圆、长颈、低把手，用于生产运输玉米啤酒Chicba，底部尖突以便插入地面保持稳定。",
+      "description_zh": "Urpu 是源文所述印加特有的陶器形式：器身大、呈圆形、长颈、低把手。印加人用它生产、运输一种叫 Chicba 的玉米酿造啤酒。瓶下方是突出的尖底座，放进地面时能保持稳定。印加陶器常在器表刻绘几何图案，与其纺织品利用切割小方格形成图案的做法相通。[S1，L68]",
+      "description_en": "Urpu is the pottery form specific to the Inca in the source: large rounded body, long neck, low handles. It was used to produce and transport Chicba, a maize beer, and its pointed base kept it stable when set into the ground. Inca vessels were typically incised with geometric patterns, paralleling the cut-grid patterning of their textiles. [S1, L68]",
+      "source_context": "源文以 Urpu 说明印加陶器形制由发酵与运输的功能需求决定。",
+      "gaps": "源文未给容量、陶土配方与烧制方式；Chicba 的拼写与通行的 chicha 不同，按原文照录。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Urpu",
+          "span": "L68",
+          "claim": "源文给出原词。",
+          "scope": "entity_identity_only",
+          "quote": "Urpu是一种印加特有的陶器形式"
+        },
+        {
+          "name": "characteristics",
+          "value": "器身大、呈圆形、长颈、低把手，底部尖突。",
+          "span": "L68",
+          "claim": "源文描述形制。",
+          "scope": "source_claim",
+          "quote": "这种罐型器身大、呈圆形、长颈、低把手"
+        },
+        {
+          "name": "applications",
+          "value": "生产、运输玉米酿造的啤酒 Chicba；尖底插入地面保持稳定。",
+          "span": "L68",
+          "claim": "源文说明用途与放置方式。",
+          "scope": "source_claim",
+          "quote": "瓶子下方是突出的尖底座， 这样放进地面时能够保持稳定"
+        }
+      ]
+    },
+    {
+      "slug": "paccha",
+      "candidate_id": "paccha-term",
+      "type": "term",
+      "title": "帕查灌洒器",
+      "name_en": "Paccha",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L68",
+      "location": "第7章，·拉丁美洲，印加祭祀陶器",
+      "sentence_summary": "帕查是印加种植祭祀用的灌洒陶器，把玉米啤酒浇进土地祈求丰收；钩形部分、微型容器与玉米棒造型组合，象征种植、丰收与酿酒的循环。",
+      "description_zh": "帕查（源文写作 Paccba，另处作 Paccha）是另一种印加陶制品，是种植祭祀仪式中不可或缺的灌洒装置。人们用它把 Chicba 浇灌进土地，以这种方式祈祷来年丰收。瑞贝卡·斯通·米勒的研究描述了其逻辑精密的象征含义：钩子部分代表足犁，与 Urpu 类似的微型容器和一个玉米棒造型组合在一起，象征种植、丰收和酿酒三者的循环。[S1，L68]",
+      "description_en": "Paccha (given as Paccba in one place and Paccha in another) is an Inca ceramic pouring vessel indispensable to planting rituals: Chicba was poured into the earth to pray for the coming harvest. Rebecca Stone Miller's study explains its symbolism — a hook standing for the foot plow combined with a miniature Urpu-like vessel and a maize cob, together signifying the cycle of planting, harvest, and brewing. [S1, L68]",
+      "source_context": "源文以帕查说明印加陶器把农事循环编码进器物造型。",
+      "gaps": "源文对同一器名有两种拼写（Paccba / Paccha），二者是否同器未作说明；象征解读转引自米勒研究，非源文自创。",
+      "confidence": "medium",
+      "relations_note": "不建边：米勒的研究著作未在本章单独建卡，`creation` 端点缺失。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Paccba（同段另作 Paccha）。",
+          "span": "L68",
+          "claim": "源文给出原词及另一拼写。",
+          "scope": "entity_identity_only",
+          "quote": "Paccba是另一种印加的陶制品"
+        },
+        {
+          "name": "applications",
+          "value": "种植祭祀中的灌洒装置，把 Chicba 浇灌进土地祈求丰收。",
+          "span": "L68",
+          "claim": "源文说明其仪式用途。",
+          "scope": "source_claim",
+          "quote": "它是种植祭祀仪式中不可或缺的灌洒装置"
+        },
+        {
+          "name": "definition",
+          "value": "钩形部分代表足犁，与微型容器、玉米棒造型组合，象征种植、丰收与酿酒的循环。",
+          "span": "L68",
+          "claim": "源文转述米勒对该器象征结构的解读。",
+          "scope": "interpretive_claim",
+          "quote": "它们组合在一起象征着种植、丰收和酿酒三者的循环"
+        }
+      ]
+    },
+    {
+      "slug": "icipalli",
+      "candidate_id": "icipalli-term",
+      "type": "term",
+      "title": "伊西帕利高背椅",
+      "name_en": "Icipalli",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L68",
+      "location": "第7章，·拉丁美洲，阿兹特克王座",
+      "sentence_summary": "Icipalli 是阿兹特克制作的高背椅，用作皇帝蒙特苏马二世的宝座。",
+      "description_zh": "Icipalli 是源文所述阿兹特克人制作的一种高背椅，用作皇帝蒙特苏马二世（Emperor Moctezuma Ⅱ）的宝座。[S1，L68]",
+      "description_en": "Icipalli is the high-backed chair the Aztecs made, used as the throne of Emperor Moctezuma II. [S1, L68]",
+      "source_context": "源文在讲印加陶器时顺带提到这件阿兹特克坐具，是全章唯一一处阿兹特克家具。",
+      "gaps": "源文只给器名、形制类别与使用者，未给材质、尺寸与制作地；该句夹在印加陶器段中，属旁及而非专段。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Icipalli",
+          "span": "L68",
+          "claim": "源文给出原词。",
+          "scope": "entity_identity_only",
+          "quote": "叫作Icipalli的高背椅"
+        },
+        {
+          "name": "definition",
+          "value": "阿兹特克的高背椅，用作蒙特苏马二世的宝座。",
+          "span": "L68",
+          "claim": "源文说明其形制与使用者。",
+          "scope": "source_claim",
+          "quote": "用作皇帝蒙特苏马二世（Emperor MoctezumaⅡ）的宝座"
+        }
+      ]
+    },
+    {
+      "slug": "quipu",
+      "candidate_id": "quipu-term",
+      "type": "term",
+      "title": "基普结绳",
+      "name_en": "Quipu",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L70",
+      "location": "第7章，·拉丁美洲，印加记录工具",
+      "sentence_summary": "基普是印加用美洲驼或羊驼毛、棉纱捻织的彩色结绳记录工具，绳结数代表事项数，颜色可能承载非数值信息，由结绳官编织解码。",
+      "description_zh": "基普（Quipu）是源文所述印加文明最独特的工具，不由黏土、金属或其他硬质材料制成，而是用美洲驼或羊驼的毛或棉纱捻织出来的彩色结绳，帮助人们回忆发生过的一系列事情（图7.03）。绳结数量代表事情数量，不同颜色可能代表非数值类信息，含义仍需继续解读；最近有学者提出绳结可能也包含语义信息。编织、解码需专门专家「结绳官」（Quipucamayocs）。西班牙征服者毁掉这种工具，原因是它与印加宗教信仰相连，被视为皈依天主教的障碍。[S1，L70]",
+      "description_en": "Quipu is the Inca recording device made not of clay, metal, or other hard materials but of knotted cords twisted from llama or alpaca wool or cotton, in colors, used to recall sequences of events (fig. 7.03). Knot counts stand for the number of items, colors may carry non-numeric information, and some scholars now suggest semantic content. Specialists called quipucamayocs encoded and read them; the Spanish destroyed the devices because they were bound up with Inca religion. [S1, L70]",
+      "source_context": "源文把基普作为「非硬质材料的技术」提出，用来说明记录工具不限于文字。",
+      "gaps": "源文未给绳结编码规则、cord 数量与保存状况；语义信息一说标为「最近有学者提出」，未定论。",
+      "confidence": "high",
+      "relations_note": "不建边：无具名制作者。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Quipu",
+          "span": "L70",
+          "claim": "源文给出原词。",
+          "scope": "entity_identity_only",
+          "quote": "一种叫作Quipu的 结绳记事的记录工具"
+        },
+        {
+          "name": "definition",
+          "value": "用美洲驼或羊驼毛、棉纱捻织的彩色结绳记录工具。",
+          "span": "L70",
+          "claim": "源文给出材质与功能。",
+          "scope": "source_claim",
+          "quote": "它是由美洲驼或羊驼的毛或棉纱捻织出来的彩色结绳"
+        },
+        {
+          "name": "characteristics",
+          "value": "绳结数代表事项数，颜色可能代表非数值信息，含义仍待解读。",
+          "span": "L70",
+          "claim": "源文说明编码方式并注明未完全解读。",
+          "scope": "source_claim",
+          "quote": "绳结的数量代表了事情的数量，而不同的颜色可能代表了非数值类的信息"
+        },
+        {
+          "name": "related_terms",
+          "value": "结绳官（Quipucamayocs）负责编织与解码，并记录经济产出与人口。",
+          "span": "L70",
+          "claim": "源文说明专职人员及其职能。",
+          "scope": "source_claim",
+          "quote": "这些专家记录着经济产出，同时也对整个国家的人口进行统计"
+        }
+      ]
+    },
+    {
+      "slug": "quipucamayoc",
+      "candidate_id": "quipucamayoc-term",
+      "type": "term",
+      "title": "结绳官",
+      "name_en": "Quipucamayocs",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L70",
+      "location": "第7章，·拉丁美洲，印加记录专家",
+      "sentence_summary": "结绳官是印加编织与解读基普的专职专家，记录经济产出并对全国人口进行统计。",
+      "description_zh": "结绳官（Quipucamayocs）是源文所述印加专门编织、解码基普的专家。他们记录着经济产出，同时也对整个国家的人口进行统计。[S1，L70]",
+      "description_en": "Quipucamayocs are the Inca specialists who braided and decoded quipu, recording economic output and taking censuses of the whole realm. [S1, L70]",
+      "source_context": "源文用结绳官说明基普不是私人记事，而是国家行政工具。",
+      "gaps": "源文未给其人数、选拔方式与社会地位。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Quipucamayocs",
+          "span": "L70",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "他们被称为“结绳官”（Quipucamayocs）"
+        },
+        {
+          "name": "definition",
+          "value": "编织、解码基普的印加专职专家，兼记经济产出与人口统计。",
+          "span": "L70",
+          "claim": "源文说明其职能。",
+          "scope": "source_claim",
+          "quote": "编织、解码绳结需要特殊的专家"
+        }
+      ]
+    },
+    {
+      "slug": "maya-codex",
+      "candidate_id": "maya-codex-term",
+      "type": "term",
+      "title": "玛雅古抄本",
+      "name_en": "Codices",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L84",
+      "location": "第7章，土著人的手稿和手抄本",
+      "sentence_summary": "古抄本是玛雅人最早创造的带插画折叠书，用于记录社会；抄写员在 Huan 纸上绘插图与象形文字，大部分被征服者与教士销毁。",
+      "description_zh": "古抄本（Codices）是源文所述玛雅人第一次创造的带插画折叠书，用来记录他们的社会（图7.04）。公元5世纪左右，玛雅人开始制造一种叫 Huan 的纸张，抄写员把插图和象形文字绘在上面。一些学者称 Huan 纸比罗马纸更耐用、比埃及莎草纸更适合书写。阿兹特克人和印加人也绘制了相似的古抄本，大部分完成于西班牙入侵之前。征服者和教士认为其带有异教意味，销毁了大多数。[S1，L84]",
+      "description_en": "Codices are the illustrated folding books the Maya first created to record their society (fig. 7.04). Around the fifth century the Maya began making a paper called Huan on which scribes painted images and hieroglyphs; some scholars judge it more durable than Roman paper and better suited to writing than Egyptian papyrus. The Aztecs and Inca made similar codices, most pre-dating the Spanish invasion, and conquerors and clergy destroyed most as pagan. [S1, L84]",
+      "source_context": "源文以古抄本说明美洲本土已有书籍形态，印刷术传入之前存在成熟的图文记录传统。",
+      "gaps": "源文未给现存抄本数量与收藏地；「比罗马纸更耐用」是转述学者判断，未注出处。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Codices",
+          "span": "L84",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "如今我们称之为古抄本（Codices，图7.04）"
+        },
+        {
+          "name": "definition",
+          "value": "带插画的折叠书，用于记录社会。",
+          "span": "L84",
+          "claim": "源文给出形态与用途。",
+          "scope": "source_claim",
+          "quote": "玛雅人第一次创造了带插画的折叠书来记录他们的社会"
+        },
+        {
+          "name": "historical_context",
+          "value": "大部分完成于西班牙入侵前，多数被征服者与教士以异教为由销毁。",
+          "span": "L84",
+          "claim": "源文说明其年代下限与销毁原因。",
+          "scope": "source_claim",
+          "quote": "征服者和教士认为这些古抄本带有异教意味，于是销毁了大多数"
+        }
+      ]
+    },
+    {
+      "slug": "huan-paper",
+      "candidate_id": "huan-paper-term",
+      "type": "term",
+      "title": "Huan 纸",
+      "name_en": "Huan",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L84",
+      "location": "第7章，土著人的手稿和手抄本",
+      "sentence_summary": "Huan 是玛雅人约公元5世纪开始制造的纸张，抄写员在其上绘插图与象形文字，有学者认为它比罗马纸耐用、比莎草纸更适合书写。",
+      "description_zh": "Huan 是源文所述玛雅纸张。公元5世纪左右，玛雅人开始制造这种纸，抄写员将插图和象形文字绘在上面。一些学者称 Huan 纸较罗马纸张更耐用，纸面较埃及莎草纸更适合书写。[S1，L84]",
+      "description_en": "Huan is the Maya paper described in the source. Around the fifth century the Maya began making it, and scribes painted images and hieroglyphs on it; some scholars consider it more durable than Roman paper and its surface better suited to writing than Egyptian papyrus. [S1, L84]",
+      "source_context": "源文以 Huan 说明古抄本的物质基础，把造纸与书写放在同一段。",
+      "gaps": "源文未给纤维原料与制作工序；与中美洲常见的树皮纸（amate）是否同物未说明，不自行比附。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Huan",
+          "span": "L84",
+          "claim": "源文给出原词。",
+          "scope": "entity_identity_only",
+          "quote": "玛雅人开始制造一种叫作Huan的纸张"
+        },
+        {
+          "name": "historical_context",
+          "value": "约公元5世纪开始制造，供抄写员绘插图与象形文字。",
+          "span": "L84",
+          "claim": "源文给出起始年代与用途。",
+          "scope": "source_claim",
+          "quote": "公元5世纪左右，玛雅人开始制造一种叫作Huan的纸张，抄写员将插图和象形文字绘在上面"
+        }
+      ]
+    },
+    {
+      "slug": "bernardino-de-sahagun",
+      "candidate_id": "bernardino-de-sahagun-person",
+      "type": "person",
+      "title": "贝尔纳迪奥·德·萨哈贡",
+      "name_en": "Bernardino de Sahagun",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L94",
+      "location": "第7章，土著人的手稿和手抄本",
+      "sentence_summary": "萨哈贡（1499—1590）是方济会修士，用45年整理原生墨西哥文化，写成12章的《新西班牙风物通志》，全书以西班牙语与纳瓦特尔语手写并含2,000余幅本地艺术家绘制的版画。",
+      "description_zh": "贝尔纳迪奥·德·萨哈贡（Bernardino de Sahagun，1499—1590年）是源文所述方济会修士。他花费45年整理原生墨西哥文化，最终写成《新西班牙风物通志》（La Historia General de las Cosas de Nueva España）。全书分12章，有明显为西班牙入侵辩护的倾向，记录阿兹特克人的礼仪习俗、经济、文化及自然风貌；用西班牙语和纳瓦特尔语手写，含2,000余幅由当地艺术家绘制的原版版画（图7.05）。[S1，L94]",
+      "description_en": "Bernardino de Sahagun (1499–1590) is the Franciscan friar in the source who spent forty-five years compiling indigenous Mexican culture into the General History of the Things of New Spain. The twelve-book work, which clearly defends the Spanish invasion, records Aztec ritual, economy, culture, and natural history, written in Spanish and Nahuatl with more than two thousand images by local artists (fig. 7.05). [S1, L94]",
+      "source_context": "源文把萨哈贡作为殖民语境下「教士记录土著文化」的代表，与古阿曼·波马的本土视角并置。",
+      "gaps": "源文未给其生平细节与书的出版史；「45年」「12章」「2,000余幅」为源文数字，未注出处。",
+      "confidence": "high",
+      "relations_note": "萨哈贡→《新西班牙风物通志》在源文以「最终写成」表述，属 creator 语义；`creation` 的 range 含 work，第 7 章关系层建此边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1499—1590年。",
+          "span": "L94",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Bernardino de Sahagun, 1499—1590 年"
+        },
+        {
+          "name": "occupation",
+          "value": "方济会修士。",
+          "span": "L94",
+          "claim": "源文说明其教派身份。",
+          "scope": "source_claim",
+          "quote": "方济会修士贝尔纳迪奥·德·萨哈贡"
+        },
+        {
+          "name": "major_contributions",
+          "value": "花费45年整理原生墨西哥文化，写成《新西班牙风物通志》。",
+          "span": "L94",
+          "claim": "源文说明其工作量与成果。",
+          "scope": "source_claim",
+          "quote": "花费了 45 年整理原生墨西哥文化，最终写成《新西班牙风物通志》"
+        }
+      ]
+    },
+    {
+      "slug": "historia-general-de-nueva-espana",
+      "candidate_id": "historia-general-de-nueva-espana-work",
+      "type": "work",
+      "title": "新西班牙风物通志",
+      "name_en": "La Historia General de las Cosas de Nueva España",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L94、L132",
+      "location": "第7章，土著人的手稿和手抄本",
+      "sentence_summary": "《新西班牙风物通志》是萨哈贡用45年写成的12章著作，记录阿兹特克礼仪、经济、文化与自然，西班牙语与纳瓦特尔语双语手写，含2,000余幅本地艺术家版画。",
+      "description_zh": "《新西班牙风物通志》（La Historia General de las Cosas de Nueva España）是萨哈贡整理原生墨西哥文化的成果，分12个章节，有明显为西班牙入侵辩护的倾向。记录阿兹特克人的礼仪习俗、经济、文化以及自然风貌，全书用西班牙语和纳瓦特尔语（Nahautl）手写，包含2,000余幅由当地艺术家绘制的原版版画（图7.05）。图注标为16世纪中期临摹本。[S1，L94、L132]",
+      "description_en": "The General History of the Things of New Spain is Sahagun's twelve-book compilation of indigenous Mexican culture, openly defending the Spanish invasion while recording Aztec ritual, economy, culture, and natural history. It was written by hand in Spanish and Nahuatl and contains more than two thousand images by local artists (fig. 7.05), labeled in the caption as a mid-sixteenth-century copy. [S1, L94, L132]",
+      "source_context": "源文以此书说明殖民时期的民族志写作同时是文化保存与征服辩护。",
+      "gaps": "源文未给成书年份、原稿收藏地；图注说明所见为临摹本，非原稿。",
+      "confidence": "high",
+      "relations_note": "已由萨哈贡卡承载 creator 语义，本卡不重复建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `creator` 字段，创作者/委托关系只存在于关系层 `rel-sahagun-historia-general`（creation，direct）；作者/委托人信息保留在描述、来源引文与登记表 instances 中。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "La Historia General de las Cosas de Nueva España",
+          "span": "L94",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《新西班牙风物通志》（La Historia General de las Cosas de Nueva España）"
+        },
+        {
+          "name": "format",
+          "value": "12章；西班牙语与纳瓦特尔语手写；含2,000余幅本地艺术家绘制的原版版画。",
+          "span": "L94",
+          "claim": "源文给出结构与图文配置。",
+          "scope": "source_claim",
+          "quote": "全书用西班牙语和纳瓦特尔语（Nahautl）手写，包含了 2,000 余幅由当地艺术家绘制的原版版画"
+        },
+        {
+          "name": "cultural_context",
+          "value": "有明显为西班牙入侵辩护的倾向。",
+          "span": "L94",
+          "claim": "源文直陈其立场。",
+          "scope": "interpretive_claim",
+          "quote": "有明显为西班牙入侵辩护的倾向"
+        },
+        {
+          "name": "image_assets",
+          "value": "图 7.05 标为16世纪中期临摹本。",
+          "span": "L132",
+          "claim": "图注说明所见版本性质。",
+          "scope": "source_claim",
+          "quote": "图 7.05：贝尔纳迪奥·德·萨哈贡修士，《新西班牙风物通志》，墨西哥。16 世纪中期（临摹本）。"
+        }
+      ]
+    },
+    {
+      "slug": "felipe-guaman-poma",
+      "candidate_id": "felipe-guaman-poma-person",
+      "type": "person",
+      "title": "菲利佩·古阿曼·波马·德·阿亚拉",
+      "name_en": "Felipe Guaman Poma de Ayala",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L162、L96",
+      "location": "第7章，土著人的手稿和手抄本",
+      "sentence_summary": "古阿曼·波马（约1535—约1616）是土生土长的秘鲁人，以西班牙语写作1,200页《新历史与好政府》，含近400幅全页插图，强烈批判西班牙人对殖民地人民的虐待。",
+      "description_zh": "菲利佩·古阿曼·波马·德·阿亚拉（Felipe Guaman Poma de Ayala，约1535—约1616年）是源文所述土生土长的秘鲁人。其著作《新历史与好政府》以编年形式记载安第斯山地区从起源到早期西班牙统治的历史，强烈批判西班牙人虐待殖民地人民。他用西班牙语创作了1,200页散文，部分章节使用盖丘亚语（Quechua）；为在每页呈现尽量多内容而用小字体，章节之间改用大号字体（有时花体）以制造戏剧化效果。近400幅原版全页插图置于手抄文本中，不少刻画了征服者的暴行。[S1，L162、L96]",
+      "description_en": "Felipe Guaman Poma de Ayala (c. 1535–c. 1616) is the native Peruvian in the source whose Nueva coronica i buen gobierno chronicles the Andes from origins to early Spanish rule and sharply condemns Spanish abuse of the colonized. He wrote 1,200 pages of Spanish prose, some chapters in Quechua, using small type to fit as much as possible per page and large or ornamental type between chapters for dramatic effect, with nearly four hundred full-page drawings, many depicting Spanish atrocities. [S1, L162, L96]",
+      "source_context": "源文把古阿曼·波马与萨哈贡并置，说明同一段历史存在殖民者视角与本土视角两种书写。",
+      "gaps": "源文未给其生平、教育背景与手稿的收藏地；原文人名在 L96 与 L162 被书影切断，生卒年只在 L162 给出。",
+      "confidence": "high",
+      "relations_note": "古阿曼·波马→《新历史与好政府》以「他的著作」表述，`creation` 语义明确，第 7 章关系层建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1535—约1616年。",
+          "span": "L162",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Guamán Poma de Ayala，约1535—约1616年）"
+        },
+        {
+          "name": "nationality",
+          "value": "土生土长的秘鲁人。",
+          "span": "L162",
+          "claim": "源文说明其出身。",
+          "scope": "source_claim",
+          "quote": "是土生土长的秘鲁人"
+        },
+        {
+          "name": "major_contributions",
+          "value": "著《新历史与好政府》，1,200页散文，含近400幅全页插图，批判西班牙虐待殖民地人民。",
+          "span": "L162",
+          "claim": "源文概括其著作规模与立场。",
+          "scope": "source_claim",
+          "quote": "作者用西班牙语创作了1,200页的散文，一些章节还使用了印加的盖丘亚语（Quechua）"
+        }
+      ]
+    },
+    {
+      "slug": "nueva-coronica-y-buen-gobierno",
+      "candidate_id": "nueva-coronica-y-buen-gobierno-work",
+      "type": "work",
+      "title": "新历史与好政府",
+      "name_en": "El primer nueva corónica y buen gobierno",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L162、L76",
+      "location": "第7章，土著人的手稿和手抄本",
+      "sentence_summary": "《新历史与好政府》是古阿曼·波马以西班牙语（部分盖丘亚语）写成的编年史，约1587年成书，含近400幅全页插图，图7.03 的基普图即出自此书。",
+      "description_zh": "《新历史与好政府》（El primer nueva corónica y buen gobierno）是古阿曼·波马·德·阿亚拉的著作，以编年形式记载安第斯山地区从起源到早期西班牙统治的历史，强烈批判西班牙人虐待殖民地人民。作者用西班牙语写了1,200页散文，部分章节使用盖丘亚语；近400幅原版全页插图置于手抄文本中。图7.03 的基普图即摘自该书，标为约1587年，古阿曼·波马绘图。[S1，L162、L76]",
+      "description_en": "El primer nueva corónica y buen gobierno is Guaman Poma de Ayala's chronicle of the Andes from origins to early Spanish rule, sharply critical of Spanish abuse. Written in 1,200 pages of Spanish prose with some Quechua chapters, it embeds nearly four hundred full-page drawings; the quipu illustration in fig. 7.03 is taken from it, dated about 1587 and drawn by Guaman Poma. [S1, L162, L76]",
+      "source_context": "源文用该书说明插图手稿如何同时承担史料记录与政治控诉。",
+      "gaps": "源文未给完整书名原文的统一写法（L162 作《新历史与好政府》，L76 图注作《新历史与好政府》并附西文），未给收藏地。",
+      "confidence": "high",
+      "relations_note": "已由古阿曼·波马卡承载 creator 语义，本卡不重复建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `creator` 字段，创作者/委托关系只存在于关系层 `rel-guaman-poma-nueva-coronica`（creation，direct_with_generalization）；作者/委托人信息保留在描述、来源引文与登记表 instances 中。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "El primer nueva corónica y buen gobierno（图注转写，含原文拼写 corónicay）。",
+          "span": "L76",
+          "claim": "图注给出西文书名。",
+          "scope": "entity_identity_only",
+          "quote": "《新历史与好政府》（El primer nueva corónicay buen gobierno）"
+        },
+        {
+          "name": "date",
+          "value": "约1587年（据图 7.03 图注）。",
+          "span": "L76",
+          "claim": "图注给出年代。",
+          "scope": "source_claim",
+          "quote": "图 7.03: Quipu，摘自《新历史与好政府》（El primer nueva corónicay buen gobierno），约 1587 年。"
+        },
+        {
+          "name": "visual_features",
+          "value": "含近400幅原版全页插图，不少刻画西班牙征服者的暴行。",
+          "span": "L162",
+          "claim": "源文说明插图数量与题材。",
+          "scope": "source_claim",
+          "quote": "古阿曼·波马将近400幅原版的全页插图置于手抄文本中，其中不少刻画了西班牙征服者的暴行"
+        }
+      ]
+    },
+    {
+      "slug": "colonial-craft-guilds-latin-america",
+      "candidate_id": "colonial-craft-guilds-latin-america-term",
+      "type": "term",
+      "title": "西属美洲殖民地手工艺行会",
+      "name_en": "colonial Spanish American craft guilds",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L80",
+      "location": "第7章，·拉丁美洲，殖民时期工匠组织",
+      "sentence_summary": "西属美洲殖民地行会吸收土著、非洲与混血工匠，但这些工匠没有机会升任主事；殖民公司买来非洲奴隶训练后再由其在工坊培训印第安学徒。",
+      "description_zh": "西属美洲殖民地手工艺行会是源文所述殖民时期的工匠组织。在西班牙占领期间，一部分印第安和混血工匠为西班牙人制造手工艺品，土著人仍不断制造满足自己生活的陶器、衣物和日常用品。为提高效率，殖民公司从征服者手上买来大批非洲奴隶并训练，这些奴隶又在工坊中培训大量印第安学徒，于是能讲西班牙语并谙熟西班牙贸易的土著人、非洲人和混血工匠越来越多。殖民地行会吸收这些当地工匠，但他们没有机会升任主事。[S1，L80]",
+      "description_en": "Colonial Spanish American craft guilds are the guild organization described in the source. Under Spanish rule some indigenous and mestizo artisans produced goods for the Spanish while natives continued making pottery, clothing, and utensils for themselves; colonial companies bought and trained African slaves who in turn trained indigenous apprentices, producing growing numbers of Spanish-speaking artisans. The guilds absorbed these local craftsmen but denied them advancement to master. [S1, L80]",
+      "source_context": "源文用行会说明殖民地的技艺传递链条与等级天花板。",
+      "gaps": "源文未给行会数量、章程与地域差异；「没有机会升任主事」是源文的概括判断。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "殖民地西班牙手工艺行会，吸收土著、非洲与混血工匠但不许其升任主事。",
+          "span": "L80",
+          "claim": "源文说明行会的吸纳范围与等级限制。",
+          "scope": "source_claim",
+          "quote": "殖民地的西班牙手工艺行会吸收这些当地的工匠，但他们没有机会升任主事"
+        },
+        {
+          "name": "historical_context",
+          "value": "殖民公司买来非洲奴隶训练后，由其在工坊培训印第安学徒。",
+          "span": "L80",
+          "claim": "源文说明技艺传递的链条。",
+          "scope": "source_claim",
+          "quote": "这些非洲奴隶反过来又会在工坊中培训大量的印第安学徒"
+        }
+      ]
+    },
+    {
+      "slug": "juan-cromberger",
+      "candidate_id": "juan-cromberger-person",
+      "type": "person",
+      "title": "胡安·克伦伯格",
+      "name_en": "Juan Cromberger",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L166",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "克伦伯格是塞维利亚印刷商，1538年在墨西哥成立新大陆第一家印刷企业，与改名为胡安·帕布洛的佩奥利签约经营，1540年去世。",
+      "description_zh": "胡安·克伦伯格（Juan Cromberger）是源文所述塞维利亚印刷商。1538年他成立墨西哥地区也是新大陆的第一家印刷企业，并与之后改名为胡安·帕布洛（Juan Pablos）的乔瓦尼·佩奥利（Giovanni Paoli）签订合约一起经营公司。克伦伯格于1540年去世，但帕布洛在1545年前的所有早期出版物上仍沿用原公司名。[S1，L166]",
+      "description_en": "Juan Cromberger is the Seville printer who in 1538 established the first printing enterprise in Mexico and the New World, contracting Giovanni Paoli — later renamed Juan Pablos — to run the firm jointly. Cromberger died in 1540, but Pablos kept the original imprint on all early publications until 1545. [S1, L166]",
+      "source_context": "源文以克伦伯格—帕布洛的合约说明印刷术传入美洲的组织形式是跨大西洋的商业安排。",
+      "gaps": "源文未给其生年、在塞维利亚的既有规模与合约条款。",
+      "confidence": "high",
+      "relations_note": "克伦伯格与「卡萨·德·胡安·克伦伯格」出版公司同名，但源文说的是公司以其名命名并由帕布洛建立，故不建 creation 边（建立者与命名来源不同一）。",
+      "fields": [
+        {
+          "name": "nationality",
+          "value": "塞维利亚（西班牙）。",
+          "span": "L166",
+          "claim": "源文称其为塞维利亚的印刷商。",
+          "scope": "source_claim",
+          "quote": "塞维利亚的印刷商胡安·克伦伯格（Juan Cromberger）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1538年成立墨西哥与新大陆第一家印刷企业。",
+          "span": "L166",
+          "claim": "源文给出年份与地位。",
+          "scope": "source_claim",
+          "quote": "1538年，塞维利亚的印刷商胡安·克伦伯格（Juan Cromberger）成立了墨西哥地区也是新大陆的第一家印刷企业"
+        },
+        {
+          "name": "birth_death",
+          "value": "1540年去世（生年未载）。",
+          "span": "L166",
+          "claim": "源文只给卒年。",
+          "scope": "basic_fact",
+          "quote": "克伦伯格于1540年去世"
+        }
+      ]
+    },
+    {
+      "slug": "juan-pablos",
+      "candidate_id": "juan-pablos-person",
+      "type": "person",
+      "title": "胡安·帕布洛",
+      "name_en": "Juan Pablos",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L166",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "帕布洛原名乔瓦尼·佩奥利，1539年末抵墨西哥，建立卡萨·德·胡安·克伦伯格出版公司，次年发行新大陆第一部书《成人手艺指南》。",
+      "description_zh": "胡安·帕布洛（Juan Pablos）原名乔瓦尼·佩奥利（Giovanni Paoli），是源文所述与克伦伯格签约经营公司的印刷商。他于1539年末抵墨西哥，建立名为卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger）的出版公司，并在次年发行第一部书《成人手艺指南》（Manual de Adultos，图7.06）。克伦伯格1540年去世后，帕布洛在1545年前的所有早期出版物上仍沿用原公司名。[S1，L166]",
+      "description_en": "Juan Pablos, born Giovanni Paoli, is the printer who contracted with Cromberger to run the firm. He reached Mexico in late 1539, established the Casa de Juan Cromberger, and issued the first book the following year, the Manual de Adultos (fig. 7.06); after Cromberger's death in 1540 he kept the original imprint until 1545. [S1, L166]",
+      "source_context": "源文以帕布洛说明印刷术落地美洲的实际执行者是跨国受聘的技工。",
+      "gaps": "源文未给其生卒年与在塞维利亚的学艺经历；「次年」指1539年末之后，源文未明写1540。",
+      "confidence": "high",
+      "relations_note": "帕布洛→《成人手艺指南》在源文以「发行了第一部书」表述，属印制/发行而非创作，16 条谓词无「出版/印制」项，故不建边（第 6 章已登记同一缺口）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Giovanni Paoli，后改名 Juan Pablos。",
+          "span": "L166",
+          "claim": "源文给出原名与改名。",
+          "scope": "source_claim",
+          "quote": "之后改名为胡安·帕布洛（Juan Pablos）的乔瓦尼·佩奥利（Giovanni Paoli）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1539年末抵墨西哥，建立卡萨·德·胡安·克伦伯格出版公司，次年发行《成人手艺指南》。",
+          "span": "L166",
+          "claim": "源文说明其到任与首批出版物。",
+          "scope": "source_claim",
+          "quote": "帕布洛于1539年末抵墨，建立了名为卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger，详见第六章）的出版公司"
+        }
+      ]
+    },
+    {
+      "slug": "casa-de-juan-cromberger",
+      "candidate_id": "casa-de-juan-cromberger-institution",
+      "type": "institution",
+      "title": "卡萨·德·胡安·克伦伯格",
+      "name_en": "Casa de Juan Cromberger",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L166",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "卡萨·德·胡安·克伦伯格是1539年末在墨西哥城建立的出版公司，新大陆第一家印刷企业，1545年前一直沿用克伦伯格之名。",
+      "description_zh": "卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger）是源文所述出版公司，由胡安·帕布洛于1539年末在墨西哥城建立。公司设立在墨西哥城，而仅仅18年前这里还是阿兹特克首都特诺奇提特兰。公司在次年发行第一部书《成人手艺指南》；克伦伯格1540年去世后，帕布洛在1545年前的所有早期出版物上仍沿用该公司名。[S1，L166]",
+      "description_en": "The Casa de Juan Cromberger is the publishing firm Juan Pablos established in Mexico City in late 1539, the first printing enterprise in the New World, located where Tenochtitlan had been the Aztec capital only eighteen years earlier. It issued the Manual de Adultos the next year, and Pablos kept the name on all early publications until 1545 despite Cromberger's death in 1540. [S1, L166]",
+      "source_context": "源文用这家公司说明印刷业在美洲的起点与其跨洋资本来源。",
+      "gaps": "源文未给公司规模、设备来源与存续终点；「详见第六章」指向本章之外的叙述，本库第 6 章未建同名卡。",
+      "confidence": "high",
+      "relations_note": "不建边：源文未表述公司与具体作品的 creation 关系（「发行」属印制/出版，谓词缺口）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Casa de Juan Cromberger。",
+          "span": "L166",
+          "claim": "源文给出公司名原文。",
+          "scope": "entity_identity_only",
+          "quote": "名为卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger，详见第六章）的出版公司"
+        },
+        {
+          "name": "location",
+          "value": "墨西哥城（原阿兹特克首都特诺奇提特兰）。",
+          "span": "L166",
+          "claim": "源文给出所在地及其历史层次。",
+          "scope": "source_claim",
+          "quote": "该公司设立在墨西哥城， 仅仅18年前，这里还是阿兹特克的首都特诺奇提特兰"
+        },
+        {
+          "name": "active_period",
+          "value": "1539年末建立；公司名沿用至1545年前。",
+          "span": "L166",
+          "claim": "源文给出建立时间与名称沿用下限。",
+          "scope": "source_claim",
+          "quote": "但是帕布洛在1545年前的所有早期出版物上仍沿用了之前的公司名字"
+        }
+      ]
+    },
+    {
+      "slug": "manual-de-adultos",
+      "candidate_id": "manual-de-adultos-publication",
+      "type": "publication",
+      "title": "成人手艺指南",
+      "name_en": "Manual de Adultos",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L166",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "《成人手艺指南》是卡萨·德·胡安·克伦伯格在1539年末之后发行的第一部书，也是新大陆最早印制的书籍之一。",
+      "description_zh": "《成人手艺指南》（Manual de Adultos）是源文所述卡萨·德·胡安·克伦伯格在建立后次年发行的第一部书（图7.06）。源文把它作为新大陆印刷业的起点标志。[S1，L166]",
+      "description_en": "The Manual de Adultos is the first book issued by the Casa de Juan Cromberger the year after its establishment (fig. 7.06), and the source treats it as the marker of the New World's printing beginning. [S1, L166]",
+      "source_context": "源文用这部书说明印刷术传入美洲首先服务于宗教读本。",
+      "gaps": "源文未给其具体出版年、篇幅、语言与存世情况；「次年」未换算为具体年份。",
+      "confidence": "high",
+      "relations_note": "不建边：出版者→印本属谓词缺口（16 条无「出版/印制」项）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Manual de Adultos",
+          "span": "L166",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《成人手艺指南》（Manual de Adultos，图7.06）"
+        },
+        {
+          "name": "publication_place",
+          "value": "墨西哥城。",
+          "span": "L166",
+          "claim": "源文说明其印制地（公司所在地）。",
+          "scope": "source_claim",
+          "quote": "并在次年发行了第一部书《成人手艺指南》"
+        },
+        {
+          "name": "impact",
+          "value": "被源文视为新大陆早期出版物之首。",
+          "span": "L166",
+          "claim": "源文以「第一部书」定位。",
+          "scope": "source_claim",
+          "quote": "并在次年发行了第一部书"
+        }
+      ]
+    },
+    {
+      "slug": "antonio-de-espinosa",
+      "candidate_id": "antonio-de-espinosa-person",
+      "type": "person",
+      "title": "安东尼奥·德·埃斯皮诺萨",
+      "name_en": "Antonio de Espinosa",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L168",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "埃斯皮诺萨（卒于1630年）是塞维利亚铸字工，为帕布洛设计新字样，是墨西哥真正制造铅字的第一人，后自营出版社并在设计与发行量上超过原公司。",
+      "description_zh": "安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa，生年不详—1630年）是源文所述来自塞维利亚的铸字工，也是墨西哥真正制造铅字的第一人。他为胡安·帕布洛设计了新的字样，帮助提高其第一批出版物的质量。他最终自营出版社，在出版物设计和发行量方面都超过了之前供职的公司。[S1，L168]",
+      "description_en": "Antonio de Espinosa (d. 1630), a typefounder from Seville, is the first person in Mexico to actually manufacture metal type. He designed new letterforms for Juan Pablos, improving the quality of his first publications, and eventually ran his own press, surpassing his former employer in design and print runs. [S1, L168]",
+      "source_context": "源文以埃斯皮诺萨说明美洲印刷业从进口活字转向本地铸字。",
+      "gaps": "源文未给其生年、铸字设备来源与字样名称。",
+      "confidence": "high",
+      "relations_note": "埃斯皮诺萨→莫利纳《西墨双语词典》的关系是「处理书中标题首字母」，属印制加工而非创作，不建 creation 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "生年不详—1630年。",
+          "span": "L168",
+          "claim": "源文括注卒年。",
+          "scope": "basic_fact",
+          "quote": "Antonio de Espinosa, 生年不详—1630 年"
+        },
+        {
+          "name": "occupation",
+          "value": "铸字工。",
+          "span": "L168",
+          "claim": "源文说明其职业。",
+          "scope": "source_claim",
+          "quote": "来自塞维利亚的铸字工安东尼奥·德·埃斯皮诺萨"
+        },
+        {
+          "name": "major_contributions",
+          "value": "墨西哥真正制造铅字的第一人；为帕布洛设计新字样；后自营出版社。",
+          "span": "L168",
+          "claim": "源文给出其技术地位与经历。",
+          "scope": "source_claim",
+          "quote": "墨西哥真正制造铅字的第一人是来自塞维利亚的铸字工安东尼奥·德·埃斯皮诺萨"
+        }
+      ]
+    },
+    {
+      "slug": "alonso-de-molina",
+      "candidate_id": "alonso-de-molina-person",
+      "type": "person",
+      "title": "阿隆索·德·莫利纳",
+      "name_en": "Alonso de Molina",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L168",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "莫利纳是1571年《西墨双语词典》的作者，该书标题首字母用罗马字体、正文用哥特体，可能受德国字体设计启发。",
+      "description_zh": "阿隆索·德·莫利纳（Alonso de Molina）是源文所述1571年《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano）的作者。埃斯皮诺萨在处理该书标题首字母时使用罗马字体，围绕插图的正文使用圆润的哥特字体，这可能受德国字体设计启发；这种形式在欧洲的《圣经》和其他宗教读本中常被采用。[S1，L168]",
+      "description_en": "Alonso de Molina is the author of the 1571 Vocabulario en Lengua Castellana y Mexicano. Espinosa set its title initials in roman and the text around the illustrations in a rounded gothic, possibly following German type design — a pattern common in European Bibles and devotional books. [S1, L168]",
+      "source_context": "源文用这部词典说明美洲印本的字体选择沿用了欧洲宗教书的惯例。",
+      "gaps": "源文未给其生卒年、教职与词典篇幅。",
+      "confidence": "high",
+      "relations_note": "莫利纳→《西墨双语词典》以「1571年的」表述，作者关系明确，`creation` 的 range 含 publication，第 7 章关系层建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "《西墨双语词典》的作者（源文未给其他身份）。",
+          "span": "L168",
+          "claim": "源文只以著作归属标识其人。",
+          "scope": "source_claim",
+          "quote": "阿隆索·德·莫利纳（Alonso de Molina）1571 年的《西墨双语词典》"
+        },
+        {
+          "name": "representative_works",
+          "value": "《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano），1571年。",
+          "span": "L168",
+          "claim": "源文给出书名、年份与西文书名。",
+          "scope": "source_claim",
+          "quote": "《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano）"
+        }
+      ]
+    },
+    {
+      "slug": "vocabulario-lengua-castellana-mexicano",
+      "candidate_id": "vocabulario-lengua-castellana-mexicano-publication",
+      "type": "publication",
+      "title": "西墨双语词典",
+      "name_en": "Vocabulario en Lengua Castellana y Mexicano",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L168",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "《西墨双语词典》是莫利纳1571年所著双语词典，埃斯皮诺萨为其排版，标题首字母用罗马体、正文用哥特体。",
+      "description_zh": "《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano）是莫利纳1571年的著作。埃斯皮诺萨在处理书中标题首字母时使用了罗马字体，围绕插图的正文使用圆润的哥特字体，这也许受到德国字体设计的启发；这种形式在欧洲的《圣经》和其他宗教读本中常被采用。[S1，L168]",
+      "description_en": "The Vocabulario en Lengua Castellana y Mexicano is Molina's 1571 bilingual dictionary, set by Espinosa with roman title initials and a rounded gothic for the body text around illustrations, possibly after German models — a convention common in European Bibles and devotional books. [S1, L168]",
+      "source_context": "源文用该书的排版说明字体层级在欧洲与美洲印本之间的延续。",
+      "gaps": "源文未给词典的收词量、版式尺寸与存世版本。",
+      "confidence": "high",
+      "relations_note": "不建边：排版者是印制角色，非 creator；不硬套 `creation`。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，创作者/委托关系只存在于关系层 `rel-molina-vocabulario`（creation，inferred_attributive）；作者/委托人信息保留在描述、来源引文与登记表 instances 中。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Vocabulario en Lengua Castellana y Mexicano",
+          "span": "L168",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1571年。",
+          "span": "L168",
+          "claim": "源文给出年份。",
+          "scope": "source_claim",
+          "quote": "1571 年的《西墨双语词典》"
+        },
+        {
+          "name": "publication_type",
+          "value": "西班牙语—纳瓦特尔语双语词典。",
+          "span": "L168",
+          "claim": "源文由「双语」与两语名点明类型。",
+          "scope": "source_claim",
+          "quote": "《西墨双语词典》"
+        }
+      ]
+    },
+    {
+      "slug": "pedro-ocharte",
+      "candidate_id": "pedro-ocharte-person",
+      "type": "person",
+      "title": "佩德罗·欧恰特",
+      "name_en": "Pedro Ocharte",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L168",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "欧恰特（卒于1592年）是帕布洛的女婿，1549年前后从法国到墨西哥，1563—1592年间出版宗教与世俗书籍，其子梅尔吉奥继承出版事业。",
+      "description_zh": "佩德罗·欧恰特（Pedro Ocharte，生年不详—1592年）是源文所述与胡安·帕布洛有关的第二个印刷商，也是其女婿。他在1549年前后从法国来到墨西哥，1563—1592年间出版了一系列宗教和世俗书籍。他去世后，儿子梅尔吉奥（Melchoir，1571—约1616年）继承了在墨西哥的出版事业。[S1，L168]",
+      "description_en": "Pedro Ocharte (d. 1592), Pablos's son-in-law, is the second printer associated with Juan Pablos in the source. He came to Mexico from France around 1549 and published religious and secular books between 1563 and 1592; his son Melchoir (1571–c. 1616) inherited the business. [S1, L168]",
+      "source_context": "源文以欧恰特父子的接续说明美洲印刷业很快形成家族传承。",
+      "gaps": "源文未给其生年、在法国的学艺背景与出版书目。",
+      "confidence": "high",
+      "relations_note": "不建边：其出版物未在本章逐种建卡。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "生年不详—1592年。",
+          "span": "L168",
+          "claim": "源文括注卒年。",
+          "scope": "basic_fact",
+          "quote": "Pedro Ocharte，生年不详—1592 年"
+        },
+        {
+          "name": "occupation",
+          "value": "印刷商，帕布洛的女婿。",
+          "span": "L168",
+          "claim": "源文说明其身份与亲属关系。",
+          "scope": "source_claim",
+          "quote": "与胡安·帕布洛有关的第二个印刷商是他的女婿佩德罗·欧恰特"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1549年前后自法国抵墨西哥；1563—1592年间出版宗教与世俗书籍。",
+          "span": "L168",
+          "claim": "源文给出迁移时间与出版时段。",
+          "scope": "source_claim",
+          "quote": "在 1563—1592 年间，欧恰特出版了一系列宗教和世俗书籍"
+        }
+      ]
+    },
+    {
+      "slug": "antonio-ricardo",
+      "candidate_id": "antonio-ricardo-person",
+      "type": "person",
+      "title": "安东尼奥·里卡多",
+      "name_en": "Antonio Ricardo",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L170",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "里卡多（1532—约1605/1606）是意大利都灵印刷商，1584年在利马成立南美洲第一家出版社，此前在墨西哥城与欧恰特共事。",
+      "description_zh": "安东尼奥·里卡多（Antonio Ricardo，1532—约1605/1606年）是源文所述来自意大利都灵的印刷商。1584年南美洲第一家出版社在秘鲁利马（Lima）成立，印刷商即里卡多；此前他在墨西哥城与佩德罗·欧恰特一起工作。其第一份出版物很可能是有关历法修订的皇家公告，之后出版了一系列宗教和世俗读物。[S1，L170]",
+      "description_en": "Antonio Ricardo (1532–c. 1605/1606), a printer from Turin, established South America's first press at Lima in 1584, having previously worked with Pedro Ocharte in Mexico City. Its first publication was most likely a royal proclamation on calendar reform, followed by religious and secular works. [S1, L170]",
+      "source_context": "源文以里卡多的迁移路线说明印刷业从墨西哥向秘鲁扩散。",
+      "gaps": "源文未给其卒年确切年份与在利马的存续时间。",
+      "confidence": "high",
+      "relations_note": "不建边：其在利马出版的公告与读物未建卡。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1532—约1605/1606年。",
+          "span": "L170",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Antonio Ricardo, 1532—约1605/1606年"
+        },
+        {
+          "name": "birthplace",
+          "value": "意大利都灵。",
+          "span": "L170",
+          "claim": "源文说明其籍贯。",
+          "scope": "source_claim",
+          "quote": "印刷商是意大利都灵的安东尼奥·里卡多"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1584年在利马成立南美洲第一家出版社。",
+          "span": "L170",
+          "claim": "源文给出年份与地位。",
+          "scope": "source_claim",
+          "quote": "1584年，南美洲的第一家出版社成立于秘鲁的利马（Lima）"
+        }
+      ]
+    },
+    {
+      "slug": "jesuit-press-paraguay",
+      "candidate_id": "jesuit-press-paraguay-institution",
+      "type": "institution",
+      "title": "耶稣会巴拉圭印刷所",
+      "name_en": "Jesuit press in Paraguay",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L172",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "耶稣会约1705年在巴拉圭成立出版社，设备完全手工制造，瓜拉尼印第安人在神父指导下建木版印刷厂，用木刻活字与雕版印书。",
+      "description_zh": "耶稣会巴拉圭印刷所是源文所述约1705年前后在巴拉圭成立的出版社。设备完全由手工制造；在耶稣会神父指导下，瓜拉尼（Guarani）印第安人修建了一座木版印刷厂，用木刻的活字和雕版制作装饰插图、印刷图书。源文另记耶稣会1738年在哥伦比亚设印刷厂，约1764年在阿根廷科尔多瓦设另一家。[S1，L172]",
+      "description_en": "The Jesuit press in Paraguay was established around 1705 with equipment made entirely by hand. Under Jesuit supervision Guarani Indians built a wooden press, using carved wooden type and blocks for decorative illustrations and books. The source also records Jesuit presses at Colombia in 1738 and Cordoba, Argentina, around 1764. [S1, L172]",
+      "source_context": "源文用这处印刷所说明美洲印刷技术的另一种路径：无金属活字，以木刻代替。",
+      "gaps": "源文未给印刷所名称、存续年限与印书目录；「约1705年」是估算。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "约1705年前后。",
+          "span": "L172",
+          "claim": "源文给出估算年份。",
+          "scope": "source_claim",
+          "quote": "1705年前后，他们在巴拉圭成立了一家出版社，设备完全由手工制造"
+        },
+        {
+          "name": "location",
+          "value": "巴拉圭。",
+          "span": "L172",
+          "claim": "源文给出所在地。",
+          "scope": "source_claim",
+          "quote": "他们在巴拉圭成立了一家出版社"
+        },
+        {
+          "name": "functions",
+          "value": "由瓜拉尼印第安人建木版印刷厂，用木刻活字与雕版印制插图与图书。",
+          "span": "L172",
+          "claim": "源文说明其生产方式。",
+          "scope": "source_claim",
+          "quote": "瓜拉尼（Guarani）印第安人修建了一座木版印刷厂，用木刻的活字和雕版制作装饰插图、印刷图书"
+        }
+      ]
+    },
+    {
+      "slug": "antonio-izidoro-da-fonseca",
+      "candidate_id": "antonio-izidoro-da-fonseca-person",
+      "type": "person",
+      "title": "安东尼奥·伊西多尔·达·丰塞卡",
+      "name_en": "Antônio Izidoro da Fonseca",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L174",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "丰塞卡（1728—约1760）是葡萄牙印刷商，1747年在里约热内卢成立印刷社，为巴西第一个有据可查的出版机构。",
+      "description_zh": "安东尼奥·伊西多尔·达·丰塞卡（Antônio Izidoro da Fonseca，1728—约1760年）是源文所述葡萄牙印刷商。1747年他在里约热内卢成立了一家印刷社，是巴西第一个有据可查的出版机构。源文另记巴西第一座印刷厂设在北部累西腓（Recife），但印刷商名字已无从考证，唯一文献记录是一份以葡萄牙国王名义签署的出版禁令。[S1，L174]",
+      "description_en": "Antonio Izidoro da Fonseca (1728–c. 1760), a Portuguese printer, established a press at Rio de Janeiro in 1747, the first documented publishing institution in Brazil. The source also notes that Brazil's first printing house was at Recife, but its printer is unknown, evidenced only by a publishing ban signed in the Portuguese king's name. [S1, L174]",
+      "source_context": "源文用两处巴西印刷机构说明殖民地印刷受王室禁令约束、存续不稳。",
+      "gaps": "源文未给其印刷社的出版物与关闭原因。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1728—约1760年。",
+          "span": "L174",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Antônio Izidoro da Fonseca, 1728—约1760年"
+        },
+        {
+          "name": "nationality",
+          "value": "葡萄牙。",
+          "span": "L174",
+          "claim": "源文称其为葡萄牙印刷商。",
+          "scope": "source_claim",
+          "quote": "葡萄牙印刷商安东尼奥·伊西多尔·达·丰塞卡"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1747年在里约热内卢成立印刷社，为巴西第一个有据可查的出版机构。",
+          "span": "L174",
+          "claim": "源文给出年份与地位。",
+          "scope": "source_claim",
+          "quote": "它是巴西第一个有据可查的出版机构"
+        }
+      ]
+    },
+    {
+      "slug": "carlos-habre",
+      "candidate_id": "carlos-habre-person",
+      "type": "person",
+      "title": "卡洛斯·哈布雷",
+      "name_en": "Carlos Habré",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L174",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "哈布雷是古巴第一位可考的印刷商，生于佛兰德，其第一份见载出版物为1723年《药物的海关费率》，印刷厂字体采用法国而非西班牙风格。",
+      "description_zh": "卡洛斯·哈布雷（Carlos Habré，生卒年不详）是源文所述古巴第一位可考的印刷商，生于佛兰德（Flemish，今比利时西部地区）。虽然此前已有其他印刷物的记载，但《药物的海关费率》（Tarifa General de Precios de Medicinas，1723年）是他第一份见载的出版物。不同寻常的是，哈布雷印刷厂的字体采用了法国而非西班牙的风格。[S1，L176]",
+      "description_en": "Carlos Habre (dates unknown) is the first documented printer in Cuba, born in Flanders (now part of Belgium). The Tarifa General de Precios de Medicinas (1723) is his earliest recorded publication, and unusually his press used French rather than Spanish type. [S1, L176]",
+      "source_context": "源文以哈布雷的字体选择说明殖民地印刷并非一律沿用宗主国样式。",
+      "gaps": "源文未给其生卒年、迁居古巴的时间与印刷厂存续情况。",
+      "confidence": "medium",
+      "relations_note": "哈布雷→《药物的海关费率》为印制/出版关系，谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "birthplace",
+          "value": "佛兰德（今比利时西部地区）。",
+          "span": "L174",
+          "claim": "源文说明其出生地。",
+          "scope": "source_claim",
+          "quote": "生于佛兰德（Flemish，今比利时西部地区）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "古巴第一位可考的印刷商；第一份见载出版物为1723年《药物的海关费率》。",
+          "span": "L174",
+          "claim": "源文给出其地位与首部出版物。",
+          "scope": "source_claim",
+          "quote": "古巴第一位可考的印刷商名叫卡洛斯·哈布雷"
+        },
+        {
+          "name": "representative_works",
+          "value": "《药物的海关费率》（Tarifa General de Precios de Medicinas），1723年。",
+          "span": "L174",
+          "claim": "源文给出书名与年份。",
+          "scope": "source_claim",
+          "quote": "《药物的海关费率》（Tarifa General de Precios de Medicinas, 1723年）"
+        }
+      ]
+    },
+    {
+      "slug": "gazeta-de-la-habana",
+      "candidate_id": "gazeta-de-la-habana-publication",
+      "type": "publication",
+      "title": "哈瓦那公报",
+      "name_en": "Gazeta de la Habana",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L176",
+      "location": "第7章，美洲的印刷业",
+      "sentence_summary": "《哈瓦那公报》是1764年古巴发行的第一本期刊读物；第一份新闻报纸《哈瓦那期刊报》直到1790年才出现。",
+      "description_zh": "《哈瓦那公报》（Gazeta de la Habana）是源文所述1764年古巴发行的第一本期刊读物。源文并记第一份新闻报纸《哈瓦那期刊报》（Papel Periodico de la Habana）直到1790年才出现；同类报刊还有1729年危地马拉《每月公报》、1744年《利马公报》与1785年《圣达菲公报》。[S1，L176]",
+      "description_en": "The Gazeta de la Habana is the first periodical issued in Cuba, in 1764. The source adds that the first newspaper, the Papel Periodico de la Habana, did not appear until 1790, alongside others such as Guatemala's Gaceta Mensual (1729), the Gazeta de Lima (1744), and the Gazeta de Santa Fe (1785). [S1, L176]",
+      "source_context": "源文以期刊与报纸的先后说明殖民地公共读物的出现次序。",
+      "gaps": "源文未给该刊的出版周期、编者与存续时间。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Gazeta de la Habana",
+          "span": "L176",
+          "claim": "源文括注原刊名。",
+          "scope": "entity_identity_only",
+          "quote": "《哈瓦那公报》（Gazeta de la Habana）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1764年。",
+          "span": "L176",
+          "claim": "源文给出创刊年。",
+          "scope": "source_claim",
+          "quote": "1764年，古巴发行了第一本期刊读物《哈瓦那公报》"
+        },
+        {
+          "name": "publication_type",
+          "value": "期刊读物（先于新闻报纸出现）。",
+          "span": "L176",
+          "claim": "源文点明其类型及与报纸的先后。",
+          "scope": "source_claim",
+          "quote": "而第一份新闻报纸《哈瓦那期刊报》（Papel Periodico de la Habana）直到1790年才出现"
+        }
+      ]
+    }
+  ]
+}

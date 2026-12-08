@@ -1,0 +1,785 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch30/full.md",
+  "source_sha256": "E4037DDD85C4E576DADA3C6A401D3BA44D3C79F22BEB7709DD1F3273D5D8D05A",
+  "source_line_count": 670,
+  "note": "第 13 章：10 类共 39 张卡（term 39）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [],
+  "candidates": [
+    {
+      "id": "ch30-section-01-term",
+      "label": "智利",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·智利",
+          "line_start": 7,
+          "line_end": 9,
+          "anchor": "## ·智利"
+        }
+      ],
+      "decision_note": "第 30 章「智利」小节（源文 L7）。（来源：L7—L9；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-01.md"
+    },
+    {
+      "id": "ch30-section-02-term",
+      "label": "私营企业的出现",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 私营企业的出现",
+          "line_start": 23,
+          "line_end": 25,
+          "anchor": "## 私营企业的出现"
+        }
+      ],
+      "decision_note": "第 30 章「私营企业的出现」小节（源文 L23）。（来源：L23—L25；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-02.md"
+    },
+    {
+      "id": "ch30-section-03-term",
+      "label": "政府对工业的支持",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 政府对工业的支持",
+          "line_start": 45,
+          "line_end": 47,
+          "anchor": "## 政府对工业的支持"
+        }
+      ],
+      "decision_note": "第 30 章「政府对工业的支持」小节（源文 L45）。（来源：L45—L47；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-03.md"
+    },
+    {
+      "id": "ch30-section-04-term",
+      "label": "行业和应用艺术教育",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 行业和应用艺术教育",
+          "line_start": 59,
+          "line_end": 61,
+          "anchor": "## 行业和应用艺术教育"
+        }
+      ],
+      "decision_note": "第 30 章「行业和应用艺术教育」小节（源文 L59）。（来源：L59—L61；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-04.md"
+    },
+    {
+      "id": "ch30-section-05-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 97,
+          "line_end": 97,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 30 章「平面设计」小节（源文 L97）。（来源：L97—L97；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-05.md"
+    },
+    {
+      "id": "ch30-section-06-term",
+      "label": "印刷和排版",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和排版",
+          "line_start": 99,
+          "line_end": 101,
+          "anchor": "## 印刷和排版"
+        }
+      ],
+      "decision_note": "第 30 章「印刷和排版」小节（源文 L99）。（来源：L99—L101；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-06.md"
+    },
+    {
+      "id": "ch30-section-07-term",
+      "label": "期刊和书籍",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊和书籍",
+          "line_start": 105,
+          "line_end": 107,
+          "anchor": "## 期刊和书籍"
+        }
+      ],
+      "decision_note": "第 30 章「期刊和书籍」小节（源文 L105）。（来源：L105—L107；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-07.md"
+    },
+    {
+      "id": "ch30-section-08-term",
+      "label": "广告、标识、海报",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告、标识、海报",
+          "line_start": 142,
+          "line_end": 144,
+          "anchor": "## 广告、标识、海报"
+        }
+      ],
+      "decision_note": "第 30 章「广告、标识、海报」小节（源文 L142）。（来源：L142—L144；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-08.md"
+    },
+    {
+      "id": "ch30-section-09-term",
+      "label": "左翼图形",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 左翼图形",
+          "line_start": 180,
+          "line_end": 182,
+          "anchor": "## 左翼图形"
+        }
+      ],
+      "decision_note": "第 30 章「左翼图形」小节（源文 L180）。（来源：L180—L182；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-09.md"
+    },
+    {
+      "id": "ch30-section-10-term",
+      "label": "阿根廷",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 阿根廷",
+          "line_start": 190,
+          "line_end": 192,
+          "anchor": "## · 阿根廷"
+        }
+      ],
+      "decision_note": "第 30 章「阿根廷」小节（源文 L190）。（来源：L190—L192；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-10.md"
+    },
+    {
+      "id": "ch30-section-11-term",
+      "label": "商业艺术、广告和出版",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 商业艺术、广告和出版",
+          "line_start": 242,
+          "line_end": 242,
+          "anchor": "## 商业艺术、广告和出版"
+        }
+      ],
+      "decision_note": "第 30 章「商业艺术、广告和出版」小节（源文 L242）。（来源：L242—L242；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-11.md"
+    },
+    {
+      "id": "ch30-section-12-term",
+      "label": "插图杂志和报纸",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 插图杂志和报纸",
+          "line_start": 244,
+          "line_end": 246,
+          "anchor": "## 插图杂志和报纸"
+        }
+      ],
+      "decision_note": "第 30 章「插图杂志和报纸」小节（源文 L244）。（来源：L244—L246；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-12.md"
+    },
+    {
+      "id": "ch30-section-13-term",
+      "label": "广告",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告",
+          "line_start": 269,
+          "line_end": 271,
+          "anchor": "## 广告"
+        }
+      ],
+      "decision_note": "第 30 章「广告」小节（源文 L269）。（来源：L269—L271；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-13.md"
+    },
+    {
+      "id": "ch30-section-14-term",
+      "label": "书籍设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 书籍设计",
+          "line_start": 287,
+          "line_end": 289,
+          "anchor": "## 书籍设计"
+        }
+      ],
+      "decision_note": "第 30 章「书籍设计」小节（源文 L287）。（来源：L287—L289；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-14.md"
+    },
+    {
+      "id": "ch30-section-15-term",
+      "label": "哥伦比亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·哥伦比亚",
+          "line_start": 303,
+          "line_end": 303,
+          "anchor": "## ·哥伦比亚"
+        }
+      ],
+      "decision_note": "第 30 章「哥伦比亚」小节（源文 L303）。（来源：L303—L303；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-15.md"
+    },
+    {
+      "id": "ch30-section-16-term",
+      "label": "工业化的初步努力",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的初步努力",
+          "line_start": 305,
+          "line_end": 307,
+          "anchor": "## 工业化的初步努力"
+        }
+      ],
+      "decision_note": "第 30 章「工业化的初步努力」小节（源文 L305）。（来源：L305—L307；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-16.md"
+    },
+    {
+      "id": "ch30-section-17-term",
+      "label": "年独立百年",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 1910 年独立百年",
+          "line_start": 334,
+          "line_end": 336,
+          "anchor": "## 1910 年独立百年"
+        }
+      ],
+      "decision_note": "第 30 章「年独立百年」小节（源文 L334）。（来源：L334—L336；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-17.md"
+    },
+    {
+      "id": "ch30-section-18-term",
+      "label": "进一步的工业化",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 进一步的工业化",
+          "line_start": 344,
+          "line_end": 346,
+          "anchor": "## 进一步的工业化"
+        }
+      ],
+      "decision_note": "第 30 章「进一步的工业化」小节（源文 L344）。（来源：L344—L346；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-18.md"
+    },
+    {
+      "id": "ch30-section-19-term",
+      "label": "手工艺人培训",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺人培训",
+          "line_start": 352,
+          "line_end": 354,
+          "anchor": "## 手工艺人培训"
+        }
+      ],
+      "decision_note": "第 30 章「手工艺人培训」小节（源文 L352）。（来源：L352—L354；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-19.md"
+    },
+    {
+      "id": "ch30-section-20-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 358,
+          "line_end": 360,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 30 章「平面设计」小节（源文 L358）。（来源：L358—L360；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-20.md"
+    },
+    {
+      "id": "ch30-section-21-term",
+      "label": "委内瑞拉",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 委内瑞拉",
+          "line_start": 388,
+          "line_end": 388,
+          "anchor": "## · 委内瑞拉"
+        }
+      ],
+      "decision_note": "第 30 章「委内瑞拉」小节（源文 L388）。（来源：L388—L388；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-21.md"
+    },
+    {
+      "id": "ch30-section-22-term",
+      "label": "政治经济发展",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 政治经济发展",
+          "line_start": 390,
+          "line_end": 392,
+          "anchor": "## 政治经济发展"
+        }
+      ],
+      "decision_note": "第 30 章「政治经济发展」小节（源文 L390）。（来源：L390—L392；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-22.md"
+    },
+    {
+      "id": "ch30-section-23-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 404,
+          "line_end": 404,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 30 章「平面设计」小节（源文 L404）。（来源：L404—L404；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-23.md"
+    },
+    {
+      "id": "ch30-section-24-term",
+      "label": "杂志、报纸和书籍",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志、报纸和书籍",
+          "line_start": 406,
+          "line_end": 408,
+          "anchor": "## 杂志、报纸和书籍"
+        }
+      ],
+      "decision_note": "第 30 章「杂志、报纸和书籍」小节（源文 L406）。（来源：L406—L408；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-24.md"
+    },
+    {
+      "id": "ch30-section-25-term",
+      "label": "广告",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告",
+          "line_start": 428,
+          "line_end": 430,
+          "anchor": "## 广告"
+        }
+      ],
+      "decision_note": "第 30 章「广告」小节（源文 L428）。（来源：L428—L430；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-25.md"
+    },
+    {
+      "id": "ch30-section-26-term",
+      "label": "乌拉圭",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·乌拉圭",
+          "line_start": 440,
+          "line_end": 442,
+          "anchor": "## ·乌拉圭"
+        }
+      ],
+      "decision_note": "第 30 章「乌拉圭」小节（源文 L440）。（来源：L440—L442；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-26.md"
+    },
+    {
+      "id": "ch30-section-27-term",
+      "label": "美术圈",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 548 美术圈",
+          "line_start": 448,
+          "line_end": 450,
+          "anchor": "## 548 美术圈"
+        }
+      ],
+      "decision_note": "第 30 章「美术圈」小节（源文 L448）。（来源：L448—L450；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-27.md"
+    },
+    {
+      "id": "ch30-section-28-term",
+      "label": "地域主义及其反对意见",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 地域主义及其反对意见",
+          "line_start": 456,
+          "line_end": 458,
+          "anchor": "## 地域主义及其反对意见"
+        }
+      ],
+      "decision_note": "第 30 章「地域主义及其反对意见」小节（源文 L456）。（来源：L456—L458；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-28.md"
+    },
+    {
+      "id": "ch30-section-29-term",
+      "label": "工业学校",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业学校",
+          "line_start": 466,
+          "line_end": 468,
+          "anchor": "## 工业学校"
+        }
+      ],
+      "decision_note": "第 30 章「工业学校」小节（源文 L466）。（来源：L466—L468；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-29.md"
+    },
+    {
+      "id": "ch30-section-30-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 484,
+          "line_end": 488,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 30 章「平面设计」小节（源文 L484）。（来源：L484—L488；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-30.md"
+    },
+    {
+      "id": "ch30-section-31-term",
+      "label": "杂志",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志",
+          "line_start": 492,
+          "line_end": 494,
+          "anchor": "## 杂志"
+        }
+      ],
+      "decision_note": "第 30 章「杂志」小节（源文 L492）。（来源：L492—L494；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-31.md"
+    },
+    {
+      "id": "ch30-section-32-term",
+      "label": "书籍和文学刊物",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 书籍和文学刊物",
+          "line_start": 498,
+          "line_end": 500,
+          "anchor": "## 书籍和文学刊物"
+        }
+      ],
+      "decision_note": "第 30 章「书籍和文学刊物」小节（源文 L498）。（来源：L498—L500；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-32.md"
+    },
+    {
+      "id": "ch30-section-33-term",
+      "label": "图书",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 图书",
+          "line_start": 510,
+          "line_end": 510,
+          "anchor": "## 图书"
+        }
+      ],
+      "decision_note": "第 30 章「图书」小节（源文 L510）。（来源：L510—L510；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-33.md"
+    },
+    {
+      "id": "ch30-section-34-term",
+      "label": "智利",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 智利",
+          "line_start": 512,
+          "line_end": 516,
+          "anchor": "## 智利"
+        }
+      ],
+      "decision_note": "第 30 章「智利」小节（源文 L512）。（来源：L512—L516；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-34.md"
+    },
+    {
+      "id": "ch30-section-35-term",
+      "label": "阿根廷",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 590,
+          "line_end": 592,
+          "anchor": "## 阿根廷"
+        }
+      ],
+      "decision_note": "第 30 章「阿根廷」小节（源文 L590）。（来源：L590—L592；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-35.md"
+    },
+    {
+      "id": "ch30-section-36-term",
+      "label": "哥伦比亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 哥伦比亚",
+          "line_start": 640,
+          "line_end": 642,
+          "anchor": "## 哥伦比亚"
+        }
+      ],
+      "decision_note": "第 30 章「哥伦比亚」小节（源文 L640）。（来源：L640—L642；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-36.md"
+    },
+    {
+      "id": "ch30-section-37-term",
+      "label": "委内瑞拉",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 委内瑞拉",
+          "line_start": 644,
+          "line_end": 646,
+          "anchor": "## 委内瑞拉"
+        }
+      ],
+      "decision_note": "第 30 章「委内瑞拉」小节（源文 L644）。（来源：L644—L646；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-37.md"
+    },
+    {
+      "id": "ch30-section-38-term",
+      "label": "乌拉圭",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 乌拉圭",
+          "line_start": 655,
+          "line_end": 657,
+          "anchor": "## 乌拉圭"
+        }
+      ],
+      "decision_note": "第 30 章「乌拉圭」小节（源文 L655）。（来源：L655—L657；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-38.md"
+    },
+    {
+      "id": "ch30-section-39-term",
+      "label": "文章",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文章",
+          "line_start": 662,
+          "line_end": 664,
+          "anchor": "## 文章"
+        }
+      ],
+      "decision_note": "第 30 章「文章」小节（源文 L662）。（来源：L662—L664；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch30-section-39.md"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# 证据表：Design in the USA. Oxford
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-meikle-design-usa-oxford-001 | units/publications/meikle-design-usa-oxford | title_original | world-design-history-ch13 | L1294 | Meikle, Jeffrey L. Design in the USA. Oxford: Oxford University Press (Oxford History of Art), 2005. | bibliographic_fact | book_world-design-history | — |
+| evd-meikle-design-usa-oxford-002 | units/publications/meikle-design-usa-oxford | author | world-design-history-ch13 | L1294 | Meikle, Jeffrey L. Design in the USA. Oxford: Oxford University Press (Oxford History of Art), 2005. | bibliographic_fact | book_world-design-history | — |
+| evd-meikle-design-usa-oxford-003 | units/publications/meikle-design-usa-oxford | publisher | world-design-history-ch13 | L1294 | Meikle, Jeffrey L. Design in the USA. Oxford: Oxford University Press (Oxford History of Art), 2005. | bibliographic_fact | book_world-design-history | — |
+| evd-meikle-design-usa-oxford-004 | units/publications/meikle-design-usa-oxford | publication_place | world-design-history-ch13 | L1294 | Meikle, Jeffrey L. Design in the USA. Oxford: Oxford University Press (Oxford History of Art), 2005. | bibliographic_fact | book_world-design-history | — |
+| evd-meikle-design-usa-oxford-005 | units/publications/meikle-design-usa-oxford | publication_type | world-design-history-ch13 | L1294 | Meikle, Jeffrey L. Design in the USA. Oxford: Oxford University Press (Oxford History of Art), 2005. | entity_identity_only | book_world-design-history | — |
+| evd-meikle-design-usa-oxford-006 | units/publications/meikle-design-usa-oxford | chicago_citation | world-design-history-ch13 | L1294 | Meikle, Jeffrey L. Design in the USA. Oxford: Oxford University Press (Oxford History of Art), 2005. | bibliographic_fact | book_world-design-history | — |
+| evd-meikle-design-usa-oxford-007 | units/publications/meikle-design-usa-oxford | bibliographic_boundary | world-design-history-ch13 | L1294 | Meikle, Jeffrey L. Design in the USA. Oxford: Oxford University Press (Oxford History of Art), 2005. | entity_identity_only | book_world-design-history | — |

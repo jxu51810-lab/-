@@ -1,0 +1,709 @@
+{
+  "batch": "ch34-fast-import",
+  "cards": [
+    {
+      "slug": "ch34-section-01",
+      "candidate_id": "ch34-section-01-term",
+      "type": "term",
+      "title": "简介",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L7",
+      "location": "第34章，`## ·简介`",
+      "sentence_summary": "第 34 章「简介」小节（源文 L7）。",
+      "description_zh": "第 34 章「简介」小节，机械导入条目：在20世纪之初，印度的工业化进程面临着无数的可能性，在抵抗英国的殖民统治时，他们缺乏资金和人力，尤其缺乏大批量产品的销售市场。因甘地（Gandhi）提出以自给自足方式过简单生活的建议，印度在有关是否应当按照西方模式去发展工业生产的问题上产生",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L7）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "简介",
+          "span": "L7",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·简介"
+        },
+        {
+          "name": "definition",
+          "value": "在20世纪之初，印度的工业化进程面临着无数的可能性，在抵抗英国的殖民统治时，他们缺乏资金和人力，尤其缺乏大批量产品的销售市场。因甘地（Gandhi）提出以自给自足方式过简单生活的建议，印度在有关是否应当按照西方模式去发展工业生产的问题上产生了广泛且复杂的争论与抗议。在孟加拉开展的“抵制英国货运动”（Swadeshi M",
+          "span": "L9",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在20世纪之初，印度的工业化进程面临着无数的可能性，在抵抗英国的殖民统治时，他们缺乏资金和人力，尤其缺乏大批量产品的销售市场。因甘地（Gandhi）提出以自给自足方式过简单生活的建议，印度在有关是否应当按照西方模式去发展工业生产的问题上产生了广泛且复杂的争论与抗议。在孟加拉开展的“抵制英国货运动”（Swadeshi Movement）虽然短暂，却进一步扩大了在19世纪便已产生的从英国货中获得自由的渴望，同时也是对甘地提出的“自治”（Swaraj）目标的前期准备，这一运动不仅寻求经济上的自给自足，还成为了从政治上对抗英国的广阔前线。工业化的进程在甘地反抗机器提倡简朴生活的倡议下受到了阻碍，但是人们从关乎独立的抗争中获得了利益。E.B.哈弗尔（E.B.Havell）和阿南达·库马拉斯瓦米（Ananda Coomaraswamy）的手工浪漫主义与阿尔弗雷德"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-02",
+      "candidate_id": "ch34-section-02-term",
+      "type": "term",
+      "title": "印度",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L15",
+      "location": "第34章，`## ·印度`",
+      "sentence_summary": "第 34 章「印度」小节（源文 L15）。",
+      "description_zh": "第 34 章「印度」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L15）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "印度",
+          "span": "L15",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·印度"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-03",
+      "candidate_id": "ch34-section-03-term",
+      "type": "term",
+      "title": "手工业角色",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L17",
+      "location": "第34章，`## 手工业角色`",
+      "sentence_summary": "第 34 章「手工业角色」小节（源文 L17）。",
+      "description_zh": "第 34 章「手工业角色」小节，机械导入条目：英国行使其帝国权力的一种方式就是在印度市场上广泛地销售其工业产品。在19世纪下半叶，有关于这些商品的介绍，尤其是来自曼彻斯特的廉价棉质布料，以及在印度兴建的英国工厂，都在一定程度上削弱了印度的本土手工业生产。然而，无论在城市还是乡村中，依然",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L17）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "手工业角色",
+          "span": "L17",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 手工业角色"
+        },
+        {
+          "name": "definition",
+          "value": "英国行使其帝国权力的一种方式就是在印度市场上广泛地销售其工业产品。在19世纪下半叶，有关于这些商品的介绍，尤其是来自曼彻斯特的廉价棉质布料，以及在印度兴建的英国工厂，都在一定程度上削弱了印度的本土手工业生产。然而，无论在城市还是乡村中，依然还有能够抗拒这一现象的手工艺人。经济学家图桑卡·罗伊（Tirthankar Ro",
+          "span": "L19",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "英国行使其帝国权力的一种方式就是在印度市场上广泛地销售其工业产品。在19世纪下半叶，有关于这些商品的介绍，尤其是来自曼彻斯特的廉价棉质布料，以及在印度兴建的英国工厂，都在一定程度上削弱了印度的本土手工业生产。然而，无论在城市还是乡村中，依然还有能够抗拒这一现象的手工艺人。经济学家图桑卡·罗伊（Tirthankar Roy）相信对本土手工艺人而言，最关键的海外挑战当来自纺织工业，此外还有金属、玻璃、陶器、皮革以及木工。"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-04",
+      "candidate_id": "ch34-section-04-term",
+      "type": "term",
+      "title": "抵制英国货运动",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L39",
+      "location": "第34章，`## 抵制英国货运动`",
+      "sentence_summary": "第 34 章「抵制英国货运动」小节（源文 L39）。",
+      "description_zh": "第 34 章「抵制英国货运动」小节，机械导入条目：较之于欧美国家而言，印度的许多工厂在推行工业化的过程中遇到了更大的阻力，尤其是对于英国的生产商而言，他们更希望印度依然还是自己产品的销售市场，而非经济竞争对手。英国政府运用统治手段不断地巩固这一市场，他们在促进工业化的过程中有时敷衍了事，有",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L39）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "抵制英国货运动",
+          "span": "L39",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 抵制英国货运动"
+        },
+        {
+          "name": "definition",
+          "value": "较之于欧美国家而言，印度的许多工厂在推行工业化的过程中遇到了更大的阻力，尤其是对于英国的生产商而言，他们更希望印度依然还是自己产品的销售市场，而非经济竞争对手。英国政府运用统治手段不断地巩固这一市场，他们在促进工业化的过程中有时敷衍了事，有时却又以一种既微妙又明显的方式颠覆了它。",
+          "span": "L41",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "较之于欧美国家而言，印度的许多工厂在推行工业化的过程中遇到了更大的阻力，尤其是对于英国的生产商而言，他们更希望印度依然还是自己产品的销售市场，而非经济竞争对手。英国政府运用统治手段不断地巩固这一市场，他们在促进工业化的过程中有时敷衍了事，有时却又以一种既微妙又明显的方式颠覆了它。"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-05",
+      "candidate_id": "ch34-section-05-term",
+      "type": "term",
+      "title": "东方学专家和手工浪漫主义",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L55",
+      "location": "第34章，`## 东方学专家和手工浪漫主义`",
+      "sentence_summary": "第 34 章「东方学专家和手工浪漫主义」小节（源文 L55）。",
+      "description_zh": "第 34 章「东方学专家和手工浪漫主义」小节，机械导入条目：如同追随其后的艺术管理者约翰·洛克亚德·吉卜林（John Lockyard Kipling）和乔治·伯德伍德（George Birdwood）一样，E. B. 哈弗尔 在1884年至1891年担任马德拉斯的艺术学校主管时，一直强调印度设计及",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L55）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "东方学专家和手工浪漫主义",
+          "span": "L55",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 东方学专家和手工浪漫主义"
+        },
+        {
+          "name": "definition",
+          "value": "如同追随其后的艺术管理者约翰·洛克亚德·吉卜林（John Lockyard Kipling）和乔治·伯德伍德（George Birdwood）一样，E. B. 哈弗尔 在1884年至1891年担任马德拉斯的艺术学校主管时，一直强调印度设计及手工技艺的价值。在学校里，他始终支持复兴传统手工业，并引进了特设的课程来改善它们",
+          "span": "L57",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "如同追随其后的艺术管理者约翰·洛克亚德·吉卜林（John Lockyard Kipling）和乔治·伯德伍德（George Birdwood）一样，E. B. 哈弗尔 在1884年至1891年担任马德拉斯的艺术学校主管时，一直强调印度设计及手工技艺的价值。在学校里，他始终支持复兴传统手工业，并引进了特设的课程来改善它们。在1896年成为加尔各答艺术学校的校长时，他采取了更为激进的做法，最初的课程改革摆脱了纯艺术与手工之间的界限，并建立起印度教学的基础。作为加尔各答艺术画廊的管理人，哈弗尔以印度的艺术范本取代了其中绝大多数的欧洲艺术品。"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-06",
+      "candidate_id": "ch34-section-06-term",
+      "type": "term",
+      "title": "国外设计师和印度消费者",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L73",
+      "location": "第34章，`## 国外设计师和印度消费者`",
+      "sentence_summary": "第 34 章「国外设计师和印度消费者」小节（源文 L73）。",
+      "description_zh": "第 34 章「国外设计师和印度消费者」小节，机械导入条目：库马拉斯瓦米批判的那些典型“英籍印度人”，他们对廉价的欧洲设计仿品的沉迷，使得许多外国企业将之视为倾销的对象，这些企业或是通过当地代理商销售商品，或是在印度开设自己的陈列室。自18世纪开始，生产奢侈品的英国公司开始关注印度市场，他们中的许多",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L73）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "国外设计师和印度消费者",
+          "span": "L73",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 国外设计师和印度消费者"
+        },
+        {
+          "name": "definition",
+          "value": "库马拉斯瓦米批判的那些典型“英籍印度人”，他们对廉价的欧洲设计仿品的沉迷，使得许多外国企业将之视为倾销的对象，这些企业或是通过当地代理商销售商品，或是在印度开设自己的陈列室。自18世纪开始，生产奢侈品的英国公司开始关注印度市场，他们中的许多都位于世界最大的港口加尔各答，从1776年开始，这里也是英属印度的首都。其中有灯",
+          "span": "L75",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "库马拉斯瓦米批判的那些典型“英籍印度人”，他们对廉价的欧洲设计仿品的沉迷，使得许多外国企业将之视为倾销的对象，这些企业或是通过当地代理商销售商品，或是在印度开设自己的陈列室。自18世纪开始，生产奢侈品的英国公司开始关注印度市场，他们中的许多都位于世界最大的港口加尔各答，从1776年开始，这里也是英属印度的首都。其中有灯具、家具的生 产商，也有如钟表和玻璃器皿这类国产品的制造商，此外，建筑师和室内设计师也在印度发现了潜在的商机和客户。"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-07",
+      "candidate_id": "ch34-section-07-term",
+      "type": "term",
+      "title": "甘地与“印度土布”的政治",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L97",
+      "location": "第34章，`## 甘地与“印度土布”的政治`",
+      "sentence_summary": "第 34 章「甘地与“印度土布”的政治」小节（源文 L97）。",
+      "description_zh": "第 34 章「甘地与“印度土布”的政治」小节，机械导入条目：1915年，莫罕达斯·甘地（Mohandas Gandhi, 1869—1948）自南非回到印度，在这之前，由他所倡导的抵抗英国统治运动并未获得足够的势头，因此也就未能成为一个全面的反抗活动。在南非时，甘地曾是一位律师及政治活动家，在阅读了",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L97）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "甘地与“印度土布”的政治",
+          "span": "L97",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 甘地与“印度土布”的政治"
+        },
+        {
+          "name": "definition",
+          "value": "1915年，莫罕达斯·甘地（Mohandas Gandhi, 1869—1948）自南非回到印度，在这之前，由他所倡导的抵抗英国统治运动并未获得足够的势头，因此也就未能成为一个全面的反抗活动。在南非时，甘地曾是一位律师及政治活动家，在阅读了《给未来者言》（Unto This Last）这本书后，约翰·拉斯金（John ",
+          "span": "L99",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "1915年，莫罕达斯·甘地（Mohandas Gandhi, 1869—1948）自南非回到印度，在这之前，由他所倡导的抵抗英国统治运动并未获得足够的势头，因此也就未能成为一个全面的反抗活动。在南非时，甘地曾是一位律师及政治活动家，在阅读了《给未来者言》（Unto This Last）这本书后，约翰·拉斯金（John Ruskin）对现代文明的批判令他的生活发生了巨大的改变。讽刺的是，在印度独立斗争中扮演核心角色的甘地，所受的决定性影响竟然来自一个对印度几无所知的作家。甘地从拉斯金那里所获得的，是一种简单生活的价值观，这不受物质积累的束缚。1904年，尚在南非的甘地开始了“凤凰住宅”（Phoenix Settlement）项目，他希望建造一个能够自我维护的社区，但不久之后就因政治工作的问题而不得不离开此地。他在出版于1908年的著作中首先以系列文章的"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-08",
+      "candidate_id": "ch34-section-08-term",
+      "type": "term",
+      "title": "工业化：英国政策",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L121",
+      "location": "第34章，`## 工业化：英国政策`",
+      "sentence_summary": "第 34 章「工业化：英国政策」小节（源文 L121）。",
+      "description_zh": "第 34 章「工业化：英国政策」小节，机械导入条目：自1899年到1905年间，柯曾爵士（Lord Curzon）担任印度总督，他视自己为印度工业化的推动者，1905年，他创建了工商部（Department of Commerce and Industry）。他清楚地知道绝大多数印度人仅接受",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L121）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "工业化：英国政策",
+          "span": "L121",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 工业化：英国政策"
+        },
+        {
+          "name": "definition",
+          "value": "自1899年到1905年间，柯曾爵士（Lord Curzon）担任印度总督，他视自己为印度工业化的推动者，1905年，他创建了工商部（Department of Commerce and Industry）。他清楚地知道绝大多数印度人仅接受过农业生产的训练，且几乎无法适应其他一切外来事物，这个矛盾还十分典型地表现在英国",
+          "span": "L123",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "自1899年到1905年间，柯曾爵士（Lord Curzon）担任印度总督，他视自己为印度工业化的推动者，1905年，他创建了工商部（Department of Commerce and Industry）。他清楚地知道绝大多数印度人仅接受过农业生产的训练，且几乎无法适应其他一切外来事物，这个矛盾还十分典型地表现在英国统治者面对印度的工业化发展时所处的位置上，这些被殖民者更愿意消费英国货而非本国产品，因此仅有少数市场展开了与英国国家利益的竞争。事实上，柯曾建立的这个部门仅存在了很短的时间，其受益者仅为英国企业家中的精英群体以及亲英的印度人。"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-09",
+      "candidate_id": "ch34-section-09-term",
+      "type": "term",
+      "title": "工业化：印度的回应",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L145",
+      "location": "第34章，`## 工业化：印度的回应`",
+      "sentence_summary": "第 34 章「工业化：印度的回应」小节（源文 L145）。",
+      "description_zh": "第 34 章「工业化：印度的回应」小节，机械导入条目：在 1910 年的年会中，印度国民大会党将本土手工业的衰弱归因于英国工业的入侵，这也是印度穷困景象的根源所在。尽管如此，当时大多数印度民族主义者已经认定印度需要建立自己的工业体系，但在面对为数众多的障碍时，说的总比做的简单。不同于那些工业化",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L145）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "工业化：印度的回应",
+          "span": "L145",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 工业化：印度的回应"
+        },
+        {
+          "name": "definition",
+          "value": "在 1910 年的年会中，印度国民大会党将本土手工业的衰弱归因于英国工业的入侵，这也是印度穷困景象的根源所在。尽管如此，当时大多数印度民族主义者已经认定印度需要建立自己的工业体系，但在面对为数众多的障碍时，说的总比做的简单。不同于那些工业化国家，这里没有任何用来发展工业的基础设施。这不仅是因为印度缺少如英美那样的技术发",
+          "span": "L147",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在 1910 年的年会中，印度国民大会党将本土手工业的衰弱归因于英国工业的入侵，这也是印度穷困景象的根源所在。尽管如此，当时大多数印度民族主义者已经认定印度需要建立自己的工业体系，但在面对为数众多的障碍时，说的总比做的简单。不同于那些工业化国家，这里没有任何用来发展工业的基础设施。这不仅是因为印度缺少如英美那样的技术发明文化，同时也在设 计、生产以及管理方面缺乏资金与熟练的专业人才。事实上，锐减的劳动力也鼓励人们使用机械辅助工作，此外，在印度，无论是机器、电力，还是设备与零部件的维修，都与国外同样便利。"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-10",
+      "candidate_id": "ch34-section-10-term",
+      "type": "term",
+      "title": "版式、印刷以及广告",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L169",
+      "location": "第34章，`## 版式、印刷以及广告`",
+      "sentence_summary": "第 34 章「版式、印刷以及广告」小节（源文 L169）。",
+      "description_zh": "第 34 章「版式、印刷以及广告」小节，机械导入条目：在 20 世纪之初，仍然仅有极为少数的印度人能够接受教育，在 20 世纪二三十年代，卡拉奇的平版印刷出版商包括 S. S. 布雷吉巴斯（S. S.",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L169）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "版式、印刷以及广告",
+          "span": "L169",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 版式、印刷以及广告"
+        },
+        {
+          "name": "definition",
+          "value": "在 20 世纪之初，仍然仅有极为少数的印度人能够接受教育，在 20 世纪二三十年代，卡拉奇的平版印刷出版商包括 S. S. 布雷吉巴斯（S. S.",
+          "span": "L171",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在 20 世纪之初，仍然仅有极为少数的印度人能够接受教育，在 20 世纪二三十年代，卡拉奇的平版印刷出版商包括 S. S. 布雷吉巴斯（S. S."
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-11",
+      "candidate_id": "ch34-section-11-term",
+      "type": "term",
+      "title": "广告",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L179",
+      "location": "第34章，`## 广告`",
+      "sentence_summary": "第 34 章「广告」小节（源文 L179）。",
+      "description_zh": "第 34 章「广告」小节，机械导入条目：用以区分印度公众是否广泛参与印刷文化的标志，是这些图像有没有体现出根深蒂固的宗教及政治信仰，而非简单地以审美愉悦为目的。这一点也为英国及印度商人所采纳，自19世纪众多公司采用了拉维·瓦尔马的广告设计宗旨后，他们也开始在实践中探索将自己的产品",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L179）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "广告",
+          "span": "L179",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 广告"
+        },
+        {
+          "name": "definition",
+          "value": "用以区分印度公众是否广泛参与印刷文化的标志，是这些图像有没有体现出根深蒂固的宗教及政治信仰，而非简单地以审美愉悦为目的。这一点也为英国及印度商人所采纳，自19世纪众多公司采用了拉维·瓦尔马的广告设计宗旨后，他们也开始在实践中探索将自己的产品与神话故事结合在一起的方法。",
+          "span": "L181",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "用以区分印度公众是否广泛参与印刷文化的标志，是这些图像有没有体现出根深蒂固的宗教及政治信仰，而非简单地以审美愉悦为目的。这一点也为英国及印度商人所采纳，自19世纪众多公司采用了拉维·瓦尔马的广告设计宗旨后，他们也开始在实践中探索将自己的产品与神话故事结合在一起的方法。"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-12",
+      "candidate_id": "ch34-section-12-term",
+      "type": "term",
+      "title": "印度的电影海报",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L248",
+      "location": "第34章，`## 印度的电影海报`",
+      "sentence_summary": "第 34 章「印度的电影海报」小节（源文 L248）。",
+      "description_zh": "第 34 章「印度的电影海报」小节，机械导入条目：第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。17年之后的1913年，D.G.帕克（D.G.Phalke）出品并编导了第一部印度电影《哈里什昌德拉国王》（Raja",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L248）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "印度的电影海报",
+          "span": "L248",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 印度的电影海报"
+        },
+        {
+          "name": "definition",
+          "value": "第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。17年之后的1913年，D.G.帕克（D.G.Phalke）出品并编导了第一部印度电影《哈里什昌德拉国王》（Raja Harishchandra），其神话的戏剧视觉风格来自拉维·瓦尔马，而帕克对于",
+          "span": "L250",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。17年之后的1913年，D.G.帕克（D.G.Phalke）出品并编导了第一部印度电影《哈里什昌德拉国王》（Raja Harishchandra），其神话的戏剧视觉风格来自拉维·瓦尔马，而帕克对于瓦尔马绘画作品的了解始自其1905年在艺术家绘画工作室工作时的接触。1917年，帕克创办了印度电影公司，随后，此类公司便如雨后春笋般地出现了，如德林·甘吉林（Dhiren Ganguley）的莲花电影公司（Lotus Film Company）、巴伯拉·佩因特（Baburao Painter）的马哈施特拉邦电影公司（Maharashtra Film Company）、普拉 巴特电影公司（Prabhat Film Company）、孟买之"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-13",
+      "candidate_id": "ch34-section-13-term",
+      "type": "term",
+      "title": "缅甸",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L269",
+      "location": "第34章，`## ·缅甸`",
+      "sentence_summary": "第 34 章「缅甸」小节（源文 L269）。",
+      "description_zh": "第 34 章「缅甸」小节，机械导入条目：大多数中国人在东南亚从事小规模的地方贸易，但其中有一些受益于广泛的民族网络而成为了区域企业家，例如缅甸的胡文虎（Aw Boon Haw, 1882—1954），他的事业开始于仰光一家售卖传统中药的小店铺，这是他与兄弟从父亲那里继承的产业，一",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L269）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "缅甸",
+          "span": "L269",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·缅甸"
+        },
+        {
+          "name": "definition",
+          "value": "大多数中国人在东南亚从事小规模的地方贸易，但其中有一些受益于广泛的民族网络而成为了区域企业家，例如缅甸的胡文虎（Aw Boon Haw, 1882—1954），他的事业开始于仰光一家售卖传统中药的小店铺，这是他与兄弟从父亲那里继承的产业，一种名为“虎标万金油”（Tiger Balm）的缓解肌肉疼痛的药物是他的营销与传媒",
+          "span": "L271",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "大多数中国人在东南亚从事小规模的地方贸易，但其中有一些受益于广泛的民族网络而成为了区域企业家，例如缅甸的胡文虎（Aw Boon Haw, 1882—1954），他的事业开始于仰光一家售卖传统中药的小店铺，这是他与兄弟从父亲那里继承的产业，一种名为“虎标万金油”（Tiger Balm）的缓解肌肉疼痛的药物是他的营销与传媒王国建立的中心。正如舍曼·科克伦所示，胡文虎选择了一头跃虎的形象作为商标，并以之为广告的核心（图34.09）。"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-14",
+      "candidate_id": "ch34-section-14-term",
+      "type": "term",
+      "title": "其他地区",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L282",
+      "location": "第34章，`## · 其他地区`",
+      "sentence_summary": "第 34 章「其他地区」小节（源文 L282）。",
+      "description_zh": "第 34 章「其他地区」小节，机械导入条目：在 20 世纪之初，中国香港的制造文化不仅范围广泛，且发展了很长的一段时间。包括钟表、餐具、手炉、家具、旅行箱和皮具在内的各类产品，许多都是在小型工厂中生产并出口国外的，其中一小部分产品还在 1906 年的第一届香港艺术及手工艺展上展出。这",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L282）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "其他地区",
+          "span": "L282",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 其他地区"
+        },
+        {
+          "name": "definition",
+          "value": "在 20 世纪之初，中国香港的制造文化不仅范围广泛，且发展了很长的一段时间。包括钟表、餐具、手炉、家具、旅行箱和皮具在内的各类产品，许多都是在小型工厂中生产并出口国外的，其中一小部分产品还在 1906 年的第一届香港艺术及手工艺展上展出。这个展览由时任香港总督弥敦爵士（Sir Matthew Nathan）策划，他希望",
+          "span": "L284",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在 20 世纪之初，中国香港的制造文化不仅范围广泛，且发展了很长的一段时间。包括钟表、餐具、手炉、家具、旅行箱和皮具在内的各类产品，许多都是在小型工厂中生产并出口国外的，其中一小部分产品还在 1906 年的第一届香港艺术及手工艺展上展出。这个展览由时任香港总督弥敦爵士（Sir Matthew Nathan）策划，他希望将这些还未被充分认同的本地产品导入商业的发展方向，虽然这个展览中充斥着刺绣或蕾丝花边之类不甚重要的艺术品类，但其中还是出现了许多令人印象深刻的家具产品，其中大部分是由英国厂家生产的。"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-15",
+      "candidate_id": "ch34-section-15-term",
+      "type": "term",
+      "title": "参考书目",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L298",
+      "location": "第34章，`## · 参考书目`",
+      "sentence_summary": "第 34 章「参考书目」小节（源文 L298）。",
+      "description_zh": "第 34 章「参考书目」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L298）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "参考书目",
+          "span": "L298",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 参考书目"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-16",
+      "candidate_id": "ch34-section-16-term",
+      "type": "term",
+      "title": "文献综述",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L300",
+      "location": "第34章，`## 文献综述`",
+      "sentence_summary": "第 34 章「文献综述」小节（源文 L300）。",
+      "description_zh": "第 34 章「文献综述」小节，机械导入条目：由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Industrial Evolution of India in Recent Tim",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L300）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "文献综述",
+          "span": "L300",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 文献综述"
+        },
+        {
+          "name": "definition",
+          "value": "由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Industrial Evolution of India in Recent Times, 1860—1939）；拉贾特·康塔雷（Rajat Kanta Ray）等",
+          "span": "L302",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Industrial Evolution of India in Recent Times, 1860—1939）；拉贾特·康塔雷（Rajat Kanta Ray）等人的《印度的企业与工业，1800—1947》（Entrepreneurship and Industry in India, 1800—1947）以及雷的自述《印度的工业化：私人企业的增长与冲突，1914—1947》（Industrialization in India: Growth and Conflict in the Private Corporate Sector, 1914—1947）、萨米特·萨卡尔（Sumit Sarka"
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-17",
+      "candidate_id": "ch34-section-17-term",
+      "type": "term",
+      "title": "专著",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L312",
+      "location": "第34章，`## 专著`",
+      "sentence_summary": "第 34 章「专著」小节（源文 L312）。",
+      "description_zh": "第 34 章「专著」小节，机械导入条目：Clark, John. Modern Asian Art. Honolulu: University of Hawaii Press, 1998.",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L312）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "专著",
+          "span": "L312",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 专著"
+        },
+        {
+          "name": "definition",
+          "value": "Clark, John. Modern Asian Art. Honolulu: University of Hawaii Press, 1998.",
+          "span": "L316",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Clark, John. Modern Asian Art. Honolulu: University of Hawaii Press, 1998."
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-18",
+      "candidate_id": "ch34-section-18-term",
+      "type": "term",
+      "title": "摘录",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L625",
+      "location": "第34章，`## 摘录`",
+      "sentence_summary": "第 34 章「摘录」小节（源文 L625）。",
+      "description_zh": "第 34 章「摘录」小节，机械导入条目：Bagghi, Amiya Kumar, European and Indian Entrepreneurship in India, 1900—1930, in Edmund Leach and S. N. Mukherjee, eds.",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L625）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "摘录",
+          "span": "L625",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 摘录"
+        },
+        {
+          "name": "definition",
+          "value": "Bagghi, Amiya Kumar, European and Indian Entrepreneurship in India, 1900—1930, in Edmund Leach and S. N. Mukherjee, eds. Elites in South Asia. Cambridge: Cambri",
+          "span": "L629",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Bagghi, Amiya Kumar, European and Indian Entrepreneurship in India, 1900—1930, in Edmund Leach and S. N. Mukherjee, eds. Elites in South Asia. Cambridge: Cambridge University Press, 1970."
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-19",
+      "candidate_id": "ch34-section-19-term",
+      "type": "term",
+      "title": "论文",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L657",
+      "location": "第34章，`## 论文`",
+      "sentence_summary": "第 34 章「论文」小节（源文 L657）。",
+      "description_zh": "第 34 章「论文」小节，机械导入条目：Ahlawat, Deepika, Empire of Glass: F. & C. Osler in India, 1840—1930, Journal of Design History 21, no. 2 (2008).",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L657）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "论文",
+          "span": "L657",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 论文"
+        },
+        {
+          "name": "definition",
+          "value": "Ahlawat, Deepika, Empire of Glass: F. & C. Osler in India, 1840—1930, Journal of Design History 21, no. 2 (2008).",
+          "span": "L661",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Ahlawat, Deepika, Empire of Glass: F. & C. Osler in India, 1840—1930, Journal of Design History 21, no. 2 (2008)."
+        }
+      ]
+    },
+    {
+      "slug": "ch34-section-20",
+      "candidate_id": "ch34-section-20-term",
+      "type": "term",
+      "title": "学位论文",
+      "name_en": null,
+      "doc_id": "world-design-history-ch34",
+      "chapter_id": "ch34",
+      "citation": "《世界设计史》第34章，L706",
+      "location": "第34章，`## 学位论文`",
+      "sentence_summary": "第 34 章「学位论文」小节（源文 L706）。",
+      "description_zh": "第 34 章「学位论文」小节，机械导入条目：Huppatz, D. J. Hong Kong Design: Culture Meets Commerce. PhD Thesis, Monash University 2003.",
+      "description_en": null,
+      "source_context": "第 34 章小节级导入条目（源文 L706）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "学位论文",
+          "span": "L706",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 学位论文"
+        },
+        {
+          "name": "definition",
+          "value": "Huppatz, D. J. Hong Kong Design: Culture Meets Commerce. PhD Thesis, Monash University 2003.",
+          "span": "L708",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Huppatz, D. J. Hong Kong Design: Culture Meets Commerce. PhD Thesis, Monash University 2003."
+        }
+      ]
+    }
+  ]
+}

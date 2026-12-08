@@ -1,0 +1,211 @@
+{
+  "checked_at_utc": "2026-12-03T12:16:20.277816+00:00",
+  "source_root": "E:\\知识库\\COPYS\\knowledge-distillation-workflow",
+  "total": 35,
+  "passed": 35,
+  "failed": 0,
+  "overall": "PASS",
+  "checks": [
+    {
+      "check": "unit type set",
+      "passed": true,
+      "left_count": 8,
+      "right_count": 8
+    },
+    {
+      "check": "directory map",
+      "passed": true,
+      "left_count": 12,
+      "right_count": 12
+    },
+    {
+      "check": "required fields",
+      "passed": true,
+      "left_count": 12,
+      "right_count": 12
+    },
+    {
+      "check": "recommended fields",
+      "passed": true,
+      "left_count": 3,
+      "right_count": 3
+    },
+    {
+      "check": "optional fields",
+      "passed": true,
+      "left_count": 30,
+      "right_count": 30
+    },
+    {
+      "check": "type enum",
+      "passed": true,
+      "left_count": 8,
+      "right_count": 8
+    },
+    {
+      "check": "confidence enum",
+      "passed": true,
+      "left_count": 3,
+      "right_count": 3
+    },
+    {
+      "check": "consensus enum",
+      "passed": true,
+      "left_count": 3,
+      "right_count": 3
+    },
+    {
+      "check": "evidence_status enum",
+      "passed": true,
+      "left_count": 5,
+      "right_count": 5
+    },
+    {
+      "check": "verification_level enum",
+      "passed": true,
+      "left_count": 7,
+      "right_count": 7
+    },
+    {
+      "check": "structure dirs",
+      "passed": true,
+      "left_count": 4,
+      "right_count": 4
+    },
+    {
+      "check": "deprecated dirs",
+      "passed": true,
+      "left_count": 4,
+      "right_count": 4
+    },
+    {
+      "check": "relation types",
+      "passed": true,
+      "left_count": 67,
+      "right_count": 67
+    },
+    {
+      "check": "legacy relation types",
+      "passed": true,
+      "left_count": 6,
+      "right_count": 6
+    },
+    {
+      "check": "inverse mappings",
+      "passed": true,
+      "left_count": 56,
+      "right_count": 56
+    },
+    {
+      "check": "role vocab",
+      "passed": true,
+      "left_count": 13,
+      "right_count": 13
+    },
+    {
+      "check": "state markers",
+      "passed": true,
+      "left_count": 8,
+      "right_count": 8
+    },
+    {
+      "check": "field-contract type fields",
+      "passed": true,
+      "left_count": 8,
+      "right_count": 8
+    },
+    {
+      "check": "body-template type fields",
+      "passed": true,
+      "left_count": 8,
+      "right_count": 8
+    },
+    {
+      "check": "taxonomy example fields",
+      "passed": true,
+      "left_count": 8,
+      "right_count": 8
+    },
+    {
+      "check": "content differences",
+      "passed": true,
+      "left_count": 8,
+      "right_count": 8
+    },
+    {
+      "check": "inconsistency ids",
+      "passed": true,
+      "left_count": 4,
+      "right_count": 4
+    },
+    {
+      "check": "body first-section alternatives",
+      "passed": true,
+      "left_count": 2,
+      "right_count": 2
+    },
+    {
+      "check": "body min section count matches source numbering",
+      "passed": true
+    },
+    {
+      "check": "required fields match their document contract",
+      "passed": true
+    },
+    {
+      "check": "source contracts unchanged (sha256)",
+      "passed": true,
+      "files": 21
+    },
+    {
+      "check": "zero Knowledge Unit instances",
+      "passed": true,
+      "found": []
+    },
+    {
+      "check": "8 empty type directories exist",
+      "passed": true,
+      "found": [
+        "events",
+        "institutions",
+        "persons",
+        "places",
+        "procedures",
+        "publications",
+        "terms",
+        "works"
+      ],
+      "note": "each holds only .gitkeep"
+    },
+    {
+      "check": "every type dir has only .gitkeep",
+      "passed": true,
+      "gitkeep_count": 8
+    },
+    {
+      "check": "knowledge_unit_instances is empty",
+      "passed": true
+    },
+    {
+      "check": "no source-domain value adopted as current value",
+      "passed": true,
+      "leaked": []
+    },
+    {
+      "check": "hierarchy current values marked pending_source",
+      "passed": true
+    },
+    {
+      "check": "step-3 pending inputs recorded",
+      "passed": true
+    },
+    {
+      "check": "source leftovers recorded (not silently dropped)",
+      "passed": true
+    },
+    {
+      "check": "source inconsistencies recorded (not smoothed over)",
+      "passed": true
+    }
+  ]
+}

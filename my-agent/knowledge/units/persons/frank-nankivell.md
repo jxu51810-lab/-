@@ -1,0 +1,57 @@
+---
+title: "弗兰克·南基韦尔"
+name_en: "Frank Nankivell"
+type: "person"
+sources:
+  - citation: "《世界设计史》第13章，L926"
+    location: "第13章，`## · 海报`第七段"
+    sentence_summary: "（1865—1959）曾在日本做插画家的澳大利亚人；小型杂志海报艺术家。"
+    original_quotes:
+      - source_span: "L926"
+        text: |-
+          一位曾在日本作插画家的澳大利亚人弗兰克·南基韦尔（Frank Nankivell, 1865—1959年）
+    evidence_ref:
+      doc_id: "world-design-history-ch13"
+      source_file: "my-agent/sources/world-design-history-ch13/full.md"
+      chapter_id: "ch13"
+      line_start: 926
+      line_end: 926
+      source_span: "L926"
+      source_file_status: "relative_to_E本地知识库"
+created: "2026-12-07"
+updated: "2026-12-07"
+confidence: "high"
+consensus: "tentative"
+source_count: 1
+last_verified: "未核"
+review_due: "未定"
+version: "0.1"
+evidence_status: "source_backed"
+transcription_status: "provided_transcription_unreviewed"
+---
+## 描述
+
+**中文：** 弗兰克·南基韦尔（1865—1959年）：一位曾在日本作插画家的澳大利亚人，为小型杂志创作海报的艺术家之一。
+
+**English:** undefined
+
+## 核心内容
+
+| 字段 | 有来源支持的内容 | 来源定位 |
+|---|---|---|
+| `birth_death` | 1865—1959年 | S1，L926 |
+| `occupation` | 插画家（曾在日本工作）；小型杂志海报艺术家 | S1，L926 |
+
+## 来源语境
+
+与布拉德、斯隆、伯德、布拉格登、伦德伯格并列。
+
+服务对象杂志未明示（并列句语境）。
+
+## 关系
+
+不建边。
+
+## 验证状态
+
+`evidence_status: source_backed`（单源，2 条证据行经语义判读为 supported；无独立第二来源）。`confidence: high`；`last_verified: 未核`。

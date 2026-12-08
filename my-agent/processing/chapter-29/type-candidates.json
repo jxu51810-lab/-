@@ -1,0 +1,808 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch29/full.md",
+  "source_sha256": "A6A56045B8E29CA5FEBAD40103A669679C6DF4366C7D045A8E7280825DDA34DE",
+  "source_line_count": 1396,
+  "note": "第 13 章：10 类共 40 张卡（term 40）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L353 # CRISOL REVISTADECRITICA"
+  ],
+  "candidates": [
+    {
+      "id": "ch29-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 4,
+          "line_end": 6,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 29 章「简介」小节（源文 L4）。（来源：L4—L6；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-01.md"
+    },
+    {
+      "id": "ch29-section-02-term",
+      "label": "古巴",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·古巴",
+          "line_start": 42,
+          "line_end": 44,
+          "anchor": "## ·古巴"
+        }
+      ],
+      "decision_note": "第 29 章「古巴」小节（源文 L42）。（来源：L42—L44；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-02.md"
+    },
+    {
+      "id": "ch29-section-03-term",
+      "label": "装饰艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 装饰艺术",
+          "line_start": 62,
+          "line_end": 64,
+          "anchor": "## 装饰艺术"
+        }
+      ],
+      "decision_note": "第 29 章「装饰艺术」小节（源文 L62）。（来源：L62—L64；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-03.md"
+    },
+    {
+      "id": "ch29-section-04-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 82,
+          "line_end": 82,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 29 章「平面设计」小节（源文 L82）。（来源：L82—L82；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-04.md"
+    },
+    {
+      "id": "ch29-section-05-term",
+      "label": "广告和杂志",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告和杂志",
+          "line_start": 84,
+          "line_end": 86,
+          "anchor": "## 广告和杂志"
+        }
+      ],
+      "decision_note": "第 29 章「广告和杂志」小节（源文 L84）。（来源：L84—L86；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-05.md"
+    },
+    {
+      "id": "ch29-section-06-term",
+      "label": "电影海报",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 电影海报",
+          "line_start": 146,
+          "line_end": 148,
+          "anchor": "## 电影海报"
+        }
+      ],
+      "decision_note": "第 29 章「电影海报」小节（源文 L146）。（来源：L146—L148；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-06.md"
+    },
+    {
+      "id": "ch29-section-07-term",
+      "label": "旅游平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 旅游平面设计",
+          "line_start": 158,
+          "line_end": 160,
+          "anchor": "## 旅游平面设计"
+        }
+      ],
+      "decision_note": "第 29 章「旅游平面设计」小节（源文 L158）。（来源：L158—L160；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-07.md"
+    },
+    {
+      "id": "ch29-section-08-term",
+      "label": "墨西哥",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·墨西哥",
+          "line_start": 166,
+          "line_end": 168,
+          "anchor": "## ·墨西哥"
+        }
+      ],
+      "decision_note": "第 29 章「墨西哥」小节（源文 L166）。（来源：L166—L168；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-08.md"
+    },
+    {
+      "id": "ch29-section-09-term",
+      "label": "制造、装饰艺术与设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 制造、装饰艺术与设计",
+          "line_start": 202,
+          "line_end": 204,
+          "anchor": "## 制造、装饰艺术与设计"
+        }
+      ],
+      "decision_note": "第 29 章「制造、装饰艺术与设计」小节（源文 L202）。（来源：L202—L204；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-09.md"
+    },
+    {
+      "id": "ch29-section-10-term",
+      "label": "农业设备",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 农业设备",
+          "line_start": 212,
+          "line_end": 214,
+          "anchor": "## 农业设备"
+        }
+      ],
+      "decision_note": "第 29 章「农业设备」小节（源文 L212）。（来源：L212—L214；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-10.md"
+    },
+    {
+      "id": "ch29-section-11-term",
+      "label": "汽车与飞机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 汽车与飞机",
+          "line_start": 216,
+          "line_end": 218,
+          "anchor": "## 汽车与飞机"
+        }
+      ],
+      "decision_note": "第 29 章「汽车与飞机」小节（源文 L216）。（来源：L216—L218；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-11.md"
+    },
+    {
+      "id": "ch29-section-12-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 226,
+          "line_end": 226,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 29 章「平面设计」小节（源文 L226）。（来源：L226—L226；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-12.md"
+    },
+    {
+      "id": "ch29-section-13-term",
+      "label": "杂志、期刊和报纸",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志、期刊和报纸",
+          "line_start": 228,
+          "line_end": 230,
+          "anchor": "## 杂志、期刊和报纸"
+        }
+      ],
+      "decision_note": "第 29 章「杂志、期刊和报纸」小节（源文 L228）。（来源：L228—L230；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-13.md"
+    },
+    {
+      "id": "ch29-section-14-term",
+      "label": "EL MUNDO | LUSTRADO",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## EL MUNDO | LUSTRADO",
+          "line_start": 234,
+          "line_end": 236,
+          "anchor": "## EL MUNDO | LUSTRADO"
+        }
+      ],
+      "decision_note": "第 29 章「EL MUNDO | LUSTRADO」小节（源文 L234）。（来源：L234—L236；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-14.md"
+    },
+    {
+      "id": "ch29-section-15-term",
+      "label": "广告",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告",
+          "line_start": 292,
+          "line_end": 294,
+          "anchor": "## 广告"
+        }
+      ],
+      "decision_note": "第 29 章「广告」小节（源文 L292）。（来源：L292—L294；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-15.md"
+    },
+    {
+      "id": "ch29-section-16-term",
+      "label": "日历艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 日历艺术",
+          "line_start": 308,
+          "line_end": 310,
+          "anchor": "## 日历艺术"
+        }
+      ],
+      "decision_note": "第 29 章「日历艺术」小节（源文 L308）。（来源：L308—L310；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-16.md"
+    },
+    {
+      "id": "ch29-section-17-term",
+      "label": "电影海报",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 电影海报",
+          "line_start": 320,
+          "line_end": 322,
+          "anchor": "## 电影海报"
+        }
+      ],
+      "decision_note": "第 29 章「电影海报」小节（源文 L320）。（来源：L320—L322；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-17.md"
+    },
+    {
+      "id": "ch29-section-18-term",
+      "label": "书籍出版",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 书籍出版",
+          "line_start": 337,
+          "line_end": 339,
+          "anchor": "## 书籍出版"
+        }
+      ],
+      "decision_note": "第 29 章「书籍出版」小节（源文 L337）。（来源：L337—L339；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-18.md"
+    },
+    {
+      "id": "ch29-section-19-term",
+      "label": "为政府进行的平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 为政府进行的平面设计",
+          "line_start": 364,
+          "line_end": 366,
+          "anchor": "## 为政府进行的平面设计"
+        }
+      ],
+      "decision_note": "第 29 章「为政府进行的平面设计」小节（源文 L364）。（来源：L364—L366；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-19.md"
+    },
+    {
+      "id": "ch29-section-20-term",
+      "label": "左派政治图形",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 左派政治图形",
+          "line_start": 420,
+          "line_end": 422,
+          "anchor": "## 左派政治图形"
+        }
+      ],
+      "decision_note": "第 29 章「左派政治图形」小节（源文 L420）。（来源：L420—L422；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-20.md"
+    },
+    {
+      "id": "ch29-section-21-term",
+      "label": "巴西",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·巴西",
+          "line_start": 443,
+          "line_end": 445,
+          "anchor": "## ·巴西"
+        }
+      ],
+      "decision_note": "第 29 章「巴西」小节（源文 L443）。（来源：L443—L445；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-21.md"
+    },
+    {
+      "id": "ch29-section-22-term",
+      "label": "装饰艺术与家具",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 装饰艺术与家具",
+          "line_start": 451,
+          "line_end": 453,
+          "anchor": "## 装饰艺术与家具"
+        }
+      ],
+      "decision_note": "第 29 章「装饰艺术与家具」小节（源文 L451）。（来源：L451—L453；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-22.md"
+    },
+    {
+      "id": "ch29-section-23-term",
+      "label": "工业产品",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业产品",
+          "line_start": 481,
+          "line_end": 483,
+          "anchor": "## 工业产品"
+        }
+      ],
+      "decision_note": "第 29 章「工业产品」小节（源文 L481）。（来源：L481—L483；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-23.md"
+    },
+    {
+      "id": "ch29-section-24-term",
+      "label": "制造业和新国家体系",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 制造业和新国家体系",
+          "line_start": 502,
+          "line_end": 504,
+          "anchor": "## 制造业和新国家体系"
+        }
+      ],
+      "decision_note": "第 29 章「制造业和新国家体系」小节（源文 L502）。（来源：L502—L504；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-24.md"
+    },
+    {
+      "id": "ch29-section-25-term",
+      "label": "世纪 30 年代的各类展览",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 20 世纪 30 年代的各类展览",
+          "line_start": 512,
+          "line_end": 514,
+          "anchor": "## 20 世纪 30 年代的各类展览"
+        }
+      ],
+      "decision_note": "第 29 章「世纪 30 年代的各类展览」小节（源文 L512）。（来源：L512—L514；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-25.md"
+    },
+    {
+      "id": "ch29-section-26-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 526,
+          "line_end": 526,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 29 章「平面设计」小节（源文 L526）。（来源：L526—L526；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-26.md"
+    },
+    {
+      "id": "ch29-section-27-term",
+      "label": "现代艺术周（Semana de Arte Moderna）的影响",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 现代艺术周（Semana de Arte Moderna）的影响",
+          "line_start": 528,
+          "line_end": 530,
+          "anchor": "## 现代艺术周（Semana de Arte Moderna）的影响"
+        }
+      ],
+      "decision_note": "第 29 章「现代艺术周（Semana de Arte Moderna）的影响」小节（源文 L528）。（来源：L528—L530；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-27.md"
+    },
+    {
+      "id": "ch29-section-28-term",
+      "label": "印刷商和排版商",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷商和排版商",
+          "line_start": 549,
+          "line_end": 551,
+          "anchor": "## 印刷商和排版商"
+        }
+      ],
+      "decision_note": "第 29 章「印刷商和排版商」小节（源文 L549）。（来源：L549—L551；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-28.md"
+    },
+    {
+      "id": "ch29-section-29-term",
+      "label": "书籍出版和设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 书籍出版和设计",
+          "line_start": 555,
+          "line_end": 557,
+          "anchor": "## 书籍出版和设计"
+        }
+      ],
+      "decision_note": "第 29 章「书籍出版和设计」小节（源文 L555）。（来源：L555—L557；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-29.md"
+    },
+    {
+      "id": "ch29-section-30-term",
+      "label": "杂志",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志",
+          "line_start": 581,
+          "line_end": 583,
+          "anchor": "## 杂志"
+        }
+      ],
+      "decision_note": "第 29 章「杂志」小节（源文 L581）。（来源：L581—L583；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-30.md"
+    },
+    {
+      "id": "ch29-section-31-term",
+      "label": "广告、包装与宣传",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告、包装与宣传",
+          "line_start": 617,
+          "line_end": 619,
+          "anchor": "## 广告、包装与宣传"
+        }
+      ],
+      "decision_note": "第 29 章「广告、包装与宣传」小节（源文 L617）。（来源：L617—L619；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-31.md"
+    },
+    {
+      "id": "ch29-section-32-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 646,
+          "line_end": 646,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 29 章「参考文献」小节（源文 L646）。（来源：L646—L646；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-32.md"
+    },
+    {
+      "id": "ch29-section-33-term",
+      "label": "参考文章",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 参考文章",
+          "line_start": 648,
+          "line_end": 650,
+          "anchor": "## 参考文章"
+        }
+      ],
+      "decision_note": "第 29 章「参考文章」小节（源文 L648）。（来源：L648—L650；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-33.md"
+    },
+    {
+      "id": "ch29-section-34-term",
+      "label": "图书",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 图书",
+          "line_start": 654,
+          "line_end": 654,
+          "anchor": "## 图书"
+        }
+      ],
+      "decision_note": "第 29 章「图书」小节（源文 L654）。（来源：L654—L654；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-34.md"
+    },
+    {
+      "id": "ch29-section-35-term",
+      "label": "General: Arts",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## General: Arts",
+          "line_start": 656,
+          "line_end": 660,
+          "anchor": "## General: Arts"
+        }
+      ],
+      "decision_note": "第 29 章「General: Arts」小节（源文 L656）。（来源：L656—L660；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-35.md"
+    },
+    {
+      "id": "ch29-section-36-term",
+      "label": "墨西哥",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 920,
+          "line_end": 924,
+          "anchor": "## 墨西哥"
+        }
+      ],
+      "decision_note": "第 29 章「墨西哥」小节（源文 L920）。（来源：L920—L924；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-36.md"
+    },
+    {
+      "id": "ch29-section-37-term",
+      "label": "巴西",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 1151,
+          "line_end": 1155,
+          "anchor": "## 巴西"
+        }
+      ],
+      "decision_note": "第 29 章「巴西」小节（源文 L1151）。（来源：L1151—L1155；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-37.md"
+    },
+    {
+      "id": "ch29-section-38-term",
+      "label": "著作章节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 1316,
+          "line_end": 1318,
+          "anchor": "## 著作章节"
+        }
+      ],
+      "decision_note": "第 29 章「著作章节」小节（源文 L1316）。（来源：L1316—L1318；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-38.md"
+    },
+    {
+      "id": "ch29-section-39-term",
+      "label": "文章",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文章",
+          "line_start": 1332,
+          "line_end": 1336,
+          "anchor": "## 文章"
+        }
+      ],
+      "decision_note": "第 29 章「文章」小节（源文 L1332）。（来源：L1332—L1336；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-39.md"
+    },
+    {
+      "id": "ch29-section-40-term",
+      "label": "网络",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 网络",
+          "line_start": 1386,
+          "line_end": 1388,
+          "anchor": "## 网络"
+        }
+      ],
+      "decision_note": "第 29 章「网络」小节（源文 L1386）。（来源：L1386—L1388；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch29-section-40.md"
+    }
+  ]
+}

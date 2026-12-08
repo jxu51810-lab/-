@@ -1,0 +1,1481 @@
+{
+  "batch": "ch7-e",
+  "cards": [
+    {
+      "slug": "ashikaga-takauji",
+      "candidate_id": "ashikaga-takauji-person",
+      "type": "person",
+      "title": "足利尊氏",
+      "name_en": "Ashikaga Takauji",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L466、L468",
+      "location": "第7章，·日本：镰仓时代到江户时代早期",
+      "sentence_summary": "足利尊氏1338年开启室町幕府，皇室地位最终消失，镰仓时代形成的封建制度影响扩大，技艺与金属加工随之流出京都。",
+      "description_zh": "足利尊氏（Ashikaga Takauji）是源文所述将军，1338年开启新的幕府时代——室町（Muromachi）时代。此后皇室地位最终消失，而从镰仓时代开始形成的封建制度影响愈发广泛。权力的转移伴随着手工技艺、金属加工工艺的外流，这些技术开始出现在京都之外的地方。[S1，L466、L468]",
+      "description_en": "Ashikaga Takauji is the shogun who in 1338 opened the Muromachi shogunate; the imperial house then lost its standing and the feudal order formed under Kamakura spread further. The transfer of power carried craft and metalworking techniques out of Kyoto into the provinces. [S1, L466, L468]",
+      "source_context": "源文以足利尊氏说明政权转移如何带动技术的地理扩散。",
+      "gaps": "源文未给其生卒年与室町幕府的制度细节；人名在 L466 末尾，句子在 L468 续完。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "1338年开启室町幕府。",
+          "span": "L468",
+          "claim": "源文给出年份与事件。",
+          "scope": "source_claim",
+          "quote": "将军在1338年开启了新的幕府时代——室町（Muromachi）时代"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "权力转移伴随手工技艺与金属加工工艺外流至京都之外。",
+          "span": "L468",
+          "claim": "源文说明其政治变动的技术后果。",
+          "scope": "source_claim",
+          "quote": "权力的转移伴随着手工技艺、金属加工工艺的外流，这些技术开始出现在京都之外的地方"
+        }
+      ]
+    },
+    {
+      "slug": "muromachi-shogunate",
+      "candidate_id": "muromachi-shogunate-polity",
+      "type": "polity",
+      "title": "室町幕府",
+      "name_en": "Muromachi shogunate",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L468、L488",
+      "location": "第7章，·日本：镰仓时代到江户时代早期",
+      "sentence_summary": "室町幕府由足利尊氏1338年开启，皇室地位最终消失、封建制度影响扩大；1338年以后濑户陶工转向生产茶碗盘碟等日用器物。",
+      "description_zh": "室町幕府（Muromachi）是源文所述足利尊氏于1338年开启的幕府时代。此期皇室地位最终消失，镰仓时代开始形成的封建制度影响愈发广泛；权力转移伴随技艺与金属加工外流。源文另记自1338年室町时代以后，濑户陶工开始生产茶碗、盘子、茶碟、瓶子等满足国内消费的物件。[S1，L468、L488]",
+      "description_en": "The Muromachi shogunate was opened by Ashikaga Takauji in 1338; the imperial house lost its standing and the feudal order spread, while craft techniques moved out of Kyoto. After 1338, the source notes, Seto potters turned to bowls, plates, saucers, and bottles for domestic consumption. [S1, L468, L488]",
+      "source_context": "源文把室町幕府作为日本工艺从寺院与宫廷转向地方与民用的时间坐标。",
+      "gaps": "源文未给幕府终止年与行政结构；1338年为源文所记开启年，与通行的1336/1338两说并存，按原文照录。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "室町幕府（Muromachi）。",
+          "span": "L468",
+          "claim": "源文给出名称与原文。",
+          "scope": "entity_identity_only",
+          "quote": "室町（Muromachi）时代"
+        },
+        {
+          "name": "active_period",
+          "value": "1338年开启（源文未给终止年）。",
+          "span": "L468",
+          "claim": "源文给出起始年。",
+          "scope": "basic_fact",
+          "quote": "将军在1338年开启了新的幕府时代"
+        },
+        {
+          "name": "historical_context",
+          "value": "皇室地位最终消失；封建制度影响扩大；技艺与金属加工外流。",
+          "span": "L468",
+          "claim": "源文说明其政治与技术后果。",
+          "scope": "source_claim",
+          "quote": "皇室地位最终消失，而从镰仓时代开始形成的封建制度影响愈发广泛"
+        }
+      ]
+    },
+    {
+      "slug": "za",
+      "candidate_id": "za-term",
+      "type": "term",
+      "title": "座",
+      "name_en": "za",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L470",
+      "location": "第7章，·日本：镰仓时代到江户时代早期",
+      "sentence_summary": "「座」是日本商人与手艺人成立的行会，多由寺院发起、名门望族提供保护，14世纪成为强势力，与欧洲行会不同处在于不易取得官方认证。",
+      "description_zh": "「座」（源文原文写作上标符号，译者注为座，英文音 za，中文意「同业组合」）是源文所述日本商人与手艺人成立的行会。它们由寺院发起成立，还有一些名门望族为其提供保护以换取利益。14世纪成为一股很强势力，直至16世纪一些其他形式的贸易组织开始与之竞争。在大城市中「座」位于特定区域，东京的「银座」（Ginza）即银制品贸易行会所在地。日本的行会与欧洲行会有相似之处，主要不同在于日本行会不像欧洲行会那样能够获取官方认证或批准。[S1，L470]",
+      "description_en": "Za is the Japanese guild of merchants and artisans in the source, often founded by temples with noble patronage in exchange for benefit. It grew powerful in the fourteenth century until other trade organizations competed in the sixteenth; za occupied specific urban districts, and Ginza in Tokyo is named for the silverworkers' guild. Japanese guilds resembled European ones but, unlike them, could not obtain official charter or approval. [S1, L470]",
+      "source_context": "源文以「座」说明日本行会与欧洲行会的可比与不可比之处。",
+      "gaps": "源文对「座」字以上标符号代替，正文未直接排出该汉字，只能借译者注确认；未给行会数量与章程。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "za（源文正文以「 $^{2}$ 」代替该字，译者注作「座」）。",
+          "span": "L470",
+          "claim": "源文的字形与读音由译者注给出。",
+          "scope": "source_claim",
+          "quote": "（译者注：座，英文音“za”，中文意“同业组合”）"
+        },
+        {
+          "name": "definition",
+          "value": "由寺院发起、名门望族保护的同业组合。",
+          "span": "L470",
+          "claim": "源文说明其发起与保护结构。",
+          "scope": "source_claim",
+          "quote": "它们由寺院发起成立，还有一些名门望族为其提供保护以换取利益"
+        },
+        {
+          "name": "historical_context",
+          "value": "14世纪成为强势力，16世纪起被其他贸易组织竞争；大城市中位于特定区域。",
+          "span": "L470",
+          "claim": "源文说明其兴衰与空间分布。",
+          "scope": "source_claim",
+          "quote": "在14世纪成为一股很强的势力，直至16世纪，一些其他形式的贸易组织开始与之竞争"
+        },
+        {
+          "name": "distinctions",
+          "value": "与欧洲行会相似，但不易取得官方认证或批准。",
+          "span": "L470",
+          "claim": "源文给出两者的主要差异。",
+          "scope": "interpretive_claim",
+          "quote": "而两者的主要不同在于日本的行会不像欧洲行会那样能够获取官方认证或批准"
+        }
+      ]
+    },
+    {
+      "slug": "sengoku-period",
+      "candidate_id": "sengoku-period-term",
+      "type": "term",
+      "title": "战国时代",
+      "name_en": "Sengoku",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L472、L482",
+      "location": "第7章，·日本：镰仓时代到江户时代早期",
+      "sentence_summary": "战国时代指15世纪中叶到16世纪晚期社会动荡、战争频繁的时期，诸侯争霸、组建近海海军，刀剑也由艺术性太刀转为更实用的打刀。",
+      "description_zh": "战国时代（Sengoku）是源文所述15世纪中叶到16世纪晚期的日本时期，社会动荡、战争频繁。诸侯争夺霸权，意识到海战重要性并开始组建近海海军；15世纪的激烈混战也使镰仓时代精致而带艺术气息的剑被替换为更实用、一次性的武器。[S1，L472、L482]",
+      "description_en": "Sengoku is the Japanese period from the mid-fifteenth to the late sixteenth century in the source, marked by social upheaval and frequent war. Warlords competed for hegemony and built coastal navies, and the fierce melees of the fifteenth century replaced the refined Kamakura sword with more practical, disposable weapons. [S1, L472, L482]",
+      "source_context": "源文以战国时代解释日本武器与船型为何在这一时期发生功能化转向。",
+      "gaps": "源文未给该时期的起止确切年份与主要战役。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Sengoku",
+          "span": "L472",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "被称为战国时代（Sengoku）"
+        },
+        {
+          "name": "scope_note",
+          "value": "15世纪中叶到16世纪晚期，社会动荡、战争频繁。",
+          "span": "L472",
+          "claim": "源文给出时段与特征。",
+          "scope": "source_claim",
+          "quote": "从15世纪中叶到16世纪晚期的这段时期被称为战国时代（Sengoku），此时期社会动荡、战争频繁"
+        },
+        {
+          "name": "historical_context",
+          "value": "诸侯组建近海海军；刀剑转向更实用的打刀。",
+          "span": "L482",
+          "claim": "源文说明其在军事技术上的后果。",
+          "scope": "source_claim",
+          "quote": "在15世纪战国时代的激烈混战中，镰仓时代（被一些人认为是日本铸剑的黄金时期）精致且带有艺术气息的剑被替换成了更实用、一次性的武器"
+        }
+      ]
+    },
+    {
+      "slug": "oda-nobunaga",
+      "candidate_id": "oda-nobunaga-person",
+      "type": "person",
+      "title": "织田信长",
+      "name_en": "Oda Nobunaga",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L472、L474、L484",
+      "location": "第7章，·日本：镰仓时代到江户时代早期",
+      "sentence_summary": "织田信长（1534—1582）是掌控大部分国土并开启统一进程的大名，重整经济、推行自由市场取代行会，1576年下令造六艘铁甲安宅船，并率先把火绳枪用于战争。",
+      "description_zh": "织田信长（Oda Nobunaga，1534—1582年）是源文所述势力强大的大名，掌控大部分国土并开启统一进程。他着力重整日本经济，把重心从农业转向商业，推行自由市场体制取代强大而刻板的专业协会与行会组织，并通过免税政策与法律鼓励规范商业融资。作为军事统领，他第一次将火器应用于战事，发展出长枪与火枪结合的新战术；1576年下令建造六艘铁甲安宅船，是历史上的第一艘铁甲战船。[S1，L472、L474、L484]",
+      "description_en": "Oda Nobunaga (1534–1582) is the powerful daimyo in the source who controlled most of the realm and began unification. He reoriented the economy from agriculture to commerce, replaced rigid guilds with free markets, and used tax exemption and law to channel commercial finance. Militarily he first applied firearms in battle, combining spears and guns, and in 1576 ordered six iron-plated atakebune, the first ironclad warships in history. [S1, L472, L474, L484]",
+      "source_context": "源文以织田信长把经济制度、火器与战船三项变化集中到一个人身上。",
+      "gaps": "源文未给其统一进程的具体战役与经济政策的实施范围；卒年由括注给出，未述死因。",
+      "confidence": "high",
+      "relations_note": "信长与安宅船在源文是「下令建造」，属委托/建造而非创作，且对象为 term 层船型（非单件作品），`commission` 的 range 不含 term，不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1534—1582年。",
+          "span": "L472",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Oda Nobunaga, 1534—1582年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "重整经济、以自由市场取代行会；首创火器战术；1576年造铁甲安宅船。",
+          "span": "L472",
+          "claim": "源文概括其经济与军事举措。",
+          "scope": "source_claim",
+          "quote": "他着力重整日本经济，将重心从农业转向了商业"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "1576年下令建造六艘铁甲安宅船，为历史上第一艘铁甲战船。",
+          "span": "L474",
+          "claim": "源文给出年份、数量与技术地位。",
+          "scope": "source_claim",
+          "quote": "1576年，织田信长下令建造六艘铁甲安宅船，这是历史上的第一艘铁甲战船"
+        },
+        {
+          "name": "influences",
+          "value": "率先把火绳枪应用于战争。",
+          "span": "L484",
+          "claim": "源文说明其火器应用的首创地位。",
+          "scope": "source_claim",
+          "quote": "织田信长率先将其应用于战争"
+        }
+      ]
+    },
+    {
+      "slug": "toyotomi-hideyoshi",
+      "candidate_id": "toyotomi-hideyoshi-person",
+      "type": "person",
+      "title": "丰臣秀吉",
+      "name_en": "Toyotomi Hideyoshi",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L472、L505",
+      "location": "第7章，·日本：镰仓时代到江户时代早期",
+      "sentence_summary": "丰臣秀吉（约1537—1598）是织田信长的继位人，1590年完成统一；他抢夺朝鲜印刷部门带回活字印刷术，战利品献给后阳成天皇。",
+      "description_zh": "丰臣秀吉（Toyotomi Hideyoshi，约1537—1598年）是源文所述织田信长的继位人，1590年完成统一大业。源文另记：耶稣会印刷厂运作三年之后，未来的幕府将军丰臣秀吉抢夺了朝鲜印刷部门，带回印刷设备和活字印刷术，战利品献给后阳成（Go-Yozei）天皇并立即投入使用。[S1，L472、L505]",
+      "description_en": "Toyotomi Hideyoshi (c. 1537–1598) is Oda Nobunaga's successor in the source, completing unification in 1590. After the Jesuit press had run for three years, the future shogun seized Korea's printing office, bringing back equipment and movable type, which were presented to Emperor Go-Yozei and immediately used. [S1, L472, L505]",
+      "source_context": "源文把秀吉写成日本活字印刷技术的一个直接来源（战利品），而非自主发明。",
+      "gaps": "源文未给其生年确数与侵朝战争的过程；「抢夺朝鲜印刷部门」的规模与设备清单未载。",
+      "confidence": "high",
+      "relations_note": "不建边：朝鲜印刷处未建卡（仅建 generic 机构卡），且抢夺不是 16 条谓词中的任何一条。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1537—1598年。",
+          "span": "L472",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Toyotomi Hideyoshi, 约1537—1598年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1590年完成统一；夺取朝鲜印刷部门，带回印刷设备与活字印刷术。",
+          "span": "L472",
+          "claim": "源文给出统一年份。",
+          "scope": "source_claim",
+          "quote": "在1590年完成了统一大业"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "战利品献给后阳成天皇并立即投入使用。",
+          "span": "L505",
+          "claim": "源文说明战利品的去向。",
+          "scope": "source_claim",
+          "quote": "这些战利品献给了后阳成（Go-Yozei）天皇，并立即投入了使用"
+        }
+      ]
+    },
+    {
+      "slug": "tokugawa-ieyasu",
+      "candidate_id": "tokugawa-ieyasu-person",
+      "type": "person",
+      "title": "德川家康",
+      "name_en": "Tokugawa Ieyasu",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L472、L507",
+      "location": "第7章，·日本：镰仓时代到江户时代早期",
+      "sentence_summary": "德川家康成立德川幕府统治日本，1603年开启幕府时代；他热衷印刷，1600年前拥有十万片木制雕版，1599至1606年间印制大批以中文著作为主的书籍。",
+      "description_zh": "德川家康（Tokugawa Ieyasu）是源文所述成立德川幕府统治日本的人物。他在1603年开启德川幕府时代，对印刷也很感兴趣：1600年之前拥有十万片木制雕版，在1599年到1606年之间印制了以中文著作为主的大批书籍。[S1，L472、L507]",
+      "description_en": "Tokugawa Ieyasu founded the Tokugawa shogunate, opening its era in 1603. Interested in printing, he owned 100,000 woodblocks before 1600 and between 1599 and 1606 printed a large body of books, chiefly in Chinese. [S1, L472, L507]",
+      "source_context": "源文以家康的雕版持有量说明幕府初期印刷的规模基础。",
+      "gaps": "源文未给其生卒年与幕府制度；「十万片」为源文数字，未注出处。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "成立德川幕府，1603年开启幕府时代。",
+          "span": "L472",
+          "claim": "源文说明其建国行为。",
+          "scope": "source_claim",
+          "quote": "德川家康（Tokugawa Ieyasu）成立了德川幕府统治日本"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "1600年前拥有十万片木制雕版；1599—1606年间印制大批以中文著作为主的书籍。",
+          "span": "L507",
+          "claim": "源文给出雕版数量与印书时段。",
+          "scope": "source_claim",
+          "quote": "1600年之前，他拥有十万片木制雕版，在1599年到1606年之间印制了以中文著作为主的大批书籍"
+        }
+      ]
+    },
+    {
+      "slug": "atakebune",
+      "candidate_id": "atakebune-term",
+      "type": "term",
+      "title": "安宅船",
+      "name_en": "Atakebune",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L474",
+      "location": "第7章，·日本：镰仓时代到江户时代早期",
+      "sentence_summary": "安宅船是战国时代最大的战船，1576年织田信长造六艘铁甲安宅船（tekkosen），装火炮与大口径步枪后击败木船，吨位巨大只能靠划桨驱动。",
+      "description_zh": "安宅船（Atakebune）是源文所述战国时代诸侯船队中最大的船只。1576年织田信长下令建造六艘铁甲安宅船，是历史上第一艘铁甲战船；装备火炮和大口径步枪后击败敌方木质船。因吨位巨大，这些船在日本被称作 tekkosen（大铁甲船），更像漂浮的堡垒；这样的庞然大物已不能靠帆驱动，只能依靠划桨手提供动力。[S1，L474]",
+      "description_en": "Atakebune is the largest vessel in the warlords' fleets during Sengoku in the source. In 1576 Oda Nobunaga ordered six iron-plated atakebune, the first ironclad warships in history, which with cannon and large-caliber guns defeated wooden ships; their great tonnage earned them the name tekkosen and made them floating fortresses that could only be rowed. [S1, L474]",
+      "source_context": "源文以安宅船说明日本战国海战的要塞化倾向。",
+      "gaps": "源文未给船长、排水量与装甲做法；「第一艘铁甲战船」是源文的断言，未注比较范围。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Atakebune",
+          "span": "L474",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "最大的船只叫作“安宅船”（Atakebune）"
+        },
+        {
+          "name": "characteristics",
+          "value": "1576年造的六艘为铁甲；装火炮与大口径步枪；吨位巨大，只能靠划桨驱动。",
+          "span": "L474",
+          "claim": "源文说明其装甲、武备与动力。",
+          "scope": "source_claim",
+          "quote": "装备上火炮和大口径步枪之后，织田信长的战船击败了敌方的木质船"
+        },
+        {
+          "name": "related_terms",
+          "value": "在日本被称作 tekkosen（大铁甲船）。",
+          "span": "L474",
+          "claim": "源文给出其在日本的别称。",
+          "scope": "source_claim",
+          "quote": "这些船在日本被称作“tekkosen（大铁甲船）”"
+        }
+      ]
+    },
+    {
+      "slug": "red-seal-ship",
+      "candidate_id": "red-seal-ship-term",
+      "type": "term",
+      "title": "朱印船",
+      "name_en": "Red Seal ship",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L476",
+      "location": "第7章，·日本：镰仓时代到江户时代早期",
+      "sentence_summary": "朱印船是经德川幕府授予朱印、可经营海外贸易的武装商船，比葡萄牙克拉克商船稍小，结合西方、日本与中国的船舶设计。",
+      "description_zh": "朱印船（Red Seal ship）是源文所述经德川幕府授予朱印、可经营海外贸易的武装船只。它比葡萄牙克拉克商船稍小，结合了西方、日本和中国的船舶设计。在建立起与东南亚的贸易之后，富裕的日本商业家族掌握船只，不断从暹罗的大城府（Ayutthaya）订购新船，因为那里既能保证建造质量，又有高品质的暹罗木材。[S1，L476]",
+      "description_en": "Red Seal ships were armed merchantmen licensed by the Tokugawa shogunate for overseas trade in the source. Somewhat smaller than Portuguese carracks, they combined Western, Japanese, and Chinese design; wealthy merchant houses ordered new vessels from Ayutthaya in Siam for its build quality and fine timber. [S1, L476]",
+      "source_context": "源文以朱印船说明日本海外贸易的许可制度与跨文化船型。",
+      "gaps": "源文未给船的长宽、载重与朱印制度的具体条款。",
+      "confidence": "high",
+      "relations_note": "不建边：克拉克商船已在第 6 章建卡（`carrack`），跨章形制参照属描述，不建谓词边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Red Seal（源文括注）。",
+          "span": "L476",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "带有武装的朱印（Red Seal）船"
+        },
+        {
+          "name": "definition",
+          "value": "经德川幕府授予朱印、可经营海外贸易的武装船只。",
+          "span": "L476",
+          "claim": "源文说明其许可与用途。",
+          "scope": "source_claim",
+          "quote": "经德川幕府授予朱印，可以经营海外贸易"
+        },
+        {
+          "name": "characteristics",
+          "value": "比葡萄牙克拉克商船稍小；结合西方、日本与中国的船舶设计。",
+          "span": "L476",
+          "claim": "源文说明其尺度与设计来源。",
+          "scope": "source_claim",
+          "quote": "朱印船比葡萄牙克拉克商船稍小，它结合了西方、日本和中国的船舶设计"
+        }
+      ]
+    },
+    {
+      "slug": "uchigatana",
+      "candidate_id": "uchigatana-term",
+      "type": "term",
+      "title": "打刀",
+      "name_en": "uchigatana",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L482",
+      "location": "第7章，·日本：宝剑与火枪",
+      "sentence_summary": "打刀是战国时代武士采用的新样式刀，比骑兵用的太刀更短，起初质量不佳后渐改善，最终取代太刀成为「大小对刀」的两把之一。",
+      "description_zh": "打刀（uchigatana）是源文所述战国时代用剑进行白刃战的日本武士采用的新样式刀，相比为骑兵设计的长利刃太刀（tachi）更短。打刀起初质量不佳，后来才慢慢改善（彩图18）。最终太刀被大多数武士抛弃，取而代之的是被称为「大小对刀」（daisho）的一长一短两把打刀。[S1，L482]",
+      "description_en": "Uchigatana is the new sword type adopted by foot-fighting samurai in Sengoku, shorter than the cavalry tachi. Initially of poor quality, it improved over time (plate 18) and eventually displaced the tachi, worn as the long-and-short pair called daisho. [S1, L482]",
+      "source_context": "源文以打刀说明作战方式改变如何倒逼刀具形制。",
+      "gaps": "源文未给刃长、锻造工序与产地；「起初质量不佳」未给原因。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "uchigatana",
+          "span": "L482",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "采用一种新样式的剑“打刀”（uchigatana）"
+        },
+        {
+          "name": "characteristics",
+          "value": "比骑兵用的长利刃太刀更短；起初质量不佳后渐改善。",
+          "span": "L482",
+          "claim": "源文说明其尺度与质量演变。",
+          "scope": "source_claim",
+          "quote": "相比为骑兵设计的长利刃太刀（tachi）更短。打刀起初的质量不佳，后来才慢慢得到改善"
+        },
+        {
+          "name": "related_terms",
+          "value": "与短刀配成一长一短的「大小对刀」（daisho）。",
+          "span": "L482",
+          "claim": "源文说明其成对使用方式。",
+          "scope": "source_claim",
+          "quote": "取而代之的是被称之为“大小对刀”（daisho）的一长一短两把打刀"
+        }
+      ]
+    },
+    {
+      "slug": "tachi",
+      "candidate_id": "tachi-term",
+      "type": "term",
+      "title": "太刀",
+      "name_en": "tachi",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L482",
+      "location": "第7章，·日本：宝剑与火枪",
+      "sentence_summary": "太刀是为骑兵设计的长利刃刀，镰仓时代被视为日本铸剑黄金期，战国时代被更实用的打刀取代。",
+      "description_zh": "太刀（tachi）是源文所述为骑兵设计的长利刃刀。在15世纪战国时代的激烈混战中，镰仓时代（被一些人认为是日本铸剑的黄金时期）精致且带艺术气息的剑被替换成更实用、一次性的武器；最终太刀被大多数武士抛弃，取而代之的是一长一短两把打刀。[S1，L482]",
+      "description_en": "Tachi is the long-bladed cavalry sword in the source. In the fierce Sengoku melees the refined, artistic Kamakura-period sword was replaced by more practical, disposable weapons, and the tachi was eventually abandoned by most samurai for the paired uchigatana. [S1, L482]",
+      "source_context": "源文以太刀的被取代说明武器审美让位于实战效率。",
+      "gaps": "源文未给其刃长、弯曲度与装具；「黄金时期」标为「一些人认为」，非定论。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "tachi",
+          "span": "L482",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "为骑兵设计的长利刃太刀（tachi）"
+        },
+        {
+          "name": "historical_context",
+          "value": "为骑兵设计；战国时代后被多数武士抛弃。",
+          "span": "L482",
+          "claim": "源文说明其用途与结局。",
+          "scope": "source_claim",
+          "quote": "最终，太刀被大多数的武士抛弃"
+        }
+      ]
+    },
+    {
+      "slug": "daisho",
+      "candidate_id": "daisho-term",
+      "type": "term",
+      "title": "大小对刀",
+      "name_en": "daisho",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L482",
+      "location": "第7章，·日本：宝剑与火枪",
+      "sentence_summary": "大小对刀是一长一短两把打刀组成的佩刀组合，最终取代太刀成为武士的标配。",
+      "description_zh": "大小对刀（daisho）是源文所述一长一短两把打刀的组合。太刀被大多数武士抛弃后，取而代之的即此组合。[S1，L482]",
+      "description_en": "Daisho is the pair of one long and one short uchigatana that replaced the tachi for most samurai in the source. [S1, L482]",
+      "source_context": "源文以大小对刀收束刀剑形制演变的叙述。",
+      "gaps": "源文未给两把刀的刃长分界与佩戴方式；信息量薄。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "daisho",
+          "span": "L482",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "被称之为“大小对刀”（daisho）"
+        },
+        {
+          "name": "definition",
+          "value": "一长一短两把打刀的组合，取代太刀。",
+          "span": "L482",
+          "claim": "源文说明其构成与替代关系。",
+          "scope": "source_claim",
+          "quote": "一长一短两把打刀"
+        }
+      ]
+    },
+    {
+      "slug": "japanese-matchlock",
+      "candidate_id": "japanese-matchlock-term",
+      "type": "term",
+      "title": "火绳枪",
+      "name_en": "matchlock",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L484",
+      "location": "第7章，·日本：宝剑与火枪",
+      "sentence_summary": "火绳枪1543年由葡萄牙船只偶然带入日本，1550年起日本工厂大规模生产，织田信长率先用于战争，后又用于侵朝战争。",
+      "description_zh": "火绳枪是源文所述1543年由一艘偶然在日本主岛外小岛登陆的葡萄牙船只引入日本的步枪，此事为日本战事带来极为显著的变化。到1550年，日本工厂开始大规模生产这种枪支，织田信长率先将其应用于战争；随后又在丰臣秀吉统一日本及1592年侵略朝鲜的战争中扮演重要角色。[S1，L484]",
+      "description_en": "The matchlock was introduced to Japan in 1543 when a Portuguese ship偶然 landed on an island off the main island, a change the source calls highly significant for Japanese warfare. By 1550 Japanese workshops were producing guns at scale; Oda Nobunaga first used them in war, and they played a major role in Hideyoshi's unification and the 1592 invasion of Korea. [S1, L484]",
+      "source_context": "源文以火绳枪说明外来技术在日本的快速本土化（七年内量产）。",
+      "gaps": "源文未给传入岛屿之名、仿制方式与产量；「1550年」为量产起点，与1543年相隔七年。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "步枪（又称火绳枪），源文未给英文原词。",
+          "span": "L484",
+          "claim": "源文给出中文名与别称。",
+          "scope": "source_claim",
+          "quote": "步枪（又称火绳枪）被引入日本"
+        },
+        {
+          "name": "historical_context",
+          "value": "1543年由葡萄牙船只偶然带入；1550年日本工厂开始大规模生产。",
+          "span": "L484",
+          "claim": "源文给出传入与量产两个年份。",
+          "scope": "source_claim",
+          "quote": "到了1550年，日本工厂开始大规模生产这种枪支"
+        },
+        {
+          "name": "applications",
+          "value": "织田信长率先用于战争；后用于统一日本与1592年侵朝战争。",
+          "span": "L484",
+          "claim": "源文列出三次军事应用。",
+          "scope": "source_claim",
+          "quote": "随后，这种枪支又在丰臣秀吉统一日本及之后1592年日本侵略朝鲜的战争中扮演了重要角色"
+        }
+      ]
+    },
+    {
+      "slug": "kato-shirozaemon",
+      "candidate_id": "kato-shirozaemon-person",
+      "type": "person",
+      "title": "加藤景正",
+      "name_en": "Kato Shirozaemon",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L488",
+      "location": "第7章，·日本：陶瓷",
+      "sentence_summary": "加藤景正（亦称 Toshiro）约1227年赴中国学陶瓷，数年后返日在濑户设厂，该地不久出现200多座窑炉。",
+      "description_zh": "加藤景正（Kato Shirozaemon，生卒年不详，亦称 Toshiro）是源文所述日本陶工。因不满本国陶瓷业，他大约于1227年抵达中国学习陶瓷技术；数年后返回日本，在濑户（Seto）成立一间制造工厂。不久这一地区出现了200多座窑炉，烧制大量陶器。[S1，L488]",
+      "description_en": "Kato Shirozaemon (also called Toshiro; dates unknown) is the Japanese potter in the source who, dissatisfied with domestic ceramics, went to China around 1227 to learn ceramic technique. Returning some years later, he set up a workshop at Seto, and the area soon had more than two hundred kilns. [S1, L488]",
+      "source_context": "源文以加藤景正说明日本制陶技术的对华学习路径。",
+      "gaps": "源文未给其生卒年、在中国学艺的地点与具体技术内容。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "生卒年不详（源文原文如此）。",
+          "span": "L488",
+          "claim": "源文明确其生卒年不详。",
+          "scope": "basic_fact",
+          "quote": "Kato Shirozaemon，生卒年不详，亦称Toshiro"
+        },
+        {
+          "name": "major_contributions",
+          "value": "约1227年赴中国学陶瓷，返日后在濑户设厂，该地出现200多座窑炉。",
+          "span": "L488",
+          "claim": "源文说明其学艺与建厂经过。",
+          "scope": "source_claim",
+          "quote": "大约于1227年抵达中国学习陶瓷技术。数年之后，他返回日本，在濑户（Seto）成立了一间制造工厂"
+        }
+      ]
+    },
+    {
+      "slug": "seto",
+      "candidate_id": "seto-place",
+      "type": "place",
+      "title": "濑户",
+      "name_en": "Seto",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L488",
+      "location": "第7章，·日本：陶瓷",
+      "sentence_summary": "濑户是加藤景正设厂之地，不久出现200多座窑炉；1338年后当地陶工转向日用器物，濑户与另五城并称「古代日本的陶艺六都」。",
+      "description_zh": "濑户（Seto）是源文所述加藤景正返日后设立制造工厂的地方。不久这一地区出现200多座窑炉，烧制大量陶器。起初陶器在佛教祭典中作礼器以示庄重；自1338年室町时代以后，濑户陶工开始生产茶碗、盘子、茶碟、瓶子等满足国内消费的物件。濑户以及其他五个城市是日本陶艺成就最高的地方，合称「古代日本的陶艺六都」。[S1，L488]",
+      "description_en": "Seto is where Kato Shirozaemon set up his workshop in the source; the area soon had over two hundred kilns. Initially wares served as Buddhist ritual vessels, but after 1338 Seto potters made bowls, plates, saucers, and bottles for domestic use. Seto and five other cities together are called the six capitals of ancient Japanese ceramics. [S1, L488]",
+      "source_context": "源文以濑户说明日本陶瓷生产从宗教礼器转向民用。",
+      "gaps": "源文未给濑户的地理位置与六都的其余五城之名。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "historical_context",
+          "value": "加藤景正设厂于此，不久出现200多座窑炉。",
+          "span": "L488",
+          "claim": "源文说明其窑业起点。",
+          "scope": "source_claim",
+          "quote": "不久，这一地区出现了200多座窑炉，烧制了大量陶器"
+        },
+        {
+          "name": "associated_persons",
+          "value": "加藤景正（Kato Shirozaemon）。",
+          "span": "L488",
+          "claim": "源文说明与该地相关的陶工。",
+          "scope": "source_claim",
+          "quote": "在濑户（Seto）成立了一间制造工厂"
+        },
+        {
+          "name": "academic_significance",
+          "value": "与另五城合称「古代日本的陶艺六都」。",
+          "span": "L488",
+          "claim": "源文给出其陶艺地位。",
+          "scope": "source_claim",
+          "quote": "它们一起被称为“古代日本的陶艺六都”"
+        }
+      ]
+    },
+    {
+      "slug": "sen-rikyu",
+      "candidate_id": "sen-rikyu-person",
+      "type": "person",
+      "title": "千利休",
+      "name_en": "Sen Rikyu",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L490、L492",
+      "location": "第7章，·日本：陶瓷",
+      "sentence_summary": "千利休（约1521—1591）是16世纪茶道大师，先后服务于织田信长与丰臣秀吉，改良茶道美学并构想独立茶室，创极简、不对称的器具风格。",
+      "description_zh": "千利休（Sen Rikyu，约1521—1591年）是源文所述16世纪茶道大师，起先为织田信长和丰臣秀吉服务，为茶道带来美学改良并延续到今天的经典茶道。他构想了一种独立茶室，其中一个房间用于清洗茶具，茶室有两个入口（主人与客人各一），因门楣较低，客人须弯腰进入以示谦恭。他把小型石灯用于庭院装饰，献茶时使用新设计的器具；放弃之前中国的茶具设计，创造极简风格器具，用不对称设计消解完美主义。他还请制瓦师朝次郎制作特殊的手造茶碗。[S1，L490、L492]",
+      "description_en": "Sen Rikyu (c. 1521–1591) is the sixteenth-century tea master in the source who served Oda Nobunaga and Toyotomi Hideyoshi, reforming tea aesthetics into what persists today. He conceived a detached tea house with a room for washing utensils and two entrances, its low lintel requiring guests to stoop; he used small stone lanterns in gardens, abandoned Chinese utensil designs for minimalist, asymmetrical wares, and commissioned the tilemaker Chojiro to make hand-formed bowls. [S1, L490, L492]",
+      "source_context": "源文以千利休说明茶道如何成为日本陶瓷与室内设计的审美引擎。",
+      "gaps": "源文未给其生平细节与茶室的具体尺寸；「为织田信长和丰臣秀吉服务」未给年份。",
+      "confidence": "high",
+      "relations_note": "千利休→朝次郎是「请……制作」，属委托，`commission` 的 domain 为 person、range 含 work，但对象是茶碗类而非单件具名作品，不建边，登记候选。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1521—1591年。",
+          "span": "L490",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Sen Rikyu，约1521—1591年"
+        },
+        {
+          "name": "occupation",
+          "value": "16世纪茶道大师。",
+          "span": "L490",
+          "claim": "源文说明其身份。",
+          "scope": "source_claim",
+          "quote": "是16世纪时的茶道大师"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为茶道带来美学改良；构想独立茶室；创极简不对称器具；放弃中国茶具设计。",
+          "span": "L492",
+          "claim": "源文列举其美学主张。",
+          "scope": "source_claim",
+          "quote": "他放弃了之前中国的茶具设计，创造了具有极简风格的器具，用不对称的设计来消解完美主义"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "先后服务于织田信长与丰臣秀吉。",
+          "span": "L490",
+          "claim": "源文说明其服务对象。",
+          "scope": "source_claim",
+          "quote": "他起先为织田信长和丰臣秀吉服务"
+        }
+      ]
+    },
+    {
+      "slug": "raku-ware",
+      "candidate_id": "raku-ware-term",
+      "type": "term",
+      "title": "乐烧",
+      "name_en": "Raku ware",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L492",
+      "location": "第7章，·日本：陶瓷",
+      "sentence_summary": "乐烧是朝次郎以红或黑陶土手造、样式粗犷的茶碗，高温烧至通红后取出露天或入容器冷却，形成带铅的光泽，其技法流传后世。",
+      "description_zh": "乐烧（Raku ware）是源文所述朝次郎制作的手造茶碗，用红色或黑色陶土制成，样式粗犷；「Raku」意为「欣赏、放松」。每个碗都用高温烧制，在窑炉中烧得通红时取出，放在露天或特制容器中冷却，形成带有铅的光泽。朝次郎发明的特殊烧制技术流传到后世，形成了日本陶瓷生产的独特风格。[S1，L492]",
+      "description_en": "Raku ware is the hand-formed tea bowl made by Chojiro in the source, of red or black clay with a rough manner; \"Raku\" means enjoyment and relaxation. Each bowl was fired to glowing heat, taken out, and cooled in the open or in a special vessel, producing a leaden sheen, and the technique passed down to shape a distinctive Japanese ceramic style. [S1, L492]",
+      "source_context": "源文以乐烧说明茶道审美如何落实到具体烧成工艺。",
+      "gaps": "源文未给泥料配比、烧成温度与「铅的光泽」的成因；「乐」的含义由源文括注给出。",
+      "confidence": "high",
+      "relations_note": "不建边：对象为器类，非单件具名作品。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Raku ware",
+          "span": "L492",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "名曰“乐烧”器（Raku ware）"
+        },
+        {
+          "name": "definition",
+          "value": "以红或黑陶土手造、样式粗犷的茶碗。",
+          "span": "L492",
+          "claim": "源文给出材质与风格。",
+          "scope": "source_claim",
+          "quote": "朝次郎用红色或黑色的陶土制作出的茶碗样式粗犷"
+        },
+        {
+          "name": "historical_context",
+          "value": "高温烧至通红取出、露天或容器中冷却，形成带铅光泽；技法流传后世。",
+          "span": "L492",
+          "claim": "源文说明烧成与冷却方式及其影响。",
+          "scope": "source_claim",
+          "quote": "每个碗都用高温烧制，在窑炉中烧制得通红时取出，放在露天或特制的容器中冷却，形成带有铅的光泽"
+        }
+      ]
+    },
+    {
+      "slug": "chojiro",
+      "candidate_id": "chojiro-person",
+      "type": "person",
+      "title": "朝次郎",
+      "name_en": "Chojiro",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L492",
+      "location": "第7章，·日本：陶瓷",
+      "sentence_summary": "朝次郎（1516—约1592）是制瓦师，受千利休之请制作手造茶碗，创乐烧烧制技术。",
+      "description_zh": "朝次郎（Chojiro，1516—约1592年）是源文所述制瓦师。千利休请他制作特殊的手造茶碗；他用红色或黑色陶土做出样式粗犷的乐烧器，并创出高温烧成后取出冷却的特殊技术，流传后世。[S1，L492]",
+      "description_en": "Chojiro (1516–c. 1592) is the tilemaker in the source whom Sen Rikyu asked to make special hand-formed tea bowls; working in red or black clay he produced the rough Raku ware and devised the firing-and-cooling technique that passed down. [S1, L492]",
+      "source_context": "源文以朝次郎说明茶道需求如何催生新的陶工角色（瓦工转作茶碗）。",
+      "gaps": "源文未给其作坊地点与乐烧家族的后续传承。",
+      "confidence": "high",
+      "relations_note": "受千利休之请属委托，但对象为器类，不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1516—约1592年。",
+          "span": "L492",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Chojiro, 1516—约1592年"
+        },
+        {
+          "name": "occupation",
+          "value": "制瓦师，后作茶碗。",
+          "span": "L492",
+          "claim": "源文说明其职业。",
+          "scope": "source_claim",
+          "quote": "千利休还请了制瓦师朝次郎"
+        },
+        {
+          "name": "major_contributions",
+          "value": "制作乐烧茶碗，创特殊烧制技术并流传后世。",
+          "span": "L492",
+          "claim": "源文说明其技术贡献。",
+          "scope": "source_claim",
+          "quote": "朝次郎发明的特殊烧制技术流传到了后世，形成了日本陶瓷生产的独特风格"
+        }
+      ]
+    },
+    {
+      "slug": "mon",
+      "candidate_id": "mon-term",
+      "type": "term",
+      "title": "家纹",
+      "name_en": "mon",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L494",
+      "location": "第7章，·日本：陶瓷",
+      "sentence_summary": "家纹是日本家族或部落的单色纹饰，类似欧洲纹章盾，最古可溯至1100年前后，用于区分器物与身份，德川家为蜀葵、皇室为菊花，15世纪一本家纹书收250余种。",
+      "description_zh": "家纹（mon，亦作 kamon、monsho）是源文所述日本家族或部落的纹饰，与欧洲纹章盾类似。它是单色图标，如花、鸟、箭、水轮、风扇等封缩在圆形边框内。最古老的家族家纹可追溯到1100年前后，当时为天皇服务的贵族开始用标记区分推车、匣子、家具和衣物。随部落扩张与攻伐，旗帜、帐篷和器物都印上家纹；商会、行会、寺院神殿、剧院公司甚至黑帮也设计家纹。特殊家纹受保护、未经授权不可使用，如德川家的蜀葵（图7.18）与皇室的菊花。15世纪出版的一本家纹书收录超过250种。[S1，L494]",
+      "description_en": "Mon (also kamon, monsho) is the Japanese family or clan emblem in the source, analogous to the European heraldic shield: a monochrome device such as a flower, bird, arrow, waterwheel, or fan enclosed in a circle. The oldest date to around 1100, when court nobles marked carts, boxes, furniture, and clothing; as clans expanded, banners, tents, and objects bore them, and merchant houses, guilds, temples, theaters, and even gangs adopted them. Protected emblems include the Tokugawa hollyhock (fig. 7.18) and the imperial chrysanthemum; a fifteenth-century book collected over 250. [S1, L494]",
+      "source_context": "源文以家纹说明日本的身份标记系统如何覆盖器物、建筑与商业组织。",
+      "gaps": "源文未给家纹的构图规则与授予制度；「15世纪出版的一本家纹书籍」未给书名。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "mon（亦作 kamon、monsho）。",
+          "span": "L494",
+          "claim": "源文括注三种写法。",
+          "scope": "entity_identity_only",
+          "quote": "家纹（mon，亦作“kamon”“monsho”）"
+        },
+        {
+          "name": "definition",
+          "value": "家族或部落的单色纹饰，封缩在圆形边框内。",
+          "span": "L494",
+          "claim": "源文给出形态定义。",
+          "scope": "source_claim",
+          "quote": "它是一种单色的图标，如以一朵花、一只鸟或是一支箭、一只水轮、一个风扇等物件封缩在圆形边框里面"
+        },
+        {
+          "name": "historical_context",
+          "value": "最古可溯至1100年前后；后用于旗帜、帐篷、器物与各类组织。",
+          "span": "L494",
+          "claim": "源文说明其起源与扩散。",
+          "scope": "source_claim",
+          "quote": "最古老的家族家纹可追溯到1100年前后"
+        },
+        {
+          "name": "examples",
+          "value": "德川家的蜀葵（图7.18）、皇室的菊花；15世纪一本家纹书收250余种。",
+          "span": "L494",
+          "claim": "源文给出具体家纹与著录数量。",
+          "scope": "source_claim",
+          "quote": "例如德川家族的蜀葵（图7.18）、皇室的菊花"
+        }
+      ]
+    },
+    {
+      "slug": "jesuit-press-nagasaki",
+      "candidate_id": "jesuit-press-nagasaki-institution",
+      "type": "institution",
+      "title": "长崎耶稣会印刷所",
+      "name_en": "Jesuit press in Nagasaki",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L503",
+      "location": "第7章，·日本：印刷与书法",
+      "sentence_summary": "长崎耶稣会印刷所1590年随封地设立，从欧洲带来印刷机并刻出日语铅字，出版传教读物、《平家物语》部分章节、汉日字典与罗德格斯的日语词典及语法。",
+      "description_zh": "长崎耶稣会印刷所是源文所述1590年耶稣会在长崎（Nagasaki）获得封地后设立的印刷机构。他们从欧洲带来一台印刷机，并迅速刻出一版日语铅字。第一版图书读者是传教士及其学生，内容用日语和罗马字的日语表音书写。该社还出版了第一份日本文学作品《平家物语》（Heike monogatari）的部分章节、一部汉日双语字典，以及葡萄牙耶稣会教父诺昂·罗德格斯（João Rodrigues）的日语词典和语法著作。[S1，L503]",
+      "description_en": "The Jesuit press at Nagasaki was established after the Society obtained a fief there in 1590; the missionaries brought a press from Europe and quickly cut a fount of Japanese type. Its first books served missionaries and their students in Japanese and romanized Japanese, and it also published portions of the Heike monogatari — the first Japanese literary work printed — a Chinese-Japanese dictionary, and Joao Rodrigues's Japanese dictionary and grammar. [S1, L503]",
+      "source_context": "源文以该社说明日本活字印刷的欧洲来源，与后文朝鲜来源并列。",
+      "gaps": "源文未给该社的存续年限、印书总量与铅字数量；「运作了三年」只给时长。",
+      "confidence": "high",
+      "relations_note": "不建边：出版者→印本属谓词缺口。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1590年（获封地并设印刷机）。",
+          "span": "L503",
+          "claim": "源文给出年份与缘起。",
+          "scope": "source_claim",
+          "quote": "1590年，耶稣会在长崎（Nagasaki）获得了一块封地"
+        },
+        {
+          "name": "location",
+          "value": "长崎。",
+          "span": "L503",
+          "claim": "源文给出所在地。",
+          "scope": "source_claim",
+          "quote": "耶稣会在长崎（Nagasaki）获得了一块封地"
+        },
+        {
+          "name": "publishing_roles",
+          "value": "从欧洲带来印刷机，刻出日语铅字；出版传教读物、《平家物语》部分章节、汉日字典、罗德格斯的日语词典与语法。",
+          "span": "L503",
+          "claim": "源文列举其出版物。",
+          "scope": "source_claim",
+          "quote": "他们从欧洲带过来一台印刷机，并迅速刻出了一版日语铅字"
+        },
+        {
+          "name": "active_period",
+          "value": "运作三年后被丰臣秀吉夺取朝鲜印刷部门的事件接续（源文未给终止年）。",
+          "span": "L505",
+          "claim": "源文以「运作了三年之后」给出时长。",
+          "scope": "source_claim",
+          "quote": "耶稣会印刷厂运作了三年之后"
+        }
+      ]
+    },
+    {
+      "slug": "heike-monogatari",
+      "candidate_id": "heike-monogatari-work",
+      "type": "work",
+      "title": "平家物语",
+      "name_en": "Heike monogatari",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L503",
+      "location": "第7章，·日本：印刷与书法",
+      "sentence_summary": "《平家物语》是日本文学作品，其部分章节由长崎耶稣会印刷所出版，为源文所称「第一份日本文学作品」的印本。",
+      "description_zh": "《平家物语》（Heike monogatari）是源文所述日本文学作品。长崎耶稣会印刷所在传教读物之外，出版了该书的部分章节，源文称之为「第一份日本文学作品」。[S1，L503]",
+      "description_en": "The Heike monogatari is the Japanese literary work whose portions the Nagasaki Jesuit press published, which the source calls the first Japanese literary work printed. [S1, L503]",
+      "source_context": "源文以此说明传教印刷意外成为日本文学印本的起点。",
+      "gaps": "源文未给其成书年代、作者与所印章节范围；「第一份日本文学作品」指印本意义，非创作时间。",
+      "confidence": "medium",
+      "relations_note": "不建边：作者未载。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Heike monogatari",
+          "span": "L503",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "《平家物语》（Heike monogatari）"
+        },
+        {
+          "name": "cultural_context",
+          "value": "由耶稣会印刷所出版部分章节，被称为第一份日本文学作品。",
+          "span": "L503",
+          "claim": "源文说明其印本地位。",
+          "scope": "source_claim",
+          "quote": "耶稣会出版社还出版了第一份日本文学作品《平家物语》（Heike monogatari）的部分章节"
+        }
+      ]
+    },
+    {
+      "slug": "honami-koetsu",
+      "candidate_id": "honami-koetsu-person",
+      "type": "person",
+      "title": "本阿弥光悦",
+      "name_en": "Hon'ami Koetsu",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L507、L509",
+      "location": "第7章，·日本：印刷与书法",
+      "sentence_summary": "本阿弥光悦（1558—1637）是书法家、茶道陶艺创始人与漆器制作师，与角仓素庵合办出版物，很可能以书法技艺制作印刷雕版并负责艺术指导。",
+      "description_zh": "本阿弥光悦（Hon'ami Koetsu，1558—1637年）是源文所述著名书法家、茶道陶艺的创始人和漆器制作师。他与角仓素庵联合成立出版物，书籍按印刷所在地（京都左贺区 Saga）命名。他很可能以书法技艺制作印刷雕版，并负责书籍的艺术指导；书籍用纸有时非常昂贵，采用彩色印刷并加入云母颗粒使之闪亮。[S1，L507、L509]",
+      "description_en": "Hon'ami Koetsu (1558–1637) is the celebrated calligrapher in the source, founder of tea-ceremony ceramics and a lacquer maker. With Suminokura Soan he produced publications named for their printing site, Saga in Kyoto; he very likely cut the blocks with his own calligraphy and directed the books artistically, which used costly paper, color printing, and mica for sheen. [S1, L507, L509]",
+      "source_context": "源文以光悦说明书法技艺直接进入雕版印刷的生产环节。",
+      "gaps": "源文未给其作品全目与作坊组织；「很可能是以书法技艺制作印刷雕版」为推测语气。",
+      "confidence": "high",
+      "relations_note": "光悦与素庵合办的出版物中，《伊势物语》已建卡，但源文只说书籍「根据印刷所在地命名」，未明言二人为作者，故不建 creation 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1558—1637年。",
+          "span": "L509",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Koetsu, 1558—1637年"
+        },
+        {
+          "name": "occupation",
+          "value": "书法家、茶道陶艺创始人、漆器制作师。",
+          "span": "L509",
+          "claim": "源文列举其多重身份。",
+          "scope": "source_claim",
+          "quote": "本阿弥光悦是一位著名的书法家、茶道陶艺的创始人和漆器制作师"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与角仓素庵合办出版物；很可能以书法技艺制作雕版并负责艺术指导。",
+          "span": "L509",
+          "claim": "源文说明其在印刷中的角色，用推测语气。",
+          "scope": "source_claim",
+          "quote": "本阿弥光悦很可能是以书法技艺制作印刷雕版，并负责书籍的艺术指导"
+        }
+      ]
+    },
+    {
+      "slug": "suminokura-soan",
+      "candidate_id": "suminokura-soan-person",
+      "type": "person",
+      "title": "角仓素庵",
+      "name_en": "Suminokura Soan",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L509",
+      "location": "第7章，·日本：印刷与书法",
+      "sentence_summary": "角仓素庵（1571—1632）是来自商业圈的知识分子，与本阿弥光悦联合成立出版物，书籍按印刷地京都左贺区命名。",
+      "description_zh": "角仓素庵（Simunokura Soan，1571—1632年）是源文所述来自商业圈的知识分子。他与本阿弥光悦联合成立出版物，书籍根据印刷所在地即京都的左贺区（Saga）命名。[S1，L509]",
+      "description_en": "Suminokura Soan (1571–1632), an intellectual from merchant circles in the source, joined Hon'ami Koetsu in producing publications named for their printing site, Saga in Kyoto. [S1, L509]",
+      "source_context": "源文以素庵说明这类出版活动的资金来源与商业背景。",
+      "gaps": "源文未给其家业与具体出资方式；人名罗马字作 Simunokura，与通行的 Suminokura 不同，按原文照录。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1571—1632年。",
+          "span": "L509",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Simunokura Soan, 1571—1632年"
+        },
+        {
+          "name": "occupation",
+          "value": "来自商业圈的知识分子。",
+          "span": "L509",
+          "claim": "源文说明其身份。",
+          "scope": "source_claim",
+          "quote": "角仓素庵是来自商业圈的一位知识分子"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与本阿弥光悦联合成立出版物，书籍按印刷地左贺区命名。",
+          "span": "L509",
+          "claim": "源文说明其出版活动。",
+          "scope": "source_claim",
+          "quote": "他们的书籍根据印刷所在地命名，即京都的左贺区（Saga）"
+        }
+      ]
+    },
+    {
+      "slug": "ise-monogatari",
+      "candidate_id": "ise-monogatari-work",
+      "type": "work",
+      "title": "伊势物语",
+      "name_en": "Ise monogatari",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L509、L530、L511",
+      "location": "第7章，·日本：印刷与书法",
+      "sentence_summary": "《伊势物语》是1608年本阿弥光悦与角仓素庵刊行的活字印本，用纸昂贵、彩色印刷并加云母，被视为活字印刷能做出高水平美学作品的例证。",
+      "description_zh": "《伊势物语》（Ise monogatari）是源文所述本阿弥光悦与角仓素庵出版物中的文学作品（图7.19），图注标为1608年。该书用纸有时非常昂贵，采用彩色印刷并加入云母颗粒使之闪亮；大部分书籍使用日语而非中文，内容主要为供小众鉴赏家欣赏的文学作品。源文称《伊势物语》是活字印刷可以制作出高水平美学作品的例证。[S1，L509、L530、L511]",
+      "description_en": "The Ise monogatari is the literary work among Koetsu and Soan's publications (fig. 7.19), dated 1608 in the caption. Printed on costly paper in color with mica for sheen, in Japanese rather than Chinese and aimed at a small circle of connoisseurs, it exemplifies what movable type could achieve aesthetically. [S1, L509, L530, L511]",
+      "source_context": "源文以该书说明日本活字印刷在17世纪初曾达到的审美高度，随后却被木刻取代。",
+      "gaps": "源文未给该书作者、卷数与所用活字的材质；图注只给年代与刊行者。",
+      "confidence": "high",
+      "relations_note": "不建边：作者未载；光悦与素庵是刊行者而非作者，不套 creation。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Ise monogatari",
+          "span": "L509",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "如《伊势物语》（Ise monogatari，图7.19）"
+        },
+        {
+          "name": "date",
+          "value": "1608年（据图 7.19 图注）。",
+          "span": "L530",
+          "claim": "图注给出年份与刊行者。",
+          "scope": "source_claim",
+          "quote": "图7.19：本阿弥光悦、角仓素庵，《伊势物语》，1608年。"
+        },
+        {
+          "name": "material_medium",
+          "value": "用纸昂贵，彩色印刷并加云母颗粒使之闪亮。",
+          "span": "L509",
+          "claim": "源文说明其材料与印刷工艺。",
+          "scope": "source_claim",
+          "quote": "书籍用纸有时非常昂贵，采用彩色印刷并加入了云母颗粒，使之看起来闪闪发亮"
+        },
+        {
+          "name": "cultural_context",
+          "value": "被视为活字印刷能制作高水平美学作品的例证。",
+          "span": "L511",
+          "claim": "源文给出其示范意义。",
+          "scope": "interpretive_claim",
+          "quote": "《伊势物语》是活字印刷可以制作出高水平美学作品的例证"
+        }
+      ]
+    },
+    {
+      "slug": "ukiyo-e",
+      "candidate_id": "ukiyo-e-term",
+      "type": "term",
+      "title": "浮世绘",
+      "name_en": "ukiyo-e",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L527",
+      "location": "第7章，·日本：印刷与书法",
+      "sentence_summary": "浮世绘是18世纪中叶彩色木雕印刷的黄金时期产物，题材为城市生活、室内绘画与艺妓肖像，代表艺术家有葛饰北斋、安藤广重与东洲斋写乐。",
+      "description_zh": "浮世绘（ukiyo-e）是源文所述18世纪中叶彩色木雕印刷黄金时期的产物。彩色木雕印刷17世纪尚不普及，到18世纪中期传播更广，甚至用于印制廉价小说；它还曾为戏院制作单张宣传页或海报。浮世绘描述所处时代的城市生活、皇家绘画、室内绘画以及著名艺术家和艺妓的肖像，代表艺术家有葛饰北斋（Hokusai）、安藤广重（Hiroshige）和东洲斋写乐（Sharaku）。[S1，L527]",
+      "description_en": "Ukiyo-e is the product of the golden age of color woodblock printing in the mid-eighteenth century in the source. Color woodcut, uncommon in the seventeenth century, spread widely by mid-century and was even used for cheap fiction and theater bills; ukiyo-e depicted urban life, paintings, interiors, and portraits of famous artists and courtesans, with masters such as Hokusai, Hiroshige, and Sharaku. [S1, L527]",
+      "source_context": "源文以浮世绘说明日本印刷从书籍插图独立为大众图像产业。",
+      "gaps": "源文未给浮世绘的版式规格、出版商与市场价格；「黄金时期」为源文的分期判断。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "ukiyo-e",
+          "span": "L527",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "人们称之为“浮世绘”（ukiyo-e）"
+        },
+        {
+          "name": "historical_context",
+          "value": "18世纪中叶为此类彩色木雕印刷的黄金时期；17世纪尚不普及。",
+          "span": "L527",
+          "claim": "源文给出分期与普及过程。",
+          "scope": "source_claim",
+          "quote": "17世纪时，这项技术还不普及，而到了18世纪中期，此技术得到了更广泛的传播"
+        },
+        {
+          "name": "examples",
+          "value": "葛饰北斋、安藤广重、东洲斋写乐；题材含城市生活、室内绘画与艺妓肖像。",
+          "span": "L527",
+          "claim": "源文列出代表艺术家与题材。",
+          "scope": "source_claim",
+          "quote": "葛饰北斋（Hokusai）、安藤广重（Hiroshige）和东洲斋写乐（Sharaku）等艺术家的作品描述了他们所处时代的城市生活"
+        }
+      ]
+    },
+    {
+      "slug": "hokusai",
+      "candidate_id": "hokusai-person",
+      "type": "person",
+      "title": "葛饰北斋",
+      "name_en": "Hokusai",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L527",
+      "location": "第7章，·日本：印刷与书法",
+      "sentence_summary": "葛饰北斋是浮世绘代表艺术家之一，作品描绘所处时代的城市生活、室内绘画与艺妓肖像。",
+      "description_zh": "葛饰北斋（Hokusai）是源文所述浮世绘代表艺术家之一，其作品描述所处时代的城市生活、皇家绘画、室内绘画以及著名艺术家和艺妓的肖像。[S1，L527]",
+      "description_en": "Hokusai is one of the ukiyo-e masters in the source, whose works depict the urban life, paintings, interiors, and portraits of artists and courtesans of his time. [S1, L527]",
+      "source_context": "源文把三位浮世绘艺术家并列为例，未分别展开。",
+      "gaps": "源文未给其生卒年与代表作；信息量薄。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "浮世绘艺术家。",
+          "span": "L527",
+          "claim": "源文将其列入浮世绘艺术家。",
+          "scope": "source_claim",
+          "quote": "葛饰北斋（Hokusai）"
+        }
+      ]
+    },
+    {
+      "slug": "hiroshige",
+      "candidate_id": "hiroshige-person",
+      "type": "person",
+      "title": "安藤广重",
+      "name_en": "Hiroshige",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L527",
+      "location": "第7章，·日本：印刷与书法",
+      "sentence_summary": "安藤广重是浮世绘代表艺术家之一，作品描绘所处时代的城市生活与人物肖像。",
+      "description_zh": "安藤广重（Hiroshige）是源文所述浮世绘代表艺术家之一，其作品与葛饰北斋、东洲斋写乐并列，描述所处时代的城市生活、室内绘画以及著名艺术家和艺妓的肖像。[S1，L527]",
+      "description_en": "Hiroshige is one of the ukiyo-e masters named in the source alongside Hokusai and Sharaku, depicting the urban life, interiors, and portraits of his time. [S1, L527]",
+      "source_context": "同上，三人并列。",
+      "gaps": "源文未给其生卒年与代表作；信息量薄。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "浮世绘艺术家。",
+          "span": "L527",
+          "claim": "源文将其列入浮世绘艺术家。",
+          "scope": "source_claim",
+          "quote": "安藤广重（Hiroshige）"
+        }
+      ]
+    },
+    {
+      "slug": "sharaku",
+      "candidate_id": "sharaku-person",
+      "type": "person",
+      "title": "东洲斋写乐",
+      "name_en": "Sharaku",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L527",
+      "location": "第7章，·日本：印刷与书法",
+      "sentence_summary": "东洲斋写乐是浮世绘代表艺术家之一，与葛饰北斋、安藤广重并列。",
+      "description_zh": "东洲斋写乐（Sharaku）是源文所述浮世绘代表艺术家之一，与葛饰北斋、安藤广重并列。[S1，L527]",
+      "description_en": "Sharaku is one of the ukiyo-e masters named in the source alongside Hokusai and Hiroshige. [S1, L527]",
+      "source_context": "同上，三人并列。",
+      "gaps": "源文未给其生卒年与作品；信息量最薄，仅作人名记录。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "浮世绘艺术家。",
+          "span": "L527",
+          "claim": "源文将其列入浮世绘艺术家。",
+          "scope": "source_claim",
+          "quote": "东洲斋写乐（Sharaku）"
+        }
+      ]
+    },
+    {
+      "slug": "matthew-perry",
+      "candidate_id": "matthew-perry-person",
+      "type": "person",
+      "title": "马休·佩里",
+      "name_en": "Matthew Perry",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L537",
+      "location": "第7章，·日本：日本的贸易",
+      "sentence_summary": "佩里是美国船队长官，1853年率四艘船抵日并签订《神奈川条约》，日本由此重新对外开放，锁国政策1854年正式结束。",
+      "description_zh": "马休·佩里（Matthew Perry）是源文所述美国船队长官，1853年率领四艘船抵达日本，并与日本签订《神奈川条约》（Convention of Kanagawa），日本由此对外国重新开放；锁国政策于1854年正式结束。[S1，L537]",
+      "description_en": "Matthew Perry is the American squadron commander who arrived with four ships in 1853 and concluded the Convention of Kanagawa, reopening Japan; the closed-country policy formally ended in 1854. [S1, L537]",
+      "source_context": "源文以佩里来航结束日本锁国段，并给出其对技术落后的判断。",
+      "gaps": "源文未给其生卒年与舰队规模细节；「船队」为源文用语。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "nationality",
+          "value": "美国。",
+          "span": "L537",
+          "claim": "源文称其为美国船队长官。",
+          "scope": "source_claim",
+          "quote": "美国船队长官马休·佩里（Matthew Perry）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1853年率四艘船抵日，签订《神奈川条约》，日本重新开放。",
+          "span": "L537",
+          "claim": "源文说明其来航与结果。",
+          "scope": "source_claim",
+          "quote": "率领四艘船在1853年抵达日本，并与日本签订了《神 奈川条约》（Convention of Kanagawa）"
+        }
+      ]
+    },
+    {
+      "slug": "convention-of-kanagawa",
+      "candidate_id": "convention-of-kanagawa-publication",
+      "type": "publication",
+      "title": "神奈川条约",
+      "name_en": "Convention of Kanagawa",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L537",
+      "location": "第7章，·日本：日本的贸易",
+      "sentence_summary": "《神奈川条约》是1853年佩里与日本签订的条约，使日本对外国重新开放，锁国政策于1854年正式结束。",
+      "description_zh": "《神奈川条约》（Convention of Kanagawa）是源文所述1853年佩里率舰抵日后与日本签订的条约，日本由此对外国重新开放；锁国政策于1854年正式结束。[S1，L537]",
+      "description_en": "The Convention of Kanagawa is the 1853 treaty Perry concluded with Japan after arriving with his squadron, reopening the country to foreigners; the seclusion policy formally ended in 1854. [S1, L537]",
+      "source_context": "源文以该条约作为日本锁国期的终点。",
+      "gaps": "源文未给条约条款、签署地与后续影响；「神 奈川」中间有空格，按原文照录。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Convention of Kanagawa",
+          "span": "L537",
+          "claim": "源文括注英文名。",
+          "scope": "entity_identity_only",
+          "quote": "《神 奈川条约》（Convention of Kanagawa）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1853年签订（锁国政策1854年正式结束）。",
+          "span": "L537",
+          "claim": "源文给出签订年与政策终止年。",
+          "scope": "source_claim",
+          "quote": "这一政策于1854年正式结束"
+        },
+        {
+          "name": "impact",
+          "value": "日本由此对外国重新开放。",
+          "span": "L537",
+          "claim": "源文说明其后果。",
+          "scope": "source_claim",
+          "quote": "日本由此对外国重新开放"
+        }
+      ]
+    },
+    {
+      "slug": "korean-metal-type",
+      "candidate_id": "korean-metal-type-term",
+      "type": "term",
+      "title": "朝鲜金属活字",
+      "name_en": "Korean metal movable type",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L541",
+      "location": "第7章，·朝鲜",
+      "sentence_summary": "朝鲜金属活字始于13世纪早期，因缺少硬木而以金属替代，并凭铜钟、雕像与造币的经验在技术上占优；朝鲜活字印刷早于德国。",
+      "description_zh": "朝鲜金属活字是源文所述朝鲜的活字技术。朝鲜的活字印刷始于13世纪早期；中国活字用硬木制作，在缺少这类资源的情况下，朝鲜采用金属材料制作活字弥补。由于在铜质钟、雕像和造币上的经验与成就，朝鲜在金属活字制作技术上也有优势。源文并指出朝鲜的活字印刷早于德国，这标志着排版印刷术源于东亚。[S1，L541、L543]",
+      "description_en": "Korean metal movable type: printing with movable type began in Korea in the early thirteenth century, and because hard wood was scarce Korea substituted metal, benefiting from its experience with bronze bells, statues, and coinage. The source notes that Korean movable-type printing preceded Germany's, marking East Asia as the origin of typographic printing. [S1, L541, L543]",
+      "source_context": "源文以资源约束（缺硬木）解释技术替代（用金属），并据此提出东亚起源说。",
+      "gaps": "源文未给活字的具体合金配比与铸字工艺；「排版印刷术源于东亚」是源文的推论，非本书的独立论证。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "金属活字（源文未给英文原词）。",
+          "span": "L541",
+          "claim": "源文给出中文名与技术选择。",
+          "scope": "source_claim",
+          "quote": "朝鲜采用了金属材料制作活字进行弥补"
+        },
+        {
+          "name": "historical_context",
+          "value": "始于13世纪早期；因缺硬木而以金属替代。",
+          "span": "L541",
+          "claim": "源文给出起始年代与替代原因。",
+          "scope": "source_claim",
+          "quote": "朝鲜的活字印刷始于13世纪早期"
+        },
+        {
+          "name": "source_interpretation",
+          "value": "朝鲜活字印刷早于德国，被视为排版印刷术源于东亚的标志。",
+          "span": "L543",
+          "claim": "源文给出其技术史意义。",
+          "scope": "interpretive_claim",
+          "quote": "朝鲜的活字印刷早于德国，这标志着排版印刷术源于东亚"
+        }
+      ]
+    },
+    {
+      "slug": "jikji",
+      "candidate_id": "jikji-work",
+      "type": "work",
+      "title": "佛教先贤与庄园大师选讲",
+      "name_en": "Selected Teaching of Buddhist Sages and Soen Masters",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L543",
+      "location": "第7章，·朝鲜",
+      "sentence_summary": "《佛教先贤与庄园大师选讲》是1377年以金属活字印刷的现存最早朝鲜图书，多数当地印本已毁。",
+      "description_zh": "《佛教先贤与庄园大师选讲》（Selected Teaching of Buddhist Sages and Soen Masters）是源文所述现存最早的朝鲜图书，1377年以金属活字印刷。源文说明当地许多印刷物已遭毁灭，故此为现存最早者。[S1，L543]",
+      "description_en": "Selected Teaching of Buddhist Sages and Soen Masters is the earliest surviving Korean book in the source, printed in metal movable type in 1377; many local printed works had been destroyed. [S1, L543]",
+      "source_context": "源文以该书作为朝鲜金属活字早于欧洲的实物依据。",
+      "gaps": "源文未给其卷数、现存地点与残缺情况；书名英译为源文所给，未附原书名。",
+      "confidence": "high",
+      "relations_note": "不建边：印制者与作者均未载。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Selected Teaching of Buddhist Sages and Soen Masters（源文所给英译）。",
+          "span": "L543",
+          "claim": "源文给出英译名。",
+          "scope": "entity_identity_only",
+          "quote": "《佛教先贤与庄园大师选讲》（Selected Teaching of Buddhist Sages and Soen Masters）"
+        },
+        {
+          "name": "date",
+          "value": "1377年。",
+          "span": "L543",
+          "claim": "源文给出印刷年份。",
+          "scope": "source_claim",
+          "quote": "现存最早的图书是1377年金属活字印刷的"
+        },
+        {
+          "name": "cultural_context",
+          "value": "现存最早的朝鲜图书；当地多数印本已毁。",
+          "span": "L543",
+          "claim": "源文说明其存世地位与原因。",
+          "scope": "source_claim",
+          "quote": "当地许多印刷物已遭毁灭"
+        }
+      ]
+    },
+    {
+      "slug": "korean-printing-office",
+      "candidate_id": "korean-printing-office-institution",
+      "type": "institution",
+      "title": "朝鲜印刷处",
+      "name_en": "Printing Office",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L543",
+      "location": "第7章，·朝鲜",
+      "sentence_summary": "朝鲜印刷处是1392年由朝鲜国王设立的机构，专门制作活字与印刷图书；其后设备被丰臣秀吉夺走。",
+      "description_zh": "朝鲜印刷处（Printing Office）是源文所述1392年由朝鲜国王设立的机构，专门制作活字和印刷图书。源文另记：耶稣会印刷厂运作三年之后，丰臣秀吉抢夺了朝鲜印刷部门，带回印刷设备和活字印刷术。[S1，L543、L505]",
+      "description_en": "The Korean Printing Office was established by the king in 1392 to make type and print books. The source adds that after the Jesuit press had run three years, Hideyoshi seized Korea's printing office and carried off its equipment and movable type. [S1, L543, L505]",
+      "source_context": "源文以该机构说明朝鲜活字印刷的国家化组织，并把它与日本的获取路径连起来。",
+      "gaps": "源文未给其规模、隶属与存续年限；「部门」与「印刷处」为源文对同一机构的两处用词。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "印刷处（Printing Office）。",
+          "span": "L543",
+          "claim": "源文给出中文名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "朝鲜国王设立印刷处(Printing Office)"
+        },
+        {
+          "name": "founding_year",
+          "value": "1392年。",
+          "span": "L543",
+          "claim": "源文给出设立年份。",
+          "scope": "source_claim",
+          "quote": "1392年，朝鲜国王设立印刷处(Printing Office)"
+        },
+        {
+          "name": "functions",
+          "value": "专门制作活字和印刷图书。",
+          "span": "L543",
+          "claim": "源文说明其职能。",
+          "scope": "source_claim",
+          "quote": "专门制作活字和印刷图书"
+        }
+      ]
+    },
+    {
+      "slug": "sejong-the-great",
+      "candidate_id": "sejong-the-great-person",
+      "type": "person",
+      "title": "世宗大王",
+      "name_en": "Sejong the Great",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L545",
+      "location": "第7章，·朝鲜",
+      "sentence_summary": "世宗大王是1418至1450年间的朝鲜统治者，为识字率召集学者简化文字，1446年推行谚文字母。",
+      "description_zh": "世宗大王（Sejong the Great）是源文所述1418年至1450年间的朝鲜统治者。为提高民众识字率，他召集一众学者研究书写文字的简化；1446年推广了一种被称为「朝鲜语字母表书写符」（Hangul）的拼音字母。[S1，L545]",
+      "description_en": "Sejong the Great ruled Korea from 1418 to 1450 in the source. To raise literacy he gathered scholars to simplify the writing system and in 1446 promulgated the alphabet called Hangul. [S1, L545]",
+      "source_context": "源文以世宗说明文字简化是国家主导的设计行为。",
+      "gaps": "源文未给其生卒年与学者名单；「朝鲜语字母表书写符」为源文对 Hangul 的描述性译法。",
+      "confidence": "high",
+      "relations_note": "世宗→谚文属文字系统设计，`creation` 的 range 不含 term，属谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "period",
+          "value": "1418—1450年间在位。",
+          "span": "L545",
+          "claim": "源文给出统治年代。",
+          "scope": "basic_fact",
+          "quote": "1418年至1450年间的统治者世宗大王（Sejong the Great）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "召集学者研究文字简化，1446年推行谚文字母。",
+          "span": "L545",
+          "claim": "源文说明其文字改革。",
+          "scope": "source_claim",
+          "quote": "1446年，他推广了一种被称为“朝鲜语字母表书写符”（Hangul）的拼音字母"
+        }
+      ]
+    },
+    {
+      "slug": "hangul",
+      "candidate_id": "hangul-term",
+      "type": "term",
+      "title": "谚文",
+      "name_en": "Hangul",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L545",
+      "location": "第7章，·朝鲜",
+      "sentence_summary": "谚文是1446年推行的朝鲜拼音字母，不以线性书写而以字块集合形成音节，后进入大众文化，在妇女与通俗小说作家中使用更多。",
+      "description_zh": "谚文（Hangul，源文作「朝鲜语字母表书写符」）是源文所述1446年由世宗大王推广的拼音字母。与希腊和罗马字母不同，朝鲜语字母不是线性书写，而是以字块集合形成音节。这种拼音其后进入大众文化领域，在妇女和通俗小说作家中使用得更多。[S1，L545]",
+      "description_en": "Hangul is the alphabet promulgated in 1446 by Sejong in the source. Unlike Greek and Roman letters, Korean letters are not written linearly but assembled into syllable blocks; the script later entered popular culture and was used more by women and writers of vernacular fiction. [S1, L545]",
+      "source_context": "源文以谚文的排版方式说明其与线性字母在设计逻辑上的根本差异。",
+      "gaps": "源文未给字母数量与字形来源；「书写符」为源文的描述性译法。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Hangul",
+          "span": "L545",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "“朝鲜语字母表书写符”（Hangul）"
+        },
+        {
+          "name": "characteristics",
+          "value": "不以线性书写，而以字块集合形成音节。",
+          "span": "L545",
+          "claim": "源文说明其构字方式。",
+          "scope": "source_claim",
+          "quote": "朝鲜语字母不是线性书写的，而是以字块集合形成音节"
+        },
+        {
+          "name": "historical_context",
+          "value": "1446年推行；后进入大众文化，在妇女与通俗小说作家中使用更多。",
+          "span": "L545",
+          "claim": "源文给出推行年与社会使用差异。",
+          "scope": "source_claim",
+          "quote": "这种拼音其后进入大众文化领域，在妇女和通俗小说作家中使用得更多"
+        }
+      ]
+    }
+  ]
+}

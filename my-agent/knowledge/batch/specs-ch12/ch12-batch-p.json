@@ -1,0 +1,1325 @@
+{
+  "batch": "ch12-p",
+  "cards": [
+    {
+      "slug": "prague-jubilee-exhibition-1891",
+      "candidate_id": "prague-jubilee-exhibition-1891-event",
+      "type": "event",
+      "title": "1891 年布拉格波西米亚王国周年纪念展",
+      "name_en": "Prague Jubilee Exhibition (1891)",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L561",
+      "location": "第12章，`## 捷克王室领地`第一段",
+      "sentence_summary": "1891 年布拉格举办的波西米亚王国周年纪念展，19 世纪 90 年代三个主要展览中的第一个；宣传捷克成就、提升士气。",
+      "description_zh": "源文记「1891年在布拉格举办的波西米亚王国周年纪念展，是捷克作为对其他地区的国际博览会的回应，这是19世纪90年代的三个主要展览中的第一个。这次展览通过大量展厅宣传捷克的成就，包括新专利和发明，展览提升了公众在经济和文化领域里的士气」。[S1，L561]",
+      "description_en": "1891 Prague Jubilee Exhibition, first of three major exhibitions of the 1890s, promoting Czech achievements.",
+      "source_context": "捷克新艺术回应国际博览会的起点；与维也纳、匈牙利段呼应。",
+      "gaps": "源文未给展期、场地与完整展品清单；另两个主要展览未点名。",
+      "confidence": "medium",
+      "relations_note": "与 `prague`、`manes-society` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "date",
+          "value": "1891年",
+          "span": "L561",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1891年在布拉格举办"
+        },
+        {
+          "name": "location",
+          "value": "布拉格",
+          "span": "L561",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "在布拉格举办的波西米亚王国周年纪念展"
+        },
+        {
+          "name": "cause",
+          "value": "捷克作为对其他地区的国际博览会的回应",
+          "span": "L561",
+          "claim": "源文给出起因。",
+          "scope": "source_claim",
+          "quote": "是捷克作为对其他地区的国际博览会的回应"
+        },
+        {
+          "name": "result",
+          "value": "通过大量展厅宣传捷克成就，包括新专利和发明，提升公众在经济和文化领域的士气",
+          "span": "L561",
+          "claim": "源文给出结果。",
+          "scope": "source_claim",
+          "quote": "这次展览通过大量展厅宣传捷克的成就，包括新专利和发明"
+        },
+        {
+          "name": "outcome_boundary",
+          "value": "源文未给展期、场地与展品清单；另两个主要展览未点名",
+          "span": "L561",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "19世纪90年代的三个主要展览中的第一个"
+        }
+      ]
+    },
+    {
+      "slug": "prague",
+      "candidate_id": "prague-place",
+      "type": "place",
+      "title": "布拉格",
+      "name_en": "Prague",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L561、L563、L565",
+      "location": "第12章，`## 捷克王室领地`多段",
+      "sentence_summary": "捷克新艺术中心；1891 年周年纪念展、应用艺术学校与博物馆、话题沙龙、马内斯协会与科特拉活动均在此。",
+      "description_zh": "源文记「六年前，一所应用艺术学校就 已经在布拉格建立起来，几年之后，一个新的应用艺术博物馆又被建造起来」；L563「布拉格的一个与出版公司和商店相联系的私人画廊『话题沙龙』」，L565 扬·科特拉「返回到布拉格后，他在应用艺术学院执教」。[S1，L561、L563、L565]",
+      "description_en": "Prague, centre of Czech Art Nouveau, home of the 1891 jubilee exhibition, applied arts school, Topic Salon and Kotěra's work.",
+      "source_context": "捷克段核心地理节点；与巴黎（穆夏）、维也纳（科特拉师承）相连。",
+      "gaps": "源文未给城市的独立设计史叙述。",
+      "confidence": "high",
+      "relations_note": "与 `prague-jubilee-exhibition-1891`、`topic-salon`、`manes-society`、`jan-kotera`、`alfonse-mucha`(ch11) 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "historical_names",
+          "value": "Praha（布拉格）",
+          "span": "L561",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "布拉格"
+        },
+        {
+          "name": "historical_context",
+          "value": "捷克新艺术中心；应用艺术学校与博物馆、话题沙龙、马内斯协会所在地",
+          "span": "L561",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "一所应用艺术学校就 已经在布拉格建立起来，几年之后，一个新的应用艺术博物馆又被建造起来"
+        },
+        {
+          "name": "related_events",
+          "value": "1891 年波西米亚王国周年纪念展；1894 年起话题沙龙展览；1898 年穆夏大展",
+          "span": "L563",
+          "claim": "源文给出事件。",
+          "scope": "source_claim",
+          "quote": "一个关于穆夏绘画、图画和海报的大型展览在1898年展出"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给城市的独立设计史叙述；『就 已经』版面空格照录",
+          "span": "L561",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "就 已经"
+        }
+      ]
+    },
+    {
+      "slug": "topic-salon",
+      "candidate_id": "topic-salon-institution",
+      "type": "institution",
+      "title": "话题沙龙",
+      "name_en": "Topic Salon",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L563",
+      "location": "第12章，`## 捷克王室领地`第二段",
+      "sentence_summary": "1894 年末起在布拉格活动的私人画廊，与出版公司和商店相联系，推销全欧现代艺术品；展览穆夏、劳特累克、罗普斯。",
+      "description_zh": "源文记「从1894年的晚些时候开始，布拉格的一个与出版公司和商店相联系的私人画廊『话题沙龙』（Topic Salon），开始推销来自整个欧洲的各类风格趋势的现代艺术品。1896年的一次展览中包括了图卢兹－劳特累克和比利时象征主义艺术家费里西安·罗普斯（Felicien Rops, 1833—1898年）的作品。与此同时，一个关于穆夏绘画、图画和海报的大型展览在1898年展出」。[S1，L563]",
+      "description_en": "Topic Salon, a Prague private gallery from late 1894 promoting modern art from across Europe, including Mucha, Toulouse-Lautrec and Rops.",
+      "source_context": "布拉格商业平面艺术的刺激源；连接巴黎新艺术。",
+      "gaps": "源文未给创办人、地址与关闭年。",
+      "confidence": "high",
+      "relations_note": "与 `prague`、`felicien-rops`、ch11 `alfonse-mucha`/`toulouse-lautrec` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Topic Salon",
+          "span": "L563",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "“话题沙龙”（Topic Salon）"
+        },
+        {
+          "name": "name_zh",
+          "value": "话题沙龙",
+          "span": "L563",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "话题沙龙"
+        },
+        {
+          "name": "institution_type",
+          "value": "私人画廊",
+          "span": "L563",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "私人画廊"
+        },
+        {
+          "name": "founding_year",
+          "value": "1894年晚些时候",
+          "span": "L563",
+          "claim": "源文给出起始年。",
+          "scope": "basic_fact",
+          "quote": "从1894年的晚些时候开始"
+        },
+        {
+          "name": "functions",
+          "value": "与出版公司和商店相联系，推销来自整个欧洲的各类风格趋势的现代艺术品",
+          "span": "L563",
+          "claim": "源文给出功能。",
+          "scope": "source_claim",
+          "quote": "开始推销来自整个欧洲的各类风格趋势的现代艺术品"
+        },
+        {
+          "name": "historical_context",
+          "value": "1896 年展览劳特累克与罗普斯作品；1898 年展穆夏绘画、图画和海报；刺激许多艺术家进入商业平面艺术",
+          "span": "L563",
+          "claim": "源文给出展览与影响。",
+          "scope": "source_claim",
+          "quote": "“话题沙龙”展览的刺激使许多艺术家进入了商业平面艺术"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给创办人、地址与关闭年",
+          "span": "L563",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "话题沙龙"
+        }
+      ]
+    },
+    {
+      "slug": "felicien-rops",
+      "candidate_id": "felicien-rops-person",
+      "type": "person",
+      "title": "费里西安·罗普斯",
+      "name_en": "Felicien Rops",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L563",
+      "location": "第12章，`## 捷克王室领地`第二段",
+      "sentence_summary": "1833—1898 年比利时象征主义艺术家，其作品 1896 年在布拉格话题沙龙展出。",
+      "description_zh": "源文记「1896年的一次展览中包括了图卢兹－劳特累克和比利时象征主义艺术家费里西安·罗普斯（Felicien Rops, 1833—1898年）的作品」。[S1，L563]",
+      "description_en": "Felicien Rops (1833–1898), Belgian Symbolist artist shown at the Topic Salon in 1896.",
+      "source_context": "比利时象征主义代表；与劳特累克同展。",
+      "gaps": "源文未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `topic-salon`、ch11 `toulouse-lautrec` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Felicien Rops",
+          "span": "L563",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Felicien Rops, 1833—1898年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1833—1898年",
+          "span": "L563",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1833—1898年"
+        },
+        {
+          "name": "nationality",
+          "value": "比利时",
+          "span": "L563",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "比利时象征主义艺术家"
+        },
+        {
+          "name": "occupation",
+          "value": "象征主义艺术家",
+          "span": "L563",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "象征主义艺术家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "作品 1896 年在布拉格话题沙龙展出",
+          "span": "L563",
+          "claim": "源文给出展出。",
+          "scope": "source_claim",
+          "quote": "1896年的一次展览中包括了图卢兹－劳特累克和比利时象征主义艺术家费里西安·罗普斯"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品",
+          "span": "L563",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "费里西安·罗普斯"
+        }
+      ]
+    },
+    {
+      "slug": "manes-society",
+      "candidate_id": "manes-society-institution",
+      "type": "institution",
+      "title": "马内斯协会",
+      "name_en": "Manes Society",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L563",
+      "location": "第12章，`## 捷克王室领地`第二段",
+      "sentence_summary": "1887 年成立的组织，发行具分离派精神的《自由趋势》杂志，组织反对传统与等级制艺术的艺术展，提倡『现代的』新捷克风格。",
+      "description_zh": "源文记「成立于1887年的一个组织『马内斯协会』（Manes Society），开始发行一本有着『分离派』精神的杂志，被称作《自由趋势》（Volné Směry），组织反对传统取向和等级制艺术的艺术展，取而代之以一种被称作『现代的』（Moderna）新现代捷克风格」。[S1，L563]",
+      "description_en": "Manes Society, founded 1887, publisher of Volné Směry and promoter of the Moderna Czech style.",
+      "source_context": "捷克现代艺术的体制性推动者；与分离派精神呼应。",
+      "gaps": "源文未给创办人与解散年。",
+      "confidence": "high",
+      "relations_note": "与 `volne-smery`、`artel-cooperative`、`jan-kotera` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Manes Society",
+          "span": "L563",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Manes Society"
+        },
+        {
+          "name": "name_zh",
+          "value": "马内斯协会",
+          "span": "L563",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "马内斯协会"
+        },
+        {
+          "name": "founding_year",
+          "value": "1887年",
+          "span": "L563",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "成立于1887年的一个组织"
+        },
+        {
+          "name": "functions",
+          "value": "发行《自由趋势》杂志，组织反对传统取向和等级制艺术的艺术展",
+          "span": "L563",
+          "claim": "源文给出功能。",
+          "scope": "source_claim",
+          "quote": "开始发行一本有着“分离派”精神的杂志，被称作《自由趋势》（Volné Směry）"
+        },
+        {
+          "name": "historical_context",
+          "value": "提倡被称作『现代的』（Moderna）新现代捷克风格；这场运动的结果之一是 1908 年成立艺术合作社",
+          "span": "L563",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "取而代之以一种被称作“现代的”（Moderna）新现代捷克风格"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给创办人与解散年",
+          "span": "L563",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "马内斯协会"
+        }
+      ]
+    },
+    {
+      "slug": "volne-smery",
+      "candidate_id": "volne-smery-publication",
+      "type": "publication",
+      "title": "《自由趋势》",
+      "name_en": "Volné Směry",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L563",
+      "location": "第12章，`## 捷克王室领地`第二段",
+      "sentence_summary": "马内斯协会发行的具有分离派精神的杂志。",
+      "description_zh": "源文记「马内斯协会」（Manes Society）「开始发行一本有着『分离派』精神的杂志，被称作《自由趋势》（Volné Směry）」。[S1，L563]",
+      "description_en": "Volné Směry, the Secession-spirited magazine published by the Manes Society.",
+      "source_context": "捷克现代艺术的出版平台；与维也纳《圣春》精神呼应。",
+      "gaps": "源文未给创刊年、卷期与出版社。",
+      "confidence": "medium",
+      "relations_note": "与 `manes-society`、ch12 N 批 `ver-sacrum` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Volné Směry",
+          "span": "L563",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《自由趋势》（Volné Směry）"
+        },
+        {
+          "name": "publication_type",
+          "value": "杂志",
+          "span": "L563",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "杂志"
+        },
+        {
+          "name": "historical_context",
+          "value": "由马内斯协会发行，具有『分离派』精神",
+          "span": "L563",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "有着“分离派”精神的杂志"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给创刊年、卷期与出版社",
+          "span": "L563",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "自由趋势"
+        }
+      ]
+    },
+    {
+      "slug": "artel-cooperative",
+      "candidate_id": "artel-cooperative-institution",
+      "type": "institution",
+      "title": "艺术合作社",
+      "name_en": "Artél Cooperative",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L563",
+      "location": "第12章，`## 捷克王室领地`第二段",
+      "sentence_summary": "1908 年按类似维也纳工作室的基础成立；成员生产家具、玻璃、陶瓷、玩具、珠宝及其他现代室内物品。",
+      "description_zh": "源文记「这场运动的一个结果是在一个类似于『维也纳工作室』的基础上于1908年成立的『艺术合作社』（Artél Cooperative）。合作社成员生产家具、玻璃、陶瓷、玩具、珠宝和其他用于现代室内的物品」。[S1，L563]",
+      "description_en": "Artél Cooperative, founded 1908 on a model akin to the Wiener Werkstätte, producing furniture, glass, ceramics and more.",
+      "source_context": "马内斯协会运动的成果；维也纳工作室模式的捷克分支。",
+      "gaps": "源文未给创办人与解散年。",
+      "confidence": "medium",
+      "relations_note": "与 `manes-society`、ch12 L 批 `wiener-werkstatte` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Artél Cooperative",
+          "span": "L563",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Artél Cooperative"
+        },
+        {
+          "name": "name_zh",
+          "value": "艺术合作社",
+          "span": "L563",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "艺术合作社"
+        },
+        {
+          "name": "founding_year",
+          "value": "1908年",
+          "span": "L563",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "于1908年成立"
+        },
+        {
+          "name": "functions",
+          "value": "在一个类似于维也纳工作室的基础上成立；成员生产家具、玻璃、陶瓷、玩具、珠宝和其他用于现代室内的物品",
+          "span": "L563",
+          "claim": "源文给出性质与产品。",
+          "scope": "source_claim",
+          "quote": "合作社成员生产家具、玻璃、陶瓷、玩具、珠宝和其他用于现代室内的物品"
+        },
+        {
+          "name": "historical_context",
+          "value": "马内斯协会『现代的』运动的结果之一",
+          "span": "L563",
+          "claim": "源文给出背景。",
+          "scope": "source_claim",
+          "quote": "这场运动的一个结果"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给创办人与解散年",
+          "span": "L563",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "艺术合作社"
+        }
+      ]
+    },
+    {
+      "slug": "jan-kotera",
+      "candidate_id": "jan-kotera-person",
+      "type": "person",
+      "title": "扬·科特拉",
+      "name_en": "Jan Kotěra",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L565",
+      "location": "第12章，`## 捷克王室领地`第三段",
+      "sentence_summary": "1871—1923 年建筑师，马内斯协会主要成员；在维也纳随瓦格纳学建筑，返布拉格后在应用艺术学院执教。",
+      "description_zh": "源文记「『马内斯协会』的一位主要成员是建筑师扬·科特拉（Jan Kotěra, 1871—1923年），他曾在维也纳跟随奥托·瓦格纳学习建筑。返回到布拉格后，他在应用艺术学院执教并成为一位重要人物，虽然他并不总是一个受欢迎的人」，并遵循瓦格纳对合理结构的强调。[S1，L565]",
+      "description_en": "Jan Kotěra (1871–1923), architect, Manes Society member and Wagner pupil, teacher in Prague.",
+      "source_context": "捷克现代建筑与装饰艺术的推动者；维也纳—布拉格连接的体现。",
+      "gaps": "源文未给完整作品表；生卒年与作品名照录。",
+      "confidence": "high",
+      "relations_note": "与 `manes-society`、`otto-wagner`(L 批)、`peterka-apartment-building`、`macha-villa`、`ringhofer-company` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Jan Kotěra",
+          "span": "L565",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Jan Kotěra, 1871—1923年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1871—1923年",
+          "span": "L565",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1871—1923年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L565",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "建筑师"
+        },
+        {
+          "name": "education",
+          "value": "在维也纳跟随奥托·瓦格纳学习建筑",
+          "span": "L565",
+          "claim": "源文给出教育。",
+          "scope": "source_claim",
+          "quote": "他曾在维也纳跟随奥托·瓦格纳学习建筑"
+        },
+        {
+          "name": "major_contributions",
+          "value": "马内斯协会主要成员；返布拉格后在应用艺术学院执教；推动捷克建筑和装饰艺术现代化",
+          "span": "L565",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "在推动捷克建筑和装饰艺术向一种现代风格发展的时 候，他遵循着瓦格纳对合理结构的强调"
+        },
+        {
+          "name": "representative_works",
+          "value": "皮特卡公寓、贝西涅摩卡公馆、洛乌尼铁路职员住宅群；餐具、玻璃、家具、室内、地毯、油毡、壁纸、电车车厢与客车车厢设计",
+          "span": "L565",
+          "claim": "源文给出作品；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "包括餐具、玻璃、家具、室内、地毯、油毡、壁纸装饰，甚至给布拉格的电车车厢和瑞合佛公司（Ringhofer Company）设计了客车车厢"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L565",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "扬·科特拉"
+        }
+      ]
+    },
+    {
+      "slug": "peterka-apartment-building",
+      "candidate_id": "peterka-apartment-building-work",
+      "type": "work",
+      "title": "皮特卡公寓",
+      "name_en": "Peterka Apartment Building",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L565",
+      "location": "第12章，`## 捷克王室领地`第三段",
+      "sentence_summary": "扬·科特拉在布拉格的重要建筑之一。",
+      "description_zh": "源文记「除重要建筑如布拉格的皮特卡公寓（Peterka Apartment Building）、贝西涅的摩卡公馆（Mácha villa in Bechyne）和洛乌尼（Louny）的铁路职员住宅群之外」。[S1，L565]",
+      "description_en": "Peterka Apartment Building in Prague, one of Jan Kotěra's important buildings.",
+      "source_context": "科特拉建筑作品；布拉格现代建筑节点。",
+      "gaps": "源文仅列名，未给建造年、地址与形式描述。",
+      "confidence": "low",
+      "relations_note": "设计者 `jan-kotera` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Peterka Apartment Building",
+          "span": "L565",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "皮特卡公寓（Peterka Apartment Building）"
+        },
+        {
+          "name": "cultural_context",
+          "value": "布拉格的重要建筑，扬·科特拉作品",
+          "span": "L565",
+          "claim": "源文给出语境。",
+          "scope": "source_claim",
+          "quote": "除重要建筑如布拉格的皮特卡公寓"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文仅列名，未给建造年、地址与形式描述",
+          "span": "L565",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "皮特卡公寓"
+        }
+      ]
+    },
+    {
+      "slug": "macha-villa",
+      "candidate_id": "macha-villa-work",
+      "type": "work",
+      "title": "摩卡公馆",
+      "name_en": "Mácha villa in Bechyne",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L565",
+      "location": "第12章，`## 捷克王室领地`第三段",
+      "sentence_summary": "扬·科特拉在贝西涅的重要建筑之一。",
+      "description_zh": "源文记「贝西涅的摩卡公馆（Mácha villa in Bechyne）」为科特拉重要建筑之一。[S1，L565]",
+      "description_en": "Mácha villa in Bechyne, one of Jan Kotěra's important buildings.",
+      "source_context": "科特拉建筑作品；贝西涅地点。",
+      "gaps": "源文仅列名，未给建造年与形式描述。",
+      "confidence": "low",
+      "relations_note": "设计者 `jan-kotera` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Mácha villa in Bechyne",
+          "span": "L565",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "贝西涅的摩卡公馆（Mácha villa in Bechyne）"
+        },
+        {
+          "name": "cultural_context",
+          "value": "贝西涅的重要建筑，扬·科特拉作品",
+          "span": "L565",
+          "claim": "源文给出语境。",
+          "scope": "source_claim",
+          "quote": "贝西涅的摩卡公馆（Mácha villa in Bechyne）"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文仅列名，未给建造年与形式描述",
+          "span": "L565",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "摩卡公馆"
+        }
+      ]
+    },
+    {
+      "slug": "ringhofer-company",
+      "candidate_id": "ringhofer-company-institution",
+      "type": "institution",
+      "title": "瑞合佛公司",
+      "name_en": "Ringhofer Company",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L565",
+      "location": "第12章，`## 捷克王室领地`第三段",
+      "sentence_summary": "科特拉为其设计客车车厢的公司。",
+      "description_zh": "源文记「甚至给布拉格的电车车厢和瑞合佛公司（Ringhofer Company）设计了客车车厢」。[S1，L565]",
+      "description_en": "Ringhofer Company, for which Kotěra designed railway carriages.",
+      "source_context": "科特拉工业设计委托的对象；交通设计领域。",
+      "gaps": "源文仅列名，未给公司沿革与地点。",
+      "confidence": "low",
+      "relations_note": "设计者 `jan-kotera` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Ringhofer Company",
+          "span": "L565",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "瑞合佛公司（Ringhofer Company）"
+        },
+        {
+          "name": "functions",
+          "value": "科特拉为其设计客车车厢",
+          "span": "L565",
+          "claim": "源文给出关联。",
+          "scope": "source_claim",
+          "quote": "给布拉格的电车车厢和瑞合佛公司（Ringhofer Company）设计了客车车厢"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名，未给公司沿革与地点",
+          "span": "L565",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "瑞合佛公司"
+        }
+      ]
+    },
+    {
+      "slug": "stanislaw-przybyszowski",
+      "candidate_id": "stanislaw-przybyszowski-person",
+      "type": "person",
+      "title": "斯坦尼斯拉夫·普利兹贝斯沃斯基",
+      "name_en": "Stanislaw Przybyszowski",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L569",
+      "location": "第12章，`## 波兰`第一段",
+      "sentence_summary": "1868—1927 年，与其同名的沃斯皮安斯基一起使克拉卡夫成为波兰新艺术中心。",
+      "description_zh": "源文记「由于斯坦尼斯拉夫·普利兹贝斯沃斯基（Stanislaw Przybyszowski, 1868—1927年）和斯坦尼斯拉夫·沃斯皮安斯基（Stanislaw Wyspianski, 1869—1907年）在那儿的出现，克拉卡夫（Cracow）成为新艺术的中心」。[S1，L569]",
+      "description_en": "Stanislaw Przybyszowski (1868–1927), whose presence with Wyspianski made Cracow a centre of Polish Art Nouveau.",
+      "source_context": "波兰新艺术中心克拉卡夫的代表人物。",
+      "gaps": "源文仅列名与生卒年，未给作品。",
+      "confidence": "medium",
+      "relations_note": "与 `stanislaw-wyspianski`、`cracow` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Stanislaw Przybyszowski",
+          "span": "L569",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Stanislaw Przybyszowski, 1868—1927年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1868—1927年",
+          "span": "L569",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1868—1927年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与沃斯皮安斯基一同使克拉卡夫成为波兰新艺术中心",
+          "span": "L569",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "由于斯坦尼斯拉夫·普利兹贝斯沃斯基（Stanislaw Przybyszowski, 1868—1927年）和斯坦尼斯拉夫·沃斯皮安斯基（Stanislaw Wyspianski, 1869—1907年）在那儿的出现，克拉卡夫（Cracow）成为新艺术的中心"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名与生卒年，未给作品",
+          "span": "L569",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "斯坦尼斯拉夫·普利兹贝斯沃斯基"
+        }
+      ]
+    },
+    {
+      "slug": "cracow",
+      "candidate_id": "cracow-place",
+      "type": "place",
+      "title": "克拉卡夫",
+      "name_en": "Cracow",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L569",
+      "location": "第12章，`## 波兰`第一段",
+      "sentence_summary": "波兰新艺术中心；因普利兹贝斯沃斯基与沃斯皮安斯基的出现而成中心。",
+      "description_zh": "源文记「由于斯坦尼斯拉夫·普利兹贝斯沃斯基……和斯坦尼斯拉夫·沃斯皮安斯基……在那儿的出现，克拉卡夫（Cracow）成为新艺术的中心」，拼法照录。[S1，L569]",
+      "description_en": "Cracow, centre of Polish Art Nouveau through Przybyszowski and Wyspianski.",
+      "source_context": "波兰段核心地理节点；与华沙对照。",
+      "gaps": "源文未给城市的独立设计史叙述。",
+      "confidence": "medium",
+      "relations_note": "与 `stanislaw-przybyszowski`、`stanislaw-wyspianski`、`jan-bukowski` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "historical_names",
+          "value": "Cracow（克拉卡夫）",
+          "span": "L569",
+          "claim": "源文中文名与括注原名（拼法照录）。",
+          "scope": "entity_identity_only",
+          "quote": "克拉卡夫（Cracow）"
+        },
+        {
+          "name": "historical_context",
+          "value": "波兰新艺术中心；因普利兹贝斯沃斯基与沃斯皮安斯基的出现而成中心",
+          "span": "L569",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "克拉卡夫（Cracow）成为新艺术的中心"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给城市的独立设计史叙述",
+          "span": "L569",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "克拉卡夫"
+        }
+      ]
+    },
+    {
+      "slug": "stanislaw-wyspianski",
+      "candidate_id": "stanislaw-wyspianski-person",
+      "type": "person",
+      "title": "斯坦尼斯拉夫·沃斯皮安斯基",
+      "name_en": "Stanislaw Wyspianski",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L569",
+      "location": "第12章，`## 波兰`第一段",
+      "sentence_summary": "1869—1907 年波兰新艺术中心人物；拥护中世纪手工艺协会理想，绘壁画、设计彩绘玻璃、书籍图案与戏剧服装舞台。",
+      "description_zh": "源文记「在参观了西欧和北欧的大教堂之后，沃斯皮安斯基拥护中世纪手工艺协会的理想和对于艺术的综合性的信念。在他返回到克拉卡夫后，他绘制壁画，为一些教堂设计彩绘玻璃窗，同时还鼓励批量化生产的产品能够被良好设计的观点」，并为《生活》设计花卉图案、《荷马史诗》插图，且在剧院做服装与舞台设计。[S1，L569]",
+      "description_en": "Stanislaw Wyspianski (1869–1907), Cracow artist championing medieval guild ideals and the unity of the arts.",
+      "source_context": "波兰新艺术的核心人物；多媒介实践者。",
+      "gaps": "源文未给完整作品表；生卒年与作品名照录。",
+      "confidence": "high",
+      "relations_note": "与 `cracow`、`stanislaw-przybyszowski`、`zycie`、ch 早期 `william-morris` 互指；创作语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Stanislaw Wyspianski",
+          "span": "L569",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Stanislaw Wyspianski, 1869—1907年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1869—1907年",
+          "span": "L569",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1869—1907年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家（据其壁画、彩绘玻璃、书籍插图与戏剧设计归纳）",
+          "span": "L569",
+          "claim": "源文未直呼『艺术家』，据创作活动归纳；引文取同段活动描述。",
+          "scope": "interpretive_claim",
+          "quote": "返回到克拉卡夫后，他绘制壁画，为一些教堂设计彩绘玻璃窗"
+        },
+        {
+          "name": "major_contributions",
+          "value": "拥护中世纪手工艺协会理想与艺术综合性；绘壁画、教堂彩绘玻璃，鼓励批量化产品的良好设计",
+          "span": "L569",
+          "claim": "源文给出贡献；创作语义归关系层。",
+          "scope": "source_claim",
+          "quote": "他绘制壁画，为一些教堂设计彩绘玻璃窗，同时还鼓励批量化生产的产品能够被良好设计的观点"
+        },
+        {
+          "name": "representative_works",
+          "value": "《生活》花卉图案、《荷马史诗》插图、戏剧服装与舞台设计",
+          "span": "L569",
+          "claim": "源文给出作品。",
+          "scope": "source_claim",
+          "quote": "他对书籍艺术的兴趣表现在他为文化杂志《生活》（Zycie）设计的花卉图案以及他的《荷马史诗》（Homer's Iliad）插图中"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L569",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "斯坦尼斯拉夫·沃斯皮安斯基"
+        }
+      ]
+    },
+    {
+      "slug": "zycie",
+      "candidate_id": "zycie-publication",
+      "type": "publication",
+      "title": "《生活》",
+      "name_en": "Zycie",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L569",
+      "location": "第12章，`## 波兰`第一段",
+      "sentence_summary": "波兰文化杂志；沃斯皮安斯基为其设计花卉图案。",
+      "description_zh": "源文记「他对书籍艺术的兴趣表现在他为文化杂志《生活》（Zycie）设计的花卉图案以及他的《荷马史诗》（Homer's Iliad）插图中」。[S1，L569]",
+      "description_en": "Zycie, a Polish cultural magazine for which Wyspianski designed floral ornament.",
+      "source_context": "波兰书籍艺术与插图载体；与《幻想》对照。",
+      "gaps": "源文未给创刊年、出版社与卷期。",
+      "confidence": "medium",
+      "relations_note": "与 `stanislaw-wyspianski`、`chimera` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Zycie",
+          "span": "L569",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《生活》（Zycie）"
+        },
+        {
+          "name": "publication_type",
+          "value": "文化杂志",
+          "span": "L569",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "文化杂志"
+        },
+        {
+          "name": "contents",
+          "value": "沃斯皮安斯基为其设计的花卉图案",
+          "span": "L569",
+          "claim": "源文给出关联。",
+          "scope": "source_claim",
+          "quote": "为文化杂志《生活》（Zycie）设计的花卉图案"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给创刊年、出版社与卷期",
+          "span": "L569",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "生活"
+        }
+      ]
+    },
+    {
+      "slug": "homers-iliad",
+      "candidate_id": "homers-iliad-publication",
+      "type": "publication",
+      "title": "《荷马史诗》",
+      "name_en": "Homer's Iliad",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L569",
+      "location": "第12章，`## 波兰`第一段",
+      "sentence_summary": "沃斯皮安斯基为其作插图的作品；源文仅提及其插图。",
+      "description_zh": "源文记「他的《荷马史诗》（Homer's Iliad）插图中」，仅列插图对象，未展开版本与出版信息。[S1，L569]",
+      "description_en": "Homer's Iliad, illustrated by Wyspianski; the source only mentions the illustrations.",
+      "source_context": "沃斯皮安斯基书籍艺术实例；与《生活》花卉图案并列。",
+      "gaps": "源文未给版本、出版社、年份与插图数量。",
+      "confidence": "low",
+      "relations_note": "插图者 `stanislaw-wyspianski` 互指；创作语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Homer's Iliad",
+          "span": "L569",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《荷马史诗》（Homer's Iliad）"
+        },
+        {
+          "name": "publication_type",
+          "value": "书籍",
+          "span": "L569",
+          "claim": "源文给出类型（插图对象）。",
+          "scope": "entity_identity_only",
+          "quote": "插图"
+        },
+        {
+          "name": "contents",
+          "value": "沃斯皮安斯基为其作插图",
+          "span": "L569",
+          "claim": "源文给出关联。",
+          "scope": "source_claim",
+          "quote": "他的《荷马史诗》（Homer's Iliad）插图中"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给版本、出版社、年份与插图数量",
+          "span": "L569",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "荷马史诗"
+        }
+      ]
+    },
+    {
+      "slug": "jan-bukowski",
+      "candidate_id": "jan-bukowski-person",
+      "type": "person",
+      "title": "让·布考斯基",
+      "name_en": "Jan Bukowski",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L571",
+      "location": "第12章，`## 波兰`第二段",
+      "sentence_summary": "1873—1943 年书籍设计与插图艺术家；对莫里斯作品有强烈兴趣，1904 年成为克拉卡夫大学印刷厂负责人。",
+      "description_zh": "源文记「让·布考斯基(Jan Bukowski, 1873—1943年), 他对威廉·莫里斯的作品有着强烈的兴趣，并于1904年成为克拉卡夫大学印刷厂的负责人」。[S1，L571]",
+      "description_en": "Jan Bukowski (1873–1943), book designer and illustrator, strongly interested in Morris, head of the Cracow University printing office from 1904.",
+      "source_context": "波兰书籍艺术与莫里斯影响的连接；克拉卡夫大学印刷厂。",
+      "gaps": "源文未给具体作品；半角括号照录。",
+      "confidence": "high",
+      "relations_note": "与 `cracow`、ch4 `william-morris` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Jan Bukowski, 1873—1943年",
+          "span": "L571",
+          "claim": "源文括注原名（半角括号照录）。",
+          "scope": "entity_identity_only",
+          "quote": "让·布考斯基(Jan Bukowski, 1873—1943年)"
+        },
+        {
+          "name": "birth_death",
+          "value": "1873—1943年",
+          "span": "L571",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1873—1943年"
+        },
+        {
+          "name": "occupation",
+          "value": "书籍设计与插图艺术家",
+          "span": "L571",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "其他将装饰艺术带入书籍设计和插图的艺术家"
+        },
+        {
+          "name": "influenced_by",
+          "value": "对威廉·莫里斯的作品有强烈兴趣",
+          "span": "L571",
+          "claim": "源文给出影响源。",
+          "scope": "source_claim",
+          "quote": "他对威廉·莫里斯的作品有着强烈的兴趣"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1904 年成为克拉卡夫大学印刷厂负责人",
+          "span": "L571",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "并于1904年成为克拉卡夫大学印刷厂的负责人"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品",
+          "span": "L571",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "让·布考斯基"
+        }
+      ]
+    },
+    {
+      "slug": "jozef-mehofer",
+      "candidate_id": "jozef-mehofer-person",
+      "type": "person",
+      "title": "约瑟夫·麦赫夫",
+      "name_en": "Jozef Mehofer",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L571",
+      "location": "第12章，`## 波兰`第二段",
+      "sentence_summary": "1869—1946 年，为华沙小杂志《家庭与幻想》设计书籍、海报、插图和装饰图案。",
+      "description_zh": "源文记「约瑟夫·麦赫夫（Jozef Mehofer, 1869—1946年）为《家庭与幻想》（Zycie and Chimera）设计了书籍、海报、插图和装饰图案，这是另一个成立于1901年，出版于华沙的小杂志」。[S1，L571]",
+      "description_en": "Jozef Mehofer (1869–1946), designer of books, posters, illustrations and ornament for the Warsaw magazine Zycie and Chimera.",
+      "source_context": "波兰平面艺术与小型文学杂志的连接人物。",
+      "gaps": "源文未给完整作品表；杂志名「家庭与幻想」与 Zycie and Chimera 两刊名对应，照录不拆分。",
+      "confidence": "medium",
+      "relations_note": "与 `zycie`、`chimera` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Jozef Mehofer",
+          "span": "L571",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Jozef Mehofer, 1869—1946年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1869—1946年",
+          "span": "L571",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1869—1946年"
+        },
+        {
+          "name": "occupation",
+          "value": "书籍与平面设计师",
+          "span": "L571",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "为《家庭与幻想》（Zycie and Chimera）设计了书籍、海报、插图和装饰图案"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为《家庭与幻想》设计书籍、海报、插图和装饰图案",
+          "span": "L571",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "为《家庭与幻想》（Zycie and Chimera）设计了书籍、海报、插图和装饰图案"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表；杂志名对应照录不拆分",
+          "span": "L571",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "家庭与幻想"
+        }
+      ]
+    },
+    {
+      "slug": "chimera",
+      "candidate_id": "chimera-publication",
+      "type": "publication",
+      "title": "《幻想》",
+      "name_en": "Chimera",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L571",
+      "location": "第12章，`## 波兰`第二段",
+      "sentence_summary": "1901 年成立于华沙的小杂志，宣扬『为艺术而艺术』；因被视为精英主义、与民族主义观点不一致于 1907 年停刊。",
+      "description_zh": "源文记「《家庭与幻想》（Zycie and Chimera）……这是另一个成立于1901年，出版于华沙的小杂志」，并记「《幻想》杂志还吸引了艺术家如斯坦尼斯拉夫·戴比克……以及书籍插图师爱德华·欧坤」，「这份宣扬『为艺术而艺术』哲学的杂志因为被看作精英主义的，并与新出现的民族主义观点不一致而于1907年停刊」。[S1，L571]",
+      "description_en": "Chimera, a small Warsaw magazine founded 1901, promoting art for art's sake, ceased 1907 as elitist and at odds with nationalism.",
+      "source_context": "波兰『为艺术而艺术』的阵地；与民族主义新艺术立场冲突。",
+      "gaps": "源文未给出版社与卷期；与《生活》并称『家庭与幻想』照录。",
+      "confidence": "high",
+      "relations_note": "与 `zycie`、`stanislaw-debicki`、`edward-okun`、`jozef-mehofer` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Chimera",
+          "span": "L571",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《幻想》"
+        },
+        {
+          "name": "publication_type",
+          "value": "小杂志",
+          "span": "L571",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "小杂志"
+        },
+        {
+          "name": "year",
+          "value": "1901年",
+          "span": "L571",
+          "claim": "源文给出创刊年。",
+          "scope": "basic_fact",
+          "quote": "成立于1901年"
+        },
+        {
+          "name": "publication_place",
+          "value": "华沙",
+          "span": "L571",
+          "claim": "源文给出出版地。",
+          "scope": "basic_fact",
+          "quote": "出版于华沙"
+        },
+        {
+          "name": "contents",
+          "value": "宣扬『为艺术而艺术』哲学；吸引戴比克、欧坤等艺术家",
+          "span": "L571",
+          "claim": "源文给出内容与作者群。",
+          "scope": "source_claim",
+          "quote": "这份宣扬“为艺术而艺术”哲学的杂志"
+        },
+        {
+          "name": "impact",
+          "value": "因被看作精英主义并与新出现的民族主义观点不一致而于 1907 年停刊",
+          "span": "L571",
+          "claim": "源文给出结局。",
+          "scope": "source_claim",
+          "quote": "因为被看作精英主义的，并与新出现的民族主义观点不一致而于1907年停刊"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给出版社与卷期；与《生活》并称『家庭与幻想』照录不拆分",
+          "span": "L571",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "家庭与幻想"
+        }
+      ]
+    },
+    {
+      "slug": "witold-wojtkiewicz",
+      "candidate_id": "witold-wojtkiewicz-person",
+      "type": "person",
+      "title": "维托尔德·沃凯维茨",
+      "name_en": "Witold Wojtkiewicz",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L571",
+      "location": "第12章，`## 波兰`第二段",
+      "sentence_summary": "1879—1909 年优秀波兰象征主义者，为儿童故事创作图画。",
+      "description_zh": "源文记「维托尔德·沃凯维茨（Witold Wojtkiewicz, 1879—1909年），一个优秀的波兰象征主义者，他为儿童故事创作了很好的图画」。[S1，L571]",
+      "description_en": "Witold Wojtkiewicz (1879–1909), a Polish Symbolist who made drawings for children's stories.",
+      "source_context": "波兰象征主义与儿童插图的代表。",
+      "gaps": "源文未给具体作品名。",
+      "confidence": "medium",
+      "relations_note": "与 `chimera` 并置于同段；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Witold Wojtkiewicz",
+          "span": "L571",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Witold Wojtkiewicz, 1879—1909年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1879—1909年",
+          "span": "L571",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1879—1909年"
+        },
+        {
+          "name": "nationality",
+          "value": "波兰",
+          "span": "L571",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "波兰象征主义者"
+        },
+        {
+          "name": "occupation",
+          "value": "象征主义者、插图画家",
+          "span": "L571",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "一个优秀的波兰象征主义者"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为儿童故事创作很好的图画",
+          "span": "L571",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "他为儿童故事创作了很好的图画"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品名",
+          "span": "L571",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "维托尔德·沃凯维茨"
+        }
+      ]
+    },
+    {
+      "slug": "stanislaw-debicki",
+      "candidate_id": "stanislaw-debicki-person",
+      "type": "person",
+      "title": "斯坦尼斯拉夫·戴比克",
+      "name_en": "Stanislaw Debicki",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L571",
+      "location": "第12章，`## 波兰`第二段",
+      "sentence_summary": "1866—1924 年艺术家，《幻想》杂志吸引的艺术家之一。",
+      "description_zh": "源文记「《幻想》杂志还吸引了艺术家如斯坦尼斯拉夫·戴比克（Stanislaw Debicki, 1866—1924年）」。[S1，L571]",
+      "description_en": "Stanislaw Debicki (1866–1924), artist attracted to the magazine Chimera.",
+      "source_context": "《幻想》作者群成员。",
+      "gaps": "源文仅列名与生卒年，未给作品。",
+      "confidence": "medium",
+      "relations_note": "与 `chimera`、`edward-okun` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Stanislaw Debicki",
+          "span": "L571",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Stanislaw Debicki, 1866—1924年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1924年",
+          "span": "L571",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1866—1924年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《幻想》杂志吸引的艺术家之一",
+          "span": "L571",
+          "claim": "源文给出关联。",
+          "scope": "source_claim",
+          "quote": "《幻想》杂志还吸引了艺术家如斯坦尼斯拉夫·戴比克"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名与生卒年，未给作品",
+          "span": "L571",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "斯坦尼斯拉夫·戴比克"
+        }
+      ]
+    },
+    {
+      "slug": "edward-okun",
+      "candidate_id": "edward-okun-person",
+      "type": "person",
+      "title": "爱德华·欧坤",
+      "name_en": "Edward Okun",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L571、L577",
+      "location": "第12章，`## 波兰`第二段与图注",
+      "sentence_summary": "1872—1945 年书籍插图师，拉长的弧形线强烈暗示比亚兹莱图画；《幻想》封面作于 1902 年。",
+      "description_zh": "源文记「书籍插图师爱德华·欧坤（Edward Okun, 1872—1945年），他拉长的弧形线强烈暗示了奥博利·比亚兹莱的图画（图12.28）」；图注 L577 作「爱德华·奥肯，《幻想》封面，1902 年」。[S1，L571、L577]",
+      "description_en": "Edward Okun (1872–1945), book illustrator whose elongated curves recall Beardsley; designed Chimera's 1902 cover.",
+      "source_context": "波兰插图与比亚兹莱影响；《幻想》封面设计者。",
+      "gaps": "源文未给完整作品表；『欧坤』/『奥肯』异写并列保留。",
+      "confidence": "high",
+      "relations_note": "与 `chimera`、ch9 `aubrey-beardsley` 互指；创作语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Edward Okun",
+          "span": "L571",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Edward Okun, 1872—1945年"
+        },
+        {
+          "name": "aliases",
+          "value": "爱德华·欧坤（L571）／爱德华·奥肯（图注 L577）异写并列",
+          "span": "L577",
+          "claim": "源文异写并列，不统一。",
+          "scope": "entity_identity_only",
+          "quote": "爱德华·奥肯"
+        },
+        {
+          "name": "birth_death",
+          "value": "1872—1945年",
+          "span": "L571",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1872—1945年"
+        },
+        {
+          "name": "occupation",
+          "value": "书籍插图师",
+          "span": "L571",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "书籍插图师"
+        },
+        {
+          "name": "critiques",
+          "value": "拉长的弧形线强烈暗示奥博利·比亚兹莱的图画",
+          "span": "L571",
+          "claim": "源文给出风格参照；归位到 person 条件字段 critiques。",
+          "scope": "source_claim",
+          "quote": "他拉长的弧形线强烈暗示了奥博利·比亚兹莱的图画"
+        },
+        {
+          "name": "representative_works",
+          "value": "《幻想》封面（1902 年）",
+          "span": "L577",
+          "claim": "图注给出作品与年份。",
+          "scope": "bibliographic_fact",
+          "quote": "爱德华·奥肯，《幻想》封面，1902 年"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表；异写并列保留",
+          "span": "L571",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "爱德华·欧坤"
+        }
+      ]
+    }
+  ]
+}

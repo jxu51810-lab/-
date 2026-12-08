@@ -1,0 +1,776 @@
+{
+  "cards": [
+    {
+      "slug": "civilization",
+      "candidate_id": "civilization-term",
+      "type": "term",
+      "title": "文明（civilization）",
+      "name_en": "civilization",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L11",
+      "location": "第2章，美索不达米亚，文明定义段落",
+      "sentence_summary": "文明被定义为有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工。",
+      "description_zh": "文明（civilization）在源文中指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工；这种城市社会不同于之前的小型定居社会，也不同于从中脱胎的早期游牧部落。[S1，L11]",
+      "description_en": "In the source, civilization refers to a highly internally organized urban society with social classes, law, trade, and division of labor. It differs from earlier small settled societies and from the early nomadic groups that emerged from them. [S1, L11]",
+      "source_context": "源文在进入美索不达米亚之前先界定“文明”，作为全章的分析概念。",
+      "gaps": "定义的普遍性、与其他文明概念的比较、术语的学术史未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与文化、城市、社会分工等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "civilization",
+          "span": "L11",
+          "claim": "该术语的英文为 civilization。",
+          "scope": "basic_fact",
+          "quote": "“文明”这个术语大体上是指有高度内部组织结构的城市社会"
+        },
+        {
+          "name": "term_zh",
+          "value": "文明",
+          "span": "L11",
+          "claim": "该术语中文为“文明”。",
+          "scope": "basic_fact",
+          "quote": "“文明”这个术语"
+        },
+        {
+          "name": "definition",
+          "value": "有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工。",
+          "span": "L11",
+          "claim": "文明指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工。",
+          "scope": "source_claim",
+          "quote": "“文明”这个术语大体上是指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工"
+        },
+        {
+          "name": "scope_note",
+          "value": "不同于之前的小型定居社会，也不同于从中脱胎的早期游牧部落。",
+          "span": "L11",
+          "claim": "文明社会与小型定居社会、早期游牧部落相区分。",
+          "scope": "source_claim",
+          "quote": "这样的城市社会既不同于之前的小型定居社会，也不同于从中脱胎的早期游牧部落"
+        },
+        {
+          "name": "distinctions",
+          "value": "“文明”与“文化”不是同义词；源文分别使用两个概念。",
+          "span": "L11",
+          "claim": "源文把文明作为城市社会概念使用，未把它等同于一般文化。",
+          "scope": "source_claim",
+          "quote": "“文明”这个术语大体上是指有高度内部组织结构的城市社会"
+        }
+      ]
+    },
+    {
+      "slug": "ubaid-culture",
+      "candidate_id": "ubaid-culture-term",
+      "type": "term",
+      "title": "奥贝德文明（Ubaid）",
+      "name_en": "Ubaid",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L13、L15",
+      "location": "第2章，美索不达米亚，奥贝德段落",
+      "sentence_summary": "奥贝德文明约公元前5300—公元前4000年，位于美索不达米亚南部，以定居农业、多种行业和贸易网络为特征。",
+      "description_zh": "奥贝德文明（Ubaid）是源文所述约公元前5300—公元前4000年的美索不达米亚考古文化/时期，早于苏美尔。奥贝德人建立聚居社会，发展全年性稳定农业，创设纺织、皮革、金属制品和陶器等行业，并建立广泛贸易网络。[S1，L13、L15]",
+      "description_en": "The Ubaid is an archaeological culture/period in southern Mesopotamia dated by the source to c. 5300–4000 BCE, preceding Sumer. Its people established settled communities, year-round agriculture, industries such as textiles, leatherworking, metalworking, and pottery, and a broad trade network. [S1, L13, L15]",
+      "source_context": "源文把奥贝德作为美索不达米亚最早出现文字之前的文化阶段，并描述其定居、行业与贸易。",
+      "gaps": "奥贝德文化的分布范围、分期细目、陶器类型学与绝对年代争议未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与美索不达米亚、乌鲁克文化、彩陶碗等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Ubaid",
+          "span": "L13",
+          "claim": "该文化原文名为 Ubaid。",
+          "scope": "basic_fact",
+          "quote": "奥贝德文明（Ubaid）"
+        },
+        {
+          "name": "term_zh",
+          "value": "奥贝德文明/奥贝德文化",
+          "span": "L13",
+          "claim": "该文化中文名为奥贝德文明。",
+          "scope": "basic_fact",
+          "quote": "奥贝德文明（Ubaid）"
+        },
+        {
+          "name": "definition",
+          "value": "约公元前5300—公元前4000年的美索不达米亚考古文化/时期，早于苏美尔。",
+          "span": "L13",
+          "claim": "奥贝德文明约公元前5300—公元前4000年，早于苏美尔。",
+          "scope": "source_claim",
+          "quote": "奥贝德文明（Ubaid），可追溯到约公元前5300年，并一直延续到公元前4000年"
+        },
+        {
+          "name": "scope_note",
+          "value": "定居农业、纺织/皮革/金属/陶器行业、广泛贸易网络。",
+          "span": "L15",
+          "claim": "奥贝德人发展定居农业、多种行业与广泛贸易网络。",
+          "scope": "source_claim",
+          "quote": "他们发展了全年性的稳定农业，创设了包括纺织业、皮革业、金属制品业和陶器业等诸多行业，建立起一个广泛的贸易网络"
+        },
+        {
+          "name": "historical_context",
+          "value": "位于美索不达米亚南部，早于苏美尔；以“奥贝德人”指称其居民。",
+          "span": "L13",
+          "claim": "奥贝德位于美索不达米亚南部，早于苏美尔。",
+          "scope": "source_claim",
+          "quote": "美索不达米亚南部的苏美尔是首个出现文字的早期文明地。在其之前出现过奥贝德文明（Ubaid）"
+        }
+      ]
+    },
+    {
+      "slug": "bireme",
+      "candidate_id": "bireme-term",
+      "type": "term",
+      "title": "双排桨快艇（biremes）",
+      "name_en": "bireme",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L102、L104",
+      "location": "第2章，腓尼基，船舶设计段落",
+      "sentence_summary": "双排桨快艇是每边两排桨手的战船，取代单排桨船，能在有限空间内加倍桨手并提高航速。",
+      "description_zh": "双排桨快艇（biremes）是源文所述每边设两排桨手的战船，取代了原先的单排桨船。它能在有限空间内把桨手数量增加为原先的二倍，从而提高航速；还配有桅杆和帆，无风时再划桨。[S1，L102、L104]",
+      "description_en": "The bireme is a warship with two banks of oarsmen per side, described by the source as replacing the single-bank ship. It doubled the number of rowers within limited space and increased speed; it also had a mast and sail, using oars when there was no wind. [S1, L102, L104]",
+      "source_context": "源文在讨论腓尼基造船与海军优势时介绍双排桨快艇，并说明其被三排桨座战船取代。",
+      "gaps": "具体尺寸、载员、船体结构与建造工艺未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与腓尼基人、三排桨座战船、造船等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "bireme",
+          "span": "L102",
+          "claim": "该船型原文为 biremes。",
+          "scope": "basic_fact",
+          "quote": "双排桨快艇（biremes）"
+        },
+        {
+          "name": "term_zh",
+          "value": "双排桨快艇",
+          "span": "L102",
+          "claim": "该船型中文为双排桨快艇。",
+          "scope": "basic_fact",
+          "quote": "双排桨快艇（biremes）"
+        },
+        {
+          "name": "definition",
+          "value": "每边两排桨手的战船，取代单排桨船。",
+          "span": "L102",
+          "claim": "双排桨快艇是每边两排桨手的战船，取代单排桨船。",
+          "scope": "source_claim",
+          "quote": "这种双排桨船只取代了原先的单排桨船只"
+        },
+        {
+          "name": "characteristics",
+          "value": "有限空间内桨手数加倍，提高航速；配有桅杆和帆。",
+          "span": "L104",
+          "claim": "双排桨快艇在有限空间内使桨手数加倍，并配有桅杆和帆。",
+          "scope": "source_claim",
+          "quote": "双排桨快艇还配有桅杆和船帆，船长主要依靠它们来航行，无风的情况下再命桨手划船"
+        },
+        {
+          "name": "historical_context",
+          "value": "腓尼基人使用；公元前6世纪结束前被三排桨座战船取代。",
+          "span": "L104",
+          "claim": "双排桨快艇在公元前6世纪结束前被三排桨座战船取代。",
+          "scope": "source_claim",
+          "quote": "在公元前6世纪结束前，有三层桨手位的三排桨座战船取代了双排桨快艇"
+        }
+      ]
+    },
+    {
+      "slug": "phoenician-alphabet",
+      "candidate_id": "phoenician-alphabet-term",
+      "type": "term",
+      "title": "腓尼基字母",
+      "name_en": "Phoenician alphabet",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L124",
+      "location": "第2章，腓尼基，字母文字段落",
+      "sentence_summary": "腓尼基字母是在叙利亚北闪米特字母基础上形成的音标字母系统，源文称其为首个字母文字系统。",
+      "description_zh": "腓尼基字母是源文所述在叙利亚北闪米特（North Semitic）字母基础上形成的音标字母系统，被认为是首个字母文字系统。腓尼基商人将其传播至整个地中海，直接或间接促成希腊、罗马、阿拉伯、希伯来等字母的形成。[S1，L124]",
+      "description_en": "The Phoenician alphabet is a phonetic alphabet that the source says was developed from North Semitic letters and is regarded as the first alphabetic writing system. Phoenician merchants spread it across the Mediterranean; it directly or indirectly contributed to Greek, Roman, Arabic, Hebrew, and possibly Brahmi scripts. [S1, L124]",
+      "source_context": "源文用阿希雷姆石棺说明腓尼基字母的最早实物，并讨论其传播与派生文字。",
+      "gaps": "确切创制年代、早期字母表、铭文清单与“首个”判断的外部依据未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与阿希雷姆石棺、腓尼基人、希腊字母等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Phoenician alphabet",
+          "span": "L124",
+          "claim": "该文字系统为腓尼基字母。",
+          "scope": "basic_fact",
+          "quote": "腓尼基字母"
+        },
+        {
+          "name": "term_zh",
+          "value": "腓尼基字母",
+          "span": "L124",
+          "claim": "该文字系统中译为腓尼基字母。",
+          "scope": "basic_fact",
+          "quote": "腓尼基字母"
+        },
+        {
+          "name": "definition",
+          "value": "在叙利亚北闪米特字母基础上形成的音标字母系统，源文称其为首个字母文字系统。",
+          "span": "L124",
+          "claim": "腓尼基字母是在叙利亚北闪米特字母基础上形成的音标字母系统，源文称其为首个字母文字系统。",
+          "scope": "source_claim",
+          "quote": "腓尼基人还在叙利亚北闪米特（North Semitic）字母的基础上发明了一种被认为是首个字母文字系统的音标字母系统"
+        },
+        {
+          "name": "historical_context",
+          "value": "经腓尼基商人传播至地中海；促进希腊、罗马、阿拉伯、希伯来及可能的婆罗米字母形成。",
+          "span": "L124",
+          "claim": "腓尼基字母经商人传播，并促成多种后续字母系统。",
+          "scope": "source_claim",
+          "quote": "腓尼基字母是相当多形式不同的字母文字系统直接或间接的源头，它直接促进了希腊和罗马字母的形成"
+        },
+        {
+          "name": "narrower_terms",
+          "value": "希腊、罗马、阿拉伯、希伯来字母；可能的印度婆罗米字母。",
+          "span": "L124",
+          "claim": "源文列出希腊、罗马、阿拉伯、希伯来及可能的婆罗米字母为其派生。",
+          "scope": "source_claim",
+          "quote": "形式变化后形成了阿拉伯和希伯来字母以及可能的印度婆罗米（Brahmi）字母"
+        }
+      ]
+    },
+    {
+      "slug": "hieroglyphs",
+      "candidate_id": "hieroglyphs-term",
+      "type": "term",
+      "title": "象形文字（hieroglyphs）",
+      "name_en": "hieroglyphs",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L134",
+      "location": "第2章，埃及，象形文字段落",
+      "sentence_summary": "埃及象形文字被希腊人称为 hieroglyphs，意为神圣雕刻；最早约公元前3100年，最晚公元前394年。",
+      "description_zh": "象形文字（hieroglyphs）是源文所述的埃及文字系统；希腊人之后称其为“hieroglyphs”，词源为“hieros”（神圣的）和“glyphein”（雕刻）。最早的象形文字可追溯至约公元前3100年第一王朝早期，已知最晚的雕刻在公元前394年。[S1，L134]",
+      "description_en": "Hieroglyphs are the Egyptian writing system described by the source; the Greeks later called them “hieroglyphs,” from “hieros” (sacred) and “glyphein” (to carve). The earliest examples date to around 3100 BCE in the early First Dynasty, and the latest known carving is from 394 BCE. [S1, L134]",
+      "source_context": "源文在比较埃及与苏美尔的文字发展时介绍象形文字，并强调其与口语书写的关系。",
+      "gaps": "字符数量、语法、释读史与具体铭文清单未载；源文对其与口语关系的解释是作者判断。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与埃及、纸莎草纸、楔形文字等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "hieroglyphs",
+          "span": "L134",
+          "claim": "该文字系统被称为 hieroglyphs。",
+          "scope": "basic_fact",
+          "quote": "希腊人之后称其为“hieroglyphs”"
+        },
+        {
+          "name": "term_original_language",
+          "value": "希腊语（hieros + glyphein）",
+          "span": "L134",
+          "claim": "hieroglyphs 一词来源于希腊语 hieros 与 glyphein。",
+          "scope": "basic_fact",
+          "quote": "来源于“hieros”（神圣的）和“glyphein”（雕刻）"
+        },
+        {
+          "name": "term_zh",
+          "value": "象形文字",
+          "span": "L134",
+          "claim": "该文字系统中译为象形文字。",
+          "scope": "basic_fact",
+          "quote": "他们设计了一种象形文字系统"
+        },
+        {
+          "name": "definition",
+          "value": "埃及象形文字系统；希腊人称其为 hieroglyphs，意为神圣雕刻。",
+          "span": "L134",
+          "claim": "象形文字是埃及的文字系统，hieroglyphs 意为神圣雕刻。",
+          "scope": "source_claim",
+          "quote": "他们设计了一种象形文字系统，希腊人之后称其为“hieroglyphs”，来源于“hieros”（神圣的）和“glyphein”（雕刻）"
+        },
+        {
+          "name": "historical_context",
+          "value": "最早约公元前3100年第一王朝早期；已知最晚雕刻于公元前394年。",
+          "span": "L134",
+          "claim": "象形文字最早约公元前3100年，最晚已知雕刻在公元前394年。",
+          "scope": "basic_fact",
+          "quote": "最早的象形文字可以追溯至公元前3100年左右的第一王朝早期，而已知最晚的象形文字雕刻于公元前394年"
+        }
+      ]
+    },
+    {
+      "slug": "minoan",
+      "candidate_id": "minoan-term",
+      "type": "term",
+      "title": "克里特文明（Minoan）",
+      "name_en": "Minoan civilization",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L169",
+      "location": "第2章，爱琴海文明，克里特段落",
+      "sentence_summary": "克里特文明（公元前3000—公元前1400年）得名于弥诺斯王，宫殿位于克诺索斯，是爱琴海文明的一部分。",
+      "description_zh": "克里特文明（克里特文，源文亦称米诺斯文明）是约公元前3000—公元前1400年的爱琴海文明，得名于弥诺斯王（King Minos），其宫殿位于克诺索斯（Knossos）。它与基克拉迪、迈锡尼文明分期并列。[S1，L169]",
+      "description_en": "The Cretan (Minoan) civilization flourished c. 3000–1400 BCE in the Aegean, named after King Minos, with its palace at Knossos. It is presented alongside the Cycladic and Mycenaean phases. [S1, L169]",
+      "source_context": "源文在爱琴海文明的分期叙述中定义克里特文明，并给出名称来源与宫殿地点。",
+      "gaps": "“弥诺斯王”的历史性、文明范围、分期细目与考古遗址清单未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与克诺索斯、弥诺斯王、基克拉迪、迈锡尼等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Minoan / Cretan civilization",
+          "span": "L169",
+          "claim": "该文明在源文中称克里特文明。",
+          "scope": "basic_fact",
+          "quote": "克里特（Crete）文明"
+        },
+        {
+          "name": "term_zh",
+          "value": "克里特文明/米诺斯文明",
+          "span": "L169",
+          "claim": "该文明中文为克里特文明。",
+          "scope": "basic_fact",
+          "quote": "克里特（Crete）文明"
+        },
+        {
+          "name": "definition",
+          "value": "公元前3000—公元前1400年的克里特文明，得名于弥诺斯王。",
+          "span": "L169",
+          "claim": "克里特文明存在于公元前3000—公元前1400年，得名于弥诺斯王。",
+          "scope": "source_claim",
+          "quote": "克里特（Crete）文明（公元前3000—公元前1400年）得名于弥诺斯王（King Minos）"
+        },
+        {
+          "name": "scope_note",
+          "value": "宫殿位于克诺索斯；与基克拉迪、迈锡尼分期并列。",
+          "span": "L169",
+          "claim": "克里特文明的宫殿位于克诺索斯，并与基克拉迪、迈锡尼并列。",
+          "scope": "source_claim",
+          "quote": "其宫殿位于克诺索斯（Knossos）"
+        },
+        {
+          "name": "historical_context",
+          "value": "爱琴海文明的一部分；与基克拉迪、迈锡尼共同构成爱琴海地区文明序列。",
+          "span": "L169",
+          "claim": "克里特文明属于爱琴海文明序列。",
+          "scope": "source_claim",
+          "quote": "出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆"
+        }
+      ]
+    },
+    {
+      "slug": "linear-b",
+      "candidate_id": "linear-b-term",
+      "type": "term",
+      "title": "线形文字B（Linear B）",
+      "name_en": "Linear B",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L177",
+      "location": "第2章，爱琴海文明，文字系统段落",
+      "sentence_summary": "线形文字B是线形文字A之后的版本，约公元前1450年出现，泥板在克诺索斯与希腊大陆发现。",
+      "description_zh": "线形文字B（Linear B）是源文所述线形文字A之后的版本，约公元前1450年出现；带线形文字B的泥板在克里特岛克诺索斯附近发现，此后在希腊大陆也陆续发现。[S1，L177]",
+      "description_en": "Linear B is the later version of Linear A in the source, appearing around 1450 BCE. Tablets bearing Linear B were found near Knossos on Crete and later across the Greek mainland. [S1, L177]",
+      "source_context": "源文在爱琴海文字系统的序列中介绍线形文字A与B，并说明出土地。",
+      "gaps": "释读状态、音节表、使用语言与泥板数量未载；源文关于克里特线形文字未破译的说法需外部核实。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与线形文字A、克里特线形文字、克诺索斯等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Linear B",
+          "span": "L177",
+          "claim": "该文字系统为线形文字B。",
+          "scope": "basic_fact",
+          "quote": "“线形文字B”"
+        },
+        {
+          "name": "term_zh",
+          "value": "线形文字B",
+          "span": "L177",
+          "claim": "该文字系统中译为线形文字B。",
+          "scope": "basic_fact",
+          "quote": "“线形文字B”"
+        },
+        {
+          "name": "definition",
+          "value": "线形文字A之后的版本，约公元前1450年出现。",
+          "span": "L177",
+          "claim": "线形文字B是线形文字A之后的版本，约公元前1450年出现。",
+          "scope": "source_claim",
+          "quote": "而其后来的版本，即“线形文字B”于公元前1450年左右出现"
+        },
+        {
+          "name": "scope_note",
+          "value": "泥板在克诺索斯附近与希腊大陆发现。",
+          "span": "L177",
+          "claim": "线形文字B泥板在克诺索斯附近和希腊大陆发现。",
+          "scope": "basic_fact",
+          "quote": "在克里特岛的克诺索斯附近发现有线形文字B的泥板，此后在其传播广泛的希腊大陆也陆续被发现"
+        },
+        {
+          "name": "distinctions",
+          "value": "与线形文字A、克里特线形文字区分；源文称克里特线形文字尚未破译。",
+          "span": "L177",
+          "claim": "线形文字B与线形文字A、克里特线形文字相区分。",
+          "scope": "source_claim",
+          "quote": "即克里特线形文字（Cretan script），但是至今还没有被破译"
+        }
+      ]
+    },
+    {
+      "slug": "indus-valley-civilization",
+      "candidate_id": "indus-valley-civilization-term",
+      "type": "term",
+      "title": "印度河流域文明",
+      "name_en": "Indus Valley Civilization",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L181",
+      "location": "第2章，印度河流域文明，开篇段落",
+      "sentence_summary": "印度河流域文明约公元前2700—1500年繁荣于印度河流域，通常被视为第三大早期文明。",
+      "description_zh": "印度河流域文明是源文所述约公元前2700—1500年繁荣于印度河流域的早期文明，地域大致对应今巴基斯坦东部和印度东北部。源文称其通常被视为继美索不达米亚和埃及之后的第三大早期文明。[S1，L181]",
+      "description_en": "The Indus Valley Civilization flourished in the Indus valley c. 2700–1500 BCE, roughly in present-day eastern Pakistan and northeastern India. The source describes it as commonly regarded as the third great early civilization after Mesopotamia and Egypt. [S1, L181]",
+      "source_context": "源文在进入印度河流域之前给出其年代、地理范围与“第三大早期文明”的判断。",
+      "gaps": "“第三大”的依据、文明范围、城市清单与衰落原因未完整展开。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与哈拉帕文化、摩亨佐达罗、印度河流域印模等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Indus Valley Civilization",
+          "span": "L181",
+          "claim": "该文明为印度河流域文明。",
+          "scope": "basic_fact",
+          "quote": "印度河流域文明"
+        },
+        {
+          "name": "term_zh",
+          "value": "印度河流域文明",
+          "span": "L181",
+          "claim": "该文明中译为印度河流域文明。",
+          "scope": "basic_fact",
+          "quote": "印度河流域文明"
+        },
+        {
+          "name": "definition",
+          "value": "约公元前2700—1500年繁荣于印度河流域的早期文明。",
+          "span": "L181",
+          "claim": "印度河流域文明约公元前2700—1500年繁荣。",
+          "scope": "source_claim",
+          "quote": "印度河流域文明繁荣于公元前2700到公元前1500年间"
+        },
+        {
+          "name": "scope_note",
+          "value": "地域大致对应今巴基斯坦东部和印度东北部；通常被视为第三大早期文明。",
+          "span": "L181",
+          "claim": "印度河流域大致对应今巴基斯坦东部和印度东北部，通常被视为第三大早期文明。",
+          "scope": "source_claim",
+          "quote": "即今天的巴基斯坦东部和印度东北部地区。通常人们认为它是继美索不达米亚文明和埃及文明后的第三大早期文明"
+        }
+      ]
+    },
+    {
+      "slug": "yangshao-culture",
+      "candidate_id": "yangshao-culture-term",
+      "type": "term",
+      "title": "仰韶文化",
+      "name_en": "Yangshao culture",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L214、L216",
+      "location": "第2章，中国，新石器文化与仰韶段落",
+      "sentence_summary": "仰韶文化约公元前5200—3000年兴盛于黄河沿岸，使用骨制工具与抛光石料，陶器制造为核心活动。",
+      "description_zh": "仰韶文化是源文所述约公元前5200—3000年兴盛于黄河沿岸的新石器时代定居农耕文化。源文称仰韶先民把骨制工具和抛光石料用于农业及其他用途；陶器制造是其核心活动，半坡村落有专门的制陶区域。[S1，L214、L216]",
+      "description_en": "The Yangshao culture was a Neolithic settled farming culture that flourished along the Yellow River c. 5200–3000 BCE. The source says its people used bone tools and polished stone for agriculture and other purposes; pottery-making was a core activity, with a specialized pottery area at Banpo. [S1, L214, L216]",
+      "source_context": "源文在中国新石器文化序列中介绍仰韶，并以半坡村落说明制陶。",
+      "gaps": "仰韶文化的分期、类型划分、分布范围与陶器类型学未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与半坡文化、龙山文化、彩陶等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Yangshao",
+          "span": "L214",
+          "claim": "该文化为仰韶文化。",
+          "scope": "basic_fact",
+          "quote": "仰韶文化"
+        },
+        {
+          "name": "term_zh",
+          "value": "仰韶文化",
+          "span": "L214",
+          "claim": "该文化中译为仰韶文化。",
+          "scope": "basic_fact",
+          "quote": "仰韶文化"
+        },
+        {
+          "name": "definition",
+          "value": "约公元前5200—3000年兴盛于黄河沿岸的新石器时代定居农耕文化。",
+          "span": "L214",
+          "claim": "仰韶文化约公元前5200—3000年兴盛于黄河沿岸。",
+          "scope": "source_claim",
+          "quote": "在公元前5200至公元前3000年兴盛于黄河沿岸的仰韶文化"
+        },
+        {
+          "name": "scope_note",
+          "value": "使用骨制工具与抛光石料；陶器制造为核心活动。",
+          "span": "L214",
+          "claim": "仰韶先民使用骨制工具与抛光石料，陶器制造是核心活动。",
+          "scope": "source_claim",
+          "quote": "有证据表明，仰韶文化先民将骨制工具和抛光石料应用于农业和其他用途"
+        },
+        {
+          "name": "examples",
+          "value": "半坡文化村落；有专门制陶区域，使用模制法与泥条盘筑法。",
+          "span": "L216",
+          "claim": "半坡村落存在专门的制陶区域，工匠使用模制法和泥条盘筑法。",
+          "scope": "source_claim",
+          "quote": "对西安东部半坡文化村落的发掘显示，这里曾存在一个致力于陶瓷制造的特殊地区"
+        }
+      ]
+    },
+    {
+      "slug": "longshan-culture",
+      "candidate_id": "longshan-culture-term",
+      "type": "term",
+      "title": "龙山文化",
+      "name_en": "Longshan culture",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L218、L220",
+      "location": "第2章，中国，龙山文化与夏朝段落",
+      "sentence_summary": "龙山文化（公元前3000—1900年）以夯土城墙、护城河、磨光薄壁黑陶和养蚕为特征。",
+      "description_zh": "龙山文化是源文所述约公元前3000—1900年的黄河流域新石器文化，其特征是城市附有夯土墙和护城河；以磨光薄壁黑陶和养蚕缫丝闻名。源文称其为黄河流域最晚的新石器文化，与夏朝年代重叠。[S1，L218、L220]",
+      "description_en": "The Longshan culture was a Neolithic culture of the Yellow River basin dated c. 3000–1900 BCE, characterized by rammed-earth walls and moats, polished thin-walled black pottery, and silk production. The source calls it the latest Neolithic culture in the region and notes its chronological overlap with the Xia. [S1, L218, L220]",
+      "source_context": "源文在中国新石器文化序列末尾介绍龙山，并把它与夏朝年代重叠的问题并列。",
+      "gaps": "龙山文化的分期、分布、城址清单与黑陶工艺细节未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与夏朝、仰韶文化、黑陶等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Longshan",
+          "span": "L218",
+          "claim": "该文化为龙山文化。",
+          "scope": "basic_fact",
+          "quote": "龙山文化"
+        },
+        {
+          "name": "term_zh",
+          "value": "龙山文化",
+          "span": "L218",
+          "claim": "该文化中译为龙山文化。",
+          "scope": "basic_fact",
+          "quote": "龙山文化"
+        },
+        {
+          "name": "definition",
+          "value": "约公元前3000—1900年黄河流域新石器文化。",
+          "span": "L218",
+          "claim": "龙山文化存在于公元前3000—1900年。",
+          "scope": "source_claim",
+          "quote": "龙山文化（公元前3000—公元前1900年）"
+        },
+        {
+          "name": "scope_note",
+          "value": "城址有夯土墙和护城河；以磨光薄壁黑陶和养蚕为特征。",
+          "span": "L218",
+          "claim": "龙山文化有夯土城墙、护城河、黑陶与养蚕。",
+          "scope": "source_claim",
+          "quote": "该文化以高水平的陶匠而闻名，他们擅长制作带有优雅长柄的磨光薄壁黑陶。龙山人还通过饲养和驯化桑蚕来生产丝绸"
+        },
+        {
+          "name": "historical_context",
+          "value": "黄河流域最晚的新石器文化；与夏朝年代重叠。",
+          "span": "L220",
+          "claim": "龙山文化是黄河流域最晚的新石器文化，与夏朝年代重叠。",
+          "scope": "source_claim",
+          "quote": "龙山文化是黄河流域最晚的新石器时代文化。根据传统年代学和中国夏商周年表工程的发现得知，中国第一个朝代是公元前2070至公元前1600年的夏朝，与龙山文化的年代有所重叠"
+        }
+      ]
+    },
+    {
+      "slug": "erlitou-culture",
+      "candidate_id": "erlitou-culture-term",
+      "type": "term",
+      "title": "二里头文化",
+      "name_en": "Erlitou culture",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L222、L224",
+      "location": "第2章，中国，二里头与青铜工坊段落",
+      "sentence_summary": "二里头文化是公元前2000—1500年华中北部黄河附近的早期青铜时代社会，有围墙宫殿、车辙与青铜工坊。",
+      "description_zh": "二里头文化是源文所述约公元前2000—1500年华中北部黄河附近的早期青铜时代社会。发掘揭示带有围墙的中央宫殿、有序城市结构与道路车辙；二里头还发现青铜工坊，表明青铜器在现场浇铸。[S1，L222、L224]",
+      "description_en": "The Erlitou culture was an early Bronze Age society in the Yellow River region of north-central China, dated c. 2000–1500 BCE. Excavations revealed a walled central palace, an ordered urban layout, and wheel ruts; bronze workshops at Erlitou indicate on-site casting. [S1, L222, L224]",
+      "source_context": "源文在讨论商朝之前的二里头与夏朝争议时介绍该文化，并用青铜工坊说明铸造。",
+      "gaps": "二里头与夏朝的关系、遗址范围、分期与青铜器清单未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与夏朝、商朝、范铸法等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Erlitou",
+          "span": "L222",
+          "claim": "该文化为二里头文化。",
+          "scope": "basic_fact",
+          "quote": "二里头文化"
+        },
+        {
+          "name": "term_zh",
+          "value": "二里头文化",
+          "span": "L222",
+          "claim": "该文化中译为二里头文化。",
+          "scope": "basic_fact",
+          "quote": "二里头文化"
+        },
+        {
+          "name": "definition",
+          "value": "公元前2000—1500年华中北部黄河附近的早期青铜时代社会。",
+          "span": "L222",
+          "claim": "二里头文化存在于公元前2000—1500年，位于华中北部黄河附近。",
+          "scope": "source_claim",
+          "quote": "二里头文化，即一个存在于公元前2000到公元前1500年间的早期青铜时代社会，位于华中北部的黄河附近地区"
+        },
+        {
+          "name": "scope_note",
+          "value": "有围墙中央宫殿、有序城市结构、道路车辙与青铜工坊。",
+          "span": "L222",
+          "claim": "二里头有围墙中央宫殿、有序城市结构与道路车辙。",
+          "scope": "source_claim",
+          "quote": "发掘工作揭示了一个带有围墙的中央宫殿在内的有序城市结构。道路也显露出车轮的痕迹"
+        },
+        {
+          "name": "historical_context",
+          "value": "早于商朝；与夏朝关系有争议；青铜器在现场浇铸。",
+          "span": "L224",
+          "claim": "二里头青铜工坊表明青铜器在现场浇铸。",
+          "scope": "source_claim",
+          "quote": "考古学家在二里头发现了青铜工坊，表明那些青铜器是在现场进行浇铸的"
+        }
+      ]
+    },
+    {
+      "slug": "ding",
+      "candidate_id": "ding-term",
+      "type": "term",
+      "title": "鼎",
+      "name_en": "ding (bronze vessel)",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L230、L238",
+      "location": "第2章，中国，商周青铜器与图2.10",
+      "sentence_summary": "鼎是青铜礼器器型，有立鼎（圆腹三足）与方鼎（方腹四足两耳）等变体，表面多饰人物、抽象纹饰与兽面。",
+      "description_zh": "鼎是源文所述的一种流行青铜器型，有立鼎（圆腹三足）与方鼎（方腹四足、口有两耳）等变体。鼎的表面饰有人物肖像、抽象纹饰和兽面，源文认为它极可能具备礼器功能；图2.10为商朝青铜方鼎。[S1，L230、L238]",
+      "description_en": "The ding is a popular bronze vessel type in the source, with variants such as the round-bodied, three-legged li-ding and the square-bodied, four-legged fang-ding with two handles. Its surface is decorated with human figures, abstract motifs, and animal masks, and the source considers it likely to have had ritual functions; fig. 2.10 shows a Shang bronze fang-ding. [S1, L230, L238]",
+      "source_context": "源文在讨论商朝青铜礼器时介绍鼎的变体与装饰，并用图2.10举例。",
+      "gaps": "鼎的具体尺寸、合金成分、铸造工艺与用途争议未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与商朝、范铸法、青铜方鼎等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "ding",
+          "span": "L230",
+          "claim": "该器型被称作“鼎”。",
+          "scope": "basic_fact",
+          "quote": "一种流行的器型被称作“鼎”"
+        },
+        {
+          "name": "term_zh",
+          "value": "鼎",
+          "span": "L230",
+          "claim": "该器型中文为鼎。",
+          "scope": "basic_fact",
+          "quote": "一种流行的器型被称作“鼎”"
+        },
+        {
+          "name": "definition",
+          "value": "青铜礼器器型；立鼎圆腹三足，方鼎方腹四足两耳。",
+          "span": "L230",
+          "claim": "鼎有立鼎与方鼎等变体，形制分别为圆腹三足与方腹四足两耳。",
+          "scope": "source_claim",
+          "quote": "立鼎，圆腹三足，通常其三足呈三角形态分布；方鼎，方腹四足，鼎口处有两耳（图2.10）"
+        },
+        {
+          "name": "characteristics",
+          "value": "装饰人物肖像、抽象纹饰、兽面；可能具礼器功能。",
+          "span": "L230",
+          "claim": "鼎表面饰有人物肖像、抽象纹饰与兽面，可能具备礼器功能。",
+          "scope": "source_claim",
+          "quote": "鼎具有精心装饰的表面，包括人物肖像、抽象纹饰和兽面，极有可能具备一些礼器功能"
+        },
+        {
+          "name": "examples",
+          "value": "图2.10 青铜方鼎，商朝，公元前16世纪。",
+          "span": "L238",
+          "claim": "图2.10为商朝青铜方鼎，公元前16世纪。",
+          "scope": "basic_fact",
+          "quote": "图 2.10：青铜方鼎，商朝，公元前 16 世纪"
+        }
+      ]
+    },
+    {
+      "slug": "oracle-bone-script",
+      "candidate_id": "oracle-bone-script-term",
+      "type": "term",
+      "title": "甲骨文",
+      "name_en": "oracle bone script",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L252",
+      "location": "第2章，中国，甲骨文与金文段落",
+      "sentence_summary": "甲骨文是商朝刻在兽骨和龟甲上用于占卜的文辞，约起源于公元前1200年，与金文相区分。",
+      "description_zh": "甲骨文是源文所述商朝刻在兽骨和龟甲上用于占卜的文辞，约起源于公元前1200年。甲骨卜辞是极具价值的历史文献，包含商朝王室宗谱；源文以“甲骨文”与青铜器上的“金文”相区分。[S1，L252]",
+      "description_en": "Oracle bone script is the Shang divination writing incised on animal bones and turtle shells, dated by the source to around 1200 BCE. The inscriptions are valuable historical documents, including a complete Shang royal genealogy; the source distinguishes them from bronze inscriptions (jinwen). [S1, L252]",
+      "source_context": "源文在讨论中国最早文字记载时介绍甲骨文，并说明占卜、刻辞与金文的区别。",
+      "gaps": "甲骨数量、出土地、释读史与语法体系未载；图2.11仅作示例。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与商朝、金文、占卜等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "oracle bone script",
+          "span": "L252",
+          "claim": "该文字系统为甲骨文。",
+          "scope": "basic_fact",
+          "quote": "被称为甲骨文（骨头和龟甲上的文字）"
+        },
+        {
+          "name": "term_zh",
+          "value": "甲骨文",
+          "span": "L252",
+          "claim": "该文字系统中译为甲骨文。",
+          "scope": "basic_fact",
+          "quote": "被称为甲骨文（骨头和龟甲上的文字）"
+        },
+        {
+          "name": "definition",
+          "value": "刻在兽骨和龟甲上用于占卜的文辞，约起源于公元前1200年。",
+          "span": "L252",
+          "claim": "甲骨文是刻在兽骨和龟甲上的占卜文辞，约起源于公元前1200年。",
+          "scope": "source_claim",
+          "quote": "它们是刻在兽骨和龟甲上用来占卜的文辞，起源于大约公元前1200年"
+        },
+        {
+          "name": "scope_note",
+          "value": "与金文（青铜器上的文字）区分；甲骨卜辞含商朝王室宗谱。",
+          "span": "L252",
+          "claim": "甲骨文与金文相区分，甲骨卜辞包含商朝王室宗谱。",
+          "scope": "source_claim",
+          "quote": "用以区分金文（青铜器上的文字）"
+        },
+        {
+          "name": "historical_context",
+          "value": "商朝首个文字记载；占卜时灸热甲骨、观裂纹、刻卜辞。",
+          "span": "L252",
+          "claim": "甲骨文是商朝首个文字记载，占卜过程包括灸热甲骨与刻辞。",
+          "scope": "source_claim",
+          "quote": "中国首个文字记载出现在商朝"
+        }
+      ]
+    }
+  ]
+}

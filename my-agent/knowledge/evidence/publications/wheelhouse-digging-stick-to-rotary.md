@@ -1,0 +1,9 @@
+# 证据表：Digging Stick to Rotary Hoe: Men and Machines in Rural Australia
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-wheelhouse-digging-stick-to-rotary-001 | units/publications/wheelhouse-digging-stick-to-rotary | title_original | world-design-history-ch14 | L676 | Wheelhouse, Frances. Digging Stick to Rotary Hoe: Men and Machines in Rural Australia. Melbourne: Cassell Australia, 1966. | bibliographic_fact | book_world-design-history | — |
+| evd-wheelhouse-digging-stick-to-rotary-002 | units/publications/wheelhouse-digging-stick-to-rotary | publication_type | world-design-history-ch14 | L676 | Wheelhouse, Frances. Digging Stick to Rotary Hoe: Men and Machines in Rural Australia. Melbourne: Cassell Australia, 1966. | entity_identity_only | book_world-design-history | — |
+| evd-wheelhouse-digging-stick-to-rotary-003 | units/publications/wheelhouse-digging-stick-to-rotary | chicago_citation | world-design-history-ch14 | L676 | Wheelhouse, Frances. Digging Stick to Rotary Hoe: Men and Machines in Rural Australia. Melbourne: Cassell Australia, 1966. | bibliographic_fact | book_world-design-history | — |
+| evd-wheelhouse-digging-stick-to-rotary-004 | units/publications/wheelhouse-digging-stick-to-rotary | bibliographic_boundary | world-design-history-ch14 | L676 | Wheelhouse, Frances. Digging Stick to Rotary Hoe: Men and Machines in Rural Australia. Melbourne: Cassell Australia, 1966. | entity_identity_only | book_world-design-history | — |
+| evd-wheelhouse-digging-stick-to-rotary-005 | units/publications/wheelhouse-digging-stick-to-rotary | publication_year | world-design-history-ch14 | L676 | Wheelhouse, Frances. Digging Stick to Rotary Hoe: Men and Machines in Rural Australia. Melbourne: Cassell Australia, 1966. | bibliographic_fact | book_world-design-history | — |

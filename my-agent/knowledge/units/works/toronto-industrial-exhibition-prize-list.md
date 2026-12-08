@@ -1,0 +1,57 @@
+---
+title: "多伦多工业展览会获奖名册封面"
+name_en: "null"
+type: "work"
+sources:
+  - citation: "《世界设计史》第14章，L76"
+    location: "第14章，`## ·加拿大`第十七段（图 14.04）"
+    sentence_summary: "图 14.04：多伦多工业展览会获奖名册封面，1885 年（Canadian National Exhibition Archives 藏）。"
+    original_quotes:
+      - source_span: "L76"
+        text: |-
+          图 14.04: 多伦多工业展览会，获奖名册封面，1885 年。
+    evidence_ref:
+      doc_id: "world-design-history-ch14"
+      source_file: "my-agent/sources/world-design-history-ch14/full.md"
+      chapter_id: "ch14"
+      line_start: 76
+      line_end: 76
+      source_span: "L76"
+      source_file_status: "relative_to_E本地知识库"
+created: "2026-12-07"
+updated: "2026-12-07"
+confidence: "medium"
+consensus: "tentative"
+source_count: 1
+last_verified: "未核"
+review_due: "未定"
+version: "0.1"
+evidence_status: "source_backed"
+transcription_status: "provided_transcription_unreviewed"
+---
+## 描述
+
+**中文：** 图 14.04 为多伦多工业展览会获奖名册封面（1885 年），版权信息 Canadian National Exhibition Archives, Prize List Collection, 1885。
+
+**English:** undefined
+
+## 核心内容
+
+| 字段 | 有来源支持的内容 | 来源定位 |
+|---|---|---|
+| `title_original` | 多伦多工业展览会获奖名册封面（源文无正式作品名） | S1，L76 |
+| `date` | 1885 年 | S1，L76 |
+
+## 来源语境
+
+canadian-national-exhibition 另卡；书影页不立卡。
+
+设计者源文未给。
+
+## 关系
+
+无正式关系候选。
+
+## 验证状态
+
+`evidence_status: source_backed`（单源，2 条证据行经语义判读为 supported；无独立第二来源）。`confidence: medium`；`last_verified: 未核`。

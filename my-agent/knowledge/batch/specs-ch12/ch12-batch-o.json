@@ -1,0 +1,1097 @@
+{
+  "batch": "ch12-o",
+  "cards": [
+    {
+      "slug": "hungary-national-style",
+      "candidate_id": "hungary-national-style-culture",
+      "type": "culture",
+      "title": "匈牙利民族风格",
+      "name_en": "Hungarian national style",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L541",
+      "location": "第12章，`## 匈牙利`第一段",
+      "sentence_summary": "匈牙利在奥匈帝国中只有省的地位，将对新艺术的兴趣与蓬勃发展的国家认同感结合，把民间传统塑造成现代民族风格。",
+      "description_zh": "源文记「相对于处于中心地位的维也纳，匈牙利在奥匈帝国中只有省的地位，于是将它对一种新艺术的兴趣与蓬勃发展的国家认同感结合起来。匈牙利工匠和设计师试图把他们的民间传统塑造成一种现代民族风格而不是完全新奇的设计的方法」。[S1，L541]",
+      "description_en": "Hungarian national style: Art Nouveau interest combined with burgeoning national identity, shaping folk tradition into a modern national style.",
+      "source_context": "与维也纳『精致城市风格』对照；民间/乡村取向。",
+      "gaps": "源文未给该风格的起讫年与形式定义。",
+      "confidence": "medium",
+      "relations_note": "与 `godollo-colony`、`zsolnay-ceramic-company`、`secession`(L 批) 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "匈牙利民族风格",
+          "span": "L541",
+          "claim": "据源文归纳。",
+          "scope": "source_claim",
+          "quote": "把他们的民间传统塑造成一种现代民族风格"
+        },
+        {
+          "name": "definition",
+          "value": "把民间传统塑造成现代民族风格而非完全新奇设计的方法",
+          "span": "L541",
+          "claim": "源文给出定义。",
+          "scope": "basic_fact",
+          "quote": "匈牙利工匠和设计师试图 把他们的民间传统塑造成一种现代民族风格而不是完全新奇的设计的方法"
+        },
+        {
+          "name": "historical_context",
+          "value": "匈牙利在奥匈帝国中只有省的地位，将新艺术兴趣与国家认同感结合",
+          "span": "L541",
+          "claim": "源文给出背景。",
+          "scope": "source_claim",
+          "quote": "匈牙利在奥匈帝国中只有省的地位，于是将它对一种新艺术的兴趣与蓬勃发展的国家认同感结合起来"
+        },
+        {
+          "name": "distinctions",
+          "value": "维也纳分离派对民间/乡村方面不太感兴趣，寻求城市富有中产阶级喜欢的精致城市风格；匈牙利相反",
+          "span": "L541",
+          "claim": "源文给出对照。",
+          "scope": "source_claim",
+          "quote": "在维也纳，“分离派”艺术家对于“艺术与手工艺运动”中的民间或乡村方面的内容不太感兴趣"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给起讫年与形式定义；『匈牙利民族风格』为归纳名",
+          "span": "L541",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "现代民族风格"
+        }
+      ]
+    },
+    {
+      "slug": "godollo-colony",
+      "candidate_id": "godollo-colony-institution",
+      "type": "institution",
+      "title": "葛德乐艺术家聚居地",
+      "name_en": "Gödöllő artists' colony",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L543、L545、L547",
+      "location": "第12章，`## 匈牙利`第二至四段",
+      "sentence_summary": "离布达佩斯不远、约 1901 年成立的艺术家聚居地；克洛索夫-克里奇创办领导，受拉斯金、莫里斯与托尔斯泰影响。",
+      "description_zh": "源文记「一个位于离布达佩斯不远的葛德乐（Gödöllő）市，大约成立于1901年的艺术家聚居地创办人和领导者」，创办人与领导者为阿拉达·克洛索夫-克里奇；成员包括纳齐、麦德亚兹、塔罗兹凯－魏甘德、伍迪、贝尔芒特等。[S1，L543]",
+      "description_en": "Gödöllő artists' colony near Budapest, founded c.1901 by Körösföi-Kriesch, inspired by Ruskin, Morris and Tolstoy.",
+      "source_context": "匈牙利新艺术与民族风格的核心团体；与英国艺术与手工艺运动呼应。",
+      "gaps": "源文未给确切解散年与完整成员表。",
+      "confidence": "high",
+      "relations_note": "创办者 `aladar-korosfoi-kriesch`、成员 `sandor-nagy`/`istvan-medgyaszay`/`ede-toroczkai-wigand`/`mariska-undi`/`leo-belmonte`、`a-magyar-nep-muvészete`、影响源 `john-ruskin`/`william-morris`/`leo-tolstoy` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Gödöllő",
+          "span": "L543",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "葛德乐（Gödöllő）市"
+        },
+        {
+          "name": "name_zh",
+          "value": "葛德乐艺术家聚居地",
+          "span": "L543",
+          "claim": "据源文。",
+          "scope": "entity_identity_only",
+          "quote": "艺术家聚居地"
+        },
+        {
+          "name": "founding_year",
+          "value": "大约成立于1901年",
+          "span": "L543",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "大约成立于1901年的艺术家聚居地"
+        },
+        {
+          "name": "location",
+          "value": "离布达佩斯不远的葛德乐市",
+          "span": "L543",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "一个位于离布达佩斯不远的葛德乐（Gödöllő）市"
+        },
+        {
+          "name": "functions",
+          "value": "受拉斯金、莫里斯写作及托尔斯泰对农民的理想主义启发，雇佣手工艺人创造融洽精神社区，保护工艺传统、帮助农民成为手工艺人",
+          "span": "L545",
+          "claim": "源文给出宗旨。",
+          "scope": "source_claim",
+          "quote": "葛德乐的艺术家寻求雇佣手工艺人，将其作为一种创造融洽的精神社区的方式"
+        },
+        {
+          "name": "products",
+          "value": "挂毯、地毯、陶瓷、玻璃、金属制品、书籍装帧和工人公寓用的标准化家具",
+          "span": "L545",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "挂毯、地毯、陶瓷、玻璃、金属制品、书籍装帧和工人公寓用的标准化家具"
+        },
+        {
+          "name": "historical_context",
+          "value": "1906 年在米兰展览以室内设计引起公众注意，此后接政府订单；一战后的匈牙利政治气候改变与应用艺术实用主义态度使它衰落",
+          "span": "L545",
+          "claim": "源文给出沿革。",
+          "scope": "source_claim",
+          "quote": "聚居地的成员1906年在米兰的一次展览上因为他们为一个室内所做的设计而引起公众的注意"
+        },
+        {
+          "name": "academic_significance",
+          "value": "以对匈牙利民间艺术的热爱为基础努力创造一种公共生活方式；融合艺术与生活的意图与欧洲其他艺术团体相似",
+          "span": "L547",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "以他们对匈牙利民间艺术的热爱为基础努力创造一种公共生活方式"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给确切解散年与完整成员表",
+          "span": "L543",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "葛德乐"
+        }
+      ]
+    },
+    {
+      "slug": "aladar-korosfoi-kriesch",
+      "candidate_id": "aladar-korosfoi-kriesch-person",
+      "type": "person",
+      "title": "阿拉达·克洛索夫-克里奇",
+      "name_en": "Aladár Körösföi-Kriesch",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L543、L545、L547",
+      "location": "第12章，`## 匈牙利`第二至四段",
+      "sentence_summary": "1863—1920 年艺术家，拉斯金与莫里斯最强有力的匈牙利追随者；葛德乐聚居地创办人与领导者，1920 年去世。",
+      "description_zh": "源文记「拉斯金和莫里斯最强有力的追随者是艺术家阿拉达·克洛索夫-克里奇（Aladár Körösföi-Kriesch, 1863—1920年）——一个位于离布达佩斯不远的葛德乐（Gödöllő）市，大约成立于1901年的艺术家聚居地创办人和领导者」。[S1，L543、L545]",
+      "description_en": "Aladár Körösföi-Kriesch (1863–1920), leading Hungarian follower of Ruskin and Morris, founder of the Gödöllő colony.",
+      "source_context": "匈牙利艺术与手工艺运动的核心人物。",
+      "gaps": "源文未给完整作品表；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `godollo-colony`、`a-magyar-nep-muvészete`、`leo-tolstoy`、ch 早期 `john-ruskin`/`william-morris` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Aladár Körösföi-Kriesch",
+          "span": "L543",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Aladár Körösföi-Kriesch, 1863—1920年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1863—1920年",
+          "span": "L543",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1863—1920年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家",
+          "span": "L543",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "艺术家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "葛德乐艺术家聚居地创办人和领导者",
+          "span": "L543",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "艺术家聚居地创办人和领导者"
+        },
+        {
+          "name": "influences",
+          "value": "拉斯金和莫里斯最强有力的匈牙利追随者",
+          "span": "L543",
+          "claim": "源文给出影响源。",
+          "scope": "source_claim",
+          "quote": "拉斯金和莫里斯最强有力的追随者是艺术家阿拉达·克洛索夫-克里奇"
+        },
+        {
+          "name": "critiques",
+          "value": "与其他葛德乐艺术家以对匈牙利民间艺术的热爱为基础努力创造一种公共生活方式",
+          "span": "L547",
+          "claim": "源文给出评价；person 无 academic_significance，归位到 critiques。",
+          "scope": "source_claim",
+          "quote": "克洛索夫－克里奇和其他的葛德乐艺术家以他们对匈牙利民间艺术的热爱为基础努力创造一种公共生活方式"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L543",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "阿拉达·克洛索夫-克里奇"
+        }
+      ]
+    },
+    {
+      "slug": "sandor-nagy",
+      "candidate_id": "sandor-nagy-person",
+      "type": "person",
+      "title": "桑多·纳齐",
+      "name_en": "Sándor Nagy",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L543",
+      "location": "第12章，`## 匈牙利`第二段",
+      "sentence_summary": "1868—1950 年平面艺术家及设计师，葛德乐聚居地成员。",
+      "description_zh": "源文记「该聚居地的其他成员包括平面艺术家及设计师桑多·纳齐（Sándor Nagy, 1868—1950年）」。[S1，L543]",
+      "description_en": "Sándor Nagy (1868–1950), graphic artist and designer, member of the Gödöllő colony.",
+      "source_context": "葛德乐聚居地成员；平面艺术与设计师。",
+      "gaps": "源文仅列名、生卒年与身份，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `godollo-colony` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Sándor Nagy",
+          "span": "L543",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Sándor Nagy, 1868—1950年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1868—1950年",
+          "span": "L543",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1868—1950年"
+        },
+        {
+          "name": "occupation",
+          "value": "平面艺术家及设计师",
+          "span": "L543",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "平面艺术家及设计师"
+        },
+        {
+          "name": "major_contributions",
+          "value": "葛德乐聚居地成员",
+          "span": "L543",
+          "claim": "源文给出归属。",
+          "scope": "source_claim",
+          "quote": "该聚居地的其他成员包括平面艺术家及设计师桑多·纳齐"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名、生卒年与身份，未给具体作品",
+          "span": "L543",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "桑多·纳齐"
+        }
+      ]
+    },
+    {
+      "slug": "istvan-medgyaszay",
+      "candidate_id": "istvan-medgyaszay-person",
+      "type": "person",
+      "title": "伊斯特凡·麦德亚兹",
+      "name_en": "István Medgyaszay",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L543、L547",
+      "location": "第12章，`## 匈牙利`第二、四段",
+      "sentence_summary": "1877—1959 年建筑师，瓦格纳在维也纳时的学生；葛德乐成员，将民间元素纳入建筑与室内建议。",
+      "description_zh": "源文记「奥托·瓦格纳在维也纳时的学生，建筑师伊斯特凡·麦德亚兹（István Medgyaszay, 1877—1959年）」为葛德乐成员；L547 记「建筑师麦德亚兹（Medgyaszay）和塔罗兹凯－魏甘德（Toroczkai-Wigand）将民间元素纳入他们设计的建筑、未来的房子以及室内的建议之中」。[S1，L543、L547]",
+      "description_en": "István Medgyaszay (1877–1959), architect and Wagner pupil at Gödöllő, incorporating folk elements into his designs.",
+      "source_context": "维也纳—匈牙利建筑教育连接的体现；与塔罗兹凯－魏甘德并列。",
+      "gaps": "源文未给完整作品表。",
+      "confidence": "high",
+      "relations_note": "与 `godollo-colony`、`otto-wagner`(L 批)、`ede-toroczkai-wigand` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "István Medgyaszay",
+          "span": "L543",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "István Medgyaszay, 1877—1959年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1877—1959年",
+          "span": "L543",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1877—1959年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L543",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "建筑师"
+        },
+        {
+          "name": "education",
+          "value": "奥托·瓦格纳在维也纳时的学生",
+          "span": "L543",
+          "claim": "源文给出教育。",
+          "scope": "source_claim",
+          "quote": "奥托·瓦格纳在维也纳时的学生"
+        },
+        {
+          "name": "major_contributions",
+          "value": "葛德乐成员；与塔罗兹凯－魏甘德将民间元素纳入建筑、未来房子与室内建议",
+          "span": "L547",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "建筑师麦德亚兹（Medgyaszay）和塔罗兹凯－魏甘德（Toroczkai-Wigand）将民间元素纳入他们设计的建筑"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L543",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "伊斯特凡·麦德亚兹"
+        }
+      ]
+    },
+    {
+      "slug": "ede-toroczkai-wigand",
+      "candidate_id": "ede-toroczkai-wigand-person",
+      "type": "person",
+      "title": "艾德·塔罗兹凯－魏干德",
+      "name_en": "Ede Toroczkai-Wigand",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L543、L547",
+      "location": "第12章，`## 匈牙利`第二、四段",
+      "sentence_summary": "1878—1945 年建筑师，葛德乐成员；将民间元素纳入建筑，在工人阶级家庭家具竞赛中获头奖。",
+      "description_zh": "源文记「建筑师艾德·塔罗兹凯－魏干德（Ede Toroczkai-Wigand, 1878—1945年）」为葛德乐成员；L547 记其与麦德亚兹将民间元素纳入建筑，「塔罗兹凯－魏甘德在一次适用于工人阶级家庭的家具竞赛中获得了头奖。尚不清楚他的设计是否曾经投入生产，但图纸暗示了他的朴素木制件中源于农民用具的借鉴」。[S1，L543、L547]",
+      "description_en": "Ede Toroczkai-Wigand (1878–1945), Gödöllő architect who won first prize in a furniture competition for working-class families.",
+      "source_context": "葛德乐成员；民族风格与实用家具的桥梁。",
+      "gaps": "源文未给设计是否投产；『魏干德』/『魏甘德』同章异写，并列保留。",
+      "confidence": "high",
+      "relations_note": "与 `godollo-colony`、`istvan-medgyaszay` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Ede Toroczkai-Wigand",
+          "span": "L543",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Ede Toroczkai-Wigand, 1878—1945年"
+        },
+        {
+          "name": "aliases",
+          "value": "艾德·塔罗兹凯－魏干德（L543）／魏甘德（L547）同章异写",
+          "span": "L547",
+          "claim": "源文异写并列，不统一。",
+          "scope": "entity_identity_only",
+          "quote": "塔罗兹凯－魏甘德"
+        },
+        {
+          "name": "birth_death",
+          "value": "1878—1945年",
+          "span": "L543",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1878—1945年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L543",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "建筑师"
+        },
+        {
+          "name": "major_contributions",
+          "value": "葛德乐成员；将民间元素纳入建筑；工人阶级家庭家具竞赛头奖",
+          "span": "L547",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "塔罗兹凯－魏甘德在一次适用于工人阶级家庭的家具竞赛中获得了头奖"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给设计是否投产；异写并列保留",
+          "span": "L547",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "尚不清楚他的设计是否曾经投入生产"
+        }
+      ]
+    },
+    {
+      "slug": "mariska-undi",
+      "candidate_id": "mariska-undi-person",
+      "type": "person",
+      "title": "马 里斯卡·伍迪",
+      "name_en": "Mariska Undi",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L543",
+      "location": "第12章，`## 匈牙利`第二段",
+      "sentence_summary": "1878—1945 年艺术家，葛德乐成员；将民间图案纳入绘画及设计的儿童玩具。",
+      "description_zh": "源文记「艺术家马 里斯卡·伍迪（Mariska Undi, 1878—1945 年），她将民间图案纳入自己的绘画以及她所设计的儿童玩具中」。中文名「马 里斯卡」有版面空格，照录不代补。[S1，L543]",
+      "description_en": "Mariska Undi (1878–1945), Gödöllő artist incorporating folk patterns into paintings and children's toys.",
+      "source_context": "葛德乐成员；民间图案与儿童玩具设计。",
+      "gaps": "源文未给完整作品表；中文名有版面空格。",
+      "confidence": "medium",
+      "relations_note": "与 `godollo-colony` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Mariska Undi",
+          "span": "L543",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Mariska Undi, 1878—1945 年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1878—1945 年",
+          "span": "L543",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1878—1945 年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "葛德乐成员；将民间图案纳入绘画及设计的儿童玩具",
+          "span": "L543",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "她将民间图案纳入自己的绘画以及她所设计的儿童玩具中"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表；中文名有版面空格，照录",
+          "span": "L543",
+          "claim": "编辑处置说明：版面空格。",
+          "scope": "source_claim",
+          "quote": "马 里斯卡·伍迪"
+        }
+      ]
+    },
+    {
+      "slug": "leo-belmonte",
+      "candidate_id": "leo-belmonte-person",
+      "type": "person",
+      "title": "里奥·贝尔芒特",
+      "name_en": "Leo Belmonte",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L543、L545",
+      "location": "第12章，`## 匈牙利`第二、三段",
+      "sentence_summary": "1875—1956 年纺织工人，葛德乐一名主要工匠。",
+      "description_zh": "源文记「这里一名主要工匠是纺织工人里奥·贝尔芒特（Leo Belmonte, 1875—1956 年）」。[S1，L543]",
+      "description_en": "Leo Belmonte (1875–1956), a weaver and principal craftsman at Gödöllő.",
+      "source_context": "葛德乐的工艺骨干；纺织工作室。",
+      "gaps": "源文仅列名、生卒年与身份，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `godollo-colony` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Leo Belmonte",
+          "span": "L543",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Leo Belmonte, 1875—1956 年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1875—1956 年",
+          "span": "L543",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1875—1956 年"
+        },
+        {
+          "name": "occupation",
+          "value": "纺织工人",
+          "span": "L543",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "纺织工人"
+        },
+        {
+          "name": "major_contributions",
+          "value": "葛德乐一名主要工匠",
+          "span": "L543",
+          "claim": "源文给出归属。",
+          "scope": "source_claim",
+          "quote": "这里一名主要工匠是纺织工人里奥·贝尔芒特"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名、生卒年与身份，未给具体作品",
+          "span": "L543",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "里奥·贝尔芒特"
+        }
+      ]
+    },
+    {
+      "slug": "leo-tolstoy",
+      "candidate_id": "leo-tolstoy-person",
+      "type": "person",
+      "title": "列夫·托尔斯泰",
+      "name_en": "Leo Tolstoy",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L545",
+      "location": "第12章，`## 匈牙利`第三段",
+      "sentence_summary": "俄罗斯作家；其对农民的理想主义与拉斯金、莫里斯写作一起启发葛德乐艺术家。",
+      "description_zh": "源文记「受拉斯金和莫里斯写作以及俄罗斯作家列夫·托尔斯泰(Leo Tolstoy)对农民的理想主义的启发，葛德乐的艺术家寻求雇佣手工艺人，将其作为一种创造融洽的精神社区的方式」。[S1，L545]",
+      "description_en": "Leo Tolstoy, Russian writer whose idealization of peasants, with Ruskin and Morris, inspired the Gödöllő artists.",
+      "source_context": "葛德乐的思想资源之一；跨俄罗斯—匈牙利影响。",
+      "gaps": "源文未给生卒年与著作，不代补。",
+      "confidence": "medium",
+      "relations_note": "与 `godollo-colony`、`aladar-korosfoi-kriesch`、ch 早期 `john-ruskin`/`william-morris` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Leo Tolstoy",
+          "span": "L545",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Leo Tolstoy"
+        },
+        {
+          "name": "nationality",
+          "value": "俄罗斯",
+          "span": "L545",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "俄罗斯作家"
+        },
+        {
+          "name": "occupation",
+          "value": "作家",
+          "span": "L545",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "俄罗斯作家"
+        },
+        {
+          "name": "influences",
+          "value": "对农民的理想主义启发葛德乐艺术家雇佣手工艺人、创造融洽精神社区",
+          "span": "L545",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "受拉斯金和莫里斯写作以及俄罗斯作家列夫·托尔斯泰(Leo Tolstoy)对农民的理想主义的启发"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年与著作，不代补",
+          "span": "L545",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "列夫·托尔斯泰"
+        }
+      ]
+    },
+    {
+      "slug": "a-magyar-nep-muvészete",
+      "candidate_id": "a-magyar-nep-muvészete-publication",
+      "type": "publication",
+      "title": "《匈牙利人民艺术》",
+      "name_en": "A magyar nép művészete",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L547",
+      "location": "第12章，`## 匈牙利`第四段",
+      "sentence_summary": "五卷本学术作品，丹索·马拉亚编辑及主要写作；内容为民间服装、刺绣、木刻图案、家具设计与乡村建筑信息。",
+      "description_zh": "源文记「葛德乐艺术家为《匈牙利人民艺术》（A magyar nép művészete）绘制了很多图画。该书是一部五卷本学术作品，编辑及主要写作人是艺术作家丹索·马拉亚（Dezső Malonyay），内容包括民间服装、刺绣及木刻用图案、家具设计和关于乡村建筑的广泛信息」。[S1，L547]",
+      "description_en": "A magyar nép művészete, a five-volume scholarly work on Hungarian folk art edited by Dezső Malonyay.",
+      "source_context": "葛德乐民间传统研究的出版成果；与民族风格相连。",
+      "gaps": "源文未给出版年与出版社；编辑与写作人语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `godollo-colony`、`dezso-malonyay` 互指；编辑/写作语义归关系层，不建 author 字段。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "A magyar nép művészete",
+          "span": "L547",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《匈牙利人民艺术》（A magyar nép művészete）"
+        },
+        {
+          "name": "publication_type",
+          "value": "五卷本学术作品",
+          "span": "L547",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "一部五卷本学术作品"
+        },
+        {
+          "name": "editor",
+          "value": "丹索·马拉亚（Dezső Malonyay）编辑及主要写作",
+          "span": "L547",
+          "claim": "源文给出编辑；编辑语义入内容层，著者语义归关系层。",
+          "scope": "basic_fact",
+          "quote": "编辑及主要写作人是艺术作家丹索·马拉亚（Dezső Malonyay）"
+        },
+        {
+          "name": "contents",
+          "value": "民间服装、刺绣及木刻用图案、家具设计和关于乡村建筑的广泛信息",
+          "span": "L547",
+          "claim": "源文给出内容。",
+          "scope": "source_claim",
+          "quote": "内容包括民间服装、刺绣及木刻用图案、家具设计和关于乡村建筑的广泛信息"
+        },
+        {
+          "name": "impact",
+          "value": "葛德乐艺术家为其绘制很多图画，并把材料运用到自己的作品中",
+          "span": "L547",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "葛德乐艺术家为《匈牙利人民艺术》（A magyar nép művészete）绘制了很多图画"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给出版年与出版社；主要写作人语义归关系层",
+          "span": "L547",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "匈牙利人民艺术"
+        }
+      ]
+    },
+    {
+      "slug": "dezso-malonyay",
+      "candidate_id": "dezso-malonyay-person",
+      "type": "person",
+      "title": "丹索·马拉亚",
+      "name_en": "Dezső Malonyay",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L547",
+      "location": "第12章，`## 匈牙利`第四段",
+      "sentence_summary": "艺术作家，《匈牙利人民艺术》编辑及主要写作人。",
+      "description_zh": "源文记「编辑及主要写作人是艺术作家丹索·马拉亚（Dezső Malonyay）」。[S1，L547]",
+      "description_en": "Dezső Malonyay, art writer and editor/principal author of A magyar nép művészete.",
+      "source_context": "匈牙利民间艺术研究的主编者。",
+      "gaps": "源文未给生卒年与其他著作，不代补。",
+      "confidence": "medium",
+      "relations_note": "与 `a-magyar-nep-muvészete` 互指；编辑/写作语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Dezső Malonyay",
+          "span": "L547",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Dezső Malonyay"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术作家",
+          "span": "L547",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "艺术作家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《匈牙利人民艺术》编辑及主要写作人",
+          "span": "L547",
+          "claim": "源文给出贡献；著者语义归关系层。",
+          "scope": "source_claim",
+          "quote": "编辑及主要写作人是艺术作家丹索·马拉亚"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年与其他著作，不代补",
+          "span": "L547",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "丹索·马拉亚"
+        }
+      ]
+    },
+    {
+      "slug": "katalin-keseru",
+      "candidate_id": "katalin-keseru-person",
+      "type": "person",
+      "title": "卡特林－凯瑟路",
+      "name_en": "Katalin Keserü",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L547",
+      "location": "第12章，`## 匈牙利`第四段",
+      "sentence_summary": "历史学者；源文引其观点说明葛德乐艺术家以民间艺术热爱为基础创造公共生活方式。",
+      "description_zh": "源文记「如历史学者卡特林－凯瑟路（Katalin Keserü）所注意到的，克洛索夫－克里奇和其他的葛德乐艺术家以他们对匈牙利民间艺术的热爱为基础努力创造一种公共生活方式」。[S1，L547]",
+      "description_en": "Katalin Keserü, historian whose observation on the Gödöllő artists is cited in the source.",
+      "source_context": "现代史学者（元层引述）；本卡记其被源文引用的观点。",
+      "gaps": "源文未给生卒年与著作。",
+      "confidence": "medium",
+      "relations_note": "与 `godollo-colony`、`aladar-korosfoi-kriesch` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Katalin Keserü",
+          "span": "L547",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Katalin Keserü"
+        },
+        {
+          "name": "occupation",
+          "value": "历史学者",
+          "span": "L547",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "历史学者"
+        },
+        {
+          "name": "critiques",
+          "value": "注意到克洛索夫－克里奇与其他葛德乐艺术家以对匈牙利民间艺术的热爱为基础努力创造一种公共生活方式",
+          "span": "L547",
+          "claim": "源文引述其观点。",
+          "scope": "source_claim",
+          "quote": "如历史学者卡特林－凯瑟路（Katalin Keserü）所注意到的"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年与著作",
+          "span": "L547",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "卡特林－凯瑟路"
+        }
+      ]
+    },
+    {
+      "slug": "zsolnay-ceramic-company",
+      "candidate_id": "zsolnay-ceramic-company-institution",
+      "type": "institution",
+      "title": "乔纳伊陶瓷公司",
+      "name_en": "Zsolnay Ceramic Company",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L549、L555",
+      "location": "第12章，`## 匈牙利`第五段",
+      "sentence_summary": "米克洛斯·乔纳伊 1853 年创办；19 世纪 80—90 年代产现代陶瓷，以对比色和「伊红」虹彩釉为特色。",
+      "description_zh": "源文记「米克洛斯·乔纳伊（Miklós Zsolnay, 1800—1880年）1853年创办的乔纳伊陶瓷公司在19世纪80至90年代生产了一系列现代陶瓷器物，从建筑嵌板和瓷砖到花瓶、碗、盘子和更适应于国际市场的茶托。公司的瓷器以明显的对比颜色和被称作『伊红』（eosin）的丰富虹彩釉为特色」，1878 年巴黎博览会成功后为维也纳罗斯柴尔德家族等国际客户生产。[S1，L549]",
+      "description_en": "Zsolnay Ceramic Company, founded 1853 by Miklós Zsolnay, known for contrast colours and the iridescent 'eosin' glaze.",
+      "source_context": "匈牙利陶瓷工业与新艺术；与葛德乐民间传统呼应。",
+      "gaps": "源文未给确切解散年与完整产品目录；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "创办者 `miklos-zsolnay`、设计者 `julia-zsolnay`/`tide-sikorski`/`joszef-rippl-ronai` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Zsolnay",
+          "span": "L549",
+          "claim": "源文给出公司名。",
+          "scope": "entity_identity_only",
+          "quote": "乔纳伊陶瓷公司"
+        },
+        {
+          "name": "founding_year",
+          "value": "1853年",
+          "span": "L549",
+          "claim": "源文给出创办年。",
+          "scope": "basic_fact",
+          "quote": "1853年创办"
+        },
+        {
+          "name": "products",
+          "value": "建筑嵌板、瓷砖、花瓶、碗、盘子、茶托等现代陶瓷器物",
+          "span": "L549",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "从建筑嵌板和瓷砖到花瓶、碗、盘子和更适应于国际市场的茶托"
+        },
+        {
+          "name": "functions",
+          "value": "瓷器以明显的对比颜色和被称作『伊红』（eosin）的丰富虹彩釉为特色",
+          "span": "L549",
+          "claim": "源文给出产品特色；institution 无 characteristics，归位到 functions。",
+          "scope": "source_claim",
+          "quote": "公司的瓷器以明显的对比颜色和被称作“伊红”（eosin）的丰富虹彩釉为特色"
+        },
+        {
+          "name": "historical_context",
+          "value": "1878 年巴黎博览会获巨大成功后为国际客户包括维也纳罗斯柴尔德家族生产",
+          "span": "L549",
+          "claim": "源文给出沿革。",
+          "scope": "source_claim",
+          "quote": "在1878年的巴黎博览会上获得巨大成功之后，乔纳伊陶瓷公司继续为国际客户包括维也纳罗斯柴尔德家族（Viennese Rothschild family）生产瓷器"
+        },
+        {
+          "name": "academic_significance",
+          "value": "部分瓷砖和装饰品被匈牙利采用新艺术风格的建筑师融合到建筑外表和室内中",
+          "span": "L549",
+          "claim": "源文给出应用；归位到 institution.academic_significance。",
+          "scope": "source_claim",
+          "quote": "被匈牙利采用新艺术风格的建筑师融合到他们的建筑外表和室内中"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给确切解散年与完整产品目录",
+          "span": "L549",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "乔纳伊陶瓷公司"
+        }
+      ]
+    },
+    {
+      "slug": "miklos-zsolnay",
+      "candidate_id": "miklos-zsolnay-person",
+      "type": "person",
+      "title": "米克洛斯·乔纳伊",
+      "name_en": "Miklós Zsolnay",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L549",
+      "location": "第12章，`## 匈牙利`第五段",
+      "sentence_summary": "1800—1880 年乔纳伊陶瓷公司创办人（1853 年）。",
+      "description_zh": "源文记「米克洛斯·乔纳伊（Miklós Zsolnay, 1800—1880年）1853年创办的乔纳伊陶瓷公司」。[S1，L549]",
+      "description_en": "Miklós Zsolnay (1800–1880), founder of the Zsolnay Ceramic Company in 1853.",
+      "source_context": "乔纳伊陶瓷公司创办人。",
+      "gaps": "源文未给其个人履历；创办语义归关系层。",
+      "confidence": "medium",
+      "relations_note": "与 `zsolnay-ceramic-company`、`julia-zsolnay` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Miklós Zsolnay",
+          "span": "L549",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Miklós Zsolnay, 1800—1880年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1800—1880年",
+          "span": "L549",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1800—1880年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1853 年创办乔纳伊陶瓷公司",
+          "span": "L549",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "1853年创办的乔纳伊陶瓷公司"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给个人履历",
+          "span": "L549",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "米克洛斯·乔纳伊"
+        }
+      ]
+    },
+    {
+      "slug": "julia-zsolnay",
+      "candidate_id": "julia-zsolnay-person",
+      "type": "person",
+      "title": "茱莉亚·乔纳伊",
+      "name_en": "Júlia Zsolnay",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L549、L555",
+      "location": "第12章，`## 匈牙利`第五段",
+      "sentence_summary": "1856—1950 年创办人之女，为公司设计很多图案；用兰花图案设计咖啡茶具（图 12.27）。",
+      "description_zh": "源文记「为公司设计了很多图案的公司创办人的女儿茱莉亚·乔纳伊（Júlia Zsolnay, 1856—1950年）用兰花图案设计了一套咖啡及茶的器具（图12.27）」；图注 L555 作「茉莉亚·乔纳伊」。[S1，L549、L555]",
+      "description_en": "Júlia Zsolnay (1856–1950), founder's daughter and designer for the firm, known for an orchid-pattern coffee and tea service.",
+      "source_context": "乔纳伊公司的女性设计师；与父亲、丈夫形成设计家族。",
+      "gaps": "源文未给完整作品表；『茱莉亚』/『茉莉亚』异写并列保留。",
+      "confidence": "high",
+      "relations_note": "与 `zsolnay-ceramic-company`、`miklos-zsolnay`、`tide-sikorski` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Júlia Zsolnay",
+          "span": "L549",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Júlia Zsolnay, 1856—1950年"
+        },
+        {
+          "name": "aliases",
+          "value": "茱莉亚·乔纳伊（L549）／茉莉亚·乔纳伊（图注 L555）异写并列",
+          "span": "L555",
+          "claim": "源文异写并列，不统一。",
+          "scope": "entity_identity_only",
+          "quote": "茉莉亚·乔纳伊"
+        },
+        {
+          "name": "birth_death",
+          "value": "1856—1950年",
+          "span": "L549",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1856—1950年"
+        },
+        {
+          "name": "family",
+          "value": "公司创办人米克洛斯·乔纳伊的女儿；丈夫为泰德·斯库斯基",
+          "span": "L549",
+          "claim": "源文给出家庭关系。",
+          "scope": "source_claim",
+          "quote": "公司创办人的女儿茱莉亚·乔纳伊"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为公司设计很多图案；用兰花图案设计一套咖啡及茶器具",
+          "span": "L549",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "用兰花图案设计了一套咖啡及茶的器具（图12.27）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L549",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "茱莉亚·乔纳伊"
+        }
+      ]
+    },
+    {
+      "slug": "tide-sikorski",
+      "candidate_id": "tide-sikorski-person",
+      "type": "person",
+      "title": "泰德·斯库斯基",
+      "name_en": "Tide Sikorski",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L549",
+      "location": "第12章，`## 匈牙利`第五段",
+      "sentence_summary": "1852—1940 年，茱莉亚·乔纳伊的丈夫，为乔纳伊公司工作的人中最著名的艺术家之一。",
+      "description_zh": "源文记「她的丈夫泰德·斯库斯基（Tide Sikorski, 1852—1940年）是为乔纳伊公司工作的人中最著名的艺术家之一」。[S1，L549]",
+      "description_en": "Tide Sikorski (1852–1940), husband of Júlia Zsolnay and one of the best-known artists working for the firm.",
+      "source_context": "乔纳伊公司设计家族成员。",
+      "gaps": "源文未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `julia-zsolnay`、`zsolnay-ceramic-company` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Tide Sikorski",
+          "span": "L549",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Tide Sikorski, 1852—1940年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1852—1940年",
+          "span": "L549",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1852—1940年"
+        },
+        {
+          "name": "family",
+          "value": "茱莉亚·乔纳伊的丈夫",
+          "span": "L549",
+          "claim": "源文给出婚姻。",
+          "scope": "basic_fact",
+          "quote": "她的丈夫泰德·斯库斯基"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为乔纳伊公司工作的人中最著名的艺术家之一",
+          "span": "L549",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "是为乔纳伊公司工作的人中最著名的 艺术家之一"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品",
+          "span": "L549",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "泰德·斯库斯基"
+        }
+      ]
+    },
+    {
+      "slug": "joszef-rippl-ronai",
+      "candidate_id": "joszef-rippl-ronai-person",
+      "type": "person",
+      "title": "约瑟夫·里坡－罗奈",
+      "name_en": "Jószef Rippl-Rónai",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L549",
+      "location": "第12章，`## 匈牙利`第五段",
+      "sentence_summary": "1861—1927 年著名匈牙利艺术家，与乔纳伊公司合作；其花卉图案与欧洲其他地区新艺术风格陶瓷图案有一定相似性。",
+      "description_zh": "源文记「公司还与著名的匈牙利艺术家约瑟夫·里坡－罗奈（Jószef Rippl-Rónai, 1861—1927年）合作。他的花卉图案与欧洲其他地区所做的『新艺术风格』陶瓷图案有一定的相似性」。[S1，L549]",
+      "description_en": "Jószef Rippl-Rónai (1861–1927), Hungarian artist collaborating with Zsolnay, whose floral patterns resemble other European Art Nouveau ceramics.",
+      "source_context": "乔纳伊公司合作的著名艺术家；花卉图案的跨欧洲相似性。",
+      "gaps": "源文未给完整作品表。",
+      "confidence": "high",
+      "relations_note": "与 `zsolnay-ceramic-company` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Jószef Rippl-Rónai",
+          "span": "L549",
+          "claim": "源文括注原名（拼写照录）。",
+          "scope": "entity_identity_only",
+          "quote": "Jószef Rippl-Rónai, 1861—1927年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1861—1927年",
+          "span": "L549",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1861—1927年"
+        },
+        {
+          "name": "nationality",
+          "value": "匈牙利",
+          "span": "L549",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "匈牙利艺术家"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家",
+          "span": "L549",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "著名的匈牙利艺术家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与乔纳伊公司合作；花卉图案与欧洲其他地区新艺术风格陶瓷图案有一定相似性",
+          "span": "L549",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "他的花卉图案与欧洲其他地区所做的“新艺术风格”陶瓷图案有一定的相似性"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L549",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "约瑟夫·里坡－罗奈"
+        }
+      ]
+    }
+  ]
+}

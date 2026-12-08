@@ -1,0 +1,857 @@
+{
+  "batch": "ch12-u",
+  "cards": [
+    {
+      "slug": "alexandre-de-riquer-i-inglada",
+      "candidate_id": "alexandre-de-riquer-i-inglada-person",
+      "type": "person",
+      "title": "亚历山大·德·瑞克·艾·英格拉达",
+      "name_en": "Alexandre de Riquer i Inglada",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L651",
+      "location": "第12章，`## ·西班牙`第四段",
+      "sentence_summary": "1856—1920 年诗人、艺术家和设计师，巴塞罗那现代主义平面艺术主要人物，协调 1896 年海报展。",
+      "description_zh": "源文记「主要人物是亚历山大·德·瑞克·艾·英格拉达（Alexandre de Riquer i Inglada, 1856—1920年），一位诗人、艺术家和设计师」，「正是德·瑞克协调了1896年的巴塞罗那现代欧洲海报展」。[S1，L651]",
+      "description_en": "Alexandre de Riquer i Inglada (1856–1920), poet, artist, designer and organizer of the 1896 Barcelona poster exhibition.",
+      "source_context": "巴塞罗那现代主义平面艺术的核心人物。",
+      "gaps": "源文未给完整作品表；协调/任职语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `barcelona-youth-magazine`、`barcelona-light-magazine`、`barcelona-poster-exhibition-1896` 互指；任职语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Alexandre de Riquer i Inglada",
+          "span": "L651",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "亚历山大·德·瑞克·艾·英格拉达（Alexandre de Riquer i Inglada, 1856—1920年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1856—1920年",
+          "span": "L651",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1856—1920年"
+        },
+        {
+          "name": "occupation",
+          "value": "诗人、艺术家和设计师",
+          "span": "L651",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "一位诗人、艺术家和设计师"
+        },
+        {
+          "name": "influences",
+          "value": "赞赏拉斐尔前派、英国艺术与手工艺运动及法国新艺术运动",
+          "span": "L651",
+          "claim": "源文给出推崇对象。",
+          "scope": "source_claim",
+          "quote": "非常赞赏“拉斐尔前派”和英国“艺术与手工艺运动”以及法国“新艺术运动”"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "生产空灵女性为特征的海报；任《青年》与《光》艺术指导",
+          "span": "L651",
+          "claim": "源文给出贡献；任职语义归关系层。",
+          "scope": "source_claim",
+          "quote": "除了生产像格罗塞和穆夏流行于法国的那种空灵女性为特征的海报，德·瑞克是两份最有影响力的艺术杂志《青年》（Youth）和《光》（Light）的艺术指导"
+        },
+        {
+          "name": "major_contributions",
+          "value": "协调 1896 年巴塞罗那现代欧洲海报展",
+          "span": "L651",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "正是德·瑞克协调了1896年的巴塞罗那现代欧洲海报展"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表；协调/任职语义归关系层",
+          "span": "L651",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "亚历山大·德·瑞克·艾·英格拉达"
+        }
+      ]
+    },
+    {
+      "slug": "barcelona-youth-magazine",
+      "candidate_id": "barcelona-youth-magazine-publication",
+      "type": "publication",
+      "title": "《青年》",
+      "name_en": "Youth",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L651",
+      "location": "第12章，`## ·西班牙`第四段",
+      "sentence_summary": "巴塞罗那两份最有影响力的艺术杂志之一，德·瑞克任艺术指导。",
+      "description_zh": "源文记「德·瑞克是两份最有影响力的艺术杂志《青年》（Youth）和《光》（Light）的艺术指导」。[S1，L651]",
+      "description_en": "Youth, one of the two most influential Barcelona art magazines with de Riquer as art director.",
+      "source_context": "与 I 批德国《青年》（Jugend）同名但分卡，不合并。",
+      "gaps": "源文未给卷期、出版年与发行人。",
+      "confidence": "medium",
+      "relations_note": "与 `alexandre-de-riquer-i-inglada`、`barcelona-light-magazine` 互指；任职语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Youth",
+          "span": "L651",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《青年》（Youth）"
+        },
+        {
+          "name": "aliases",
+          "value": "青年",
+          "span": "L651",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "《青年》（Youth）"
+        },
+        {
+          "name": "publication_type",
+          "value": "艺术杂志",
+          "span": "L651",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "两份最有影响力的艺术杂志"
+        },
+        {
+          "name": "impact",
+          "value": "两份最有影响力的艺术杂志之一",
+          "span": "L651",
+          "claim": "源文给出地位。",
+          "scope": "source_claim",
+          "quote": "两份最有影响力的艺术杂志"
+        },
+        {
+          "name": "historical_context",
+          "value": "德·瑞克任艺术指导",
+          "span": "L651",
+          "claim": "源文给出关联；任职语义归关系层。",
+          "scope": "source_claim",
+          "quote": "德·瑞克是两份最有影响力的艺术杂志《青年》（Youth）和《光》（Light）的艺术指导"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给卷期、出版年与发行人；与德国《青年》分卡",
+          "span": "L651",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "《青年》（Youth）"
+        }
+      ]
+    },
+    {
+      "slug": "barcelona-light-magazine",
+      "candidate_id": "barcelona-light-magazine-publication",
+      "type": "publication",
+      "title": "《光》",
+      "name_en": "Light",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L651",
+      "location": "第12章，`## ·西班牙`第四段",
+      "sentence_summary": "巴塞罗那两份最有影响力的艺术杂志之一，德·瑞克任艺术指导。",
+      "description_zh": "源文记「德·瑞克是两份最有影响力的艺术杂志《青年》（Youth）和《光》（Light）的艺术指导」。[S1，L651]",
+      "description_en": "Light, one of the two most influential Barcelona art magazines with de Riquer as art director.",
+      "source_context": "与《青年》并列的巴塞罗那艺术杂志。",
+      "gaps": "源文未给卷期、出版年与发行人。",
+      "confidence": "medium",
+      "relations_note": "与 `alexandre-de-riquer-i-inglada`、`barcelona-youth-magazine` 互指；任职语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Light",
+          "span": "L651",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《光》（Light）"
+        },
+        {
+          "name": "aliases",
+          "value": "光",
+          "span": "L651",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "《光》（Light）"
+        },
+        {
+          "name": "publication_type",
+          "value": "艺术杂志",
+          "span": "L651",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "两份最有影响力的艺术杂志"
+        },
+        {
+          "name": "impact",
+          "value": "两份最有影响力的艺术杂志之一",
+          "span": "L651",
+          "claim": "源文给出地位。",
+          "scope": "source_claim",
+          "quote": "两份最有影响力的艺术杂志"
+        },
+        {
+          "name": "historical_context",
+          "value": "德·瑞克任艺术指导",
+          "span": "L651",
+          "claim": "源文给出关联；任职语义归关系层。",
+          "scope": "source_claim",
+          "quote": "德·瑞克是两份最有影响力的艺术杂志《青年》（Youth）和《光》（Light）的艺术指导"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给卷期、出版年与发行人",
+          "span": "L651",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "《光》（Light）"
+        }
+      ]
+    },
+    {
+      "slug": "barcelona-poster-exhibition-1896",
+      "candidate_id": "barcelona-poster-exhibition-1896-event",
+      "type": "event",
+      "title": "1896 年巴塞罗那现代欧洲海报展",
+      "name_en": "Barcelona Modern European Poster Exhibition, 1896",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L651",
+      "location": "第12章，`## ·西班牙`第四段",
+      "sentence_summary": "德·瑞克协调的 1896 年展览，让巴塞罗那艺术家看到谢雷、格罗塞、比亚兹莱、图卢兹－劳特累克等人作品。",
+      "description_zh": "源文记「正是德·瑞克协调了1896年的巴塞罗那现代欧洲海报展，展览 给了这个城市的艺术家一次看到谢雷、格罗塞、比亚兹莱、图卢兹－劳特累克和其他人作品的机会」。[S1，L651]",
+      "description_en": "The 1896 Barcelona poster exhibition coordinated by de Riquer, showing Chéret, Grasset, Beardsley and Toulouse-Lautrec.",
+      "source_context": "巴塞罗那现代主义平面艺术的国际刺激。",
+      "gaps": "L651「展览 给了」版面空格照录；源文未给展馆与展期。",
+      "confidence": "high",
+      "relations_note": "与 `alexandre-de-riquer-i-inglada`、ch9 `jules-cheret`、`eugene-grasset`、`aubrey-beardsley`、`toulouse-lautrec` 互指；协调语义归关系层。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "巴塞罗那现代欧洲海报展",
+          "span": "L651",
+          "claim": "源文给出事件名。",
+          "scope": "entity_identity_only",
+          "quote": "1896年的巴塞罗那现代欧洲海报展"
+        },
+        {
+          "name": "date",
+          "value": "1896年",
+          "span": "L651",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1896年"
+        },
+        {
+          "name": "location",
+          "value": "巴塞罗那",
+          "span": "L651",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "巴塞罗那现代欧洲海报展"
+        },
+        {
+          "name": "participants",
+          "value": "谢雷、格罗塞、比亚兹莱、图卢兹－劳特累克和其他人",
+          "span": "L651",
+          "claim": "源文列出被展 artists。",
+          "scope": "source_claim",
+          "quote": "看到谢雷、格罗塞、比亚兹莱、图卢兹－劳特累克和其他人作品"
+        },
+        {
+          "name": "outcome",
+          "value": "给了这个城市的艺术家一次看到上述作品的机会",
+          "span": "L651",
+          "claim": "源文给出结果；版面空格照录。",
+          "scope": "source_claim",
+          "quote": "展览 给了这个城市的艺术家一次看到谢雷、格罗塞、比亚兹莱、图卢兹－劳特累克和其他人作品的机会"
+        },
+        {
+          "name": "source_basis",
+          "value": "L651「展览 给了」版面空格照录；源文未给展馆与展期",
+          "span": "L651",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "展览 给了"
+        }
+      ]
+    },
+    {
+      "slug": "vicenc-bosch-company",
+      "candidate_id": "vicenc-bosch-company-institution",
+      "type": "institution",
+      "title": "文森克·波塞公司",
+      "name_en": "Vicenc Bosch",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L653",
+      "location": "第12章，`## ·西班牙`第五段",
+      "sentence_summary": "加泰罗尼亚产业界公司，制造猴子茴香酒并组织海报比赛。",
+      "description_zh": "源文记「这其中的一家公司，文森克·波塞（Vicenc Bosch）公司，制造出了一种被称作『猴子茴香酒』（Anis del Mono）的甜酒，组织了一次海报比赛」。[S1，L653]",
+      "description_en": "Vicenc Bosch, the Catalan company behind Anis del Mono and its poster competition.",
+      "source_context": "海报推销产品的产业界案例。",
+      "gaps": "源文未给成立年与厂址。",
+      "confidence": "medium",
+      "relations_note": "与 `anis-del-mono`、`ramon-casas-i-carbo` 互指；组织语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Vicenc Bosch",
+          "span": "L653",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "文森克·波塞（Vicenc Bosch）公司"
+        },
+        {
+          "name": "name_zh",
+          "value": "文森克·波塞公司",
+          "span": "L653",
+          "claim": "源文中文全称。",
+          "scope": "entity_identity_only",
+          "quote": "文森克·波塞（Vicenc Bosch）公司"
+        },
+        {
+          "name": "institution_type",
+          "value": "公司",
+          "span": "L653",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "这其中的一家公司，文森克·波塞（Vicenc Bosch）"
+        },
+        {
+          "name": "products",
+          "value": "猴子茴香酒（Anis del Mono）甜酒",
+          "span": "L653",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "制造出了一种被称作“猴子茴香酒”（Anis del Mono）的甜酒"
+        },
+        {
+          "name": "functions",
+          "value": "组织了一次海报比赛",
+          "span": "L653",
+          "claim": "源文给出活动。",
+          "scope": "source_claim",
+          "quote": "组织了一次海报比赛"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成立年与厂址",
+          "span": "L653",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "文森克·波塞（Vicenc Bosch）公司"
+        }
+      ]
+    },
+    {
+      "slug": "anis-del-mono",
+      "candidate_id": "anis-del-mono-work",
+      "type": "work",
+      "title": "猴子茴香酒",
+      "name_en": "Anis del Mono",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L653",
+      "location": "第12章，`## ·西班牙`第五段",
+      "sentence_summary": "文森克·波塞公司制造的甜酒，以海报比赛与系列海报推销。",
+      "description_zh": "源文记「制造出了一种被称作『猴子茴香酒』（Anis del Mono）的甜酒，组织了一次海报比赛，获奖者为艺术家拉蒙·卡萨斯·艾·卡波」。[S1，L653]",
+      "description_en": "Anis del Mono, a sweet liqueur promoted through a poster competition won by Ramon Casas.",
+      "source_context": "海报推销产品的产业界案例。",
+      "gaps": "源文未给配方、年份与包装设计细节。",
+      "confidence": "medium",
+      "relations_note": "与 `vicenc-bosch-company`、`ramon-casas-i-carbo` 互指；组织/获奖语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Anis del Mono",
+          "span": "L653",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "“猴子茴香酒”（Anis del Mono）"
+        },
+        {
+          "name": "format",
+          "value": "甜酒",
+          "span": "L653",
+          "claim": "源文给出品类。",
+          "scope": "entity_identity_only",
+          "quote": "一种被称作“猴子茴香酒”（Anis del Mono）的甜酒"
+        },
+        {
+          "name": "cultural_context",
+          "value": "由文森克·波塞公司制造，组织海报比赛推销",
+          "span": "L653",
+          "claim": "源文给出营销语境；组织语义归关系层。",
+          "scope": "source_claim",
+          "quote": "文森克·波塞（Vicenc Bosch）公司，制造出了一种被称作“猴子茴香酒”（Anis del Mono）的甜酒，组织了一次海报比赛"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给配方、年份与包装设计细节",
+          "span": "L653",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "猴子茴香酒"
+        }
+      ]
+    },
+    {
+      "slug": "ramon-casas-i-carbo",
+      "candidate_id": "ramon-casas-i-carbo-person",
+      "type": "person",
+      "title": "拉蒙·卡萨斯·艾·卡波",
+      "name_en": "Ramon Casas i Carbo",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L653",
+      "location": "第12章，`## ·西班牙`第五段",
+      "sentence_summary": "1866—1932 年艺术家，海报比赛获奖者，现代主义运动领导者之一，参与出版与酒吧创办。",
+      "description_zh": "源文记「获奖者为艺术家拉蒙·卡萨斯·艾·卡波（Ramon Casas i Carbo, 1866—1932年），他继续为该公司做了一系列的海报（彩图45）」，「卡萨斯曾在巴黎学习，像德·瑞克一样，是现代主义运动的领导者之一」。[S1，L653]",
+      "description_en": "Ramon Casas i Carbo (1866–1932), Modernista artist, poster winner and co-founder of El Quatre Gats.",
+      "source_context": "巴塞罗那现代主义的多面人物。",
+      "gaps": "源文未给完整作品表；创办/出资语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `vicenc-bosch-company`、`lavenç`、`quatre-gats`、`pel-i-ploma` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Ramon Casas i Carbo",
+          "span": "L653",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "拉蒙·卡萨斯·艾·卡波（Ramon Casas i Carbo, 1866—1932年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1932年",
+          "span": "L653",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1866—1932年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家",
+          "span": "L653",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "获奖者为艺术家拉蒙·卡萨斯·艾·卡波（Ramon Casas i Carbo, 1866—1932年）"
+        },
+        {
+          "name": "education",
+          "value": "曾在巴黎学习",
+          "span": "L653",
+          "claim": "源文给出教育背景。",
+          "scope": "basic_fact",
+          "quote": "卡萨斯曾在巴黎学习"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "海报比赛获奖并继续为该公司做系列海报；现代主义运动领导者之一",
+          "span": "L653",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "获奖者为艺术家拉蒙·卡萨斯·艾·卡波（Ramon Casas i Carbo, 1866—1932年），他继续为该公司做了一系列的海报（彩图45）"
+        },
+        {
+          "name": "business_practice",
+          "value": "兄弟联合成立出版公司拉厄温卡（L'Avenç）",
+          "span": "L653",
+          "claim": "源文给出家族出版实践。",
+          "scope": "source_claim",
+          "quote": "他的兄弟联合成立了重要出版公司拉厄温卡（L'Avenç）"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "巴塞罗那酒吧『四只猫』联合创办人",
+          "span": "L653",
+          "claim": "源文给出机构关联；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "卡萨斯自己就是巴塞罗那酒吧“四只猫”（El Quatre Gats）的一名联合创办人"
+        },
+        {
+          "name": "major_contributions",
+          "value": "出资支持《刷子与钢笔》并为其做很多插图",
+          "span": "L653",
+          "claim": "源文给出贡献；出资语义归关系层。",
+          "scope": "source_claim",
+          "quote": "他还出资支持了艺术杂志《刷子与钢笔》（Pèl i Ploma），并为其做了很多插图"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表；创办/出资语义归关系层",
+          "span": "L653",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "拉蒙·卡萨斯·艾·卡波"
+        }
+      ]
+    },
+    {
+      "slug": "lavenç",
+      "candidate_id": "lavenç-publication",
+      "type": "publication",
+      "title": "拉厄温卡",
+      "name_en": "L'Avenç",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L653",
+      "location": "第12章，`## ·西班牙`第五段",
+      "sentence_summary": "卡萨斯兄弟成立的重要出版公司，发行同名有影响力的文学杂志。",
+      "description_zh": "源文记「他的兄弟联合成立了重要出版公司拉厄温卡（L'Avenç），该公司除了书籍之外，还以相同的名字发行了一份很有影响力的文学杂志」。[S1，L653]",
+      "description_en": "L'Avenç, a publishing firm and influential literary magazine founded by Casas's brother.",
+      "source_context": "巴塞罗那现代主义出版网络。",
+      "gaps": "源文未给卷期与出版年；成立语义归关系层。",
+      "confidence": "medium",
+      "relations_note": "与 `ramon-casas-i-carbo` 互指；成立语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "L'Avenç",
+          "span": "L653",
+          "claim": "源文括注原名（弯 apostrophe 照录）。",
+          "scope": "entity_identity_only",
+          "quote": "拉厄温卡（L'Avenç）"
+        },
+        {
+          "name": "aliases",
+          "value": "拉厄温卡",
+          "span": "L653",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "拉厄温卡（L'Avenç）"
+        },
+        {
+          "name": "publication_type",
+          "value": "文学杂志（并营出版公司）",
+          "span": "L653",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "该公司除了书籍之外，还以相同的名字发行了一份很有影响力的文学杂志"
+        },
+        {
+          "name": "impact",
+          "value": "很有影响力的文学杂志",
+          "span": "L653",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "很有影响力的文学杂志"
+        },
+        {
+          "name": "historical_context",
+          "value": "由卡萨斯的兄弟联合成立",
+          "span": "L653",
+          "claim": "源文给出成立语境；语义归关系层。",
+          "scope": "source_claim",
+          "quote": "他的兄弟联合成立了重要出版公司拉厄温卡（L'Avenç）"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给卷期与出版年；成立语义归关系层",
+          "span": "L653",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "拉厄温卡（L'Avenç）"
+        }
+      ]
+    },
+    {
+      "slug": "quatre-gats",
+      "candidate_id": "quatre-gats-institution",
+      "type": "institution",
+      "title": "四只猫",
+      "name_en": "El Quatre Gats",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L653",
+      "location": "第12章，`## ·西班牙`第五段",
+      "sentence_summary": "巴塞罗那酒吧，艺术家和作家聚集的地方，卡萨斯为联合创办人之一。",
+      "description_zh": "源文记「卡萨斯自己就是巴塞罗那酒吧『四只猫』（El Quatre Gats）的一名联合创办人。这个酒吧是一个艺术家和作家聚集的地方」。[S1，L653]",
+      "description_en": "El Quatre Gats, the Barcelona bar and artists' gathering place co-founded by Casas.",
+      "source_context": "巴塞罗那现代主义的艺术家社交场所。",
+      "gaps": "源文未给地址与创办年；创办语义归关系层。",
+      "confidence": "medium",
+      "relations_note": "与 `ramon-casas-i-carbo` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "El Quatre Gats",
+          "span": "L653",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "“四只猫”（El Quatre Gats）"
+        },
+        {
+          "name": "name_zh",
+          "value": "巴塞罗那酒吧四只猫",
+          "span": "L653",
+          "claim": "源文中文全称。",
+          "scope": "entity_identity_only",
+          "quote": "巴塞罗那酒吧“四只猫”（El Quatre Gats）"
+        },
+        {
+          "name": "institution_type",
+          "value": "酒吧",
+          "span": "L653",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "巴塞罗那酒吧“四只猫”（El Quatre Gats）"
+        },
+        {
+          "name": "functions",
+          "value": "艺术家和作家聚集的地方",
+          "span": "L653",
+          "claim": "源文给出功能。",
+          "scope": "source_claim",
+          "quote": "这个酒吧是一个艺术家和作家聚集的地方"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给地址与创办年；创办语义归关系层",
+          "span": "L653",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "El Quatre Gats"
+        }
+      ]
+    },
+    {
+      "slug": "pel-i-ploma",
+      "candidate_id": "pel-i-ploma-publication",
+      "type": "publication",
+      "title": "《刷子与钢笔》",
+      "name_en": "Pèl i Ploma",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L653",
+      "location": "第12章，`## ·西班牙`第五段",
+      "sentence_summary": "卡萨斯出资支持并做很多插图的艺术杂志；谈及乌特利落的第一本加泰罗尼亚语设计教科书。",
+      "description_zh": "源文记「他还出资支持了艺术杂志《刷子与钢笔》（Pèl i Ploma），并为其做了很多插图。就是这本杂志谈及画家、艺术批评家米格尔·乌特利落……出版了第一本关于设计的加泰罗尼亚语版教科书」。[S1，L653]",
+      "description_en": "Pèl i Ploma, the art magazine supported and illustrated by Casas.",
+      "source_context": "巴塞罗那现代主义的插图与批评平台。",
+      "gaps": "源文未给卷期与出版年；出资语义归关系层。",
+      "confidence": "medium",
+      "relations_note": "与 `ramon-casas-i-carbo`、`miguel-utrillo` 互指；出资语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Pèl i Ploma",
+          "span": "L653",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《刷子与钢笔》（Pèl i Ploma）"
+        },
+        {
+          "name": "aliases",
+          "value": "刷子与钢笔",
+          "span": "L653",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "《刷子与钢笔》（Pèl i Ploma）"
+        },
+        {
+          "name": "publication_type",
+          "value": "艺术杂志",
+          "span": "L653",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "艺术杂志《刷子与钢笔》（Pèl i Ploma）"
+        },
+        {
+          "name": "historical_context",
+          "value": "卡萨斯出资支持并为其做很多插图",
+          "span": "L653",
+          "claim": "源文给出关联；出资语义归关系层。",
+          "scope": "source_claim",
+          "quote": "他还出资支持了艺术杂志《刷子与钢笔》（Pèl i Ploma），并为其做了很多插图"
+        },
+        {
+          "name": "impact",
+          "value": "谈及第一本关于设计的加泰罗尼亚语版教科书",
+          "span": "L653",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "就是这本杂志谈及画家、艺术批评家米格尔·乌特利落（Miguel Utrillo, 1862—1934年）出版了第一本关于设计的加泰罗尼亚语版教科书"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给卷期与出版年；出资语义归关系层",
+          "span": "L653",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "《刷子与钢笔》（Pèl i Ploma）"
+        }
+      ]
+    },
+    {
+      "slug": "miguel-utrillo",
+      "candidate_id": "miguel-utrillo-person",
+      "type": "person",
+      "title": "米格尔·乌特利落",
+      "name_en": "Miguel Utrillo",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L653",
+      "location": "第12章，`## ·西班牙`第五段",
+      "sentence_summary": "1862—1934 年画家、艺术批评家，出版第一本关于设计的加泰罗尼亚语版教科书。",
+      "description_zh": "源文记「画家、艺术批评家米格尔·乌特利落（Miguel Utrillo, 1862—1934年）出版了第一本关于设计的加泰罗尼亚语版教科书」。[S1，L653]",
+      "description_en": "Miguel Utrillo (1862–1934), painter and critic who published the first Catalan-language design textbook.",
+      "source_context": "加泰罗尼亚设计教育的语言里程碑。",
+      "gaps": "源文未给书名；出版语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `pel-i-ploma` 互指；出版语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Miguel Utrillo",
+          "span": "L653",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "米格尔·乌特利落（Miguel Utrillo, 1862—1934年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1862—1934年",
+          "span": "L653",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1862—1934年"
+        },
+        {
+          "name": "occupation",
+          "value": "画家、艺术批评家",
+          "span": "L653",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "画家、艺术批评家米格尔·乌特利落（Miguel Utrillo, 1862—1934年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "出版第一本关于设计的加泰罗尼亚语版教科书",
+          "span": "L653",
+          "claim": "源文给出贡献；出版语义归关系层。",
+          "scope": "source_claim",
+          "quote": "出版了第一本关于设计的加泰罗尼亚语版教科书"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给书名；出版语义归关系层",
+          "span": "L653",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "米格尔·乌特利落"
+        }
+      ]
+    },
+    {
+      "slug": "josep-triado",
+      "candidate_id": "josep-triado-person",
+      "type": "person",
+      "title": "约瑟夫·垂阿多",
+      "name_en": "Josep Triadó",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L653",
+      "location": "第12章，`## ·西班牙`第五段末",
+      "sentence_summary": "1870—1929 年海报艺术家和插图师。",
+      "description_zh": "源文记「该时期的其他海报艺术家和插图师有约瑟夫·垂阿多（Josep Triadó, 1870—1929年）和弗兰西斯科·葛塞」。[S1，L653]",
+      "description_en": "Josep Triadó (1870–1929), poster artist and illustrator of the period.",
+      "source_context": "巴塞罗那现代主义平面作者群。",
+      "gaps": "源文未给作品清单。",
+      "confidence": "medium",
+      "relations_note": "与 `francisco-javier-gose` 并列；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Josep Triadó",
+          "span": "L653",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "约瑟夫·垂阿多（Josep Triadó, 1870—1929年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1870—1929年",
+          "span": "L653",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1870—1929年"
+        },
+        {
+          "name": "occupation",
+          "value": "海报艺术家和插图师",
+          "span": "L653",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "该时期的其他海报艺术家和插图师有约瑟夫·垂阿多（Josep Triadó, 1870—1929年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给作品清单",
+          "span": "L653",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "约瑟夫·垂阿多"
+        }
+      ]
+    },
+    {
+      "slug": "francisco-javier-gose",
+      "candidate_id": "francisco-javier-gose-person",
+      "type": "person",
+      "title": "弗兰西斯科·葛塞",
+      "name_en": "Francisco Javier Gosé",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L653",
+      "location": "第12章，`## ·西班牙`第五段末",
+      "sentence_summary": "1876—1915 年海报艺术家和插图师。",
+      "description_zh": "源文记「该时期的其他海报艺术家和插图师有约瑟夫·垂阿多（Josep Triadó, 1870—1929年）和弗兰西斯科·葛塞（Francisco Javier Gosé, 1876—1915年）」。[S1，L653]",
+      "description_en": "Francisco Javier Gosé (1876–1915), poster artist and illustrator of the period.",
+      "source_context": "巴塞罗那现代主义平面作者群。",
+      "gaps": "源文未给作品清单。",
+      "confidence": "medium",
+      "relations_note": "与 `josep-triado` 并列；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Francisco Javier Gosé",
+          "span": "L653",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "弗兰西斯科·葛塞（Francisco Javier Gosé, 1876—1915年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1876—1915年",
+          "span": "L653",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1876—1915年"
+        },
+        {
+          "name": "occupation",
+          "value": "海报艺术家和插图师",
+          "span": "L653",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "该时期的其他海报艺术家和插图师有约瑟夫·垂阿多（Josep Triadó, 1870—1929年）和弗兰西斯科·葛塞（Francisco Javier Gosé, 1876—1915年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给作品清单",
+          "span": "L653",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "弗兰西斯科·葛塞"
+        }
+      ]
+    }
+  ]
+}

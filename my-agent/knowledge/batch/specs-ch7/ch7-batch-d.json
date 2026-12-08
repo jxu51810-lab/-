@@ -1,0 +1,1177 @@
+{
+  "batch": "ch7-d",
+  "cards": [
+    {
+      "slug": "mughal-empire",
+      "candidate_id": "mughal-empire-polity",
+      "type": "polity",
+      "title": "莫卧儿王朝",
+      "name_en": "Mughal Empire",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L392、L394",
+      "location": "第7章，·印度，莫卧儿宫廷工艺",
+      "sentence_summary": "莫卧儿王朝（1556—1707）时期手工艺百花齐放，阿克巴设宫廷画室与各类工坊，贾汉吉与沙贾汗续设工坊；沙贾汗时代宫廷浮华，泰姬陵即其趣味体现。",
+      "description_zh": "莫卧儿王朝（源文括注1556—1707年）是源文所述印度王朝。其时期手工艺呈现百花齐放局面。第一代皇帝阿克巴为画师修建画室，由两位波斯宫廷艺术家管理，印度艺术家由此把波斯细密画改造为更具激情与自然主义色彩的莫卧儿风格。阿克巴及其继承者贾汉吉、沙贾汗也为纺织品、木器、珠宝、装饰性武器、金属器和玉器设立专门工坊，精致家具为宫廷住宅生产。沙贾汗统治时代（1628—1658年）宫廷成为浮华之处，国王对黄金珠宝的兴趣远大于细密画与书法。[S1，L392、L394]",
+      "description_en": "The Mughal Empire (1556–1707 in the source) is the Indian dynasty whose period saw craft flourish across many media. Akbar founded a court studio run by two Persian artists, where Indian painters transformed Persian miniature painting into a more passionate, naturalistic Mughal style, and he and his successors Jahangir and Shah Jahan set up workshops for textiles, woodwork, jewelry, weapons, metalwork, and jade. Under Shah Jahan (1628–1658) the court turned sumptuous, prizing gold and jewels over painting and calligraphy. [S1, L392, L394]",
+      "source_context": "源文把莫卧儿宫廷工坊作为印度工艺的组织核心，并以其后来的浮华解释设计动力的转移。",
+      "gaps": "源文自身两处纪年不一致：L10 作「莫卧儿王朝（Mughal, 1526—1857年）」，L392 作「莫卧儿王朝（1556—1707年）」；后者与通行的 1526—1857 不符。两处均按原文照录、不改字，本卡不择一，也不据 L10 校正 L392。源文另未给王朝疆域、行政制度与工坊数量。",
+      "confidence": "high",
+      "relations_note": "不建边：源文未把具体作品归到王朝名下（Hamzanama 归阿克巴工坊，泰姬陵归沙贾汗），故不在王朝层建 creation 边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "莫卧儿王朝（Mughal）。",
+          "span": "L392",
+          "claim": "源文给出王朝名与西文。",
+          "scope": "entity_identity_only",
+          "quote": "莫卧儿王朝（1556—1707年）"
+        },
+        {
+          "name": "active_period",
+          "value": "1556—1707年（按源文括注照录）。",
+          "span": "L392",
+          "claim": "源文括注起止年。",
+          "scope": "basic_fact",
+          "quote": "莫卧儿王朝（1556—1707年）时期"
+        },
+        {
+          "name": "rulers",
+          "value": "阿克巴（第一代皇帝）、贾汉吉、沙贾汗（1628—1658年在位）。",
+          "span": "L394",
+          "claim": "源文列出三代君主与沙贾汗在位年。",
+          "scope": "source_claim",
+          "quote": "阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）"
+        },
+        {
+          "name": "historical_context",
+          "value": "宫廷以皇家财富设专业工坊推动工艺，精致家具为宫廷住宅生产。",
+          "span": "L394",
+          "claim": "源文说明工坊的资助结构与服务对象。",
+          "scope": "source_claim",
+          "quote": "很明显，精致的家具是为宫廷住宅生产的，这里和其他国家一样都是由皇室主导工艺品制造"
+        }
+      ]
+    },
+    {
+      "slug": "akbar",
+      "candidate_id": "akbar-person",
+      "type": "person",
+      "title": "阿克巴",
+      "name_en": "Akbar",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L392、L394",
+      "location": "第7章，·印度，莫卧儿宫廷工艺",
+      "sentence_summary": "阿克巴是莫卧儿第一代皇帝，为画师修建画室并聘两位波斯宫廷艺术家管理，推动波斯细密画转为莫卧儿风格；并设纺织、木器、珠宝、武器、金属与玉器工坊。",
+      "description_zh": "阿克巴（Akbar）是源文所述莫卧儿王朝第一代皇帝，是包括书法在内的艺术活动的重要资助人。他为画师修建画室，由两位来自波斯宫廷的艺术家负责管理；在其指导下，印度艺术家很快把波斯细密画改造为更具激情和自然主义色彩的莫卧儿风格。该工坊最雄心勃勃的作品可能是插图手抄本《艾穆孜纳玛》。此外，阿克巴及其继承者也为纺织品、木器、珠宝、装饰性武器、金属器和玉器设立专门工坊。[S1，L392、L394]",
+      "description_en": "Akbar is the first Mughal emperor in the source and a major patron of the arts including calligraphy. He built a studio for painters managed by two artists from the Persian court, under whom Indian painters transformed Persian miniatures into the more passionate, naturalistic Mughal style; its most ambitious product was probably the illustrated Hamzanama. He and his successors also established workshops for textiles, woodwork, jewelry, weapons, metalwork, and jade. [S1, L392, L394]",
+      "source_context": "源文以阿克巴的工坊说明莫卧儿风格是波斯范式与印度趣味在宫廷资助下的合成。",
+      "gaps": "源文未给其在位年代、宫廷规模与工坊管理制度；「第一代皇帝」按源文表述，与通行建国年份的差异不在此处辨析。",
+      "confidence": "high",
+      "relations_note": "阿克巴→《艾穆孜纳玛》在源文是「工坊里最雄心勃勃的作品」，资助关系而非执笔创作，且 `commission` 的 domain 是 person、range 含 work，但原文无委托动词，判证据不足，不建边，登记为候选。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "莫卧儿王朝第一代皇帝。",
+          "span": "L392",
+          "claim": "源文说明其身份。",
+          "scope": "source_claim",
+          "quote": "第一代皇帝阿克巴（Akbar）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为画师修建画室，聘两位波斯宫廷艺术家管理，促成莫卧儿风格。",
+          "span": "L392",
+          "claim": "源文说明其资助行为与效果。",
+          "scope": "source_claim",
+          "quote": "他为画师们修建了画室，由两位来自波斯宫廷的艺术家负责管理"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "另为纺织品、木器、珠宝、装饰性武器、金属器和玉器设立专门工坊。",
+          "span": "L394",
+          "claim": "源文列举其工坊门类。",
+          "scope": "source_claim",
+          "quote": "也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊"
+        }
+      ]
+    },
+    {
+      "slug": "jahangir",
+      "candidate_id": "jahangir-person",
+      "type": "person",
+      "title": "贾汉吉",
+      "name_en": "Jahangir",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L394",
+      "location": "第7章，·印度，莫卧儿宫廷工艺",
+      "sentence_summary": "贾汉吉是阿克巴的继承者之一，与沙贾汗一同为纺织品、木器、珠宝、武器、金属器与玉器设立专门工坊。",
+      "description_zh": "贾汉吉（Jahangir）是源文所述阿克巴的继承者之一，与沙贾汗一同为纺织品、木器、珠宝、装饰性武器、金属器和玉器设立专门工坊。[S1，L394]",
+      "description_en": "Jahangir is one of Akbar's successors in the source who, with Shah Jahan, established dedicated workshops for textiles, woodwork, jewelry, weapons, metalwork, and jade. [S1, L394]",
+      "source_context": "源文把三代君主的工坊政策合并叙述，贾汉吉只在列举中出现。",
+      "gaps": "源文未给其在位年代与单独举措；信息量薄，仅作序列记录。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "莫卧儿皇帝，阿克巴的继承者。",
+          "span": "L394",
+          "claim": "源文说明其继承关系。",
+          "scope": "source_claim",
+          "quote": "阿克巴及其继承者贾汉吉（Jahangir）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为纺织品、木器、珠宝、装饰性武器、金属器与玉器设立专门工坊。",
+          "span": "L394",
+          "claim": "源文说明其工坊举措。",
+          "scope": "source_claim",
+          "quote": "也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊"
+        }
+      ]
+    },
+    {
+      "slug": "shah-jahan",
+      "candidate_id": "shah-jahan-person",
+      "type": "person",
+      "title": "沙贾汗",
+      "name_en": "Shah Jahan",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L394",
+      "location": "第7章，·印度，莫卧儿宫廷工艺",
+      "sentence_summary": "沙贾汗（1628—1658在位）使莫卧儿宫廷成为浮华之处，偏爱黄金珠宝甚于细密画与书法，1632至1648年间为第三任妻子修建泰姬陵。",
+      "description_zh": "沙贾汗（Shah Jahan）是源文所述莫卧儿皇帝，统治时代为1628—1658年。此期莫卧儿宫廷成了浮华之处，国王对黄金和珠宝制成的贵重宝物的兴趣远大于阿克巴时代发展起来的细密画和书法。他对精巧奢侈事物的兴趣鲜明体现在泰姬陵上：这座宏伟的陵墓是他于1632至1648年间为第三任妻子修建的。[S1，L394]",
+      "description_en": "Shah Jahan (r. 1628–1658) is the Mughal emperor in the source under whom the court turned sumptuous, prizing gold and jeweled treasures far above the painting and calligraphy fostered under Akbar. His taste for refinement is evident in the Taj Mahal, the tomb he built for his third wife between 1632 and 1648. [S1, L394]",
+      "source_context": "源文以沙贾汗的趣味说明同一宫廷在不同君主下对工艺门类的偏好会发生转移。",
+      "gaps": "源文未给其生平与泰姬陵的建造组织；泰姬陵完工年另有图注作1653年（L400），与正文1632—1648不一致，两者并列保留。",
+      "confidence": "high",
+      "relations_note": "沙贾汗→泰姬陵在源文以「他……为其第三任妻子修建的」表述，`commission` 语义直接（修建者即委托人），第 7 章关系层建 commission 边并标 inferred_attributive（无「委托」动词）。",
+      "fields": [
+        {
+          "name": "period",
+          "value": "1628—1658年在位。",
+          "span": "L394",
+          "claim": "源文括注统治年代。",
+          "scope": "basic_fact",
+          "quote": "在沙贾汗统治时代（1628—1658年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "使宫廷转为浮华，偏爱黄金珠宝甚于细密画与书法。",
+          "span": "L394",
+          "claim": "源文说明其趣味转向。",
+          "scope": "source_claim",
+          "quote": "国王对于黄金和珠宝制成的贵重宝物的兴趣远远大于阿克巴（Akbar）国王时代发展起来的细密画和书法"
+        },
+        {
+          "name": "representative_works",
+          "value": "泰姬陵，1632至1648年间为第三任妻子修建。",
+          "span": "L394",
+          "claim": "源文给出建造缘由与年代。",
+          "scope": "source_claim",
+          "quote": "这座宏伟的陵墓是他于1632至1648年间为其第三任妻子修建的"
+        }
+      ]
+    },
+    {
+      "slug": "hamzanama",
+      "candidate_id": "hamzanama-work",
+      "type": "work",
+      "title": "艾穆孜纳玛",
+      "name_en": "Hamzanama",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L392",
+      "location": "第7章，·印度，莫卧儿宫廷工坊",
+      "sentence_summary": "《艾穆孜纳玛》是阿克巴工坊最雄心勃勃的插图手抄本，讲哈姆扎的冒险故事，含1,400幅图画，全书耗时15年完成。",
+      "description_zh": "《艾穆孜纳玛》（Hamzanama）是源文所述阿克巴工坊中最雄心勃勃的作品，为插图手抄本，讲述先知穆罕默德的叔叔哈姆扎（Hamza）的冒险故事。除大量手抄文字外，该书还有1,400幅图画，全书耗时15年才完成（彩图17）。[S1，L392]",
+      "description_en": "The Hamzanama is the most ambitious product of Akbar's studio in the source: an illustrated manuscript recounting the adventures of Hamza, the Prophet Muhammad's uncle. Beyond extensive text it contains 1,400 paintings and took fifteen years to complete (plate 17). [S1, L392]",
+      "source_context": "源文用该书说明莫卧儿工坊的产能与集体协作规模。",
+      "gaps": "源文未给开本、用纸、参与画师名单与现存卷册；「1,400幅」「15年」为源文数字，未注出处。",
+      "confidence": "high",
+      "relations_note": "源文未称阿克巴执笔，也无「委托」动词，`commission` 证据不足，登记候选不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Hamzanama",
+          "span": "L392",
+          "claim": "源文括注原书名。",
+          "scope": "entity_identity_only",
+          "quote": "插图手抄本《艾穆孜纳玛》（Hamzanama）"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "先知穆罕默德的叔叔哈姆扎（Hamza）的冒险故事。",
+          "span": "L392",
+          "claim": "源文说明其题材。",
+          "scope": "source_claim",
+          "quote": "该书讲述的是先知穆罕默德的叔叔哈姆扎（Hamza）的冒险故事"
+        },
+        {
+          "name": "format",
+          "value": "插图手抄本；含1,400幅图画；全书耗时15年完成。",
+          "span": "L392",
+          "claim": "源文给出图量与工时。",
+          "scope": "source_claim",
+          "quote": "除了大量的手抄文字，该书还有1,400幅图画，全书耗时15年才得以完成"
+        },
+        {
+          "name": "cultural_context",
+          "value": "阿克巴工坊中最雄心勃勃的作品。",
+          "span": "L392",
+          "claim": "源文给出其在工坊产品中的位置。",
+          "scope": "interpretive_claim",
+          "quote": "最雄心勃勃的作品可能就是插图手抄本《艾穆孜纳玛》（Hamzanama）"
+        }
+      ]
+    },
+    {
+      "slug": "muhammad-husain-al-kashmiri",
+      "candidate_id": "muhammad-husain-al-kashmiri-person",
+      "type": "person",
+      "title": "穆罕默德·胡赛因·阿克什米尔",
+      "name_en": "Muhammad Husain al-Kashmiri",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L392",
+      "location": "第7章，·印度，莫卧儿书法",
+      "sentence_summary": "阿克什米尔（1560—1611）是阿克巴宫廷最负盛名的书法家之一，有时被与纳斯塔利体的传奇创造者米尔·阿里并称。",
+      "description_zh": "穆罕默德·胡赛因·阿克什米尔（Muhammad Husain al-Kashmiri，1560—1611年）是源文所述阿克巴宫廷中最负盛名的书法家之一。人们有时会将他与纳斯塔利字体（nastaliq script）的传奇创造者米尔·阿里（Mir Ali）并称。[S1，L392]",
+      "description_en": "Muhammad Husain al-Kashmiri (1560–1611) is one of the most renowned calligraphers of Akbar's court in the source, sometimes named alongside Mir Ali, the legendary creator of nastaliq script. [S1, L392]",
+      "source_context": "源文以阿克什米尔说明莫卧儿书法与波斯传统的谱系联系。",
+      "gaps": "源文未给其作品名录与在宫廷的具体职位；「并称」为源文的评价，非制度性师承。",
+      "confidence": "medium",
+      "relations_note": "与米尔·阿里的「并称」不是师承，不建 mentorship 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1560—1611年。",
+          "span": "L392",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Muhammad Husain al-Kashmiri, 1560—1611年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "阿克巴宫廷最负盛名的书法家之一。",
+          "span": "L392",
+          "claim": "源文给出其在宫廷的地位。",
+          "scope": "source_claim",
+          "quote": "是阿克巴宫廷中最负盛名的书法家之一"
+        }
+      ]
+    },
+    {
+      "slug": "mir-ali",
+      "candidate_id": "mir-ali-person",
+      "type": "person",
+      "title": "米尔·阿里",
+      "name_en": "Mir Ali",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L392",
+      "location": "第7章，·印度，纳斯塔利体",
+      "sentence_summary": "米尔·阿里（卒于1446年）被源文称为纳斯塔利字体的传奇创造者。",
+      "description_zh": "米尔·阿里（Mir Ali，出生年不详—1446年）是源文所述纳斯塔利字体（nastaliq script）的传奇创造者。人们有时会把阿克巴宫廷书法家阿克什米尔与他并称。[S1，L392]",
+      "description_en": "Mir Ali (d. 1446) is described in the source as the legendary creator of nastaliq script, sometimes named alongside the Mughal court calligrapher al-Kashmiri. [S1, L392]",
+      "source_context": "源文以「传奇创造者」的说法把纳斯塔利体的起源归于他，同时用「传奇」保留了传说性质。",
+      "gaps": "源文未给其生平与作品；「传奇创造者」是源文用语，不作史实确证。",
+      "confidence": "medium",
+      "relations_note": "「创造字体」属 term 层，`creation` 的 range 不含 term，谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "出生年不详—1446年。",
+          "span": "L392",
+          "claim": "源文括注卒年。",
+          "scope": "basic_fact",
+          "quote": "米尔·阿里（Mir Ali，出生年不详—1446年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "被称为纳斯塔利字体的传奇创造者。",
+          "span": "L392",
+          "claim": "源文给出其与纳斯塔利体的关联。",
+          "scope": "source_claim",
+          "quote": "纳斯塔利字体（nastaliq script）的传奇创造者米尔·阿里"
+        }
+      ]
+    },
+    {
+      "slug": "nastaliq",
+      "candidate_id": "nastaliq-term",
+      "type": "term",
+      "title": "纳斯塔利体",
+      "name_en": "nastaliq script",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L392",
+      "location": "第7章，·印度，波斯书法传统",
+      "sentence_summary": "纳斯塔利体是源文所述书法字体，其传奇创造者为米尔·阿里，莫卧儿宫廷书法家常被与其并称。",
+      "description_zh": "纳斯塔利体（nastaliq script）是源文所述书法字体，其传奇创造者为米尔·阿里（Mir Ali）。源文借「阿克什米尔有时被与米尔·阿里并称」这一说法提到该字体，未展开其形态特征。[S1，L392]",
+      "description_en": "Nastaliq is the calligraphic script in the source whose legendary creator is Mir Ali; the source mentions it only through the comparison with the Mughal calligrapher al-Kashmiri and does not describe its formal features. [S1, L392]",
+      "source_context": "源文在讲莫卧儿书法时以纳斯塔利体作为波斯谱系的坐标。",
+      "gaps": "源文未给该字体的笔画特征、使用地域与形成年代；本卡信息量极薄，只记源文所给的一点。",
+      "confidence": "low",
+      "relations_note": "不建边（字体不在谓词 range 内）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "nastaliq script",
+          "span": "L392",
+          "claim": "源文括注原文。",
+          "scope": "entity_identity_only",
+          "quote": "纳斯塔利字体（nastaliq script）"
+        },
+        {
+          "name": "proposed_by",
+          "value": "源文称为米尔·阿里（「传奇创造者」）。",
+          "span": "L392",
+          "claim": "源文把创造归为米尔·阿里，并冠以「传奇」。",
+          "scope": "source_claim",
+          "quote": "纳斯塔利字体（nastaliq script）的传奇创造者米尔·阿里"
+        }
+      ]
+    },
+    {
+      "slug": "jamdani",
+      "candidate_id": "jamdani-term",
+      "type": "term",
+      "title": "坚达尼",
+      "name_en": "jamdani",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L390、L394",
+      "location": "第7章，·印度，穆斯林服饰织物",
+      "sentence_summary": "坚达尼是源文所述穆斯林服饰织物，伊斯兰教传入后成为印度工艺新灵感的体现之一，莫卧儿时期其花纹更精致、波斯风格更浓。",
+      "description_zh": "坚达尼（jamdani）是源文所述穆斯林服饰织物。从8世纪伊斯兰教传播至印度起，它为印度手工艺注入新灵感，在书法和坚达尼上体现尤为明显。到16世纪，棉织品主产区孟加拉的印度工匠愈发迎合欧洲客户品位，出口被褥出现古典诸神与英雄、《旧约》人物、葡萄牙士兵和印度恶魔等装饰主题。莫卧儿时期，坚达尼的花纹图案设计更精致，带有更浓郁的波斯风格。[S1，L390、L394]",
+      "description_en": "Jamdani is the muslin cloth for Muslim dress in the source, one of the clearest instances of the new stimulus Islam brought to Indian craft from the eighth century. By the sixteenth century Bengali weavers were adapting to European taste with bedcovers showing classical gods and heroes, Old Testament figures, Portuguese soldiers, and Indian demons; under the Mughals jamdani patterns grew finer and more Persian. [S1, L390, L394]",
+      "source_context": "源文以坚达尼说明印度织物的装饰母题随客户与政权更替而变化。",
+      "gaps": "源文未给其织造工艺、产地分布与纹样分类；「坚达尼」为音译，源文括注 jamdani。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "jamdani",
+          "span": "L390",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "穆斯林服饰坚达尼(jamdani)"
+        },
+        {
+          "name": "historical_context",
+          "value": "伊斯兰教自8世纪传入印度后成为工艺新灵感的体现之一。",
+          "span": "L390",
+          "claim": "源文说明其与伊斯兰传播的关联。",
+          "scope": "source_claim",
+          "quote": "这在书法和穆斯林服饰坚达尼(jamdani)上体现得尤为明显"
+        },
+        {
+          "name": "characteristics",
+          "value": "莫卧儿时期花纹更精致，波斯风格更浓。",
+          "span": "L394",
+          "claim": "源文说明其纹样的后期变化。",
+          "scope": "source_claim",
+          "quote": "坚达尼的花纹图案设计更精致，带有更浓郁的波斯风格"
+        }
+      ]
+    },
+    {
+      "slug": "taj-mahal",
+      "candidate_id": "taj-mahal-work",
+      "type": "work",
+      "title": "泰姬陵",
+      "name_en": "Taj Mahal",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L394、L404、L400",
+      "location": "第7章，·印度，莫卧儿建筑",
+      "sentence_summary": "泰姬陵是沙贾汗1632至1648年间为第三任妻子在阿格拉修建的陵墓，白色大理石嵌宝石、圆形穹顶、四座尖塔，装饰以书法、植物与抽象图案为主。",
+      "description_zh": "泰姬陵是源文所述沙贾汗于1632至1648年间为第三任妻子修建的宏伟陵墓（图7.14）。它被典型的莫卧儿花园和一弯倒映陵墓的池水包围，有高耸的圆形穹顶并被四座尖塔围绕；主楼材料是镶嵌宝石的白色大理石。这样一座建筑不仅需要建筑师、工匠和书法家，更要动用成千上万的劳力，人们用画笔、灰墁、镶嵌和雕刻塑造优雅的表面装饰。由于伊斯兰教视拟人形式为禁忌，装饰图案以书法、植物或抽象图案为主。图注标其位于北方邦阿格拉，年代作1632—1653年。[S1，L394、L404、L400]",
+      "description_en": "The Taj Mahal is the tomb Shah Jahan built for his third wife between 1632 and 1648 (fig. 7.14), set in a Mughal garden with a reflecting pool, crowned by a high dome and flanked by four minarets, its main structure of white marble inlaid with gems. It required architects, craftsmen, and calligraphers plus thousands of laborers, who worked the surfaces with brush, stucco, inlay, and carving; since Islam forbids figural imagery, ornament is calligraphic, vegetal, or abstract. The caption locates it at Agra, Uttar Pradesh, dated 1632–1653. [S1, L394, L404, L400]",
+      "source_context": "源文以泰姬陵作为莫卧儿建筑与工艺结合的代表，并说明其装饰受宗教禁忌约束。",
+      "gaps": "源文未给建筑师姓名、造价与用工总数；正文作1632—1648、图注作1632—1653，两个年份并列保留，不合并。",
+      "confidence": "high",
+      "relations_note": "沙贾汗卡已承载 commission 语义，本卡不重复建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `commissioner` 字段，创作者/委托关系只存在于关系层 `rel-shah-jahan-taj-mahal`（commission，inferred_attributive）；作者/委托人信息保留在描述、来源引文与登记表 instances 中。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Taj Mahal（源文未括注英文，按通行名补记并注明）。",
+          "span": "L400",
+          "claim": "图注给出中文名、地点与年代。",
+          "scope": "source_claim",
+          "quote": "图 7.14：泰姬陵，印度北方邦阿格拉（Agra），1632—1653 年。"
+        },
+        {
+          "name": "date",
+          "value": "1632至1648年间（正文）；图注作1632—1653年。",
+          "span": "L394",
+          "claim": "源文正文给出建造区间。",
+          "scope": "source_claim",
+          "quote": "他于1632至1648年间为其第三任妻子修建的"
+        },
+        {
+          "name": "material_medium",
+          "value": "镶嵌宝石的白色大理石。",
+          "span": "L404",
+          "claim": "源文给出主楼材料。",
+          "scope": "source_claim",
+          "quote": "主楼的建筑材料是镶嵌着宝石的白色大理石"
+        },
+        {
+          "name": "visual_features",
+          "value": "高耸圆形穹顶，四座尖塔围绕，莫卧儿花园与倒影池环绕。",
+          "span": "L404",
+          "claim": "源文描述其形制与外部环境。",
+          "scope": "source_claim",
+          "quote": "具有高耸的圆形穹顶，并被四座尖塔围绕"
+        },
+        {
+          "name": "design_analysis",
+          "value": "装饰以书法、植物或抽象图案为主，因伊斯兰教视拟人形式为禁忌。",
+          "span": "L404",
+          "claim": "源文说明装饰母题的宗教约束。",
+          "scope": "interpretive_claim",
+          "quote": "由于伊斯兰教视拟人形式为禁忌，这些装饰图案以书法、植物或抽象图案为主"
+        }
+      ]
+    },
+    {
+      "slug": "indo-european-furniture",
+      "candidate_id": "indo-european-furniture-term",
+      "type": "term",
+      "title": "印欧风格家具",
+      "name_en": "Indo-European furniture",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L406、L416、L418",
+      "location": "第7章，·印度，印欧家具",
+      "sentence_summary": "印欧风格家具是欧洲商人带原型让印度工匠仿制后形成的新样式，最初受葡萄牙与荷兰影响、18世纪转向英国，后又反过来影响欧洲。",
+      "description_zh": "印欧风格家具是源文所述欧洲与印度交汇产生的家具样式。16世纪前印度家具已闻名欧洲但在本国未传播；从欧洲移居的商人更倾向西方风格，从家乡带家具原型让印度工匠仿制，这就是印度研究制作西式家具的原因。在这种交汇下新样式开始显现，而后反过来影响欧洲（图7.15）。最初样式来自葡萄牙和荷兰，直至18世纪英国才产生影响：印度北部莫卧儿风格可见葡萄牙影响（嵌骨与象牙装饰乌木或黑木家具，桌子和写字台沿用意大利文艺复兴风格）；荷兰影响见于科罗曼德海岸，主要体现为嵌骨装饰的淡色家具。18世纪英国势力扩张后，印欧家具更多受英国风格影响。[S1，L406、L416、L418]",
+      "description_en": "Indo-European furniture is the hybrid style the source describes: European merchants brought Western prototypes for Indian craftsmen to copy, producing a new idiom that then influenced Europe in turn. Portuguese and Dutch models came first, with British influence from the eighteenth century; northern Mughal work shows Portuguese bone and ivory inlay on ebony, and Dutch influence appears on the Coromandel coast in pale furniture with bone inlay (fig. 7.15). [S1, L406, L416, L418]",
+      "source_context": "源文以印欧家具说明殖民地贸易中的样式流动是双向的。",
+      "gaps": "源文未给该风格的断代细分与产地清单；「不是那么令人满意」是源文的评价，带明显判断。",
+      "confidence": "medium",
+      "relations_note": "不建边：样式非可承接的实体。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "欧洲原型经印度工匠仿制后形成的混合家具样式。",
+          "span": "L406",
+          "claim": "源文说明其形成机制。",
+          "scope": "source_claim",
+          "quote": "在这种交汇下，一种新的印欧风格开始显现，而后又反过来影响了欧洲"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "最初来自葡萄牙与荷兰，18世纪起受英国影响。",
+          "span": "L406",
+          "claim": "源文给出影响来源的时序。",
+          "scope": "source_claim",
+          "quote": "最初，这种新样式来自葡萄牙和荷兰，直至18世纪，英国才对其产生影响"
+        },
+        {
+          "name": "examples",
+          "value": "北印度：嵌骨与象牙装饰乌木或黑木家具；科罗曼德海岸：嵌骨装饰的淡色家具。",
+          "span": "L416",
+          "claim": "源文说明科罗曼德海岸的具体做法。",
+          "scope": "source_claim",
+          "quote": "主要体现在以嵌骨装饰的淡色家具上"
+        },
+        {
+          "name": "critiques",
+          "value": "源文认为这类「混血」家具突出手工精细而非创造力与形式优雅，因而并不令人满意。",
+          "span": "L418",
+          "claim": "源文给出明确的负面评价。",
+          "scope": "interpretive_claim",
+          "quote": "这就让制造出来的“混血”家具不是那么令人满意"
+        }
+      ]
+    },
+    {
+      "slug": "chippendale",
+      "candidate_id": "chippendale-person",
+      "type": "person",
+      "title": "齐本德尔",
+      "name_en": "Chippendale",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L418",
+      "location": "第7章，·印度，印欧家具",
+      "sentence_summary": "齐本德尔是英国家具设计者，其设计的全套象牙家具在印度被复制，既出口欧洲也售给印度权贵。",
+      "description_zh": "齐本德尔（Chippendale）是源文所述英国家具设计者。在英国本土仍能找到原为齐本德尔和谢拉顿设计的全套象牙家具复制品；这套家具既被当作贵重的新奇物件出口到欧洲，也出售给倾慕欧洲家具的印度权贵。[S1，L418]",
+      "description_en": "Chippendale is the English furniture designer in the source whose suite of ivory furniture, with Sheraton's, was reproduced in India and exported to Europe as an exotic luxury while also sold to Indian elites who admired European furniture. [S1, L418]",
+      "source_context": "源文以齐本德尔与谢拉顿说明印度复制英国设计再回流欧洲的循环。",
+      "gaps": "源文未给其生卒年与著作；「全套象牙家具」未说明具体件数。",
+      "confidence": "medium",
+      "relations_note": "复制其设计不是 creation，不建边。",
+      "fields": [
+        {
+          "name": "nationality",
+          "value": "英国（源文称「英国本土」的设计者）。",
+          "span": "L418",
+          "claim": "源文将其归为英国设计者。",
+          "scope": "source_claim",
+          "quote": "在英国本土还是能找到原为齐本德尔（Chippendale）和谢拉顿（Sheraton）设计的全套象牙家具复制品"
+        }
+      ]
+    },
+    {
+      "slug": "sheraton",
+      "candidate_id": "sheraton-person",
+      "type": "person",
+      "title": "谢拉顿",
+      "name_en": "Sheraton",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L418",
+      "location": "第7章，·印度，印欧家具",
+      "sentence_summary": "谢拉顿是英国家具设计者，其与齐本德尔设计的全套象牙家具在印度被复制并双向销售。",
+      "description_zh": "谢拉顿（Sheraton）是源文所述英国家具设计者，与齐本德尔并称。原为他们设计的全套象牙家具复制品在英国本土仍可找到，这套家具既出口欧洲，也出售给印度权贵。[S1，L418]",
+      "description_en": "Sheraton is the English furniture designer named alongside Chippendale in the source; reproductions of their ivory furniture suite survive in Britain and were both exported to Europe and sold to Indian elites. [S1, L418]",
+      "source_context": "同上，与齐本德尔共用一个叙述位置。",
+      "gaps": "源文未给其生卒年与著作；信息量薄。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "nationality",
+          "value": "英国。",
+          "span": "L418",
+          "claim": "源文将其与齐本德尔并列为英国设计者。",
+          "scope": "source_claim",
+          "quote": "原为齐本德尔（Chippendale）和谢拉顿（Sheraton）设计的全套象牙家具复制品"
+        }
+      ]
+    },
+    {
+      "slug": "surat",
+      "candidate_id": "surat-place",
+      "type": "place",
+      "title": "苏拉特",
+      "name_en": "Surat",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L420、L422",
+      "location": "第7章，·印度，造船与棉布出口",
+      "sentence_summary": "苏拉特是古吉拉特邦的港口城市与经济中心，受东印度公司决定在印度造船的刺激成为造船中心，印度制造船只自此处出海运白棉布至非洲、中东与东南亚。",
+      "description_zh": "苏拉特（Surat）是源文所述印度西部古吉拉特邦的港口城市与经济中心。受东印度公司决定在印度造船的刺激，它成了造船中心；印度木工能复制任何英国船只的设计，手艺通常也比英国同行高超。自苏拉特出海，印度制造的船只把 calico 白棉布运至非洲、中东和东南亚市场。[S1，L420、L422]",
+      "description_en": "Surat is the port city and economic center of Gujarat in the source, which became a shipbuilding center after the East India Company decided to build in India; Indian carpenters could copy any English ship design and often worked better than their English counterparts. From Surat, Indian-built ships carried calico to Africa, the Middle East, and Southeast Asia. [S1, L420, L422]",
+      "source_context": "源文以苏拉特说明殖民地贸易如何刺激印度本地造船与纺织。",
+      "gaps": "源文未给城市人口、船厂数量与出口量。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "place_type",
+          "value": "港口城市，古吉拉特邦经济中心与造船中心。",
+          "span": "L420",
+          "claim": "源文给出其性质与地位。",
+          "scope": "source_claim",
+          "quote": "古吉拉特邦的经济中心——港口城市苏拉特（Surat）成了造船中心"
+        },
+        {
+          "name": "historical_context",
+          "value": "受东印度公司决定在印度造船的刺激而成为造船中心。",
+          "span": "L420",
+          "claim": "源文说明其兴起原因。",
+          "scope": "source_claim",
+          "quote": "受东印度公司决定在印度造船的刺激"
+        }
+      ]
+    },
+    {
+      "slug": "irfan-habib",
+      "candidate_id": "irfan-habib-person",
+      "type": "person",
+      "title": "伊尔凡·哈比卜",
+      "name_en": "Irfan Habib",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L420、L551",
+      "location": "第7章，·印度，技术史研究",
+      "sentence_summary": "哈比卜是源文所引历史学者，记载印度在导航技术与铁质材料质量上发展滞后、仍依赖英国零件与技术设备，因而无法与英国竞争；著《中世纪（公元650至1750年）印度的科技》。",
+      "description_zh": "伊尔凡·哈比卜（Irfan Habib）是源文所述历史学者。据其记载，印度在导航技术和铁质材料的质量上发展滞后，还要依靠英国的零件供应和技术设备，所以无法与英国人竞争。文献综述另记其著作《中世纪（公元650至1750年）印度的科技》（Technology in Medieval India c.650—1750），提供该时期印度科技发展的信息。[S1，L420、L551]",
+      "description_en": "Irfan Habib is the historian cited in the source: he records that India lagged in navigation technology and iron quality and depended on British parts and equipment, and so could not compete. The bibliographic essay credits his Technology in Medieval India c. 650–1750 with much of the period's technological information. [S1, L420, L551]",
+      "source_context": "源文用哈比卜的判断为印度造船业的优势设下限度。",
+      "gaps": "源文未给其生卒年与任职机构；《中世纪印度的科技》在源文中另见于第 5 章文献层，本库已有同名卡 `technology-medieval-india`，本卡不重复建。",
+      "confidence": "high",
+      "relations_note": "哈比卜→《中世纪印度的科技》在文献综述以「在……中提供了」表述，作者关系明确；但该著作卡已在第 5 章建立（`technology-medieval-india`），本批不重复建卡也不建重复边，跨章引用登记在备注。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "历史学者（源文引其记载）。",
+          "span": "L420",
+          "claim": "源文以「所记载」表明其研究者身份。",
+          "scope": "source_claim",
+          "quote": "正如伊尔凡·哈比卜（Irfan Habib）所记载的那样"
+        },
+        {
+          "name": "major_contributions",
+          "value": "记载印度在导航技术与铁质材料质量上滞后，依赖英国零件与设备，无法与英国竞争。",
+          "span": "L420",
+          "claim": "源文转述其判断。",
+          "scope": "source_claim",
+          "quote": "印度在导航技术和铁质材料的质量上发展滞后，还要依靠英国的零件供应和技术设备"
+        },
+        {
+          "name": "representative_works",
+          "value": "《中世纪（公元650至1750年）印度的科技》（Technology in Medieval India c.650—1750）。",
+          "span": "L551",
+          "claim": "文献综述给出其著作名。",
+          "scope": "bibliographic_fact",
+          "quote": "伊尔凡·哈比布（Irfan Habib）在《中世纪（公元650至1750年）印度的科技》（Technology in Medieval India c.650—1750）"
+        }
+      ]
+    },
+    {
+      "slug": "calico",
+      "candidate_id": "calico-term",
+      "type": "term",
+      "title": "白棉布",
+      "name_en": "calico",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L422、L424",
+      "location": "第7章，·印度，棉布贸易",
+      "sentence_summary": "calico 是得名自印度城市卡利卡特的国产白棉布，用于壁挂、床单与礼服，在英国流行到威胁羊毛业，导致1720与1721年两项禁进口法案，反而促成英国本土白棉布业取代羊毛。",
+      "description_zh": "calico 是源文所述得名自印度城市卡利卡特的国产白棉布，由印度制造的船只自苏拉特运至非洲、中东和东南亚市场。17世纪英国与印度贸易升温后开始进口，印度生产商按外国人品位供应花纹布匹。白棉布常用于壁挂、床单和礼服，在英国广为流行甚至威胁羊毛纺织业，于是1720年和1721年英国政府在游说下颁布两项禁止进口白棉布的法案。这反而促进英国国内用进口原材料生产白棉布的纺织业发展，使白棉布取代羊毛成为英国首屈一指的产业。[S1，L422、L424]",
+      "description_en": "Calico is the Indian white cotton cloth named after Calicut in the source, shipped from Surat to Africa, the Middle East, and Southeast Asia. As Anglo-Indian trade grew in the seventeenth century Britain imported it for wall hangings, sheets, and gowns until it threatened the wool trade, prompting two import bans in 1720 and 1721 — which in turn fostered a British calico industry using imported raw cotton, making cotton cloth Britain's leading industry. [S1, L422, L424]",
+      "source_context": "源文用白棉布说明一种商品如何同时改变印度出口结构与英国的产业政策。",
+      "gaps": "源文未给织造工艺、克重与价格；「得名自印度城市卡利卡特」是源文的词源说明。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "calico",
+          "span": "L422",
+          "claim": "源文给出原词并说明词源。",
+          "scope": "entity_identity_only",
+          "quote": "一种名叫calico的（得名自印度城市卡利卡特）国产白棉布"
+        },
+        {
+          "name": "applications",
+          "value": "壁挂、床单和礼服。",
+          "span": "L422",
+          "claim": "源文列举用途。",
+          "scope": "source_claim",
+          "quote": "白棉布经常用于壁挂、床单和礼服"
+        },
+        {
+          "name": "historical_context",
+          "value": "在英国流行到威胁羊毛业，导致1720与1721年两项禁止进口法案。",
+          "span": "L422",
+          "claim": "源文给出政策反应与年份。",
+          "scope": "source_claim",
+          "quote": "于是，1720年和1721年英国政府在各种游说下颁布了两项禁止进口白棉布的法案"
+        },
+        {
+          "name": "source_interpretation",
+          "value": "禁进口反而促成英国本土白棉布业发展，使棉布取代羊毛成为英国首要产业。",
+          "span": "L424",
+          "claim": "源文给出反向结果。",
+          "scope": "source_claim",
+          "quote": "并使得白棉布取代羊毛，成为英国首屈一指的产业"
+        }
+      ]
+    },
+    {
+      "slug": "goa-press",
+      "candidate_id": "goa-press-institution",
+      "type": "institution",
+      "title": "果阿印刷厂",
+      "name_en": "Goa press",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L426",
+      "location": "第7章，·印度，印刷业",
+      "sentence_summary": "果阿印刷厂是印度第一家出版社，位于葡属果阿，1556年印出最早的宗教宣传册，初用罗马活字，1679年出版葡文与泰米尔语字典，后引入印度第一套泰米尔金属活字。",
+      "description_zh": "果阿印刷厂是源文所述印度第一家出版社，成立于果阿这座临近东南海岸的葡萄牙殖民城市。葡萄牙人办社目的是传播宗教读物。最早的印刷图书是一本宗教宣传册，出现于1556年。起初所有印刷品都是葡萄牙文，使用可拆卸的罗马活字，1679年出版了一部葡文与当地泰米尔语（Tamil）的字典，把葡文原文活字与泰米尔字母雕版混排。第一本图书出版不久，三名从德国哈雷（Halle）来的印刷匠制作了泰米尔铅字并带到果阿，这是印度语中的第一套金属活字。[S1，L426]",
+      "description_en": "The Goa press is India's first publishing house in the source, founded in the Portuguese colonial city of Goa to spread religious reading. Its earliest printed book was a devotional tract of 1556; initially everything was in Portuguese with detachable roman type, and in 1679 it issued a Portuguese–Tamil dictionary mixing roman type with Tamil woodblocks. Soon after, three printers from Halle in Germany made Tamil metal type and brought it to Goa — the first metal type for an Indian language. [S1, L426]",
+      "source_context": "源文以果阿印刷厂说明印刷术进入南亚的路径与语言障碍。",
+      "gaps": "源文未给印刷厂名称原文、创办人与存续年限；「1556年」是现存最早印本的年份，非建厂年。",
+      "confidence": "high",
+      "relations_note": "不建边：源文未给具体印本的书名（除字典外未建卡）。",
+      "fields": [
+        {
+          "name": "location",
+          "value": "果阿（葡属印度，临近东南海岸）。",
+          "span": "L426",
+          "claim": "源文给出所在地及其殖民属性。",
+          "scope": "source_claim",
+          "quote": "成立在果阿，一座临近东南海岸的葡萄牙殖民城市"
+        },
+        {
+          "name": "functions",
+          "value": "传播宗教读物。",
+          "span": "L426",
+          "claim": "源文说明办社目的。",
+          "scope": "source_claim",
+          "quote": "葡萄牙人成立这家出版社的目的在于传播宗教读物"
+        },
+        {
+          "name": "active_period",
+          "value": "1556年出现最早的印刷图书。",
+          "span": "L426",
+          "claim": "源文给出最早印本年份。",
+          "scope": "source_claim",
+          "quote": "最早的印刷图书是一本宗教宣传册，出现于1556年"
+        },
+        {
+          "name": "publishing_roles",
+          "value": "初用罗马活字印葡萄牙文；1679年出葡文—泰米尔语字典，活字与雕版混排。",
+          "span": "L426",
+          "claim": "源文说明其排版方式的演变。",
+          "scope": "source_claim",
+          "quote": "但在1679年出版了一部葡文和当地泰米尔语（Tamil）的字典"
+        }
+      ]
+    },
+    {
+      "slug": "tamil-metal-type",
+      "candidate_id": "tamil-metal-type-term",
+      "type": "term",
+      "title": "泰米尔金属活字",
+      "name_en": "Tamil metal type",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L426",
+      "location": "第7章，·印度，印刷技术",
+      "sentence_summary": "泰米尔金属活字由三名德国哈雷来的印刷匠制作并带到果阿，是印度语中的第一套金属活字，随即用于宗教读物印刷。",
+      "description_zh": "泰米尔金属活字是源文所述印度语中的第一套金属活字。第一本图书出版不久，三名从德国哈雷（Halle）来的印刷匠制作了泰米尔铅字并带到果阿。和之前的书籍一样，这些铅字立刻被用于宗教读物的印刷。源文另记一位德国学者翻译了泰米尔语《新约全书》。[S1，L426]",
+      "description_en": "Tamil metal type is the first metal type for an Indian language in the source: soon after the first book, three printers from Halle in Germany made Tamil type and brought it to Goa, where it was immediately used for religious publications; a German scholar also translated the New Testament into Tamil. [S1, L426]",
+      "source_context": "源文以泰米尔活字说明印度印刷的语言技术突破由外来工匠完成。",
+      "gaps": "源文未给字模数量、字体来源与制作年代；「哈雷」为地名，未给工匠姓名。",
+      "confidence": "medium",
+      "relations_note": "不建边：制作者未具名。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "印度语中的第一套金属活字，用于泰米尔语印刷。",
+          "span": "L426",
+          "claim": "源文给出其技术地位。",
+          "scope": "source_claim",
+          "quote": "这是印度语中的第一套金属活字"
+        },
+        {
+          "name": "historical_context",
+          "value": "由三名德国哈雷来的印刷匠制作并带到果阿。",
+          "span": "L426",
+          "claim": "源文说明制作者与来源地。",
+          "scope": "source_claim",
+          "quote": "三名从德国哈雷（Halle）来的印刷匠制作了泰米尔铅字并带到了果阿"
+        }
+      ]
+    },
+    {
+      "slug": "ming-dynasty",
+      "candidate_id": "ming-dynasty-polity",
+      "type": "polity",
+      "title": "明代",
+      "name_en": "Ming dynasty",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L430",
+      "location": "第7章，·中国：明代和清代",
+      "sentence_summary": "明代（1368—1644）装饰艺术尤受君王支持，官窑陶瓷多服务宫廷、少入贸易，工匠摒弃宋代单色瓷，形成后世所称「青花」风格。",
+      "description_zh": "明代（1368—1644年）是源文所述中国王朝。其装饰艺术尤其是陶瓷受到君王慷慨支持；官窑陶瓷生产更多服务于宫廷，较少进入贸易流通领域。陶瓷工匠谙熟装饰艺术以迎合宫廷趣味，因而摒弃了宋代的单色瓷。最流行的装饰需要结合釉，最终形成后世西方所知的「青花」风格（图7.16）。[S1，L430]",
+      "description_en": "The Ming dynasty (1368–1644) is the Chinese dynasty in the source whose decorative arts, especially ceramics, enjoyed lavish imperial support. Official kilns served the court rather than trade, and potters abandoned Song monochrome wares for ornament requiring glaze, producing what the West later called blue-and-white (fig. 7.16). [S1, L430]",
+      "source_context": "源文以明代官窑说明瓷器风格转向由宫廷趣味而非市场驱动。",
+      "gaps": "源文未给官窑数量、年号款与具体器型谱系。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "active_period",
+          "value": "1368—1644年。",
+          "span": "L430",
+          "claim": "源文括注起止年。",
+          "scope": "basic_fact",
+          "quote": "明代（1368—1644年）"
+        },
+        {
+          "name": "historical_context",
+          "value": "官窑陶瓷多服务宫廷、少入贸易；工匠摒弃宋代单色瓷，转向需施釉的青花装饰。",
+          "span": "L430",
+          "claim": "源文说明其陶瓷生产取向与风格转向。",
+          "scope": "source_claim",
+          "quote": "明代的官窑陶瓷生产更多服务于宫廷，较少进入贸易流通领域"
+        }
+      ]
+    },
+    {
+      "slug": "qing-dynasty",
+      "candidate_id": "qing-dynasty-polity",
+      "type": "polity",
+      "title": "清代",
+      "name_en": "Qing dynasty",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L432、L453",
+      "location": "第7章，·中国：明代和清代",
+      "sentence_summary": "清代1644年建立后青花瓷广泛流行于欧洲，陶瓷工匠建成精细生产流水线，较明代更易控制流程；为皇宫供家具的工坊由内务府管理。",
+      "description_zh": "清代是源文所述1644年建立的中国王朝。此后中国瓷器尤其是「青花瓷」开始广泛流行于欧洲。清代陶瓷工匠建成了精细的生产流水线，较明代前辈更易控制生产流程。为皇宫供应家具的工坊由内务府管理，源文称此部门与法国路易十四时期的哥白林厂作用类似。[S1，L432、L453]",
+      "description_en": "The Qing dynasty, established in 1644, is the Chinese dynasty in the source after which blue-and-white porcelain spread widely in Europe. Qing potters built fine production lines giving them better control than their Ming predecessors, and the workshops supplying the palace with furniture were managed by the Neiwufu, an office the source likens to the Gobelins under Louis XIV. [S1, L432, L453]",
+      "source_context": "源文以清代说明瓷器生产从宫廷服务转向出口规模化的阶段。",
+      "gaps": "源文未给清代终止年、内务府的建制沿革与流水线的人员配置。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "active_period",
+          "value": "1644年建立（源文未给终止年）。",
+          "span": "L432",
+          "claim": "源文给出建立年份。",
+          "scope": "basic_fact",
+          "quote": "1644年清朝建立之后"
+        },
+        {
+          "name": "historical_context",
+          "value": "青花瓷广泛流行于欧洲；陶瓷工匠建成精细生产流水线，较明代更易控制流程。",
+          "span": "L432",
+          "claim": "源文说明其瓷业的两点变化。",
+          "scope": "source_claim",
+          "quote": "清代的陶瓷工匠建成了精细的生产流水线，较他们的明代前辈更易控制生产流程"
+        },
+        {
+          "name": "governing_institutions",
+          "value": "为皇宫供应家具的工坊由内务府管理。",
+          "span": "L453",
+          "claim": "源文说明宫廷家具生产的管理机构。",
+          "scope": "source_claim",
+          "quote": "清代为皇宫供应家具的工坊由内务府管理"
+        }
+      ]
+    },
+    {
+      "slug": "blue-and-white-porcelain",
+      "candidate_id": "blue-and-white-porcelain-term",
+      "type": "term",
+      "title": "青花瓷",
+      "name_en": "blue-and-white porcelain",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L430、L432、L444",
+      "location": "第7章，·中国：明代和清代",
+      "sentence_summary": "青花是明代形成的釉下蓝彩装饰风格，蓝色颜料多来自波斯、发明受波斯陶瓷影响，清代后广泛流行于欧洲，装饰模块化并销往亚洲与近东。",
+      "description_zh": "青花瓷是源文所述明代形成的装饰风格，因流行装饰需结合釉而得名，为后世西方所知的「青花」。用于釉的蓝色颜料多来自波斯，中国青花瓷的发明一定程度上受波斯陶瓷风格影响。1644年清代建立后，青花瓷广泛流行于欧洲。景德镇完成制瓷后，大部分装饰交由专业工坊的艺术家完成，装饰位于器物正中，题材有限（树木、花草、亭阁、钓鱼、渔船或飞鸟），工匠把装饰模块以不同方式组合，印于盘、碗、杯上。除欧洲外还行销印度、暹罗、缅甸及波斯与近东，一些瓷器带阿拉伯铭文。[S1，L430、L432、L444]",
+      "description_en": "Blue-and-white is the Ming decorative idiom in the source, named for ornament fused with the glaze and later known in the West as blue-and-white. Its blue pigment came mostly from Persia and the invention owed something to Persian ceramic style; after 1644 it spread widely in Europe. At Jingdezhen decoration moved to specialist workshops, centered on the vessel with a limited repertoire — trees, flowers, pavilions, fishing, boats, birds — assembled as modules on plates, bowls, and cups, and exported to India, Siam, Burma, Persia, and the Near East. [S1, L430, L432, L444]",
+      "source_context": "源文以青花说明中国瓷器的跨文化来源（波斯釉料）与模块化装饰。",
+      "gaps": "源文未给钴料产地具体名称、烧成温度与断代分期；「一定程度上受波斯影响」为源文的程度保留表述。",
+      "confidence": "high",
+      "relations_note": "不建边：波斯陶瓷风格未建卡，`influences` 也不在 16 条谓词内。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "青花（源文称「为后世西方所知的『青花』风格」）。",
+          "span": "L430",
+          "claim": "源文给出风格名与其西传。",
+          "scope": "source_claim",
+          "quote": "这也最终形成了为后世西方所知的“青花”风格"
+        },
+        {
+          "name": "historical_context",
+          "value": "蓝色颜料多来自波斯；发明一定程度上受波斯陶瓷风格影响。",
+          "span": "L432",
+          "claim": "源文说明颜料来源与风格影响。",
+          "scope": "source_claim",
+          "quote": "用于釉的蓝色颜料多来自于波斯，中国“青花瓷”的发明一定程度上受到波斯陶瓷风格的影响"
+        },
+        {
+          "name": "characteristics",
+          "value": "装饰位于器物正中，题材有限，以模块方式组合印于盘碗杯。",
+          "span": "L444",
+          "claim": "源文说明装饰的位置与组合方式。",
+          "scope": "source_claim",
+          "quote": "工匠把装饰模块用不同方式组合在一起，印于盘子、碗和杯子上"
+        },
+        {
+          "name": "applications",
+          "value": "销往欧洲，以及印度、暹罗、缅甸、波斯与近东；部分带阿拉伯铭文。",
+          "span": "L444",
+          "claim": "源文列出销售范围与一处细节。",
+          "scope": "source_claim",
+          "quote": "中国还会把青花瓷销往印度、暹罗、缅甸等其他亚洲国家，以及波斯和近东地区，一些瓷器上则带有阿拉伯铭文"
+        }
+      ]
+    },
+    {
+      "slug": "jingdezhen",
+      "candidate_id": "jingdezhen-place",
+      "type": "place",
+      "title": "景德镇",
+      "name_en": "Jingdezhen",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L434",
+      "location": "第7章，·中国：明代和清代",
+      "sentence_summary": "景德镇位于江西省东北部，是当时中国最大的瓷器生产地，产量巨大并使瓷器在世界通称「china」；18世纪早期耶稣会传教士记载一件瓷器用工多达70人。",
+      "description_zh": "景德镇是源文所述位于江西省东北部的城市，为当时中国最大的瓷器生产地，生产了数量巨大并在日后被世界统称为「china」的瓷器。受益于模块化生产工艺，中国人将海量瓷器卖向欧洲，欧洲人第一次见识到中国的系列产品。18世纪早期一位耶稣会传教士记载，制作一件瓷器的工匠多达70人，每人仅负责流程中的一小部分，这种分工比同时期的欧洲细致得多。[S1，L434]",
+      "description_en": "Jingdezhen, in northeastern Jiangxi, is the largest porcelain-producing site in China in the source, its enormous output giving the world the word \"china\" for porcelain. Modular production let Chinese makers sell huge quantities to Europe, which encountered Chinese series products for the first time; an early eighteenth-century Jesuit recorded as many as seventy craftsmen per piece, each handling a small step — a division of labor far finer than in contemporary Europe. [S1, L434]",
+      "source_context": "源文以景德镇说明模块化与细密分工是量产的前提。",
+      "gaps": "源文未给窑数、官民窑比例与年产量；「70人」为传教士记载的转述，未注原文出处。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "administrative_context",
+          "value": "江西省东北部。",
+          "span": "L434",
+          "claim": "源文给出其位置。",
+          "scope": "source_claim",
+          "quote": "位于江西省东北部的景德镇"
+        },
+        {
+          "name": "historical_context",
+          "value": "当时中国最大的瓷器生产地，产量巨大，瓷器因此被世界通称「china」。",
+          "span": "L434",
+          "claim": "源文给出其产量地位与词源关联。",
+          "scope": "source_claim",
+          "quote": "是当时中国最大的瓷器生产地，这里生产了数量巨大并在日后被世界统称为“china”的瓷器"
+        },
+        {
+          "name": "associated_persons",
+          "value": "18世纪早期一位耶稣会传教士记载其分工：一件瓷器用工多达70人。",
+          "span": "L434",
+          "claim": "源文给出记载者身份与数字。",
+          "scope": "source_claim",
+          "quote": "18世纪早期的一位耶稣会传教士如此记载，制作一件瓷器的工匠多达70人"
+        }
+      ]
+    },
+    {
+      "slug": "neiwufu",
+      "candidate_id": "neiwufu-institution",
+      "type": "institution",
+      "title": "内务府",
+      "name_en": "Neiwufu",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L453",
+      "location": "第7章，·中国：明代和清代",
+      "sentence_summary": "内务府是清代管理为皇宫供应家具的工坊的机构，源文称其作用与法国路易十四时期的哥白林厂类似。",
+      "description_zh": "内务府是源文所述清代机构，管理为皇宫供应家具的工坊。源文称此部门与法国路易十四时期的哥白林厂作用类似。[S1，L453]",
+      "description_en": "The Neiwufu is the Qing office in the source that managed the workshops supplying furniture to the palace, an institution the source compares to the Gobelins under Louis XIV. [S1, L453]",
+      "source_context": "源文用内务府与哥白林厂的类比说明宫廷对奢侈品生产的直接管理跨文化存在。",
+      "gaps": "源文未给其建制年代、隶属关系与下辖工坊数量；「作用类似」是源文的类比，非制度同源。",
+      "confidence": "medium",
+      "relations_note": "不建边：与哥白林厂是类比，不是继承或隶属。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "内务府（源文未给满文或英文原名）。",
+          "span": "L453",
+          "claim": "源文给出机构名。",
+          "scope": "source_claim",
+          "quote": "清代为皇宫供应家具的工坊由内务府管理"
+        },
+        {
+          "name": "functions",
+          "value": "管理为皇宫供应家具的工坊。",
+          "span": "L453",
+          "claim": "源文说明其职能。",
+          "scope": "source_claim",
+          "quote": "清代为皇宫供应家具的工坊由内务府管理"
+        },
+        {
+          "name": "academic_significance",
+          "value": "源文称其与法国路易十四时期的哥白林厂作用类似。",
+          "span": "L453",
+          "claim": "源文给出跨文化类比。",
+          "scope": "interpretive_claim",
+          "quote": "此部门与法国路易十四时期的哥白林厂作用类似"
+        }
+      ]
+    },
+    {
+      "slug": "guanmao-chair",
+      "candidate_id": "guanmao-chair-term",
+      "type": "term",
+      "title": "官帽椅",
+      "name_en": "guanmaoyi",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L455、L449",
+      "location": "第7章，·中国：明代和清代",
+      "sentence_summary": "官帽椅是明清家具代表作，靠背上沿的水平横杆形似明代官员帽子的两翼，故名；有水平木座、竖直椅脚、略弧靠背与扶手，另有靠背为圆曲面的变体。",
+      "description_zh": "官帽椅是源文所述明清时代家具的杰出代表作。其靠背上沿的水平横杆形似明代官员帽子的两翼，因此得名（图7.17）。椅子有水平的木制座位、竖直的椅脚、略带弧度的靠背以及扶手；还有一种类似椅子，靠背换成圆形曲面。这种设计关注线条和平面，传达质朴与拒绝浮华的观念。[S1，L455、L449]",
+      "description_en": "The guanmaoyi (official's hat chair) is the outstanding Ming-Qing furniture type in the source, named because the horizontal bar along the top of its back resembles the wings of a Ming official's hat (fig. 7.17). It has a flat wooden seat, vertical legs, a slightly curved back, and arms; a variant replaces the back with a rounded curved surface. The design attends to line and plane and conveys plainness and a refusal of display. [S1, L455, L449]",
+      "source_context": "源文以官帽椅说明文人美学如何落在家具的比例与线脚上。",
+      "gaps": "源文未给尺寸、用材（硬木种类）与榫卯做法；图 7.17 只标年代1550—1600与收藏地。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "官帽椅（源文未给拼音或英文原名）。",
+          "span": "L455",
+          "claim": "源文给出名称。",
+          "scope": "source_claim",
+          "quote": "明清时代家具的杰出代表作是一种“官帽椅”"
+        },
+        {
+          "name": "definition",
+          "value": "靠背上沿水平横杆形似明代官员帽子两翼，因此得名。",
+          "span": "L455",
+          "claim": "源文说明命名由来。",
+          "scope": "source_claim",
+          "quote": "它的靠背上沿水平的横杆形似于明代官员帽子的两翼，并因此得名"
+        },
+        {
+          "name": "characteristics",
+          "value": "水平木座、竖直椅脚、略弧靠背与扶手；另有圆曲靠背的变体。",
+          "span": "L455",
+          "claim": "源文描述其构件。",
+          "scope": "source_claim",
+          "quote": "椅子有水平的木制座位，竖直的椅脚，带有略微弧度的靠背以及扶手"
+        },
+        {
+          "name": "examples",
+          "value": "图 7.17 明代座椅，中国，1550—1600年。",
+          "span": "L449",
+          "claim": "图注给出实例与年代。",
+          "scope": "source_claim",
+          "quote": "图 7.17: 明代座椅，中国，1550—1600 年。"
+        }
+      ]
+    },
+    {
+      "slug": "li-yu",
+      "candidate_id": "li-yu-person",
+      "type": "person",
+      "title": "李渔",
+      "name_en": "Li Yu",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L460、L462",
+      "location": "第7章，·中国：明代和清代",
+      "sentence_summary": "李渔（1611—1680）辞官后研究生活美学，在《闲情偶寄》中主张自然为美之源、装饰应常变、简朴而原创，并设想书桌与椅合成的「暖椅」。",
+      "description_zh": "李渔（1611—1680年）是源文所述明清时期最能代表文人对室内装饰与家具态度的人。他辞官转而追求美的哲学，在园艺、织物和家具制作上也有丰富经验。在《闲情偶寄》中，他认为自然是美的源头，受佛教影响而赞赏生活中的简单事物；提倡家居装饰的原创性，主张陈设应时常变更；追求简朴装饰，批评把家具和装饰塞满住所的人「将住所变成了商店」；并认为穷人只要把有用之物布置得当，也能与富裕之家的奢侈品相提并论。他也提倡实用性，设想了书桌与椅子合成的「暖椅」。[S1，L460、L462]",
+      "description_en": "Li Yu (1611–1680) is the figure who best represents the literati attitude to interiors and furniture in the source. Resigning office to pursue a philosophy of beauty, and experienced in gardening, textiles, and furniture making, he argued in Xianqing ouji that nature is the source of beauty, that furnishing should change often, that ornament should be plain and original, and that the poor can furnish well by arranging useful things properly; he also designed a \"warm chair\" combining desk and seat. [S1, L460, L462]",
+      "source_context": "源文以李渔说明与宫廷奢华相对立的文人审美，并给出具体的器物设计。",
+      "gaps": "源文未给其仕途经历细节与《闲情偶寄》的成书年；引文出自《器玩部》，译者注给出底本页码。",
+      "confidence": "high",
+      "relations_note": "李渔→《闲情偶寄》在源文以「在作品……中」表述，`creation` 的 range 含 publication，第 7 章关系层建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1611—1680年。",
+          "span": "L460",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "李渔（1611—1680年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "辞官研究生活美学；著《闲情偶寄》论室内装饰；主张自然、简朴、原创与常变。",
+          "span": "L460",
+          "claim": "源文概括其主张与著作。",
+          "scope": "source_claim",
+          "quote": "在作品《闲情偶寄》中，他对室内装饰表达了自己的看法"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "设计「暖椅」：书桌与椅组合，桌下置火盆或炭盘，侧有小门添炭，可用于床铺，加横杆可作轿。",
+          "span": "L462",
+          "claim": "源文说明其具体设计。",
+          "scope": "source_claim",
+          "quote": "他设想了一种由书桌和椅子组合成的“暖椅”"
+        }
+      ]
+    },
+    {
+      "slug": "xianqing-ouji",
+      "candidate_id": "xianqing-ouji-publication",
+      "type": "publication",
+      "title": "闲情偶寄",
+      "name_en": "Xianqing ouji",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L460、L462",
+      "location": "第7章，·中国：明代和清代",
+      "sentence_summary": "《闲情偶寄》是李渔论室内装饰与生活美学的著作，主张自然为美之源、陈设常变、简朴原创，并载「暖椅」的设计与一段自述器用合一的原文。",
+      "description_zh": "《闲情偶寄》是源文所述李渔的著作。李渔在其中对室内装饰表达看法：认为自然是美的源头，受佛教影响赞赏简单事物，提倡装饰原创性并主张陈设时常变更，追求简朴并批评把住所塞满装饰的人。该书《器玩部》有一段被源文整段引用的文字：「是身也，事也，床也，案也，轿也，炉也，薰笼也……总以一物焉代之。」译者注给出底本为浙江古籍出版社2000年版第194页。[S1，L460、L462]",
+      "description_en": "Xianqing ouji is Li Yu's work in the source, where he sets out his views on interior decoration: nature as the source of beauty, simplicity, originality, and frequent change, and criticism of those who stuff their houses with ornament. Its section on vessels and curiosities contains the passage the source quotes in full on the desk-bed-chair-stove combination, with a translator's note giving the 2000 Zhejiang Guji edition, p. 194. [S1, L460, L462]",
+      "source_context": "源文把该书作为文人室内美学的一手依据，并整段引用原文。",
+      "gaps": "源文未给成书年、卷数与版本谱系；引用段有译者注，属今人注释而非原文。",
+      "confidence": "high",
+      "relations_note": "李渔卡已承载 creator 语义，本卡不重复建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `author` 字段，创作者/委托关系只存在于关系层 `rel-li-yu-xianqing-ouji`（creation，inferred_attributive）；作者/委托人信息保留在描述、来源引文与登记表 instances 中。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《闲情偶寄》（源文未给拼音或英文名）。",
+          "span": "L460",
+          "claim": "源文给出书名。",
+          "scope": "entity_identity_only",
+          "quote": "在作品《闲情偶寄》中"
+        },
+        {
+          "name": "core_arguments",
+          "value": "自然为美之源；装饰应原创且常变；简朴；穷人亦可装饰房屋。",
+          "span": "L460",
+          "claim": "源文概括其主要观点。",
+          "scope": "source_claim",
+          "quote": "李渔提倡家居装饰的原创性，极力主张室内陈设应当时常变更"
+        },
+        {
+          "name": "contents",
+          "value": "含《器玩部》，载「暖椅」及器用合一的论述。",
+          "span": "L462",
+          "claim": "源文引用其《器玩部》原文。",
+          "scope": "source_claim",
+          "quote": "原文出自李渔《闲情偶寄·器玩部》"
+        }
+      ]
+    },
+    {
+      "slug": "warm-chair",
+      "candidate_id": "warm-chair-term",
+      "type": "term",
+      "title": "暖椅",
+      "name_en": "warm chair",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L462",
+      "location": "第7章，·中国：明代和清代",
+      "sentence_summary": "暖椅是李渔设想的书桌与椅子组合，桌下置火盆或炭盘以少量炭火取暖，桌侧小门便于添炭，亦可施于床铺，椅上加两横杆即成轿。",
+      "description_zh": "暖椅是源文所述李渔设想的书桌与椅子组合。书桌下面有火盆或可放置炭火的金属盘，用几块炭火即可保暖；桌子侧面有小门，方便书童添加木炭。这种组合还被用于床铺，椅子串上两根横杆还能变成一顶轿子。李渔在《闲情偶寄·器玩部》中以「是身也，事也，床也，案也，轿也，炉也，薰笼也……总以一物焉代之」概括这种一物多用的设计。[S1，L462]",
+      "description_en": "The warm chair is Li Yu's combination of desk and chair in the source: a brazier or charcoal pan under the desk warms with a few pieces of charcoal, a small side door lets an attendant add fuel, the same arrangement serves a bed, and two rods through the chair turn it into a sedan. In Xianqing ouji he sums this up as one object serving as body, work, bed, desk, sedan, stove, and warmer. [S1, L462]",
+      "source_context": "源文以暖椅说明李渔的实用性主张落在具体的一物多用构造上。",
+      "gaps": "源文未给尺寸、用材与制作图；「暖椅」为源文译名，未给中文原名。",
+      "confidence": "high",
+      "relations_note": "暖椅是李渔的设计设想，源文以「他设想了」表述；`creation` 的 range 含 work，但该器未作为实物作品存在，判证据不足，不建边，登记候选。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "书桌与椅子组合，桌下置火盆或炭盘取暖。",
+          "span": "L462",
+          "claim": "源文给出构造与取暖方式。",
+          "scope": "source_claim",
+          "quote": "他设想了一种由书桌和椅子组合成的“暖椅”，书桌下面有火盆或者可以放置炭火的金属盘"
+        },
+        {
+          "name": "characteristics",
+          "value": "桌侧小门便于添炭；可用于床铺；椅上串两根横杆可作轿。",
+          "span": "L462",
+          "claim": "源文说明三处可变换用法。",
+          "scope": "source_claim",
+          "quote": "桌子的侧面有小门，方便书童添加木炭"
+        },
+        {
+          "name": "source_interpretation",
+          "value": "李渔以「一物焉代之」概括其多功能，见《闲情偶寄·器玩部》。",
+          "span": "L462",
+          "claim": "源文引原文说明其设计观。",
+          "scope": "source_claim",
+          "quote": "总以一物焉代之"
+        }
+      ]
+    }
+  ]
+}

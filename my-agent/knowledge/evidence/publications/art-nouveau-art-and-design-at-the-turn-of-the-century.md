@@ -1,0 +1,11 @@
+# 证据表：《新艺术：世纪之交的艺术与设计》
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-art-nouveau-art-and-design-at-the-turn-of-the-century-001 | units/publications/art-nouveau-art-and-design-at-the-turn-of-the-century | title_original | world-design-history-ch12 | L758 | Art Nouveau: Art and Design at the Turn of the Century | entity_identity_only | book_world-design-history | — |
+| evd-art-nouveau-art-and-design-at-the-turn-of-the-century-002 | units/publications/art-nouveau-art-and-design-at-the-turn-of-the-century | publication_type | world-design-history-ch12 | L758 | Exh. Cat. | bibliographic_fact | book_world-design-history | — |
+| evd-art-nouveau-art-and-design-at-the-turn-of-the-century-003 | units/publications/art-nouveau-art-and-design-at-the-turn-of-the-century | publication_year | world-design-history-ch12 | L758 | 1972 (c. 1959) | bibliographic_fact | book_world-design-history | — |
+| evd-art-nouveau-art-and-design-at-the-turn-of-the-century-004 | units/publications/art-nouveau-art-and-design-at-the-turn-of-the-century | publication_place | world-design-history-ch12 | L758 | New York: Museum of Modern Art | bibliographic_fact | book_world-design-history | — |
+| evd-art-nouveau-art-and-design-at-the-turn-of-the-century-005 | units/publications/art-nouveau-art-and-design-at-the-turn-of-the-century | publisher | world-design-history-ch12 | L758 | Museum of Modern Art, 1972 | bibliographic_fact | book_world-design-history | — |
+| evd-art-nouveau-art-and-design-at-the-turn-of-the-century-006 | units/publications/art-nouveau-art-and-design-at-the-turn-of-the-century | chicago_citation | world-design-history-ch12 | L758 | Selz, Peter and Mildred Constantine, eds. Art Nouveau: Art and Design at the Turn of the Century. Exh. Cat. New York: Museum of Modern Art, 1972 (c. 1959). | bibliographic_fact | book_world-design-history | — |
+| evd-art-nouveau-art-and-design-at-the-turn-of-the-century-007 | units/publications/art-nouveau-art-and-design-at-the-turn-of-the-century | bibliographic_boundary | world-design-history-ch12 | L758 | 1972 (c. 1959) | bibliographic_fact | book_world-design-history | — |

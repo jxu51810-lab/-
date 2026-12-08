@@ -1,0 +1,209 @@
+{
+  "cards": [
+    {
+      "slug": "ahiram-sarcophagus",
+      "candidate_id": "ahiram-sarcophagus-work",
+      "type": "work",
+      "title": "比布鲁斯国王阿希雷姆石棺（图2.06）",
+      "name_en": "Sarcophagus of King Ahiram of Byblos",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L119、L124",
+      "location": "第2章，腓尼基，图2.06与阿希雷姆石棺段落",
+      "sentence_summary": "图2.06为比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文；图注称公元前10世纪，正文称铭文可追溯至公元前11世纪。",
+      "description_zh": "图2.06所示为比布鲁斯国王阿希雷姆的石棺，石灰岩制，刻有腓尼基铭文。图注将石棺定为公元前10世纪，正文则称现存最早的腓尼基字母雕刻于此、可追溯至公元前11世纪；卡片并列保留两个年代。[S1，L119、L124]",
+      "description_en": "Fig. 2.06 shows the limestone sarcophagus of King Ahiram of Byblos, bearing a Phoenician inscription. The caption dates it to the tenth century BCE, while the text says the earliest surviving Phoenician alphabet inscription on it dates to the eleventh century BCE; both dates are retained. [S1, L119, L124]",
+      "source_context": "源文用该石棺说明腓尼基字母的最早实物例证；图注另给石棺年代与图源。",
+      "gaps": "馆藏号、尺寸、铭文释读与出土记录未载；图注与正文年代不一致。",
+      "confidence": "low",
+      "conflicts": "图注称公元前10世纪；正文称石棺铭文可追溯至公元前11世纪。",
+      "relations_note": "暂无正式关系；与阿希雷姆、腓尼基字母等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "比布鲁斯国王阿希雷姆石棺（图2.06，描述性题名）",
+          "span": "L119",
+          "claim": "图2.06所示为比布鲁斯国王阿希雷姆石棺。",
+          "scope": "basic_fact",
+          "quote": "图 2.06：比布鲁斯国王阿希雷姆石棺"
+        },
+        {
+          "name": "date",
+          "value": "公元前10世纪（图注）；正文称铭文可追溯至公元前11世纪。",
+          "span": "L119",
+          "claim": "图注将石棺定为公元前10世纪。",
+          "scope": "basic_fact",
+          "quote": "石灰岩制，刻有腓尼基铭文，公元前 10 世纪"
+        },
+        {
+          "name": "material_medium",
+          "value": "石灰岩",
+          "span": "L119",
+          "claim": "石棺材质为石灰岩。",
+          "scope": "basic_fact",
+          "quote": "石灰岩制，刻有腓尼基铭文"
+        },
+        {
+          "name": "visual_features",
+          "value": "刻有腓尼基铭文；正文称其为现存最早的腓尼基字母雕刻。",
+          "span": "L124",
+          "claim": "石棺上刻有现存最早的腓尼基字母铭文。",
+          "scope": "source_claim",
+          "quote": "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上"
+        },
+        {
+          "name": "collection",
+          "value": "未载（图源：The Art Archive/Alamy）",
+          "span": "L119",
+          "claim": "图注只给图源 The Art Archive/Alamy，未给馆藏。",
+          "scope": "basic_fact",
+          "quote": "版权信息：The Art Archive/Alamy"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "图2.06所示单件石棺；馆藏号与尺寸未载；图注年代与正文年代不一致。",
+          "span": "L124",
+          "claim": "正文将石棺铭文年代定在公元前11世纪，与图注的公元前10世纪不同。",
+          "scope": "source_claim",
+          "quote": "它可以追溯到公元前11世纪（图2.06）"
+        }
+      ]
+    },
+    {
+      "slug": "tutankhamen-throne",
+      "candidate_id": "tutankhamen-throne-work",
+      "type": "work",
+      "title": "图坦卡蒙木质王座",
+      "name_en": "Tutankhamen's wooden throne",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L148",
+      "location": "第2章，埃及，图坦卡蒙陵墓与家具段落",
+      "sentence_summary": "图坦卡蒙陵墓出土的木质王座，饰有叙事性绘画、法老与王后浮雕、眼镜蛇神与狮头狮腿装饰。",
+      "description_zh": "图坦卡蒙木质王座出土于其陵墓，木质，饰有丰富的叙事性绘画；椅背有法老与王后的浮雕，扶手为镂空眼镜蛇神，前端饰狮头与狮腿熊爪。源文认为这些装饰强化了王座的王权象征。[S1，L148]",
+      "description_en": "Tutankhamen's wooden throne came from his tomb. It is decorated with narrative paintings, a relief of the pharaoh and queen on the back, openwork cobra deities on the arms, and lion heads and legs at the front. The source reads these as reinforcing the throne's royal symbolism. [S1, L148]",
+      "source_context": "源文在讨论埃及皇室家具的象征性时描述该王座；随葬语境与来世信仰一并出现。",
+      "gaps": "尺寸、制作年代、馆藏号与具体工艺未载；图像象征意义为源文解释。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与图坦卡蒙、埃及皇室家具等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "图坦卡蒙木质王座（描述性题名）",
+          "span": "L148",
+          "claim": "图坦卡蒙陵墓中有一件木质王座。",
+          "scope": "basic_fact",
+          "quote": "他的木质王座，饰以丰富的叙事性绘画（彩图3）"
+        },
+        {
+          "name": "material_medium",
+          "value": "木质",
+          "span": "L148",
+          "claim": "王座为木质。",
+          "scope": "basic_fact",
+          "quote": "他的木质王座"
+        },
+        {
+          "name": "visual_features",
+          "value": "叙事性绘画；椅背法老与王后浮雕；扶手镂空眼镜蛇神；前端狮头与狮腿熊爪。",
+          "span": "L148",
+          "claim": "王座饰有叙事绘画、法老与王后浮雕、眼镜蛇神以及狮头狮腿装饰。",
+          "scope": "basic_fact",
+          "quote": "椅靠背装饰着华丽灿烂的法老和王后的浮雕象。王座扶手为镂空雕刻的眼镜蛇神的形象"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "法老与王后、眼镜蛇神、狮。",
+          "span": "L148",
+          "claim": "王座装饰表现法老、王后、眼镜蛇神与狮。",
+          "scope": "source_claim",
+          "quote": "在王座扶手前端装饰着狮头和狮腿熊爪"
+        },
+        {
+          "name": "collection",
+          "value": "未载（出自图坦卡蒙陵墓）",
+          "span": "L148",
+          "claim": "王座出自图坦卡蒙陵墓，馆藏号未载。",
+          "scope": "basic_fact",
+          "quote": "于1922年发现的图坦卡蒙陵墓中满是家具和其他物品"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "图坦卡蒙陵墓出土的单件王座；尺寸、制作年代与馆藏号未载。",
+          "span": "L148",
+          "claim": "源文只描述这一件王座，未给尺寸、年代或馆藏号。",
+          "scope": "source_claim",
+          "quote": "精致的装饰既有叙事性又包含象征性，暗示着它作为国王身份的标志且超越普通人的重要性"
+        }
+      ]
+    },
+    {
+      "slug": "harvester-vase",
+      "candidate_id": "harvester-vase-work",
+      "type": "work",
+      "title": "丰收者陶罐（the Harvester Vase）",
+      "name_en": "The Harvester Vase",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L171",
+      "location": "第2章，爱琴海文明，米诺斯雕刻与陶器段落",
+      "sentence_summary": "约公元前1500年的滑石“丰收者陶罐”，蛋状容器，浮雕描绘丰收游行。",
+      "description_zh": "“丰收者陶罐”（the Harvester Vase）是约公元前1500年由滑石制成的蛋状容器，形似古希腊角状杯；罐身浮雕描绘人们庆祝季节性大事，如丰收时的喧闹游行。[S1，L171]",
+      "description_en": "The Harvester Vase is an egg-shaped vessel made of steatite around 1500 BCE, comparable to a Greek rhyton; its relief depicts people celebrating a seasonal event, such as a noisy harvest procession. [S1, L171]",
+      "source_context": "源文在说明米诺斯雕刻家使用装饰性石材制作礼器时举出该罐。",
+      "gaps": "尺寸、馆藏号、出土记录与具体制作工艺未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与米诺斯文明、卡马瑞斯陶器等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "丰收者陶罐（the Harvester Vase）",
+          "span": "L171",
+          "claim": "该器物名为“丰收者陶罐”（the Harvester Vase）。",
+          "scope": "basic_fact",
+          "quote": "“丰收者陶罐”（the Harvester Vase）"
+        },
+        {
+          "name": "date",
+          "value": "约公元前1500年",
+          "span": "L171",
+          "claim": "该罐约制于公元前1500年。",
+          "scope": "basic_fact",
+          "quote": "约公元前1500年由滑石制成的“丰收者陶罐”（the Harvester Vase）"
+        },
+        {
+          "name": "material_medium",
+          "value": "滑石",
+          "span": "L171",
+          "claim": "该罐由滑石制成。",
+          "scope": "basic_fact",
+          "quote": "由滑石制成的“丰收者陶罐”"
+        },
+        {
+          "name": "visual_features",
+          "value": "蛋状容器，类似古希腊角状杯；浮雕描绘丰收游行。",
+          "span": "L171",
+          "claim": "该罐为蛋状容器，形似古希腊角状杯，并有丰收游行浮雕。",
+          "scope": "basic_fact",
+          "quote": "这是一个类似于“古希腊角状杯”的蛋状容器"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "人们庆祝季节性大事，如丰收时的喧闹游行。",
+          "span": "L171",
+          "claim": "罐身表现人们庆祝季节性大事，例如丰收游行。",
+          "scope": "source_claim",
+          "quote": "上面描绘着人们庆祝季节性大事件，比如丰收时喧闹的游行场景"
+        },
+        {
+          "name": "collection",
+          "value": "未载",
+          "span": "L171",
+          "claim": "源文未给该罐的馆藏。",
+          "scope": "entity_identity_only",
+          "quote": "其中约公元前1500年由滑石制成的“丰收者陶罐”（the Harvester Vase）就是例证"
+        }
+      ]
+    }
+  ]
+}

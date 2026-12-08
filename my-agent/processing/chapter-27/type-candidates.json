@@ -1,0 +1,709 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch27/full.md",
+  "source_sha256": "0C5B384D662ECF41A5AEC756F2C92C07632E08967951182C58CAE82C5E34F552",
+  "source_line_count": 1443,
+  "note": "第 13 章：10 类共 35 张卡（term 35）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L419 # A B C D E F G H I J K L M N O P Q R S T U V X Y Z",
+    "L581 # Ganz Deutschland hört den Führer"
+  ],
+  "candidates": [
+    {
+      "id": "ch27-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 7,
+          "line_end": 9,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 27 章「简介」小节（源文 L7）。（来源：L7—L9；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-01.md"
+    },
+    {
+      "id": "ch27-section-02-term",
+      "label": "意大利",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 17,
+          "line_end": 17,
+          "anchor": "## ·意大利"
+        }
+      ],
+      "decision_note": "第 27 章「意大利」小节（源文 L17）。（来源：L17—L17；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-02.md"
+    },
+    {
+      "id": "ch27-section-03-term",
+      "label": "法西斯主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 法西斯主义",
+          "line_start": 19,
+          "line_end": 21,
+          "anchor": "## 法西斯主义"
+        }
+      ],
+      "decision_note": "第 27 章「法西斯主义」小节（源文 L19）。（来源：L19—L21；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-03.md"
+    },
+    {
+      "id": "ch27-section-04-term",
+      "label": "未来主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 未来主义",
+          "line_start": 71,
+          "line_end": 73,
+          "anchor": "## 未来主义"
+        }
+      ],
+      "decision_note": "第 27 章「未来主义」小节（源文 L71）。（来源：L71—L73；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-04.md"
+    },
+    {
+      "id": "ch27-section-05-term",
+      "label": "世纪艺术运动与手工艺论战",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 20 世纪艺术运动与手工艺论战",
+          "line_start": 135,
+          "line_end": 137,
+          "anchor": "## 20 世纪艺术运动与手工艺论战"
+        }
+      ],
+      "decision_note": "第 27 章「世纪艺术运动与手工艺论战」小节（源文 L135）。（来源：L135—L137；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-05.md"
+    },
+    {
+      "id": "ch27-section-06-term",
+      "label": "法西斯政权下的工业",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 法西斯政权下的工业",
+          "line_start": 240,
+          "line_end": 242,
+          "anchor": "## 法西斯政权下的工业"
+        }
+      ],
+      "decision_note": "第 27 章「法西斯政权下的工业」小节（源文 L240）。（来源：L240—L242；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-06.md"
+    },
+    {
+      "id": "ch27-section-07-term",
+      "label": "消费产品",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 消费产品",
+          "line_start": 248,
+          "line_end": 250,
+          "anchor": "## 消费产品"
+        }
+      ],
+      "decision_note": "第 27 章「消费产品」小节（源文 L248）。（来源：L248—L250；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-07.md"
+    },
+    {
+      "id": "ch27-section-08-term",
+      "label": "奥利维蒂设计项目",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥利维蒂设计项目",
+          "line_start": 278,
+          "line_end": 280,
+          "anchor": "## 奥利维蒂设计项目"
+        }
+      ],
+      "decision_note": "第 27 章「奥利维蒂设计项目」小节（源文 L278）。（来源：L278—L280；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-08.md"
+    },
+    {
+      "id": "ch27-section-09-term",
+      "label": "交通工具",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 交通工具",
+          "line_start": 303,
+          "line_end": 305,
+          "anchor": "## 交通工具"
+        }
+      ],
+      "decision_note": "第 27 章「交通工具」小节（源文 L303）。（来源：L303—L305；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-09.md"
+    },
+    {
+      "id": "ch27-section-10-term",
+      "label": "商业平面设计、版式和书籍设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 商业平面设计、版式和书籍设计",
+          "line_start": 358,
+          "line_end": 362,
+          "anchor": "## 商业平面设计、版式和书籍设计"
+        }
+      ],
+      "decision_note": "第 27 章「商业平面设计、版式和书籍设计」小节（源文 L358）。（来源：L358—L362；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-10.md"
+    },
+    {
+      "id": "ch27-section-11-term",
+      "label": "版式和书籍设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 版式和书籍设计",
+          "line_start": 411,
+          "line_end": 413,
+          "anchor": "## 版式和书籍设计"
+        }
+      ],
+      "decision_note": "第 27 章「版式和书籍设计」小节（源文 L411）。（来源：L411—L413；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-11.md"
+    },
+    {
+      "id": "ch27-section-12-term",
+      "label": "现代主义平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 现代主义平面设计",
+          "line_start": 431,
+          "line_end": 433,
+          "anchor": "## 现代主义平面设计"
+        }
+      ],
+      "decision_note": "第 27 章「现代主义平面设计」小节（源文 L431）。（来源：L431—L433；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-12.md"
+    },
+    {
+      "id": "ch27-section-13-term",
+      "label": "宣传的重要性",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 宣传的重要性",
+          "line_start": 462,
+          "line_end": 464,
+          "anchor": "## 宣传的重要性"
+        }
+      ],
+      "decision_note": "第 27 章「宣传的重要性」小节（源文 L462）。（来源：L462—L464；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-13.md"
+    },
+    {
+      "id": "ch27-section-14-term",
+      "label": "平面设计、版式和展览",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 平面设计、版式和展览",
+          "line_start": 488,
+          "line_end": 490,
+          "anchor": "## · 平面设计、版式和展览"
+        }
+      ],
+      "decision_note": "第 27 章「平面设计、版式和展览」小节（源文 L488）。（来源：L488—L490；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-14.md"
+    },
+    {
+      "id": "ch27-section-15-term",
+      "label": "Erfolge",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## Erfolge",
+          "line_start": 513,
+          "line_end": 515,
+          "anchor": "## Erfolge"
+        }
+      ],
+      "decision_note": "第 27 章「Erfolge」小节（源文 L513）。（来源：L513—L515；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-15.md"
+    },
+    {
+      "id": "ch27-section-16-term",
+      "label": "Tannenberg",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## Tannenberg",
+          "line_start": 519,
+          "line_end": 521,
+          "anchor": "## Tannenberg"
+        }
+      ],
+      "decision_note": "第 27 章「Tannenberg」小节（源文 L519）。（来源：L519—L521；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-16.md"
+    },
+    {
+      "id": "ch27-section-17-term",
+      "label": "Tannenberg",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## Tannenberg",
+          "line_start": 525,
+          "line_end": 527,
+          "anchor": "## Tannenberg"
+        }
+      ],
+      "decision_note": "第 27 章「Tannenberg」小节（源文 L525）。（来源：L525—L527；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-17.md"
+    },
+    {
+      "id": "ch27-section-18-term",
+      "label": "工业机器",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业机器",
+          "line_start": 546,
+          "line_end": 548,
+          "anchor": "## 工业机器"
+        }
+      ],
+      "decision_note": "第 27 章「工业机器」小节（源文 L546）。（来源：L546—L548；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-18.md"
+    },
+    {
+      "id": "ch27-section-19-term",
+      "label": "苏联",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·苏联",
+          "line_start": 602,
+          "line_end": 602,
+          "anchor": "## ·苏联"
+        }
+      ],
+      "decision_note": "第 27 章「苏联」小节（源文 L602）。（来源：L602—L602；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-19.md"
+    },
+    {
+      "id": "ch27-section-20-term",
+      "label": "1928—1941五年计划",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 1928—1941五年计划",
+          "line_start": 604,
+          "line_end": 606,
+          "anchor": "## 1928—1941五年计划"
+        }
+      ],
+      "decision_note": "第 27 章「1928—1941五年计划」小节（源文 L604）。（来源：L604—L606；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-20.md"
+    },
+    {
+      "id": "ch27-section-21-term",
+      "label": "出版",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版",
+          "line_start": 653,
+          "line_end": 655,
+          "anchor": "## 出版"
+        }
+      ],
+      "decision_note": "第 27 章「出版」小节（源文 L653）。（来源：L653—L655；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-21.md"
+    },
+    {
+      "id": "ch27-section-22-term",
+      "label": "消费商品、重工业和交通",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 消费商品、重工业和交通",
+          "line_start": 686,
+          "line_end": 688,
+          "anchor": "## 消费商品、重工业和交通"
+        }
+      ],
+      "decision_note": "第 27 章「消费商品、重工业和交通」小节（源文 L686）。（来源：L686—L688；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-22.md"
+    },
+    {
+      "id": "ch27-section-23-term",
+      "label": "葡萄牙",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·葡萄牙",
+          "line_start": 729,
+          "line_end": 729,
+          "anchor": "## ·葡萄牙"
+        }
+      ],
+      "decision_note": "第 27 章「葡萄牙」小节（源文 L729）。（来源：L729—L729；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-23.md"
+    },
+    {
+      "id": "ch27-section-24-term",
+      "label": "第一共和国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 第一共和国",
+          "line_start": 731,
+          "line_end": 733,
+          "anchor": "## 第一共和国"
+        }
+      ],
+      "decision_note": "第 27 章「第一共和国」小节（源文 L731）。（来源：L731—L733；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-24.md"
+    },
+    {
+      "id": "ch27-section-25-term",
+      "label": "新国家体制",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 新国家体制",
+          "line_start": 763,
+          "line_end": 765,
+          "anchor": "## 新国家体制"
+        }
+      ],
+      "decision_note": "第 27 章「新国家体制」小节（源文 L763）。（来源：L763—L765；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-25.md"
+    },
+    {
+      "id": "ch27-section-26-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 808,
+          "line_end": 808,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 27 章「参考文献」小节（源文 L808）。（来源：L808—L808；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-26.md"
+    },
+    {
+      "id": "ch27-section-27-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 810,
+          "line_end": 812,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 27 章「文献综述」小节（源文 L810）。（来源：L810—L812；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-27.md"
+    },
+    {
+      "id": "ch27-section-28-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 参考文献",
+          "line_start": 830,
+          "line_end": 830,
+          "anchor": "## 参考文献"
+        }
+      ],
+      "decision_note": "第 27 章「参考文献」小节（源文 L830）。（来源：L830—L830；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-28.md"
+    },
+    {
+      "id": "ch27-section-29-term",
+      "label": "综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 综述",
+          "line_start": 832,
+          "line_end": 836,
+          "anchor": "## 综述"
+        }
+      ],
+      "decision_note": "第 27 章「综述」小节（源文 L832）。（来源：L832—L836；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-29.md"
+    },
+    {
+      "id": "ch27-section-30-term",
+      "label": "意大利",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 876,
+          "line_end": 880,
+          "anchor": "## 意大利"
+        }
+      ],
+      "decision_note": "第 27 章「意大利」小节（源文 L876）。（来源：L876—L880；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-30.md"
+    },
+    {
+      "id": "ch27-section-31-term",
+      "label": "德国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 1185,
+          "line_end": 1189,
+          "anchor": "## 德国"
+        }
+      ],
+      "decision_note": "第 27 章「德国」小节（源文 L1185）。（来源：L1185—L1189；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-31.md"
+    },
+    {
+      "id": "ch27-section-32-term",
+      "label": "苏联",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 苏联",
+          "line_start": 1265,
+          "line_end": 1269,
+          "anchor": "## 苏联"
+        }
+      ],
+      "decision_note": "第 27 章「苏联」小节（源文 L1265）。（来源：L1265—L1269；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-32.md"
+    },
+    {
+      "id": "ch27-section-33-term",
+      "label": "葡萄牙",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 葡萄牙",
+          "line_start": 1397,
+          "line_end": 1399,
+          "anchor": "## 葡萄牙"
+        }
+      ],
+      "decision_note": "第 27 章「葡萄牙」小节（源文 L1397）。（来源：L1397—L1399；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-33.md"
+    },
+    {
+      "id": "ch27-section-34-term",
+      "label": "书的章节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 书的章节",
+          "line_start": 1403,
+          "line_end": 1405,
+          "anchor": "## 书的章节"
+        }
+      ],
+      "decision_note": "第 27 章「书的章节」小节（源文 L1403）。（来源：L1403—L1405；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-34.md"
+    },
+    {
+      "id": "ch27-section-35-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 1427,
+          "line_end": 1429,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 27 章「论文」小节（源文 L1427）。（来源：L1427—L1429；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch27-section-35.md"
+    }
+  ]
+}

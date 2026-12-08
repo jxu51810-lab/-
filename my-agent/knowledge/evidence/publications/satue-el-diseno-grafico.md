@@ -1,0 +1,10 @@
+# 证据表：El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-satue-el-diseno-grafico-001 | units/publications/satue-el-diseno-grafico | title_original | world-design-history-ch15 | L587 | Satue, Enric. El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días. Madrid: Alianza Editorial, 1988. | bibliographic_fact | book_world-design-history | — |
+| evd-satue-el-diseno-grafico-002 | units/publications/satue-el-diseno-grafico | publication_type | world-design-history-ch15 | L587 | Satue, Enric. El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días. Madrid: Alianza Editorial, 1988. | entity_identity_only | book_world-design-history | — |
+| evd-satue-el-diseno-grafico-003 | units/publications/satue-el-diseno-grafico | chicago_citation | world-design-history-ch15 | L587 | Satue, Enric. El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días. Madrid: Alianza Editorial, 1988. | bibliographic_fact | book_world-design-history | — |
+| evd-satue-el-diseno-grafico-004 | units/publications/satue-el-diseno-grafico | bibliographic_boundary | world-design-history-ch15 | L587 | Satue, Enric. El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días. Madrid: Alianza Editorial, 1988. | entity_identity_only | book_world-design-history | — |
+| evd-satue-el-diseno-grafico-005 | units/publications/satue-el-diseno-grafico | publisher | world-design-history-ch15 | L587 | Satue, Enric. El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días. Madrid: Alianza Editorial, 1988. | bibliographic_fact | book_world-design-history | — |
+| evd-satue-el-diseno-grafico-006 | units/publications/satue-el-diseno-grafico | publication_year | world-design-history-ch15 | L587 | Satue, Enric. El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días. Madrid: Alianza Editorial, 1988. | bibliographic_fact | book_world-design-history | — |

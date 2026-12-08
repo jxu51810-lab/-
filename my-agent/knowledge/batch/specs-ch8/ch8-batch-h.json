@@ -1,0 +1,965 @@
+{
+  "batch": "ch8-H",
+  "cards": [
+    {
+      "slug": "eli-whitney",
+      "candidate_id": "eli-whitney-person",
+      "type": "person",
+      "title": "伊莱·惠特尼",
+      "name_en": "Eli Whitney",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L715、L717、L729、L731",
+      "location": "第8章，`## ·北美殖民地和美国`（L697）",
+      "sentence_summary": "惠特尼（1765—1825）是耶鲁毕业生，1793 年发明轧棉机，1798 年以通用部件为美军造枪，其方法后称「美国制造系统」。",
+      "description_zh": "伊莱·惠特尼（Eli Whitney，1765—1825 年）代表源文所说的「新的发明家群体」：既不是未经学校教育的发明者，也不是专业工程师。他毕业于耶鲁大学，在南方游历中接触棉花生产技术；1793 年发明轧棉机，随后申请专利并开办专门工厂，但设计易被仿制，专利权不止一次受侵犯。1798 年他收到两年内为美国陆军提供一万支步枪的大合同，设计出使非熟练工也能制造精度可控部件的机械工具，并重新设计步枪、规划各阶段流程、改良部件制造、购置或设计铣床等装置。源文对其「首创性」保持谨慎：他并不是第一位推行零件标准化的人（1729 年左右瑞典钟表制造已用可更换部件，1782 年左右法国枪械商布兰克也用了类似方法）。[S1，L715、L717、L729、L731]",
+      "description_en": "Eli Whitney (1765–1825) represents the source's 'new inventor' — neither unschooled tinkerer nor professional engineer. A Yale graduate who encountered cotton technology in the South, he invented the cotton gin in 1793, patented it and built a factory, but the design was easily copied and his patent repeatedly infringed. In 1798 he contracted to deliver 10,000 muskets in two years, devising machinery that let unskilled workers make parts to controlled accuracy. The source is careful about priority: he was not the first to standardise parts.",
+      "source_context": "美国段的第一位人物，其轧棉机与造枪分别对应「农业」与「军工」两条线。",
+      "gaps": "源文未给其出生地、家庭、耶鲁毕业年份与工厂地点；「新的发明家群体」是源文的分类，不是史学定论。",
+      "confidence": "medium",
+      "relations_note": "源文明写「发明轧棉机」「开办了一家专门生产轧棉机的工厂」，前者属 `creation`（person → work/term），后者属创办机构；建边时逐条判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Eli Whitney",
+          "span": "L715",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "伊莱·惠特尼（Eli Whitney, 1765—1825年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1765—1825 年",
+          "span": "L715",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Eli Whitney, 1765—1825年"
+        },
+        {
+          "name": "education",
+          "value": "毕业于耶鲁大学",
+          "span": "L715",
+          "claim": "源文给出学历。",
+          "scope": "source_claim",
+          "quote": "在从耶鲁大学毕业后在南方的游历中，惠特尼接触了棉花生产技术"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1793 年发明轧棉机；1798 年起以通用部件为美军造枪；铣床等装置",
+          "span": "L717",
+          "claim": "源文给出年份与两类贡献。",
+          "scope": "source_claim",
+          "quote": "惠特尼轧棉机发明于1793年"
+        },
+        {
+          "name": "research_boundary",
+          "value": "并非第一位推行零件标准化者：1729 年瑞典钟表、1782 年布兰克步枪已用类似方法",
+          "span": "L729",
+          "claim": "源文明确否认其首创性。",
+          "scope": "source_claim",
+          "quote": "他并不是第一位在制造业中推行零件标准化的人物"
+        }
+      ]
+    },
+    {
+      "slug": "cotton-gin",
+      "candidate_id": "cotton-gin-term",
+      "type": "term",
+      "title": "轧棉机",
+      "name_en": "Cotton gin",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L710、L717",
+      "location": "第8章，`## ·北美殖民地和美国`，棉花段",
+      "sentence_summary": "轧棉机是惠特尼 1793 年的发明，以带弯钩的旋转圆筒分离棉纤维与棉籽，可人力、水力或蒸汽驱动，极大提升棉花生产效率。",
+      "description_zh": "轧棉机在源文中是惠特尼 1793 年的发明，外形如同盒子：内含一个带数百个金属丝弯钩的旋转圆筒，用以分离棉纤维与棉花籽；另有一块带窄槽的金属板，在棉纤维通过时剥离棉籽。它可依靠人力、水力或蒸汽驱动，源文称其「内部精巧而外形毫无吸引力」。效果是极大提升棉花生产效率，满足美国本土需求并为英国供应四分之三的棉花用量；繁荣的棉花经济「刺激了奴隶制的复苏」，使之存续到 1865 年宪法修正案解放奴隶。图 8.20 标注为「伊莱·惠特尼，轧棉机，1793 年」。[S1，L717、L710]",
+      "description_en": "The cotton gin, Whitney's 1793 invention, is a box-like machine: a revolving cylinder with hundreds of wire hooks separates fibre from seed, while a slotted metal plate strips the seed as the fibre passes. It could be worked by hand, water or steam, was 'ingenious inside and wholly unattractive outside', and greatly raised output, supplying three-quarters of Britain's cotton. The boom, the source says, revived slavery until the 1865 amendment.",
+      "source_context": "美国段的技术起点，同时引出奴隶制这一制度后果。",
+      "gaps": "源文未给尺寸、产量（磅/日）、专利号与锯片规格；「四分之三」为源文数据，未注年份。",
+      "confidence": "medium",
+      "relations_note": "发明者→器物（term），谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "轧棉机",
+          "span": "L717",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "惠特尼轧棉机发明于1793年"
+        },
+        {
+          "name": "proposed_by",
+          "value": "伊莱·惠特尼",
+          "span": "L717",
+          "claim": "源文点明发明者。",
+          "scope": "source_claim",
+          "quote": "在发明轧棉机后，惠特尼申请了专利"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1793 年",
+          "span": "L717",
+          "claim": "源文给出年份。",
+          "scope": "source_claim",
+          "quote": "发明于1793年"
+        },
+        {
+          "name": "characteristics",
+          "value": "旋转圆筒带数百金属丝弯钩分离纤维；带窄槽金属板剥离棉籽",
+          "span": "L717",
+          "claim": "源文给出结构与原理。",
+          "scope": "source_claim",
+          "quote": "内含一个带有数百个金属丝弯钩的旋转圆筒用以分离棉纤维和棉花籽"
+        },
+        {
+          "name": "technical_specification",
+          "value": "人力、水力或蒸汽",
+          "span": "L717",
+          "claim": "源文给出三种动力。",
+          "scope": "source_claim",
+          "quote": "这种轧棉机可以依靠人力、水力或蒸汽驱动"
+        },
+        {
+          "name": "historical_context",
+          "value": "极大提升效率；刺激奴隶制复苏至 1865 年",
+          "span": "L717",
+          "claim": "源文给出技术与社会两层后果。",
+          "scope": "source_claim",
+          "quote": "繁荣的棉花经济刺激了奴隶制的复苏，并使之作为合理的制度存活到了1865年"
+        }
+      ]
+    },
+    {
+      "slug": "american-system-of-manufacture",
+      "candidate_id": "american-system-of-manufacture-term",
+      "type": "term",
+      "title": "美国制造系统",
+      "name_en": "American system of manufacture",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L731",
+      "location": "第8章，`## ·北美殖民地和美国`，造枪段",
+      "sentence_summary": "「美国制造系统」是以通用零部件制造的方法，由惠特尼实践、亨利·克莱命名，源文强调其先行者另有其人。",
+      "description_zh": "「美国制造系统」（American system of manufacture）在源文中指「使用通用零部件制造的方法」。其技术前提是可替换部件：惠特尼设计机械工具，使非熟练工也能制造精度可控的特定部件，部分部件通用于各式步枪，可在生产与更换中任意替换——但源文立即限定：他应用的可替代部件数量有限，精度也不完全一致，且并非第一位推行零件标准化者（1729 年左右瑞典钟表制造、1782 年左右法国枪械商布兰克都已使用类似方法）。该名词由政治家亨利·克莱创造，他希望「词条包含更为广泛的意义」：把具有相同公共诉求的国民群体的资本与资源集中起来，建设一个自上而下的完整产业。[S1，L729、L731]",
+      "description_en": "The American system of manufacture is the general-purpose-parts method. Its premise is interchangeability: Whitney's machinery let unskilled workers make controlled-accuracy parts, some common to all muskets and replaceable in service — though the source limits the claim, noting few such parts, imperfect accuracy, and earlier precedents in Swedish clocks (c. 1729) and Blanc's muskets (c. 1782). The name was coined by Henry Clay, who wanted it to mean something wider: pooling national capital and resources to build a complete industry from the top down.",
+      "source_context": "把「造枪」这件事提升为一种生产体制，后文特里、柯尔特都挂在这条线上。",
+      "gaps": "源文未给该系统的技术标准、机床清单与传播路径；「克莱希望词条包含更广泛意义」未给其原话。",
+      "confidence": "medium",
+      "relations_note": "源文以「后来被称为」描述命名，克莱与该概念的关系不是创作器物，`creation` 不适用，不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "American system of manufacture",
+          "span": "L731",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "“美国制造系统”（American system of manufacture）"
+        },
+        {
+          "name": "definition",
+          "value": "以通用（可替换）零部件制造产品的方法",
+          "span": "L731",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "这种使用通用 零部件制造的方法后来被称为“美国制造系统”"
+        },
+        {
+          "name": "proposed_by",
+          "value": "名词由政治家亨利·克莱创造；实践以惠特尼为代表",
+          "span": "L731",
+          "claim": "源文区分命名者与实践者。",
+          "scope": "source_claim",
+          "quote": "而创造该名词的政治家亨利·克莱（Henry Clay）希望词条包含更为广泛的意义"
+        },
+        {
+          "name": "characteristics",
+          "value": "可替换部件；机械工具使非熟练工制造精度可控部件",
+          "span": "L729",
+          "claim": "源文给出技术前提。",
+          "scope": "source_claim",
+          "quote": "他设计了一种机械工具可以使非熟练工制造出精度可控的特定部件"
+        },
+        {
+          "name": "scope_note",
+          "value": "惠特尼的可替换部件数量有限、精度不一致，且非首创",
+          "span": "L729",
+          "claim": "源文对「首创」作限定。",
+          "scope": "source_claim",
+          "quote": "然而，惠特尼应用的可替代部件数量有限，而且其精度并不是完全一致"
+        }
+      ]
+    },
+    {
+      "slug": "honore-blanc",
+      "candidate_id": "honore-blanc-person",
+      "type": "person",
+      "title": "霍诺拉·布兰克",
+      "name_en": "Honoré Blanc",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L729",
+      "location": "第8章，`## ·北美殖民地和美国`，造枪段",
+      "sentence_summary": "布兰克（1736—1801）是法国枪械制造商，1782 年左右已用可替换部件方法生产步枪，早于惠特尼。",
+      "description_zh": "霍诺拉·布兰克（Honoré Blanc，1736—1801 年）在源文中作为「零件标准化并非惠特尼首创」的证据出现：1782 年左右，这位法国枪械制造商「使用了类似方法生产步枪」。源文未给其工场、方法与产量。[S1，L729]",
+      "description_en": "Honoré Blanc (1736–1801), a French gunmaker, appears as evidence that standardised parts were not Whitney's invention: around 1782 he used a similar method to make muskets. Workshop, method and output are not described.",
+      "source_context": "作为「先行者」出现，功能是给惠特尼的首创性设边界。",
+      "gaps": "无工场、方法细节、产量与传播情况。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Honoré Blanc",
+          "span": "L729",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "霍诺拉·布兰克（Honoré Blanc, 1736—1801年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1736—1801 年",
+          "span": "L729",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Honoré Blanc, 1736—1801年"
+        },
+        {
+          "name": "occupation",
+          "value": "法国枪械制造商",
+          "span": "L729",
+          "claim": "源文给出职业与国别。",
+          "scope": "source_claim",
+          "quote": "一名法国枪械制造商霍诺拉·布兰克"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1782 年左右以类似可替换部件方法生产步枪",
+          "span": "L729",
+          "claim": "源文给出年份与方法。",
+          "scope": "source_claim",
+          "quote": "1782年左右，一名法国枪械制造商霍诺拉·布兰克（Honoré Blanc, 1736—1801年）使用了类似方法生产步枪"
+        }
+      ]
+    },
+    {
+      "slug": "eli-terry",
+      "candidate_id": "eli-terry-person",
+      "type": "person",
+      "title": "伊莱·特里",
+      "name_en": "Eli Terry",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L733",
+      "location": "第8章，`## ·北美殖民地和美国`，钟表段",
+      "sentence_summary": "特里（1772—1852）是新英格兰钟表制造商，1814 年以可更换部件与机械化完善木质座钟生产，年产量达一万至一万二千件。",
+      "description_zh": "伊莱·特里（Eli Terry，1772—1852 年）是「另一位美国新英格兰人」。他 1807 年成立合伙企业完成 4,000 件黄铜钟表的大订单，1810 年完成；随后独自经营，1814 年通过利用可更换部件与机械化技术完善木质座钟生产，产量最终达到每年 10,000 至 12,000 件。[S1，L733]",
+      "description_en": "Eli Terry (1772–1852), a New England clockmaker, formed a partnership in 1807 to fill an order for 4,000 brass clocks, completed in 1810; working alone from 1814 he perfected wooden shelf-clock production with interchangeable parts and machinery, reaching 10,000–12,000 a year.",
+      "source_context": "把「美国制造系统」从军械扩展到民用品。",
+      "gaps": "源文未给厂址、机芯结构、售价与专利。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Eli Terry",
+          "span": "L733",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "伊莱·特里（Eli Terry, 1772—1852年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1772—1852 年",
+          "span": "L733",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Eli Terry, 1772—1852年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1807—1810 年完成 4,000 件黄铜钟订单；1814 年完善木质座钟机械化生产",
+          "span": "L733",
+          "claim": "源文给出年份与产量。",
+          "scope": "source_claim",
+          "quote": "他通过利用可更换部件和机械化技术完善了木质座钟的生产"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "年产量 10,000—12,000 件",
+          "span": "L733",
+          "claim": "源文给出产量。",
+          "scope": "source_claim",
+          "quote": "最终，他的产量达到了每年10,000至12,000件"
+        }
+      ]
+    },
+    {
+      "slug": "samuel-colt",
+      "candidate_id": "samuel-colt-person",
+      "type": "person",
+      "title": "萨缪尔·柯尔特",
+      "name_en": "Samuel Colt",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L735",
+      "location": "第8章，`## ·北美殖民地和美国`，武器段",
+      "sentence_summary": "柯尔特（1814—1862）改良通用零部件生产，其左轮手枪获美国政府 1,000 支订单，1855 年建成世界最大私人武器厂。",
+      "description_zh": "萨缪尔·柯尔特（Samuel Colt，1814—1862 年）是武器制造商，继续改良通用零部件生产系统。其产品是左轮手枪，弹药转轮在击发后自动旋转。第一单手工制作的生意失败，但左轮手枪在佛罗里达与德克萨斯对抗土著人的战斗中有效，促使美国政府订购 1,000 支，给了他购买机械、恢复经营的资金。源文记其制造流程包含超过 1,400 件机械工具协同运作，1855 年因此建成「世界上最大的私人武器制造厂」。[S1，L735]",
+      "description_en": "Samuel Colt (1814–1862), arms maker, further developed the interchangeable-parts system for a revolver whose cylinder indexes after each shot. His first hand-made venture failed, but the weapon's success against Native Americans in Florida and Texas brought a government order for 1,000, funding machinery; by 1855 his works, coordinating over 1,400 machine tools, was the world's largest private arms factory.",
+      "source_context": "美国段的最后一环，把「标准化」推到极限规模。",
+      "gaps": "源文未给厂址（未提哈特福德）、雇工数与产量；「世界最大」为源文判断。",
+      "confidence": "medium",
+      "relations_note": "源文以「他的产品是一种左轮手枪」关联人与器物，属创作语义但未用创作动词，建边时须谨慎；本卡不预判。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Samuel Colt",
+          "span": "L735",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "萨缪尔·柯尔特（Samuel Colt, 1814—1862年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1814—1862 年",
+          "span": "L735",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Samuel Colt, 1814—1862年"
+        },
+        {
+          "name": "occupation",
+          "value": "武器制造商",
+          "span": "L735",
+          "claim": "源文给出职业。",
+          "scope": "source_claim",
+          "quote": "武器制造商萨缪尔·柯尔特"
+        },
+        {
+          "name": "major_contributions",
+          "value": "改良通用零部件生产；制造流程含 1,400 余件机械工具；1855 年建成世界最大私人武器厂",
+          "span": "L735",
+          "claim": "源文给出规模与年份。",
+          "scope": "source_claim",
+          "quote": "其制造流程包含了超过1,400件机械工具的协同运作；1855年，他因此建成了世界上最大的私人武器制造厂"
+        }
+      ]
+    },
+    {
+      "slug": "colt-revolver",
+      "candidate_id": "colt-revolver-work",
+      "type": "work",
+      "title": "柯尔特左轮手枪",
+      "name_en": "Colt revolver",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L719、L725、L735",
+      "location": "第8章，`## ·北美殖民地和美国`，武器段",
+      "sentence_summary": "柯尔特左轮手枪的弹药转轮在击发后自动旋转，图 8.21 标注为 1840 年，曾获美国政府 1,000 支订单。",
+      "description_zh": "柯尔特左轮手枪在源文中是柯尔特的产品，特征是「弹药转轮在击发后自动旋转」（图 8.21）。它在佛罗里达与德克萨斯对抗土著人的战斗中「十分有效」，促使美国政府订购 1,000 支，为柯尔特提供了购买大规模生产机械的资金。图 8.21 标注为「萨缪尔·柯尔特，左轮手枪，1840 年」，书影标题作「THE COLT BREECH-LOADING REVOLVER.」（L719）。[S1，L735、L719、L725]",
+      "description_en": "The Colt revolver, whose cylinder indexes automatically after firing, proved effective against Native Americans in Florida and Texas, bringing a government order for 1,000 that funded machinery. Figure 8.21 dates it 1840; the plate is captioned 'THE COLT BREECH-LOADING REVOLVER.'",
+      "source_context": "美国段唯一的兵器器物例证。",
+      "gaps": "源文未给口径、装弹数、击发机构细节；书影标题作「后膛装填」（breech-loading）而正文未提装填方式，本库并列照录不调和。",
+      "confidence": "medium",
+      "relations_note": "源文以「他的产品是一种左轮手枪」关联，属创作者语义但未见创作动词，建边时须谨慎。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "THE COLT BREECH-LOADING REVOLVER",
+          "span": "L719",
+          "claim": "书影标题给出英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "THE COLT BREECH-LOADING REVOLVER."
+        },
+        {
+          "name": "date",
+          "value": "1840 年（图注）",
+          "span": "L725",
+          "claim": "图注给出年代。",
+          "scope": "bibliographic_fact",
+          "quote": "1840 年"
+        },
+        {
+          "name": "design_analysis",
+          "value": "弹药转轮在击发后自动旋转",
+          "span": "L735",
+          "claim": "源文给出核心机构。",
+          "scope": "source_claim",
+          "quote": "其弹药转轮在击发后自动旋转"
+        },
+        {
+          "name": "cultural_context",
+          "value": "因战场有效，美国政府订购 1,000 支",
+          "span": "L735",
+          "claim": "源文给出采购量。",
+          "scope": "source_claim",
+          "quote": "这促使美国政府向他订购了1,000支手枪"
+        }
+      ]
+    },
+    {
+      "slug": "cyrus-mccormick",
+      "candidate_id": "cyrus-mccormick-person",
+      "type": "person",
+      "title": "赛勒斯·麦克尔米克",
+      "name_en": "Cyrus McCormick",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L739、L741、L749",
+      "location": "第8章，`## ·北美殖民地和美国`，农机段",
+      "sentence_summary": "麦克尔米克（1809—1884）1834 年为自己的收割机申请专利，因愿意合作改进而胜出，1847 年在芝加哥建厂，首年售出 800 台。",
+      "description_zh": "赛勒斯·麦克尔米克（源文拼作 Cyrus McCormicj，1809—1884 年）与奥贝德·赫西分别于 1833 年和 1834 年独立生产相互竞争的收割机，他于次年为自己的型号申请专利。双方在市场上激烈竞争，麦克尔米克因「愿意与其他发明者合作改进机械」而最终胜出，赫西则固执己见不愿改动设计。1847 年他在芝加哥开设工厂，第一年售出 800 台。源文另记他在销售与生产上都是创新者：控制工厂组织架构，并利用广告、公共展览、产品保单与信用拓展促进销售；收割机使农民能扩大两倍多种植面积。[S1，L739、L741]",
+      "description_en": "Cyrus McCormick (spelled 'McCormicj' in the source; 1809–1884) and Obed Hussey produced rival reapers in 1833 and 1834, McCormick patenting his the next year. He prevailed because he would collaborate on improvements while Hussey would not; in 1847 he opened a Chicago factory and sold 800 machines the first year. He also innovated in selling — advertising, exhibitions, warranties, credit — and the reaper let farmers more than double their acreage.",
+      "source_context": "农机段的胜者，与赫西构成「合作 vs 固执」的对照。",
+      "gaps": "源文未给工厂规模、售价、专利号；名字拼作 McCormicj（通行 McCormick），本库照录并注明。",
+      "confidence": "medium",
+      "relations_note": "源文明写「为自己的收割机型号申请了专利」，属创作语义但对象是 term 级器物，`creation` 的 range 只到 work/publication，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Cyrus McCormicj（源文拼写；通行为 McCormick）",
+          "span": "L739",
+          "claim": "源文给出拼写，与通行拼法不同。",
+          "scope": "entity_identity_only",
+          "quote": "赛勒斯·麦克尔米克（Cyrus McCormicj, 1809—1884年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1809—1884 年",
+          "span": "L739",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Cyrus McCormicj, 1809—1884年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1834 年为收割机申请专利；1847 年在芝加哥建厂，首年售 800 台",
+          "span": "L739",
+          "claim": "源文给出年份与销量。",
+          "scope": "source_claim",
+          "quote": "1847年，麦克尔米克在芝加哥开设了一间工厂，第一年就卖出了800台收割机"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "愿意与其他发明者合作改进机械",
+          "span": "L739",
+          "claim": "源文给出胜出原因。",
+          "scope": "source_claim",
+          "quote": "麦克尔米克由于愿意与其他发明者合作改进机械而最终胜出"
+        },
+        {
+          "name": "business_practice",
+          "value": "广告、公共展览、产品保单、信用拓展",
+          "span": "L741",
+          "claim": "源文列出四种手段。",
+          "scope": "source_claim",
+          "quote": "他还利用广告、公共展览、产品保单以及信用拓展等方式来促进销售量增长"
+        }
+      ]
+    },
+    {
+      "slug": "grain-reaper",
+      "candidate_id": "grain-reaper-term",
+      "type": "term",
+      "title": "谷物收割机",
+      "name_en": "Grain reaper",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L739、L741",
+      "location": "第8章，`## ·北美殖民地和美国`，农机段",
+      "sentence_summary": "谷物收割机是比铸铁犁更省劳动力的农机，赫西与麦克尔米克 1833、1834 年各自独立生产，可使种植面积扩大两倍多。",
+      "description_zh": "谷物收割机在源文中是「一种更为节省劳动力的机器」，用于解决南方奴隶区以外农业劳动力短缺的问题。奥贝德·赫西与赛勒斯·麦克尔米克分别于 1833 年和 1834 年独立生产相互竞争的产品；赫西的收割机 1833 年在俄亥俄州首次试验，麦克尔米克次年申请专利（图 8.22 标注为 1831 年）。源文记其效果：收割机节省大量劳动力，使农民能够扩大两倍多的种植面积。[S1，L739、L741、L749]",
+      "description_en": "The grain reaper, a more labour-saving machine than the cast-iron plough, addressed farm labour shortages outside the slave South. Hussey and McCormick produced rival machines in 1833 and 1834 — Hussey's first tested in Ohio, McCormick's patented the next year (fig. 8.22 is dated 1831). It let farmers more than double their acreage.",
+      "source_context": "与轧棉机构成「两种节省劳动力的机器」，但社会后果相反。",
+      "gaps": "源文未给机型结构、割幅、动力（马力／人力）与价格；图注年代 1831 与正文 1834 不一致，本库并列照录。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "谷物收割机",
+          "span": "L739",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "而谷物收割机是一种更为节省劳动力的机器"
+        },
+        {
+          "name": "proposed_by",
+          "value": "奥贝德·赫西（1833）、赛勒斯·麦克尔米克（1834）",
+          "span": "L739",
+          "claim": "源文给出两人与年份。",
+          "scope": "source_claim",
+          "quote": "都分别于1833年和1834年独立生产了相互竞争的收割机产品"
+        },
+        {
+          "name": "historical_context",
+          "value": "节省大量劳动力，使农民扩大两倍多种植面积",
+          "span": "L741",
+          "claim": "源文给出效果。",
+          "scope": "source_claim",
+          "quote": "使得农民能够扩大两倍多的种植面积"
+        },
+        {
+          "name": "examples",
+          "value": "图 8.22：麦克尔米克，谷物收割机，1831 年",
+          "span": "L749",
+          "claim": "图注给出图号、作者与年代（与正文年份不一致）。",
+          "scope": "bibliographic_fact",
+          "quote": "图8.22：赛勒斯·麦克尔米克，谷物收割机，1831年。"
+        }
+      ]
+    },
+    {
+      "slug": "robert-fulton",
+      "candidate_id": "robert-fulton-person",
+      "type": "person",
+      "title": "罗伯特·富尔顿",
+      "name_en": "Robert Fulton",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L757",
+      "location": "第8章，`## ·北美殖民地和美国`，蒸汽船段",
+      "sentence_summary": "富尔顿（1765—1815）是美国艺术家与发明家，1807 年造出第一艘商用蒸汽轮船「克莱蒙特号」，32 小时从纽约到奥尔巴尼。",
+      "description_zh": "罗伯特·富尔顿（Robert Fulton，1765—1815 年）在源文中是「美国艺术家和发明家」，1807 年成功设计出第一艘商用蒸汽轮船——该船与当时美国建造的其他船只一样，针对内河航运而非远洋运输。他曾涉足潜水艇设计，游历英国后对船舶制造产生兴趣；第一艘船依靠法国制造的蒸汽机驱动、船舷一侧安装明轮，随后迅速改良为两侧明轮，并使用瓦特与博尔顿制造的大型蒸汽机。「克莱蒙特号」从纽约出发，用 32 小时抵达奥尔巴尼，而单桅帆船需四天。[S1，L757]",
+      "description_en": "Robert Fulton (1765–1815), American artist and inventor, designed the first commercially successful steamboat in 1807 — like other American vessels built for river rather than ocean service. Having worked on submarines, he took up shipbuilding after travelling in Britain; his first boat used a French engine and a single side paddlewheel, soon changed to two wheels and a large Watt and Boulton engine. The Clermont ran New York to Albany in 32 hours against four days under sail.",
+      "source_context": "美国段的技术高点，与布鲁内尔的「大西方号」形成内河／远洋的分工。",
+      "gaps": "源文未给船体尺寸、吨位、锅炉压力与票价；「第一艘商用」是源文的判断。",
+      "confidence": "medium",
+      "relations_note": "源文明写「成功设计出第一艘商用蒸汽轮船」，属 `creation`（person → work）可承接形状；建边时判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Robert Fulton",
+          "span": "L757",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "罗伯特·富尔顿（Robert Fulton, 1765—1815年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1765—1815 年",
+          "span": "L757",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Robert Fulton, 1765—1815年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家、发明家",
+          "span": "L757",
+          "claim": "源文给出双重身份。",
+          "scope": "source_claim",
+          "quote": "美国艺术家和发明家罗伯特·富尔顿"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1807 年设计第一艘商用蒸汽轮船；「克莱蒙特号」32 小时抵奥尔巴尼",
+          "span": "L757",
+          "claim": "源文给出年份与航程数据。",
+          "scope": "source_claim",
+          "quote": "成功设计出第一艘商用蒸汽轮船"
+        }
+      ]
+    },
+    {
+      "slug": "clermont",
+      "candidate_id": "clermont-work",
+      "type": "work",
+      "title": "克莱蒙特号",
+      "name_en": "Clermont",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L757、L763",
+      "location": "第8章，`## ·北美殖民地和美国`，蒸汽船段",
+      "sentence_summary": "「克莱蒙特号」是富尔顿 1807 年前后的蒸汽轮船，两侧明轮、瓦特与博尔顿蒸汽机，32 小时从纽约抵奥尔巴尼。",
+      "description_zh": "「克莱蒙特号」（Clermont）在源文中是富尔顿的蒸汽轮船：两侧明轮、使用詹姆斯·瓦特与马修·博尔顿制造的大型蒸汽机作为动力源；从纽约出发用 32 小时抵达奥尔巴尼（Albany），比单桅帆船的四天明显更快。图 8.23 标注为「罗伯特·富尔顿，『克莱蒙特号』，蒸汽轮船，约 1807 年」。[S1，L757、L763]",
+      "description_en": "The Clermont, Fulton's steamboat, had two side paddlewheels and a large Watt and Boulton engine, running New York to Albany in 32 hours where a sloop took four days. Figure 8.23 dates it about 1807.",
+      "source_context": "美国段唯一的船舶器物例证。",
+      "gaps": "源文未给船长、吨位、载客量与锅炉参数；图注作「约 1807 年」，正文作 1807 年。",
+      "confidence": "medium",
+      "relations_note": "源文以「富尔顿的『克莱蒙特号』」表示所属，属创作语义；建边时判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Clermont",
+          "span": "L757",
+          "claim": "源文给出英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "富尔顿的“克莱蒙特号”（Clermont）"
+        },
+        {
+          "name": "date",
+          "value": "约 1807 年",
+          "span": "L763",
+          "claim": "图注给出年代。",
+          "scope": "bibliographic_fact",
+          "quote": "图 8.23：罗伯特·富尔顿，“克莱蒙特号”，蒸汽轮船，约 1807 年"
+        },
+        {
+          "name": "design_analysis",
+          "value": "两侧明轮；瓦特与博尔顿制造的大型蒸汽机",
+          "span": "L757",
+          "claim": "源文给出推进方式与动力源。",
+          "scope": "source_claim",
+          "quote": "并使用詹姆斯·瓦特和马修·博尔顿制造的大型蒸汽机作为动力输出源"
+        },
+        {
+          "name": "technical_specification",
+          "value": "32 小时自纽约抵奥尔巴尼，单桅帆船需四天",
+          "span": "L757",
+          "claim": "源文给出对比数据。",
+          "scope": "source_claim",
+          "quote": "用了32个小时抵达奥尔巴尼（Albany），比单桅帆船航行同样的路程需要四天时间明显快很多"
+        }
+      ]
+    },
+    {
+      "slug": "us-patent-act-1790",
+      "candidate_id": "us-patent-act-1790-event",
+      "type": "event",
+      "title": "1790 年美国第一部专利法",
+      "name_en": "United States Patent Act of 1790",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L715",
+      "location": "第8章，`## ·北美殖民地和美国`，发明制度段",
+      "sentence_summary": "1790 年美国颁布第一部专利法，目的是保护发明者及其设计，源文把它视为「发明作为企业行为」价值的制度确认。",
+      "description_zh": "1790 年美国第一部专利法的颁布在源文中是一个制度节点：它「巩固了」新政府对发明创造作为企业行为之价值的重视，「该法的目的就是为了保护发明者及其设计」。源文把它放在惠特尼登场之前，作为「新发明家群体」出现的制度前提。[S1，L715]",
+      "description_en": "The 1790 Patent Act is the institutional node: it consolidated the new government's recognition of invention as enterprise, its purpose being to protect inventors and their designs. The source places it just before Whitney as the precondition for a new kind of inventor.",
+      "source_context": "美国段的制度起点，与英国的艺术协会奖励、法国的博览会评奖形成三种激励方式。",
+      "gaps": "源文未给法案的起草者、审查程序、有效年限与首件专利；「第一部」为源文表述。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "United States Patent Act（源文只给中文「美国第一部专利法」）",
+          "span": "L715",
+          "claim": "源文只给中文名。",
+          "scope": "interpretive_claim",
+          "quote": "1790年美国第一部专利法的颁布"
+        },
+        {
+          "name": "date_range",
+          "value": "1790 年",
+          "span": "L715",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1790年美国第一部专利法的颁布"
+        },
+        {
+          "name": "cause",
+          "value": "发明创造作为企业行为的价值受到新政府重视",
+          "span": "L715",
+          "claim": "源文给出背景。",
+          "scope": "source_claim",
+          "quote": "发明创造作为一种企业行为，其价值受到新政府的重视"
+        },
+        {
+          "name": "result",
+          "value": "以法律保护发明者及其设计",
+          "span": "L715",
+          "claim": "源文给出立法目的。",
+          "scope": "source_claim",
+          "quote": "该法的目的就是为了保护发明者及其设计"
+        }
+      ]
+    },
+    {
+      "slug": "william-dunlap",
+      "candidate_id": "william-dunlap-person",
+      "type": "person",
+      "title": "威廉·邓拉普",
+      "name_en": "William Dunlap",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L771、L783? ",
+      "location": "第8章，`## ·北美殖民地和美国`，设计概念段",
+      "sentence_summary": "邓拉普 1834 年出版《美国设计艺术的起源与发展史》，源文引其论断说明「设计」概念在机械艺术与美学融合中形成。",
+      "description_zh": "威廉·邓拉普（源文拼作 Willian Dunlap）在源文中以 1834 年《美国设计艺术的起源与发展史》（History of the Rise and Progress of the Arts of Design in the United States）的作者身份出现。源文引其论断作为「设计」概念界定的证据：「画师、雕塑师、雕刻师和建筑师将知晓自己在机械艺术发展的义务，而机械师将会因意识到自己协助艺术设计达到了目前的完美状态而感到高兴。」[S1，L771]",
+      "description_en": "William Dunlap (spelled 'Willian' in the source) appears as author of the 1834 History of the Rise and Progress of the Arts of Design in the United States, quoted to show how the concept of design was forming at the meeting of mechanical art and aesthetics.",
+      "source_context": "美国段的收束，把「发明」转化为「设计」这一概念问题。",
+      "gaps": "源文未给其生卒年、职业与著作篇幅；名字拼作 Willian（通行 William），本库照录并注明。",
+      "confidence": "medium",
+      "relations_note": "作者→著作，`creation`（person → publication）可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Willian Dunlap（源文拼写；通行为 William）",
+          "span": "L771",
+          "claim": "源文给出拼写。",
+          "scope": "entity_identity_only",
+          "quote": "威廉·邓拉普（Willian Dunlap）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1834 年出版《美国设计艺术的起源与发展史》",
+          "span": "L771",
+          "claim": "源文给出书名与年份。",
+          "scope": "source_claim",
+          "quote": "在其1834年出版的《美国设计艺术的起源与发展史》"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "画师、雕塑师、雕刻师、建筑师与机械师在「艺术设计」上互为义务",
+          "span": "L771",
+          "claim": "源文引其原话（中译）。",
+          "scope": "source_claim",
+          "quote": "画师、雕塑师、雕刻师和建筑师将知晓自己在机械艺术发展的义务"
+        }
+      ]
+    },
+    {
+      "slug": "ho-for-kansas",
+      "candidate_id": "ho-for-kansas-work",
+      "type": "work",
+      "title": "冲向堪萨斯（单面广告传单）",
+      "name_en": "Ho for Kansas",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L779、L783",
+      "location": "第8章，`## 传单、海报与木制活字`（L773）",
+      "sentence_summary": "《冲向堪萨斯》是本杰明·辛格尔顿 1878 年的单面广告传单，书影标题即「Ho for Kansas!」，被视为传单排版杂乱的例证。",
+      "description_zh": "《冲向堪萨斯》（Ho for Kansas）是源文所举的传单例证：图注记为「本杰明·辛格尔顿（Benjamin Singleton），《冲向堪萨斯》，单面广告传单，1878 年」，书影排字标题为 `# Ho for Kansas!`（L779），正文为招募移民前往美国西南部土地的文字。源文用它说明 19 世纪早期传单的排版问题：插图多为库存刻板或已有图案翻版，倾向使用特粗体，排版布局「经常杂乱无章」（图 8.24）。[S1，L783、L775、L779]",
+      "description_en": "Ho for Kansas is the handbill reproduced as fig. 8.24, captioned as Benjamin Singleton's single-sheet advertisement of 1878, its letterpress title reading 'Ho for Kansas!' and its text recruiting settlers for south-western lands. The source uses such bills to show how early nineteenth-century job printing mixed stock cuts, extra-bold types and chaotic layout.",
+      "source_context": "传单段的图例，与其后的木活字段构成「问题—解决」关系。",
+      "gaps": "源文未给印量、印刷所与尺寸；书影正文（L781）为英文 OCR，错拼较多，本卡不引用其文字作事实来源。",
+      "confidence": "medium",
+      "relations_note": "图注把传单归于辛格尔顿，属创作／署名语义；源文未用创作动词，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Ho for Kansas",
+          "span": "L779",
+          "claim": "书影标题给出英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "Ho for Kansas!"
+        },
+        {
+          "name": "date",
+          "value": "1878 年",
+          "span": "L783",
+          "claim": "图注给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "单面广告传单，1878年"
+        },
+        {
+          "name": "format",
+          "value": "单面广告传单",
+          "span": "L783",
+          "claim": "图注给出形制。",
+          "scope": "bibliographic_fact",
+          "quote": "单面广告传单"
+        },
+        {
+          "name": "visual_features",
+          "value": "传单倾向特粗体、排版杂乱，与库存刻板混用",
+          "span": "L775",
+          "claim": "源文给出该类传单的通病。",
+          "scope": "source_claim",
+          "quote": "这些传单倾向于使用特粗体，但排版布局经常杂乱无章"
+        }
+      ]
+    },
+    {
+      "slug": "wood-type",
+      "candidate_id": "wood-type-term",
+      "type": "term",
+      "title": "木刻活字",
+      "name_en": "Wood type",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L786、L788、L800、L804",
+      "location": "第8章，`## 传单、海报与木制活字`",
+      "sentence_summary": "木刻活字不是新发明，19 世纪的创新在于可大规模生产，从而做出任何字号，使超大型户外海报成为现实。",
+      "description_zh": "木刻活字在源文中被明确区分了「旧」与「新」：它本身不是创新，15 世纪木版图书中就有类似运用、早于活字印刷；19 世纪的创新之处在于「能够被大规模地生产出来」。其效果是打破金属浇铸活字的字号局限，几乎可制作任何字号的活字，令改变户外广告形式的超大型海报印刷成为现实；大型木刻活字还能通过缩小插图与字体的尺寸差异来增强海报视觉效果。威尔斯列举其较金属活字的优点：更廉价、更耐久、更为精准。[S1，L786、L788、L800]",
+      "description_en": "Wood type is explicitly divided in the source into old and new: it was no innovation in itself — fifteenth-century blockbooks used the like before movable type — but nineteenth-century production scaled it up, freeing type from the size limits of metal casting and making enormous posters possible. Wells listed its advantages: cheaper, more durable, more accurate.",
+      "source_context": "本节标题所指的工艺，是「海报时代」的物质前提。",
+      "gaps": "源文未给木材种类、字坯厚度、雕刻工具（除侧边剉铣机与比例画图仪）与字号体系。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "木刻活字",
+          "span": "L786",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "世纪早期木刻活字的发展则是排版领域的一项重大进步"
+        },
+        {
+          "name": "characteristics",
+          "value": "可制作几乎任何字号；可大规模生产",
+          "span": "L786",
+          "claim": "源文给出两项特征。",
+          "scope": "source_claim",
+          "quote": "木制活字的生产打破了金属浇铸活字的局限性，并且几乎可以制作出任何字号的活字"
+        },
+        {
+          "name": "applications",
+          "value": "超大型户外海报；降低插图与字体的尺寸差异",
+          "span": "L786",
+          "claim": "源文给出两种效果。",
+          "scope": "source_claim",
+          "quote": "这还令改变户外广告形式的超大型海报印刷成为现实"
+        },
+        {
+          "name": "technical_specification",
+          "value": "更廉价、更耐久、更为精准（威尔斯所列）",
+          "span": "L800",
+          "claim": "源文引威尔斯的比较。",
+          "scope": "source_claim",
+          "quote": "威尔斯列举了木刻活字较金属活字的优点：更廉价、更耐久、更为精准"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "15 世纪木版图书已有类似运用，早于活字印刷",
+          "span": "L788",
+          "claim": "源文给出历史前例。",
+          "scope": "source_claim",
+          "quote": "15世纪的木版图书中就有类似运用，早于活字印刷"
+        }
+      ]
+    },
+    {
+      "slug": "darius-wells",
+      "candidate_id": "darius-wells-person",
+      "type": "person",
+      "title": "达利斯·威尔斯",
+      "name_en": "Darius Wells",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L788、L800",
+      "location": "第8章，`## 传单、海报与木制活字`",
+      "sentence_summary": "威尔斯（1800—1875）是纽约的木活字雕刻师，1828 年出版已知第一份木刻活字目录，并与莱文沃斯的比例画图仪结合实现规模化。",
+      "description_zh": "达利斯·威尔斯（Darius Wells，1800—1875 年）是纽约的木活字制造者，自视为「活字雕刻师」，1828 年出版了「历史上已知的第一份木刻活字目录」。他最初自行雕刻活字；当他发明的侧边剉铣机与威廉·莱文沃斯 1834 年引入的比例画图仪结合后，人们可以制造规格统一的字母活字并较快生产，操作工把字模从雕版上切下的速度可与手动寻字持平。[S1，L788、L800]",
+      "description_en": "Darius Wells (1800–1875), a New York wood-type maker who saw himself as a letter cutter, published the earliest known wood-type specimen in 1828. At first he cut the type himself; when his side-router was combined with Leavenworth's 1834 pantograph, uniform letters could be made quickly, cutting keeping pace with hand composition.",
+      "source_context": "木活字段的关键人物，把「手工雕刻」转为「机械复制」。",
+      "gaps": "源文未给厂址、目录页数与字号数量；名字断行为「Darius / Wells」。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Darius Wells",
+          "span": "L788",
+          "claim": "源文给出原名（跨行）。",
+          "scope": "entity_identity_only",
+          "quote": "纽约的达利斯·威尔斯（Darius"
+        },
+        {
+          "name": "birth_death",
+          "value": "1800—1875 年",
+          "span": "L800",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Wells, 1800—1875 年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1828 年出版已知第一份木刻活字目录；发明侧边剉铣机",
+          "span": "L800",
+          "claim": "源文给出年份与器械。",
+          "scope": "source_claim",
+          "quote": "于 1828 年出版了历史上已知的第一份木刻活字目录"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "侧边剉铣机＋莱文沃斯 1834 年比例画图仪，实现规格统一与快速生产",
+          "span": "L800",
+          "claim": "源文给出两件器械的结合。",
+          "scope": "source_claim",
+          "quote": "当他发明的侧边剉铣机与威廉·莱文沃斯（William Leavenworth, 1799—1860 年）1834 年引入的比例画图仪相结合后"
+        }
+      ]
+    },
+    {
+      "slug": "pt-barnum",
+      "candidate_id": "pt-barnum-person",
+      "type": "person",
+      "title": "P.T. 巴纳姆",
+      "name_en": "P. T. Barnum",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L786",
+      "location": "第8章，`## 传单、海报与木制活字`",
+      "sentence_summary": "巴纳姆是马戏团商业大亨，源文称他是少数把握户外广告效益的人之一，扩大海报上图文的尺寸与范围。",
+      "description_zh": "P.T. 巴纳姆（P.T. Barnum）在源文中是「马戏团商业大亨」，也是「为数不多把握住了户外广告宣传效益的人之一」：他认识到木制活字对推销活动的价值，决定扩大海报上木刻雕版印刷图片的尺寸与范围。[S1，L786]",
+      "description_en": "P. T. Barnum, the circus entrepreneur, is one of the few the source credits with grasping the value of outdoor advertising: he saw what wood type could do for promotion and enlarged the size and scope of wood-engraved images on posters.",
+      "source_context": "木活字段的商业使用者，说明「技术—需求」的相互拉动。",
+      "gaps": "源文未给其生卒年、剧团名称与具体海报；「马戏团商业大亨」是唯一身份描述。",
+      "confidence": "low",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "P.T.Barnum",
+          "span": "L786",
+          "claim": "源文给出西文名。",
+          "scope": "entity_identity_only",
+          "quote": "马戏团商业大亨P.T.巴纳姆（P.T.Barnum）"
+        },
+        {
+          "name": "occupation",
+          "value": "马戏团商业大亨",
+          "span": "L786",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "马戏团商业大亨P.T.巴纳姆"
+        },
+        {
+          "name": "major_contributions",
+          "value": "扩大海报上图文的尺寸与范围",
+          "span": "L786",
+          "claim": "源文给出其做法。",
+          "scope": "source_claim",
+          "quote": "并决定扩大海报上木刻雕版印刷图片的尺寸和范围"
+        }
+      ]
+    },
+    {
+      "slug": "hamilton-manufacturing-company",
+      "candidate_id": "hamilton-manufacturing-company-institution",
+      "type": "institution",
+      "title": "汉密尔顿制造公司",
+      "name_en": "Hamilton Manufacturing Company",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L790、L796、L802",
+      "location": "第8章，`## 传单、海报与木制活字`",
+      "sentence_summary": "汉密尔顿制造公司是美国的木刻活字制造厂，图 8.25 即其 1899—1900 年的活字样张。",
+      "description_zh": "汉密尔顿制造公司在源文中以图版形式出现：书影标题作「Specimens of Wood Type manufactured by The Hamilton Manufacturing Company.」（L790），图注为「图 8.25：木刻字体样本，汉密尔顿制造公司，1899—1900 年」。源文另提到「J. 爱德华多·汉密尔顿（J. Edward Hamilton）和其他制造商」推出的早期活字目录，其字体设计特征深受英国展示型字体影响，随着美国木刻活字业务发展才呈现更多原创元素。[S1，L790、L796、L802]",
+      "description_en": "The Hamilton Manufacturing Company appears through its specimen: the plate is titled 'Specimens of Wood Type manufactured by The Hamilton Manufacturing Company' and captioned as fig. 8.25, 1899–1900. The source also names J. Edward Hamilton among makers whose early catalogues followed British display types before turning more original.",
+      "source_context": "木活字段的机构例证，与威尔斯、佩吉并列。",
+      "gaps": "源文未给成立年份、厂址（未提 Two Rivers）、规模与产品线；「J. 爱德华多·汉密尔顿」与公司名是否同一主体，源文未说明。",
+      "confidence": "low",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "汉密尔顿制造公司",
+          "span": "L790",
+          "claim": "书影标题给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "Specimens of Wood Type manufactured by The Hamilton Manufacturing Company."
+        },
+        {
+          "name": "products",
+          "value": "木刻活字（图 8.25 样张，1899—1900 年）",
+          "span": "L796",
+          "claim": "图注给出产品与年代。",
+          "scope": "bibliographic_fact",
+          "quote": "木刻字体样本，汉密尔顿制造公司，1899—1900 年"
+        },
+        {
+          "name": "associated_persons",
+          "value": "J. 爱德华多·汉密尔顿（与其他制造商并称）",
+          "span": "L802",
+          "claim": "源文给出人名。",
+          "scope": "source_claim",
+          "quote": "在威尔斯、J. 爱德华多·汉密尔顿（J. Edward Hamilton）和其他制造商推出的早期活字目录中"
+        }
+      ]
+    }
+  ]
+}

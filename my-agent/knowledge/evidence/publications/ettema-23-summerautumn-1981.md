@@ -1,0 +1,9 @@
+# 证据表：2/3 (Summer/Autumn 1981)
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ettema-23-summerautumn-1981-001 | units/publications/ettema-23-summerautumn-1981 | title_original | world-design-history-ch13 | L1455 | Ettema, Michael, “Technological Innovation and Design Economics in Furniture Manufacture,” Winterthur Portfolio 16, no. 2/3 (Summer/Autumn 1981). | bibliographic_fact | book_world-design-history | — |
+| evd-ettema-23-summerautumn-1981-002 | units/publications/ettema-23-summerautumn-1981 | author | world-design-history-ch13 | L1455 | Ettema, Michael, “Technological Innovation and Design Economics in Furniture Manufacture,” Winterthur Portfolio 16, no. 2/3 (Summer/Autumn 1981). | bibliographic_fact | book_world-design-history | — |
+| evd-ettema-23-summerautumn-1981-003 | units/publications/ettema-23-summerautumn-1981 | publication_type | world-design-history-ch13 | L1455 | Ettema, Michael, “Technological Innovation and Design Economics in Furniture Manufacture,” Winterthur Portfolio 16, no. 2/3 (Summer/Autumn 1981). | entity_identity_only | book_world-design-history | — |
+| evd-ettema-23-summerautumn-1981-004 | units/publications/ettema-23-summerautumn-1981 | chicago_citation | world-design-history-ch13 | L1455 | Ettema, Michael, “Technological Innovation and Design Economics in Furniture Manufacture,” Winterthur Portfolio 16, no. 2/3 (Summer/Autumn 1981). | bibliographic_fact | book_world-design-history | — |
+| evd-ettema-23-summerautumn-1981-005 | units/publications/ettema-23-summerautumn-1981 | bibliographic_boundary | world-design-history-ch13 | L1455 | Ettema, Michael, “Technological Innovation and Design Economics in Furniture Manufacture,” Winterthur Portfolio 16, no. 2/3 (Summer/Autumn 1981). | entity_identity_only | book_world-design-history | — |

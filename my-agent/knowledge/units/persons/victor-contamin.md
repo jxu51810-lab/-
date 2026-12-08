@@ -1,0 +1,68 @@
+---
+title: "维克多·康泰明"
+name_en: "Victor Contamin"
+type: "person"
+sources:
+  - citation: "《世界设计史》第11章，L36"
+    location: "第11章，`## · 简介`第十一段"
+    sentence_summary: "工程师（1840—1895），与建筑师费尔南德·杜特合作设计 1889 年博览会的巨大机械馆。"
+    original_quotes:
+      - source_span: "L36"
+        text: |-
+          （Victor Contamin, 1840—1895年）
+      - source_span: "L36"
+        text: |-
+          1840—1895年
+      - source_span: "L36"
+        text: |-
+          和工程师维克多·康泰明
+      - source_span: "L36"
+        text: |-
+          合作设计的巨大的机械馆
+    evidence_ref:
+      doc_id: "world-design-history-ch11"
+      source_file: "my-agent/sources/world-design-history-ch11/full.md"
+      chapter_id: "ch11"
+      line_start: 36
+      line_end: 36
+      source_span: "L36"
+      source_file_status: "relative_to_E本地知识库"
+created: "2026-12-06"
+updated: "2026-12-06"
+confidence: "low"
+consensus: "tentative"
+source_count: 1
+last_verified: "未核"
+review_due: "未定"
+version: "0.1"
+evidence_status: "source_backed"
+transcription_status: "provided_transcription_unreviewed"
+---
+## 描述
+
+**中文：** 源文只在 1889 年博览会一句中点名：工程师维克多·康泰明（Victor Contamin, 1840—1895 年）与建筑师费尔南德·杜特合作设计了巨大的机械馆。[S1，L36]
+
+**English:** Victor Contamin (1840–1895), engineer, jointly designed with Ferdinand Dutert the vast Galerie des Machines for the 1889 exposition.
+
+## 核心内容
+
+| 字段 | 有来源支持的内容 | 来源定位 |
+|---|---|---|
+| `name_original` | Victor Contamin | S1，L36 |
+| `birth_death` | 1840—1895 年 | S1，L36 |
+| `occupation` | 工程师 | S1，L36 |
+| `major_contributions` | 与费尔南德·杜特合作设计 1889 年博览会巨大机械馆 | S1，L36 |
+
+## 来源语境
+
+作为 1889 年机械馆的两位署名设计者之一出现。
+
+源文未给国籍、教育与其他工程。
+
+## 关系
+
+- `creation`（创作者）→ 1889 年博览会机械馆：direct，L36。同上一句，康泰明以工程师身份并列署名，判 direct。
+
+## 验证状态
+
+`evidence_status: source_backed`（单源，4 条证据行经语义判读为 supported；无独立第二来源）。`confidence: low`；`last_verified: 未核`。

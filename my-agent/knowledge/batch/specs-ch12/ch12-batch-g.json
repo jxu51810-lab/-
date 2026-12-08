@@ -1,0 +1,1153 @@
+{
+  "batch": "ch12-g",
+  "cards": [
+    {
+      "slug": "glasgow",
+      "candidate_id": "glasgow-place",
+      "type": "place",
+      "title": "格拉斯哥",
+      "name_en": "Glasgow",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L284",
+      "location": "第12章，`## · 苏格兰`第一段",
+      "sentence_summary": "苏格兰工业城市；18 世纪以来经济稳定发展，1900 年被视为大英帝国「第二城市」，是新艺术在苏格兰的中心。",
+      "description_zh": "源文说「新艺术在苏格兰的出现是以格拉斯哥为中心，这是一个自18世纪以来在经济影响方面已经稳定发展的喧闹工业城市」，并记「该城市的商人通过出口煤、纺织品和其他产品到国外以获取财富，同时，生铁铸造、造船、机车建造和化工制造在19世纪发展起来」，到 1900 年「成为世界上最富有的城市之一，一些人把它看作是伦敦之后的大英帝国“第二城市”」。经济背景被用来解释文化的繁荣。[S1，L284]",
+      "description_en": "Glasgow, a noisy industrial city whose wealth came from coal and textile exports, iron casting, shipbuilding, locomotive and chemical manufacture; by 1900 one of the world's richest cities and the 'Second City' of the British Empire.",
+      "source_context": "苏格兰段的城市底盘，L286 明确「文化也同样在格拉斯哥繁忙的工业气候之下繁荣起来」。",
+      "gaps": "源文未给人口、地理坐标、行政沿革与具体产业规模。",
+      "confidence": "high",
+      "relations_note": "与 `glasgow-school-of-art`、`glasgow-style` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "格拉斯哥",
+          "span": "L284",
+          "claim": "源文用语。",
+          "scope": "entity_identity_only",
+          "quote": "以格拉斯哥为中心"
+        },
+        {
+          "name": "place_type",
+          "value": "喧闹工业城市",
+          "span": "L284",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "喧闹工业城市"
+        },
+        {
+          "name": "country",
+          "value": "苏格兰",
+          "span": "L284",
+          "claim": "源文给出地域。",
+          "scope": "basic_fact",
+          "quote": "新艺术在苏格兰的出现是以格拉斯哥为中心"
+        },
+        {
+          "name": "historical_context",
+          "value": "商人通过出口煤、纺织品和其他产品获取财富；生铁铸造、造船、机车建造和化工制造在19世纪发展起来",
+          "span": "L284",
+          "claim": "源文给出经济结构。",
+          "scope": "source_claim",
+          "quote": "该城市的商人通过出口煤、纺织品和其他产品到国外以获取财富，同时，生铁铸造、造船、机车建造和化工制造在19世纪发展起来"
+        },
+        {
+          "name": "academic_significance",
+          "value": "到1900年，格拉斯哥成为世界上最富有的城市之一，一些人把它看作是伦敦之后的大英帝国“第二城市”",
+          "span": "L284",
+          "claim": "源文给出地位（带「一些人」）。",
+          "scope": "source_claim",
+          "quote": "到1900年，格拉斯哥成为世界上最富有的城市之一，一些人把它看作是伦敦之后的大英帝国“第二城市”"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给人口、地理坐标、行政沿革与具体产业规模",
+          "span": "L284",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "格拉斯哥"
+        }
+      ]
+    },
+    {
+      "slug": "glasgow-school-of-art",
+      "candidate_id": "glasgow-school-of-art-institution",
+      "type": "institution",
+      "title": "格拉斯哥艺术学院",
+      "name_en": "Glasgow School of Art",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L286、L290、L322",
+      "location": "第12章，`## · 苏格兰`第二段、第三段",
+      "sentence_summary": "约 1840 年成立的公立设计院校；以对女性艺术家和设计师的支持著称，1885 年纽伯瑞任校长后脱离英国系统并获国际声誉。",
+      "description_zh": "源文括注「格拉斯哥艺术学院（Glasgow School of Art）」，说「这所学校大约成立于1840年，作为英国公立设计院校系统的一部分，处于伦敦的控制之下（见第九章公立设计院校联盟的建立）」，并强调「它与其他一些英国学校的不同之处在于它对女性艺术家和设计师所给予的支持」。在弗朗西斯·纽伯瑞「指导和主持下，该校从英国系统中分离出来，作为一种新艺术中心的格拉斯哥艺术学院获得了国际声誉」。L322 另作「格拉斯哥美术学院」，并列保留。[S1，L286、L290、L322]",
+      "description_en": "Glasgow School of Art, founded c. 1840 within the British government design-school system, notable for supporting women artists and designers; under Francis Newbery it separated from the British system and gained international renown as an Art Nouveau centre.",
+      "source_context": "苏格兰段的机构核心，向下连接女性设计师群与「格拉斯哥四人」。",
+      "gaps": "源文未给校址、学制、课程、学生数与脱离英国系统的具体年份；L322 异称未说明。",
+      "confidence": "high",
+      "relations_note": "与 `francis-newbery`、`glasgow-style`、`glasgow-women-designers`、`glasgow-four`、`glasgow-school-of-art-building`（本批）在文字中互指；「任校长」「分离」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Glasgow School of Art",
+          "span": "L286",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Glasgow School of Art"
+        },
+        {
+          "name": "name_zh",
+          "value": "格拉斯哥艺术学院",
+          "span": "L286",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "该城市的主要文化机构之一是格拉斯哥艺术学院"
+        },
+        {
+          "name": "aliases",
+          "value": "格拉斯哥美术学院（L322）",
+          "span": "L322",
+          "claim": "源文同章异称，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "格拉斯哥美术学院1896年展览"
+        },
+        {
+          "name": "institution_type",
+          "value": "公立设计院校／主要文化机构",
+          "span": "L286",
+          "claim": "源文两处定位。",
+          "scope": "basic_fact",
+          "quote": "作为英国公立设计院校系统的一部分"
+        },
+        {
+          "name": "founding_year",
+          "value": "大约成立于1840年",
+          "span": "L286",
+          "claim": "源文给出约年（带「大约」）。",
+          "scope": "basic_fact",
+          "quote": "这所学校大约成立于1840年"
+        },
+        {
+          "name": "functions",
+          "value": "对女性艺术家和设计师所给予的支持",
+          "span": "L286",
+          "claim": "源文给出办学特点。",
+          "scope": "source_claim",
+          "quote": "它与其他一些英国学校的不同之处在于它对女性艺术家和设计师所给予的支持"
+        },
+        {
+          "name": "associated_persons",
+          "value": "1885年任该校校长的弗朗西斯·纽伯瑞",
+          "span": "L286",
+          "claim": "源文给出校长。",
+          "scope": "basic_fact",
+          "quote": "在1885年任该校校长的弗朗西斯·纽伯瑞"
+        },
+        {
+          "name": "academic_significance",
+          "value": "作为一种新艺术中心的格拉斯哥艺术学院获得了国际声誉",
+          "span": "L286",
+          "claim": "源文给出声誉。",
+          "scope": "source_claim",
+          "quote": "作为一种新艺术中心的格拉斯哥艺术学院获得了国际声誉"
+        },
+        {
+          "name": "historical_context",
+          "value": "在纽伯瑞指导和主持下，该校从英国系统中分离出来",
+          "span": "L286",
+          "claim": "源文给出体制转向。",
+          "scope": "source_claim",
+          "quote": "该校从英国系统中分离出来"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给校址、学制、课程、学生数与脱离英国系统的具体年份",
+          "span": "L290",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "到1908年，该校有10名女性教员"
+        }
+      ]
+    },
+    {
+      "slug": "francis-newbery",
+      "candidate_id": "francis-newbery-person",
+      "type": "person",
+      "title": "弗朗西斯·纽伯瑞",
+      "name_en": "Francis Newbery",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L286、L290、L292、L296",
+      "location": "第12章，`## · 苏格兰`第二至四段",
+      "sentence_summary": "格拉斯哥艺术学院 1885 年任校长（1853—1946）；坚定的社会主义者，推动学校脱离英国系统并扶持女性设计师。",
+      "description_zh": "源文括注「弗朗西斯·纽伯瑞（Francis Newbery, 1853—1946年）」，说「在1885年任该校校长的…指导和主持下，该校从英国系统中分离出来」。L290 称「作为一名坚定的社会主义者，纽伯瑞坚信艺术和设计的社会角色，对此他认为应该培养大众的品位而不只是迎合流行需求」，并记在他的指导下「女性，不管是学生还是教师，都在学校中发挥着积极的作用」。L292 又记「由于弗朗西斯·纽伯瑞对于推动格拉斯哥学院发展的愿望」使「四人」作品赴欧洲大陆展出。[S1，L286、L290、L292]",
+      "description_en": "Francis Newbery (1853–1946), principal of Glasgow School of Art from 1885, a committed socialist who believed art should cultivate public taste rather than follow fashion, and who supported women designers.",
+      "source_context": "连接学院体制、女性设计师群与「四人」海外展出的关键人物。",
+      "gaps": "源文未给生卒地、教育、著作与任期终点；L296 与麦金托什合作整合室内外元素（见 H 批）。",
+      "confidence": "high",
+      "relations_note": "与 `glasgow-school-of-art`、`glasgow-four`、`jessie-newbery`、`glasgow-school-of-art-building`（本批）在文字中互指；「任校长」「推动」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Francis Newbery",
+          "span": "L286",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Francis Newbery"
+        },
+        {
+          "name": "birth_death",
+          "value": "1853—1946年",
+          "span": "L286",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1853—1946年"
+        },
+        {
+          "name": "occupation",
+          "value": "1885年任格拉斯哥艺术学院校长",
+          "span": "L286",
+          "claim": "源文给出任职。",
+          "scope": "basic_fact",
+          "quote": "在1885年任该校校长的弗朗西斯·纽伯瑞（Francis Newbery, 1853—1946年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "作为一名坚定的社会主义者，坚信艺术和设计的社会角色，认为应该培养大众的品位而不只是迎合流行需求",
+          "span": "L290",
+          "claim": "源文给出主张。",
+          "scope": "source_claim",
+          "quote": "作为一名坚定的社会主义者，纽伯瑞坚信艺术和设计的社会角色，对此他认为应该培养大众的品位而不只是迎合流行需求"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "格拉斯哥艺术学院",
+          "span": "L290",
+          "claim": "源文给出机构关联。",
+          "scope": "basic_fact",
+          "quote": "在格拉斯哥艺术学院，对于女性来说"
+        },
+        {
+          "name": "major_contributions",
+          "value": "在他的指导下，女性，不管是学生还是教师，都在学校中发挥着积极的作用",
+          "span": "L290",
+          "claim": "源文给出办学成效。",
+          "scope": "source_claim",
+          "quote": "在他的指导下，女性，不管是学生还是教师，都在学校中发挥着积极的作用"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "由于弗朗西斯·纽伯瑞对于推动格拉斯哥学院发展的愿望，「四人」作品赴欧洲大陆展出",
+          "span": "L292",
+          "claim": "源文给出海外展出动因。",
+          "scope": "source_claim",
+          "quote": "由于弗朗西斯·纽伯瑞对于推动格拉斯哥学院发展的愿望"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒地、教育、著作与任期终点",
+          "span": "L286",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "弗朗西斯·纽伯瑞"
+        }
+      ]
+    },
+    {
+      "slug": "glasgow-style",
+      "candidate_id": "glasgow-style-term",
+      "type": "term",
+      "title": "格拉斯哥风格",
+      "name_en": "Glasgow Style",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L286、L288、L322",
+      "location": "第12章，`## · 苏格兰`第二段、第五段",
+      "sentence_summary": "《工作室》编辑格里森·怀特给格拉斯哥新艺术起的绰号；亦称「苏格兰-大陆」新艺术，以男性化与女性化元素的统一为特色。",
+      "description_zh": "L286 记「这种新艺术被称作“苏格兰-大陆”新艺术或者更通俗地，就像《工作室》杂志的编辑格里森·怀特（Gleeson」于行末断行，L288 行首接「White）给它起的绰号那样，被称作“格拉斯哥风格”。」L322 又解释「使格拉斯哥风格如此有特色的原因是对已经被传统地分别看作是男性化和女性化元素的统一」。[S1，L286、L288、L322]",
+      "description_en": "'Glasgow Style', the nickname Gleeson White gave to the Glasgow Art Nouveau (also called 'Scots-Continental' Art Nouveau), characterised by a union of elements traditionally coded masculine and feminine.",
+      "source_context": "苏格兰段的风格命名，与 `glasgow-four`（小组名）区分。",
+      "gaps": "源文未给该术语的提出年份、定义边界与形式清单；「Gleeson / White」跨行切裂。",
+      "confidence": "high",
+      "relations_note": "与 `glasgow-school-of-art`、`glasgow-four`、`gleeson-white`（跨章复用）、`the-studio-magazine`（跨章复用）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "格拉斯哥风格",
+          "span": "L288",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "被称作“格拉斯哥风格”"
+        },
+        {
+          "name": "term_zh",
+          "value": "格拉斯哥风格",
+          "span": "L288",
+          "claim": "源文用语。",
+          "scope": "entity_identity_only",
+          "quote": "被称作“格拉斯哥风格”"
+        },
+        {
+          "name": "definition",
+          "value": "“苏格兰-大陆”新艺术或者更通俗地的称呼",
+          "span": "L286",
+          "claim": "源文给出两种称法。",
+          "scope": "basic_fact",
+          "quote": "这种新艺术被称作“苏格兰-大陆”新艺术或者更通俗地"
+        },
+        {
+          "name": "proposed_by",
+          "value": "《工作室》杂志的编辑格里森·怀特",
+          "span": "L286",
+          "claim": "源文给出命名者（人名跨 L286/L288 切裂，行内取前半）。",
+          "scope": "basic_fact",
+          "quote": "就像《工作室》杂志的编辑格里森·怀特（Gleeson"
+        },
+        {
+          "name": "characteristics",
+          "value": "对已经被传统地分别看作是男性化和女性化元素的统一",
+          "span": "L322",
+          "claim": "源文给出风格特色。",
+          "scope": "source_claim",
+          "quote": "使格拉斯哥风格如此有特色的原因是对已经被传统地分别看作是男性化和女性化元素的统一"
+        },
+        {
+          "name": "distinctions",
+          "value": "与“格拉斯哥四人”（Glasgow Four）不同：前者为风格名，后者为小组名",
+          "span": "L292",
+          "claim": "编辑处置说明：同名层级区分。",
+          "scope": "source_claim",
+          "quote": "“格拉斯哥四人”（Glasgow Four）的绰号"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L286 行末「Gleeson」与 L288 行首「White）」为同一人名跨行切裂，按行内逐字取引文，不代补；源文未给术语提出年份",
+          "span": "L288",
+          "claim": "编辑处置说明：版面切裂。",
+          "scope": "source_claim",
+          "quote": "White）给它起的绰号那样"
+        }
+      ]
+    },
+    {
+      "slug": "margaret-macdonald",
+      "candidate_id": "margaret-macdonald-person",
+      "type": "person",
+      "title": "玛格丽特·麦克唐纳",
+      "name_en": "Margaret Macdonald",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L274、L290、L292、L307、L309、L324（后三处见 H 批互指）",
+      "location": "第12章，`## 书籍设计`第一段；`## · 苏格兰`第三、四段",
+      "sentence_summary": "格拉斯哥设计师（1865—1933）；与姊妹弗朗西斯共设工作室，嫁同窗麦金托什并经常合作，为「格拉斯哥四人」之一。",
+      "description_zh": "L290 记「玛格丽特·麦克唐纳（Margaret Macdonald）和她的姊妹弗朗西斯（Frances）于1896年至1899年间在格拉斯哥拥有自己的工作室」，L292 括注「玛格丽特 （Margaret, 1865—1933年）」（人名后有空格，照录），并说「她们嫁给了同窗查尔斯·雷尼·麦金托什…和赫伯特·麦克奈尔」。F 批 `the-tree-brides` 已记《三座桥》对「玛格丽特·麦克唐纳」产生强烈影响。L307 以后的合作、希尔住宅家具与柳茶茶馆石膏板见 H 批互指，本卡一次建全不重建。[S1，L274、L290、L292]",
+      "description_en": "Margaret Macdonald (1865–1933), Glasgow designer who with her sister Frances ran a studio 1896–1899, married fellow student Charles Rennie Mackintosh, and was one of the Glasgow Four.",
+      "source_context": "苏格兰段与书籍设计段共同指向的人物，E/F 批已互指，G 批一次建全。",
+      "gaps": "L290 未给生卒年（L292 补出）；源文未给生卒地、教育与个人作品目录。",
+      "confidence": "high",
+      "relations_note": "与 `frances-macdonald`、`macdonald-sisters-studio`、`glasgow-four`、`charles-rennie-mackintosh`（跨章复用）、`the-tree-brides`（F 批）在文字中互指；「嫁给／合作」谓词表无合适项，不硬凑边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Margaret Macdonald",
+          "span": "L290",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Margaret Macdonald"
+        },
+        {
+          "name": "birth_death",
+          "value": "1865—1933年",
+          "span": "L292",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1865—1933年"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师",
+          "span": "L290",
+          "claim": "由「设计生产」与公众认可归纳。",
+          "scope": "basic_fact",
+          "quote": "为什么如此多的女性因为她们的作品设计而获得公众认可"
+        },
+        {
+          "name": "family",
+          "value": "姊妹弗朗西斯；嫁给同窗查尔斯·雷尼·麦金托什",
+          "span": "L292",
+          "claim": "源文给出亲属关系。",
+          "scope": "basic_fact",
+          "quote": "她们嫁给了同窗查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh, 1868—1928年）"
+        },
+        {
+          "name": "representative_works",
+          "value": "与姊妹共同设计生产海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品",
+          "span": "L290",
+          "claim": "源文给出产出。",
+          "scope": "source_claim",
+          "quote": "在那里，她们设计生产海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "格拉斯哥艺术学院；格拉斯哥四人",
+          "span": "L290",
+          "claim": "源文给出两处关联。",
+          "scope": "basic_fact",
+          "quote": "她们都曾是格拉斯哥艺术学院的学生"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "于1896年至1899年间在格拉斯哥拥有自己的工作室",
+          "span": "L290",
+          "claim": "源文给出经营时段。",
+          "scope": "source_claim",
+          "quote": "于1896年至1899年间在格拉斯哥拥有自己的工作室"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L290 未给生卒年、L292 括注 1865—1933年；L307/L309/L324 的合作与作品见 H 批，本卡不重建",
+          "span": "L292",
+          "claim": "编辑处置说明：跨批归属。",
+          "scope": "source_claim",
+          "quote": "玛格丽特 （Margaret, 1865—1933年）"
+        }
+      ]
+    },
+    {
+      "slug": "frances-macdonald",
+      "candidate_id": "frances-macdonald-person",
+      "type": "person",
+      "title": "弗朗西斯·麦克唐纳",
+      "name_en": "Frances Macdonald",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L290、L292、L322（L322 见 H 批互指）",
+      "location": "第12章，`## · 苏格兰`第三、四段",
+      "sentence_summary": "格拉斯哥设计师（1873—1921）；与姊妹玛格丽特共设工作室，嫁同窗赫伯特·麦克奈尔，为「格拉斯哥四人」之一。",
+      "description_zh": "L290 作「她的姊妹弗朗西斯（Frances）」，L292 作「弗朗西斯·麦克唐纳（Frances Macdonald, 1873—1921年）」，两种写法并列保留。源文说她与玛格丽特「于1896年至1899年间在格拉斯哥拥有自己的工作室」，并记「她们嫁给了同窗查尔斯·雷尼·麦金托什…和赫伯特·麦克奈尔」。[S1，L290、L292]",
+      "description_en": "Frances Macdonald (1873–1921), sister of Margaret, co-ran a Glasgow studio 1896–1899 and married fellow student Herbert MacNair; one of the Glasgow Four.",
+      "source_context": "麦克唐纳姐妹与「格拉斯哥四人」两条线的交汇点。",
+      "gaps": "源文未给生卒地、教育与个人作品目录；L290/L292 两种称法未说明。",
+      "confidence": "high",
+      "relations_note": "与 `margaret-macdonald`、`macdonald-sisters-studio`、`herbert-macnair`、`glasgow-four` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Frances Macdonald",
+          "span": "L292",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Frances Macdonald"
+        },
+        {
+          "name": "aliases",
+          "value": "弗朗西斯（Frances）（L290）",
+          "span": "L290",
+          "claim": "源文同章两写，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "和她的姊妹弗朗西斯（Frances）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1873—1921年",
+          "span": "L292",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1873—1921年"
+        },
+        {
+          "name": "family",
+          "value": "姊妹玛格丽特·麦克唐纳；嫁给同窗赫伯特·麦克奈尔",
+          "span": "L292",
+          "claim": "源文给出亲属关系。",
+          "scope": "basic_fact",
+          "quote": "和赫伯特·麦克奈尔（Herbert MacNair, 1870—1945年）"
+        },
+        {
+          "name": "representative_works",
+          "value": "与玛格丽特共同设计生产海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品",
+          "span": "L290",
+          "claim": "源文给出产出。",
+          "scope": "source_claim",
+          "quote": "在那里，她们设计生产海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "格拉斯哥艺术学院；格拉斯哥四人",
+          "span": "L290",
+          "claim": "源文给出两处关联。",
+          "scope": "basic_fact",
+          "quote": "她们都曾是格拉斯哥艺术学院的学生"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L290 作「弗朗西斯（Frances）」、L292 作「弗朗西斯·麦克唐纳」，并列保留；源文未给个人作品目录",
+          "span": "L290",
+          "claim": "编辑处置说明：异写。",
+          "scope": "source_claim",
+          "quote": "和她的姊妹弗朗西斯（Frances）"
+        }
+      ]
+    },
+    {
+      "slug": "macdonald-sisters-studio",
+      "candidate_id": "macdonald-sisters-studio-institution",
+      "type": "institution",
+      "title": "麦克唐纳姐妹工作室",
+      "name_en": "Macdonald sisters' studio",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L290",
+      "location": "第12章，`## · 苏格兰`第三段",
+      "sentence_summary": "玛格丽特与弗朗西斯于 1896—1899 年在格拉斯哥自营的工作室，生产海报、绣花板、铅条镶嵌窗玻璃与浮雕金属工艺制品。",
+      "description_zh": "源文记「玛格丽特·麦克唐纳（Margaret Macdonald）和她的姊妹弗朗西斯（Frances）于1896年至1899年间在格拉斯哥拥有自己的工作室。在那里，她们设计生产海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品」。源文未给工作室正式名称，本卡按人物指称，不代造名。[S1，L290]",
+      "description_en": "The studio Margaret and Frances Macdonald ran in Glasgow from 1896 to 1899, producing posters, embroidered panels, leaded glass and repoussé metalwork; the source gives it no formal name.",
+      "source_context": "L290 女性设计师获得公众认可的具体组织形态。",
+      "gaps": "源文未给正式名称、地址、成员数与作品目录。",
+      "confidence": "high",
+      "relations_note": "与 `margaret-macdonald`、`frances-macdonald` 在文字中互指；「拥有／设计生产」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_zh",
+          "value": "麦克唐纳姐妹工作室（源文未给正式名称）",
+          "span": "L290",
+          "claim": "按人物指称，不代造名。",
+          "scope": "entity_identity_only",
+          "quote": "拥有自己的工作室"
+        },
+        {
+          "name": "institution_type",
+          "value": "工作室",
+          "span": "L290",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "拥有自己的工作室"
+        },
+        {
+          "name": "active_period",
+          "value": "1896年至1899年间",
+          "span": "L290",
+          "claim": "源文给出时段。",
+          "scope": "basic_fact",
+          "quote": "于1896年至1899年间在格拉斯哥拥有自己的工作室"
+        },
+        {
+          "name": "location",
+          "value": "格拉斯哥",
+          "span": "L290",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "在格拉斯哥拥有自己的工作室"
+        },
+        {
+          "name": "functions",
+          "value": "设计生产海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品",
+          "span": "L290",
+          "claim": "源文给出产出。",
+          "scope": "source_claim",
+          "quote": "在那里，她们设计生产海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品"
+        },
+        {
+          "name": "associated_persons",
+          "value": "玛格丽特·麦克唐纳、弗朗西斯",
+          "span": "L290",
+          "claim": "源文给出两位主持者。",
+          "scope": "basic_fact",
+          "quote": "玛格丽特·麦克唐纳（Margaret Macdonald）和她的姊妹弗朗西斯（Frances）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给正式名称、地址、成员数与作品目录",
+          "span": "L290",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "拥有自己的工作室"
+        }
+      ]
+    },
+    {
+      "slug": "jessie-newbery",
+      "candidate_id": "jessie-newbery-person",
+      "type": "person",
+      "title": "杰西·纽伯瑞",
+      "name_en": "Jessie Newbery",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L290",
+      "location": "第12章，`## · 苏格兰`第三段",
+      "sentence_summary": "格拉斯哥艺术学院女设计师（1864—1928）；弗朗西斯·纽伯瑞之妻，创办新系并改革刺绣教学。",
+      "description_zh": "源文括注「杰西·纽伯瑞（Jessie Newbery, 1864—1928年），弗朗西斯的妻子，在格拉斯哥艺术学院里创办了一个新系，并对刺绣教学进行了改革」，与杰西·玛丽安·金并列为「一些更为人知的女设计师」。[S1，L290]",
+      "description_en": "Jessie Newbery (1864–1928), wife of Francis Newbery, who founded a new department at Glasgow School of Art and reformed embroidery teaching.",
+      "source_context": "L290「更为人知的女设计师」之一；`jessie-marion-king` 已在 ch10 建卡，跨章复用。",
+      "gaps": "源文未给新系名称、改革内容、生卒地与其他作品。",
+      "confidence": "medium",
+      "relations_note": "与 `francis-newbery`、`glasgow-school-of-art`、`jessie-marion-king`（ch10 复用）在文字中互指；「创办／改革」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Jessie Newbery",
+          "span": "L290",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Jessie Newbery"
+        },
+        {
+          "name": "birth_death",
+          "value": "1864—1928年",
+          "span": "L290",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1864—1928年"
+        },
+        {
+          "name": "family",
+          "value": "弗朗西斯（纽伯瑞）的妻子",
+          "span": "L290",
+          "claim": "源文给出亲属关系。",
+          "scope": "basic_fact",
+          "quote": "杰西·纽伯瑞（Jessie Newbery, 1864—1928年），弗朗西斯的妻子"
+        },
+        {
+          "name": "occupation",
+          "value": "在格拉斯哥艺术学院里创办了一个新系，并对刺绣教学进行了改革",
+          "span": "L290",
+          "claim": "源文给出作为。",
+          "scope": "source_claim",
+          "quote": "在格拉斯哥艺术学院里创办了一个新系，并对刺绣教学进行了改革"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "格拉斯哥艺术学院",
+          "span": "L290",
+          "claim": "源文给出机构关联。",
+          "scope": "basic_fact",
+          "quote": "在格拉斯哥艺术学院里创办了一个新系"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给新系名称、改革内容、生卒地与其他作品",
+          "span": "L290",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "杰西·纽伯瑞"
+        }
+      ]
+    },
+    {
+      "slug": "begg-sisters",
+      "candidate_id": "begg-sisters-culture",
+      "type": "culture",
+      "title": "贝格姐妹",
+      "name_en": "Begg sisters",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L290",
+      "location": "第12章，`## · 苏格兰`第三段",
+      "sentence_summary": "格拉斯哥的姊妹设计师团队；源文标「生卒年不详」，与多组女性设计师并列提及。",
+      "description_zh": "源文括注「以及贝格姐妹（Begg sisters，生卒年不详）」，列于「还有其他姊妹团队和女性作为设计师一起工作」的名单末尾，并说「她们都曾是格拉斯哥艺术学院的学生」。[S1，L290]",
+      "description_en": "The Begg sisters, one of the sister teams and women designers working in Glasgow, all former Glasgow School of Art students; the source marks their life dates as unknown.",
+      "source_context": "L290 女性设计师群的一员，仅列名。",
+      "gaps": "源文未给成员姓名、作品与生卒年（明确标注「生卒年不详」）。",
+      "confidence": "medium",
+      "relations_note": "与 `glasgow-women-designers`、`glasgow-school-of-art` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Begg sisters",
+          "span": "L290",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Begg sisters"
+        },
+        {
+          "name": "term_zh",
+          "value": "贝格姐妹",
+          "span": "L290",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "以及贝格姐妹（Begg sisters，生卒年不详）"
+        },
+        {
+          "name": "definition",
+          "value": "姊妹团队／女性设计师组合",
+          "span": "L290",
+          "claim": "源文给出类别。",
+          "scope": "basic_fact",
+          "quote": "还有其他姊妹团队和女性作为设计师一起工作"
+        },
+        {
+          "name": "characteristics",
+          "value": "生卒年不详（源文原有标注）",
+          "span": "L290",
+          "claim": "源文原有标注，照录。",
+          "scope": "basic_fact",
+          "quote": "生卒年不详"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "格拉斯哥",
+          "span": "L290",
+          "claim": "由「格拉斯哥艺术学院的学生」归纳。",
+          "scope": "basic_fact",
+          "quote": "她们都曾是格拉斯哥艺术学院的学生"
+        },
+        {
+          "name": "historical_context",
+          "value": "都曾是格拉斯哥艺术学院的学生",
+          "span": "L290",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "她们都曾是格拉斯哥艺术学院的学生"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名，未给成员姓名、作品与生卒年",
+          "span": "L290",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Begg sisters"
+        }
+      ]
+    },
+    {
+      "slug": "glasgow-women-designers",
+      "candidate_id": "glasgow-women-designers-culture",
+      "type": "culture",
+      "title": "格拉斯哥艺术学院女性设计师群",
+      "name_en": "Glasgow women designers",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L290",
+      "location": "第12章，`## · 苏格兰`第三段",
+      "sentence_summary": "源文列举的多组姊妹团队与女性设计师；因学院对女性更开放的氛围而获得公众认可。",
+      "description_zh": "源文说「在格拉斯哥艺术学院，对于女性来说，更为开放的氛围有助于解释为什么如此多的女性因为她们的作品设计而获得公众认可」，并列举「包括玛格丽特（Margaret，生卒年不详）和玛丽·吉尔默（Mary Gilmour，生卒年不详）、海伦（Helen, 1850—1921年）、汉娜·沃顿（Hannah Walton, 1862—卒年不详）、桃乐丝（Dorothy, 1880—1933年）和奥利弗·史密斯（Olive Smyth, 1882—1949年）以及贝格姐妹（Begg sisters，生卒年不详）」。其中桃乐丝与海伦未给姓氏，按纪律不代补。[S1，L290]",
+      "description_en": "The sister teams and women designers listed in L290 who gained public recognition thanks to the more open atmosphere for women at Glasgow School of Art; several are given only first names and 'dates unknown'.",
+      "source_context": "把 L290 的十余个人名作为群体一次登记，避免为未给姓氏者编造全名。",
+      "gaps": "源文未给各人作品目录；桃乐丝与海伦未给姓氏，多人生卒年不详。",
+      "confidence": "high",
+      "relations_note": "与 `glasgow-school-of-art`、`macdonald-sisters-studio`、`begg-sisters`、`jessie-newbery`、`jessie-marion-king`（ch10 复用）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "格拉斯哥艺术学院女性设计师群",
+          "span": "L290",
+          "claim": "按源文列举归纳的群体名。",
+          "scope": "entity_identity_only",
+          "quote": "为什么如此多的女性因为她们的作品设计而获得公众认可"
+        },
+        {
+          "name": "definition",
+          "value": "在格拉斯哥艺术学院更为开放氛围下获得公众认可的女性设计师与姊妹团队",
+          "span": "L290",
+          "claim": "源文给出界定。",
+          "scope": "basic_fact",
+          "quote": "在格拉斯哥艺术学院，对于女性来说，更为开放的氛围有助于解释为什么如此多的女性因为她们的作品设计而获得公众认可"
+        },
+        {
+          "name": "examples",
+          "value": "玛格丽特（Margaret，生卒年不详）和玛丽·吉尔默（Mary Gilmour，生卒年不详）、海伦（Helen, 1850—1921年）、汉娜·沃顿（Hannah Walton, 1862—卒年不详）、桃乐丝（Dorothy, 1880—1933年）和奥利弗·史密斯（Olive Smyth, 1882—1949年）以及贝格姐妹（Begg sisters，生卒年不详）",
+          "span": "L290",
+          "claim": "源文逐字名单，照录。",
+          "scope": "source_claim",
+          "quote": "包括玛格丽特（Margaret，生卒年不详）和玛丽·吉尔默（Mary Gilmour，生卒年不详）、海伦（Helen, 1850—1921年）、汉娜·沃顿（Hannah Walton, 1862—卒年不详）、桃乐丝（Dorothy, 1880—1933年）和奥利弗·史密斯（Olive Smyth, 1882—1949年）以及贝格姐妹（Begg sisters，生卒年不详）"
+        },
+        {
+          "name": "characteristics",
+          "value": "到1908年，该校有10名女性教员，这在当时任何地方的艺术院校都多少有些不正常",
+          "span": "L290",
+          "claim": "源文给出规模与评价。",
+          "scope": "source_claim",
+          "quote": "到1908年，该校有10名女性教员，这在当时任何地方的艺术院校都多少有些不正常"
+        },
+        {
+          "name": "historical_context",
+          "value": "在他的指导下，女性，不管是学生还是教师，都在学校中发挥着积极的作用",
+          "span": "L290",
+          "claim": "源文给出条件。",
+          "scope": "source_claim",
+          "quote": "在他的指导下，女性，不管是学生还是教师，都在学校中发挥着积极的作用"
+        },
+        {
+          "name": "distinctions",
+          "value": "杰西·玛丽安·金（ch10 已建）与杰西·纽伯瑞（本批）为「更为人知的女设计师」",
+          "span": "L290",
+          "claim": "源文给出分层。",
+          "scope": "source_claim",
+          "quote": "就像一些更为人知的女设计师一样"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给各人作品目录；桃乐丝与海伦未给姓氏，不代补",
+          "span": "L290",
+          "claim": "编辑处置说明：源文缺口。",
+          "scope": "source_claim",
+          "quote": "桃乐丝（Dorothy, 1880—1933年）"
+        }
+      ]
+    },
+    {
+      "slug": "glasgow-four",
+      "candidate_id": "glasgow-four-culture",
+      "type": "culture",
+      "title": "格拉斯哥四人",
+      "name_en": "Glasgow Four",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L292、L294",
+      "location": "第12章，`## · 苏格兰`第四段",
+      "sentence_summary": "格拉斯哥学院在海外最知名的小组；由格里森·怀特在《工作室》中起绰号，作品在欧洲大陆四个展览展出。",
+      "description_zh": "源文说「格拉斯哥学院在海外最为人知的代表是一个小组」，成员为玛格丽特与弗朗西斯·麦克唐纳及其同窗丈夫查尔斯·雷尼·麦金托什、赫伯特·麦克奈尔；「格里森·怀特（Gleeson White）在《工作室》中写过几篇赞许他们的文章，给他们起了个“格拉斯哥四人”（Glasgow Four）的绰号」。作品因纽伯瑞的愿望在 1895 列日、1900 第八届维也纳分离派展、1902 都灵展、1904 德累斯顿工作室展展出；末字「展」在 L292 行末、「览上被展出」在 L294 行首，为版面切裂。[S1，L292、L294]",
+      "description_en": "The 'Glasgow Four' — the Macdonald sisters with Mackintosh and MacNair — nicknamed by Gleeson White in The Studio; their works were shown at four continental exhibitions between 1895 and 1904.",
+      "source_context": "把本批人物卡与四个展览事件串起来的小组层；`glasgow-style` 是风格名，不混用。",
+      "gaps": "源文未给小组正式名称、成立时间与章程；第四个展览名称跨行切裂。",
+      "confidence": "high",
+      "relations_note": "与 `margaret-macdonald`、`frances-macdonald`、`herbert-macnair`、`charles-rennie-mackintosh`（跨章复用）、`gleeson-white`（跨章复用）、`loeuvre-artistique`（A 批复用）、`turin-exhibition-1902`（跨章复用）、`vienna-secession-8th-exhibition-1900`、`dresden-workshops-1904` 在文字中互指；「起绰号／展出」谓词表无合适项，不硬凑边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Glasgow Four",
+          "span": "L292",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "“格拉斯哥四人”（Glasgow Four）的绰号"
+        },
+        {
+          "name": "term_zh",
+          "value": "格拉斯哥四人",
+          "span": "L292",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "“格拉斯哥四人”（Glasgow Four）的绰号"
+        },
+        {
+          "name": "definition",
+          "value": "格拉斯哥学院在海外最为人知的代表小组",
+          "span": "L292",
+          "claim": "源文给出定位。",
+          "scope": "basic_fact",
+          "quote": "格拉斯哥学院在海外最为人知的代表是一个小组"
+        },
+        {
+          "name": "examples",
+          "value": "玛格丽特与弗朗西斯·麦克唐纳、查尔斯·雷尼·麦金托什、赫伯特·麦克奈尔",
+          "span": "L292",
+          "claim": "源文列出四位成员。",
+          "scope": "source_claim",
+          "quote": "包括玛格丽特 （Margaret, 1865—1933年）和弗朗西斯·麦克唐纳（Frances Macdonald, 1873—1921年），她们嫁给了同窗查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh, 1868—1928年）和赫伯特·麦克奈尔（Herbert MacNair, 1870—1945年）"
+        },
+        {
+          "name": "scope_note",
+          "value": "《工作室》编辑格里森·怀特给他们起的绰号",
+          "span": "L292",
+          "claim": "源文给出命名者与载体。",
+          "scope": "basic_fact",
+          "quote": "格里森·怀特（Gleeson White）在《工作室》中写过几篇赞许他们的文章，给他们起了个“格拉斯哥四人”（Glasgow Four）的绰号"
+        },
+        {
+          "name": "historical_context",
+          "value": "作品在欧洲大陆上的1895年列日、1900年第八届维也纳分离派展、1902年都灵展、1904年德累斯顿工作室展展出",
+          "span": "L292",
+          "claim": "源文给出四个展览。",
+          "scope": "source_claim",
+          "quote": "“四人”的作品在欧洲大陆上的1895年列日（Liège）的“应用艺术展”（L'Oeuvre Artistique）、1900年“第八届维也纳分离派展”（the 8th Vienna Secession Exhibition）、1902年意大利都灵展（Turin exhibition）和1904年德国德累斯顿工作室（Dresden Workshops in Germany）展"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "格拉斯哥／欧洲大陆",
+          "span": "L292",
+          "claim": "源文给出活动范围。",
+          "scope": "basic_fact",
+          "quote": "格拉斯哥学院在海外最为人知的代表是一个小组"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L292 行末「展」与 L294 行首「览上被展出。」为跨行切裂；1895 列日展复用 loeuvre-artistique、1902 都灵展复用 turin-exhibition-1902",
+          "span": "L294",
+          "claim": "编辑处置说明：版面切裂与跨章复用。",
+          "scope": "source_claim",
+          "quote": "览上被展出"
+        }
+      ]
+    },
+    {
+      "slug": "herbert-macnair",
+      "candidate_id": "herbert-macnair-person",
+      "type": "person",
+      "title": "赫伯特·麦克奈尔",
+      "name_en": "Herbert MacNair",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L292、L322（L322 见 H 批互指）",
+      "location": "第12章，`## · 苏格兰`第四段、第五段",
+      "sentence_summary": "格拉斯哥四人之一（1870—1945）；娶弗朗西斯·麦克唐纳，参与 1896 年展览海报设计。",
+      "description_zh": "源文括注「赫伯特·麦克奈尔（Herbert MacNair, 1870—1945年）」，列于「她们嫁给了同窗查尔斯·雷尼·麦金托什…和赫伯特·麦克奈尔」一句。L322 记「更为流畅的性别认同融合在赫伯特·麦克奈尔、玛格丽特·麦克唐纳和弗朗西斯·麦克唐纳为该市主要文化机构之一，格拉斯哥美术学院1896年展览所设计的海报中也很明显」。[S1，L292、L322]",
+      "description_en": "Herbert MacNair (1870–1945), one of the Glasgow Four, married Frances Macdonald and co-designed the 1896 Glasgow School of Art exhibition poster.",
+      "source_context": "「格拉斯哥四人」中唯一另立卡的本批成员（麦金托什跨章复用）。",
+      "gaps": "源文未给个人作品目录、教育与生卒地；1896 年海报细节见 H 批。",
+      "confidence": "medium",
+      "relations_note": "与 `frances-macdonald`、`glasgow-four`、`margaret-macdonald`、`glasgow-school-of-art` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Herbert MacNair",
+          "span": "L292",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Herbert MacNair"
+        },
+        {
+          "name": "birth_death",
+          "value": "1870—1945年",
+          "span": "L292",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1870—1945年"
+        },
+        {
+          "name": "family",
+          "value": "娶弗朗西斯·麦克唐纳，为同窗",
+          "span": "L292",
+          "claim": "源文给出亲属关系。",
+          "scope": "basic_fact",
+          "quote": "她们嫁给了同窗查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh, 1868—1928年）和赫伯特·麦克奈尔（Herbert MacNair, 1870—1945年）"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "格拉斯哥四人；格拉斯哥学院",
+          "span": "L292",
+          "claim": "源文给出小组关联。",
+          "scope": "basic_fact",
+          "quote": "格拉斯哥学院在海外最为人知的代表是一个小组"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与玛格丽特、弗朗西斯·麦克唐纳共同为格拉斯哥美术学院1896年展览设计海报",
+          "span": "L322",
+          "claim": "源文给出合作作品。",
+          "scope": "source_claim",
+          "quote": "更为流畅的性别认同融合在赫伯特·麦克奈尔、玛格丽特·麦克唐纳和弗朗西斯·麦克唐纳为该市主要文化机构之一，格拉斯哥美术学院1896年展览所设计的海报中也很明显"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给个人作品目录、教育与生卒地",
+          "span": "L292",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Herbert MacNair"
+        }
+      ]
+    },
+    {
+      "slug": "vienna-secession-8th-exhibition-1900",
+      "candidate_id": "vienna-secession-8th-exhibition-1900-event",
+      "type": "event",
+      "title": "1900 年第八届维也纳分离派展",
+      "name_en": "the 8th Vienna Secession Exhibition",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L292、L294",
+      "location": "第12章，`## · 苏格兰`第四段",
+      "sentence_summary": "「格拉斯哥四人」作品赴欧洲大陆展出的四个展览之一，1900 年。",
+      "description_zh": "源文括注「1900年“第八届维也纳分离派展”（the 8th Vienna Secession Exhibition）」，列于「由于弗朗西斯·纽伯瑞对于推动格拉斯哥学院发展的愿望，“四人”的作品在欧洲大陆上的…」一串展览之中。[S1，L292、L294]",
+      "description_en": "The 8th Vienna Secession Exhibition (1900), one of four continental exhibitions where the Glasgow Four's works were shown at Francis Newbery's initiative.",
+      "source_context": "四个展览事件之一；另两个已由 A 批 / 跨章卡承载，本批只补未建的两个。",
+      "gaps": "源文未给展期、展馆、主办方、展品清单与观众反应。",
+      "confidence": "medium",
+      "relations_note": "与 `glasgow-four`、`francis-newbery`、`loeuvre-artistique`（A 批复用）、`turin-exhibition-1902`（跨章复用）、`dresden-workshops-1904` 在文字中互指；「展出」谓词表无合适项，不硬凑边。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "the 8th Vienna Secession Exhibition",
+          "span": "L292",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "the 8th Vienna Secession Exhibition"
+        },
+        {
+          "name": "date",
+          "value": "1900年",
+          "span": "L292",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1900年“第八届维也纳分离派展”"
+        },
+        {
+          "name": "location",
+          "value": "维也纳分离派展（欧洲大陆）",
+          "span": "L292",
+          "claim": "由展名归纳。",
+          "scope": "basic_fact",
+          "quote": "维也纳分离派展"
+        },
+        {
+          "name": "participants",
+          "value": "格拉斯哥四人",
+          "span": "L292",
+          "claim": "源文给出参展者。",
+          "scope": "basic_fact",
+          "quote": "“四人”的作品在欧洲大陆上的"
+        },
+        {
+          "name": "result",
+          "value": "作品在展览上被展出（L292 行末「展」+ L294 行首「览上被展出」跨行拼合）",
+          "span": "L294",
+          "claim": "源文给出结果；跨行切裂照录。",
+          "scope": "source_claim",
+          "quote": "览上被展出"
+        },
+        {
+          "name": "academic_significance",
+          "value": "由弗朗西斯·纽伯瑞推动格拉斯哥学院发展的愿望促成",
+          "span": "L292",
+          "claim": "源文给出动因。",
+          "scope": "source_claim",
+          "quote": "由于弗朗西斯·纽伯瑞对于推动格拉斯哥学院发展的愿望"
+        },
+        {
+          "name": "source_basis",
+          "value": "源文仅在四个展览并列句中提及，未给展期、展馆与展品清单",
+          "span": "L292",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "the 8th Vienna Secession Exhibition"
+        }
+      ]
+    },
+    {
+      "slug": "dresden-workshops-1904",
+      "candidate_id": "dresden-workshops-1904-event",
+      "type": "event",
+      "title": "1904 年德国德累斯顿工作室展",
+      "name_en": "Dresden Workshops in Germany",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L292、L294",
+      "location": "第12章，`## · 苏格兰`第四段",
+      "sentence_summary": "「格拉斯哥四人」作品赴欧洲大陆展出的四个展览之一，1904 年，名称跨 L292/L294 切裂。",
+      "description_zh": "源文括注「1904年德国德累斯顿工作室（Dresden Workshops in Germany）展」于 L292 行末断行，L294 行首接「览上被展出。」，故完整名称按跨行拼合理解，但引文按行内逐字取，不代改源文。[S1，L292、L294]",
+      "description_en": "The 1904 Dresden Workshops in Germany exhibition, last of the four continental shows of the Glasgow Four; its name is split across the L292/L294 line break.",
+      "source_context": "四个展览事件之一，与 `vienna-secession-8th-exhibition-1900` 同批补建。",
+      "gaps": "源文未给展期、展馆、主办方与展品清单；展名跨行切裂。",
+      "confidence": "medium",
+      "relations_note": "与 `glasgow-four`、`francis-newbery`、`loeuvre-artistique`（A 批复用）、`turin-exhibition-1902`（跨章复用）、`vienna-secession-8th-exhibition-1900` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "Dresden Workshops in Germany",
+          "span": "L292",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Dresden Workshops in Germany"
+        },
+        {
+          "name": "date",
+          "value": "1904年",
+          "span": "L292",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "和1904年德国德累斯顿工作室（Dresden Workshops in Germany）展"
+        },
+        {
+          "name": "location",
+          "value": "德国德累斯顿",
+          "span": "L292",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "德国德累斯顿工作室"
+        },
+        {
+          "name": "participants",
+          "value": "格拉斯哥四人",
+          "span": "L292",
+          "claim": "源文给出参展者。",
+          "scope": "basic_fact",
+          "quote": "“四人”的作品在欧洲大陆上的"
+        },
+        {
+          "name": "result",
+          "value": "作品在展览上被展出（L292 行末「展」+ L294 行首「览上被展出」跨行拼合）",
+          "span": "L294",
+          "claim": "源文给出结果；跨行切裂照录。",
+          "scope": "source_claim",
+          "quote": "览上被展出"
+        },
+        {
+          "name": "source_basis",
+          "value": "源文仅在四个展览并列句中提及，未给展期、展馆与展品清单",
+          "span": "L292",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Dresden Workshops in Germany"
+        }
+      ]
+    },
+    {
+      "slug": "glasgow-school-of-art-building",
+      "candidate_id": "glasgow-school-of-art-building-work",
+      "type": "work",
+      "title": "格拉斯哥艺术学院大楼",
+      "name_en": "Glasgow School of Art building",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L296、L304",
+      "location": "第12章，`## · 苏格兰`第四段",
+      "sentence_summary": "麦金托什 1896 年获设计项目的新学院大楼；不对称石块群与高大工作室窗户，装饰严格从属于结构。",
+      "description_zh": "源文记「1896 年，在成功获得新格拉斯哥艺术学院大楼的设计项目后，麦金托什开始把自己定义为一名建筑师，他负责这个项目的阳台设计一直到 1909 年（图 12.14）」，并描述「建筑正面不对称的石块群，成排的高大工作室窗户，其形式暗示着神秘的、崛起的铁窗框，引入了一种与大陆上的新艺术有着极大不同的情感」。图 12.14 图注作「查尔斯·雷尼·麦金托什，格拉斯哥艺术学院，1896—1899 年。」。设计者信息按 CC-01 不进内容层受监视字段。[S1，L296、L304]",
+      "description_en": "The new Glasgow School of Art building, whose design project Mackintosh won in 1896; asymmetrical stone masses and tall studio windows, with ornament strictly subordinate to structure.",
+      "source_context": "把 `charles-rennie-mackintosh`（跨章复用）与 `francis-newbery` 落到具体建筑。",
+      "gaps": "源文未给建筑造价、材料、平面与落成后的使用史；图注年份 1896—1899 与「阳台设计一直到 1909 年」并列保留。",
+      "confidence": "high",
+      "relations_note": "与 `glasgow-school-of-art`、`francis-newbery`、`charles-rennie-mackintosh`（跨章复用）在文字中互指；「设计」谓词表 domain 限 person、range 限 work/publication，本卡为 work，关系层另议。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "新格拉斯哥艺术学院大楼",
+          "span": "L296",
+          "claim": "源文用语。",
+          "scope": "entity_identity_only",
+          "quote": "新格拉斯哥艺术学院大楼的设计项目"
+        },
+        {
+          "name": "date",
+          "value": "1896 年获得设计项目；阳台设计一直到 1909 年",
+          "span": "L296",
+          "claim": "源文给出两个时点。",
+          "scope": "basic_fact",
+          "quote": "1896 年，在成功获得新格拉斯哥艺术学院大楼的设计项目后"
+        },
+        {
+          "name": "design_analysis",
+          "value": "建筑正面不对称的石块群，成排的高大工作室窗户，其形式暗示着神秘的、崛起的铁窗框，引入了一种与大陆上的新艺术有着极大不同的情感",
+          "span": "L296",
+          "claim": "源文给出形式描述；设计者写进本字段。",
+          "scope": "source_claim",
+          "quote": "建筑正面不对称的石块群，成排的高大工作室窗户，其形式暗示着神秘的、崛起的铁窗框，引入了一种与大陆上的新艺术有着极大不同的情感"
+        },
+        {
+          "name": "cultural_context",
+          "value": "对于麦金托什而言，装饰是有节制的，严格从属于建筑甚至是一件家具的结构",
+          "span": "L296",
+          "claim": "源文给出设计原则。",
+          "scope": "source_claim",
+          "quote": "对于麦金托什而言，装饰是有节制的，严格从属于建筑甚至是一件家具的结构"
+        },
+        {
+          "name": "academic_significance",
+          "value": "麦金托什和纽伯瑞尝试使有限数量的装饰主题在金属工艺制品、家具，甚至是图书馆照明设施中实现一致",
+          "span": "L296",
+          "claim": "源文给出整合意图。",
+          "scope": "source_claim",
+          "quote": "尝试使有限数量的装饰主题在金属工艺制品、家具，甚至是图书馆照明设施中实现一致"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "他负责这个项目的阳台设计一直到 1909 年（图 12.14）；L304 图注作「查尔斯·雷尼·麦金托什，格拉斯哥艺术学院，1896—1899 年。」，两处年份并列保留",
+          "span": "L296",
+          "claim": "编辑处置说明：图注与年份。",
+          "scope": "source_claim",
+          "quote": "他负责这个项目的阳台设计一直到 1909 年（图 12.14）"
+        }
+      ]
+    }
+  ]
+}

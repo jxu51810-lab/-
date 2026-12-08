@@ -1,0 +1,36 @@
+{
+  "source_id": "world-design-history-ch7",
+  "kind": "text",
+  "path": "sources/world-design-history-ch7/full.md",
+  "original_pdf": null,
+  "original_filename": "7.md（微信接收，无 MinerU 前缀；正文结构与前六章 MinerU 输出一致）",
+  "work_id": "world-design-history",
+  "independence_group": "book_world-design-history",
+  "sha256": "1D442012E2822C6F047A802F88F1C7323B431085DC39214E62FD6F33512AB2CD",
+  "line_count": 640,
+  "char_count": 42212,
+  "byte_count": 82851,
+  "pages": null,
+  "empty_text_pages": null,
+  "extraction": {
+    "tool": "MinerU",
+    "version": "user-provided 2026-12-05",
+    "status": "provided_transcription_unreviewed"
+  },
+  "page_map": "sources/world-design-history-ch7/page-map.json",
+  "previous_transcription": null,
+  "previous_page_map": null,
+  "notes": [
+    "用户提供的 Markdown（微信接收文件名 7.md）；按字节原样入库，未做任何字符替换，保留原文。",
+    "未提供对应 PDF，故 pages/empty_text_pages 为空、无页级映射；行号仅对应本 Markdown。",
+    "**全局结构异常**：本章正文没有「非洲」小节，贝宁王国、刚果王国、阿桑特王国、头枕、埃斯皮孟座椅等全部内容落在 `## ·简介`（L6）之下（L16–L54），与该节开头的全球贸易总述混在一起。建卡与结构层须显式记录这一点，不得假装源文有非洲小节，也不得把这些行归到「·拉丁美洲」。",
+    "书影乱码段（不构成可引用正文，建卡一律避开）：L105–L130 为纳瓦特尔语书页 OCR（在 `## 11070` 标题下，实为《新西班牙风物通志》书影的原文页）；L137–L160 为拉丁文题献诗与受洗问答书页；L194–L204 为《Lintrium conficiendorum ratio.》书页拉丁文（讲弗吉尼亚独木舟的制法）；L252–L274 为《海湾圣诗》标题页英文；L291–L363 为《独立宣言》全文英文 OCR（75 行，含签名区）；L515–L517 与 L522–L526 为日文书页假名与汉字的乱码识别。",
+    "三个一级标题不是章内小节，而是书影上的排字标题：`# Lintrium conficiendorum ratio.`（L186）、`# IN CONGRESS, JULY 4, 1776. A DECLARATION ...`（L289）。`## 11070`（L103）是书影页码被识别成标题。`section` 一律按最近的 `##` 小节回算，这三个不参与判定。",
+    "小节名在正文与文献综述两处重复，引用时须靠行号区分：`## ·拉丁美洲`(L56) / `## 拉丁美洲`(L579)、`## ·美洲殖民地`(L178) / `## 美洲殖民地`(L600)、`## ·印度`(L388) / `## 印度`(L606)、`## 中国`(L616)、`## 日本`(L626)。文献综述自 L547 起，其中的 `## 著作` `## 综合` `## 非洲` `## 拉丁美洲` 等是书目分类，不是章内叙述。",
+    "版面切裂（残句/断行）：L96「菲利佩·古阿曼·波马·德·阿亚拉（Felipe」被书影切成孤行，人名与生卒年续在 L162「Guamán Poma de Ayala，约1535—约1616年）」；L203–L204 图 7.08 图注把上一句切断，L206 以「和装备等都是她们装饰的对象。」起句，前半句已失；L375「1758年，富兰克林采用了更大的纸张，并」被图 7.13 切入，续在 L386「扩展至三个分栏。」；L414「荷兰的影响则在科罗曼德（Coromandel）」被图 7.15 切入，续在 L416「海岸地区，主要体现在以嵌骨装饰的淡色家具上。」；L482 首个字符是页码「165」，真正的句子是「作的水平。日本武士对抗蒙古人……」；L527 同一行先有日文乱码，再以「书籍几乎全书都是图片。」接中文正文。",
+    "图注行（如 L28、L45、L76、L90、L132、L236、L276、L365、L381、L400、L412、L440、L449、L530）字数足够被行分类器判为正文，但它们是图注而非叙述，引用时须注明是图注。",
+    "L551 为中文撰写的文献综述段（西贝尔、米勒、波特、普罗斯、哈比卜、柯沙文等），是本库少见的可直接建 `source_publication` 卡的材料；L553 之后的 `## 著作` 至 L640 为英文书目条目，多为断行残条，不建卡。",
+    "文件末尾无换行，按 split 计 640 行（wc -l 计 639 条换行）；行号引用一律按 split 计。",
+    "引用前仍须对照纸本原页；不得据未逐页校对的行号写 original_quote。"
+  ]
+}

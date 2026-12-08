@@ -1,0 +1,3368 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch8/full.md",
+  "source_sha256": "20E6F1CEC9374D8075C66B2B1846A47CB206AE5836857C962B0C4E464212034B",
+  "source_line_count": 984,
+  "note": "第 8 章：10 类共 151 张卡（无 culture / polity）。本章的 `##` 标题共 72 条，其中 26 条是真小节、46 条是书影排字（L165—L391 卡斯隆 1734 年样张 43 条含两条同名 `## [Unreadable]`，L488/L495/L508 演讲广告 3 条）。evidence.section 一律按 REAL_SECTIONS 回算，跳过假标题；non_section_headings 逐条列出，供校验器反查它们确实仍在源文中且确实不是小节。",
+  "non_section_headings": [
+    "## French Casser. Quofque tandem abutere, Catilina, pati-",
+    "## Two Lines Great Prison.",
+    "## Two Lines English",
+    "## DOUBLE PICA ROMAN.",
+    "## GREAT PRIMER ROMAN.",
+    "## ENGLISH ROMAN.",
+    "## Ріса Коман.",
+    "## SMALL PICA ROMAN, No.1.",
+    "## Emaa Pica Roman, No. 1",
+    "## Long Chairman Roway No1.",
+    "## Luo Faimer Nvua. Nv a.",
+    "## Bacchis Bonay.",
+    "## Nepond Bana.",
+    "## Port Station",
+    "## [Unreadable]",
+    "## Double Pica Italick.",
+    "## Great Primer Italick.",
+    "## English Italick.",
+    "## Pura Indut.",
+    "## (###) Put Inbld. No 1,",
+    "## Small Plus Italy, No. 2.",
+    "## Leg Prime Idid. No 1.",
+    "## Long Primer Stellich. No 2.",
+    "## Bryar",
+    "## Fepes: Iddel.",
+    "## Long Private Sector.",
+    "## Pica Sexor.",
+    "## Pica Black.",
+    "## Dana Black",
+    "## Pia Godash.",
+    "## Fiat Copyick.",
+    "## Pia Arsenin.",
+    "## English Syriack.",
+    "## Pica Sampa-2014.",
+    "## English Antibl.",
+    "## [Unreadable]",
+    "## Heave with a Point.",
+    "## Brevir Helene.",
+    "## English Greek.",
+    "## Pics Creek.",
+    "## Long Primer Creek.",
+    "## Device Creek.",
+    "## 262. First Broadside Specimen issued by William Caslon, 1734 (reduced)",
+    "## 2nd. GRAND SCENE.",
+    "## 4th. GRAND SCENE.",
+    "## ALL THE SPLENDID SCENERY,"
+  ],
+  "candidates": [
+    {
+      "id": "industrial-revolution-term",
+      "label": "工业革命",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "term_original",
+        "proposed_by",
+        "historical_context",
+        "scope_note",
+        "characteristics",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 5,
+          "line_end": 5,
+          "anchor": "工业革命”一词的广泛应用"
+        }
+      ],
+      "decision_note": "源文把「工业革命」一词的流行归给汤因比，并把英国的发生期定在 1760 年至约 1830 年，动力来自新能源、可工业化应用的发明与工厂生产系统三者合力。（来源：L5—L5；字段 7 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/industrial-revolution.md"
+    },
+    {
+      "id": "coke-smelting-procedure",
+      "label": "焦炭炼铁",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "developed_by",
+        "period_developed",
+        "step_attribution"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 5,
+          "line_end": 7,
+          "anchor": "首次在高炉中使用焦炭提炼铁矿石"
+        }
+      ],
+      "decision_note": "1709 年什罗普郡煤溪谷的铁匠达比以焦炭在高炉中提炼铁矿石，源文在此处被书影图 8.01 切断，句子未完整。（来源：L5—L7；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/coke-smelting.md"
+    },
+    {
+      "id": "abraham-darby-person",
+      "label": "亚布拉罕·达比",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 5,
+          "line_end": 7,
+          "anchor": "亚布拉罕·达比（Abraham Darby）"
+        }
+      ],
+      "decision_note": "达比（1678—1717）是煤溪谷的英国铁匠，1709 年以焦炭在高炉中炼铁，源文把他列为工业革命的关键人物之一。（来源：L5—L7；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/abraham-darby.md"
+    },
+    {
+      "id": "thomas-newcomen-person",
+      "label": "托马斯·纽克曼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 20,
+          "line_end": 20,
+          "anchor": "托马斯·纽克曼（Thomas Newcomen, 1663—1729年）"
+        }
+      ],
+      "decision_note": "纽克曼（1663—1729）是铁匠与五金商，发明了一种原始的抽水机，后被瓦特改良并由博尔顿推向市场。（来源：L20—L20；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/thomas-newcomen.md"
+    },
+    {
+      "id": "james-watt-person",
+      "label": "詹姆斯·瓦特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "education_and_associations"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 5,
+          "line_end": 112,
+          "anchor": "詹姆斯·瓦特（James Watt）"
+        }
+      ],
+      "decision_note": "瓦特（1736—1819）改良纽克曼抽水机为性能更好的蒸汽机，1775 年与博尔顿合伙，1782 年起全力投入蒸汽机的改良与销售。（来源：L5—L112；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/james-watt.md"
+    },
+    {
+      "id": "steam-engine-term",
+      "label": "蒸汽机（瓦特蒸汽机）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "applications",
+        "narrower_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 20,
+          "line_end": 30,
+          "anchor": "瓦特蒸汽机性能的稳步提升"
+        }
+      ],
+      "decision_note": "源文把瓦特改良后的机器称为「瓦特蒸汽机」，其性能提升催生了面粉厂、铁器加工厂与棉纺织厂等新工厂。（来源：L20—L30；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/steam-engine.md"
+    },
+    {
+      "id": "matthew-boulton-person",
+      "label": "马修·博尔顿",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "associated_institutions",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 20,
+          "line_end": 105,
+          "anchor": "马修·博尔顿（Mathew Boulton, 1728—1809年）"
+        }
+      ],
+      "decision_note": "博尔顿（1728—1809）是伯明翰的金属器制造商，1762 年与福瑟吉尔合伙，1766 年以水车机械加劳动分工组织六百余名工人，1775 年与瓦特合伙，是源文所称「英国第一制造商」式企业家的代表。（来源：L20—L105；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/matthew-boulton.md"
+    },
+    {
+      "id": "spinning-jenny-term",
+      "label": "珍妮纺纱机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "proposed_by",
+        "proposed_period",
+        "characteristics",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 13,
+          "line_end": 22,
+          "anchor": "珍妮纺纱机"
+        }
+      ],
+      "decision_note": "珍妮纺纱机是哈格里夫斯 1764 年的发明，其意义在于不需要机械动力就让一个工人完成此前数人的工作。（来源：L13—L22；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/spinning-jenny.md"
+    },
+    {
+      "id": "james-hargreaves-person",
+      "label": "詹姆斯·哈格里夫斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 22,
+          "line_end": 22,
+          "anchor": "詹姆斯·哈格里夫斯（James Hargreave, 1720—1778年）"
+        }
+      ],
+      "decision_note": "哈格里夫斯（1720—1778）是珍妮纺纱机的发明者，源文只给出生卒年与发明年份。（来源：L22—L22；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/james-hargreaves.md"
+    },
+    {
+      "id": "richard-arkwright-person",
+      "label": "理查德·阿克莱特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 22,
+          "line_end": 22,
+          "anchor": "理查德·阿克莱特（Richard Arkwright, 1732—1792年）"
+        }
+      ],
+      "decision_note": "阿克莱特（1732—1792）以水力纺纱机著称，源文判断他很可能不是发明人，但他是推广最成功者，并靠经营数家纺织工厂占据行业龙头。（来源：L22—L22；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/richard-arkwright.md"
+    },
+    {
+      "id": "water-frame-term",
+      "label": "水力纺纱机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 22,
+          "line_end": 22,
+          "anchor": "依靠水力驱动的水力纺纱机"
+        }
+      ],
+      "decision_note": "水力纺纱机是源文所述依靠水力驱动的纺纱机械，效率高于珍妮纺纱机，与阿克莱特的名字相连。（来源：L22—L22；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/water-frame.md"
+    },
+    {
+      "id": "factory-system-term",
+      "label": "工厂体系",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "distinctions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 24,
+          "line_end": 24,
+          "anchor": "工厂体系并不完全是工业革命的首创"
+        }
+      ],
+      "decision_note": "工厂体系并非工业革命首创，其新意在于扩张规模：细化工人工作范围、结合人力与机械动力，并压低技能门槛。（来源：L24—L24；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/factory-system.md"
+    },
+    {
+      "id": "adam-smith-person",
+      "label": "亚当·斯密",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 26,
+          "line_end": 26,
+          "anchor": "亚当·斯密（Adam Smith）"
+        }
+      ],
+      "decision_note": "斯密在 1776 年《国富论》中把自由市场称作资本主义新经济体系的核心，并为建设银行、工厂、运河与铁路等基础设施背书。（来源：L26—L26；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/adam-smith.md"
+    },
+    {
+      "id": "wealth-of-nations-publication",
+      "label": "国富论",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "core_arguments",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 26,
+          "line_end": 66,
+          "anchor": "《国富论》（The Wealth of Nations）"
+        }
+      ],
+      "decision_note": "《国富论》是斯密 1776 年的政治经济学著作，源文引其为自由市场论与基础设施建设的论据。（来源：L26—L66；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/wealth-of-nations.md"
+    },
+    {
+      "id": "richard-trevithick-person",
+      "label": "理查德·特里维西克",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "education",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 30,
+          "line_end": 32,
+          "anchor": "理查德·特里维西克（Richard Trevithick, 1771—1833年）"
+        }
+      ],
+      "decision_note": "特里维西克（1771—1833）几乎不识字，却造出世界第一台铁路蒸汽机车头，其贡献在锅炉轻小化，且更重技术性能而非外观。（来源：L30—L32；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/richard-trevithick.md"
+    },
+    {
+      "id": "catch-me-who-can-work",
+      "label": "谁能抓住我号",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 32,
+          "line_end": 32,
+          "anchor": "曾在伦敦展示的“谁能抓住我号”（the Catch-Me-Who-Can）"
+        }
+      ],
+      "decision_note": "「谁能抓住我号」是特里维西克 1808 年设计的改进型机车，曾在伦敦展示。（来源：L32—L32；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/catch-me-who-can.md"
+    },
+    {
+      "id": "george-stephenson-person",
+      "label": "乔治·史蒂芬孙",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "education",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 30,
+          "line_end": 44,
+          "anchor": "乔治·史蒂芬孙（George Stephenson, 1781—1848年）"
+        }
+      ],
+      "decision_note": "史蒂芬孙（1781—1848）缺乏正式工程训练，1825 年建成斯托克顿－达灵顿铁路，1829 年以「火箭号」赢得利物浦－曼彻斯特线竞争，其作用超出机车设计本身。（来源：L30—L44；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/george-stephenson.md"
+    },
+    {
+      "id": "stephenson-and-company-institution",
+      "label": "史蒂芬孙与合伙人公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "location",
+        "functions",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 42,
+          "line_end": 44,
+          "anchor": "“史蒂芬孙与合伙人公司”（Stephenson and Company）"
+        }
+      ],
+      "decision_note": "该公司 1823 年在皮斯资金支持下成立，专门制造蒸汽机车，设在纽卡斯尔，曾为铁路公司造八台机车。（来源：L42—L44；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/stephenson-and-company.md"
+    },
+    {
+      "id": "rocket-work",
+      "label": "火箭号",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 42,
+          "line_end": 42,
+          "anchor": "推出了新式机车“火箭号”（Rocket）"
+        }
+      ],
+      "decision_note": "「火箭号」是史蒂芬孙父子 1829 年推出的新式机车，以每小时 36 英里赢得利物浦－曼彻斯特线竞争。（来源：L42—L42；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/rocket.md"
+    },
+    {
+      "id": "stockton-darlington-railway-work",
+      "label": "斯托克顿－达灵顿铁路",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "cultural_context",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 42,
+          "line_end": 42,
+          "anchor": "斯托克顿－达灵顿铁路"
+        }
+      ],
+      "decision_note": "该线 1825 年成为世界上第一条货运和客运铁路，其提议由皮斯于 1821 年提出，原为马车铁路。（来源：L42—L42；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/stockton-darlington-railway.md"
+    },
+    {
+      "id": "cabinet-making-procedure",
+      "label": "橱柜制造（家具工坊的生产与培训）",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "roles",
+        "quality_checks",
+        "historical_context",
+        "step_attribution"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 56,
+          "line_end": 66,
+          "anchor": "如橱柜制造、室内装潢、雕刻、镀金和制镜等"
+        }
+      ],
+      "decision_note": "家具工坊以「师傅—熟练工人—学徒」模式培训，行会衰落使提拔权从专业组织转到公司老板手中；大型工坊能承接从窗帘到整幢房屋陈设的订单。（来源：L56—L66；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/cabinet-making.md"
+    },
+    {
+      "id": "william-kent-person",
+      "label": "威廉·肯特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "influences"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 70,
+          "line_end": 70,
+          "anchor": "威廉·肯特（William Kent, 1685—1748 年）"
+        }
+      ],
+      "decision_note": "肯特（1685—1748）为伯灵顿伯爵服务的建筑师，引进早期新古典主义风格家具，但混入巴洛克装饰品味，未能广泛传播。（来源：L70—L70；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/william-kent.md"
+    },
+    {
+      "id": "neo-classicism-term",
+      "label": "新古典主义风格",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "proposed_by",
+        "historical_context",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 70,
+          "line_end": 76,
+          "anchor": "新古典主义风格（Neo-Classicism）"
+        }
+      ],
+      "decision_note": "新古典主义是 18 至 19 世纪早期最流行的家具风格，由亚当兄弟引入更清新精致的版本并被中产阶级市场接受。（来源：L70—L76；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/neo-classicism.md"
+    },
+    {
+      "id": "robert-adam-person",
+      "label": "罗伯特·亚当",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "representative_works",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 70,
+          "line_end": 74,
+          "anchor": "罗伯特·亚当（Robert Adam, 1728—1792年）"
+        }
+      ],
+      "decision_note": "亚当（1728—1792）是建筑师兼室内与家具设计者，创建英国新古典主义风格，主持塞昂宫与奥斯特利庄园，其内饰特点是细节统一于整体框架。（来源：L70—L74；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/robert-adam.md"
+    },
+    {
+      "id": "syon-house-work",
+      "label": "塞昂宫",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 74,
+          "line_end": 74,
+          "anchor": "塞昂宫（Syon House）"
+        }
+      ],
+      "decision_note": "塞昂宫是亚当操刀的室内项目之一，与奥斯特利庄园并列，体现其开阔通风的布局与古典雕塑复制品的陈设。（来源：L74—L74；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/syon-house.md"
+    },
+    {
+      "id": "osterley-park-work",
+      "label": "奥斯特利庄园",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 74,
+          "line_end": 74,
+          "anchor": "奥斯特利庄园（Osterley Park）"
+        }
+      ],
+      "decision_note": "奥斯特利庄园与塞昂宫并列，是亚当操刀的室内项目之一，同样以古典雕塑复制品与自design家具陈设。（来源：L74—L74；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/osterley-park.md"
+    },
+    {
+      "id": "waverly-work",
+      "label": "威弗利",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 76,
+          "line_end": 76,
+          "anchor": "历史小说《威弗利》（Waverly）"
+        }
+      ],
+      "decision_note": "《威弗利》是沃特·斯科特爵士的历史小说，源文把它写作哥特式风格兴起的源头。（来源：L76—L76；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/waverly.md"
+    },
+    {
+      "id": "chinoiserie-term",
+      "label": "中国风",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "distinctions",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 78,
+          "line_end": 84,
+          "anchor": "“中国风”（Chinoiserie）"
+        }
+      ],
+      "decision_note": "「中国风」是把中国生活或建筑元素与龙图像简单套用在沉重英式家具上的装饰趣味，与真实中国关系不大。（来源：L78—L84；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/chinoiserie.md"
+    },
+    {
+      "id": "thomas-chippendale-person",
+      "label": "托马斯·齐本德尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 84,
+          "line_end": 91,
+          "anchor": "托马斯·齐本德尔（Thomas Chippendale）"
+        }
+      ],
+      "decision_note": "齐本德尔（1718—1779）1754 年发表《绅士与木匠指导》，其角色更偏向经理人而非制造者，本人并不负责所有设计。（来源：L84—L91；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/thomas-chippendale.md"
+    },
+    {
+      "id": "gentleman-and-cabinet-makers-director-publication",
+      "label": "绅士与木匠指导",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "contents",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 91,
+          "line_end": 91,
+          "anchor": "《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director）"
+        }
+      ],
+      "decision_note": "齐本德尔 1754 年发表的家具图录，向公众介绍数百件本土家具，法国版出版后在欧洲大陆形成时尚潮流。（来源：L91—L91；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/gentleman-and-cabinet-makers-director.md"
+    },
+    {
+      "id": "george-hepplewhite-person",
+      "label": "乔治·赫波怀特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 91,
+          "line_end": 91,
+          "anchor": "乔治·赫波怀特（George Hepplewhite）"
+        }
+      ],
+      "decision_note": "赫波怀特（约1727—1786）1788 年出版《木匠与家具商指南》，推广新古典主义风格。（来源：L91—L91；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/george-hepplewhite.md"
+    },
+    {
+      "id": "thomas-sheraton-person",
+      "label": "托马斯·谢拉顿",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "aliases",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 91,
+          "line_end": 91,
+          "anchor": "托马斯·谢拉顿（1751—1806年）"
+        }
+      ],
+      "decision_note": "谢拉顿（1751—1806）1793—1794 年出版四卷《木匠与家具商绘图册》，推广新古典主义风格。（来源：L91—L91；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/thomas-sheraton.md"
+    },
+    {
+      "id": "josiah-wedgwood-person",
+      "label": "约书亚·威治伍德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "contribution_scope",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 93,
+          "line_end": 137,
+          "anchor": "约书亚·威治伍德（Josiah Wedgwood）"
+        }
+      ],
+      "decision_note": "威治伍德（1730—1795）以米色陶器（王后御用陶器）与伊特鲁里亚工厂闻名，以严格分工、公关与订货制营销改造了陶器生产。（来源：L93—L137；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/josiah-wedgwood.md"
+    },
+    {
+      "id": "queens-ware-term",
+      "label": "王后御用陶器",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 118,
+          "line_end": 118,
+          "anchor": "“王后御用陶器”（Queen's Ware）"
+        }
+      ],
+      "decision_note": "「王后御用陶器」是威治伍德米色陶器受夏洛特王后资助后获得的名称，结实耐用，打开了英国与海外市场。（来源：L118—L118；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/queens-ware.md"
+    },
+    {
+      "id": "etruria-institution",
+      "label": "伊特鲁里亚工厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "location",
+        "functions",
+        "associated_persons",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 122,
+          "line_end": 137,
+          "anchor": "伊特鲁里亚工厂（Etruria）"
+        }
+      ],
+      "decision_note": "伊特鲁里亚是威治伍德在斯塔福德郡建立的工厂，先产装饰器具后扩展到全部产品，订单在此装配后寄送顾客。（来源：L122—L137；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/etruria.md"
+    },
+    {
+      "id": "john-flaxman-person",
+      "label": "约翰·弗拉克斯曼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "associated_institutions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 124,
+          "line_end": 124,
+          "anchor": "约翰·弗拉克斯曼（John Flaxman, 1755—1826年）"
+        }
+      ],
+      "decision_note": "弗拉克斯曼（1755—1826）是新古典风格画师与镌刻家，1775 年起为威治伍德与班特雷工作，为新产品提供模具。（来源：L124—L124；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-flaxman.md"
+    },
+    {
+      "id": "dancing-hours-work",
+      "label": "舞蹈时刻",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 124,
+          "line_end": 130,
+          "anchor": "《舞蹈时刻》（Dancing Hours，图8.06）"
+        }
+      ],
+      "decision_note": "《舞蹈时刻》是弗拉克斯曼为威治伍德所作的粗陶浮雕，约 1776—1778 年，其母题来自他临摹的希腊花瓶绘画。（来源：L124—L130；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/dancing-hours.md"
+    },
+    {
+      "id": "ormolu-procedure",
+      "label": "仿金镀金工艺",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "developed_by",
+        "outputs"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 97,
+          "line_end": 97,
+          "anchor": "这种技艺是将青铜或黄铜等较为廉价的金属外层镀上金和水银混合物"
+        }
+      ],
+      "decision_note": "仿金镀金是把青铜或黄铜外层镀上金与水银混合物的工艺，博尔顿是英国以此大规模生产的第一人。（来源：L97—L97；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/ormolu.md"
+    },
+    {
+      "id": "birmingham-place",
+      "label": "伯明翰",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "historical_context",
+        "associated_persons",
+        "data_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 93,
+          "line_end": 95,
+          "anchor": "伯明翰（Birmingham, 1728—1809年）"
+        }
+      ],
+      "decision_note": "伯明翰是博尔顿公司所在地，1750 年已成为纽扣、带扣、扣钩等金属「小玩意儿」的生产中心。（来源：L93—L95；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/places/birmingham.md"
+    },
+    {
+      "id": "staffordshire-place",
+      "label": "斯塔福德郡",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "historical_context",
+        "associated_works"
+      ],
+      "evidence": [
+        {
+          "section": "## · 起源于英国",
+          "line_start": 93,
+          "line_end": 122,
+          "anchor": "在斯塔福德郡（Staffordshire）的陶瓷生产公司"
+        }
+      ],
+      "decision_note": "斯塔福德郡是英国中部陶器产业重镇，威治伍德的陶瓷公司与伊特鲁里亚工厂都在此。（来源：L93—L122；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/places/staffordshire.md"
+    },
+    {
+      "id": "old-style-type-term",
+      "label": "古体字",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "characteristics",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 143,
+          "line_end": 143,
+          "anchor": "“古体字”（Old Style）"
+        }
+      ],
+      "decision_note": "古体字是卡斯隆字体的归类，字形类于书写员早期书法体与早期正体，笔画粗细区分不明显，衬线与横画相接处多用粗弧线。（来源：L143—L143；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/old-style-type.md"
+    },
+    {
+      "id": "baskerville-type-term",
+      "label": "巴斯克维尔体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 143,
+          "line_end": 149,
+          "anchor": "巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态"
+        }
+      ],
+      "decision_note": "巴斯克维尔体被源文定为「古体字」与现代字体之间的过渡形态，更开放、更优雅，版面极为简单并留出超常空白。（来源：L143—L149；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/baskerville-type.md"
+    },
+    {
+      "id": "john-baskerville-person",
+      "label": "约翰·巴斯克维尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "aliases",
+        "occupation",
+        "major_contributions",
+        "influences"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 147,
+          "line_end": 149,
+          "anchor": "巴斯克维尔在伯明翰度过了青年时期"
+        }
+      ],
+      "decision_note": "巴斯克维尔在伯明翰以日式涂漆装饰物件起家，后自设出版社，改良纸墨、简化版面，其书籍在英国反应平平却在法意引起热烈反响。（来源：L147—L149；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-baskerville.md"
+    },
+    {
+      "id": "thomas-bewick-person",
+      "label": "托马斯·比威克",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 151,
+          "line_end": 415,
+          "anchor": "托马斯·比威克（Thomas Bewick, 1753—1828年）"
+        }
+      ],
+      "decision_note": "比威克（1753—1828）是纽卡斯尔的制版工与插画师，以「白线」技艺复兴木刻雕版，著有《四足动物通史》与《英国鸟类史》。（来源：L151—L415；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/thomas-bewick.md"
+    },
+    {
+      "id": "wood-engraving-procedure",
+      "label": "木刻雕版",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "materials_used",
+        "step_attribution",
+        "outputs",
+        "significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 151,
+          "line_end": 395,
+          "anchor": "经由凸起的表面印刷制成，使得整个印刷过程只用在凸起的表面印刷一次"
+        }
+      ],
+      "decision_note": "木刻雕版是传统木刻的改良版，用凸起表面一次印刷，19 世纪大部分时间成为凸版印刷中印制图片的主要手段。（来源：L151—L395；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/wood-engraving.md"
+    },
+    {
+      "id": "general-history-of-quadrupeds-publication",
+      "label": "四足动物通史",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 415,
+          "line_end": 415,
+          "anchor": "《四足动物通史》（A General History of Quadrupeds）"
+        }
+      ],
+      "decision_note": "《四足动物通史》是比威克 1790 年出版的著作，插图为木刻雕版。（来源：L415—L415；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/general-history-of-quadrupeds.md"
+    },
+    {
+      "id": "history-of-british-birds-publication",
+      "label": "英国鸟类史",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 415,
+          "line_end": 436,
+          "anchor": "两卷《英国鸟类史》（History of British Birds）"
+        }
+      ],
+      "decision_note": "《英国鸟类史》是比威克两卷本著作，分别于 1797 年与 1804 年出版，图 8.09 为其中「麻鹂」插图。（来源：L415—L436；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/history-of-british-birds.md"
+    },
+    {
+      "id": "advertising-term",
+      "label": "广告（工业革命时期）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context",
+        "examples",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 417,
+          "line_end": 425,
+          "anchor": "广告是工业革命的必然产物"
+        }
+      ],
+      "decision_note": "源文称广告是工业革命的必然产物，17 世纪起迅速发展、19 世纪广为使用；早期形式为小幅印制通告，图片使用长期保守。（来源：L417—L425；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/advertising.md"
+    },
+    {
+      "id": "daily-courant-publication",
+      "label": "每日新闻",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 419,
+          "line_end": 419,
+          "anchor": "《每日新闻》（Daily Courant）"
+        }
+      ],
+      "decision_note": "《每日新闻》1702 年创刊，是英国第一份日报。（来源：L419—L419；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/daily-courant.md"
+    },
+    {
+      "id": "london-times-publication",
+      "label": "泰晤士报",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 419,
+          "line_end": 551,
+          "anchor": "《泰晤士报》（London Times）"
+        }
+      ],
+      "decision_note": "《泰晤士报》1785 年创刊，比《每日新闻》更广为人知且发行更久；它资助康尼格与柯珀的印刷机改良，并因提速扩大发行量。（来源：L419—L551；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/london-times.md"
+    },
+    {
+      "id": "john-houghton-person",
+      "label": "约翰·霍顿",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 419,
+          "line_end": 419,
+          "anchor": "约翰·霍顿（John Houghton，生卒年不详）"
+        }
+      ],
+      "decision_note": "霍顿是药剂师兼宣传员，生卒年不详，是报纸与期刊广告的创新者，以视觉手段提升广告可读性。（来源：L419—L419；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-houghton.md"
+    },
+    {
+      "id": "warren-shoe-polish-advertisement-work",
+      "label": "沃伦鞋油广告",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "depicted_subject",
+        "academic_significance",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 427,
+          "line_end": 438,
+          "anchor": "生产鞋油的沃伦（Warren）公司发起的广告攻势"
+        }
+      ],
+      "decision_note": "沃伦公司的鞋油广告被广告史学家普利斯布瑞称为第一个「观点呈现型」广告，由一张猫照靴子倒影的图与几行打油诗组成，插画由克鲁克山绘制。（来源：L427—L438；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/warren-shoe-polish-advertisement.md"
+    },
+    {
+      "id": "george-cruikshank-person",
+      "label": "乔治·克鲁克山",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 438,
+          "line_end": 438,
+          "anchor": "乔治·克鲁克山（George Cruikshank, 1792—1878年）"
+        }
+      ],
+      "decision_note": "克鲁克山（1792—1878）以讽刺漫画与狄更斯小说插图闻名，绘制了沃伦鞋油广告。（来源：L438—L438；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/george-cruikshank.md"
+    },
+    {
+      "id": "william-hogarth-person",
+      "label": "威廉·荷加斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 442,
+          "line_end": 442,
+          "anchor": "威廉·荷加斯（William Hogarth, 1697—1764年）"
+        }
+      ],
+      "decision_note": "荷加斯（1697—1764）是商店传单印刷雕刻工中的佼佼者，代表作《浪子回头》，与比威克一样少年学金属雕版。（来源：L442—L442；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/william-hogarth.md"
+    },
+    {
+      "id": "rakes-progress-work",
+      "label": "浪子回头",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "format"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 442,
+          "line_end": 442,
+          "anchor": "《浪子回头》（A Rake's Progress"
+        }
+      ],
+      "decision_note": "《浪子回头》是荷加斯的系列组画与讽刺版画，完成于 1732—1735 年间。（来源：L442—L442；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/rakes-progress.md"
+    },
+    {
+      "id": "joseph-jackson-person",
+      "label": "约瑟夫·杰克逊",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "education_and_associations",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 444,
+          "line_end": 444,
+          "anchor": "约瑟夫·杰克逊（Joseph Jackson, 1733—1792 年）"
+        }
+      ],
+      "decision_note": "杰克逊（1733—1792）是卡斯隆过去的学徒之一，首批尝试新展示字体设计；费金斯是他的学徒。（来源：L444—L444；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/joseph-jackson.md"
+    },
+    {
+      "id": "thomas-cotterell-person",
+      "label": "托马斯·科特罗",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 444,
+          "line_end": 446,
+          "anchor": "托马斯·科特罗（Thomas Cotterell，出生年不详—1785 年）"
+        }
+      ],
+      "decision_note": "科特罗（卒于 1785）以沙模铸造两英寸高金属字母，比卡斯隆与巴斯克维尔大十倍以上，1766 年列入铸造产品目录出售。（来源：L444—L446；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/thomas-cotterell.md"
+    },
+    {
+      "id": "display-type-term",
+      "label": "展示字体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context",
+        "proposed_by"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 444,
+          "line_end": 444,
+          "anchor": "这促使了展示字体的发展"
+        }
+      ],
+      "decision_note": "展示字体是为海报等鼓噪宣传而生、区别于阅读用小字的新字体类型，首批尝试者是卡斯隆的几位学徒。（来源：L444—L444；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/display-type.md"
+    },
+    {
+      "id": "fat-face-term",
+      "label": "粗黑体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "proposed_by",
+        "distinctions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 446,
+          "line_end": 462,
+          "anchor": "圆润粗黑体（Fat Face）"
+        }
+      ],
+      "decision_note": "粗黑体是夸张放大粗细线条对比的罗马风格字体，一般观点认为索恩 1803 年发明，身后由索罗古德购得版权并于 1821 年公开使用。（来源：L446—L462；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/fat-face.md"
+    },
+    {
+      "id": "robert-thorne-person",
+      "label": "罗伯特·索恩",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "influences"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 446,
+          "line_end": 462,
+          "anchor": "罗伯特·索恩（Robert Throne，出生年不详—1820年）"
+        }
+      ],
+      "decision_note": "索恩（卒于 1820）一般被认为是粗黑体的发明者（1803 年），其版权身后由索罗古德购得。（来源：L446—L462；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/robert-thorne.md"
+    },
+    {
+      "id": "william-thorowgood-person",
+      "label": "威廉·索罗古德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "influences"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 462,
+          "line_end": 520,
+          "anchor": "威廉·索罗古德（William Thorowgood，出生年不详—1877年）"
+        }
+      ],
+      "decision_note": "索罗古德（卒于 1877）购得索恩粗黑体版权并于 1821 年公开使用，把自己的无衬线体称作「畸形字体」。（来源：L462—L520；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/william-thorowgood.md"
+    },
+    {
+      "id": "vincent-figgins-person",
+      "label": "文森特·费金斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "education_and_associations",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 464,
+          "line_end": 464,
+          "anchor": "文森特·费金斯（Vincent Figgins, 1766—1844年）"
+        }
+      ],
+      "decision_note": "费金斯（1766—1844）是杰克逊的学徒，1792 年自立铸造厂，1815 年样本首现埃及体，并最早使用「无衬线」这一名称。（来源：L464—L464；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/vincent-figgins.md"
+    },
+    {
+      "id": "egyptian-type-term",
+      "label": "埃及体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "characteristics",
+        "proposed_period",
+        "historical_context",
+        "narrower_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 464,
+          "line_end": 464,
+          "anchor": "第二类印刷字体是粗体拉丁体或埃及体"
+        }
+      ],
+      "decision_note": "埃及体是带厚实衬线与短延长线的粗体拉丁字体，1815 年首现于费金斯样本，得名可能与拿破仑远征埃及有关。（来源：L464—L464；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/egyptian-type.md"
+    },
+    {
+      "id": "sans-serif-type-term",
+      "label": "无衬线字体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context",
+        "term_zh_variants"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 520,
+          "line_end": 520,
+          "anchor": "第三种创新是19世纪早期的无衬线字体"
+        }
+      ],
+      "decision_note": "无衬线体是 19 世纪早期第三种字体创新，1816 年以「英式埃及体」名义出现在卡斯隆样本中，名称最终由费金斯的「无衬线」胜出。（来源：L520—L520；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/sans-serif-type.md"
+    },
+    {
+      "id": "tuscan-type-term",
+      "label": "托斯卡纳体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "proposed_period",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与广告",
+          "line_start": 522,
+          "line_end": 522,
+          "anchor": "衬线于中央处断裂的托斯卡纳体（Tuscan）"
+        }
+      ],
+      "decision_note": "托斯卡纳体是衬线在中央处断裂的装饰字体，1815 年入费金斯目录，1825 年各大铸造厂推出仿制版。（来源：L522—L522；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/tuscan-type.md"
+    },
+    {
+      "id": "joseph-priestley-person",
+      "label": "约瑟夫·普利斯特里",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 威廉·普莱费尔的统计图表",
+          "line_start": 530,
+          "line_end": 530,
+          "anchor": "约瑟夫·普利斯特里（Joseph Priestley, 1733—1804 年）"
+        }
+      ],
+      "decision_note": "普利斯特里（1733—1804）是科学家与神学家，1765 年发布第一幅时间线图，在一张图上并列约两千位历史人物的生平。（来源：L530—L530；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/joseph-priestley.md"
+    },
+    {
+      "id": "timeline-chart-term",
+      "label": "时间线图",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "proposed_by",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 威廉·普莱费尔的统计图表",
+          "line_start": 530,
+          "line_end": 532,
+          "anchor": "发布了第一幅时间线图"
+        }
+      ],
+      "decision_note": "时间线图是普利斯特里 1765 年发布的第一幅以时间为轴并列人物生平的图表，其方法深刻影响了普莱费尔。（来源：L530—L532；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/timeline-chart.md"
+    },
+    {
+      "id": "william-playfair-person",
+      "label": "威廉·普莱费尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 威廉·普莱费尔的统计图表",
+          "line_start": 532,
+          "line_end": 541,
+          "anchor": "威廉·普莱费尔（William Playfair, 1759—1823年）"
+        }
+      ],
+      "decision_note": "普莱费尔（1759—1823）从蒸汽机绘图员转为作家，1786 年《商业与政治图解》以「线性算法」柱形图呈现进出口数据，并发明饼图与扇形图。（来源：L532—L541；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/william-playfair.md"
+    },
+    {
+      "id": "commercial-and-political-atlas-publication",
+      "label": "商业与政治图解",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "contents",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 威廉·普莱费尔的统计图表",
+          "line_start": 532,
+          "line_end": 541,
+          "anchor": "《商业与政治图解》（Commercial and Political Atlas）"
+        }
+      ],
+      "decision_note": "《商业与政治图解》是普莱费尔 1786 年出版的「里程碑式作品」，首次以柱形统计图呈现多国进出口数据，书中折叠插页数量比正文页数多两倍以上。（来源：L532—L541；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/commercial-and-political-atlas.md"
+    },
+    {
+      "id": "bar-chart-term",
+      "label": "柱形统计图",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "scope_note",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 威廉·普莱费尔的统计图表",
+          "line_start": 532,
+          "line_end": 532,
+          "anchor": "称之为“线性算法”（lineal arithmetic）的柱形统计图"
+        }
+      ],
+      "decision_note": "柱形统计图是第一种图形量化方法，用于展现纯数据量化比较，不能用于查找时间与空间数据。（来源：L532—L532；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/bar-chart.md"
+    },
+    {
+      "id": "pie-chart-term",
+      "label": "饼状图",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "proposed_by",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 威廉·普莱费尔的统计图表",
+          "line_start": 541,
+          "line_end": 541,
+          "anchor": "普莱费尔还发明了另外几种呈现数据的图表统计方法：饼状"
+        }
+      ],
+      "decision_note": "饼状图是普莱费尔发明的另一种数据呈现方法，1801 年用于展现土耳其帝国在亚、欧、非三洲的领土比例。（来源：L541—L541；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/pie-chart.md"
+    },
+    {
+      "id": "statistical-breviary-publication",
+      "label": "统计学摘要",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 威廉·普莱费尔的统计图表",
+          "line_start": 541,
+          "line_end": 541,
+          "anchor": "《统计学摘要》（Statistical Breviary）"
+        }
+      ],
+      "decision_note": "《统计学摘要》是普莱费尔 1801 年的著作，其中以饼状图展现土耳其帝国三洲领土比例。（来源：L541—L541；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/statistical-breviary.md"
+    },
+    {
+      "id": "charles-stanhope-person",
+      "label": "查尔斯·斯坦霍普勋爵",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷技术",
+          "line_start": 547,
+          "line_end": 547,
+          "anchor": "查尔斯·斯坦霍普勋爵（Lord Charles Stanhope, 1753—1816年）"
+        }
+      ],
+      "decision_note": "斯坦霍普（1753—1816）1799 年以铸铁零件制造印刷机，可印双倍大小纸张，只需拉动控制杆操作。（来源：L547—L547；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/charles-stanhope.md"
+    },
+    {
+      "id": "stanhope-press-term",
+      "label": "斯坦霍普印刷机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷技术",
+          "line_start": 547,
+          "line_end": 547,
+          "anchor": "斯坦霍普（Stanhope）印刷机"
+        }
+      ],
+      "decision_note": "斯坦霍普印刷机是以铸铁零件制造、可印双倍纸张、单手拉杆操作的印刷机，与哥伦比亚机、阿尔比恩机同为 19 世纪 60 年代前英国标准设备。（来源：L547—L547；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/stanhope-press.md"
+    },
+    {
+      "id": "friedrich-koenig-person",
+      "label": "弗雷德里希·康尼格",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷技术",
+          "line_start": 549,
+          "line_end": 549,
+          "anchor": "弗雷德里希·康尼格（Friedrich Koenig, 1774—1833年）"
+        }
+      ],
+      "decision_note": "康尼格（1774—1833）是德国印刷匠，1804 年到伦敦，1810 年获专利，1814 年造出蒸汽驱动的滚筒上墨印刷机，每小时一千份。（来源：L549—L549；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/friedrich-koenig.md"
+    },
+    {
+      "id": "steam-cylinder-press-term",
+      "label": "蒸汽滚筒印刷机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "characteristics",
+        "technical_specification",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷技术",
+          "line_start": 549,
+          "line_end": 551,
+          "anchor": "发明的蒸汽滚筒印刷机在印刷速度上取得了重大突破"
+        }
+      ],
+      "decision_note": "蒸汽滚筒印刷机以蒸汽驱动、用滚筒给活字上墨，1814 年康尼格改良版每小时印一千份，1827 年柯珀四缸机双侧各每小时四千份。（来源：L549—L551；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/steam-cylinder-press.md"
+    },
+    {
+      "id": "william-cowper-person",
+      "label": "威廉·柯珀",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "education_and_associations"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷技术",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "威廉·柯珀（William Cowper，生卒年不详）"
+        }
+      ],
+      "decision_note": "柯珀（生卒年不详）以纸胶模具制作曲面金属铅版，1827 年与奥普加斯为《泰晤士报》造四缸蒸汽印刷机。（来源：L551—L551；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/william-cowper.md"
+    },
+    {
+      "id": "stereotype-plate-procedure",
+      "label": "铅版（纸胶模具翻制）",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "process_steps",
+        "outputs"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷技术",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "用纸胶模具（papier-mâché mold）制作的曲面金属铅版"
+        }
+      ],
+      "decision_note": "铅版工艺以纸胶模具从手持活字翻制曲面金属版，再把版包在圆筒上上墨，使每小时印数大增。（来源：L551—L551；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/stereotype-plate.md"
+    },
+    {
+      "id": "alois-senefelder-person",
+      "label": "阿罗斯·塞尼菲尔德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷技术",
+          "line_start": 553,
+          "line_end": 553,
+          "anchor": "阿罗斯·塞尼菲尔德（Alois Senefelder, 1771—1834年）"
+        }
+      ],
+      "decision_note": "塞尼菲尔德（1771—1834）是德国演员与剧作家，约 1796 年发明平版印刷，起因是为自己的剧作寻找更便宜的印法。（来源：L553—L553；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/alois-senefelder.md"
+    },
+    {
+      "id": "lithography-procedure",
+      "label": "平版印刷",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "operating_mechanism",
+        "historical_context",
+        "outputs"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷技术",
+          "line_start": 553,
+          "line_end": 557,
+          "anchor": "在水平表面进行印刷的技术，即后世所称的平版印刷"
+        }
+      ],
+      "decision_note": "平版印刷是在水平石面上以油水相斥原理印制，与凸版、凹版并列，19 世纪 30 年代起用于插图书与商业印刷。（来源：L553—L557；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/lithography.md"
+    },
+    {
+      "id": "chromolithography-procedure",
+      "label": "石版套色印刷",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "period_developed",
+        "outputs"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷技术",
+          "line_start": 553,
+          "line_end": 553,
+          "anchor": "纸张可以在不同石板上经多次印刷，可以使不同颜色的墨水层层叠加"
+        }
+      ],
+      "decision_note": "石版套色印刷是 19 世纪 20 年代后期在平版基础上发展出的多版套色法，可印层次与纹理复杂的彩色图案。（来源：L553—L553；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/chromolithography.md"
+    },
+    {
+      "id": "john-ruskin-person",
+      "label": "约翰·拉斯金",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "aliases",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷技术",
+          "line_start": 557,
+          "line_end": 557,
+          "anchor": "评论家约翰·拉斯金"
+        }
+      ],
+      "decision_note": "拉斯金是 19 世纪评论家，1857 年公开发表劝词反对平版印刷品进入家庭。（来源：L557—L557；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-ruskin.md"
+    },
+    {
+      "id": "sevres-porcelain-factory-institution",
+      "label": "塞佛尔陶瓷工厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "location",
+        "founding_year",
+        "academic_significance",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 565,
+          "line_end": 567,
+          "anchor": "塞佛尔（Sèvres）陶瓷工厂"
+        }
+      ],
+      "decision_note": "塞佛尔是距凡尔赛不远的法国官窑，1753 年被路易十五收归己有，成为最后一家皇家制造工厂，以蓬巴杜夫人为赞助人。（来源：L565—L567；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/sevres-porcelain-factory.md"
+    },
+    {
+      "id": "meissen-institution",
+      "label": "麦森瓷器厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 565,
+          "line_end": 565,
+          "anchor": "德国麦森（Meissen）工厂"
+        }
+      ],
+      "decision_note": "麦森是 1710 年成立的德国瓷器厂，在塞佛尔崛起前垄断欧洲市场，也是塞佛尔模仿的对象。（来源：L565—L565；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/meissen.md"
+    },
+    {
+      "id": "madame-de-pompadour-person",
+      "label": "蓬巴杜侯爵夫人",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "aliases",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 567,
+          "line_end": 567,
+          "anchor": "路易十五的情人蓬巴杜侯爵夫人（Mme. de Pompadour）"
+        }
+      ],
+      "decision_note": "蓬巴杜夫人是路易十五的情人、塞佛尔工厂的赞助人，通过其关系把布歇、法尔科内等艺术家引入该厂。（来源：L567—L567；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/madame-de-pompadour.md"
+    },
+    {
+      "id": "francois-boucher-person",
+      "label": "弗朗索瓦·布歇",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "associated_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 567,
+          "line_end": 567,
+          "anchor": "弗朗索瓦·布歇（François Boucher, 1703—1770 年）"
+        }
+      ],
+      "decision_note": "布歇（1703—1770）是洛可可派画师，经蓬巴杜夫人关系受邀加入塞佛尔。（来源：L567—L567；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/francois-boucher.md"
+    },
+    {
+      "id": "etienne-maurice-falconet-person",
+      "label": "艾蒂安－莫里斯·法尔科内",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 567,
+          "line_end": 567,
+          "anchor": "艾蒂安－莫里斯·法尔科内（Étienne-Maurice Falconet, 1716—1791 年）"
+        }
+      ],
+      "decision_note": "法尔科内（1716—1791）1757 至 1766 年间任塞佛尔的雕塑指导师，经蓬巴杜夫人关系受邀加入。（来源：L567—L567；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/etienne-maurice-falconet.md"
+    },
+    {
+      "id": "adam-weisweiler-person",
+      "label": "亚当·维斯维勒",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 584,
+          "line_end": 584,
+          "anchor": "亚当·维斯维勒（Adam Weisweiler, 1744—1820年）"
+        }
+      ],
+      "decision_note": "维斯维勒（1744—1820）是从德国移居法国为王室服务的知名细木工匠，作品重铰接形式而非装饰。（来源：L584—L584；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/adam-weisweiler.md"
+    },
+    {
+      "id": "ebenistes-term",
+      "label": "家具工人（ébénistes）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 584,
+          "line_end": 584,
+          "anchor": "家具工人（Ebénistes）"
+        }
+      ],
+      "decision_note": "家具工人是法国奢华家具生产中的一类工种，使用他供框架并以昂贵饰面材料或涂漆完成，与细木工分属不同行会。（来源：L584—L584；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ebenistes.md"
+    },
+    {
+      "id": "nicolas-joseph-cugnot-person",
+      "label": "尼古拉斯·约瑟夫·古诺",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 588,
+          "line_end": 588,
+          "anchor": "尼古拉斯·约瑟夫·古诺（Nicolas-Joseph Cugnot, 1725—1804 年）"
+        }
+      ],
+      "decision_note": "古诺（1725—1804）是法国军事工程师，1769 与 1770 年造出两台蒸汽牵引机，其三轮车被认为是第一辆真正机动车。（来源：L588—L588；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/nicolas-joseph-cugnot.md"
+    },
+    {
+      "id": "cugnot-steam-tricycle-work",
+      "label": "古诺蒸汽三轮车",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "design_analysis",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 588,
+          "line_end": 596,
+          "anchor": "他制造了被认为是第一辆真正机动车的蒸汽三轮车"
+        }
+      ],
+      "decision_note": "古诺的蒸汽三轮车被认为是第一辆真正机动车，前轮可转向，用于牵引火炮，图为 1770 年。（来源：L588—L596；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/cugnot-steam-tricycle.md"
+    },
+    {
+      "id": "marc-seguin-person",
+      "label": "马克·赛甘",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 590,
+          "line_end": 590,
+          "anchor": "马克·赛甘（Marc Seguin Sr., 1786—1875年）"
+        }
+      ],
+      "decision_note": "赛甘（1786—1875）是发明悬索桥的工程师，设计出比英国更高效的锅炉，被史蒂芬孙用于「火箭号」，并建法国第一条铁路。（来源：L590—L590；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/marc-seguin.md"
+    },
+    {
+      "id": "louis-rene-luce-person",
+      "label": "路易斯·勒内·吕斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版与书籍设计",
+          "line_start": 604,
+          "line_end": 604,
+          "anchor": "路易斯·勒内·吕斯（Louis René Luce, 1695—1774年）"
+        }
+      ],
+      "decision_note": "吕斯（1695—1774）是皇家凸模雕刻工，为皇室印刷局设计字体，字形修长，得名「诗歌体」，1771 年著《论新式排版》。（来源：L604—L604；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/louis-rene-luce.md"
+    },
+    {
+      "id": "types-poetiques-term",
+      "label": "诗歌体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版与书籍设计",
+          "line_start": 604,
+          "line_end": 604,
+          "anchor": "并在法国得名“诗歌体”（Types Poétiques）"
+        }
+      ],
+      "decision_note": "「诗歌体」是吕斯字体在法国获得的名称，因迅速流行于诗歌排版而得名，特征是修长而有张力。（来源：L604—L604；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/types-poetiques.md"
+    },
+    {
+      "id": "pierre-simon-fournier-person",
+      "label": "皮埃尔·西蒙·富尼尔·勒·热纳",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版与书籍设计",
+          "line_start": 610,
+          "line_end": 610,
+          "anchor": "皮埃尔·西蒙·富尼尔·勒·热纳（Pierre Simon Fournier le Jeune, 1712—1768 年）"
+        }
+      ],
+      "decision_note": "富尼尔（1712—1768）生于排版世家，发明洛可可装饰字体并统一字号标准，1764 年出版《排版指南》。（来源：L610—L610；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/pierre-simon-fournier.md"
+    },
+    {
+      "id": "manuel-typographique-fournier-publication",
+      "label": "排版指南（富尼尔，1764）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "volume_issue"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版与书籍设计",
+          "line_start": 610,
+          "line_end": 610,
+          "anchor": "《排版指南》（Manuel Typographique，图8.16）"
+        }
+      ],
+      "decision_note": "《排版指南》是富尼尔 1764 年出版的巅峰代表作，原计划四卷，作者只完成前两卷。（来源：L610—L610；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/manuel-typographique-fournier.md"
+    },
+    {
+      "id": "didot-family-institution",
+      "label": "迪多家族印刷与铸字事业",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "active_period",
+        "functions",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版与书籍设计",
+          "line_start": 623,
+          "line_end": 635,
+          "anchor": "迪多家族的字体和书籍设计"
+        }
+      ],
+      "decision_note": "迪多家族自 1713 年弗朗西斯·迪多在巴黎建立印刷与图书销售生意起，对法国排版与图书设计持续施加影响，并改良点制系统。（来源：L623—L635；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/didot-family.md"
+    },
+    {
+      "id": "francois-ambroise-didot-person",
+      "label": "弗朗西斯·安布鲁瓦兹·迪多",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "aliases",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版与书籍设计",
+          "line_start": 623,
+          "line_end": 623,
+          "anchor": "其子弗朗西斯·安布鲁瓦兹（François-Ambroise, 1730—1804年）"
+        }
+      ],
+      "decision_note": "弗朗西斯·安布鲁瓦兹（1730—1804）为法国印刷业引入光滑编织纸，改良富尼尔的版式测量与点制系统。（来源：L623—L623；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/francois-ambroise-didot.md"
+    },
+    {
+      "id": "point-system-term",
+      "label": "点制系统",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "proposed_by",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版与书籍设计",
+          "line_start": 610,
+          "line_end": 623,
+          "anchor": "点制系统（point system）"
+        }
+      ],
+      "decision_note": "点制系统是以「点」为字号度量单位的体系，由富尼尔开创、迪多改良，最终被世界各地铸字工人采用。（来源：L610—L623；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/point-system.md"
+    },
+    {
+      "id": "louis-braille-person",
+      "label": "路易斯·布莱叶",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "influences"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版与书籍设计",
+          "line_start": 637,
+          "line_end": 637,
+          "anchor": "路易斯·布莱叶（Louis Braille, 1809—1852年）"
+        }
+      ],
+      "decision_note": "布莱叶（1809—1852）1824 年在国立盲童学校就读时发明盲文体系，含 63 个字符、每字符 1 至 6 点。（来源：L637—L637；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/louis-braille.md"
+    },
+    {
+      "id": "braille-term",
+      "label": "盲文（布莱叶文）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版与书籍设计",
+          "line_start": 637,
+          "line_end": 637,
+          "anchor": "布莱叶发明的一套被普遍采用的盲人文字系统"
+        }
+      ],
+      "decision_note": "盲文是法国对读写的重要贡献，含 63 个字符、每字符一至六点，凸点印在纸面横线上靠触摸阅读。（来源：L637—L637；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/braille.md"
+    },
+    {
+      "id": "biedermeier-term",
+      "label": "比德迈厄风格",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context",
+        "source_interpretation",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## 家具",
+          "line_start": 645,
+          "line_end": 645,
+          "anchor": "“比德迈厄”（Biedermeier）"
+        }
+      ],
+      "decision_note": "比德迈厄是 1815—1848 年间德语区面向中产阶层的家具风格，前期最朴素、后期装饰增多，体现「节制克己」而非贵族奢华。（来源：L645—L645；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/biedermeier.md"
+    },
+    {
+      "id": "joseph-danhauser-person",
+      "label": "约瑟夫·丹豪瑟",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 家具",
+          "line_start": 647,
+          "line_end": 647,
+          "anchor": "约瑟夫·丹豪瑟（Joseph Danhauser, 1780—1829年）"
+        }
+      ],
+      "decision_note": "丹豪瑟（1780—1829）是移民维也纳的德国雕塑家与家具工匠，其厂只生产自己设计的家具，存世 2500 余张图稿。（来源：L647—L647；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/joseph-danhauser.md"
+    },
+    {
+      "id": "danhauser-furniture-factory-institution",
+      "label": "丹豪瑟家具厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "location",
+        "products",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## 家具",
+          "line_start": 647,
+          "line_end": 647,
+          "anchor": "维也纳产量最高的比德迈厄家具制造商是丹豪瑟家具厂"
+        }
+      ],
+      "decision_note": "丹豪瑟家具厂是维也纳产量最高的比德迈厄家具制造厂，产品种类极广，只生产厂主自己设计的家具。（来源：L647—L647；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/danhauser-furniture-factory.md"
+    },
+    {
+      "id": "justus-erich-walbaum-person",
+      "label": "贾斯特斯·埃里希·瓦尔鲍姆",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版",
+          "line_start": 651,
+          "line_end": 651,
+          "anchor": "贾斯特斯·埃里希·瓦尔鲍姆（Justus Erich Walbaum, 1768—1837年）"
+        }
+      ],
+      "decision_note": "瓦尔鲍姆（1768—1837）是铸字工，其字体有两种版本：1803 年左右的罗马体与 1828 年前投产的德文尖角体。（来源：L651—L651；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/justus-erich-walbaum.md"
+    },
+    {
+      "id": "walbaum-type-term",
+      "label": "瓦尔鲍姆体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "proposed_by",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版",
+          "line_start": 651,
+          "line_end": 651,
+          "anchor": "略早的瓦尔鲍姆（Walbaum）字体设计"
+        }
+      ],
+      "decision_note": "瓦尔鲍姆体「可能是 19 世纪德国的主流字体」，罗马体庄重、笔画差异分明，与比德迈厄家具同样呼应古典主义。（来源：L651—L651；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/walbaum-type.md"
+    },
+    {
+      "id": "fraktur-term",
+      "label": "德文尖角体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "proposed_period",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版",
+          "line_start": 651,
+          "line_end": 651,
+          "anchor": "二是1828年前投产的德文尖角体"
+        }
+      ],
+      "decision_note": "德文尖角体是瓦尔鲍姆体的第二种版本，1828 年前投产，被一位学者认为体现德国浪漫主义情怀。（来源：L651—L651；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/fraktur.md"
+    },
+    {
+      "id": "giambattista-bodoni-person",
+      "label": "贾巴蒂斯塔·博多尼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版",
+          "line_start": 657,
+          "line_end": 659,
+          "anchor": "贾巴蒂斯塔·博多尼（Giambattista Bodoni, 1740—1813年）"
+        }
+      ],
+      "decision_note": "博多尼（1740—1813）是 18 世纪意大利最著名的印刷匠，设计约 300 种字体，1790 年左右创博多尼罗马体，遗作《排版指南》1818 年出版。（来源：L657—L659；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/giambattista-bodoni.md"
+    },
+    {
+      "id": "bodoni-type-term",
+      "label": "博多尼体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "proposed_period",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版",
+          "line_start": 659,
+          "line_end": 659,
+          "anchor": "以博多尼命名的字体"
+        }
+      ],
+      "decision_note": "博多尼体是 1790 年左右以其命名的罗马字体，粗细反差极强、衬线细如发丝，被视为现代字体新纪元。（来源：L659—L659；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/bodoni-type.md"
+    },
+    {
+      "id": "bodoni-manuale-tipografico-publication",
+      "label": "排版指南（博多尼，1818）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "volume_issue",
+        "related_ku"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版",
+          "line_start": 659,
+          "line_end": 659,
+          "anchor": "命名为《排版指南》（图8.18）"
+        }
+      ],
+      "decision_note": "《排版指南》是博多尼的遗作，生前未完成，1818 年由遗孀与员工以两卷本出版，与富尼尔同名以表敬意。（来源：L659—L659；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/bodoni-manuale-tipografico.md"
+    },
+    {
+      "id": "parma-ducal-press-institution",
+      "label": "帕尔玛公爵皇家出版社",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版",
+          "line_start": 657,
+          "line_end": 657,
+          "anchor": "或是意大利贵族帕尔玛（Parma）公爵成立的私人印刷厂"
+        }
+      ],
+      "decision_note": "帕尔玛公爵皇家出版社是意大利贵族帕尔玛公爵成立的私人印刷厂，博多尼 1768 年起接手管理至退休。（来源：L657—L657；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/parma-ducal-press.md"
+    },
+    {
+      "id": "peter-the-great-person",
+      "label": "彼得大帝",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "period",
+        "major_contributions",
+        "contribution_scope",
+        "influences"
+      ],
+      "evidence": [
+        {
+          "section": "## ·俄罗斯",
+          "line_start": 670,
+          "line_end": 695,
+          "anchor": "彼得大帝（Peter the Great, 1672—1725年）"
+        }
+      ],
+      "decision_note": "彼得大帝（1672—1725）1689 年起统治俄国，以军事需求驱动工业化，依赖外国专家，并推动字母表与印刷改革。（来源：L670—L695；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/peter-the-great.md"
+    },
+    {
+      "id": "imperial-porcelain-factory-institution",
+      "label": "帝国瓷器工厂（圣彼得堡）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "location",
+        "founding_year",
+        "products",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## ·俄罗斯",
+          "line_start": 674,
+          "line_end": 674,
+          "anchor": "才成功建成了帝国瓷器工厂"
+        }
+      ],
+      "decision_note": "帝国瓷器工厂是彼得大帝 1708 年尝试建立、1749 年由维诺格拉多夫建成的俄国官窑，生产餐具、鼻烟壶与雕刻工艺品。（来源：L674—L674；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/imperial-porcelain-factory.md"
+    },
+    {
+      "id": "dmitri-vinogradov-person",
+      "label": "德米特里·维诺格拉多夫",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·俄罗斯",
+          "line_start": 674,
+          "line_end": 674,
+          "anchor": "俄罗斯科学家德米特里·维诺格拉多夫（Dmitri Vinogradov, 1720—1758年）"
+        }
+      ],
+      "decision_note": "维诺格拉多夫（1720—1758）是俄罗斯科学家，1749 年成功建成帝国瓷器工厂。（来源：L674—L674；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/dmitri-vinogradov.md"
+    },
+    {
+      "id": "nikolai-pimenov-person",
+      "label": "尼古拉·皮姆诺夫",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·俄罗斯",
+          "line_start": 676,
+          "line_end": 676,
+          "anchor": "尼古拉·皮姆诺夫（Nikolai Pimenov, 1784—1833年）"
+        }
+      ],
+      "decision_note": "皮姆诺夫（1784—1833）1809—1831 年任皇家瓷器工厂铸模车间主管，创作 4,500 件的古里耶夫西餐具。（来源：L676—L676；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/nikolai-pimenov.md"
+    },
+    {
+      "id": "guriev-service-work",
+      "label": "古里耶夫西餐具",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "dimensions",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·俄罗斯",
+          "line_start": 676,
+          "line_end": 676,
+          "anchor": "古里耶夫西餐具（Guriev service）"
+        }
+      ],
+      "decision_note": "古里耶夫西餐具是皮姆诺夫创作的 4,500 件套正式西餐具，由帝国总理府总理命名，饰男女农民形象。（来源：L676—L676；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/guriev-service.md"
+    },
+    {
+      "id": "tula-samovar-term",
+      "label": "俄式茶壶（黄铜茶炊）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·俄罗斯",
+          "line_start": 678,
+          "line_end": 687,
+          "anchor": "黄铜俄式茶壶是一件进入大众市场的产品"
+        }
+      ],
+      "decision_note": "俄式茶壶是进入大众市场的黄铜器，形制为较大金属瓮，底部有水龙头、中部装填炭火的金属管。（来源：L678—L687；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/tula-samovar.md"
+    },
+    {
+      "id": "ivan-lisitsyn-person",
+      "label": "伊万·费奥多罗维奇·利西岑",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·俄罗斯",
+          "line_start": 687,
+          "line_end": 687,
+          "anchor": "伊万·费奥多罗维奇·利西岑（Ivan Fyodorovich Lisitsyn，生卒年不详）"
+        }
+      ],
+      "decision_note": "利西岑（生卒年不详）与其兄弟纳扎尔是俄罗斯记载最早的俄式茶壶制造商，1788 年开设工厂，但不是该器物的发明者。（来源：L687—L687；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ivan-lisitsyn.md"
+    },
+    {
+      "id": "civic-alphabet-term",
+      "label": "国民字母表",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "proposed_by",
+        "proposed_period",
+        "scope_note"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与出版",
+          "line_start": 691,
+          "line_end": 691,
+          "anchor": "彼得大帝引入一种简化的“国民字母表”"
+        }
+      ],
+      "decision_note": "国民字母表是彼得大帝 1700 年引入的简化字母表，替代古教会斯拉夫语早期宗教文字，并强制用于非宗教书籍印刷。（来源：L691—L691；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/civic-alphabet.md"
+    },
+    {
+      "id": "vedomosti-publication",
+      "label": "新闻（Vedomosti）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publisher",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与出版",
+          "line_start": 693,
+          "line_end": 693,
+          "anchor": "《新闻》（Vedomosti）"
+        }
+      ],
+      "decision_note": "《新闻》是彼得大帝 1703 年创建并编辑的第一份不配插图的俄文报纸，由国立莫斯科印刷厂印制。（来源：L693—L693；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/vedomosti.md"
+    },
+    {
+      "id": "moscow-print-yard-institution",
+      "label": "国立莫斯科印刷厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions",
+        "parent_institution"
+      ],
+      "evidence": [
+        {
+          "section": "## 排版、印刷与出版",
+          "line_start": 693,
+          "line_end": 693,
+          "anchor": "国立莫斯科印刷厂（Moscow Print Yard）"
+        }
+      ],
+      "decision_note": "国立莫斯科印刷厂 1533 年成立，印行《新闻》报，1721 年被东正教最高教务委员会接管前出版上百本各类图书。（来源：L693—L693；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/moscow-print-yard.md"
+    },
+    {
+      "id": "eli-whitney-person",
+      "label": "伊莱·惠特尼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "education",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 715,
+          "line_end": 729,
+          "anchor": "伊莱·惠特尼（Eli Whitney, 1765—1825年）"
+        }
+      ],
+      "decision_note": "惠特尼（1765—1825）是耶鲁毕业生，1793 年发明轧棉机，1798 年以通用部件为美军造枪，其方法后称「美国制造系统」。（来源：L715—L729；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/eli-whitney.md"
+    },
+    {
+      "id": "cotton-gin-term",
+      "label": "轧棉机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "proposed_by",
+        "proposed_period",
+        "characteristics",
+        "technical_specification",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 717,
+          "line_end": 717,
+          "anchor": "惠特尼轧棉机发明于1793年"
+        }
+      ],
+      "decision_note": "轧棉机是惠特尼 1793 年的发明，以带弯钩的旋转圆筒分离棉纤维与棉籽，可人力、水力或蒸汽驱动，极大提升棉花生产效率。（来源：L717—L717；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/cotton-gin.md"
+    },
+    {
+      "id": "american-system-of-manufacture-term",
+      "label": "美国制造系统",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "proposed_by",
+        "characteristics",
+        "scope_note"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 729,
+          "line_end": 731,
+          "anchor": "“美国制造系统”（American system of manufacture）"
+        }
+      ],
+      "decision_note": "「美国制造系统」是以通用零部件制造的方法，由惠特尼实践、亨利·克莱命名，源文强调其先行者另有其人。（来源：L729—L731；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/american-system-of-manufacture.md"
+    },
+    {
+      "id": "honore-blanc-person",
+      "label": "霍诺拉·布兰克",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 729,
+          "line_end": 729,
+          "anchor": "霍诺拉·布兰克（Honoré Blanc, 1736—1801年）"
+        }
+      ],
+      "decision_note": "布兰克（1736—1801）是法国枪械制造商，1782 年左右已用可替换部件方法生产步枪，早于惠特尼。（来源：L729—L729；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/honore-blanc.md"
+    },
+    {
+      "id": "eli-terry-person",
+      "label": "伊莱·特里",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 733,
+          "line_end": 733,
+          "anchor": "伊莱·特里（Eli Terry, 1772—1852年）"
+        }
+      ],
+      "decision_note": "特里（1772—1852）是新英格兰钟表制造商，1814 年以可更换部件与机械化完善木质座钟生产，年产量达一万至一万二千件。（来源：L733—L733；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/eli-terry.md"
+    },
+    {
+      "id": "samuel-colt-person",
+      "label": "萨缪尔·柯尔特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 735,
+          "line_end": 735,
+          "anchor": "萨缪尔·柯尔特（Samuel Colt, 1814—1862年）"
+        }
+      ],
+      "decision_note": "柯尔特（1814—1862）改良通用零部件生产，其左轮手枪获美国政府 1,000 支订单，1855 年建成世界最大私人武器厂。（来源：L735—L735；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/samuel-colt.md"
+    },
+    {
+      "id": "colt-revolver-work",
+      "label": "柯尔特左轮手枪",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "design_analysis",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 719,
+          "line_end": 735,
+          "anchor": "THE COLT BREECH-LOADING REVOLVER."
+        }
+      ],
+      "decision_note": "柯尔特左轮手枪的弹药转轮在击发后自动旋转，图 8.21 标注为 1840 年，曾获美国政府 1,000 支订单。（来源：L719—L735；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/colt-revolver.md"
+    },
+    {
+      "id": "cyrus-mccormick-person",
+      "label": "赛勒斯·麦克尔米克",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "contribution_scope",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 739,
+          "line_end": 741,
+          "anchor": "赛勒斯·麦克尔米克（Cyrus McCormicj, 1809—1884年）"
+        }
+      ],
+      "decision_note": "麦克尔米克（1809—1884）1834 年为自己的收割机申请专利，因愿意合作改进而胜出，1847 年在芝加哥建厂，首年售出 800 台。（来源：L739—L741；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/cyrus-mccormick.md"
+    },
+    {
+      "id": "grain-reaper-term",
+      "label": "谷物收割机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "proposed_by",
+        "historical_context",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 739,
+          "line_end": 749,
+          "anchor": "而谷物收割机是一种更为节省劳动力的机器"
+        }
+      ],
+      "decision_note": "谷物收割机是比铸铁犁更省劳动力的农机，赫西与麦克尔米克 1833、1834 年各自独立生产，可使种植面积扩大两倍多。（来源：L739—L749；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/grain-reaper.md"
+    },
+    {
+      "id": "robert-fulton-person",
+      "label": "罗伯特·富尔顿",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 757,
+          "line_end": 757,
+          "anchor": "罗伯特·富尔顿（Robert Fulton, 1765—1815年）"
+        }
+      ],
+      "decision_note": "富尔顿（1765—1815）是美国艺术家与发明家，1807 年造出第一艘商用蒸汽轮船「克莱蒙特号」，32 小时从纽约到奥尔巴尼。（来源：L757—L757；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/robert-fulton.md"
+    },
+    {
+      "id": "clermont-work",
+      "label": "克莱蒙特号",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "design_analysis",
+        "technical_specification"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 757,
+          "line_end": 763,
+          "anchor": "富尔顿的“克莱蒙特号”（Clermont）"
+        }
+      ],
+      "decision_note": "「克莱蒙特号」是富尔顿 1807 年前后的蒸汽轮船，两侧明轮、瓦特与博尔顿蒸汽机，32 小时从纽约抵奥尔巴尼。（来源：L757—L763；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/clermont.md"
+    },
+    {
+      "id": "us-patent-act-1790-event",
+      "label": "1790 年美国第一部专利法",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "cause",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 715,
+          "line_end": 715,
+          "anchor": "1790年美国第一部专利法的颁布"
+        }
+      ],
+      "decision_note": "1790 年美国颁布第一部专利法，目的是保护发明者及其设计，源文把它视为「发明作为企业行为」价值的制度确认。（来源：L715—L715；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/us-patent-act-1790.md"
+    },
+    {
+      "id": "william-dunlap-person",
+      "label": "威廉·邓拉普",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美殖民地和美国",
+          "line_start": 771,
+          "line_end": 771,
+          "anchor": "威廉·邓拉普（Willian Dunlap）"
+        }
+      ],
+      "decision_note": "邓拉普 1834 年出版《美国设计艺术的起源与发展史》，源文引其论断说明「设计」概念在机械艺术与美学融合中形成。（来源：L771—L771；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/william-dunlap.md"
+    },
+    {
+      "id": "ho-for-kansas-work",
+      "label": "冲向堪萨斯（单面广告传单）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "format",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## 传单、海报与木制活字",
+          "line_start": 775,
+          "line_end": 783,
+          "anchor": "Ho for Kansas!"
+        }
+      ],
+      "decision_note": "《冲向堪萨斯》是本杰明·辛格尔顿 1878 年的单面广告传单，书影标题即「Ho for Kansas!」，被视为传单排版杂乱的例证。（来源：L775—L783；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/ho-for-kansas.md"
+    },
+    {
+      "id": "wood-type-term",
+      "label": "木刻活字",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "characteristics",
+        "applications",
+        "technical_specification",
+        "theoretical_lineage"
+      ],
+      "evidence": [
+        {
+          "section": "## 传单、海报与木制活字",
+          "line_start": 786,
+          "line_end": 800,
+          "anchor": "世纪早期木刻活字的发展则是排版领域的一项重大进步"
+        }
+      ],
+      "decision_note": "木刻活字不是新发明，19 世纪的创新在于可大规模生产，从而做出任何字号，使超大型户外海报成为现实。（来源：L786—L800；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/wood-type.md"
+    },
+    {
+      "id": "darius-wells-person",
+      "label": "达利斯·威尔斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 传单、海报与木制活字",
+          "line_start": 788,
+          "line_end": 800,
+          "anchor": "纽约的达利斯·威尔斯（Darius"
+        }
+      ],
+      "decision_note": "威尔斯（1800—1875）是纽约的木活字雕刻师，1828 年出版已知第一份木刻活字目录，并与莱文沃斯的比例画图仪结合实现规模化。（来源：L788—L800；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/darius-wells.md"
+    },
+    {
+      "id": "pt-barnum-person",
+      "label": "P.T. 巴纳姆",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 传单、海报与木制活字",
+          "line_start": 786,
+          "line_end": 786,
+          "anchor": "马戏团商业大亨P.T.巴纳姆（P.T.Barnum）"
+        }
+      ],
+      "decision_note": "巴纳姆是马戏团商业大亨，源文称他是少数把握户外广告效益的人之一，扩大海报上图文的尺寸与范围。（来源：L786—L786；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/pt-barnum.md"
+    },
+    {
+      "id": "hamilton-manufacturing-company-institution",
+      "label": "汉密尔顿制造公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "products",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## 传单、海报与木制活字",
+          "line_start": 790,
+          "line_end": 802,
+          "anchor": "Specimens of Wood Type manufactured by The Hamilton Manufact"
+        }
+      ],
+      "decision_note": "汉密尔顿制造公司是美国的木刻活字制造厂，图 8.25 即其 1899—1900 年的活字样张。（来源：L790—L802；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/hamilton-manufacturing-company.md"
+    },
+    {
+      "id": "history-of-industrial-design-vol1-publication",
+      "label": "工业设计史·卷一（Electa 设计史三部曲）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 810,
+          "line_end": 810,
+          "anchor": "《工业设计史·卷一：1750—1850年，工业革命时期》（History of Industrial Design, V"
+        }
+      ],
+      "decision_note": "Electa 设计史三部曲第一卷是本 chapter 对工业革命叙述的主要依据，源文明确写「主要参考了」该书。（来源：L810—L810；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/history-of-industrial-design-vol1.md"
+    },
+    {
+      "id": "armytage-social-history-of-engineering-publication",
+      "label": "工程社会史",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "chicago_citation",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 810,
+          "line_end": 822,
+          "anchor": "《工程社会史》（A Social History of Engineering）"
+        }
+      ],
+      "decision_note": "阿米蒂奇的《工程社会史》是本章科技史与工程史部分的主要资料来源，1961 年 MIT 出版社版。（来源：L810—L822；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/armytage-social-history-of-engineering.md"
+    },
+    {
+      "id": "forty-objects-of-desire-publication",
+      "label": "欲望之物：从威治伍德到 IBM 的设计与社会",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 810,
+          "line_end": 865,
+          "anchor": "Design & Society from Wedgwood to IBM）"
+        }
+      ],
+      "decision_note": "佛蒂的《欲望之物》被源文称为威治伍德研究方面「一篇优秀的文章」，1986 年 Pantheon 版。（来源：L810—L865；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/forty-objects-of-desire.md"
+    },
+    {
+      "id": "birth-of-a-consumer-society-publication",
+      "label": "消费者市场的诞生：十八世纪英国的商业化",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 812,
+          "line_end": 935,
+          "anchor": "《消费者市场的诞生：十八世纪英国的商业化》（The Birth of a Consumer Society: The C"
+        }
+      ],
+      "decision_note": "麦肯德里克、布鲁尔与普拉姆合著的《消费者市场的诞生》是英国消费文化起源研究的开创性著作，1982 年印第安纳大学出版社版。（来源：L812—L935；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/birth-of-a-consumer-society.md"
+    },
+    {
+      "id": "edwards-eighteenth-century-furniture-publication",
+      "label": "十八世纪家具",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "chicago_citation",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 812,
+          "line_end": 846,
+          "anchor": "《十八世纪家具》（Eighteenth-Century Furniture）"
+        }
+      ],
+      "decision_note": "爱德华兹的《十八世纪家具》是本章家具制造部分的简要参考，1996 年曼彻斯特大学出版社版。（来源：L812—L846；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/edwards-eighteenth-century-furniture.md"
+    },
+    {
+      "id": "kirichenko-russian-design-publication",
+      "label": "俄罗斯设计与艺术：1750—1917",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "editor",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 812,
+          "line_end": 956,
+          "anchor": "《俄罗斯设计与艺术：1750—1917年》（Russian Design and the Fine Arts: 1750"
+        }
+      ],
+      "decision_note": "基里琴科的《俄罗斯设计与艺术》为本章皇家陶瓷工厂部分提供资料，1991 年 Abrams 版。（来源：L812—L956；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/kirichenko-russian-design.md"
+    },
+    {
+      "id": "pulos-american-design-ethic-publication",
+      "label": "美国设计伦理：工业设计史",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 812,
+          "line_end": 972,
+          "anchor": "《美国设计伦理：工业设计史》（American Design Ethic: A History of Industria"
+        }
+      ],
+      "decision_note": "普罗斯的《美国设计伦理》被源文称为目前对美国工艺与发明最权威的解读，1983 年 MIT 出版社版。（来源：L812—L972；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/pulos-american-design-ethic.md"
+    },
+    {
+      "id": "chappell-short-history-of-the-printed-word-publication",
+      "label": "文字印刷简史",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 812,
+          "line_end": 834,
+          "anchor": "《文字印刷简史》（A Short History of the Printed Word）"
+        }
+      ],
+      "decision_note": "查普尔的《文字印刷简史》是本章排版、印刷与平面设计资料的主要来源之一，1970 年 Knopf 版。（来源：L812—L834；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/chappell-short-history-of-the-printed-word.md"
+    },
+    {
+      "id": "meggs-history-of-graphic-design-publication",
+      "label": "平面设计史",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "edition",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 812,
+          "line_end": 907,
+          "anchor": "(A History of Graphic Design)"
+        }
+      ],
+      "decision_note": "梅格斯的《平面设计史》是本章平面设计资料的主要来源之一，源文只写作者姓氏，1998 年第 3 版。（来源：L812—L907；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/meggs-history-of-graphic-design.md"
+    },
+    {
+      "id": "kelly-american-wood-types-publication",
+      "label": "1828—1900 年美国木刻活字",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 814,
+          "line_end": 968,
+          "anchor": "《1828—1900年美国木刻活字：花体字与大号字体装饰研究札记》（American Wood Types, 1828—"
+        }
+      ],
+      "decision_note": "凯利的《1828—1900 年美国木刻活字》被源文称为权威资料，1977 年 Da Capo 版。（来源：L814—L968；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/kelly-american-wood-types.md"
+    },
+    {
+      "id": "barrow-cosmic-imagery-publication",
+      "label": "宇宙意象：科学史中的关键图像",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 814,
+          "line_end": 828,
+          "anchor": "《宇宙意象：科学史中的关键图像》（Cosmic Imagery: Key Images in the History o"
+        }
+      ],
+      "decision_note": "巴罗的《宇宙意象》被源文用作普莱费尔版本考的证据，2008 年 Norton 版。（来源：L814—L828；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/barrow-cosmic-imagery.md"
+    },
+    {
+      "id": "beniger-robyn-quantitative-graphics-publication",
+      "label": "统计学量化图形简史",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "volume_issue",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 威廉·普莱费尔的统计图表",
+          "line_start": 532,
+          "line_end": 978,
+          "anchor": "Beringer, James R. and Dorothy L. Robyn, \"Quantitative Graph"
+        }
+      ],
+      "decision_note": "贝尼格与罗宾的论文是源文论「时间线方法影响普莱费尔」的依据，刊于《美国统计学家》1978 年第 32 卷第 1 期。（来源：L532—L978；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/beniger-robyn-quantitative-graphics.md"
+    }
+  ]
+}

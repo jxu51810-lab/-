@@ -1,0 +1,1012 @@
+{
+  "batch": "ch13-d",
+  "cards": [
+    {
+      "slug": "alexander-jackson-davis",
+      "candidate_id": "alexander-jackson-davis-person",
+      "type": "person",
+      "title": "亚历山大·杰克逊·戴维斯",
+      "name_en": "Alexander Jackson Davis",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L173",
+      "location": "第13章，`## 家具`第一段",
+      "sentence_summary": "建筑师（1803—1892）；为「林德赫斯特」别墅设计哥特复兴风格入口桌椅，椅背仿教堂彩窗与窗花格。",
+      "description_zh": "建筑师亚历山大·杰克逊·戴维斯（1803—1892），为威廉·波尔丁的哥特复兴风格别墅「林德赫斯特」设计了房屋入口处的桌子和椅子。这些家具体现了宏伟教堂的建筑元素与民用家具尺度之间的中和。",
+      "source_context": "别墅「林德赫斯特」位于哈德逊河畔的纽约市；源文另记该家具为哥特复兴风格、很少带有皮金提倡的理想纯净（同段语境）。",
+      "gaps": "英文名「Alexander JacksonDavis」版面切裂照录。",
+      "confidence": "high",
+      "relations_note": "creation 边 alexander-jackson-davis → davis-lyndhurst-side-chair 在关系层处理；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1803—1892年",
+          "span": "L173",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "建筑师亚历山大·杰克逊·戴维斯（Alexander JacksonDavis, 1803—1892年）为威廉·波尔丁（William Paulding）的哥特复兴风格别墅设计了房屋入口处的桌子和椅子"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L173",
+          "claim": "源文给出职业。",
+          "scope": "entity_identity_only",
+          "quote": "建筑师亚历山大·杰克逊·戴维斯（Alexander JacksonDavis, 1803—1892年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为威廉·波尔丁的哥特复兴风格别墅「林德赫斯特」设计房屋入口处的桌子和椅子；家具体现宏伟教堂的建筑元素与民用家具尺度之间的中和",
+          "span": "L173",
+          "claim": "源文给出代表作。",
+          "scope": "source_claim",
+          "quote": "为威廉·波尔丁（William Paulding）的哥特复兴风格别墅设计了房屋入口处的桌子和椅子"
+        }
+      ]
+    },
+    {
+      "slug": "davis-lyndhurst-side-chair",
+      "candidate_id": "davis-lyndhurst-side-chair-work",
+      "type": "work",
+      "title": "「林德赫斯特」别墅无扶手单人椅",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L173",
+      "location": "第13章，`## 家具`第一段（图13.06）",
+      "sentence_summary": "戴维斯设计的哥特复兴入口桌椅；椅背形似沙特尔主教座堂彩窗，石质窗花格做成木质椅背拉撑。",
+      "description_zh": "戴维斯为「林德赫斯特」别墅设计的无扶手单人椅（纽约塔里敦，1838 年左右）：椅背形似沙特尔主教座堂里的大幅彩色玻璃窗户，用来装饰教堂立面的石质窗花格被做成了木质的椅背拉撑（图13.06）。",
+      "source_context": "与同批的桌子一起构成别墅入口家具；体现教堂建筑元素与民用家具尺度的中和。",
+      "gaps": "creator 属 CC-01 受监视字段：设计者 alexander-jackson-davis 另卡，语义归关系层；无英文名。",
+      "confidence": "high",
+      "relations_note": "creation 边在关系层注入器处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "无扶手单人椅（为「林德赫斯特」别墅设计）",
+          "span": "L182",
+          "claim": "图注名称。",
+          "scope": "entity_identity_only",
+          "quote": "图 13.06: 亚历山大·杰克逊·戴维斯，为“林德赫斯特”别墅设计的无扶手单人椅，纽约，塔里敦，1838 年左右。"
+        },
+        {
+          "name": "visual_features",
+          "value": "椅背形似沙特尔主教座堂里的大幅彩色玻璃窗户，用来装饰教堂立面的石质窗花格被做成了木质的椅背拉撑",
+          "span": "L173",
+          "claim": "源文给出特征。",
+          "scope": "source_claim",
+          "quote": "戴维斯设计的椅背形似沙特尔主教座堂里的大幅彩色玻璃窗户，而用来装饰教堂立面的石质窗花格被做成了木质的椅背拉撑（图13.06）"
+        },
+        {
+          "name": "cultural_context",
+          "value": "哥特复兴风格；体现了宏伟教堂的建筑元素与民用家具尺度之间的中和",
+          "span": "L173",
+          "claim": "源文给出语境。",
+          "scope": "source_claim",
+          "quote": "这些家具体现了宏伟教堂的建筑元素与民用家具尺度之间的中和"
+        },
+        {
+          "name": "date",
+          "value": "1838 年左右",
+          "span": "L182",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "图 13.06: 亚历山大·杰克逊·戴维斯，为“林德赫斯特”别墅设计的无扶手单人椅，纽约，塔里敦，1838 年左右。"
+        },
+        {
+          "name": "image_assets",
+          "value": "图 13.06（版权：Image © The Metropolitan Museum of Art. Gift of Jane B. Davies, in memory of Lyn Davies, 1995 (1995.111)）",
+          "span": "L182",
+          "claim": "图注版权信息。",
+          "scope": "entity_identity_only",
+          "quote": "版权信息：Image © The Metropolitan Museum of Art. Gift of Jane B. Davies, in memory of Lyn Davies, 1995 (1995.111)"
+        }
+      ]
+    },
+    {
+      "slug": "john-henry-belter",
+      "candidate_id": "john-henry-belter-person",
+      "type": "person",
+      "title": "约翰·亨利·贝尔特",
+      "name_en": "John Henry Belter",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L175",
+      "location": "第13章，`## 家具`第二段",
+      "sentence_summary": "德国移民家具师（1804—1863，1844 年到纽约）；洛可可复兴领军人物，发明层压弯曲红木技巧。",
+      "description_zh": "德国人约翰·亨利·贝尔特（1804—1863），1844 年来到纽约，成为洛可可复兴潮流中的领军人物。专门做洛可可风格，主要是座椅和长沙发椅；发明了生产曲线形态的技巧——将薄红木木板黏合在一起，热蒸，然后用模子弯曲成一定的形状。为装饰家具雇用了大批的德国雕刻师。",
+      "source_context": "源文英文名「German John Henry Belter」将籍贯嵌入人名照录；其家具研究著作见史料层（Schwartz 等《约翰·亨利·贝尔特的家具和洛可可风格的复兴》）。",
+      "gaps": "1848 年革命前后德法木刻师傅大举移民美国的背景；「这其中」版面空格。",
+      "confidence": "high",
+      "relations_note": "其沙发 belter-laminated-rosewood-sofa 另卡；creation 边在关系层处理。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1804—1863年",
+          "span": "L175",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "这其中 包括德国人约翰·亨利·贝尔特（German John Henry Belter, 1804—1863年），他是在1844年来到纽约的"
+        },
+        {
+          "name": "nationality",
+          "value": "德国人（1844 年移民纽约）",
+          "span": "L175",
+          "claim": "源文给出国籍与迁移。",
+          "scope": "basic_fact",
+          "quote": "他是在1844年来到纽约的"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "成为洛可可复兴潮流中的领军人物；专门做洛可可风格，主要是座椅和长沙发椅；木质椅背镂刻精细，椅座和靠背以马鬃填充，以高档丝绸覆盖",
+          "span": "L175",
+          "claim": "源文给出风格与做法。",
+          "scope": "source_claim",
+          "quote": "尽管贝尔特的一些竞争对手也做其他风格，但他还是专门做洛可可风格，主要是座椅和长沙发椅"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发明了一种生产曲线形态的技巧：将薄红木木板黏合在一起，热蒸，然后用模子弯曲成一定的形状",
+          "span": "L175",
+          "claim": "源文给出工艺发明。",
+          "scope": "source_claim",
+          "quote": "贝尔特发明了一种生产曲线形态的技巧，他将薄红木木板黏合在一起，热蒸，然后用模子弯曲成一定的形状（图13.07）"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "为装饰这些家具，雇用了大批的德国雕刻师（他们在欧洲时已被洛可可风格铸就装饰感）",
+          "span": "L175",
+          "claim": "源文给出用工。",
+          "scope": "source_claim",
+          "quote": "为装饰这些家具，他雇用了大批的德国雕刻师"
+        }
+      ]
+    },
+    {
+      "slug": "belter-laminated-rosewood-sofa",
+      "candidate_id": "belter-laminated-rosewood-sofa-work",
+      "type": "work",
+      "title": "贝尔特镂花层叠红木沙发",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L175",
+      "location": "第13章，`## 家具`第二段（图13.07）",
+      "sentence_summary": "镂花层叠红木沙发（1856 年左右）；体现贝尔特的层压弯曲技巧与洛可可复兴装饰。",
+      "description_zh": "约翰·亨利·贝尔特的镂花层叠红木沙发（1856 年左右，图13.07），体现其薄红木木板黏合、热蒸、模子弯曲的层压技巧与精细镂刻。",
+      "source_context": "图注在 L175 行内与正文混排（版面切裂）。",
+      "gaps": "creator 属 CC-01 受监视字段：制作者 john-henry-belter 另卡，语义归关系层。",
+      "confidence": "high",
+      "relations_note": "creation 边在关系层注入器处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "镂花层叠红木沙发",
+          "span": "L175",
+          "claim": "图注名称。",
+          "scope": "entity_identity_only",
+          "quote": "图 13.07: 约翰·亨利·贝尔特，镂花层叠红木沙发，1856 年左右。"
+        },
+        {
+          "name": "date",
+          "value": "1856 年左右",
+          "span": "L175",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "图 13.07: 约翰·亨利·贝尔特，镂花层叠红木沙发，1856 年左右。"
+        },
+        {
+          "name": "visual_features",
+          "value": "木质椅背镂刻精细，椅座和靠背以马鬃填充，以高档丝绸覆盖；层压弯曲的曲线形态",
+          "span": "L175",
+          "claim": "源文给出特征。",
+          "scope": "source_claim",
+          "quote": "木质椅背镂刻精细，椅座和靠背以马鬃填充，以高档丝绸覆盖"
+        },
+        {
+          "name": "image_assets",
+          "value": "图 13.07（版权：©Victoria and Albert Museum, London）",
+          "span": "L176",
+          "claim": "图注版权信息。",
+          "scope": "entity_identity_only",
+          "quote": "版权信息：©Victoria and Albert Museum, London"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-day",
+      "candidate_id": "thomas-day-person",
+      "type": "person",
+      "title": "托马斯·戴",
+      "name_en": "Thomas Day",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L185",
+      "location": "第13章，`## 家具`第三段",
+      "sentence_summary": "获得自由的黑人家具师（约 1801—1861）；19 世纪 20—60 年代在北卡罗来纳州密尔顿经营家具企业。",
+      "description_zh": "托马斯·戴（约 1801—1861），一位获得自由的黑人，19 世纪 20 年代中叶至 60 年代在北卡罗来纳州南部城市密尔顿经营一家家具企业。设计了全套的家具：椅子、长靠椅、桌子、床以及富有客户用的梳妆台。",
+      "source_context": "其作品具有激越的曲线和华饰，在栏杆的球形把手、窗框及常规家具上显著体现（图13.08）；学者尚未在其中看出特定的非洲美学。",
+      "gaps": "研究文献见史料层（Prown《托马斯·戴的家具设计：重新评估》）。",
+      "confidence": "high",
+      "relations_note": "摇椅图13.08 未单独立卡（一件套家具集，无独立名称）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1801—1861年",
+          "span": "L185",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "这些人中最为突出的是托马斯·戴（Thomas Day，约1801—1861年）"
+        },
+        {
+          "name": "occupation",
+          "value": "家具企业经营者（细木工），获得自由的黑人",
+          "span": "L185",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "他是一位获得自由的黑人，于19世纪20年代中叶至60年代在北卡罗来纳州南部城市密尔顿经营一家家具企业"
+        },
+        {
+          "name": "business_practice",
+          "value": "于19世纪20年代中叶至60年代在北卡罗来纳州南部城市密尔顿经营一家家具企业",
+          "span": "L185",
+          "claim": "源文给出经营事实。",
+          "scope": "basic_fact",
+          "quote": "于19世纪20年代中叶至60年代在北卡罗来纳州南部城市密尔顿经营一家家具企业"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "设计了全套的家具：椅子、长靠椅、桌子、床以及富有客户用的梳妆台；作品具有激越的曲线和华饰（栏杆球形把手、窗框及常规家具）",
+          "span": "L185",
+          "claim": "源文给出作品范围与特征。",
+          "scope": "source_claim",
+          "quote": "戴设计了全套的家具，包括椅子、长靠椅、桌子、床以及富有客户用的梳妆台"
+        }
+      ]
+    },
+    {
+      "slug": "michael-ettema",
+      "candidate_id": "michael-ettema-person",
+      "type": "person",
+      "title": "迈克尔·艾特玛",
+      "name_en": "Michael Ettema",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L187",
+      "location": "第13章，`## 家具`第四段",
+      "sentence_summary": "历史学家；指出廉价家具质量明显下降源于囊中羞涩者数量增加只能买次等货。",
+      "description_zh": "历史学家迈克尔·艾特玛指出，家具的质量有明显的下降，但这是由于那些囊中羞涩的人的数量在不断增加，他们只能买次等货。",
+      "source_context": "其研究文章见史料层（Ettema《家具制造中的技术创新与设计经济学》，Winterthur Portfolio 16）。",
+      "gaps": "英文名「MichaelEttema」连写照录；未给生卒年。",
+      "confidence": "high",
+      "relations_note": "史料层文章另卡；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "历史学家",
+          "span": "L187",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "历史学家迈克尔·艾特玛（MichaelEttema）指出"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "指出家具质量明显下降，但原因是囊中羞涩的人的数量不断增加、只能买次等货",
+          "span": "L187",
+          "claim": "源文给出其论点。",
+          "scope": "source_claim",
+          "quote": "历史学家迈克尔·艾特玛（MichaelEttema）指出，家具的 质量有明显的下降，但这是由于那些囊中羞涩的人的数量在不断增加，他们只能买次等货"
+        }
+      ]
+    },
+    {
+      "slug": "household-taste",
+      "candidate_id": "household-taste-publication",
+      "type": "publication",
+      "title": "《家居品位点津》",
+      "name_en": "Household Taste",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L200",
+      "location": "第13章，`## 家具`第五段",
+      "sentence_summary": "伊斯特莱克（ch10 复用卡）的早期求新求变呼吁；1872 年在美国首次出版，五年之后在英国再版。",
+      "description_zh": "查尔斯·伊斯特莱克的《家居品位点津》（Household Taste），早期求新求变的呼吁；1872 年在美国首次出版，五年之后在英国再版。",
+      "source_context": "百年博览会展出大量受其启示的家具件套；赫特兄弟等公司受其启示。作者 charles-eastlake 为 ch10 复用卡（英国设计改革运动翘楚，追随拉斯金，呼吁材料真实，鼓吹简洁与功能性——源文本章 L200 的身份信息不回写旧卡）。",
+      "gaps": "书名全称（Hints on Household Taste）源文未给；出版地未给。",
+      "confidence": "high",
+      "relations_note": "作者 charles-eastlake 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Household Taste",
+          "span": "L200",
+          "claim": "源文给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "查尔斯·伊斯特莱克（Charles Eastlake）的《家居品位点津》(Household Taste)一书就是早期的求新求变的呼吁"
+        },
+        {
+          "name": "author",
+          "value": "查尔斯·伊斯特莱克（Charles Eastlake）",
+          "span": "L200",
+          "claim": "源文明确作者。",
+          "scope": "basic_fact",
+          "quote": "查尔斯·伊斯特莱克（Charles Eastlake）的《家居品位点津》(Household Taste)一书"
+        },
+        {
+          "name": "publication_year",
+          "value": "1872年美国首次出版；五年之后在英国再版",
+          "span": "L200",
+          "claim": "源文给出出版信息。",
+          "scope": "bibliographic_fact",
+          "quote": "该书 于1872年在美国首次出版，五年之后在英国再版"
+        },
+        {
+          "name": "impact",
+          "value": "在百年博览会中展出了大量的受到伊斯特莱克启示的家具件套，开阔了公众的眼界，让他们看到了新的选项",
+          "span": "L200",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "在百年博览会中展出了大量的受到伊斯特莱克启示的家具件套，英国的、美国的都有，而这些家具开阔了公众的眼界，让他们看到了新的选项"
+        }
+      ]
+    },
+    {
+      "slug": "mary-jean-smith-madigan",
+      "candidate_id": "mary-jean-smith-madigan-person",
+      "type": "person",
+      "title": "玛丽·珍·史密斯·麦迪根",
+      "name_en": "Mary Jean Smith Madigan",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L200",
+      "location": "第13章，`## 家具`第五段",
+      "sentence_summary": "学者；指出受伊斯特莱克影响的家具存在四种市场。",
+      "description_zh": "玛丽·珍·史密斯·麦迪根看到，受伊斯特莱克影响的家具有四种市场：家具公司和高级装饰公司订购的家具个件；直销商销售的小批量价格适中款式；批发市场销售的工厂家具；卖给劳工阶层的廉价家具。",
+      "source_context": "其研究文章见史料层（Madigan《Charles Locke Eastlake 对美国家具制造的影响 1870—1890》）。",
+      "gaps": "未给生卒年。",
+      "confidence": "high",
+      "relations_note": "史料层文章另卡；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "学者（家具研究）",
+          "span": "L200",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "玛丽·珍·史密斯·麦迪根（Mary Jean Smith Madigan）看到"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "指出受伊斯特莱克影响的家具有四种市场：家具公司和高级装饰公司订购的家具个件；直销商销售的小批量价格适中款式；批发市场销售的工厂家具；卖给劳工阶层的廉价家具",
+          "span": "L200",
+          "claim": "源文给出其论点。",
+          "scope": "source_claim",
+          "quote": "受到伊斯特莱克影响的家具有四种市场"
+        }
+      ]
+    },
+    {
+      "slug": "herter-brothers",
+      "candidate_id": "herter-brothers-institution",
+      "type": "institution",
+      "title": "赫特兄弟装饰公司",
+      "name_en": "Herter Brothers",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L202",
+      "location": "第13章，`## 家具`第六段",
+      "sentence_summary": "纽约高级装饰公司；70 年代专产伊斯特莱克风格家具，客户为美国大亨，为住家银行设计整间装修。",
+      "description_zh": "纽约赫特兄弟装饰公司，受伊斯特莱克书籍启示的高级家具公司，70 年代专门生产这种风格。客户包括杰伊·古尔德、马克·霍普金斯、J.皮尔庞特·摩根与康内留斯·范德比尔特等美国大亨；为住家和银行设计整间的家具、组装和装修。",
+      "source_context": "两位主事人均为德国移民；首席设计师散蒂耶采用葛德文英日风格；也为中产阶级生产中庸家具（瓷砖白枫木卧室组合）。",
+      "gaps": "源文英文「New Yorkdecorating firm of Herter Brothers」跨词切裂照录。",
+      "confidence": "high",
+      "relations_note": "gustave-herter、christian-herter、alexander-sandier 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "赫特兄弟装饰公司（New York decorating firm of Herter Brothers）",
+          "span": "L202",
+          "claim": "源文名称（英文跨词切裂照录）。",
+          "scope": "entity_identity_only",
+          "quote": "这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）"
+        },
+        {
+          "name": "location",
+          "value": "纽约",
+          "span": "L202",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "这就是纽约赫特兄弟装饰公司"
+        },
+        {
+          "name": "functions",
+          "value": "受伊斯特莱克书籍启示的高级家具公司，70年代专门生产该风格；为住家和银行设计整间的家具、组装和装修",
+          "span": "L202",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "他们在70年代专门生产这种风格的家具"
+        },
+        {
+          "name": "business_practice",
+          "value": "客户包括美国大亨：杰伊·古尔德、马克·霍普金斯、J.皮尔庞特·摩根和康内留斯·范德比尔特；一直像贝尔特那样雇佣德裔工匠",
+          "span": "L202",
+          "claim": "源文给出客户与用工。",
+          "scope": "source_claim",
+          "quote": "该公司的客户包括一些美国大亨：杰伊·古尔德（Jay Gould）、马克·霍普金斯（Mark Hopkins）、J.皮尔庞特·摩根（J. Pierpont Morgan）和康内留斯·范德比尔特（Cornelius Vanderbilt）"
+        },
+        {
+          "name": "products",
+          "value": "赫特版葛德文英日风格（针对富有客户群，有镂花嵌板等装饰）；为中产阶级生产更中庸的家具，如一套用了瓷砖的白枫木的卧室家具组合",
+          "span": "L202",
+          "claim": "源文给出产品线。",
+          "scope": "source_claim",
+          "quote": "赫特公司还为中产阶级生产了更为中庸的家具，如一套用了瓷砖的白枫木的卧室家具组合"
+        }
+      ]
+    },
+    {
+      "slug": "gustave-herter",
+      "candidate_id": "gustave-herter-person",
+      "type": "person",
+      "title": "古斯塔夫·赫特",
+      "name_en": "Gustave Herter",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L202",
+      "location": "第13章，`## 家具`第六段",
+      "sentence_summary": "赫特兄弟装饰公司主事人之一（1830—1898），从德国移民美国。",
+      "description_zh": "古斯塔夫·赫特（1830—1898），与同父异母兄弟克里斯蒂安·赫特都是从德国移民至美国，经营赫特兄弟装饰公司，一直雇佣德裔工匠。",
+      "source_context": "公司与贝尔特的用工方式一致（德裔工匠）。",
+      "gaps": "兄弟二人分工源文未细分。",
+      "confidence": "high",
+      "relations_note": "herter-brothers、christian-herter 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1830—1898年",
+          "span": "L202",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "古斯塔夫·赫特（Gustave Herter, 1830—1898年）与他的同父异母兄弟克里斯蒂安·赫特（Christian Herter, 1840—1883年）都是从德国移民至美国的"
+        },
+        {
+          "name": "nationality",
+          "value": "从德国移民至美国",
+          "span": "L202",
+          "claim": "源文给出迁移。",
+          "scope": "basic_fact",
+          "quote": "都是从德国移民至美国的"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与同父异母兄弟经营赫特兄弟装饰公司；像贝尔特那样雇佣德裔工匠",
+          "span": "L202",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "并且一直像贝尔特那样雇佣德裔工匠"
+        }
+      ]
+    },
+    {
+      "slug": "christian-herter",
+      "candidate_id": "christian-herter-person",
+      "type": "person",
+      "title": "克里斯蒂安·赫特",
+      "name_en": "Christian Herter",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L202",
+      "location": "第13章，`## 家具`第六段",
+      "sentence_summary": "古斯塔夫的同父异母兄弟（1840—1883），从德国移民美国，共同经营赫特兄弟装饰公司。",
+      "description_zh": "克里斯蒂安·赫特（1840—1883），古斯塔夫·赫特的同父异母兄弟，两人都是从德国移民至美国，经营赫特兄弟装饰公司。",
+      "source_context": "同公司卡。",
+      "gaps": "兄弟分工源文未细分。",
+      "confidence": "high",
+      "relations_note": "herter-brothers、gustave-herter 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1840—1883年",
+          "span": "L202",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "克里斯蒂安·赫特（Christian Herter, 1840—1883年）都是从德国移民至美国的"
+        },
+        {
+          "name": "nationality",
+          "value": "从德国移民至美国",
+          "span": "L202",
+          "claim": "源文给出迁移。",
+          "scope": "basic_fact",
+          "quote": "古斯塔夫·赫特（Gustave Herter, 1830—1898年）与他的同父异母兄弟克里斯蒂安·赫特（Christian Herter, 1840—1883年）都是从德国移民至美国的"
+        }
+      ]
+    },
+    {
+      "slug": "alexander-sandier",
+      "candidate_id": "alexander-sandier-person",
+      "type": "person",
+      "title": "亚历山大·散蒂耶",
+      "name_en": "Alexander Sandier",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L202",
+      "location": "第13章，`## 家具`第六段",
+      "sentence_summary": "赫特兄弟装饰公司首席设计师之一（1843—1916）；采用葛德文英日风格与塔尔伯特等不列颠设计师范例。",
+      "description_zh": "赫特兄弟装饰公司的首席设计师之一亚历山大·散蒂耶（1843—1916），采用了 E.W.葛德文的英日风格设计以及其他不列颠艺术运动设计师的范例（如布鲁斯·塔尔伯特）。赫特版葛德文英日风格针对富有客户群，以镂花嵌板等装饰弥补葛德文较简陋的设计风格。",
+      "source_context": "葛德文（E.W. Godwin）在 ch10 已建卡复用；布鲁斯·塔尔伯特一句提及不立卡。",
+      "gaps": "布鲁斯·塔尔伯特仅一句提及，不立卡；未给生年之前履历。",
+      "confidence": "high",
+      "relations_note": "herter-brothers 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1843—1916年",
+          "span": "L202",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "公司的首席设计师之一亚历山大·散蒂耶（Alexander Sandier, 1843—1916年）采用了E.W.葛德文（E.W. Godwin）的英日风格设计"
+        },
+        {
+          "name": "occupation",
+          "value": "赫特兄弟装饰公司首席设计师之一",
+          "span": "L202",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "公司的首席设计师之一亚历山大·散蒂耶（Alexander Sandier, 1843—1916年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "采用E.W.葛德文的英日风格设计以及其他不列颠艺术运动设计师的范例（如布鲁斯·塔尔伯特）；赫特版葛德文英日设计风格针对富有客户群，有镂花嵌板等装饰物",
+          "span": "L202",
+          "claim": "源文给出设计取向。",
+          "scope": "source_claim",
+          "quote": "采用了E.W.葛德文（E.W. Godwin）的英日风格设计以及其他不列颠艺术运动的设计师的范例，如布鲁斯·塔尔伯特（Bruce Talbert）"
+        }
+      ]
+    },
+    {
+      "slug": "phoenix-manufacturing-company",
+      "candidate_id": "phoenix-manufacturing-company-institution",
+      "type": "institution",
+      "title": "凤凰制造公司",
+      "name_en": "Phoenix Manufacturing Company",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L204",
+      "location": "第13章，`## 家具`第七段",
+      "sentence_summary": "大急流城内战后第一个大型家具企业，威廉·伯基 1868 年创建；肯德尔 1879 年加入。",
+      "description_zh": "凤凰制造公司，大急流城在内战之后建立的第一个大型的家具企业，由威廉·伯基创建于 1868 年。",
+      "source_context": "戴维·W.肯德尔 1879 年加入（源文作「凤凰家具公司」）。",
+      "gaps": "源文名两写：「凤凰制造公司」与「凤凰家具公司」同章异写照录；存续期未给。",
+      "confidence": "high",
+      "relations_note": "创办者 william-berke、设计师 david-w-kendall 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "凤凰制造公司（Phoenix Manufacturing Company）",
+          "span": "L204",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "大急流城在内战之后建立的第一个大型的家具企业就是凤凰制造公司（Phoenix Manufacturing Company）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1868",
+          "span": "L204",
+          "claim": "源文给出创办年。",
+          "scope": "basic_fact",
+          "quote": "它由威廉·伯基（WilliamBerke，生卒年不详）创建于1868年"
+        },
+        {
+          "name": "location",
+          "value": "密歇根州大急流城",
+          "span": "L204",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "大急流城在内战之后建立的第一个大型的家具企业就是凤凰制造公司"
+        },
+        {
+          "name": "historical_context",
+          "value": "大急流城内战之后建立的第一个大型的家具企业；肯德尔1879年加入（源文作「凤凰家具公司」）",
+          "span": "L208",
+          "claim": "源文给出地位与沿革。",
+          "scope": "source_claim",
+          "quote": "戴维·W.肯德尔（David W. Kendall, 1851—1910年）是第一代设计师中的一位，他在1879年加入凤凰家具公司"
+        }
+      ]
+    },
+    {
+      "slug": "william-berke",
+      "candidate_id": "william-berke-person",
+      "type": "person",
+      "title": "威廉·伯基",
+      "name_en": "William Berke",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L204",
+      "location": "第13章，`## 家具`第七段",
+      "sentence_summary": "凤凰制造公司创建者（1868，生卒年不详）。",
+      "description_zh": "威廉·伯基（生卒年不详），1868 年创建大急流城内战后第一个大型家具企业——凤凰制造公司。",
+      "source_context": "另见「伯基和盖伊公司」（Berkey and Gay）疑与其相关，源文未说明，照录。",
+      "gaps": "生卒年不详（源文原样「WilliamBerke」连写）。",
+      "confidence": "high",
+      "relations_note": "phoenix-manufacturing-company 创办语义；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "家具企业创建者",
+          "span": "L204",
+          "claim": "源文给出事迹。",
+          "scope": "entity_identity_only",
+          "quote": "它由威廉·伯基（WilliamBerke，生卒年不详）创建于1868年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "创建凤凰制造公司（大急流城内战后第一个大型家具企业，1868）",
+          "span": "L204",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "它由威廉·伯基（WilliamBerke，生卒年不详）创建于1868年"
+        }
+      ]
+    },
+    {
+      "slug": "grand-rapids-city",
+      "candidate_id": "grand-rapids-city-place",
+      "type": "place",
+      "title": "大急流城",
+      "name_en": "Grand Rapids",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L204",
+      "location": "第13章，`## 家具`第七—九段",
+      "sentence_summary": "密歇根州的家具生产中心；有材用林地与河流发电，半年一次家具交易会；厂家乐用机器换产量。",
+      "description_zh": "密歇根州的大急流城，百年博览会时美国家具行业扩展到中西部后的生产中心。有富饶的材用林地，附近有河流可发电。70 年代买家光顾工厂，推动该城每半年举办一次家具交易会。厂家不在意历史细节的准确性，希腊式、文艺复兴式或伊斯特莱克式名称被无差别施用；为中产阶级与工人阶级市场生产，卧室组件是主打产品。",
+      "source_context": "早期公司：凤凰制造公司（1868）、维德科姆、纳尔逊-马特（酒店套房）、伯基和盖伊、大急流城座椅公司（1900 年已生产 3,000 种样式）。",
+      "gaps": "维德科姆、纳尔逊-马特、伯基和盖伊、大急流城座椅公司各一句提及，不立卡，名录登记于本卡；坐标未给。",
+      "confidence": "high",
+      "relations_note": "phoenix-manufacturing-company、david-w-kendall 等另卡；不建边。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "大急流城（密歇根州）",
+          "span": "L204",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "其生产中心是密歇根州的大急流城"
+        },
+        {
+          "name": "place_type",
+          "value": "家具生产中心（城市）",
+          "span": "L204",
+          "claim": "源文给出性质。",
+          "scope": "entity_identity_only",
+          "quote": "其生产中心是密歇根州的大急流城"
+        },
+        {
+          "name": "historical_context",
+          "value": "家具行业到百年博览会时已从东北部（纽约、费城、波士顿）扩展到中西部，大急流城为生产中心；有富饶的材用林地，附近河流可用来发电",
+          "span": "L204",
+          "claim": "源文给出区位条件。",
+          "scope": "source_claim",
+          "quote": "这里有富饶的材用林地，附近还有河流，可以用来发电"
+        },
+        {
+          "name": "research_boundary",
+          "value": "早期公司名录：凤凰制造公司（1868，内战后第一家）；维德科姆家具公司；纳尔逊-马特公司（演变为酒店套房生产商）；伯基和盖伊公司；大急流城座椅公司（到1900年已在生产3,000种样式家具）",
+          "span": "L204",
+          "claim": "源文给出公司名录。",
+          "scope": "source_claim",
+          "quote": "其他早期成立的公司包括维德科姆家具公司（Widdicomb FurnitureCompany），演变成为酒店套房生产商的纳尔逊-马特公司（Nelson-Matter and Company），伯基和盖伊公司（Berkey and Gay）以及到1900年时已经在生产3,000种样式家具的大急流城座椅公司（Grand Rapids Chair Company）"
+        },
+        {
+          "name": "academic_significance",
+          "value": "70年代买家开始光顾工厂，推动该城每半年举办一次家具交易会，大大促进贸易发展；厂家生产所有历史和当代样式，充当全国商业利润领头羊；卧室组件是主打产品，也生产全套起居室、餐厅家具以及学校和办公室专用家具；希腊式、文艺复兴式或伊斯特莱克式名称被无差别施用，乐于用机器换高产量低成本",
+          "span": "L204",
+          "claim": "源文给出商业形态（卧室组件与样式施用见 L206，引文取 L204 交易会句）。",
+          "scope": "source_claim",
+          "quote": "在70年代，买家们开始光顾大急流城的工厂，这推动了该城每半年举办一次家具交易会，从而大大促进了贸易的发展"
+        }
+      ]
+    },
+    {
+      "slug": "david-w-kendall",
+      "candidate_id": "david-w-kendall-person",
+      "type": "person",
+      "title": "戴维·W.肯德尔",
+      "name_en": "David W. Kendall",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L208",
+      "location": "第13章，`## 家具`第八段",
+      "sentence_summary": "第一代家具厂设计师（1851—1910）；1879 年加入凤凰家具公司，被誉为大急流城家具设计师的标尺。",
+      "description_zh": "戴维·W.肯德尔（1851—1910），第一代家具厂设计师之一，1879 年加入凤凰家具公司。被誉为大急流城家具设计师的标尺；常去欧洲旅行，对家居风格的历史沿革如数家珍；也以当代风格创作工艺美术运动和新艺术运动风格作品。还建立了一所培养家具设计师的学校。",
+      "source_context": "其麦金利椅子（mckinley-chair）因总统购买而得名。",
+      "gaps": "所建学校的名称源文未给。",
+      "confidence": "high",
+      "relations_note": "phoenix-manufacturing-company 雇佣语义；mckinley-chair creation 边在关系层处理。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1851—1910年",
+          "span": "L208",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "戴维·W.肯德尔（David W. Kendall, 1851—1910年）是第一代设计师中的一位"
+        },
+        {
+          "name": "occupation",
+          "value": "家具厂设计师（第一代设计师之一）",
+          "span": "L208",
+          "claim": "源文给出职业。",
+          "scope": "entity_identity_only",
+          "quote": "戴维·W.肯德尔（David W. Kendall, 1851—1910年）是第一代设计师中的一位，他在1879年加入凤凰家具公司"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "1879年加入凤凰家具公司；常去欧洲旅行，对家居风格的历史沿革如数家珍；以当代风格创作工艺美术运动和新艺术运动风格作品",
+          "span": "L208",
+          "claim": "源文给出经历。",
+          "scope": "source_claim",
+          "quote": "他常常去欧洲旅行，并且对家居风格的历史沿革如数家珍"
+        },
+        {
+          "name": "major_contributions",
+          "value": "设计的麦金利椅子常被仿制；建立了一所培养家具设计师的学校",
+          "span": "L208",
+          "claim": "源文给出代表作与办学。",
+          "scope": "source_claim",
+          "quote": "肯德尔还建立了一所培养家具设计师的学校"
+        },
+        {
+          "name": "critiques",
+          "value": "受到许多撰稿人的好评，说他是大急流城家具设计师的标尺",
+          "span": "L208",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "肯德尔受到许多撰稿人的好评，说他是大急流城家具设计师的标尺"
+        }
+      ]
+    },
+    {
+      "slug": "mckinley-chair",
+      "candidate_id": "mckinley-chair-work",
+      "type": "work",
+      "title": "麦金利椅子",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L208",
+      "location": "第13章，`## 家具`第八段",
+      "sentence_summary": "肯德尔设计、因总统威廉·麦金利购买而得名的椅子；藤条椅背椅座、宽平扶手、每边四个垂直支撑。",
+      "description_zh": "戴维·W.肯德尔设计的麦金利椅子，常被人们仿制，因总统威廉·麦金利的购买而得名。特征：平正的藤条椅背和椅座，带有宽平的扶手，两边各有四个垂直的线性支撑物。",
+      "source_context": "肯德尔代表作。",
+      "gaps": "无图注与制作年份；「麦金利」英文源文仅出现于人名。",
+      "confidence": "high",
+      "relations_note": "creation 边 david-w-kendall → mckinley-chair 在关系层处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "麦金利椅子",
+          "span": "L208",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "他设计的麦金利椅子常常被人们仿制，这种椅子因总统威廉·麦金利（William McKinley）的购买而得名"
+        },
+        {
+          "name": "visual_features",
+          "value": "平正的藤条椅背和椅座，带有宽平的扶手，两边各有四个垂直的线性支撑物",
+          "span": "L208",
+          "claim": "源文给出特征。",
+          "scope": "source_claim",
+          "quote": "它的特征是平正的藤条椅背和椅座，带有宽平的扶手，两边各有四个垂直的线性支撑物"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "常常被人们仿制；因总统威廉·麦金利的购买而得名",
+          "span": "L208",
+          "claim": "源文给出流传。",
+          "scope": "source_claim",
+          "quote": "他设计的麦金利椅子常常被人们仿制，这种椅子因总统威廉·麦金利（William McKinley）的购买而得名"
+        }
+      ]
+    },
+    {
+      "slug": "a-w-hompe",
+      "candidate_id": "a-w-hompe-person",
+      "type": "person",
+      "title": "A.W.洪培",
+      "name_en": "A.W. Hompe",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L208",
+      "location": "第13章，`## 家具`第八段",
+      "sentence_summary": "罗亚尔家具公司首席设计师（1865—1938）；欧洲风格专家，谙熟路易十四、路易十五与谢拉顿式风格。",
+      "description_zh": "A.W.洪培（1865—1938），罗亚尔家具公司首席设计师，一位欧洲风格专家，谙熟路易十四时代、路易十五时代以及谢拉顿式的欧陆风格。",
+      "source_context": "与肯德尔、索姆斯并列的第一代设计师。",
+      "gaps": "英文名「A.W.Hompe」句点后无空格照录。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1865—1938年",
+          "span": "L208",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "罗亚尔家具公司（Royal Furniture Company）的首席设计师A.W.洪培（A.W.Hompe, 1865—1938年）"
+        },
+        {
+          "name": "occupation",
+          "value": "罗亚尔家具公司首席设计师、欧洲风格专家",
+          "span": "L208",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "的首席设计师A.W.洪培（A.W.Hompe, 1865—1938年）也是一位欧洲风格专家"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "谙熟路易十四时代、路易十五时代以及谢拉顿式的欧陆风格",
+          "span": "L208",
+          "claim": "源文给出专长。",
+          "scope": "source_claim",
+          "quote": "他谙熟路易十四时代、路易十五时代以及谢拉顿式的欧陆风格"
+        }
+      ]
+    },
+    {
+      "slug": "edgar-somes",
+      "candidate_id": "edgar-somes-person",
+      "type": "person",
+      "title": "埃德加·索姆斯",
+      "name_en": "Edgar Somes",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L208",
+      "location": "第13章，`## 家具`第八段",
+      "sentence_summary": "设计师（1856—1940）；加入密西根制椅公司（源文作 1990 年，疑 OCR 之误），五年后协助组建世纪家具公司并任首席设计师。",
+      "description_zh": "埃德加·索姆斯（1856—1940），曾在麻省理工学院学习建筑并为新英格兰许多建筑做室内设计；加入密西根制椅公司，五年以后协助组建世纪家具公司并成为其首席设计师。",
+      "source_context": "源文「于1990年加入」与其 1856—1940 生卒矛盾，疑为 1890 年之 OCR 误，照录不代改。",
+      "gaps": "「1990年加入」与生卒年矛盾（OCR 疑误）照录；不代改为 1890。",
+      "confidence": "high",
+      "relations_note": "michigan-chair-company、century-furniture-company 一句提及不立卡，登记于本卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1856—1940年",
+          "span": "L208",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "另一位设计师埃德加·索姆斯（Edgar Somes, 1856—1940年）于1990年加入密西根制椅公司（Michigan Chair Company）"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师（密西根制椅公司；世纪家具公司首席设计师）",
+          "span": "L208",
+          "claim": "源文给出职业。",
+          "scope": "entity_identity_only",
+          "quote": "另一位设计师埃德加·索姆斯（Edgar Somes, 1856—1940年）于1990年加入密西根制椅公司"
+        },
+        {
+          "name": "education",
+          "value": "曾在麻省理工学院学习建筑，并为新英格兰许多建筑做了室内设计",
+          "span": "L208",
+          "claim": "源文给出教育背景。",
+          "scope": "basic_fact",
+          "quote": "在此之前，他曾在麻省理工学院学习建筑并为新英格兰许多建筑做了室内设计"
+        },
+        {
+          "name": "major_contributions",
+          "value": "五年以后协助组建了世纪家具公司（Century Furniture Company），并成为其首席设计师",
+          "span": "L208",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "五年以后，索姆斯协助组建了一家新的工厂，即世纪家具公司（Century Furniture Company），并成为其首席设计师"
+        }
+      ]
+    },
+    {
+      "slug": "a-h-andrews-co",
+      "candidate_id": "a-h-andrews-co-institution",
+      "type": "institution",
+      "title": "A.H.安德鲁有限公司",
+      "name_en": "A.H. Andrews & Co.",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L212",
+      "location": "第13章，`## 家具`第十—十二段",
+      "sentence_summary": "芝加哥最大的商业家具制造公司（1865 年创建）；80 年代初员工达 500 人；分部门服务办公室、银行、学校、教堂、住宅。",
+      "description_zh": "A.H.安德鲁有限公司，芝加哥最大的商业家具制造公司，由阿尔弗雷德·H.安德鲁创建于 1865 年。涉足家具制造的方方面面：从经营木料场和仓库到生产品类广泛的产品（家具、地图、地球仪、黑板、橡皮等课堂用品）；80 年代初员工达 500 人。分为服务办公室、银行、学校、教堂和住宅的特定部门；1886 年产品目录有上百种图样。",
+      "source_context": "特色产品：课桌（橡木折叠椅+写字台，哥特式铸铁支架）与「歌剧院」折叠座椅。识别新市场和组织生产向新市场进军的能力是其另一特征。",
+      "gaps": "芝加哥的拉盖书桌、旋转办公椅、打字员椅等办公家具语境（L210）不属本公司专名，登记于 context；舍伍德学校家具公司一句提及不立卡。",
+      "confidence": "high",
+      "relations_note": "创办者 alfred-h-andrew 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "A.H.安德鲁有限公司",
+          "span": "L212",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "芝加哥最大的商业家具制造公司是A.H.安德鲁有限公司（A.H.Andrews & Co.）"
+        },
+        {
+          "name": "location",
+          "value": "芝加哥",
+          "span": "L212",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "芝加哥最大的商业家具制造公司是A.H.安德鲁有限公司"
+        },
+        {
+          "name": "founding_year",
+          "value": "1865",
+          "span": "L212",
+          "claim": "源文给出创办年。",
+          "scope": "basic_fact",
+          "quote": "由阿尔弗雷德·H.安德鲁（Alfred H.Andrews，生卒年不详）创建于1865年"
+        },
+        {
+          "name": "functions",
+          "value": "分为几个特定的部门，分别服务于办公室、银行、学校、教堂和住宅；还为这些客户做室内木制品以及建筑用件（五金器具和彩色玻璃），甚至做法庭、饭店、教堂、办公大楼的装饰与装修",
+          "span": "L216",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "A.H.安德鲁有限公司分为几个特定的部门，分别服务于办公室、银行、学校、教堂和住宅"
+        },
+        {
+          "name": "products",
+          "value": "品类广泛：家具以及地图、地球仪、黑板、橡皮之类的课堂用品；特色产品课桌（橡木折叠椅+写字台，哥特式铸铁支架）；「歌剧院」折叠座椅；1886年产品目录上百种图样（办公桌、软垫皮革办公椅、旋顶式餐饮凳、铁路办公室和火车站办公桌）",
+          "span": "L214",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "安德鲁公司特色产品之一是课桌，前面有一张橡木折叠椅，后面有写字台。二者合于哥特式的铸铁支架"
+        },
+        {
+          "name": "business_practice",
+          "value": "80年代初是芝加哥最大的家具企业，员工达500人之多；识别新市场和组织生产向新市场进军的能力；设计师可发明改装新东西（折叠椅），创制合适类型（教堂祭坛、银行沙发、学校长椅、饭店折叠床）",
+          "span": "L218",
+          "claim": "源文给出规模与经营特征。",
+          "scope": "source_claim",
+          "quote": "但是安德鲁公司还代表着另一种特征：识别新市场和组织生产向新市场进军的能力"
+        }
+      ]
+    },
+    {
+      "slug": "alfred-h-andrew",
+      "candidate_id": "alfred-h-andrew-person",
+      "type": "person",
+      "title": "阿尔弗雷德·H.安德鲁",
+      "name_en": "Alfred H. Andrews",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L212",
+      "location": "第13章，`## 家具`第十段",
+      "sentence_summary": "A.H.安德鲁有限公司创建者（1865，生卒年不详）；此前是舍伍德学校家具公司的销售员。",
+      "description_zh": "阿尔弗雷德·H.安德鲁（生卒年不详），1865 年创建芝加哥最大的商业家具制造公司 A.H.安德鲁有限公司；他以前是仅早成立 9 年的舍伍德学校家具公司的销售员。",
+      "source_context": "源文英文名「Alfred H.Andrews」句点后无空格照录。",
+      "gaps": "生卒年不详（源文原样）。",
+      "confidence": "high",
+      "relations_note": "a-h-andrews-co 创办语义；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "A.H.安德鲁有限公司创建者（此前为舍伍德学校家具公司销售员）",
+          "span": "L212",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "由阿尔弗雷德·H.安德鲁（Alfred H.Andrews，生卒年不详）创建于1865年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "创建A.H.安德鲁有限公司（1865）；此前是仅早成立9年的舍伍德学校家具公司（Sherwood School Furniture Company）的销售员",
+          "span": "L212",
+          "claim": "源文给出贡献与履历。",
+          "scope": "source_claim",
+          "quote": "他以前是仅仅早成立9年的舍伍德学校家具公司（Sherwood School Furniture Company）的销售员"
+        }
+      ]
+    }
+  ]
+}

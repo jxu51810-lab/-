@@ -1,0 +1,451 @@
+{
+  "packages": [
+    "2026-mineru-ch01-prehistoric",
+    "2026-mineru-ch02-early-civilizations"
+  ],
+  "checks_total": 71,
+  "checks_passed": 71,
+  "all_pass": true,
+  "per_package": {
+    "2026-mineru-ch01-prehistoric": {
+      "total": 31,
+      "passed": 31
+    },
+    "2026-mineru-ch02-early-civilizations": {
+      "total": 31,
+      "passed": 31
+    },
+    "global": {
+      "total": 9,
+      "passed": 9
+    }
+  },
+  "results": [
+    {
+      "package": "global",
+      "check": "02-sources / 03-processing / profiles 三者章集合一致",
+      "pass": true,
+      "detail": "sources=2 packages=2 profiles=2"
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "compact-v4 五类工件齐全",
+      "pass": true,
+      "detail": "5/5"
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "processing_profile == compact-v4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "fingerprint_mode == text_crlf_to_lf_v1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "source_assets 指纹与当前快照一致",
+      "pass": true,
+      "detail": "sha256:8256b655bfaeacc66f72b4c054f89b8c3e2efdd7dc990745335432585ab54eb9"
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "input_fingerprint 可重算且一致",
+      "pass": true,
+      "detail": "sha256:f7afcc2c3b2023916c3395043cfeb3b7275bab5f6b68d2c6761775022cd2350e"
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "processing_scope.mode == full_asset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "scope assets 均已被指纹登记",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "effective 状态非 reopened_source_drift",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "三个 JSONL 均可解析",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "block_id 非空且唯一",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "semantic_unit_id 非空",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "candidate_id 非空且唯一",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "source_file 真实存在且行跨度合法",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "read_status 合法、排除有理由",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "每个 block 有候选引用或 no_candidate_reason",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "semantic/candidate 引用均可解析",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "source-map 逐行无缺口覆盖 100%",
+      "pass": true,
+      "detail": "covered=145/145, runs=1"
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "candidate envelope 与 decision 字段完整",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "knowledge_match 状态合法且 undetermined 未写回",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "每条 observed_quote 逐字出现在其 source_line（零编造）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "evidence_refs.source_file 均为真实路径（零伪路径）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "全包零裁决：全部 undetermined / candidate / pending",
+      "pass": true,
+      "detail": "73 candidates"
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "coverage 八项与实测一致",
+      "pass": true,
+      "detail": "{\"source_blocks_total\": 43, \"source_blocks_reviewed\": 43, \"unread_blocks\": 0, \"blocks_without_candidate_review\": 0, \"scope_assets_total\": 1, \"scope_assets_reviewed\": 1, \"scope_lines_total\": 145, \"scope_lines_reviewed\": 145}"
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "status 不为 completed（未冒充语义验收）",
+      "pass": true,
+      "detail": "status=blocked"
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "semantic_acceptance 未伪造",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "四个逻辑工件 output_hashes 匹配",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "02-sources 快照与 E 盘原件逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "E 盘源原件哈希未变（全程只读）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "7 项来源质检缺陷均已登记",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "manifest 声明 0 applied / 0 KU 实例",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch01-prehistoric",
+      "check": "处理包逐文件哈希与冻结基线一致（未被覆盖）",
+      "pass": true,
+      "detail": "5 frozen files"
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "compact-v4 五类工件齐全",
+      "pass": true,
+      "detail": "5/5"
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "processing_profile == compact-v4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "fingerprint_mode == text_crlf_to_lf_v1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "source_assets 指纹与当前快照一致",
+      "pass": true,
+      "detail": "sha256:74f0d1a9b1307207751c8116a0ee5ec8e86ec09990cf4691c0293525c66d8496"
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "input_fingerprint 可重算且一致",
+      "pass": true,
+      "detail": "sha256:6b0f6612bef3e0598273f761e73c650bcc834b033f3d77eca1abb8a7b8115d83"
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "processing_scope.mode == full_asset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "scope assets 均已被指纹登记",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "effective 状态非 reopened_source_drift",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "三个 JSONL 均可解析",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "block_id 非空且唯一",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "semantic_unit_id 非空",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "candidate_id 非空且唯一",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "source_file 真实存在且行跨度合法",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "read_status 合法、排除有理由",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "每个 block 有候选引用或 no_candidate_reason",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "semantic/candidate 引用均可解析",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "source-map 逐行无缺口覆盖 100%",
+      "pass": true,
+      "detail": "covered=368/368, runs=1"
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "candidate envelope 与 decision 字段完整",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "knowledge_match 状态合法且 undetermined 未写回",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "每条 observed_quote 逐字出现在其 source_line（零编造）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "evidence_refs.source_file 均为真实路径（零伪路径）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "全包零裁决：全部 undetermined / candidate / pending",
+      "pass": true,
+      "detail": "332 candidates"
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "coverage 八项与实测一致",
+      "pass": true,
+      "detail": "{\"source_blocks_total\": 87, \"source_blocks_reviewed\": 87, \"unread_blocks\": 0, \"blocks_without_candidate_review\": 0, \"scope_assets_total\": 1, \"scope_assets_reviewed\": 1, \"scope_lines_total\": 368, \"scope_lines_reviewed\": 368}"
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "status 不为 completed（未冒充语义验收）",
+      "pass": true,
+      "detail": "status=blocked"
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "semantic_acceptance 未伪造",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "四个逻辑工件 output_hashes 匹配",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "02-sources 快照与 E 盘原件逐字节一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "E 盘源原件哈希未变（全程只读）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "8 项来源质检缺陷均已登记",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "manifest 声明 0 applied / 0 KU 实例",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "2026-mineru-ch02-early-civilizations",
+      "check": "处理包逐文件哈希与冻结基线一致（未被覆盖）",
+      "pass": true,
+      "detail": "5 frozen files"
+    },
+    {
+      "package": "global",
+      "check": "知识元实例仍为 0（8 目录只有 .gitkeep）",
+      "pass": true,
+      "detail": "0 md"
+    },
+    {
+      "package": "global",
+      "check": "Step 1 类型权威未被破坏（verify_ku_types.py 通过）",
+      "pass": true,
+      "detail": "report: E:\\本地知识库\\my-agent-workbench\\reports\\verification.json"
+    },
+    {
+      "package": "global",
+      "check": "跨章观察报告存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "global",
+      "check": "跨章观察覆盖全部已登记章节",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "global",
+      "check": "跨章观察全为 undetermined、零写回、零 relation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "global",
+      "check": "跨章观察明确标注非去重裁决且未改 8 类 KU 集合",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "global",
+      "check": "原文显式跨章回指已登记且未裁决",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "package": "global",
+      "check": "所有跨章线索均标注 not_a_duplicate_decision",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

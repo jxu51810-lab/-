@@ -1,0 +1,49 @@
+# 语义判读裁决记录（人判，脚本只搬运）
+# 判读方法：逐条比对「陈述的全部要素」是否落在该条 evidence.original_quote 的覆盖范围内。
+# 不以关键词命中、不以来源数量、不以引注存在与否判支持。
+
+reviewed_by: agent
+reviewed_at: 2026-12-03
+scope: wdh-ch01 全部 20 张卡 / 101 条证据
+
+default:
+  outcome: supported
+  stance: supports
+  support_review: confirmed
+  note: 原文逐字覆盖该陈述全部要素
+
+exceptions: []
+
+# 判读中发现「陈述超出引文范围」的项：已回改卡片或更换引文，不留在卡里。
+# 这些是判读环节真正起作用的地方，留痕备查。
+corrections:
+  - id: evd-acheulean-001
+    problem: 引文只覆盖「Mode 2」编号，未覆盖陈述里的「与 Mode 1 相区分」
+    action: 引文换为 L40「…将其与阿舍利（Acheulean）石器“Mode 2”…相区分」完整句
+  - id: evd-three-age-004
+    problem: 引文仅「另两个时代是青铜时代和铁器时代」，不足以支撑「三个时代」整体陈述
+    action: 引文扩为 L81 完整句（石器时代 + 另两个时代）
+  - id: evd-thomsen-004
+    problem: 原陈述「于 19 世纪初系统总结三个时代」把谓语归于托姆森，引文主语是「石器时代」
+    action: 陈述改为「所属体系：石器时代是托姆森…总结的三个时代之一」
+  - id: evd-stringer-001
+    problem: 原陈述「提出走出非洲理论」超出引文（原文只称「斯特林格的走出非洲理论」）
+    action: 陈述改为「关联理论：以斯特林格名义的…理论得到最广泛支持」
+  - id: evd-tassili-005
+    problem: 引文缺「欧洲旧石器时代的洞穴壁画之后」这一评价语境
+    action: 引文补上前句
+  - id: evd-holmgaard-005
+    problem: 陈述含「一些学者认为弓和箭是第一种复合的抛射武器」，引文未含此句
+    action: 拆为「形制关联」+ 新增 evd-holmgaard-007「武器地位」
+  - id: evd-langdale-pike-002
+    problem: 陈述合并「斧头工场」与「湖区是诸多地区之一」，引文只证前者
+    action: 陈述只保留「斧头工场」
+  - id: evd-langdale-pike-003
+    problem: 字段名为「原料」，引文只说「提取硬石」，未指明绿岩
+    action: 字段改为「开采对象」，另立 evd-langdale-pike-005 用 L98 绿岩句支撑「原料」
+  - id: evd-levallois-001
+    problem: 陈述「用于制作 Mode 3 石器」方向与引文主语（莫斯特类型由此工序制成）不一致
+    action: 陈述改为「所属文化：莫斯特（Mode 3）类型的石器由此工序制作而成」，引文换为 L75 完整句
+  - id: evd-aurignacian-002
+    problem: 引文为句中片段，脱离上下文不成完整引证
+    action: 引文补为 L77 完整句

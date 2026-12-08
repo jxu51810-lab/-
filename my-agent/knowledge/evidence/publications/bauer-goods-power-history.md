@@ -1,0 +1,10 @@
+# 证据表：Goods, Power, History: Latin America's Material Culture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bauer-goods-power-history-001 | units/publications/bauer-goods-power-history | title_original | world-design-history-ch15 | L561 | Bauer, Arnold. Goods, Power, History: Latin America's Material Culture. Cambridge and New York: Cambridge University Press, 2001. | bibliographic_fact | book_world-design-history | — |
+| evd-bauer-goods-power-history-002 | units/publications/bauer-goods-power-history | publication_type | world-design-history-ch15 | L561 | Bauer, Arnold. Goods, Power, History: Latin America's Material Culture. Cambridge and New York: Cambridge University Press, 2001. | entity_identity_only | book_world-design-history | — |
+| evd-bauer-goods-power-history-003 | units/publications/bauer-goods-power-history | chicago_citation | world-design-history-ch15 | L561 | Bauer, Arnold. Goods, Power, History: Latin America's Material Culture. Cambridge and New York: Cambridge University Press, 2001. | bibliographic_fact | book_world-design-history | — |
+| evd-bauer-goods-power-history-004 | units/publications/bauer-goods-power-history | bibliographic_boundary | world-design-history-ch15 | L561 | Bauer, Arnold. Goods, Power, History: Latin America's Material Culture. Cambridge and New York: Cambridge University Press, 2001. | entity_identity_only | book_world-design-history | — |
+| evd-bauer-goods-power-history-005 | units/publications/bauer-goods-power-history | publisher | world-design-history-ch15 | L561 | Bauer, Arnold. Goods, Power, History: Latin America's Material Culture. Cambridge and New York: Cambridge University Press, 2001. | bibliographic_fact | book_world-design-history | — |
+| evd-bauer-goods-power-history-006 | units/publications/bauer-goods-power-history | publication_year | world-design-history-ch15 | L561 | Bauer, Arnold. Goods, Power, History: Latin America's Material Culture. Cambridge and New York: Cambridge University Press, 2001. | bibliographic_fact | book_world-design-history | — |

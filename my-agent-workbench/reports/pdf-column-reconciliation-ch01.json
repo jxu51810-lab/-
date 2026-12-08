@@ -1,0 +1,252 @@
+{
+  "doc_id": "2026-mineru-ch01-prehistoric",
+  "pdf": {
+    "path": "E:\\本地知识库\\世界设计史\\世界设计史I_章节切分\\5第1章史前时代.pdf",
+    "pages": 10
+  },
+  "mineru": {
+    "path": "02-sources\\2026-mineru-ch01-prehistoric\\original.md",
+    "norm_chars": 8961,
+    "lines": 145
+  },
+  "params": {
+    "kgram": 12,
+    "min_run_chars": 25
+  },
+  "summary": {
+    "columns_checked": 17,
+    "gaps_found": 2,
+    "pdf_norm_chars": 7929,
+    "missing_norm_chars": 129,
+    "coverage_ratio": 0.9837
+  },
+  "gaps": [
+    {
+      "pdf_page": 2,
+      "pdf_column": "right",
+      "char_offset_in_column": 0,
+      "missing_chars": 67,
+      "missing_text": "们今天可能会说设计已经渗透现代生活的每一个方面一样考虑到史前人类从事的活动比现代少得多我们也同样可以说设计渗透了史前人类生活的各个方面",
+      "pdf_blocks_spanned": [
+        {
+          "y": 36.5,
+          "text_head": "们今天可能会说设计已经渗透现代生活的每一个"
+        },
+        {
+          "y": 54.3,
+          "text_head": "方面一样，考虑到史前人类从事的活动比现代少"
+        },
+        {
+          "y": 71.9,
+          "text_head": "得多，我们也同样可以说设计渗透了史前人类生"
+        },
+        {
+          "y": 90.3,
+          "text_head": "活的各个方面。"
+        }
+      ],
+      "anchor": {
+        "next_context_starts_at_line": 14,
+        "next_context_snippet": "化社会亦采用了大规模生产的技术就像我术语史前prehistoric曾经是"
+      }
+    },
+    {
+      "pdf_page": 3,
+      "pdf_column": "left",
+      "char_offset_in_column": 493,
+      "missing_chars": 62,
+      "missing_text": "还有学者将类文字protowriting即缺乏语法成分的象形文字代表含义的图标与结合了类文字和表示语法成分的视觉标志的书写系",
+      "pdf_blocks_spanned": [
+        {
+          "y": 553.9,
+          "text_head": "还有学者将类文字(proto-writing ),即缺"
+        },
+        {
+          "y": 577.7,
+          "text_head": "乏语法成分的象形文字(代表含义的图标)与结"
+        },
+        {
+          "y": 596.0,
+          "text_head": "合了类文字和表示语法成分的视觉标志的书写系"
+        }
+      ],
+      "anchor": {
+        "prev_context_ends_at_line": 24,
+        "prev_context_snippet": "广的表达形式这是单独的图片所不能实现的统相区分从而使听众能直观地把握说话"
+      }
+    }
+  ],
+  "layout_map": [
+    {
+      "page": 1,
+      "page_height": 689.0,
+      "left": null,
+      "right": {
+        "y_min": 301.7,
+        "y_max": 301.7,
+        "blocks": 1,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 2,
+      "page_height": 689.0,
+      "left": {
+        "y_min": 140.3,
+        "y_max": 597.1,
+        "blocks": 25,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 36.5,
+        "y_max": 647.4,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 3,
+      "page_height": 692.9,
+      "left": {
+        "y_min": 35.1,
+        "y_max": 596.0,
+        "blocks": 30,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 34.6,
+        "y_max": 646.9,
+        "blocks": 31,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 4,
+      "page_height": 693.1,
+      "left": {
+        "y_min": 36.8,
+        "y_max": 597.3,
+        "blocks": 31,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 37.4,
+        "y_max": 649.3,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 5,
+      "page_height": 689.3,
+      "left": {
+        "y_min": 320.9,
+        "y_max": 590.2,
+        "blocks": 4,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 646.1,
+        "y_max": 646.1,
+        "blocks": 1,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 6,
+      "page_height": 692.4,
+      "left": {
+        "y_min": 170.2,
+        "y_max": 597.5,
+        "blocks": 24,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 35.7,
+        "y_max": 647.0,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 7,
+      "page_height": 688.5,
+      "left": {
+        "y_min": 37.0,
+        "y_max": 592.9,
+        "blocks": 23,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 36.5,
+        "y_max": 648.0,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 8,
+      "page_height": 691.7,
+      "left": {
+        "y_min": 262.5,
+        "y_max": 599.0,
+        "blocks": 19,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 40.1,
+        "y_max": 649.4,
+        "blocks": 31,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 9,
+      "page_height": 691.0,
+      "left": {
+        "y_min": 36.2,
+        "y_max": 595.7,
+        "blocks": 28,
+        "mid_column_short_blocks": [
+          {
+            "y": 506.4,
+            "text": "•参考文献"
+          }
+        ]
+      },
+      "right": {
+        "y_min": 36.0,
+        "y_max": 647.3,
+        "blocks": 30,
+        "mid_column_short_blocks": []
+      },
+      "hint": "栏中部出现孤立短标题块（left@506.4「•参考文献」）：该页可能是分块换栏，阅读序不一定是「左栏读完读右栏」，需人工确认"
+    },
+    {
+      "page": 10,
+      "page_height": 691.0,
+      "left": {
+        "y_min": 38.1,
+        "y_max": 181.3,
+        "blocks": 8,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 37.0,
+        "y_max": 647.4,
+        "blocks": 9,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    }
+  ],
+  "boundary_note": "只读核对结果，不含知识元、claim、relation 或语义裁决。missing_text 为 PDF 原件归一化后的逐字片段，未改写、未润色。anchor 由字符偏移动算，仅供人工定位，不构成自动修复。图注、版权行、页眉页码已剔除，不参与检测。注意：gaps 只覆盖「文本丢失」；「错位/缝合」不在此列，须结合 layout_map 中 hint 非空的页人工复核。"
+}

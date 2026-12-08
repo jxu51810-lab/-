@@ -1,0 +1,292 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch20/full.md",
+  "source_sha256": "AEA39233E0429EE6B4ECD43EE71ADE992A323BA576A774D4FF0084C8DBEAB039",
+  "source_line_count": 667,
+  "note": "第 13 章：10 类共 14 张卡（term 14）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L358 # ПРО ЭТО"
+  ],
+  "candidates": [
+    {
+      "id": "ch20-section-01-term",
+      "label": "年革命",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 1905 年革命",
+          "line_start": 6,
+          "line_end": 8,
+          "anchor": "## · 1905 年革命"
+        }
+      ],
+      "decision_note": "第 20 章「年革命」小节（源文 L6）。（来源：L6—L8；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-01.md"
+    },
+    {
+      "id": "ch20-section-02-term",
+      "label": "十月革命与内战",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·十月革命与内战",
+          "line_start": 29,
+          "line_end": 31,
+          "anchor": "## ·十月革命与内战"
+        }
+      ],
+      "decision_note": "第 20 章「十月革命与内战」小节（源文 L29）。（来源：L29—L31；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-02.md"
+    },
+    {
+      "id": "ch20-section-03-term",
+      "label": "维特伯斯克艺术学院",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 维特伯斯克艺术学院",
+          "line_start": 104,
+          "line_end": 106,
+          "anchor": "## · 维特伯斯克艺术学院"
+        }
+      ],
+      "decision_note": "第 20 章「维特伯斯克艺术学院」小节（源文 L104）。（来源：L104—L106；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-03.md"
+    },
+    {
+      "id": "ch20-section-04-term",
+      "label": "艺术部、人民教育委员会",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 艺术部、人民教育委员会",
+          "line_start": 125,
+          "line_end": 127,
+          "anchor": "## · 艺术部、人民教育委员会"
+        }
+      ],
+      "decision_note": "第 20 章「艺术部、人民教育委员会」小节（源文 L125）。（来源：L125—L127；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-04.md"
+    },
+    {
+      "id": "ch20-section-05-term",
+      "label": "1921—1928年新经济政策(NEP)",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·1921—1928年新经济政策(NEP)",
+          "line_start": 166,
+          "line_end": 168,
+          "anchor": "## ·1921—1928年新经济政策(NEP)"
+        }
+      ],
+      "decision_note": "第 20 章「1921—1928年新经济政策(NEP)」小节（源文 L166）。（来源：L166—L168；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-05.md"
+    },
+    {
+      "id": "ch20-section-06-term",
+      "label": "莫斯科高等艺术暨技术学院",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·莫斯科高等艺术暨技术学院",
+          "line_start": 176,
+          "line_end": 178,
+          "anchor": "## ·莫斯科高等艺术暨技术学院"
+        }
+      ],
+      "decision_note": "第 20 章「莫斯科高等艺术暨技术学院」小节（源文 L176）。（来源：L176—L178；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-06.md"
+    },
+    {
+      "id": "ch20-section-07-term",
+      "label": "服装、家具和陶瓷",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·服装、家具和陶瓷",
+          "line_start": 213,
+          "line_end": 215,
+          "anchor": "## ·服装、家具和陶瓷"
+        }
+      ],
+      "decision_note": "第 20 章「服装、家具和陶瓷」小节（源文 L213）。（来源：L213—L215；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-07.md"
+    },
+    {
+      "id": "ch20-section-08-term",
+      "label": "电影、戏剧和展览",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·电影、戏剧和展览",
+          "line_start": 241,
+          "line_end": 243,
+          "anchor": "## ·电影、戏剧和展览"
+        }
+      ],
+      "decision_note": "第 20 章「电影、戏剧和展览」小节（源文 L241）。（来源：L241—L243；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-08.md"
+    },
+    {
+      "id": "ch20-section-09-term",
+      "label": "交通运输",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 交通运输",
+          "line_start": 277,
+          "line_end": 279,
+          "anchor": "## · 交通运输"
+        }
+      ],
+      "decision_note": "第 20 章「交通运输」小节（源文 L277）。（来源：L277—L279；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-09.md"
+    },
+    {
+      "id": "ch20-section-10-term",
+      "label": "广告和包装",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·广告和包装",
+          "line_start": 289,
+          "line_end": 291,
+          "anchor": "## ·广告和包装"
+        }
+      ],
+      "decision_note": "第 20 章「广告和包装」小节（源文 L289）。（来源：L289—L291；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-10.md"
+    },
+    {
+      "id": "ch20-section-11-term",
+      "label": "书籍和杂志",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·书籍和杂志",
+          "line_start": 334,
+          "line_end": 336,
+          "anchor": "## ·书籍和杂志"
+        }
+      ],
+      "decision_note": "第 20 章「书籍和杂志」小节（源文 L334）。（来源：L334—L336；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-11.md"
+    },
+    {
+      "id": "ch20-section-12-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 404,
+          "line_end": 404,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 20 章「参考文献」小节（源文 L404）。（来源：L404—L404；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-12.md"
+    },
+    {
+      "id": "ch20-section-13-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 406,
+          "line_end": 408,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 20 章「文献综述」小节（源文 L406）。（来源：L406—L408；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-13.md"
+    },
+    {
+      "id": "ch20-section-14-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 420,
+          "line_end": 424,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 20 章「著作」小节（源文 L420）。（来源：L420—L424；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch20-section-14.md"
+    }
+  ]
+}

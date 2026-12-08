@@ -1,0 +1,3359 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch15/full.md",
+  "source_sha256": "F2DBE9AD61595D2B5C9E3FD97E823633D946A50251C7B714D1BC061B4716ABD1",
+  "source_line_count": 700,
+  "note": "第 13 章：10 类共 155 张卡（publication 58 / person 31 / event 21 / institution 13 / term 12 / procedure 10 / work 6 / place 2 / culture 1 / polity 1）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L53 # NUMERO 1. CALAVERAS DEL MONTON."
+  ],
+  "candidates": [
+    {
+      "id": "world-center-and-periphery-term",
+      "label": "世界中心与外围之分",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 9,
+          "line_end": 9,
+          "anchor": "制造出一种“世界中心”和世界其他地区之间的分野"
+        }
+      ],
+      "decision_note": "19 世纪后期工业文明制造出「世界中心」与殖民地和前工业化国家（外围）之间的分野：中心是快速工业化、出现中产消费文化的国家，外围靠出口原材料过活。（来源：L9—L9；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/world-center-and-periphery.md"
+    },
+    {
+      "id": "consumption-communities-term",
+      "label": "消费群落",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_original_language",
+        "proposed_by"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 9,
+          "line_end": 9,
+          "anchor": "历史学家丹尼尔·布尔斯廷（Daniel Boorstin）所说的“消费群落"
+        }
+      ],
+      "decision_note": "历史学家丹尼尔·布尔斯廷所说、指与工业化民族较为接近的国家或地区中开始生成的初始消费阶级。（来源：L9—L9；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/consumption-communities.md"
+    },
+    {
+      "id": "latin-american-independence-movement-event",
+      "label": "拉丁美洲独立建国浪潮",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "process"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 11,
+          "line_end": 11,
+          "anchor": "1810年，统治拉丁美洲300年之久的西班牙和葡萄牙已日薄西山。这使得这些殖民地的精英受到鼓舞，除了古巴和波多黎各之外，"
+        }
+      ],
+      "decision_note": "1810 年起西班牙、葡萄牙殖民统治日薄西山，除古巴和波多黎各外各殖民地走向建立自己的政权；南美分成十几个国家，多数承袭殖民划分。（来源：L11—L11；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/latin-american-independence-movement.md"
+    },
+    {
+      "id": "schneider-rail-contract-chile-event",
+      "label": "施耐德公司智利铁路合同",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "cause"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 13,
+          "line_end": 13,
+          "anchor": "法国的施耐德公司在1890年与智利政府签订合同，欲建造长约2,000英里的铁路"
+        }
+      ],
+      "decision_note": "1890 年法国施耐德公司与智利政府签订约 2,000 英里铁路建造合同，动机之一是获取制造火药必不可少、又供给大炮的硝酸盐。（来源：L13—L13；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/schneider-rail-contract-chile.md"
+    },
+    {
+      "id": "latin-american-obraje-procedure",
+      "label": "奥夫拉赫（殖民地工业企业）",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "period_developed",
+        "outputs"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 21,
+          "line_end": 21,
+          "anchor": "最典型的殖民地工业企业是奥夫拉赫（obraje），这种工厂"
+        }
+      ],
+      "decision_note": "最典型的殖民地工业企业：可上溯至 17 世纪的血汗工厂，可雇几百名工人，核心产品是毛织品为主的纺织，也有棉织品。（来源：L21—L21；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/latin-american-obraje.md"
+    },
+    {
+      "id": "latin-american-indigenous-crafts-culture",
+      "label": "拉丁美洲印第安群落的自给自足工艺",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 19,
+          "line_end": 19,
+          "anchor": "遍及拉美的印第安群落在很大程度上是自给自足的，对市场经济的参与微乎其微"
+        }
+      ],
+      "decision_note": "遍及拉美的印第安群落在很大程度上自给自足，对市场经济参与微乎其微；一些社群工场有过剩产品则卖到社群之外。（来源：L19—L19；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/cultures/latin-american-indigenous-crafts.md"
+    },
+    {
+      "id": "fabrica-progresso-a-vapor-institution",
+      "label": "Fabrica Progresso a Vapor（里约热内卢家具厂）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 23,
+          "line_end": 23,
+          "anchor": "如里约热内卢的Fabrica Progresso a Vapor和Moreiro Carvalho e Cia"
+        }
+      ],
+      "decision_note": "19 世纪末巴西由本地生产商供货的家具厂之一，与 Moreiro Carvalho e Cia 并举，服务买不起昂贵进口家具的新兴城市中产阶级。（来源：L23—L23；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/fabrica-progresso-a-vapor.md"
+    },
+    {
+      "id": "latin-american-printing-origins-event",
+      "label": "拉丁美洲早期印刷所的建立",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "process"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面艺术",
+          "line_start": 27,
+          "line_end": 27,
+          "anchor": "天主教会早在16世纪就在拉丁美洲建立了印刷所，其他宣扬教义的印刷机构也做了同样的事情"
+        }
+      ],
+      "decision_note": "天主教会早在 16 世纪就在拉丁美洲建立印刷所；殖民时代终结前印刷在巴西一直受打压贬低；18 世纪世俗文学因政治动荡形成。（来源：L27—L27；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/latin-american-printing-origins.md"
+    },
+    {
+      "id": "latin-american-type-aesthetic-term",
+      "label": "拉丁美洲放任的字体意识",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 39,
+          "line_end": 39,
+          "anchor": "19世纪拉丁美洲的字体意识是放任的，印刷商们在其字体设计上极尽装饰之能"
+        }
+      ],
+      "decision_note": "19 世纪拉美印刷商从国外进口字体和装饰图案但本地设计出版物，以法国巴洛克、洛可可和迪渡字体（Didot）为模版，字体设计极尽装饰之能。（来源：L39—L39；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/latin-american-type-aesthetic.md"
+    },
+    {
+      "id": "ignacio-cumplido-person",
+      "label": "伊格纳西奥·甘布里多（Ignacio Cumplido）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 41,
+          "line_end": 41,
+          "anchor": "墨西哥人伊格纳西奥·甘布里多（Ignacio Cumplido, 1811—1887年）见证了"
+        }
+      ],
+      "decision_note": "墨西哥印刷商（1811—1887），来自瓜达拉哈拉，1832 年起在墨西哥城作印刷商，做过宗教日历、报纸、杂志，多次赴欧（尤其法英）购买字体和装饰图案。（来源：L41—L41；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ignacio-cumplido.md"
+    },
+    {
+      "id": "el-album-mexicano-publication",
+      "label": "《墨西哥专辑》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 43,
+          "line_end": 43,
+          "anchor": "在甘氏编辑出版的1849年《墨西哥专辑》(El Album Mexicano，图15.01)中，他将多种装饰字体呈现在页"
+        }
+      ],
+      "decision_note": "甘布里多 1849 年编辑出版的刊物，扉页将多种装饰字体呈现在页面上，两边饰以托着花丛的纪念碑式人像，形成边框拱顶。（来源：L43—L43；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/el-album-mexicano.md"
+    },
+    {
+      "id": "el-renacimiento-publication",
+      "label": "《文艺复兴》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 43,
+          "line_end": 43,
+          "anchor": "作于1869年的评论《文艺复兴》（El Renacimiento）的扉页上"
+        }
+      ],
+      "decision_note": "迪亚斯·德·莱昂内·怀特作于 1869 年的评论，扉页使用与甘布里多类似的文艺复兴／巴洛克式装饰手法；怀特既是印刷商也是编辑者和出版者。（来源：L43—L43；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/el-renacimiento.md"
+    },
+    {
+      "id": "vicente-garcia-torres-person",
+      "label": "维森特·加西亚·托里斯（Vicente García Torres）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 45,
+          "line_end": 45,
+          "anchor": "维森特·加西亚·托里斯（Vicente García Torres, 1811—1894年），激进刊物"
+        }
+      ],
+      "decision_note": "墨西哥印刷商（1811—1894），激进刊物《共和监督者》的创立者，为出版过高品质书籍和期刊的印刷商之一。（来源：L45—L45；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/vicente-garcia-torres.md"
+    },
+    {
+      "id": "jose-mariano-lara-person",
+      "label": "何塞·马里亚诺·劳拉（José Mariano Lara）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 45,
+          "line_end": 45,
+          "anchor": "何塞·马里亚诺·劳拉（José Mariano Lara，生卒年不详），她编辑的东西"
+        }
+      ],
+      "decision_note": "墨西哥出版过高品质书籍和期刊的印刷商之一（生卒年不详），所编东西展示文本、首字母、装饰图案与插图间的平衡。（来源：L45—L45；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/jose-mariano-lara.md"
+    },
+    {
+      "id": "jose-guadalupe-posada-person",
+      "label": "何塞·瓜达卢普·波萨达（José Guadalupe Posada）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 47,
+          "line_end": 47,
+          "anchor": "何塞·瓜达卢普·波萨达（José Guadalupe Posada, 1852—1913年）的作品却是为大众创作的"
+        }
+      ],
+      "decision_note": "墨西哥大众图像艺术家（1852—1913），媒介是图画而非文字；从石版开始，转至木刻和锌版，最后归于锌版蚀刻技巧。（来源：L47—L47；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/jose-guadalupe-posada.md"
+    },
+    {
+      "id": "antonio-vanegas-arroyo-person",
+      "label": "安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 49,
+          "line_end": 49,
+          "anchor": "安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业"
+        }
+      ],
+      "decision_note": "墨西哥出版人（1850—1917），其印刷企业为大众发行文学和政治宽幅报纸，波萨达的创作生涯主要在此度过。（来源：L49—L49；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/antonio-vanegas-arroyo.md"
+    },
+    {
+      "id": "manuel-manilla-person",
+      "label": "曼努埃尔·马尼拉（Manuel Manilla）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 49,
+          "line_end": 49,
+          "anchor": "曼努埃尔·马尼拉（Manuel Manilla，约1830—1895年）那里学到了锌版雕刻技术"
+        }
+      ],
+      "decision_note": "阿罗约手下著名刻工（约 1830—1895），波萨达从他那里学到锌版雕刻技术，他也为出版商创作许多通俗插图。（来源：L49—L49；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/manuel-manilla.md"
+    },
+    {
+      "id": "la-gaceta-callejera-publication",
+      "label": "《街公报》等阿罗约大众报纸",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 49,
+          "line_end": 49,
+          "anchor": "这些报纸包括《丢失的分币》（El Centavo Perdido）、《街公报》（la Gaceta Callejera）"
+        }
+      ],
+      "decision_note": "阿罗约创建的大众性报纸群：《丢失的分币》《街公报》《新闻快报》；波萨达向其提供画稿。（来源：L49—L49；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/la-gaceta-callejera.md"
+    },
+    {
+      "id": "posada-calavera-broadsides-work",
+      "label": "波萨达骷髅（calavera）宽幅报系列",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "cultural_context",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 49,
+          "line_end": 216,
+          "anchor": "波萨达最先使用了骷髅的形象，或是calavera（意为“头骨”），这是一年一度的亡灵节庆典所使用的传统形象"
+        }
+      ],
+      "decision_note": "波萨达最先使用的骷髅形象（calavera，意为「头骨」），是亡灵节庆典的传统形象，在报纸上被当作描绘当代事件的隐喻（图 15.02）。（来源：L49—L216；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/posada-calavera-broadsides.md"
+    },
+    {
+      "id": "julio-ruelas-person",
+      "label": "胡里奥·鲁拉斯（Julio Ruelas）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "education"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 51,
+          "line_end": 51,
+          "anchor": "胡里奥·鲁拉斯(Julio Ruelas, 1870—1907年)采取了另一种画插图的方式。他是自1898年至1911年"
+        }
+      ],
+      "decision_note": "墨西哥插画家（1870—1907），1898—1911 年在墨西哥城发行的《现代评论》首席插画家；在卡尔斯鲁厄大学完成学业，受克林格尔、冯·斯托克、博科林影响。（来源：L51—L51；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/julio-ruelas.md"
+    },
+    {
+      "id": "revista-moderna-publication",
+      "label": "《现代评论》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 墨西哥",
+          "line_start": 51,
+          "line_end": 51,
+          "anchor": "《现代评论》（Revista Moderna）的首席插画家。《现代评论》呈现了"
+        }
+      ],
+      "decision_note": "1898—1911 年在墨西哥城发行的刊物，呈现当时最为先进的现代思想，也包括文学和诗歌；鲁拉斯为其首席插画家。（来源：L51—L51；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/revista-moderna.md"
+    },
+    {
+      "id": "brazil-royal-printing-1808-event",
+      "label": "若昂六世与巴西皇家印刷所",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 224,
+          "line_end": 224,
+          "anchor": "1807年，为躲避拿破仑·波拿巴对葡萄牙的侵略，国王若昂六世逃到里约热内卢。他随身带去几台印刷机"
+        }
+      ],
+      "decision_note": "1807 年国王若昂六世为躲避拿破仑侵略逃到里约热内卢并随身带去印刷机；在其指令下建立皇家印刷所，印刷业在巴西正式发展。（来源：L224—L224；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/brazil-royal-printing-1808.md"
+    },
+    {
+      "id": "gazeta-de-rio-de-janeiro-publication",
+      "label": "《里约热内卢公报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 224,
+          "line_end": 224,
+          "anchor": "即《里约热内卢公报》（Gazeta de Rio de Janeiro），尽管这份报纸"
+        }
+      ],
+      "decision_note": "1808 年由皇家印刷所出版的第一份巴西报纸；文章汲取以前在葡萄牙和英国新闻界出现过的内容，代表已成立的观点而非独立视角。（来源：L224—L224；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/gazeta-de-rio-de-janeiro.md"
+    },
+    {
+      "id": "francisco-de-paula-brito-person",
+      "label": "弗朗西斯科·德·保拉·布里托（Francisco de Paula Brito）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "education",
+        "period"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 240,
+          "line_end": 240,
+          "anchor": "弗朗西斯科·德·保拉·布里托（Francisco de Paula Brito, 1809—1861 年）原先是"
+        }
+      ],
+      "decision_note": "巴西最早的出版商和设计师之一（1809—1861），原为国家铸造厂学徒，1831—1861 年在里约经营印刷工坊，成为知识分子与音乐家聚会之地。（来源：L240—L240；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/francisco-de-paula-brito.md"
+    },
+    {
+      "id": "henrique-fleuiss-person",
+      "label": "恩里克·弗洛伊斯（Henrique Fleuiss）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 242,
+          "line_end": 242,
+          "anchor": "恩里克·弗洛伊斯（Henrique Fleuiss, 1824—1882年）是19世纪后期"
+        }
+      ],
+      "decision_note": "生于德国的艺术家（1824—1882），1858 年抵巴西，19 世纪后期重要出版商、平面艺术家和美术指导；与哥哥及卡洛斯·林德建立平版印刷所。（来源：L242—L242；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/henrique-fleuiss.md"
+    },
+    {
+      "id": "semana-ilustrada-publication",
+      "label": "《图画周刊》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 242,
+          "line_end": 242,
+          "anchor": "《图画周刊》（Semana Ilustrada）上，这家刊物是巴西首批重要的画报之一"
+        }
+      ],
+      "decision_note": "巴西首批重要画报之一，创刊于 1860 年；步《伦敦新闻画报》后尘，被评论家称为「里约日常生活的博物馆」（图 15.03）。（来源：L242—L242；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/semana-ilustrada.md"
+    },
+    {
+      "id": "a-laterna-magica-publication",
+      "label": "《走马灯》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 242,
+          "line_end": 242,
+          "anchor": "《走马灯》（A Laterna Mágica）是巴西带插图杂志的早期典范，它出现在1844年"
+        }
+      ],
+      "decision_note": "1844 年出现的巴西带插图杂志的早期典范，编辑者为诗人画家波尔图-阿莱格里，插图作者为卡瓦略。（来源：L242—L242；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/a-laterna-magica.md"
+    },
+    {
+      "id": "manuel-araujo-porto-alegre-person",
+      "label": "曼努埃尔·阿罗约·波尔图-阿莱格里（Manuel Araújo Porto-Alegre）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 242,
+          "line_end": 242,
+          "anchor": "曼努埃尔·阿罗约·波尔图-阿莱格里（Manuel Araújo Porto-Alegre, 1806—1879年）。插图"
+        }
+      ],
+      "decision_note": "诗人兼画家（1806—1879），《走马灯》的编辑者。（来源：L242—L242；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/manuel-araujo-porto-alegre.md"
+    },
+    {
+      "id": "rafael-mendes-de-carvalho-person",
+      "label": "拉斐尔·曼德斯·德·卡瓦略（Rafael Mendes de Carvalho）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 242,
+          "line_end": 242,
+          "anchor": "拉斐尔·曼德斯·德·卡瓦略（Rafael Mendes de Carvalho, 1817—1870年），这是一位精通石"
+        }
+      ],
+      "decision_note": "《走马灯》插图作者（1817—1870），精通石版画，以漫画著称，作品讽刺王室的陈规陋习。（来源：L242—L242；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/rafael-mendes-de-carvalho.md"
+    },
+    {
+      "id": "angelo-agostini-person",
+      "label": "安吉洛·阿格斯蒂尼（Ángelo Agostini）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 244,
+          "line_end": 244,
+          "anchor": "安吉洛·阿格斯蒂尼（Ángelo Agostini, 1843—1910年）创办于1876年的"
+        }
+      ],
+      "decision_note": "生于意大利的漫画家、记者和编辑（1843—1910），孩提时来到巴西；1876 年创办《图画评论》并任编辑 20 年，发表早期连环画《若·金历险记》与《泽·凯普拉历险记》。（来源：L244—L244；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/angelo-agostini.md"
+    },
+    {
+      "id": "revista-ilustrada-publication",
+      "label": "《图画评论》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 244,
+          "line_end": 244,
+          "anchor": "创办于1876年的《图画评论》（Revista Ilustrada）。阿格斯蒂尼生于意大利"
+        }
+      ],
+      "decision_note": "阿格斯蒂尼创办于 1876 年的带插图周刊，发行 20 年，阿格斯蒂尼一直是其编辑。（来源：L244—L244；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/revista-ilustrada.md"
+    },
+    {
+      "id": "nho-quim-comic-work",
+      "label": "《若·金历险记》连环画",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 244,
+          "line_end": 244,
+          "anchor": "他发表了一则带有系列形象的故事——As Aventuras de Nhô Quim，这是同名连环画的早期版本"
+        }
+      ],
+      "decision_note": "阿格斯蒂尼在《里约生活》上发表的带系列形象的故事，同名连环画的早期版本；表现城乡文化差别、带政治评论，图说形式使不识字者也能看懂。（来源：L244—L244；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/nho-quim-comic.md"
+    },
+    {
+      "id": "recife-printing-center-place",
+      "label": "累西腓（巴西北部印刷与商业艺术中心）",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 246,
+          "line_end": 246,
+          "anchor": "除了里约热内卢之外，还有一个印刷和商业艺术中心，这就是巴西北部的累西腓"
+        }
+      ],
+      "decision_note": "里约之外的另一印刷和商业艺术中心；1834 年建立第一个平版印刷所，创建者主要是外国人。（来源：L246—L246；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/places/recife-printing-center.md"
+    },
+    {
+      "id": "friedrich-heinrich-carls-person",
+      "label": "弗里德里希·海因里希·卡尔（Friedrich Heinrich Carls）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 巴西",
+          "line_start": 246,
+          "line_end": 246,
+          "anchor": "弗里德里希·海因里希·卡尔（Friedrich Heinrich Carls, 1808—1894年）。他的平版印刷公司"
+        }
+      ],
+      "decision_note": "德国人（1808—1894），累西腓平版印刷公司的佼佼者；承接信件、公文、地图、乐谱、肖像、画报等，最重要工作是为巴西北部雪茄烟等产品创作印刷商标。（来源：L246—L246；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/friedrich-heinrich-carls.md"
+    },
+    {
+      "id": "argentina-art-nouveau-influence-term",
+      "label": "新艺术运动在阿根廷的影响",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 252,
+          "line_end": 252,
+          "anchor": "但在阿根廷首都布宜诺斯艾利斯，却是新艺术运动产生了一种特殊的影响"
+        }
+      ],
+      "decision_note": "19 世纪拉美商业艺术家主要汲取欧洲传统趣味，但在布宜诺斯艾利斯是新艺术运动产生了特殊影响；世纪末众多欧洲移民带来最新欧洲艺术潮流。（来源：L252—L252；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/argentina-art-nouveau-influence.md"
+    },
+    {
+      "id": "paris-cigarette-poster-contest-event",
+      "label": "「巴黎」香烟海报国际设计大赛",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "process"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 254,
+          "line_end": 254,
+          "anchor": "1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后"
+        }
+      ],
+      "decision_note": "1900 年「巴黎」牌阿根廷香烟全国海报设计大赛后，西班牙移民马格瑞特组织国际大赛，产生 500 种招贴设计；一二三等奖归欧洲设计师，第四名为阿根廷人科利瓦迪诺。（来源：L254—L254；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/paris-cigarette-poster-contest.md"
+    },
+    {
+      "id": "manuel-malagrida-person",
+      "label": "曼努埃尔·马格瑞特（Manuel Malagrida）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "nationality"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 254,
+          "line_end": 254,
+          "anchor": "一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—1946年）的西班牙移民组织了国际大赛"
+        }
+      ],
+      "decision_note": "西班牙移民（1864—1946），1900 年「巴黎」香烟全国海报大赛后组织国际大赛。（来源：L254—L254；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/manuel-malagrida.md"
+    },
+    {
+      "id": "pio-collivadino-person",
+      "label": "佩奥·科利瓦迪诺（Pio Collivadino）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 254,
+          "line_end": 254,
+          "anchor": "但第四名却是阿根廷人佩奥·科利瓦迪诺（Pio Collivadino, 1869—1945年），这是一位生在80年代的现"
+        }
+      ],
+      "decision_note": "阿根廷现代主义画家（1869—1945），拒绝写实风格学院派绘画；「巴黎」香烟大赛第四名，招贴表现中产阶级吸烟场面，配吉玛德式新艺术字体。（来源：L254—L254；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/pio-collivadino.md"
+    },
+    {
+      "id": "buenos-aires-press-landscape-publication",
+      "label": "布宜诺斯艾利斯报刊群（《民族报》《新闻报》等）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 265,
+          "line_end": 265,
+          "anchor": "《民族报》（La Nación）和《新闻报》（La Prensa）是布宜诺斯艾利斯最主要报纸，它们也始于这个时期"
+        }
+      ],
+      "decision_note": "从 1801 年《商务电讯报》算起，阿根廷见证稳定的报刊发行量；《民族报》《新闻报》为主要报纸；第一份带插图期刊为《每周公告》，1837 年有时尚杂志《时尚》。（来源：L265—L265；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/buenos-aires-press-landscape.md"
+    },
+    {
+      "id": "caras-y-caretas-publication",
+      "label": "《面孔和面具》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 267,
+          "line_end": 269,
+          "anchor": "带插图的周刊《面孔和面具》(Carasy"
+        }
+      ],
+      "decision_note": "带插图周刊，初刊于 1898 年；刊新闻、政治讽刺、文学及科学文化文章；编辑阿尔瓦雷茨（别名 Fray Mocho）。（来源：L267—L269；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/caras-y-caretas.md"
+    },
+    {
+      "id": "jose-s-alvarez-person",
+      "label": "何塞·S.阿尔瓦雷茨（José S. Alvarez）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 269,
+          "line_end": 269,
+          "anchor": "这本杂志的编辑是何塞·S.阿尔瓦雷茨（José S. Alvarez, 1858—1903年），别名Fray Mocho"
+        }
+      ],
+      "decision_note": "《面孔和面具》编辑（1858—1903），别名 Fray Mocho。（来源：L269—L269；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/jose-s-alvarez.md"
+    },
+    {
+      "id": "manuel-mayol-person",
+      "label": "曼努埃尔·马约尔（Manuel Mayol）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 269,
+          "line_end": 269,
+          "anchor": "曼努埃尔·马约尔（Manuel Mayol, 1865—1929年）和何塞·玛丽亚·曹"
+        }
+      ],
+      "decision_note": "著名画家（1865—1929），《面孔和面具》职员，为杂志画许多封面画、素描和政治讽刺画。（来源：L269—L269；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/manuel-mayol.md"
+    },
+    {
+      "id": "jose-maria-cao-person",
+      "label": "何塞·玛丽亚·曹（José María Cao）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 269,
+          "line_end": 269,
+          "anchor": "何塞·玛丽亚·曹（José María Cao, 1862—1918年），他们为杂志画了"
+        }
+      ],
+      "decision_note": "画家（1862—1918），《面孔和面具》职员；早先做过《国家》日报美术指导，后指导政治讽刺杂志《炸弹》，刊载指向美国干涉古巴独立战争的「血腥漫画」。（来源：L269—L269；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/jose-maria-cao.md"
+    },
+    {
+      "id": "la-bomba-publication",
+      "label": "《炸弹》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿根廷",
+          "line_start": 269,
+          "line_end": 269,
+          "anchor": "一份名为《炸弹》（La Bomba）的观点犀利的政治讽刺杂志，它刊载了一系列"
+        }
+      ],
+      "decision_note": "曹指导的观点犀利的政治讽刺杂志，刊载一系列把矛头指向美国干涉古巴独立战争的「血腥漫画」。（来源：L269—L269；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/la-bomba.md"
+    },
+    {
+      "id": "cuban-cigar-litho-labels-procedure",
+      "label": "古巴雪茄平版商标工艺",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "process_steps",
+        "key_dates"
+      ],
+      "evidence": [
+        {
+          "section": "## 古巴",
+          "line_start": 273,
+          "line_end": 273,
+          "anchor": "雪茄商标设计登峰造极。在古巴，这些平版印刷商标使用了11种色彩"
+        }
+      ],
+      "decision_note": "古巴雪茄商标设计登峰造极：平版商标使用 11 种色彩，每种需单独一块巴伐利亚石灰石；商标贴在雪松木盒上，成为标准包装。（来源：L273—L273；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/cuban-cigar-litho-labels.md"
+    },
+    {
+      "id": "ramon-allones-person",
+      "label": "雷蒙·阿隆尼（Ramon Allones）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 古巴",
+          "line_start": 273,
+          "line_end": 273,
+          "anchor": "西班牙移民雷蒙·阿隆尼（Ramon Allones，生卒年不详）则开始在他始创于1837年的雪茄品牌上"
+        }
+      ],
+      "decision_note": "西班牙移民（生卒年不详），始创于 1837 年的雪茄品牌上开始使用多彩的平版印刷标志。（来源：L273—L273；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ramon-allones.md"
+    },
+    {
+      "id": "havana-lithograph-company-institution",
+      "label": "哈瓦那平版印刷公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 古巴",
+          "line_start": 273,
+          "line_end": 273,
+          "anchor": "有些标志是在古巴由哈瓦那平版印刷公司及其他公司印制的，还有一些是在国外印制的"
+        }
+      ],
+      "decision_note": "古巴本地的雪茄商标印制机构之一；另有一些标志在国外印制。（来源：L273—L273；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/havana-lithograph-company.md"
+    },
+    {
+      "id": "cigar-band-term",
+      "label": "雪茄条带",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 古巴",
+          "line_start": 275,
+          "line_end": 275,
+          "anchor": "每一支雪茄上都包着细小的条带，它的设计衍生于雪茄盒上的商标"
+        }
+      ],
+      "decision_note": "每一支雪茄上的细小条带，设计衍生于雪茄盒商标；充当附加包装元素标识品牌；早期用金叶制成，因成本过高未持续。（来源：L275—L275；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/cigar-band.md"
+    },
+    {
+      "id": "perry-expedition-edo-bay-event",
+      "label": "佩里舰队驶入江户湾",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 279,
+          "line_end": 279,
+          "anchor": "美国海军司令准将马修·佩里（Matthew Perry）率领一支美国舰队驶入江户湾，迫使德川政府"
+        }
+      ],
+      "decision_note": "1853 年美国海军准将马修·佩里率舰队驶入江户湾，迫使德川政府与美国建立外交与商务关系；此前日本与外界接触有限的状态持续了 220 年。（来源：L279—L279；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/perry-expedition-edo-bay.md"
+    },
+    {
+      "id": "edo-craft-production-procedure",
+      "label": "江户时代的手工艺生产体系",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "outputs",
+        "significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 281,
+          "line_end": 289,
+          "anchor": "独自为政的幕府将军资助并鼓励手工艺生产，包括金工"
+        }
+      ],
+      "decision_note": "江户时代科技远逊欧洲但有活跃市场与信贷体系；幕府资助金工、陶瓷、农具、铸铁、木制品生产；纺织传统丰厚，图案用于和服丝绸。（来源：L281—L289；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/edo-craft-production.md"
+    },
+    {
+      "id": "meiji-restoration-event",
+      "label": "明治复位",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 283,
+          "line_end": 283,
+          "anchor": "1867年，明治天皇复位，并成为至高无上的统治者"
+        }
+      ],
+      "decision_note": "1867 年明治天皇复位成为至高无上的统治者，现代化以严正态势开始；政府决定通过学习欧美的一切来快速现代化，邀请外国专家、派出日本专家。（来源：L283—L283；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/meiji-restoration.md"
+    },
+    {
+      "id": "fukuzawa-yukichi-person",
+      "label": "福泽谕吉（Fukuzawa Yukichi）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 283,
+          "line_end": 283,
+          "anchor": "例如福泽谕吉（Fukuzawa Yukichi, 1835—1901年），此人之后成为西方文化权威"
+        }
+      ],
+      "decision_note": "西化运动知识分子（1835—1901），后成为西方文化权威，出版无数相关书籍文章；著《西洋事情》《西洋衣食住》等木版插图书。（来源：L283—L283；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/fukuzawa-yukichi.md"
+    },
+    {
+      "id": "japan-railway-self-build-event",
+      "label": "日本自主建造火车机车",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "participants"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 285,
+          "line_end": 285,
+          "anchor": "他们在理查德·弗朗西斯·特里维西克（Richard Francis Trevithick, 1845—1913年）的指导"
+        }
+      ],
+      "decision_note": "1872 年东京—横滨铁路开通；日本人一直使用英美德的车辆，直到 1893 年在特里维西克指导下建造自己的火车机车。（来源：L285—L285；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/japan-railway-self-build.md"
+    },
+    {
+      "id": "japan-reverse-engineering-strategy-term",
+      "label": "复制掌握技术战略",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 289,
+          "line_end": 289,
+          "anchor": "通过复制西方产品来掌握其技术成为日本工业化的基本战略"
+        }
+      ],
+      "decision_note": "通过复制西方产品来掌握其技术，成为日本工业化的基本战略。（来源：L289—L289；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/japan-reverse-engineering-strategy.md"
+    },
+    {
+      "id": "jinrikisha-work",
+      "label": "人力车（jinrikisha）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 296,
+          "line_end": 300,
+          "anchor": "它发明于1869年，随后便风靡日本。它也被称为"
+        }
+      ],
+      "decision_note": "1869 年发明的人力车，风靡日本并广泛用于整个亚洲；设计受西式马车启示；三面围闭座位装在车轮上，装饰常有彩色漆艺图样。（来源：L296—L300；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/jinrikisha.md"
+    },
+    {
+      "id": "izumi-yosuke-person",
+      "label": "和泉要助（Izumi Yosuke）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 298,
+          "line_end": 298,
+          "anchor": "东京的和泉要助（Izumi Yosuke, 1829—1900年）、铃木笃次郎"
+        }
+      ],
+      "decision_note": "东京人（1829—1900），一说与铃木笃次郎、高山幸助共同发明人力车。（来源：L298—L298；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/izumi-yosuke.md"
+    },
+    {
+      "id": "vienna-expo-1873-japan-report-event",
+      "label": "日本参加 1873 年维也纳世博会",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 302,
+          "line_end": 302,
+          "anchor": "1873年维也纳世博会有着特殊的意义。日本派了一个大型的代表团去维也纳"
+        }
+      ],
+      "decision_note": "日本派大型代表团赴维也纳，代表们回国后撰写长达 96 卷的报告，成为政府工业化战略的蓝图；1873—1895 年间日本官员出国参加 20 多次展会。（来源：L302—L302；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/vienna-expo-1873-japan-report.md"
+    },
+    {
+      "id": "imperial-college-of-engineering-institution",
+      "label": "帝国工程学院（含工部美术学校）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 304,
+          "line_end": 304,
+          "anchor": "在1876年，公共工程部建立了神户美术学校，这所学校是帝国工程学院的一部分"
+        }
+      ],
+      "decision_note": "1876 年公共工程部建立神户美术学校，属帝国工程学院的一部分；学院建校目的在于将西方技术引入日本原有生产体系以促进工业。（来源：L304—L304；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/imperial-college-of-engineering.md"
+    },
+    {
+      "id": "japan-national-exhibition-1877-event",
+      "label": "1877 年日本国家博览会",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 304,
+          "line_end": 304,
+          "anchor": "1877年，日本举办了自己的国家博览会，以鼓励本国的制造业"
+        }
+      ],
+      "decision_note": "1877 年日本举办自己的国家博览会以鼓励本国制造业；展示国内工农业产品并与国外同类产品比较；德国观察家认为可称为现代设计的东西极少。（来源：L304—L304；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/japan-national-exhibition-1877.md"
+    },
+    {
+      "id": "bijutsu-vs-kogei-term",
+      "label": "「美术」（bijutsu）与「工艺」（kogei）之分",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 306,
+          "line_end": 306,
+          "anchor": "正如美术（bijutsu）这个词的引入所显示的那样。美术是明治时代创制的术语"
+        }
+      ],
+      "decision_note": "美术是明治时代创制的术语，意指西方的视觉艺术概念，与固有的工艺（kogei，技能学习，意思接近实用艺术）相对立；纯艺术与实用艺术之别被艺术学校的转向强化。（来源：L306—L306；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/bijutsu-vs-kogei.md"
+    },
+    {
+      "id": "notomi-kaijiro-person",
+      "label": "纳富介次郎（Notomi Kaijiro）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 308,
+          "line_end": 308,
+          "anchor": "纳富介次郎（Notomi Kaijiro, 1844—1918年）建立的金沢工业学校"
+        }
+      ],
+      "decision_note": "日本第一代设计教育家之一（1844—1918）；建立金沢工业学校；1887 年建立先驱性技术学校，含绘画、艺术工艺和普通工艺三部。（来源：L308—L308；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/notomi-kaijiro.md"
+    },
+    {
+      "id": "kagawa-school-of-technology-institution",
+      "label": "香川县工艺学校",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 310,
+          "line_end": 310,
+          "anchor": "这就是创建于1898年的香川县工艺学校。这在学校的四个分部之一是非常明显的"
+        }
+      ],
+      "decision_note": "纳富 1898 年创建，比金沢工业学校更接近将工艺和设计区分开来的状态；四个分部之一中木工课用机器教授。（来源：L310—L310；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/kagawa-school-of-technology.md"
+    },
+    {
+      "id": "japonisme-export-crafts-term",
+      "label": "日本风（Japonisme）与工艺出口",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "scope_note",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 312,
+          "line_end": 312,
+          "anchor": "而在法国则被称为日本风，那里有齐格弗里德·平"
+        }
+      ],
+      "decision_note": "国外很少有人需求日本工业产品，例外是丝织品（明治时代主要出口物）；工艺品资助国内工业化；异国崇尚在英美是工艺美术运动的组成部分，在法国称日本风，有平与《艺术日本》。（来源：L312—L312；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/japonisme-export-crafts.md"
+    },
+    {
+      "id": "japan-military-industrialization-event",
+      "label": "日本军工工业化与甲午、日俄战争",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "outcome_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 德川时代晚期和明治时代早期的日本",
+          "line_start": 314,
+          "line_end": 314,
+          "anchor": "同时，日本在造船业和武器制造方面也在阔步前进。在1894年至1895年中日战争中"
+        }
+      ],
+      "decision_note": "1894—1895 年甲午战争日本击败中国令西方大跌眼镜；1903 年兵工厂和造船厂雇佣 5 万工人；1904—1905 日俄战争获胜，第一个亚洲军事强国浮出水面。（来源：L314—L314；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/japan-military-industrialization.md"
+    },
+    {
+      "id": "ukiyo-e-printmaking-procedure",
+      "label": "浮世绘版画工艺",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "process_steps",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## 版画和书籍",
+          "line_start": 318,
+          "line_end": 318,
+          "anchor": "那些版画被称作“浮世绘"
+        }
+      ],
+      "decision_note": "江户时代木版画是记录日常生活的视觉手段；画家画稿、刻工转木板、印刷工印出色彩丰富的版画；风格特性：非对称构图、留白、黑色轮廓线、平面化色彩。（来源：L318—L318；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/ukiyo-e-printmaking.md"
+    },
+    {
+      "id": "yokohama-westerner-prints-work",
+      "label": "横滨绘（描绘西方人的版画群）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "key_dates",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 版画和书籍",
+          "line_start": 324,
+          "line_end": 326,
+          "anchor": "1860年和1861年期间大约发行了800幅描绘西方人的版画。此外"
+        }
+      ],
+      "decision_note": "1860—1861 年间横滨发行约 800 幅描绘西方人的版画；另有横滨等城市的木版地图；桥本桢彦以鸟瞰全景记录横滨发展。（来源：L324—L326；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/yokohama-westerner-prints.md"
+    },
+    {
+      "id": "utagawa-yoshikazu-person",
+      "label": "歌川芳虎（Utagawa Yoshikazu）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 版画和书籍",
+          "line_start": 326,
+          "line_end": 326,
+          "anchor": "木版画家歌川芳虎（Utagawa Yoshikazu，生卒年不详）专门画这类题材的作品"
+        }
+      ],
+      "decision_note": "活跃于横滨地区的木版画家（生卒年不详），专门画向日本人介绍西方风俗习惯的作品。（来源：L326—L326；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/utagawa-yoshikazu.md"
+    },
+    {
+      "id": "foreigner-making-clothes-work",
+      "label": "《西人制衣图》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "depicted_subject",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 版画和书籍",
+          "line_start": 326,
+          "line_end": 326,
+          "anchor": "他的《西人制衣图》（Foreigner Making Clothes）呈现了这样一幅画面"
+        }
+      ],
+      "decision_note": "歌川芳虎的版画：西方妇女坐缝纫机旁，男子带两个孩子坐后面，背景另一女子熨衣；实为《弗兰克·莱斯利新闻画报》两幅插图的拼合。（来源：L326—L326；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/foreigner-making-clothes.md"
+    },
+    {
+      "id": "seiyo-jijo-publication",
+      "label": "《西洋事情》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 版画和书籍",
+          "line_start": 330,
+          "line_end": 330,
+          "anchor": "福泽的第一本书《西洋事情》（Seiyojijo）在1866年销售量巨大，并使他成为西方文化的权威"
+        }
+      ],
+      "decision_note": "福泽的第一本书，1866 年销售量巨大，使其成为西方文化权威。（来源：L330—L330；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/seiyo-jijo.md"
+    },
+    {
+      "id": "seiyoshokuju-publication",
+      "label": "《西洋衣食住》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 版画和书籍",
+          "line_start": 330,
+          "line_end": 330,
+          "anchor": "他的第二本书《西洋衣食住》（Seiyoshokuju）于次年出版，恰逢明治复辟的开始"
+        }
+      ],
+      "decision_note": "福泽的第二本书，次年（1867）出版，恰逢明治复辟开始；展示西洋风俗中的饮食起居与家具图样。（来源：L330—L330；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/seiyoshokuju.md"
+    },
+    {
+      "id": "meiji-print-propaganda-procedure",
+      "label": "明治大众性木版画的动员功能",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 版画和书籍",
+          "line_start": 332,
+          "line_end": 332,
+          "anchor": "大众性木版画对于日本的现代化起到了重要的作用。它们不仅描绘了"
+        }
+      ],
+      "decision_note": "佩卡里克指出大众性木版画对日本现代化起重要作用：描绘西方风俗货品为接纳做准备；日清日俄战争胜利版画助长爱国主义和扩军备战。（来源：L332—L332；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/meiji-print-propaganda.md"
+    },
+    {
+      "id": "kamon-family-crest-term",
+      "label": "家纹",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "proposed_period",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## 羽饰、招牌、招贴",
+          "line_start": 336,
+          "line_end": 338,
+          "anchor": "家纹这种在 1100 年左右形成的身份标志每每会出现在庆典的旗幡之上，代表着家族谱系"
+        }
+      ],
+      "decision_note": "1100 年左右形成的身份标志，出现在庆典旗幡上代表家族谱系；江户至明治图像范围扩展；18—19 世纪商贾崛起后用作商标并用于包装。（来源：L336—L338；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/kamon-family-crest.md"
+    },
+    {
+      "id": "kanban-shop-sign-term",
+      "label": "看板（木质招牌）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 羽饰、招牌、招贴",
+          "line_start": 338,
+          "line_end": 342,
+          "anchor": "用来装饰店面时，它们会被印在暖帘或看板之上，前者大块的彩色棉布，家纹会印成白色；后者是店铺上方挂着的木质招牌"
+        }
+      ],
+      "decision_note": "店铺上方挂着的木质招牌（暖帘为大块彩色棉布，家纹印成白色）；主要功能是为商家在同类店铺中建立与众不同的形象。（来源：L338—L342；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/kanban-shop-sign.md"
+    },
+    {
+      "id": "hikifuda-commercial-print-procedure",
+      "label": "引札（商业木刻版画）",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "period_developed",
+        "example_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 羽饰、招牌、招贴",
+          "line_start": 344,
+          "line_end": 344,
+          "anchor": "这就是引札，一种商业木刻版画。这种版画有着不同的形态"
+        }
+      ],
+      "decision_note": "江户之末明治之初的新广告形式：可定制店名日历、小型传单（和服女郎、生活场景、七财神图像）、早期招贴（茶肆澡堂挂的番付）。（来源：L344—L344；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/hikifuda-commercial-print.md"
+    },
+    {
+      "id": "banzuke-theatre-poster-term",
+      "label": "番付（剧院海报）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "distinctions",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 羽饰、招牌、招贴",
+          "line_start": 344,
+          "line_end": 355,
+          "anchor": "这些招贴被称作番付，与其他商业广告不同"
+        }
+      ],
+      "decision_note": "挂茶肆澡堂昭告歌舞伎表演或相扑比赛的招贴，与其他商业广告不同，信息量很大（图 15.06，1815 年样本）。（来源：L344—L355；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/banzuke-theatre-poster.md"
+    },
+    {
+      "id": "japan-lithography-introduction-event",
+      "label": "平版印刷机传入日本",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## 羽饰、招牌、招贴",
+          "line_start": 346,
+          "line_end": 346,
+          "anchor": "1860年，一个普鲁士代表团将平版印刷机带到日本。它直到1874年才被启用"
+        }
+      ],
+      "decision_note": "1860 年普鲁士代表团把平版印刷机带到日本，直到 1874 年才被启用印出第一本平版插图书籍（绘画手册）；90 年代后用锌版和铝版。（来源：L346—L346；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/japan-lithography-introduction.md"
+    },
+    {
+      "id": "chiossone-banknote-1877-event",
+      "label": "基奥索内铜版 1 日元钞票",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## 羽饰、招牌、招贴",
+          "line_start": 362,
+          "line_end": 362,
+          "anchor": "1877年，意大利印刷商基奥索内(Chiossone)用蚀刻铜版印出一张1日元钞票"
+        }
+      ],
+      "decision_note": "1877 年意大利印刷商基奥索内用蚀刻铜版印出 1 日元钞票，成为铜版书籍插图的先声；80 年代铜版与石版用于旅行指南插图、商业广告与标签；木版画 1905 年左右大批消失。（来源：L362—L362；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/chiossone-banknote-1877.md"
+    },
+    {
+      "id": "taiyo-magazine-publication",
+      "label": "《太阳》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 羽饰、招牌、招贴",
+          "line_start": 364,
+          "line_end": 364,
+          "anchor": "始于1895年的《太阳》（Taiyo）是杂志中的典范，其插图完全采用横断面木版印刷"
+        }
+      ],
+      "decision_note": "始于 1895 年的杂志典范，插图完全采用横断面木版印刷，最终被照相平版印刷取代；克拉克指出杂志在日本的现代转型中起重要作用。（来源：L364—L364；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/taiyo-magazine.md"
+    },
+    {
+      "id": "macartney-mission-1793-event",
+      "label": "1793 年英国贸易代表团访华",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 370,
+          "line_end": 370,
+          "anchor": "1793年，一支英国贸易代表团访问中国，当时的清朝"
+        }
+      ],
+      "decision_note": "1793 年英国贸易代表团访华，清朝皇帝告诉成员中国人什么都不缺；19 世纪上半叶中国一直拒绝国外产品和国外市场。（来源：L370—L370；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/macartney-mission-1793.md"
+    },
+    {
+      "id": "china-small-workshop-production-procedure",
+      "label": "中国小作坊生产体系",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "outputs",
+        "key_dates"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 372,
+          "line_end": 372,
+          "anchor": "大多数生产是在小作坊里进行的。有些在城市里进行的"
+        }
+      ],
+      "decision_note": "19 世纪中国大多数生产在小作坊进行，多为居家生产、家庭成员为劳动力；最突出手工产品是棉布；企业雏形很少（1890 上海机械织造局，三年后毁于火灾）。（来源：L372—L372；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/china-small-workshop-production.md"
+    },
+    {
+      "id": "shanghai-machine-weaving-bureau-institution",
+      "label": "上海市机械织造局",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 372,
+          "line_end": 372,
+          "anchor": "有1890年开工的上海市机械织造局，用于抗衡外国进口"
+        }
+      ],
+      "decision_note": "1890 年开工，用于抗衡外国进口，三年之后毁于火灾。（来源：L372—L372；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/shanghai-machine-weaving-bureau.md"
+    },
+    {
+      "id": "opium-war-and-nanjing-treaty-event",
+      "label": "鸦片战争与《南京条约》",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 374,
+          "line_end": 374,
+          "anchor": "这一行为引发了1840年至1842年之间的鸦片战争，并导致《南京条约》（1842年）的签订"
+        }
+      ],
+      "decision_note": "1840—1842 年鸦片战争导致《南京条约》（1842）：香港成为英国殖民地、中国设立五个通商口岸（上海、宁波、福州、厦门、广州）开放对外贸易。（来源：L374—L374；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/opium-war-and-nanjing-treaty.md"
+    },
+    {
+      "id": "treaty-ports-polity",
+      "label": "通商口岸体系",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "active_period",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 376,
+          "line_end": 376,
+          "anchor": "国外产品和西洋技术也经由通商口岸进入中国，这些口岸沿中国海岸连成一线"
+        }
+      ],
+      "decision_note": "国外产品和西洋技术经通商口岸进入中国，口岸沿海岸连成一线并连接主要河流；1900 年达 50 个，1930 年 100 多个；格特指出它们成为西方产品的展演场。（来源：L376—L376；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/polities/treaty-ports.md"
+    },
+    {
+      "id": "yangwu-movement-term",
+      "label": "洋务运动",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "proposed_period",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 380,
+          "line_end": 380,
+          "anchor": "对于清廷态度的反对来自于洋务运动（1861—1895年），其领袖盛赞西方技术"
+        }
+      ],
+      "decision_note": "1861—1895 年对清廷态度的反对运动：领袖盛赞西方技术，试图转变中国的财政、教育和军事政策；首位领袖冯桂芬。（来源：L380—L380；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/yangwu-movement.md"
+    },
+    {
+      "id": "jiangnan-arsenal-institution",
+      "label": "江南制造局",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 382,
+          "line_end": 382,
+          "anchor": "同时还在上海建立起江南制造局。在60年代和70年代"
+        }
+      ],
+      "decision_note": "曾国藩在李鸿章协助下于 1864—1865 年间在上海建立；60—70 年代是现代武器制造中心与研究西方技术文本和语言的中心；1868 年完成第一艘现代国产蒸汽船。（来源：L382—L382；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/jiangnan-arsenal.md"
+    },
+    {
+      "id": "fuzhou-naval-academy-institution",
+      "label": "福州船政学堂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 384,
+          "line_end": 384,
+          "anchor": "包括上海制造局、宁波制造局、天津机械厂以及福州船政学堂，后者也成为学习西方科技和语言的中心"
+        }
+      ],
+      "decision_note": "中国工业化第一阶段（1861—1872）的重要项目之一，也成为学习西方科技和语言的中心。（来源：L384—L384；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/fuzhou-naval-academy.md"
+    },
+    {
+      "id": "china-merchants-steam-navigation-institution",
+      "label": "招商局轮船股份有限公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 384,
+          "line_end": 384,
+          "anchor": "上海棉纺厂和招商局轮船股份有限公司，后者受到了李鸿章的提携"
+        }
+      ],
+      "decision_note": "70 年代早期中国工业化政策转向官办涉足较少的生产时的重要企业之一，受李鸿章提携。（来源：L384—L384；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/china-merchants-steam-navigation.md"
+    },
+    {
+      "id": "kang-youwei-person",
+      "label": "康有为（Kang Youwei）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 390,
+          "line_end": 390,
+          "anchor": "这一革新运动的领导者康有为（1858—1927年）呼吁中国效法明治时代的日本"
+        }
+      ],
+      "decision_note": "甲午战败后革新运动领导者（1858—1927），呼吁中国效法明治时代的日本：组织商品交易会、创办商务学校、鼓励民办企业；创立民族自强研究会。（来源：L390—L390；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/kang-youwei.md"
+    },
+    {
+      "id": "shimonoseki-treaty-1895-event",
+      "label": "《马关条约》",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 392,
+          "line_end": 392,
+          "anchor": "中日战争的后果之一是签订于1895年的《马关条约》。它使得外国工厂"
+        }
+      ],
+      "decision_note": "1895 年签订；使外国工厂在各通商口岸的建设合法化；消费品工厂增多（化妆品、肥皂、食品、家具），流通对 1911 年清亡后消费文化的培养十分重要。（来源：L392—L392；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/shimonoseki-treaty-1895.md"
+    },
+    {
+      "id": "nanking-nanyang-exhibition-1910-event",
+      "label": "南京南洋劝业会",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "participants"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国工业化之初",
+          "line_start": 394,
+          "line_end": 394,
+          "anchor": "这次会展举办于1910年，名为“南京南洋劝业会”，它吸引了14个国家的展品"
+        }
+      ],
+      "decision_note": "1910 年清朝在南京发起的中国首届世博会，吸引 14 个国家展品；清廷昭告现代化能力的最后一次努力，翌年清朝覆灭。（来源：L394—L394；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/nanking-nanyang-exhibition-1910.md"
+    },
+    {
+      "id": "shen-bao-publication",
+      "label": "《申报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、出版、广告",
+          "line_start": 400,
+          "line_end": 418,
+          "anchor": "与中国员工一同创立了《申报》（《上海新闻》），成为中国首屈一指的报纸"
+        }
+      ],
+      "decision_note": "1872 年英国梅杰兄弟与中国员工一同创立，中国首屈一指的报纸；1873 年刊载第一个带插图上海报纸广告；1888 年刊印海报（灶君月份牌前身）酬谢读者。（来源：L400—L418；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/shen-bao.md"
+    },
+    {
+      "id": "huanying-huabao-publication",
+      "label": "《寰瀛画报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、出版、广告",
+          "line_start": 400,
+          "line_end": 400,
+          "anchor": "他们发行了中国第一份画刊，即不定期发行的《寰瀛画报》，这很可能是"
+        }
+      ],
+      "decision_note": "梅杰兄弟 1877 年发行的中国第一份画刊，不定期发行；很可能受《伦敦新闻画报》启示；每期含八到十张平版印刷图像及国外期刊珍闻。（来源：L400—L400；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/huanying-huabao.md"
+    },
+    {
+      "id": "dianshi-zhai-huabao-publication",
+      "label": "《点石斋画报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、出版、广告",
+          "line_start": 402,
+          "line_end": 408,
+          "anchor": "弗雷德里克·梅杰通过点石斋（收购公司之一）推行《点石斋画报》，这是中国第一家旬刊画报"
+        }
+      ],
+      "decision_note": "梅杰通过点石斋推行的中国第一家旬刊画报，1884—1898 年每月三期；每期八幅白描，石版与照相平版印在毛边纸上；首席画家吴友如。（来源：L402—L408；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/dianshi-zhai-huabao.md"
+    },
+    {
+      "id": "wu-youru-person",
+      "label": "吴友如（Wu Youru）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "death_date",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、出版、广告",
+          "line_start": 408,
+          "line_end": 412,
+          "anchor": "首席画家是吴友如（生年不详—1893年），一位兼作商业插图的画家"
+        }
+      ],
+      "decision_note": "《点石斋画报》首席画家（生年不详—1893），兼作商业插图；既工西洋绘画也擅长中国传统绘画技艺；1890 年离开并创立《飞影阁画报》。（来源：L408—L412；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/wu-youru.md"
+    },
+    {
+      "id": "feiyingge-huabao-publication",
+      "label": "《飞影阁画报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、出版、广告",
+          "line_start": 412,
+          "line_end": 412,
+          "anchor": "创立《飞影阁画报》，与前者形成竞争。他得到周幕桥"
+        }
+      ],
+      "decision_note": "1890 年吴友如离开《点石斋画报》后创立，与之竞争；周幕桥协助，周后成为上海月份牌画家佼佼者之一。（来源：L412—L412；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/feiyingge-huabao.md"
+    },
+    {
+      "id": "zhou-muqiao-person",
+      "label": "周幕桥（Zhou Muqiao）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、出版、广告",
+          "line_start": 412,
+          "line_end": 412,
+          "anchor": "周幕桥（1868—1922年）的帮助，此人后来成为上海月份牌画家的佼佼者之一"
+        }
+      ],
+      "decision_note": "画家（1868—1922），协助吴友如《飞影阁画报》，后成为上海月份牌画家的佼佼者之一。（来源：L412—L412；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/zhou-muqiao.md"
+    },
+    {
+      "id": "yuefenpai-procedure",
+      "label": "月份牌广告",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "period_developed",
+        "example_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告",
+          "line_start": 420,
+          "line_end": 420,
+          "anchor": "月份牌也成为一种流行的广告媒介，尤其是在两次世界大战之间"
+        }
+      ],
+      "decision_note": "黑白报纸广告之外的流行广告媒介（尤在两次世界大战之间）；最早招贴或为刻本灶君月份牌（四季景色的中国新年版画）；1888 年《申报》刊印海报酬谢读者。（来源：L420—L420；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/yuefenpai.md"
+    },
+    {
+      "id": "hong-kong-colony-place",
+      "label": "英属香港",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·香港地区",
+          "line_start": 432,
+          "line_end": 432,
+          "anchor": "在1842年第一次鸦片战争之后，香港依照《南京条约》成为英国殖民地。在香港移交英国时"
+        }
+      ],
+      "decision_note": "1842 年《南京条约》后成为英国殖民地；移交英国时珠江三角洲是外销陶瓷设计中心；1846 年三分之一中国产业注册为工厂（船具、造船、制绳）。（来源：L432—L432；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/places/hong-kong-colony.md"
+    },
+    {
+      "id": "hongkong-industrial-art-exhibition-1906-event",
+      "label": "香港第一届工业艺术展",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## ·香港地区",
+          "line_start": 434,
+          "line_end": 434,
+          "anchor": "1906年，英国殖民总督马修·弥敦（Matthew Nathan）爵士组织了香港第一届工业艺术展，以展示殖民地生产的各种"
+        }
+      ],
+      "decision_note": "1906 年英国殖民总督马修·弥敦爵士组织，展示殖民地生产的各种产品；为中华厂商联合会 1934 年成立后工业产品年展的前身。（来源：L434—L434；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/hongkong-industrial-art-exhibition-1906.md"
+    },
+    {
+      "id": "kwan-wei-nong-person",
+      "label": "关伟农（Kwan Wei-nong）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_date",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·香港地区",
+          "line_start": 436,
+          "line_end": 436,
+          "anchor": "被称为“月份牌之王"
+        }
+      ],
+      "decision_note": "「月份牌之王」（1880—卒年不详），香港最重要的画家之一；出身艺术世家、中西绘画兼修；以版画为业，制作香港第一幅五色石版画；1911—1915 年任《南华早报》美术指导。（来源：L436—L436；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/kwan-wei-nong.md"
+    },
+    {
+      "id": "ottoman-industrial-decline-recovery-event",
+      "label": "奥斯曼工业的衰落与恢复",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "cause"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼土耳其帝国和阿拉伯世界",
+          "line_start": 442,
+          "line_end": 442,
+          "anchor": "到了18世纪后期，奥斯曼工业已举步维艰，并失去了许多国际市场"
+        }
+      ],
+      "decision_note": "18 世纪后期奥斯曼工业举步维艰并失去许多国际市场；1750—1820 年工业降到低点；之后有所恢复，本地厂商重新进入国际市场并更有效赢得国内消费者。（来源：L442—L442；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/ottoman-industrial-decline-recovery.md"
+    },
+    {
+      "id": "muhammad-ali-pasha-person",
+      "label": "穆罕默德·阿里帕夏（Muhammad Ali Pasha）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼土耳其帝国和阿拉伯世界",
+          "line_start": 444,
+          "line_end": 444,
+          "anchor": "穆罕默德·阿里帕夏（Muhammad Ali Pasha, 1769—1849年）在1805年夺取了权力"
+        }
+      ],
+      "decision_note": "1805 年夺取埃及权力，宣布脱离奥斯曼帝国正式独立并领导大规模改革；认识到教育是现代化关键，提倡造船、工程、数学、医学等实用科目。（来源：L444—L444；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/muhammad-ali-pasha.md"
+    },
+    {
+      "id": "ottoman-military-factories-institution",
+      "label": "奥斯曼军事工厂群（被服厂、毡帽厂、铸炮厂、枪炮厂）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼土耳其帝国和阿拉伯世界",
+          "line_start": 446,
+          "line_end": 446,
+          "anchor": "一家被服厂在1827年开张了，专门生产制服、鞋类"
+        }
+      ],
+      "decision_note": "在英国建议和技术支持下以现代蒸汽船取代老旧帆船；1827 年被服厂开张（制服、鞋类、餐具盒）；1835 年伊兹密尔建土耳其毡帽厂；多玛巴切建现代枪炮工厂。（来源：L446—L446；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/ottoman-military-factories.md"
+    },
+    {
+      "id": "nargile-water-pipe-procedure",
+      "label": "纳尔吉尔（水烟管）",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "definition",
+        "roles"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼土耳其帝国和阿拉伯世界",
+          "line_start": 454,
+          "line_end": 454,
+          "anchor": "本地工艺制造的一个成功范例是纳尔吉尔或水烟管。人们在19世纪布满土耳其城市的咖啡馆里吸着这种水烟"
+        }
+      ],
+      "decision_note": "本地工艺制造的成功范例：烟以长管过水吸到嘴里；由上部（烧烟草的黏土或金属）、下部（玻璃、金属或土耳其水晶装水）、活动软管与金属固件组成。（来源：L454—L454；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/nargile-water-pipe.md"
+    },
+    {
+      "id": "oriental-carpet-company-institution",
+      "label": "东方织毯公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼土耳其帝国和阿拉伯世界",
+          "line_start": 467,
+          "line_end": 467,
+          "anchor": "几个商人在1897年联手创立了东方织毯公司，使他们能够在出口市场中占据优势"
+        }
+      ],
+      "decision_note": "1897 年伊兹密尔几个商人联手创立，在出口市场占优势；专事纺纱、印染、结边等工序，编织外包给作坊；女工工资较低，分工成为织工去技术化的主要因素。（来源：L467—L467；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/oriental-carpet-company.md"
+    },
+    {
+      "id": "ottoman-exhibition-1863-event",
+      "label": "1863 年奥斯曼博览会",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "process"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼土耳其帝国和阿拉伯世界",
+          "line_start": 473,
+          "line_end": 473,
+          "anchor": "1863年，奥斯曼博览会在伊斯坦布尔举办，意在展现土耳其的经济实力"
+        }
+      ],
+      "decision_note": "在伊斯坦布尔举办，意在展现土耳其经济实力并探索发展战略；主展馆分手工、染织、工业产品、家具、皮革、织毯等部分；1893 年第二次展览因地震取消。（来源：L473—L473；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/ottoman-exhibition-1863.md"
+    },
+    {
+      "id": "napoleon-egypt-expedition-1798-event",
+      "label": "拿破仑入侵埃及（1798）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "associated_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、期刊和书法",
+          "line_start": 477,
+          "line_end": 477,
+          "anchor": "1798年，拿破仑入侵埃及，他从刚刚征服的意大利"
+        }
+      ],
+      "decision_note": "拿破仑入侵埃及并从意大利带去印刷机与阿拉伯文、希腊文、法文字体及学者团；建埃及学院，出版 20 卷《描述埃及》（1809 年起出版 20 年）。（来源：L477—L477；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/napoleon-egypt-expedition-1798.md"
+    },
+    {
+      "id": "description-de-l-egypte-work",
+      "label": "《描述埃及》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、期刊和书法",
+          "line_start": 477,
+          "line_end": 477,
+          "anchor": "名为《描述埃及》（Description de l'Égypte）。150多位杰出的学者"
+        }
+      ],
+      "decision_note": "埃及学院的研究记述，共 20 卷；150 多位学者和科学家、含 400 名版画家在内 2,000 位画家参与；1809 年起出版 20 年；分两类：法文文本卷与含 3,000 多幅黑白及彩色插图卷。（来源：L477—L477；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/description-de-l-egypte.md"
+    },
+    {
+      "id": "bulaq-press-institution",
+      "label": "布拉奇印刷所",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、期刊和书法",
+          "line_start": 484,
+          "line_end": 484,
+          "anchor": "穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所，这是他现代化计划的一部分"
+        }
+      ],
+      "decision_note": "穆罕默德·阿里帕夏 1820 年创立（现代化计划一部分）；1822—1842 年以阿拉伯语出版 243 种图书（多军事题材，也有诗歌、语法、科学、医学）。（来源：L484—L484；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/bulaq-press.md"
+    },
+    {
+      "id": "al-waqai-al-misriyyah-publication",
+      "label": "《政府公报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、期刊和书法",
+          "line_start": 486,
+          "line_end": 486,
+          "anchor": "第一份阿拉伯语报纸名为《政府公报》（al'Waqai al-Misriyyah），1828年在埃及开始发行"
+        }
+      ],
+      "decision_note": "第一份阿拉伯语报纸，1828 年在埃及开始发行。（来源：L486—L486；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/al-waqai-al-misriyyah.md"
+    },
+    {
+      "id": "abou-naddara-publication",
+      "label": "《阿布·纳达拉》讽刺杂志",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、期刊和书法",
+          "line_start": 486,
+          "line_end": 486,
+          "anchor": "第一本带有漫画的阿拉伯语杂志Abou Naddara: Organe de la Jeunesse d'Egypte 于"
+        }
+      ],
+      "decision_note": "第一本带漫画的阿拉伯语杂志，1877 年在埃及出版；编辑雅库布·萨努（别名 Abou Naddara／James Sanua）遭打压后流亡，在国外以同名和其他名称继续刊发。（来源：L486—L486；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/abou-naddara.md"
+    },
+    {
+      "id": "yaqub-sanu-person",
+      "label": "雅库布·萨努（Yaqub Sanu）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、期刊和书法",
+          "line_start": 486,
+          "line_end": 486,
+          "anchor": "它的编辑是Yaqub Sanu（1839—1912年），一位出生在埃及的犹太人"
+        }
+      ],
+      "decision_note": "《阿布·纳达拉》编辑（1839—1912），出生于埃及的犹太人，别名 Abou Naddara 或 James Sanua；剧作家与民族主义新闻记者。（来源：L486—L486；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/yaqub-sanu.md"
+    },
+    {
+      "id": "ottoman-womens-gazettes-publication",
+      "label": "奥斯曼廉价妇女画报群（《女子公报》等）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、期刊和书法",
+          "line_start": 531,
+          "line_end": 531,
+          "anchor": "廉价的妇女画报非常流行，例如《女子公报》"
+        }
+      ],
+      "decision_note": "批量刊发出版物中廉价的妇女画报非常流行（如《女子公报》）；弗赖尔森视其为对欧洲制造商的抵触——促销土耳其工厂产品与本地服务。（来源：L531—L531；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/ottoman-womens-gazettes.md"
+    },
+    {
+      "id": "ottoman-calligraphy-19c-procedure",
+      "label": "19 世纪奥斯曼书法传统",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "outputs"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、期刊和书法",
+          "line_start": 533,
+          "line_end": 533,
+          "anchor": "他们还会在称为levhas的纸张上书写悬挂在清真寺、家里和商业场所的铭文。刻在石板上的铭文"
+        }
+      ],
+      "decision_note": "印刷业扩张减少了誊写手稿书法家的需求；书法家仍在 levhas 纸与石板铭文上工作；大师包括伊泽特·埃芬迪、谢菲克·贝伊与萨米·埃芬迪。（来源：L533—L533；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/ottoman-calligraphy-19c.md"
+    },
+    {
+      "id": "amir-kabir-person",
+      "label": "阿米尔·卡比尔（Amir Kabir）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·波斯",
+          "line_start": 537,
+          "line_end": 537,
+          "anchor": "他的首相阿米尔·卡比尔（Amir Kabir）建立了Dar-al Fonoun,即波斯第一所现代化大学"
+        }
+      ],
+      "decision_note": "纳歇尔-丁国王的首相，建立波斯第一所现代化大学 Dar-al Fonoun 与第二所学校工艺技术学校；实施改革与公共事业，鼓励国外贸易和德黑兰商贸市场。（来源：L537—L537；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/amir-kabir.md"
+    },
+    {
+      "id": "dar-al-fonoun-institution",
+      "label": "Dar-al Fonoun（波斯第一所现代化大学）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·波斯",
+          "line_start": 537,
+          "line_end": 537,
+          "anchor": "建立了Dar-al Fonoun,即波斯第一所现代化大学"
+        }
+      ],
+      "decision_note": "卡比尔建立的波斯第一所现代化大学。（来源：L537—L537；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/dar-al-fonoun.md"
+    },
+    {
+      "id": "majma-dar-al-sanayeh-institution",
+      "label": "工艺技术学校（Majma’-e Dar-al-Sanayeh）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·波斯",
+          "line_start": 537,
+          "line_end": 537,
+          "anchor": "开设了第二所学校——工艺技术学校（Majma’-e Dar-al-Sanayeh）。卓有成就的艺术家"
+        }
+      ],
+      "decision_note": "卡比尔开设的第二所学校；卓有成就的艺术家在此教授各种工艺技术技巧，有传统的也有现代的。（来源：L537—L537；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/majma-dar-al-sanayeh.md"
+    },
+    {
+      "id": "sani-al-molk-person",
+      "label": "萨尼-莫尔克（Sani-al-Molk）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 545,
+          "line_end": 545,
+          "anchor": "Sani-al-Molk（1814—1866年）是纳歇尔-丁国王的一位宫廷画家，他在1847年游学欧洲"
+        }
+      ],
+      "decision_note": "宫廷画家（1814—1866），1847 年游学欧洲研习大师技巧并学习平版印刷，把设备带回波斯；任政府印刷局负责人；出版周报《伊朗伟大运动》。（来源：L545—L545；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/sani-al-molk.md"
+    },
+    {
+      "id": "doulat-e-elliyeh-e-iran-publication",
+      "label": "《伊朗伟大运动》周报",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 545,
+          "line_end": 545,
+          "anchor": "他出版了一种周报，名为《伊朗伟大运动》（Doulat-e Elliyeh-e Iran），而他在平版印刷方面的知识"
+        }
+      ],
+      "decision_note": "萨尼-莫尔克出版的周报，其平版印刷知识使每期至少有一幅平版图像（多为政府要员或名人肖像）。（来源：L545—L545；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/doulat-e-elliyeh-e-iran.md"
+    },
+    {
+      "id": "bauer-goods-power-history-publication",
+      "label": "Goods, Power, History: Latin America's Material Culture",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 拉丁美洲",
+          "line_start": 561,
+          "line_end": 561,
+          "anchor": "Bauer, Arnold. Goods, Power, History: Latin America's Materi"
+        }
+      ],
+      "decision_note": "undefined（来源：L561—L561；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/bauer-goods-power-history.md"
+    },
+    {
+      "id": "beredicio-posada-prints-publication",
+      "label": "Posada's Popular Mexican Prints; 273 Cuts",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 拉丁美洲",
+          "line_start": 567,
+          "line_end": 567,
+          "anchor": "Beredicio, Roberto and Stanley Appelbaum, eds. Posada's Popu"
+        }
+      ],
+      "decision_note": "undefined（来源：L567—L567；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/beredicio-posada-prints.md"
+    },
+    {
+      "id": "bethell-cambridge-latin-america-publication",
+      "label": "The Cambridge History of Latin America, Vols. 3–5",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 拉丁美洲",
+          "line_start": 573,
+          "line_end": 573,
+          "anchor": "Bethell, Leslie, ed. The Cambridge History of Latin America,"
+        }
+      ],
+      "decision_note": "undefined（来源：L573—L573；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/bethell-cambridge-latin-america.md"
+    },
+    {
+      "id": "denis-introducao-historia-design-publication",
+      "label": "Uma Introdução à História do Design",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 拉丁美洲",
+          "line_start": 579,
+          "line_end": 579,
+          "anchor": "Denis, Rafael Cardoso. Uma Introdução à História do Design. "
+        }
+      ],
+      "decision_note": "undefined（来源：L579—L579；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/denis-introducao-historia-design.md"
+    },
+    {
+      "id": "posada-el-genio-de-la-estampa-publication",
+      "label": "Posada: El Genio de la Estampa",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 拉丁美洲",
+          "line_start": 583,
+          "line_end": 583,
+          "anchor": "Posada: El Genio de la Estampa. Aguascalientes: Instituto Cu"
+        }
+      ],
+      "decision_note": "undefined（来源：L583—L583；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/posada-el-genio-de-la-estampa.md"
+    },
+    {
+      "id": "satue-el-diseno-grafico-publication",
+      "label": "El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 拉丁美洲",
+          "line_start": 587,
+          "line_end": 587,
+          "anchor": "Satue, Enric. El Diseño Gráfico: Desde los Orígenes hasta Nu"
+        }
+      ],
+      "decision_note": "undefined（来源：L587—L587；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/satue-el-diseno-grafico.md"
+    },
+    {
+      "id": "levy-kanban-publication",
+      "label": "Kanban: The Art of the Japanese Shop Sign",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 日本",
+          "line_start": 593,
+          "line_end": 593,
+          "anchor": "Levy, Dana, Lea Sneider, and Frank B. Gibney."
+        }
+      ],
+      "decision_note": "undefined（来源：L593—L593；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/levy-kanban.md"
+    },
+    {
+      "id": "meech-pekark-world-meiji-print-publication",
+      "label": "The World of the Meiji Print: Impressions of a New Civilization",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 日本",
+          "line_start": 598,
+          "line_end": 598,
+          "anchor": "Meech-Pekarik, Julia. The World of the Meiji Print: Impressi"
+        }
+      ],
+      "decision_note": "undefined（来源：L598—L598；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/meech-pekark-world-meiji-print.md"
+    },
+    {
+      "id": "morris-suzuki-tech-transformation-japan-publication",
+      "label": "The Technological Transformation of Japan: From the Seventeenth to the Twenty-First Century",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 日本",
+          "line_start": 604,
+          "line_end": 604,
+          "anchor": "Morris-Suzuki, Tessa. The Technological Transformation of Ja"
+        }
+      ],
+      "decision_note": "undefined（来源：L604—L604；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/morris-suzuki-tech-transformation-japan.md"
+    },
+    {
+      "id": "smith-native-sources-japanese-industrialization-publication",
+      "label": "Native Sources of Japanese Industrialization, 1750—1920",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 日本",
+          "line_start": 616,
+          "line_end": 616,
+          "anchor": "Smith, Thomas C. Native Sources of Japanese Industrializatio"
+        }
+      ],
+      "decision_note": "undefined（来源：L616—L616；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/smith-native-sources-japanese-industrialization.md"
+    },
+    {
+      "id": "thornton-graphic-spirit-japan-publication",
+      "label": "The Graphic Spirit of Japan",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 日本",
+          "line_start": 622,
+          "line_end": 622,
+          "anchor": "Thornton, Richard S. The Graphic Spirit of Japan. New York: "
+        }
+      ],
+      "decision_note": "undefined（来源：L622—L622；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/thornton-graphic-spirit-japan.md"
+    },
+    {
+      "id": "adshead-china-world-history-publication",
+      "label": "China in World History, 3rd ed.",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国",
+          "line_start": 628,
+          "line_end": 628,
+          "anchor": "Adshead, S. A. M. China in World History, 3rd ed. New York: "
+        }
+      ],
+      "decision_note": "undefined（来源：L628—L628；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/adshead-china-world-history.md"
+    },
+    {
+      "id": "feuerwerker-chinese-economy-publication",
+      "label": "The Chinese Economy, ca. 1870—1911",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国",
+          "line_start": 630,
+          "line_end": 630,
+          "anchor": "Feuerwerker, Albert. The Chinese Economy, ca. 1870—1911. Ann"
+        }
+      ],
+      "decision_note": "undefined（来源：L630—L630；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/feuerwerker-chinese-economy.md"
+    },
+    {
+      "id": "gerth-china-made-publication",
+      "label": "China Made: Consumer Culture and the Creation of the Nation",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国",
+          "line_start": 632,
+          "line_end": 632,
+          "anchor": "Gerth, Karl. China Made: Consumer Culture and the Creation o"
+        }
+      ],
+      "decision_note": "undefined（来源：L632—L632；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/gerth-china-made.md"
+    },
+    {
+      "id": "lippit-economic-development-china-publication",
+      "label": "The Economic Development of China",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国",
+          "line_start": 634,
+          "line_end": 634,
+          "anchor": "Lippit, Victor D. The Economic Development of China. Armonk "
+        }
+      ],
+      "decision_note": "undefined（来源：L634—L634；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/lippit-economic-development-china.md"
+    },
+    {
+      "id": "minick-jiao-chinese-graphic-design-publication",
+      "label": "Chinese Graphic Design in the Twentieth Century",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国",
+          "line_start": 636,
+          "line_end": 636,
+          "anchor": "Minick, Scott and Jiao Ping. Chinese Graphic Design in the T"
+        }
+      ],
+      "decision_note": "undefined（来源：L636—L636；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/minick-jiao-chinese-graphic-design.md"
+    },
+    {
+      "id": "celik-remaking-istanbul-publication",
+      "label": "The Remaking of Istanbul: Portrait of an Ottoman City in the Nineteenth Century",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥斯曼帝国",
+          "line_start": 640,
+          "line_end": 640,
+          "anchor": "Çelik, Zeynep. The Remaking of Istanbul: Portrait of an Otto"
+        }
+      ],
+      "decision_note": "undefined（来源：L640—L640；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/celik-remaking-istanbul.md"
+    },
+    {
+      "id": "celik-displaying-the-orient-publication",
+      "label": "Displaying the Orient: Architecture of Islam at Nineteenth-Century World's Fairs",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥斯曼帝国",
+          "line_start": 642,
+          "line_end": 642,
+          "anchor": "Displaying the Orient: Architecture of Islam at Nineteenth-C"
+        }
+      ],
+      "decision_note": "undefined（来源：L642—L642；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/celik-displaying-the-orient.md"
+    },
+    {
+      "id": "cleveland-modern-middle-east-publication",
+      "label": "A History of the Modern Middle East, 2nd ed.",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥斯曼帝国",
+          "line_start": 648,
+          "line_end": 648,
+          "anchor": "Cleveland, William L. A History of the Modern Middle East, 2"
+        }
+      ],
+      "decision_note": "undefined（来源：L648—L648；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/cleveland-modern-middle-east.md"
+    },
+    {
+      "id": "inalcik-ottoman-economic-social-history-publication",
+      "label": "An Economic and Social History of the Ottoman Empire, 1300—1914",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥斯曼帝国",
+          "line_start": 652,
+          "line_end": 652,
+          "anchor": "Inalcik, Halil, ed. with Donald Quataert. An Economic and So"
+        }
+      ],
+      "decision_note": "undefined（来源：L652—L652；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/inalcik-ottoman-economic-social-history.md"
+    },
+    {
+      "id": "petsopoulos-tulips-arabesques-turbans-publication",
+      "label": "Tulips, Arabesques & Turbans: Decorative Arts from the Ottoman Empire",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥斯曼帝国",
+          "line_start": 656,
+          "line_end": 656,
+          "anchor": "Petsopoulos, Yanni, ed. Tulips, Arabesques & Turbans: Decora"
+        }
+      ],
+      "decision_note": "undefined（来源：L656—L656；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/petsopoulos-tulips-arabesques-turbans.md"
+    },
+    {
+      "id": "quataert-ottoman-manufacturing-publication",
+      "label": "Ottoman Manufacturing in the Age of the Industrial Revolution",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥斯曼帝国",
+          "line_start": 660,
+          "line_end": 660,
+          "anchor": "Quataert, Donald. Ottoman Manufacturing in the Age of the In"
+        }
+      ],
+      "decision_note": "undefined（来源：L660—L660；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/quataert-ottoman-manufacturing.md"
+    },
+    {
+      "id": "quataert-consumption-studies-ottoman-publication",
+      "label": "Consumption Studies and the History of the Ottoman Empire, 1550—1922",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥斯曼帝国",
+          "line_start": 662,
+          "line_end": 662,
+          "anchor": "ed. Consumption Studies and the History of the Ottoman Empir"
+        }
+      ],
+      "decision_note": "undefined（来源：L662—L662；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/quataert-consumption-studies-ottoman.md"
+    },
+    {
+      "id": "quataert-manufacturing-ottoman-turkey-publication",
+      "label": "Manufacturing in the Ottoman Empire and Turkey, 1500—1950",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥斯曼帝国",
+          "line_start": 664,
+          "line_end": 664,
+          "anchor": "ed. Manufacturing in the Ottoman Empire and Turkey, 1500—195"
+        }
+      ],
+      "decision_note": "undefined（来源：L664—L664；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/quataert-manufacturing-ottoman-turkey.md"
+    },
+    {
+      "id": "shaw-ottoman-empire-modern-turkey-publication",
+      "label": "History of the Ottoman Empire and Modern Turkey, Vol. 2",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥斯曼帝国",
+          "line_start": 666,
+          "line_end": 666,
+          "anchor": "Shaw, Stanford J. and Ezel Kural Shaw. History of the Ottoma"
+        }
+      ],
+      "decision_note": "undefined（来源：L666—L666；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/shaw-ottoman-empire-modern-turkey.md"
+    },
+    {
+      "id": "frierson-cheap-and-easy-publication",
+      "label": "Cheap and Easy: The Creation of Consumer Culture in Late Ottoman Society",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 670,
+          "line_end": 670,
+          "anchor": "Frierson, Elizabeth B., “Cheap and Easy: The Creation of Con"
+        }
+      ],
+      "decision_note": "undefined（来源：L670—L670；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/frierson-cheap-and-easy.md"
+    },
+    {
+      "id": "fujita-notomi-kaijiro-publication",
+      "label": "Notomi Kaijiro: An Industrial Art Pioneer and the First Design Educator of Modern Japan",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 676,
+          "line_end": 676,
+          "anchor": "Fujita, Haruhiko, “Notomi Kaijiro: An Industrial Art Pioneer"
+        }
+      ],
+      "decision_note": "undefined（来源：L676—L676；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/fujita-notomi-kaijiro.md"
+    },
+    {
+      "id": "garone-mexican-graphic-design-publication",
+      "label": "Nineteenth-Century Mexican Graphic Design: The Case of Ignacio Cumplido",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 678,
+          "line_end": 678,
+          "anchor": "Garone, Marina, “Nineteenth-Century Mexican Graphic Design: "
+        }
+      ],
+      "decision_note": "undefined（来源：L678—L678；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/garone-mexican-graphic-design.md"
+    },
+    {
+      "id": "godley-china-worlds-fair-1910-publication",
+      "label": "China’s World’s Fair of 1910: Lessons from a Forgotten Past",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 680,
+          "line_end": 680,
+          "anchor": "Godley, Michael R. “China’s World’s Fair of 1910: Lessons fr"
+        }
+      ],
+      "decision_note": "undefined（来源：L680—L680；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/godley-china-worlds-fair-1910.md"
+    },
+    {
+      "id": "martinez-leal-tipografia-mexicana-publication",
+      "label": "La Tipografía Mexicana de la Era Industrial",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 682,
+          "line_end": 682,
+          "anchor": "Martínez Leal, Luisa, “La Tipografía Mexicana de la Era Indu"
+        }
+      ],
+      "decision_note": "undefined（来源：L682—L682；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/martinez-leal-tipografia-mexicana.md"
+    },
+    {
+      "id": "pang-pictorial-turn-publication",
+      "label": "The Pictorial Turn: Realism, Modernity and China’s Print Culture in the Late Nineteenth Century",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 684,
+          "line_end": 684,
+          "anchor": "Pang, Laikwan, “The Pictorial Turn: Realism, Modernity and C"
+        }
+      ],
+      "decision_note": "undefined（来源：L684—L684；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/pang-pictorial-turn.md"
+    },
+    {
+      "id": "timur-eastern-way-timekeeping-publication",
+      "label": "The Eastern Way of Timekeeping: The Object and Ritual of Nargile",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 686,
+          "line_end": 686,
+          "anchor": "Timur, Sebnem, “The Eastern Way of Timekeeping: The Object a"
+        }
+      ],
+      "decision_note": "undefined（来源：L686—L686；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/timur-eastern-way-timekeeping.md"
+    },
+    {
+      "id": "turan-turkey-great-exhibition-1851-publication",
+      "label": "Turkey in the Great Exhibition of 1851",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 690,
+          "line_end": 690,
+          "anchor": "Turan, Gülname, “Turkey in the Great Exhibition of 1851,” De"
+        }
+      ],
+      "decision_note": "undefined（来源：L690—L690；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/turan-turkey-great-exhibition-1851.md"
+    },
+    {
+      "id": "turner-early-modern-design-hong-kong-publication",
+      "label": "Early Modern Design in Hong Kong",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 692,
+          "line_end": 692,
+          "anchor": "Turner, Matthew, “Early Modern Design in Hong Kong,” Design "
+        }
+      ],
+      "decision_note": "undefined（来源：L692—L692；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/turner-early-modern-design-hong-kong.md"
+    },
+    {
+      "id": "oliveira-cinco-decadas-litografia-publication",
+      "label": "Cinco Decadas de Litografia Comercial no Recife: Por Uma Historia das Marcas de Cigarros Registradas em Pernambuco, 1875—1924",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 学位论文",
+          "line_start": 696,
+          "line_end": 696,
+          "anchor": "Oliveira da Cunha Lima, Edna Lucia. Cinco Decadas de Litogra"
+        }
+      ],
+      "decision_note": "undefined（来源：L696—L696；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/oliveira-cinco-decadas-litografia.md"
+    },
+    {
+      "id": "souza-semana-ilustrada-web-publication",
+      "label": "“Ridendo Castigat Mores”: a Semana Illustrada de Henrique Fleiuss e a formação da imprensa ilustrada no Brasil. Rio de Janeiro 1860—1876",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 网络资料",
+          "line_start": 700,
+          "line_end": 700,
+          "anchor": "Fernanda Rodrigues de Souza, Karen, “Ridendo Castigat Mores”"
+        }
+      ],
+      "decision_note": "undefined（来源：L700—L700；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/souza-semana-ilustrada-web.md"
+    }
+  ]
+}

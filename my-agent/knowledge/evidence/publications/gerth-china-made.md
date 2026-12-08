@@ -1,0 +1,10 @@
+# 证据表：China Made: Consumer Culture and the Creation of the Nation
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-gerth-china-made-001 | units/publications/gerth-china-made | title_original | world-design-history-ch15 | L632 | Gerth, Karl. China Made: Consumer Culture and the Creation of the Nation. Cambridge, MA, and London: Harvard University Asia Center, 2003. | bibliographic_fact | book_world-design-history | — |
+| evd-gerth-china-made-002 | units/publications/gerth-china-made | publication_type | world-design-history-ch15 | L632 | Gerth, Karl. China Made: Consumer Culture and the Creation of the Nation. Cambridge, MA, and London: Harvard University Asia Center, 2003. | entity_identity_only | book_world-design-history | — |
+| evd-gerth-china-made-003 | units/publications/gerth-china-made | chicago_citation | world-design-history-ch15 | L632 | Gerth, Karl. China Made: Consumer Culture and the Creation of the Nation. Cambridge, MA, and London: Harvard University Asia Center, 2003. | bibliographic_fact | book_world-design-history | — |
+| evd-gerth-china-made-004 | units/publications/gerth-china-made | bibliographic_boundary | world-design-history-ch15 | L632 | Gerth, Karl. China Made: Consumer Culture and the Creation of the Nation. Cambridge, MA, and London: Harvard University Asia Center, 2003. | entity_identity_only | book_world-design-history | — |
+| evd-gerth-china-made-005 | units/publications/gerth-china-made | publisher | world-design-history-ch15 | L632 | Gerth, Karl. China Made: Consumer Culture and the Creation of the Nation. Cambridge, MA, and London: Harvard University Asia Center, 2003. | bibliographic_fact | book_world-design-history | — |
+| evd-gerth-china-made-006 | units/publications/gerth-china-made | publication_year | world-design-history-ch15 | L632 | Gerth, Karl. China Made: Consumer Culture and the Creation of the Nation. Cambridge, MA, and London: Harvard University Asia Center, 2003. | bibliographic_fact | book_world-design-history | — |

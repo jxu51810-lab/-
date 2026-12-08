@@ -1,0 +1,452 @@
+{
+  "batch": "ch13-o",
+  "cards": [
+    {
+      "slug": "coca-cola-script-logo",
+      "candidate_id": "coca-cola-script-logo-work",
+      "type": "work",
+      "title": "可口可乐书写式标志",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L967",
+      "location": "第13章，`## · 包装和商标`第二段",
+      "sentence_summary": "罗宾逊设计的书写式标志（得名于其书法专长）；几年后福特汽车公司也用书写式标志。",
+      "description_zh": "「可口可乐」这个名称由弗兰克·罗宾逊琢磨出来（他是发明这种碳酸饮料的药剂师约翰潘·S.伯顿的记账人——源文人名 OCR 疑误照录）；罗宾逊还设计了书写式的标志，得益于其书法专长。几年以后，福特汽车公司也使用了一种书写式标志作为汽车上的商标——即公司创建者的名字（一句提及登记于本卡）。",
+      "source_context": "包装成为产品新广告空间的例证。",
+      "gaps": "英文 Coca-Cola 源文未给（以「可口可乐」行文）；福特公司未立卡。",
+      "confidence": "high",
+      "relations_note": "frank-robinson 另卡（person→work creation 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "可口可乐书写式标志",
+          "span": "L967",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "罗宾逊还设计了书写式的标志，这得益于他的书法专长"
+        },
+        {
+          "name": "academic_significance",
+          "value": "包装物激发诱人名称与商标开发的例证；书写式标志先例（福特沿用）",
+          "span": "L967",
+          "claim": "源文给出意义。",
+          "scope": "source_claim",
+          "quote": "其包装物激发了那些诱人的名称和商标的开发"
+        }
+      ]
+    },
+    {
+      "slug": "frank-robinson",
+      "candidate_id": "frank-robinson-person",
+      "type": "person",
+      "title": "弗兰克·罗宾逊",
+      "name_en": "Frank Robinson",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L967",
+      "location": "第13章，`## · 包装和商标`第二段",
+      "sentence_summary": "伯顿的记账人；琢磨出「可口可乐」名称并设计其书写式标志（书法专长）。",
+      "description_zh": "弗兰克·罗宾逊（Frank Robinson）：发明碳酸饮料的药剂师约翰潘·S.伯顿（John S. Pemberton，源文中文译名 OCR 疑误照录）的记账人；「可口可乐」名称由他琢磨出来，他还设计了书写式标志（得益于书法专长）。",
+      "source_context": "coca-cola-script-logo 另卡。",
+      "gaps": "生卒年未给。",
+      "confidence": "high",
+      "relations_note": "coca-cola-script-logo 另卡；不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "琢磨出「可口可乐」名称；设计其书写式标志",
+          "span": "L967",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "罗宾逊还设计了书写式的标志，这得益于他的书法专长"
+        }
+      ]
+    },
+    {
+      "slug": "john-s-pemberton",
+      "candidate_id": "john-s-pemberton-person",
+      "type": "person",
+      "title": "约翰潘·S.伯顿（源文译名）",
+      "name_en": "John S. Pemberton",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L967",
+      "location": "第13章，`## · 包装和商标`第二段",
+      "sentence_summary": "发明碳酸饮料（可口可乐）的药剂师。",
+      "description_zh": "约翰潘·S.伯顿（John S. Pemberton）：发明这种碳酸饮料的药剂师。源文中文译名「约翰潘·S.伯顿」照录（通译约翰·彭伯顿，不改动）。",
+      "source_context": "frank-robinson、coca-cola-script-logo 另卡。",
+      "gaps": "生卒年未给；中译名 OCR 疑误照录。",
+      "confidence": "high",
+      "relations_note": "coca-cola-script-logo 另卡（person→work creation 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "药剂师（碳酸饮料发明者）",
+          "span": "L967",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "他是发明这种碳酸饮料的药剂师约翰潘·S.伯顿（John S. Pemberton）的记账人"
+        }
+      ]
+    },
+    {
+      "slug": "levi-strauss-trademark",
+      "candidate_id": "levi-strauss-trademark-work",
+      "type": "work",
+      "title": "李维·斯特劳斯商标",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L969",
+      "location": "第13章，`## · 包装和商标`第三段（图 13.28）",
+      "sentence_summary": "两匹马用力拉开牛仔裤的图像商标（1897 年）；以夸张手法强调结实程度。",
+      "description_zh": "李维·斯特劳斯蓝色牛仔裤的商标描绘了两匹马在用力将一条李维斯仔裤拉开（图 13.28：1897 年），呈现典型的 19 世纪倾向——用夸张手法强调产品质量（本例强调牛仔裤的结实程度）。与用一个单词表示产品的早期文字商标相对，此为图像商标：描绘小叙事场景、呈现产品特征。",
+      "source_context": "李维·斯特劳斯公司一句提及（图 13.28 图注「李维·斯特劳斯公司，商标，1897 年」），公司不立卡；书影标题行 L971/L976 为图内文字。",
+      "gaps": "「李维斯仔裤」写法照录。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "李维·斯特劳斯蓝色牛仔裤商标（两匹马拉仔裤）",
+          "span": "L969",
+          "claim": "源文以内容指称。",
+          "scope": "entity_identity_only",
+          "quote": "李维·斯特劳斯蓝色牛仔裤的商标描绘了两匹马在用力将一条李"
+        },
+        {
+          "name": "date",
+          "value": "1897 年（图注）",
+          "span": "L978",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "图 13.28: 李维·斯特劳斯公司，商标，1897 年。"
+        },
+        {
+          "name": "academic_significance",
+          "value": "图像商标范例：以夸张手法强调产品结实程度",
+          "span": "L982",
+          "claim": "源文给出意义。",
+          "scope": "source_claim",
+          "quote": "呈现出典型的19世纪的倾向，即用一种夸张的手法强调一种产品的质量"
+        }
+      ]
+    },
+    {
+      "slug": "his-masters-voice",
+      "candidate_id": "his-masters-voice-work",
+      "type": "work",
+      "title": "「主人的声音」商标",
+      "name_en": "His Master's Voice",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L982",
+      "location": "第13章，`## · 包装和商标`第三段（图 13.29）",
+      "sentence_summary": "维克多留声机公司 1901 年从巴罗购入的油画商标：小狗尼帕对唱机关注，增强逼真性。",
+      "description_zh": "「主人的声音」(His Master's Voice) 商标源自维克多留声机公司在 1901 年从英国画家法兰西斯·巴罗那里买的一张油画：小狗尼帕对唱机十分关注，仿佛那录音是它的主人的声音——乱真方式增强了唱机声音复制的逼真性（图 13.29：1889 年）。",
+      "source_context": "维克多留声机公司一句提及不立卡，登记于本卡。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "francis-barraud 另卡（person→work creation 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《主人的声音》（His Master's Voice）",
+          "span": "L982",
+          "claim": "源文商标名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "在“主人的声音”（His Master's Voice）商标里"
+        },
+        {
+          "name": "date",
+          "value": "1901 年（维克多购入）；原画 1889 年（图注）",
+          "span": "L982",
+          "claim": "源文给出购入年份（原画年份见 L988 图注）。",
+          "scope": "basic_fact",
+          "quote": "它源自维克多留声机公司在1901年从英国画家法兰西斯·巴罗（Francis Barraud, 1856—1924年）那里买的一张油画"
+        },
+        {
+          "name": "academic_significance",
+          "value": "乱真方式增强唱机声音复制的逼真性；类似李维斯商标的夸张手法",
+          "span": "L982",
+          "claim": "源文给出意义。",
+          "scope": "source_claim",
+          "quote": "这种乱真的方式增强了唱机声音复制的逼真性"
+        }
+      ]
+    },
+    {
+      "slug": "francis-barraud",
+      "candidate_id": "francis-barraud-person",
+      "type": "person",
+      "title": "法兰西斯·巴罗",
+      "name_en": "Francis Barraud",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L982",
+      "location": "第13章，`## · 包装和商标`第三段（图 13.29）",
+      "sentence_summary": "（1856—1924）英国画家；《主人的声音》原画作者（1889 年）。",
+      "description_zh": "法兰西斯·巴罗（Francis Barraud, 1856—1924年）：英国画家，画了小狗尼帕倾听唱机的油画（图 13.29：1889 年）；该画 1901 年被维克多留声机公司购入为「主人的声音」商标。",
+      "source_context": "his-masters-voice 另卡。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "his-masters-voice 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1856—1924年",
+          "span": "L982",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "它源自维克多留声机公司在1901年从英国画家法兰西斯·巴罗（Francis Barraud, 1856—1924年）那里买的一张油画"
+        },
+        {
+          "name": "occupation",
+          "value": "英国画家（《主人的声音》原画作者）",
+          "span": "L982",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "从英国画家法兰西斯·巴罗（Francis Barraud, 1856—1924年）那里买的一张油画"
+        }
+      ]
+    },
+    {
+      "slug": "national-biscuit-company",
+      "candidate_id": "national-biscuit-company-institution",
+      "type": "institution",
+      "title": "国家饼干公司",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L992",
+      "location": "第13章，`## · 包装和商标`第五段",
+      "sentence_summary": "N.W.艾尔公司为其新产品「尤尼塔饼干」想出名称并创制商标；第二年售出 1 亿盒。",
+      "description_zh": "国家饼干公司：N.W.艾尔公司（N.W.Ayer，M 批 n-w-ayer-and-son 复用，此处译名「艾尔」异写照录）为其想出新产品名称「尤尼塔饼干」并创制商标（披雨衣小男孩抱饼干）；使用该商标的第二年售出 1 亿盒。",
+      "source_context": "uneeda-biscuit 另卡。",
+      "gaps": "源文未给英文正式名（National Biscuit Company 为通称不录）。",
+      "confidence": "high",
+      "relations_note": "n-w-ayer-and-son 复用 M 批卡（client 语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "functions",
+          "value": "饼干制造公司；委托艾尔公司创制「尤尼塔饼干」名称与商标",
+          "span": "L992",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "如N.W.艾尔公司（N.W.Ayer）就想出了国家饼干公司新产品的名称"
+        }
+      ]
+    },
+    {
+      "slug": "uneeda-biscuit",
+      "candidate_id": "uneeda-biscuit-work",
+      "type": "work",
+      "title": "尤尼塔饼干",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L992",
+      "location": "第13章，`## · 包装和商标`第五段",
+      "sentence_summary": "艾尔公司想出的国家饼干公司新产品名称；商标为披雨衣小男孩抱饼干；次年售出 1 亿盒。",
+      "description_zh": "尤尼塔饼干：N.W.艾尔公司为国家饼干公司想出的新产品名称，并创制其商标——一个披着雨衣的小男孩把一包饼干抱在胸脯上。使用该商标的第二年，国家饼干公司售出了 1 亿盒——证明产品营销中图像的力量。",
+      "source_context": "平民人物商标（营建人情味）的范例。",
+      "gaps": "「尤尼塔」译名照录（通译 Uneeda）。",
+      "confidence": "high",
+      "relations_note": "national-biscuit-company、n-w-ayer-and-son 复用 M 批卡（designer 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "尤尼塔饼干",
+          "span": "L992",
+          "claim": "源文产品名。",
+          "scope": "entity_identity_only",
+          "quote": "就想出了国家饼干公司新产品的名称，尤尼塔饼干"
+        },
+        {
+          "name": "technical_specification",
+          "value": "商标：一个披着雨衣的小男孩把一包饼干抱在胸脯上",
+          "span": "L992",
+          "claim": "源文给出商标。",
+          "scope": "source_claim",
+          "quote": "并创制了它的商标：一个披着雨衣的小男孩把一包饼干抱在胸脯上"
+        },
+        {
+          "name": "academic_significance",
+          "value": "使用该商标的第二年售出 1 亿盒，证明产品营销中图像的力量",
+          "span": "L992",
+          "claim": "源文给出业绩与意义。",
+          "scope": "source_claim",
+          "quote": "这足以证明产品营销中图像的力量"
+        }
+      ]
+    },
+    {
+      "slug": "quaker-oats-man",
+      "candidate_id": "quaker-oats-man-work",
+      "type": "work",
+      "title": "桂格麦片男子",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L992",
+      "location": "第13章，`## · 包装和商标`第五段",
+      "sentence_summary": "1877 年首次出现的平民人物商标。",
+      "description_zh": "桂格麦片男子：创造于 19 世纪末的类似产品人物形象之一，1877 年首次出现——各公司选择平民人物作为商标、营建产品人情味儿的例证。",
+      "source_context": "与尤尼塔小男孩、菲斯克睡衣男孩同类。",
+      "gaps": "源文未给英文。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "桂格麦片男子",
+          "span": "L992",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "包括1877年首次出现的桂格麦片男子"
+        },
+        {
+          "name": "date",
+          "value": "1877 年首次出现",
+          "span": "L992",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "包括1877年首次出现的桂格麦片男子"
+        }
+      ]
+    },
+    {
+      "slug": "fisk-tire-trademark",
+      "candidate_id": "fisk-tire-trademark-work",
+      "type": "work",
+      "title": "菲斯克轮胎商标（睡衣男孩）",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L992",
+      "location": "第13章，`## · 包装和商标`第五段",
+      "sentence_summary": "穿着睡衣的昏昏欲睡的男孩；「疲惫/轮胎」双关文字游戏「该换轮胎了（该睡觉了）」。",
+      "description_zh": "菲斯克轮胎的商标：一个穿着睡衣的昏昏欲睡的男孩——「疲惫」（tire，也有轮胎的意思）与广告语「该换轮胎了」（It's time to re-tire.，也可理解为「该睡觉了」）之间的文字游戏。",
+      "source_context": "菲斯克轮胎公司一句提及不立卡，登记于本卡；源文「time tore-tire」空格缺失照录。",
+      "gaps": "公司名英文未给。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "菲斯克轮胎商标（穿着睡衣的昏昏欲睡的男孩）",
+          "span": "L992",
+          "claim": "源文以内容指称。",
+          "scope": "entity_identity_only",
+          "quote": "充当菲斯克轮胎商标的一个穿着睡衣的昏昏欲睡的男孩"
+        },
+        {
+          "name": "academic_significance",
+          "value": "tire（疲惫/轮胎）双关文字游戏的商标",
+          "span": "L992",
+          "claim": "源文给出意义。",
+          "scope": "source_claim",
+          "quote": "这恰是疲惫（tire，也有轮胎的意思）一词和公司广告语的“该换轮胎了”"
+        }
+      ]
+    },
+    {
+      "slug": "racial-stereotyping-trademarks",
+      "candidate_id": "racial-stereotyping-trademarks-term",
+      "type": "term",
+      "title": "种族刻画商标",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L994",
+      "location": "第13章，`## · 包装和商标`第六段",
+      "sentence_summary": "19 世纪末美国制造业商标中的种族隔离因素：神话或嘲弄非白种族群体。",
+      "description_zh": "19 世纪末，美国制造业的种族隔离因素在许多产品商标中显而易见，它们或神话或嘲弄了那些非白人的种族群体：印第安人常被表现为高贵的武士（往往表示产品真实可靠）；灭鼠药广告以留辫子的中国人形象标示（以吃掉老鼠的方式灭鼠，图 13.30）；黑人造型则表征了白人与其之间的复杂关系——黑颜色隐喻不好的东西（金砂洗涤粉）或罗曼蒂克版本（杰迈玛大婶）。",
+      "source_context": "本节为源文的批判性分析段；金砂洗涤粉、杰迈玛大婶另卡；图 13.30 灭鼠药商标不立卡登记于本卡。",
+      "gaps": "「留辫子的中国人形象」等原文照录，系源文对历史商标的批判性描述。",
+      "confidence": "high",
+      "relations_note": "gold-dust-washing-powder、aunt-jemima 另卡；不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "19 世纪末美国制造业商标中的种族隔离因素：或神话或嘲弄非白种族群体的形象刻画",
+          "span": "L994",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "19世纪末，美国制造业的种族隔离因素在许多产品商标中都显而易见"
+        },
+        {
+          "name": "examples",
+          "value": "印第安人＝高贵武士（表示真实可靠）；灭鼠药＝留辫子中国人形象；黑人造型（金砂兄弟／杰迈玛大婶）",
+          "span": "L994",
+          "claim": "源文给出实例。",
+          "scope": "source_claim",
+          "quote": "印第安人常常被表现为高贵的武士"
+        }
+      ]
+    },
+    {
+      "slug": "gold-dust-washing-powder",
+      "candidate_id": "gold-dust-washing-powder-work",
+      "type": "work",
+      "title": "金砂洗涤粉",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L994",
+      "location": "第13章，`## · 包装和商标`第六段",
+      "sentence_summary": "N.K.费尔班克公司产品；商标为两个黑孩子（金砂兄弟）清洗金属浴盆、其一可见肤色变浅的倒影。",
+      "description_zh": "金砂洗涤粉：N.K.费尔班克公司（N.K.Fairbank）的洗涤粉——黑颜色隐喻不好的东西的例证；商标上有两个黑孩子（即金砂兄弟）在清洗一个金属浴盆，以至其中一个可以看到肤色变浅的倒影。",
+      "source_context": "N.K.费尔班克公司一句提及不立卡，登记于本卡；「N.K.Fairbank」连写照录。",
+      "gaps": "「金砂」译名照录（通译 Gold Dust）。",
+      "confidence": "high",
+      "relations_note": "racial-stereotyping-trademarks 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "金砂洗涤粉",
+          "span": "L994",
+          "claim": "源文产品名。",
+          "scope": "entity_identity_only",
+          "quote": "这现于N.K.费尔班克公司（N.K.Fairbank）的金砂洗涤粉的商标"
+        },
+        {
+          "name": "technical_specification",
+          "value": "商标：两个黑孩子（金砂兄弟）清洗金属浴盆，其一可见肤色变浅的倒影",
+          "span": "L994",
+          "claim": "源文给出商标。",
+          "scope": "source_claim",
+          "quote": "上面有两个黑孩子，即金砂兄弟，在清洗着一个金属浴盆"
+        }
+      ]
+    },
+    {
+      "slug": "aunt-jemima",
+      "candidate_id": "aunt-jemima-term",
+      "type": "term",
+      "title": "杰迈玛大婶",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L994",
+      "location": "第13章，`## · 包装和商标`第六段",
+      "sentence_summary": "黑人形象商标的罗曼蒂克版本：像家里人一样为白人工作的黑人大妈，令人想起自发式煎饼混合原料。",
+      "description_zh": "杰迈玛大婶：黑人形象商标的罗曼蒂克版本——一位黑人大妈像家里人一样为白人工作；作为大家熟悉的形象，她会让人想起一种自发式的煎饼混合原料。",
+      "source_context": "与金砂洗涤粉的黑人造型形成对照。",
+      "gaps": "源文未给英文与出品公司。",
+      "confidence": "high",
+      "relations_note": "racial-stereotyping-trademarks、gold-dust-washing-powder 另卡；不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "黑人形象商标的罗曼蒂克版本：像家里人一样为白人工作的黑人大妈；令人想起自发式煎饼混合原料",
+          "span": "L994",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "作为大家熟悉的杰迈玛大婶，她会让人想起一种自发式的煎饼混合原料"
+        }
+      ]
+    }
+  ]
+}

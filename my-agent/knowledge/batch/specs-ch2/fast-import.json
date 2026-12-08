@@ -1,0 +1,501 @@
+{
+  "batch": "ch2-fast-import",
+  "cards": [
+    {
+      "slug": "ch2-section-01",
+      "candidate_id": "ch2-section-01-term",
+      "type": "term",
+      "title": "简介",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L5",
+      "location": "第2章，`## · 简介`",
+      "sentence_summary": "第 2 章「简介」小节（源文 L5）。",
+      "description_zh": "第 2 章「简介」小节，机械导入条目：尽管在世界各地都出现了定居文明，但这一时期文明的发展并不均衡。工匠们发明了制作陶器和其他日常生活用品的工艺，特别是使用青铜和铁的多种制器技艺。通过采用新材料和新的操作方法，手工艺技巧得到了发展。虽然机械设备发明或科学进步方面没有太多进展，但",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L5）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "简介",
+          "span": "L5",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 简介"
+        },
+        {
+          "name": "definition",
+          "value": "尽管在世界各地都出现了定居文明，但这一时期文明的发展并不均衡。工匠们发明了制作陶器和其他日常生活用品的工艺，特别是使用青铜和铁的多种制器技艺。通过采用新材料和新的操作方法，手工艺技巧得到了发展。虽然机械设备发明或科学进步方面没有太多进展，但这一时期的主要成就包括了各种大小船只的设计和制造，而腓尼基人尤其擅长此道，同时也",
+          "span": "L7",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "尽管在世界各地都出现了定居文明，但这一时期文明的发展并不均衡。工匠们发明了制作陶器和其他日常生活用品的工艺，特别是使用青铜和铁的多种制器技艺。通过采用新材料和新的操作方法，手工艺技巧得到了发展。虽然机械设备发明或科学进步方面没有太多进展，但这一时期的主要成就包括了各种大小船只的设计和制造，而腓尼基人尤其擅长此道，同时也出现了庞大的城市居住区、大范围农田水利工程以及展现了建筑、工程和城市规划重大进步的大量建筑物和纪念碑。"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-02",
+      "candidate_id": "ch2-section-02-term",
+      "type": "term",
+      "title": "美索不达米亚",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L9",
+      "location": "第2章，`## · 美索不达米亚`",
+      "sentence_summary": "第 2 章「美索不达米亚」小节（源文 L9）。",
+      "description_zh": "第 2 章「美索不达米亚」小节，机械导入条目：“文明”这个术语大体上是指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工。这样的城市社会既不同于之前的小型定居社会，也不同于从中脱胎的早期游牧部落。有据可查的设计理念出现在首个游牧民族，换言之，一些简单工具和主要用于狩猎的",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L9）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "美索不达米亚",
+          "span": "L9",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 美索不达米亚"
+        },
+        {
+          "name": "definition",
+          "value": "“文明”这个术语大体上是指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工。这样的城市社会既不同于之前的小型定居社会，也不同于从中脱胎的早期游牧部落。有据可查的设计理念出现在首个游牧民族，换言之，一些简单工具和主要用于狩猎的复合工具的发明在定居社会中得到发展，包括农耕、房屋建造、炊具和贮藏盈余食品所用的",
+          "span": "L11",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "“文明”这个术语大体上是指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工。这样的城市社会既不同于之前的小型定居社会，也不同于从中脱胎的早期游牧部落。有据可查的设计理念出现在首个游牧民族，换言之，一些简单工具和主要用于狩猎的复合工具的发明在定居社会中得到发展，包括农耕、房屋建造、炊具和贮藏盈余食品所用的工具。在定居社会出现了非正式的劳动力划分，但是直到首个文明出现才正式明确了社会分工，这一时期工"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-03",
+      "candidate_id": "ch2-section-03-term",
+      "type": "term",
+      "title": "腓尼基",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L93",
+      "location": "第2章，`## ·腓尼基`",
+      "sentence_summary": "第 2 章「腓尼基」小节（源文 L93）。",
+      "description_zh": "第 2 章「腓尼基」小节，机械导入条目：定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。他们占领了西部地区，即如今的黎巴嫩以及叙利亚和以色列部分地区。腓尼基人作为船员、贸易商和殖民者而为人熟知。他们从公元前1",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L93）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "腓尼基",
+          "span": "L93",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·腓尼基"
+        },
+        {
+          "name": "definition",
+          "value": "定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。他们占领了西部地区，即如今的黎巴嫩以及叙利亚和以色列部分地区。腓尼基人作为船员、贸易商和殖民者而为人熟知。他们从公元前1550年左右开始活跃，直到波斯人占领巴比伦同期的波斯人统治时代。腓尼基文化的高峰",
+          "span": "L95",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。他们占领了西部地区，即如今的黎巴嫩以及叙利亚和以色列部分地区。腓尼基人作为船员、贸易商和殖民者而为人熟知。他们从公元前1550年左右开始活跃，直到波斯人占领巴比伦同期的波斯人统治时代。腓尼基文化的高峰出现于公元前1200年到公元前800年间。主要的腓尼基城市有比布鲁斯（Byblos）、西顿（Sidon）、泰尔（Tyre）以及北非部分的殖民地等，其中迦太基人（Carthage）成为主要的商业力量。他们的出口产品包括雪松、松木以及一种紫色印染布匹；这种独有的染料从海螺中提取而来，被称之为叙利亚紫。这里的工艺专长包括金属加工、象牙和木雕以及黄金加工。一些学者认为腓尼基人在公元前50年左右发明了吹制玻璃技术。"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-04",
+      "candidate_id": "ch2-section-04-term",
+      "type": "term",
+      "title": "埃及",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L126",
+      "location": "第2章，`## ·埃及`",
+      "sentence_summary": "第 2 章「埃及」小节（源文 L126）。",
+      "description_zh": "第 2 章「埃及」小节，机械导入条目：公元前3100年左右，埃及文明发源于北非尼罗河流域。尽管埃及和苏美尔一样都对肥沃的土地进行精耕细作，但埃及人可耕种的土地比苏美尔人更有限，因此其人口分布更广，其城市的性质也有所不同。这些城市倾向于成为精英型的仪礼中心，而非居住人口众多的大都",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L126）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "埃及",
+          "span": "L126",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·埃及"
+        },
+        {
+          "name": "definition",
+          "value": "公元前3100年左右，埃及文明发源于北非尼罗河流域。尽管埃及和苏美尔一样都对肥沃的土地进行精耕细作，但埃及人可耕种的土地比苏美尔人更有限，因此其人口分布更广，其城市的性质也有所不同。这些城市倾向于成为精英型的仪礼中心，而非居住人口众多的大都市中心。埃及也没有类似于苏美尔的城邦体制。相反，其农村公社经过几个阶段的演变，凝",
+          "span": "L128",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "公元前3100年左右，埃及文明发源于北非尼罗河流域。尽管埃及和苏美尔一样都对肥沃的土地进行精耕细作，但埃及人可耕种的土地比苏美尔人更有限，因此其人口分布更广，其城市的性质也有所不同。这些城市倾向于成为精英型的仪礼中心，而非居住人口众多的大都市中心。埃及也没有类似于苏美尔的城邦体制。相反，其农村公社经过几个阶段的演变，凝聚形成单一的埃及王朝：公元前3100年至公元前2700年的早期王朝，之后是公元前2700年至公元前1069年间的古王朝、中王朝和新王朝。"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-05",
+      "candidate_id": "ch2-section-05-term",
+      "type": "term",
+      "title": "爱琴海文明",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L167",
+      "location": "第2章，`## · 爱琴海文明`",
+      "sentence_summary": "第 2 章「爱琴海文明」小节（源文 L167）。",
+      "description_zh": "第 2 章「爱琴海文明」小节，机械导入条目：公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。爱琴海文明时期发源于基克拉迪（Cycladic，公元前3000年—公元前1600年），克里特文明也处于同时期。克里特（Crete）",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L167）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "爱琴海文明",
+          "span": "L167",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 爱琴海文明"
+        },
+        {
+          "name": "definition",
+          "value": "公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。爱琴海文明时期发源于基克拉迪（Cycladic，公元前3000年—公元前1600年），克里特文明也处于同时期。克里特（Crete）文明（公元前3000—公元前1400年）得名于弥诺斯王（King Minos），",
+          "span": "L169",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。爱琴海文明时期发源于基克拉迪（Cycladic，公元前3000年—公元前1600年），克里特文明也处于同时期。克里特（Crete）文明（公元前3000—公元前1400年）得名于弥诺斯王（King Minos），其宫殿位于克诺索斯（Knossos）。随后是希腊大陆上短命的迈锡尼（Mycenaean）文明（公元前1400—公元前1100年）。"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-06",
+      "candidate_id": "ch2-section-06-term",
+      "type": "term",
+      "title": "印度河流域文明",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L179",
+      "location": "第2章，`## ·印度河流域文明`",
+      "sentence_summary": "第 2 章「印度河流域文明」小节（源文 L179）。",
+      "description_zh": "第 2 章「印度河流域文明」小节，机械导入条目：在东南亚,最早期的文明出现于印度河流域,即今天的巴基斯坦东部和印度东北部地区。通常人们认为它是继美索不达米亚文明和埃及文明后的第三大早期文明。印度河流域文明繁荣于公元前2700到公元前1500年间，这一时期对应美索不达米亚社会晚期和埃及的古",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L179）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "印度河流域文明",
+          "span": "L179",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·印度河流域文明"
+        },
+        {
+          "name": "definition",
+          "value": "在东南亚,最早期的文明出现于印度河流域,即今天的巴基斯坦东部和印度东北部地区。通常人们认为它是继美索不达米亚文明和埃及文明后的第三大早期文明。印度河流域文明繁荣于公元前2700到公元前1500年间，这一时期对应美索不达米亚社会晚期和埃及的古王朝时期。",
+          "span": "L181",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在东南亚,最早期的文明出现于印度河流域,即今天的巴基斯坦东部和印度东北部地区。通常人们认为它是继美索不达米亚文明和埃及文明后的第三大早期文明。印度河流域文明繁荣于公元前2700到公元前1500年间，这一时期对应美索不达米亚社会晚期和埃及的古王朝时期。"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-07",
+      "candidate_id": "ch2-section-07-term",
+      "type": "term",
+      "title": "中国",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L212",
+      "location": "第2章，`## ·中国`",
+      "sentence_summary": "第 2 章「中国」小节（源文 L212）。",
+      "description_zh": "第 2 章「中国」小节，机械导入条目：数量众多的新石器时代文化存在于现今的中国，其中最古老的是磁山文化和裴李岗文化，可追溯至约公元前7000年。裴李岗文化是最早生产陶器的文化之一，典型器是一种带有小把手的朴素红陶壶。在这些早期新石器文化之后的定居农耕文化，例如在公元前5200至",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L212）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "中国",
+          "span": "L212",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·中国"
+        },
+        {
+          "name": "definition",
+          "value": "数量众多的新石器时代文化存在于现今的中国，其中最古老的是磁山文化和裴李岗文化，可追溯至约公元前7000年。裴李岗文化是最早生产陶器的文化之一，典型器是一种带有小把手的朴素红陶壶。在这些早期新石器文化之后的定居农耕文化，例如在公元前5200至公元前3000年兴盛于黄河沿岸的仰韶文化。有证据表明，仰韶文化先民将骨制工具和抛",
+          "span": "L214",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "数量众多的新石器时代文化存在于现今的中国，其中最古老的是磁山文化和裴李岗文化，可追溯至约公元前7000年。裴李岗文化是最早生产陶器的文化之一，典型器是一种带有小把手的朴素红陶壶。在这些早期新石器文化之后的定居农耕文化，例如在公元前5200至公元前3000年兴盛于黄河沿岸的仰韶文化。有证据表明，仰韶文化先民将骨制工具和抛光石料应用于农业和其他用途。可追溯至公元前3500年的三角形犁头在其他遗址中也有所发现，农业的精耕细作已在该时期发展起来了。"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-08",
+      "candidate_id": "ch2-section-08-term",
+      "type": "term",
+      "title": "中国汉字",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L264",
+      "location": "第2章，`## 中国汉字`",
+      "sentence_summary": "第 2 章「中国汉字」小节（源文 L264）。",
+      "description_zh": "第 2 章「中国汉字」小节，机械导入条目：中文作为一种语标文字系统得以发展，这意味着每个文字都代表一种不同的东西，不是代表一个物体就是代表一个语法要素。到公元前1400年，这一系统包含了大约2,500到3,000个文字。中国各地发展出不同的字体，直到公元前2世纪秦始皇统一文字。这一",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L264）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "中国汉字",
+          "span": "L264",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 中国汉字"
+        },
+        {
+          "name": "definition",
+          "value": "中文作为一种语标文字系统得以发展，这意味着每个文字都代表一种不同的东西，不是代表一个物体就是代表一个语法要素。到公元前1400年，这一系统包含了大约2,500到3,000个文字。中国各地发展出不同的字体，直到公元前2世纪秦始皇统一文字。这一阶段的文字叫作“小篆”，比之前的字体更为抽象。最后一阶段字体被称为“真书”或“楷",
+          "span": "L266",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "中文作为一种语标文字系统得以发展，这意味着每个文字都代表一种不同的东西，不是代表一个物体就是代表一个语法要素。到公元前1400年，这一系统包含了大约2,500到3,000个文字。中国各地发展出不同的字体，直到公元前2世纪秦始皇统一文字。这一阶段的文字叫作“小篆”，比之前的字体更为抽象。最后一阶段字体被称为“真书”或“楷书”，即翻译为“规范”体。这种字体使用了近2,000年，比先前的字体更流畅一些，并在限定范围内赋予书法家更大的灵活性来发展个人风格。苏美尔文字使用尖笔书写而成，埃及记录员用羽毛笔书写，而历史上中国书法家用毛笔书写，并通过笔画变化创造了书法。在纸张发明之前，中国的史官在木条上记录较短的信息，而用皮绳或丝弦串连在一起的竹筒上记录较长的信息。后来，人们用丝织的帛来书写，但是花费较大。"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-09",
+      "candidate_id": "ch2-section-09-term",
+      "type": "term",
+      "title": "其他早期文化",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L268",
+      "location": "第2章，`## · 其他早期文化`",
+      "sentence_summary": "第 2 章「其他早期文化」小节（源文 L268）。",
+      "description_zh": "第 2 章「其他早期文化」小节，机械导入条目：青铜和铁器时代，早期的文化形式存在于世界的各个地方。在亚洲，绳文人从约公元前14000到公元前300年间定居在现在的日本。在此期间，他们开始制作陶器用来贮存和烹饪。陶器上通常饰有图案，其装饰方法正如第一章所提到的那样，将细绳按压到黏土坯上形",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L268）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "其他早期文化",
+          "span": "L268",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 其他早期文化"
+        },
+        {
+          "name": "definition",
+          "value": "青铜和铁器时代，早期的文化形式存在于世界的各个地方。在亚洲，绳文人从约公元前14000到公元前300年间定居在现在的日本。在此期间，他们开始制作陶器用来贮存和烹饪。陶器上通常饰有图案，其装饰方法正如第一章所提到的那样，将细绳按压到黏土坯上形成。随着这项技艺的发展，陶罐继续保持方方正正的基本外形，但是边缘呈现出了不寻常的",
+          "span": "L270",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "青铜和铁器时代，早期的文化形式存在于世界的各个地方。在亚洲，绳文人从约公元前14000到公元前300年间定居在现在的日本。在此期间，他们开始制作陶器用来贮存和烹饪。陶器上通常饰有图案，其装饰方法正如第一章所提到的那样，将细绳按压到黏土坯上形成。随着这项技艺的发展，陶罐继续保持方方正正的基本外形，但是边缘呈现出了不寻常的表现形式。"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-10",
+      "candidate_id": "ch2-section-10-term",
+      "type": "term",
+      "title": "参考文献",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L286",
+      "location": "第2章，`## · 参考文献`",
+      "sentence_summary": "第 2 章「参考文献」小节（源文 L286）。",
+      "description_zh": "第 2 章「参考文献」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L286）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "参考文献",
+          "span": "L286",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 参考文献"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-11",
+      "candidate_id": "ch2-section-11-term",
+      "type": "term",
+      "title": "文献综述",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L288",
+      "location": "第2章，`## 文献综述`",
+      "sentence_summary": "第 2 章「文献综述」小节（源文 L288）。",
+      "description_zh": "第 2 章「文献综述」小节，机械导入条目：克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art History）为本章的叙述框架构建提供了帮助。亨利·霍奇（Henry Hodge）的《古代",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L288）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "文献综述",
+          "span": "L288",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 文献综述"
+        },
+        {
+          "name": "definition",
+          "value": "克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art History）为本章的叙述框架构建提供了帮助。亨利·霍奇（Henry Hodge）的《古代世界的科技》（Technology in the Ancient World）提",
+          "span": "L290",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art History）为本章的叙述框架构建提供了帮助。亨利·霍奇（Henry Hodge）的《古代世界的科技》（Technology in the Ancient World）提供了一些有用的信息，而这本书的重点放在了之后的时期。杭间和郭秋惠的《中国传统工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）则提供了关于中国早期手工艺和科技的宝贵信息。莎拉·艾伦（Sarah Allan）的文章《二里头和中国文明的形成：新的范例》（“Erlitou and the Formation of Chinese Civilization: To"
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-12",
+      "candidate_id": "ch2-section-12-term",
+      "type": "term",
+      "title": "著作",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L294",
+      "location": "第2章，`## 著作`",
+      "sentence_summary": "第 2 章「著作」小节（源文 L294）。",
+      "description_zh": "第 2 章「著作」小节，机械导入条目：Hodges, Henry. Technology in the Ancient World. New York: Barnes & Noble, 1970.",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L294）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "著作",
+          "span": "L294",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 著作"
+        },
+        {
+          "name": "definition",
+          "value": "Hodges, Henry. Technology in the Ancient World. New York: Barnes & Noble, 1970.",
+          "span": "L298",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Hodges, Henry. Technology in the Ancient World. New York: Barnes & Noble, 1970."
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-13",
+      "candidate_id": "ch2-section-13-term",
+      "type": "term",
+      "title": "论文",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L338",
+      "location": "第2章，`## 论文`",
+      "sentence_summary": "第 2 章「论文」小节（源文 L338）。",
+      "description_zh": "第 2 章「论文」小节，机械导入条目：Allan, Sarah, “Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm,” Journal of Asian Studies 66, n",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L338）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "论文",
+          "span": "L338",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 论文"
+        },
+        {
+          "name": "definition",
+          "value": "Allan, Sarah, “Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm,” Journal of Asian Studies 66, no. 2 (May 2007).",
+          "span": "L342",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Allan, Sarah, “Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm,” Journal of Asian Studies 66, no. 2 (May 2007)."
+        }
+      ]
+    },
+    {
+      "slug": "ch2-section-14",
+      "candidate_id": "ch2-section-14-term",
+      "type": "term",
+      "title": "网络资料",
+      "name_en": null,
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章，L360",
+      "location": "第2章，`## 网络资料`",
+      "sentence_summary": "第 2 章「网络资料」小节（源文 L360）。",
+      "description_zh": "第 2 章「网络资料」小节，机械导入条目：Barbieri-Low, Anthony, “Wheeled Vehicles in the Chinese Bronze Age (c. 2000—741 b.c),” Sino-Platonic Papers 99 (February",
+      "description_en": null,
+      "source_context": "第 2 章小节级导入条目（源文 L360）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "网络资料",
+          "span": "L360",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 网络资料"
+        },
+        {
+          "name": "definition",
+          "value": "Barbieri-Low, Anthony, “Wheeled Vehicles in the Chinese Bronze Age (c. 2000—741 b.c),” Sino-Platonic Papers 99 (February 2000), http:// www.sino-platonic.org/ab",
+          "span": "L362",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Barbieri-Low, Anthony, “Wheeled Vehicles in the Chinese Bronze Age (c. 2000—741 b.c),” Sino-Platonic Papers 99 (February 2000), http:// www.sino-platonic.org/abstracts/spp099_wheeled_vehicles.html"
+        }
+      ]
+    }
+  ]
+}

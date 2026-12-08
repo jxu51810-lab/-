@@ -1,0 +1,304 @@
+# 受控谓词表（唯一机器事实源）
+# source_span: 《知识蒸馏系统搭建手册》§7.1（L445–L451）、§5.1（L303）、§7.2（L453–L465）
+#
+# ⚠️ 契约缺口 G-01（未解除）：
+#   手册称「44 个正向谓词，见 predicates.yml」，但 predicates.yml 未随手册提供，
+#   01-rules/ 在磁盘上不存在。手册正文只给出 1 个具名谓词（member_of），
+#   以及 6 个关系**语义类别**（L303：亲缘、师承、创作者、委托人、成员、收藏）。
+#
+# 因此本表分三层，每层 provenance 明确，不得混用：
+#   A_handbook_named  —— 手册给出谓词 ID + domain/range。可直接建正式边。
+#   B_handbook_label  —— 手册给出中文语义类别，ID 为受控转写（非手册原文）。可直接建正式边。
+#   C_source_driven   —— 手册未定义，由真实来源驱动登记。可建边，但边带
+#                        provenance: source_driven 标记，跨来源复用前须重新评估（§8.5）。
+#
+# 铁律：未列入本表的谓词一律不得使用（§7.1）。泛关联 related_to / associated_with 禁止。
+# 写法：正向用 label；反向（对方卡里）用 inverse_label。graph.py 去重后只存一条边。
+
+version: 2
+predicate_count_declared_by_manual: 44
+predicate_count_available: 16
+
+tiers:
+  A_handbook_named:
+    count: 1
+    authority: 手册明文
+    can_build_formal_edge: true
+  B_handbook_label:
+    count: 5
+    authority: 手册语义类别（L303）+ §7.2 书写示例；ID 为受控转写
+    can_build_formal_edge: true
+  C_source_driven:
+    count: 10
+    authority: 来源驱动；手册未定义
+    can_build_formal_edge: true
+    edge_marking: provenance=source_driven
+    reuse_rule: 跨来源复用前须按 §8.5 重新评估
+
+predicates:
+
+  # ---------- A_handbook_named ----------
+
+  member_of:
+    label: 属于
+    inverse_label: 含成员
+    tier: A_handbook_named
+    domain: [person]
+    range: [family, institution]
+    inverse: has_member
+    reflexive: false
+    status: rule_backed
+    enabled: true
+    provenance:
+      kind: handbook_named
+      source_span: 手册 §7.1 L449「member_of 只允许 person → family/institution」
+
+  # ---------- B_handbook_label ----------
+  # 手册 L303：「亲缘、师承、创作者、委托人、成员、收藏——一律进关系层」
+  # 手册 §7.2 示例给出「父亲」「创作者」两个书写标签。
+  # 下列 ID 为中文类别名的受控转写，手册未给英文 ID；domain/range 按语义类别推定。
+  # 「成员」类即 A 层 member_of，不重复登记。
+
+  kinship:
+    label: 亲缘
+    inverse_label: 亲缘
+    tier: B_handbook_label
+    domain: [person]
+    range: [person]
+    inverse: kinship
+    reflexive: true
+    status: label_backed
+    enabled: true
+    provenance:
+      kind: handbook_label
+      handbook_label: 亲缘
+      source_span: 手册 §5.1 L303
+      note: 手册 §7.2 示例标签为「父亲」，属本类的具体化写法
+
+  mentorship:
+    label: 师承
+    inverse_label: 师承
+    tier: B_handbook_label
+    domain: [person]
+    range: [person]
+    inverse: mentorship
+    reflexive: true
+    status: label_backed
+    enabled: true
+    provenance:
+      kind: handbook_label
+      handbook_label: 师承
+      source_span: 手册 §5.1 L303
+
+  creation:
+    label: 创作者
+    inverse_label: 作品
+    tier: B_handbook_label
+    domain: [person]
+    range: [work, publication]
+    inverse: created_by
+    reflexive: false
+    status: label_backed
+    enabled: true
+    provenance:
+      kind: handbook_label
+      handbook_label: 创作者
+      source_span: 手册 §5.1 L303、§7.2 L462 示例「创作者：[《圣马太蒙召》]」
+
+  commission:
+    label: 委托人
+    inverse_label: 受托于
+    tier: B_handbook_label
+    domain: [person]
+    range: [work, publication]
+    inverse: commissioned_by
+    reflexive: false
+    status: label_backed
+    enabled: true
+    provenance:
+      kind: handbook_label
+      handbook_label: 委托人
+      source_span: 手册 §5.1 L303
+
+  collection:
+    label: 收藏
+    inverse_label: 被收藏于
+    tier: B_handbook_label
+    domain: [person, institution]
+    range: [work]
+    inverse: collected_by
+    reflexive: false
+    status: label_backed
+    enabled: true
+    provenance:
+      kind: handbook_label
+      handbook_label: 收藏
+      source_span: 手册 §5.1 L303
+
+  # ---------- C_source_driven ----------
+  # 由《世界设计史》第 1 章真实文本驱动登记。每条标出现位置。
+  # 手册 44 条清单缺失，这些语义在手册中无对应项，故单列一层。
+
+  discovered:
+    label: 发现
+    inverse_label: 被发现于
+    tier: C_source_driven
+    domain: [person]
+    range: [culture, work, place]
+    inverse: discovered_by
+    reflexive: false
+    status: source_driven
+    enabled: true
+    provenance:
+      kind: source_driven
+      source_spans: ["wdh-ch01 L38"]
+      handbook_status: undefined
+
+  preceded_by:
+    label: 晚于
+    inverse_label: 早于
+    tier: C_source_driven
+    domain: [culture]
+    range: [culture]
+    inverse: precedes
+    reflexive: false
+    status: source_driven
+    enabled: true
+    provenance:
+      kind: source_driven
+      source_spans: ["wdh-ch01 L42"]
+      handbook_status: undefined
+
+  derived_from:
+    label: 演变自
+    inverse_label: 演变出
+    tier: C_source_driven
+    domain: [culture]
+    range: [culture]
+    inverse: source_of
+    reflexive: false
+    status: source_driven
+    enabled: true
+    provenance:
+      kind: source_driven
+      source_spans: ["wdh-ch01 L75"]
+      handbook_status: undefined
+
+  technique_of:
+    label: 工序
+    inverse_label: 使用工序
+    tier: C_source_driven
+    domain: [procedure]
+    range: [culture]
+    inverse: uses_technique
+    reflexive: false
+    status: source_driven
+    enabled: true
+    provenance:
+      kind: source_driven
+      source_spans: ["wdh-ch01 L75"]
+      handbook_status: undefined
+
+  formulated:
+    label: 总结
+    inverse_label: 由谁总结
+    tier: C_source_driven
+    domain: [person]
+    range: [term]
+    inverse: formulated_by
+    reflexive: false
+    status: source_driven
+    enabled: true
+    provenance:
+      kind: source_driven
+      source_spans: ["wdh-ch01 L81"]
+      handbook_status: undefined
+
+  based_on:
+    label: 依据
+    inverse_label: 被依据
+    tier: C_source_driven
+    domain: [person]
+    range: [term]
+    inverse: basis_for
+    reflexive: false
+    status: source_driven
+    enabled: true
+    provenance:
+      kind: source_driven
+      source_spans: ["wdh-ch01 L81"]
+      handbook_status: undefined
+
+  emulated:
+    label: 模仿
+    inverse_label: 被模仿
+    tier: C_source_driven
+    domain: [person]
+    range: [person]
+    inverse: emulated_by
+    reflexive: false
+    status: source_driven
+    enabled: true
+    provenance:
+      kind: source_driven
+      source_spans: ["wdh-ch01 L81"]
+      handbook_status: undefined
+      note: 手册「师承」类近邻，但原文所指为陈列方式之模仿，非师承，故不并入 mentorship
+
+  produced_at:
+    label: 出产
+    inverse_label: 出产了
+    tier: C_source_driven
+    domain: [work]
+    range: [place]
+    inverse: produced
+    reflexive: false
+    status: source_driven
+    enabled: true
+    provenance:
+      kind: source_driven
+      source_spans: ["wdh-ch01 图1.04 图注（L89）"]
+      handbook_status: undefined
+
+  material_for:
+    label: 供料
+    inverse_label: 料源
+    tier: C_source_driven
+    domain: [place]
+    range: [work]
+    inverse: material_from
+    reflexive: false
+    status: source_driven
+    enabled: true
+    provenance:
+      kind: source_driven
+      source_spans: ["wdh-ch01 L98"]
+      handbook_status: undefined
+
+  named_after:
+    label: 得名于
+    inverse_label: 命名来源
+    tier: C_source_driven
+    domain: [culture, work]
+    range: [place]
+    inverse: name_source_of
+    reflexive: false
+    status: source_driven
+    enabled: true
+    provenance:
+      kind: source_driven
+      source_spans: ["wdh-ch01 L38", "wdh-ch01 L42", "wdh-ch01 L77"]
+      handbook_status: undefined
+      note: 本章 3 处实例的 range 端点（奥杜韦峡谷／圣阿舍利／奥瑞纳克村）均未建 place 卡，暂无可连边
+
+forbidden:
+  - related_to
+  - associated_with
+
+# 校验规则（供 validate.py / graph.py 读取）
+rules:
+  unknown_predicate: error        # 未列入本表的谓词不得使用
+  disabled_predicate: error       # enabled: false 的谓词不得使用
+  domain_range_mismatch: error    # 不符 domain/range 的关系不建
+  generic_relation: error         # 泛关联一律禁止
+  bidirectional_required: warn    # 双向都写；单向登记照常建边但告警

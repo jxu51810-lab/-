@@ -1,0 +1,1997 @@
+{
+  "batch": "ch12-e",
+  "cards": [
+    {
+      "slug": "queen-wilhelmina",
+      "candidate_id": "queen-wilhelmina-person",
+      "type": "person",
+      "title": "威廉明娜女王",
+      "name_en": "Queen Wilhelmina",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L264",
+      "location": "第12章，`## · 尼德兰`第一段",
+      "sentence_summary": "1890 年登上荷兰王位的女王；源文借其登基时点说明荷兰已积累二十余年现代化与贸易扩张的经济基础。",
+      "description_zh": "源文在尼德兰段开头写作「1890年，威廉明娜女王（Queen Wilhelmina）登上荷兰王位的时候」，紧接着说明当时「荷兰有着超过20年的现代化、贸易扩张和航运复兴为基础的强大经济」。她在这一段中并非设计史的行动者，而是被用作时间锚点，用来标示荷兰新装饰风格兴起时的经济与殖民背景。[S1，L264]",
+      "description_en": "Queen Wilhelmina ascended the Dutch throne in 1890. The chapter uses her accession purely as a chronological anchor for the economic and colonial background of the Dutch Nieuwe Kunst.",
+      "source_context": "尼德兰段以「殖民经济—视觉借用」开局，女王登基是时间坐标而非设计事件。",
+      "gaps": "源文未给生卒年、在位年数、政治作为，也未说明她与设计赞助的任何关联。",
+      "confidence": "medium",
+      "relations_note": "与 `dutch-east-indies`、`nieuwe-kunst` 在文字中互指；不建关系边——人物与术语/地区之间谓词表无合适项。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Queen Wilhelmina",
+          "span": "L264",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Queen Wilhelmina"
+        },
+        {
+          "name": "occupation",
+          "value": "荷兰女王（1890 年登上荷兰王位）",
+          "span": "L264",
+          "claim": "源文给出身份与登基时点。",
+          "scope": "basic_fact",
+          "quote": "威廉明娜女王（Queen Wilhelmina）登上荷兰王位"
+        },
+        {
+          "name": "period",
+          "value": "1890年",
+          "span": "L264",
+          "claim": "源文给出登基年份。",
+          "scope": "basic_fact",
+          "quote": "1890年，威廉明娜女王"
+        },
+        {
+          "name": "major_contributions",
+          "value": "登基时荷兰已有超过20年以现代化、贸易扩张和航运复兴为基础的强大经济",
+          "span": "L264",
+          "claim": "源文以登基句带出经济背景，作为风格兴起的条件。",
+          "scope": "source_claim",
+          "quote": "荷兰有着超过20年的现代化、贸易扩张和航运复兴为基础的强大经济"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅在此背景句中提及，未给生卒年、在位年数与设计赞助关系",
+          "span": "L264",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "1890年，威廉明娜女王"
+        }
+      ]
+    },
+    {
+      "slug": "dutch-east-indies",
+      "candidate_id": "dutch-east-indies-place",
+      "type": "place",
+      "title": "荷属东印度",
+      "name_en": "the Dutch East Indies",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L264",
+      "location": "第12章，`## · 尼德兰`第一段",
+      "sentence_summary": "荷兰殖民地；其税收体系构成国家收入的一部分，其文化形式塑造了荷兰「新艺术」（Nieuwe Kunst）的面貌。",
+      "description_zh": "源文写作「荷属东印度（the Dutch East Indies），一个以文化形式影响了被称作“新艺术”（Nieuwe Kunst）的荷兰新艺术风格面貌的地区」。同一段前一句说明「国家还有一部分收入来自于殖民地所担负的一套严厉税收体系」，后文又说尼德兰装饰艺术家「取而代之地借用了荷属东印度的视觉图案和形式」，与比利时把刚果资源看作原材料形成对照。源文把该地区作为经济来源与视觉图案来源双重角色叙述。[S1，L264]",
+      "description_en": "The Dutch East Indies supplied both colonial tax revenue and the visual motifs (batik, wayang) that shaped the Dutch Nieuwe Kunst, in explicit contrast to the Belgian extraction of Congolese raw materials.",
+      "source_context": "尼德兰段的核心因果链：殖民地 → 视觉图案 → 新装饰风格。",
+      "gaps": "源文未给行政范围、首府、殖民统治年代与具体税收制度内容。",
+      "confidence": "high",
+      "relations_note": "与 `batik`、`wayang`、`java`、`nieuwe-kunst` 在文字中互指；「借用」「影响」谓词表无合适项（属文化影响而非创作），不硬凑边。",
+      "fields": [
+        {
+          "name": "historical_names",
+          "value": "the Dutch East Indies（源文括注历史地名原文）",
+          "span": "L264",
+          "claim": "源文括注历史地名原文；place 类型无 name_original，归位到 historical_names。",
+          "scope": "entity_identity_only",
+          "quote": "the Dutch East Indies"
+        },
+        {
+          "name": "place_type",
+          "value": "荷兰殖民地／地区",
+          "span": "L264",
+          "claim": "由「殖民地」「地区」归纳。",
+          "scope": "basic_fact",
+          "quote": "荷属东印度（the Dutch East Indies）"
+        },
+        {
+          "name": "historical_context",
+          "value": "国家还有一部分收入来自于殖民地所担负的一套严厉税收体系",
+          "span": "L264",
+          "claim": "源文给出经济角色。",
+          "scope": "source_claim",
+          "quote": "国家还有一部分收入来自于殖民地所担负的一套严厉税收体系"
+        },
+        {
+          "name": "associated_works",
+          "value": "一个以文化形式影响了被称作“新艺术”（Nieuwe Kunst）的荷兰新艺术风格面貌的地区",
+          "span": "L264",
+          "claim": "源文给出文化影响角色。",
+          "scope": "source_claim",
+          "quote": "一个以文化形式影响了被称作“新艺术”（Nieuwe Kunst）的荷兰新艺术风格面貌的地区"
+        },
+        {
+          "name": "academic_significance",
+          "value": "尼德兰的装饰艺术家取而代之地借用了荷属东印度的视觉图案和形式",
+          "span": "L264",
+          "claim": "源文给出视觉借用关系。",
+          "scope": "source_claim",
+          "quote": "尼德兰的装饰艺术家取而代之地借用了荷属东印度的视觉图案和形式"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给行政范围、首府、统治年代与税收制度细节",
+          "span": "L264",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "荷属东印度（the Dutch East Indies）"
+        }
+      ]
+    },
+    {
+      "slug": "nieuwe-kunst",
+      "candidate_id": "nieuwe-kunst-term",
+      "type": "term",
+      "title": "尼德兰新艺术风格（Nieuwe Kunst）",
+      "name_en": "Nieuwe Kunst",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L264",
+      "location": "第12章，`## · 尼德兰`第一段",
+      "sentence_summary": "荷兰新艺术风格的地方名称；源文称其面貌受荷属东印度文化形式影响，中文同样译作「新艺术」。",
+      "description_zh": "源文括注为「被称作“新艺术”（Nieuwe Kunst）的荷兰新艺术风格面貌」。需注意该荷兰语名称与法语通称 Art Nouveau 在本章中文里都写作「新艺术」，源文未对两者作术语区分，本卡按并列保留处理，不把 Nieuwe Kunst 简化为 Art Nouveau 的荷兰别称。段首另说「尼德兰殖民地国家的艺术在一种尼德兰新装饰风格的发展中起着重要作用」。[S1，L264]",
+      "description_en": "Nieuwe Kunst is the Dutch-language name for the Netherlands' Art Nouveau; the chapter says its character was shaped by the cultural forms of the Dutch East Indies. Both it and Art Nouveau are rendered as '新艺术' in Chinese.",
+      "source_context": "国别段的地方性命名，与 A 批 `art-nouveau` 构成「通称／荷兰专名」两层。",
+      "gaps": "源文未给该术语的提出者、提出年代、定义边界，也未说明与 Art Nouveau 的异同。",
+      "confidence": "medium",
+      "relations_note": "与 `art-nouveau`（A 批）、`dutch-east-indies`、`batik` 在文字中互指；不建关系边——术语之间无谓词表项。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Nieuwe Kunst",
+          "span": "L264",
+          "claim": "源文括注原文。",
+          "scope": "entity_identity_only",
+          "quote": "Nieuwe Kunst"
+        },
+        {
+          "name": "term_zh",
+          "value": "新艺术",
+          "span": "L264",
+          "claim": "源文中文译名。",
+          "scope": "entity_identity_only",
+          "quote": "被称作“新艺术”（Nieuwe Kunst）"
+        },
+        {
+          "name": "definition",
+          "value": "荷兰新艺术风格",
+          "span": "L264",
+          "claim": "源文紧随其后给出界定。",
+          "scope": "basic_fact",
+          "quote": "的荷兰新艺术风格面貌的地区"
+        },
+        {
+          "name": "historical_context",
+          "value": "以荷属东印度的文化形式影响其面貌",
+          "span": "L264",
+          "claim": "源文给出成因。",
+          "scope": "source_claim",
+          "quote": "一个以文化形式影响了被称作“新艺术”（Nieuwe Kunst）的荷兰新艺术风格面貌的地区"
+        },
+        {
+          "name": "distinctions",
+          "value": "与 Art Nouveau 同译「新艺术」，源文未作区分，本卡并列保留",
+          "span": "L264",
+          "claim": "编辑处置说明：同章术语译名重叠。",
+          "scope": "source_claim",
+          "quote": "“新艺术”（Nieuwe Kunst）"
+        },
+        {
+          "name": "scope_note",
+          "value": "尼德兰新装饰风格的发展与殖民地国家的艺术密切相关",
+          "span": "L264",
+          "claim": "源文段首定位。",
+          "scope": "source_claim",
+          "quote": "尼德兰殖民地国家的艺术在一种尼德兰新装饰风格的发展中起着重要作用"
+        }
+      ]
+    },
+    {
+      "slug": "batik",
+      "candidate_id": "batik-procedure",
+      "type": "procedure",
+      "title": "蜡染",
+      "name_en": "batik",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L264",
+      "location": "第12章，`## · 尼德兰`第一段",
+      "sentence_summary": "爪哇手工染纺织品的复杂图案；1883 年阿姆斯特丹殖民地博览会后流行，并被试验或简化以适应批量化产品。",
+      "description_zh": "源文说尼德兰装饰艺术家「借用了荷属东印度的视觉图案和形式，尤其是复杂的蜡染布图案——爪哇的手工染纺织品」，并记「蜡染图案在1883年的阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）后非常流行」。对工艺本身的描述只有末句：「一些手工艺人和艺术家用传统的染布技术进行试验，而其他人则寻求简化染制过程以适应于批量化产品」。[S1，L264]",
+      "description_en": "Batik: complex Javanese hand-dyed textile patterns that became fashionable after the 1883 Amsterdam Colonial Exhibition; some makers experimented with traditional dyeing while others simplified it for mass production.",
+      "source_context": "连接殖民地视觉资源与尼德兰装饰艺术生产方式的中间环节。",
+      "gaps": "源文未给蜡染的具体工序、材料（蜡、染料）、工具与产地分工。",
+      "confidence": "high",
+      "relations_note": "与 `java`、`wayang`、`amsterdam-colonial-exhibition-1883`、`nieuwe-kunst` 在文字中互指；「借用／启发」谓词表无合适项，不硬凑边。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "蜡染布图案",
+          "span": "L264",
+          "claim": "源文用语。",
+          "scope": "entity_identity_only",
+          "quote": "复杂的蜡染布图案"
+        },
+        {
+          "name": "term_zh",
+          "value": "蜡染",
+          "span": "L264",
+          "claim": "源文中文用语。",
+          "scope": "entity_identity_only",
+          "quote": "蜡染图案在1883年"
+        },
+        {
+          "name": "materials_used",
+          "value": "爪哇的手工染纺织品",
+          "span": "L264",
+          "claim": "源文给出载体。",
+          "scope": "basic_fact",
+          "quote": "爪哇的手工染纺织品"
+        },
+        {
+          "name": "process_steps",
+          "value": "一些手工艺人和艺术家用传统的染布技术进行试验，而其他人则寻求简化染制过程以适应于批量化产品",
+          "span": "L264",
+          "claim": "源文对工艺实践的两分描述。",
+          "scope": "source_claim",
+          "quote": "一些手工艺人和艺术家用传统的染布技术进行试验，而其他人则寻求简化染制过程以适应于批量化产品"
+        },
+        {
+          "name": "example_works",
+          "value": "蜡染图案在1883年的阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）后非常流行",
+          "span": "L264",
+          "claim": "源文给出流行时点。",
+          "scope": "basic_fact",
+          "quote": "蜡染图案在1883年的阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）后非常流行"
+        },
+        {
+          "name": "historical_context",
+          "value": "尼德兰的装饰艺术家取而代之地借用了荷属东印度的视觉图案和形式，尤其是复杂的蜡染布图案",
+          "span": "L264",
+          "claim": "源文给出被借用的地位。",
+          "scope": "source_claim",
+          "quote": "尼德兰的装饰艺术家取而代之地借用了荷属东印度的视觉图案和形式，尤其是复杂的蜡染布图案"
+        },
+        {
+          "name": "constraints",
+          "value": "源文未给蜡染的具体工序、材料与工具",
+          "span": "L264",
+          "claim": "编辑处置说明，兼记缺口。",
+          "scope": "source_claim",
+          "quote": "用传统的染布技术进行试验"
+        }
+      ]
+    },
+    {
+      "slug": "java",
+      "candidate_id": "java-place",
+      "type": "place",
+      "title": "爪哇",
+      "name_en": "Java",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L264",
+      "location": "第12章，`## · 尼德兰`第一段",
+      "sentence_summary": "荷属东印度内的地区；源文以手工染纺织品与瓦扬影子木偶两项说明其对尼德兰装饰艺术的视觉影响。",
+      "description_zh": "源文在蜡染一句里并列「爪哇的手工染纺织品和爪哇人的瓦扬（wayang），这是一种木偶影子戏」。爪哇在此不是独立行政区叙述，而是作为图案与戏剧形式的来源地被提及；L274 书籍设计段另记扬·托岁普「生于爪哇，年轻时就吸收了那里的文化」（见 F 批互指）。[S1，L264]",
+      "description_en": "Java appears in the chapter as the source of hand-dyed textiles and wayang shadow puppetry that fed Dutch Nieuwe Kunst; Jan Toorop's Javanese birth is noted later in the book-design section.",
+      "source_context": "与 `batik`、`wayang` 同属「荷属东印度视觉资源」子链。",
+      "gaps": "源文未给爪哇地理坐标、行政沿革与荷兰殖民统治年代。",
+      "confidence": "medium",
+      "relations_note": "与 `dutch-east-indies`、`batik`、`wayang` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "爪哇",
+          "span": "L264",
+          "claim": "源文用语。",
+          "scope": "entity_identity_only",
+          "quote": "爪哇的手工染纺织品"
+        },
+        {
+          "name": "place_type",
+          "value": "荷属东印度内的地区（源文以图案来源地提及）",
+          "span": "L264",
+          "claim": "由上下文归纳。",
+          "scope": "basic_fact",
+          "quote": "爪哇人的瓦扬（wayang）"
+        },
+        {
+          "name": "associated_works",
+          "value": "爪哇人的瓦扬（wayang），这是一种木偶影子戏",
+          "span": "L264",
+          "claim": "源文给出关联的文化形式。",
+          "scope": "basic_fact",
+          "quote": "爪哇人的瓦扬（wayang），这是一种木偶影子戏"
+        },
+        {
+          "name": "historical_context",
+          "value": "爪哇的手工染纺织品和爪哇人的瓦扬（wayang）",
+          "span": "L264",
+          "claim": "源文并列两项视觉资源。",
+          "scope": "source_claim",
+          "quote": "爪哇的手工染纺织品和爪哇人的瓦扬（wayang）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给地理坐标、行政沿革与殖民统治年代",
+          "span": "L264",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "爪哇的手工染纺织品"
+        }
+      ]
+    },
+    {
+      "slug": "wayang",
+      "candidate_id": "wayang-culture",
+      "type": "culture",
+      "title": "瓦扬（爪哇木偶影子戏）",
+      "name_en": "wayang",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L264",
+      "location": "第12章，`## · 尼德兰`第一段",
+      "sentence_summary": "爪哇人的木偶影子戏；与蜡染布图案并列为尼德兰装饰艺术家借用的荷属东印度视觉形式。",
+      "description_zh": "源文括注「爪哇人的瓦扬（wayang），这是一种木偶影子戏」，是本章对这一形式唯一的直接界定。它与「复杂的蜡染布图案」并列出现在「尤其是」之后，说明两者同属被借用的视觉图案与形式。[S1，L264]",
+      "description_en": "Wayang, a Javanese shadow-puppet play, is named alongside batik as one of the Dutch East Indies visual forms borrowed by Netherlandish decorative artists.",
+      "source_context": "与 `batik`、`java`、`dutch-east-indies` 同链；L274 的「拉长的爪哇木偶人物」是其视觉回响（见 F 批）。",
+      "gaps": "源文未给剧目、表演机制、偶具形制与宗教语境。",
+      "confidence": "medium",
+      "relations_note": "与 `batik`、`java`、`dutch-east-indies` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "wayang",
+          "span": "L264",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "wayang"
+        },
+        {
+          "name": "term_zh",
+          "value": "瓦扬",
+          "span": "L264",
+          "claim": "源文中文译名。",
+          "scope": "entity_identity_only",
+          "quote": "爪哇人的瓦扬"
+        },
+        {
+          "name": "definition",
+          "value": "一种木偶影子戏",
+          "span": "L264",
+          "claim": "源文直接界定。",
+          "scope": "basic_fact",
+          "quote": "这是一种木偶影子戏"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "爪哇",
+          "span": "L264",
+          "claim": "源文给出所属地。",
+          "scope": "basic_fact",
+          "quote": "爪哇人的瓦扬（wayang）"
+        },
+        {
+          "name": "historical_context",
+          "value": "与复杂的蜡染布图案并列为被借用的荷属东印度视觉形式",
+          "span": "L264",
+          "claim": "源文并列结构。",
+          "scope": "source_claim",
+          "quote": "尤其是复杂的蜡染布图案——爪哇的手工染纺织品和爪哇人的瓦扬（wayang）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给剧目、表演机制、偶具形制与宗教语境",
+          "span": "L264",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "这是一种木偶影子戏"
+        }
+      ]
+    },
+    {
+      "slug": "amsterdam-colonial-exhibition-1883",
+      "candidate_id": "amsterdam-colonial-exhibition-1883-event",
+      "type": "event",
+      "title": "1883 年阿姆斯特丹殖民地博览会",
+      "name_en": "Colonial Exhibition in Amsterdam",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L264",
+      "location": "第12章，`## · 尼德兰`第一段",
+      "sentence_summary": "1883 年在阿姆斯特丹举办的殖民地博览会；源文以它作为蜡染图案在荷兰流行的转折时点。",
+      "description_zh": "源文只记一句：「蜡染图案在1883年的阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）后非常流行」。该博览会在段落中充当时间分界，而非被展开叙述的事件。[S1，L264]",
+      "description_en": "The 1883 Colonial Exhibition in Amsterdam is cited as the moment after which batik patterns became highly popular in the Netherlands.",
+      "source_context": "与 `batik` 的流行时点绑定；与 ch12 A 批 `congo-exhibition-1897` 属同类殖民博览会但不同章段，不合并。",
+      "gaps": "源文未给展期、主办方、展馆、展品清单与参观人数。",
+      "confidence": "medium",
+      "relations_note": "与 `batik`、`dutch-east-indies` 在文字中互指；「促成流行」谓词表无合适项，不硬凑边。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）",
+          "span": "L264",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）"
+        },
+        {
+          "name": "date",
+          "value": "1883年",
+          "span": "L264",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1883年的阿姆斯特丹殖民地博览会"
+        },
+        {
+          "name": "location",
+          "value": "阿姆斯特丹",
+          "span": "L264",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "阿姆斯特丹殖民地博览会"
+        },
+        {
+          "name": "outcome",
+          "value": "蜡染图案在博览会后非常流行",
+          "span": "L264",
+          "claim": "源文给出结果。",
+          "scope": "source_claim",
+          "quote": "蜡染图案在1883年的阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）后非常流行"
+        },
+        {
+          "name": "source_basis",
+          "value": "源文仅一句提及，未给展期、主办方、展馆与展品",
+          "span": "L264",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "后非常流行"
+        }
+      ]
+    },
+    {
+      "slug": "pjh-cuypers",
+      "candidate_id": "pjh-cuypers-person",
+      "type": "person",
+      "title": "库帕斯",
+      "name_en": "P. J. H. Cuypers",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L266、L268",
+      "location": "第12章，`## · 尼德兰`第二段、第四段",
+      "sentence_summary": "荷兰建筑师（1827—1921）；1876—1885 年设计阿姆斯特丹国立博物馆，师从维欧勒·勒·杜克的理性主义，并创建工业艺术学院。",
+      "description_zh": "源文括注「库帕斯（P. J. H. Cuypers, 1827—1921年）」，说他「在1876年至1885年间设计阿姆斯特丹国立博物馆（Amsterdam's Rijksmuseum）时，曾在法国在维欧勒·勒·杜克的指导下学习，运用了维欧勒对于形式方面的理性主义而不是装饰」。第四段又记其事务所、以及「库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）」，并说该学院「由于受库帕斯的影响」以维欧勒·勒·杜克的理性主义思想为基础。源文首句明确「荷兰建筑师不像装饰艺术家那样对印度文化感兴趣」，构成他与装饰艺术家路线的分野。[S1，L266、L268]",
+      "description_en": "P. J. H. Cuypers (1827–1921), Dutch architect of the Rijksmuseum (1876–1885), trained under Viollet-le-Duc and applied his rationalism rather than ornament; founder of the Rijksschool voor Kunstnijverheid.",
+      "source_context": "尼德兰建筑线的起点，贝尔拉格与三位凡·韦斯林设计师都经由他连接。",
+      "gaps": "源文未给出生地、其他作品、事务所组织细节与教育经历年表。",
+      "confidence": "high",
+      "relations_note": "与 `rijksmuseum`、`hendrik-petrus-berlage`、`rijksschool-voor-kunstnijverheid` 在文字中互指；「设计」「创建」「指导」在谓词表中无机构/人物对应项（creation 的 domain 仅 person、range 仅 work/publication），登记为谓词缺口，不硬凑边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "P. J. H. Cuypers",
+          "span": "L266",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "P. J. H. Cuypers"
+        },
+        {
+          "name": "birth_death",
+          "value": "1827—1921年",
+          "span": "L266",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1827—1921年"
+        },
+        {
+          "name": "occupation",
+          "value": "荷兰建筑师",
+          "span": "L266",
+          "claim": "源文段首定位。",
+          "scope": "basic_fact",
+          "quote": "荷兰建筑师不像装饰艺术家那样对印度文化感兴趣"
+        },
+        {
+          "name": "representative_works",
+          "value": "1876年至1885年间设计阿姆斯特丹国立博物馆",
+          "span": "L266",
+          "claim": "源文给出作品与年代。",
+          "scope": "basic_fact",
+          "quote": "在1876年至1885年间设计阿姆斯特丹国立博物馆（Amsterdam's Rijksmuseum）时"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "曾在法国在维欧勒·勒·杜克的指导下学习",
+          "span": "L266",
+          "claim": "源文给出师承。",
+          "scope": "basic_fact",
+          "quote": "曾在法国在维欧勒·勒·杜克的指导下学习"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "运用了维欧勒对于形式方面的理性主义而不是装饰",
+          "span": "L266",
+          "claim": "源文给出设计取向。",
+          "scope": "source_claim",
+          "quote": "运用了维欧勒对于形式方面的理性主义而不是装饰"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）",
+          "span": "L268",
+          "claim": "源文给出其创建的机构。",
+          "scope": "basic_fact",
+          "quote": "他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给出生地、其他作品与事务所组织细节",
+          "span": "L268",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "几个已经在库帕斯的事务所中工作的设计师"
+        }
+      ]
+    },
+    {
+      "slug": "rijksmuseum",
+      "candidate_id": "rijksmuseum-work",
+      "type": "work",
+      "title": "阿姆斯特丹国立博物馆",
+      "name_en": "Amsterdam's Rijksmuseum",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L266、L268",
+      "location": "第12章，`## · 尼德兰`第二段、第四段",
+      "sentence_summary": "库帕斯 1876—1885 年设计的建筑；源文以它说明荷兰建筑师取维欧勒理性主义而非装饰的取向。",
+      "description_zh": "源文括注「阿姆斯特丹国立博物馆（Amsterdam's Rijksmuseum）」，说库帕斯「在1876年至1885年间设计」它，并在设计中「运用了维欧勒对于形式方面的理性主义而不是装饰」。第四段末尾另记「当时国立博物馆（Rijksmuseum）正在建造之中」，作为工业艺术学院受训设计师的时间背景。设计者信息按要求不写入内容层受监视字段，见 design_analysis。[S1，L266、L268]",
+      "description_en": "The Rijksmuseum, designed by Cuypers between 1876 and 1885, exemplifies the Dutch architects' turn to Viollet-le-Duc's rationalism rather than ornament.",
+      "source_context": "与 `pjh-cuypers`、`amsterdam-beurs` 构成「理性主义建筑」对照链。",
+      "gaps": "源文未给建筑风格、材料、平面、造价与开馆年份。",
+      "confidence": "high",
+      "relations_note": "与 `pjh-cuypers` 在文字中互指；设计者不进内容层（CC-01 裁决 B），关系层另议。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Amsterdam's Rijksmuseum",
+          "span": "L266",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Amsterdam's Rijksmuseum"
+        },
+        {
+          "name": "aliases",
+          "value": "国立博物馆（Rijksmuseum）（L268）",
+          "span": "L266",
+          "claim": "源文两段称呼不同，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "阿姆斯特丹国立博物馆（Amsterdam's Rijksmuseum）"
+        },
+        {
+          "name": "date",
+          "value": "1876年至1885年间设计",
+          "span": "L266",
+          "claim": "源文给出设计年代。",
+          "scope": "basic_fact",
+          "quote": "在1876年至1885年间设计阿姆斯特丹国立博物馆"
+        },
+        {
+          "name": "design_analysis",
+          "value": "库帕斯设计；运用了维欧勒对于形式方面的理性主义而不是装饰",
+          "span": "L266",
+          "claim": "源文给出设计取向；设计者写进本字段，避开受监视字段。",
+          "scope": "source_claim",
+          "quote": "运用了维欧勒对于形式方面的理性主义而不是装饰"
+        },
+        {
+          "name": "cultural_context",
+          "value": "荷兰建筑师不像装饰艺术家那样对印度文化感兴趣",
+          "span": "L266",
+          "claim": "源文段首给出路线分野。",
+          "scope": "source_claim",
+          "quote": "荷兰建筑师不像装饰艺术家那样对印度文化感兴趣"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L268 记「当时国立博物馆（Rijksmuseum）正在建造之中」，属时间背景",
+          "span": "L268",
+          "claim": "编辑处置说明：同名异指核对。",
+          "scope": "source_claim",
+          "quote": "当时国立博物馆（Rijksmuseum）正在建造之中"
+        }
+      ]
+    },
+    {
+      "slug": "hendrik-petrus-berlage",
+      "candidate_id": "hendrik-petrus-berlage-person",
+      "type": "person",
+      "title": "亨德里克·皮塔斯·贝尔拉格",
+      "name_en": "Hendrik Petrus Berlage",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L266、L268",
+      "location": "第12章，`## · 尼德兰`第二段、第四段",
+      "sentence_summary": "荷兰建筑师（1856—1934）；1897—1903 年设计阿姆斯特丹证券交易所，持总体艺术观与社会主义立场，1900 年开办宾恩会斯工作室。",
+      "description_zh": "源文括注「亨德里克·皮塔斯·贝尔拉格（Hendrik Petrus Berlage）」，又作「贝尔拉格（Berlage, 1856—1934年）」，说他「将建筑看作是一种总体的艺术（Gesamtkunstwerk）」，在建造交易所时与雕塑、壁画、彩绘玻璃艺术家合作，并「自己设计了证券交易所的家具」。他的结构方法被逐字引述：「一件家具包含着将部分组合成一个坚实整体的结构，对于这种结构而言，部分的作用就像是镶嵌板的框架。」第四段记「作为一名社会主义者，贝尔拉格很注意作为他设计潜在客户的劳动阶级」，并于 1900 年开办宾恩会斯（Binnenhuis）工作室制作便宜家具。[S1，L266、L268]",
+      "description_en": "Hendrik Petrus Berlage (1856–1934), Dutch architect of the Amsterdam Beurs (1897–1903), treated architecture as Gesamtkunstwerk, collaborated with artists, and as a socialist opened the Binnenhuis workshop in 1900 to make inexpensive furniture.",
+      "source_context": "尼德兰建筑线的中心人物，向下连接宾恩会斯与兄弟建筑协会。",
+      "gaps": "源文未给出生地、教育经历、著作与其他建筑作品清单。",
+      "confidence": "high",
+      "relations_note": "与 `amsterdam-beurs`、`gesamtkunstwerk`、`binnenhuis`、`pjh-cuypers` 在文字中互指；「设计」「开办」谓词表无机构/人物对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Hendrik Petrus Berlage",
+          "span": "L266",
+          "claim": "源文括注全名。",
+          "scope": "entity_identity_only",
+          "quote": "Hendrik Petrus Berlage"
+        },
+        {
+          "name": "aliases",
+          "value": "贝尔拉格（Berlage, 1856—1934年）",
+          "span": "L266",
+          "claim": "源文同段再给出简称与生卒年。",
+          "scope": "entity_identity_only",
+          "quote": "贝尔拉格（Berlage, 1856—1934年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1856—1934年",
+          "span": "L266",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1856—1934年"
+        },
+        {
+          "name": "occupation",
+          "value": "荷兰建筑师",
+          "span": "L266",
+          "claim": "由段首与「追随着库帕斯」归纳。",
+          "scope": "basic_fact",
+          "quote": "追随着库帕斯"
+        },
+        {
+          "name": "representative_works",
+          "value": "1897年至1903年间设计的阿姆斯特丹证券交易所（Amsterdam Beurs）",
+          "span": "L266",
+          "claim": "源文给出作品与年代。",
+          "scope": "basic_fact",
+          "quote": "于1897年至1903年间设计的阿姆斯特丹证券交易所（Amsterdam Beurs）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "将建筑看作是一种总体的艺术（Gesamtkunstwerk）；自己设计了证券交易所的家具",
+          "span": "L266",
+          "claim": "源文给出两项主张/行为。",
+          "scope": "source_claim",
+          "quote": "将建筑看作是一种总体的艺术（Gesamtkunstwerk）"
+        },
+        {
+          "name": "critiques",
+          "value": "结构方法归纳：“一件家具包含着将部分组合成一个坚实整体的结构，对于这种结构而言，部分的作用就像是镶嵌板的框架。”",
+          "span": "L266",
+          "claim": "源文逐字引述其结构方法。",
+          "scope": "source_claim",
+          "quote": "一件家具包含着将部分组合成一个坚实整体的结构，对于这种结构而言，部分的作用就像是镶嵌板的框架。"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "作为一名社会主义者，很注意作为他设计潜在客户的劳动阶级",
+          "span": "L268",
+          "claim": "源文给出社会立场。",
+          "scope": "source_claim",
+          "quote": "作为一名社会主义者，贝尔拉格很注意作为他设计潜在客户的劳动阶级"
+        },
+        {
+          "name": "business_practice",
+          "value": "1900年开办宾恩会斯（Binnenhuis）工作室以制作朴实的便宜家具，项目未成功",
+          "span": "L268",
+          "claim": "源文给出经营行为与结果。",
+          "scope": "source_claim",
+          "quote": "1900年，在证券交易所建设时，他开办了一个名为宾恩会斯（Binnenhuis）的工作室以制作朴实的便宜家具"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给出生地、教育经历、著作与其他建筑作品清单",
+          "span": "L268",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "在证券交易所建设时"
+        }
+      ]
+    },
+    {
+      "slug": "amsterdam-beurs",
+      "candidate_id": "amsterdam-beurs-work",
+      "type": "work",
+      "title": "阿姆斯特丹证券交易所",
+      "name_en": "Amsterdam Beurs",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L266、L268",
+      "location": "第12章，`## · 尼德兰`第二段、第四段",
+      "sentence_summary": "贝尔拉格 1897—1903 年设计的建筑；突出建造结构而非装饰，建造中与雕塑、壁画、彩绘玻璃艺术家合作。",
+      "description_zh": "源文括注「阿姆斯特丹证券交易所（Amsterdam Beurs）」，说它「同样突出的是建造结构而不是装饰」，并记「在建造交易所时，他与一群艺术家合作」，包括制作雕塑的兰伯特斯·兹吉、绘制装饰壁画的扬·托岁普与理查德·尼古拉斯·罗兰·霍斯特、设计彩绘玻璃的安顿·德肯德仁；「贝尔拉格自己设计了证券交易所的家具」。L268 又以「在证券交易所建设时」作为宾恩会斯工作室的时间背景。设计者与合作者信息不写入内容层受监视字段。[S1，L266、L268]",
+      "description_en": "The Amsterdam Beurs (1897–1903), designed by Berlage, emphasized structure over ornament; its construction involved sculptors, muralists and a stained-glass designer, and Berlage designed its furniture himself.",
+      "source_context": "与 `rijksmuseum` 并列为「理性主义—结构优先」的两个例证。",
+      "gaps": "源文未给建筑风格、材料、平面、造价与落成后的使用史。",
+      "confidence": "high",
+      "relations_note": "与 `hendrik-petrus-berlage`、`lambertus-zijl`、`jan-toorop`、`roland-holst`、`anton-derkinderen` 在文字中互指；「设计」「合作」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Amsterdam Beurs",
+          "span": "L266",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Amsterdam Beurs"
+        },
+        {
+          "name": "date",
+          "value": "1897年至1903年间",
+          "span": "L266",
+          "claim": "源文给出设计年代。",
+          "scope": "basic_fact",
+          "quote": "于1897年至1903年间设计的阿姆斯特丹证券交易所（Amsterdam Beurs）"
+        },
+        {
+          "name": "design_analysis",
+          "value": "同样突出的是建造结构而不是装饰",
+          "span": "L266",
+          "claim": "源文给出设计取向。",
+          "scope": "source_claim",
+          "quote": "同样突出的是建造结构而不是装饰"
+        },
+        {
+          "name": "cultural_context",
+          "value": "建造时与一群艺术家合作，并由设计者自己设计家具",
+          "span": "L266",
+          "claim": "源文给出协作方式。",
+          "scope": "source_claim",
+          "quote": "在建造交易所时，他与一群艺术家合作"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L268 以「在证券交易所建设时」作宾恩会斯工作室的时间背景",
+          "span": "L268",
+          "claim": "编辑处置说明：同名异用。",
+          "scope": "source_claim",
+          "quote": "在证券交易所建设时"
+        },
+        {
+          "name": "academic_significance",
+          "value": "与国立博物馆同属荷兰建筑师取理性主义而非装饰的例证",
+          "span": "L266",
+          "claim": "由「同样突出」与段首对照归纳。",
+          "scope": "interpretive_claim",
+          "quote": "同样突出的是建造结构而不是装饰"
+        }
+      ]
+    },
+    {
+      "slug": "gesamtkunstwerk",
+      "candidate_id": "gesamtkunstwerk-term",
+      "type": "term",
+      "title": "总体的艺术",
+      "name_en": "Gesamtkunstwerk",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L266",
+      "location": "第12章，`## · 尼德兰`第二段",
+      "sentence_summary": "贝尔拉格用来界定建筑的德语术语；源文以证券交易所建造中的多工种协作作为其具体体现。",
+      "description_zh": "源文括注「将建筑看作是一种总体的艺术（Gesamtkunstwerk）」，随后列出「在建造交易所时，他与一群艺术家合作」及雕塑、装饰壁画、彩绘玻璃的分工。本章仅在此一处使用该术语，未追溯其德语理论谱系。[S1，L266]",
+      "description_en": "Gesamtkunstwerk appears once, as Berlage's conception of architecture; the collaborative making of the Amsterdam Beurs is its concrete instance in the chapter.",
+      "source_context": "把 `hendrik-petrus-berlage` 与四位合作者归入同一概念的注脚。",
+      "gaps": "源文未给该术语的提出者、词源、德语语境与理论沿革。",
+      "confidence": "medium",
+      "relations_note": "与 `hendrik-petrus-berlage`、`amsterdam-beurs` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Gesamtkunstwerk",
+          "span": "L266",
+          "claim": "源文括注原文。",
+          "scope": "entity_identity_only",
+          "quote": "Gesamtkunstwerk"
+        },
+        {
+          "name": "term_zh",
+          "value": "总体的艺术",
+          "span": "L266",
+          "claim": "源文中文译名。",
+          "scope": "entity_identity_only",
+          "quote": "一种总体的艺术（Gesamtkunstwerk）"
+        },
+        {
+          "name": "definition",
+          "value": "将建筑看作是一种总体的艺术",
+          "span": "L266",
+          "claim": "源文给出界定。",
+          "scope": "basic_fact",
+          "quote": "将建筑看作是一种总体的艺术（Gesamtkunstwerk）"
+        },
+        {
+          "name": "proposed_by",
+          "value": "贝尔拉格",
+          "span": "L266",
+          "claim": "源文归属。",
+          "scope": "basic_fact",
+          "quote": "贝尔拉格（Berlage, 1856—1934年）将建筑看作是一种总体的艺术"
+        },
+        {
+          "name": "applications",
+          "value": "在建造交易所时，与一群艺术家合作（雕塑、装饰壁画、彩绘玻璃）",
+          "span": "L266",
+          "claim": "源文给出应用实例。",
+          "scope": "source_claim",
+          "quote": "在建造交易所时，他与一群艺术家合作"
+        },
+        {
+          "name": "scope_note",
+          "value": "本章仅此一处使用，未追溯德语理论谱系",
+          "span": "L266",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Gesamtkunstwerk"
+        }
+      ]
+    },
+    {
+      "slug": "lambertus-zijl",
+      "candidate_id": "lambertus-zijl-person",
+      "type": "person",
+      "title": "兰伯特斯·兹吉",
+      "name_en": "Lambertus Zijl",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L266",
+      "location": "第12章，`## · 尼德兰`第二段",
+      "sentence_summary": "雕塑家（1866—1947）；在贝尔拉格建造阿姆斯特丹证券交易所时负责雕塑。",
+      "description_zh": "源文括注「兰伯特斯·兹吉（Lambertus Zijl, 1866—1947年）」，列在「包括制作雕塑的」之后，是证券交易所协作群体中的第一位。[S1，L266]",
+      "description_en": "Lambertus Zijl (1866–1947), sculptor who contributed to Berlage's Amsterdam Beurs.",
+      "source_context": "证券交易所协作群体成员之一，与 `amsterdam-beurs` 绑定。",
+      "gaps": "源文未给具体作品名、生平、教育与其他委托。",
+      "confidence": "medium",
+      "relations_note": "与 `amsterdam-beurs`、`hendrik-petrus-berlage` 在文字中互指；「制作雕塑」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Lambertus Zijl",
+          "span": "L266",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Lambertus Zijl"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1947年",
+          "span": "L266",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1866—1947年"
+        },
+        {
+          "name": "occupation",
+          "value": "雕塑",
+          "span": "L266",
+          "claim": "源文给出分工。",
+          "scope": "basic_fact",
+          "quote": "包括制作雕塑的兰伯特斯·兹吉"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "为阿姆斯特丹证券交易所制作雕塑",
+          "span": "L266",
+          "claim": "源文给出协作内容。",
+          "scope": "source_claim",
+          "quote": "包括制作雕塑的兰伯特斯·兹吉（Lambertus Zijl, 1866—1947年）"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "在建造交易所时与贝尔拉格合作",
+          "span": "L266",
+          "claim": "源文给出协作关系。",
+          "scope": "basic_fact",
+          "quote": "在建造交易所时，他与一群艺术家合作"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品名、生平、教育与其他委托",
+          "span": "L266",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "兰伯特斯·兹吉"
+        }
+      ]
+    },
+    {
+      "slug": "jan-toorop",
+      "candidate_id": "jan-toorop-person",
+      "type": "person",
+      "title": "扬·托岁普",
+      "name_en": "Jan Toorop",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L266、L274、L278、L307（后三处见 F/G 批互指）",
+      "location": "第12章，`## · 尼德兰`第二段；`## 书籍设计`第一段；`## · 苏格兰`相关段",
+      "sentence_summary": "荷兰艺术家（1858—1928）；为证券交易所绘制装饰壁画，本章后续另有海报、书籍封面与神秘绘画叙述，同章多种中文译名并存。",
+      "description_zh": "源文括注「扬·托岁普（Jan Toorop, 1858—1928年）」，列为「绘制装饰壁画的」两位艺术家之一。同一章后续又出现「特罗普」「特鲁普」「让·特罗普」「托洛普式」等写法（L274、L278、L307），皆指同一人，按要求并列保留、不取舍、不统一。其生于爪哇、代尔夫特色拉油海报、《三座桥》与书籍封面等内容见 F 批文字互指，本卡一次建全不重建。[S1，L266]",
+      "description_en": "Jan Toorop (1858–1928), Dutch artist who painted decorative murals for the Amsterdam Beurs. The chapter later refers to him under several different Chinese renderings, all retained without normalisation.",
+      "source_context": "横跨尼德兰建筑段与书籍设计段的关键人物，E 批只建卡，后续批次互指。",
+      "gaps": "源文在 L266 未给出生地、教育与其他作品；多译名差异未作说明。",
+      "confidence": "high",
+      "relations_note": "与 `amsterdam-beurs`、`roland-holst`、`delftsche-slaolie-poster`（F 批）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Jan Toorop",
+          "span": "L266",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Jan Toorop"
+        },
+        {
+          "name": "aliases",
+          "value": "扬·托岁普（L266）／特罗普（L274）／特鲁普（L274）／让·特罗普（L278）／托洛普式（L307），同章多译并存",
+          "span": "L266",
+          "claim": "源文同章多处中文写法不同，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "扬·托岁普（Jan Toorop, 1858—1928年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1858—1928年",
+          "span": "L266",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1858—1928年"
+        },
+        {
+          "name": "occupation",
+          "value": "绘制装饰壁画",
+          "span": "L266",
+          "claim": "源文给出分工。",
+          "scope": "basic_fact",
+          "quote": "绘制装饰壁画的扬·托岁普"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "为阿姆斯特丹证券交易所绘制装饰壁画",
+          "span": "L266",
+          "claim": "源文给出协作内容。",
+          "scope": "source_claim",
+          "quote": "绘制装饰壁画的扬·托岁普（Jan Toorop, 1858—1928年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L274/L278/L307 的海报、书籍封面与神秘绘画见 F/G 批，本卡不重建、不在此提前断言",
+          "span": "L266",
+          "claim": "编辑处置说明：跨批归属。",
+          "scope": "source_claim",
+          "quote": "绘制装饰壁画的扬·托岁普"
+        }
+      ]
+    },
+    {
+      "slug": "roland-holst",
+      "candidate_id": "roland-holst-person",
+      "type": "person",
+      "title": "理查德·尼古拉斯·罗兰·霍斯特",
+      "name_en": "Richard Nikolaus Roland Holst",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L266",
+      "location": "第12章，`## · 尼德兰`第二段",
+      "sentence_summary": "艺术家（1868—1938）；与扬·托岁普同被列为证券交易所装饰壁画的绘制者。",
+      "description_zh": "源文括注「理查德·尼古拉斯·罗兰·霍斯特（Richard Nikolaus Roland Holst, 1868—1938年）」，紧接「绘制装饰壁画的扬·托岁普」之后，以「和」连接，同属壁画分工。[S1，L266]",
+      "description_en": "Richard Nikolaus Roland Holst (1868–1938), named alongside Jan Toorop as a painter of decorative murals for the Amsterdam Beurs.",
+      "source_context": "证券交易所协作群体成员之一。",
+      "gaps": "源文未给具体壁画题材、生平与其他作品。",
+      "confidence": "medium",
+      "relations_note": "与 `amsterdam-beurs`、`jan-toorop` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Richard Nikolaus Roland Holst",
+          "span": "L266",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Richard Nikolaus Roland Holst"
+        },
+        {
+          "name": "birth_death",
+          "value": "1868—1938年",
+          "span": "L266",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1868—1938年"
+        },
+        {
+          "name": "occupation",
+          "value": "绘制装饰壁画",
+          "span": "L266",
+          "claim": "源文给出分工。",
+          "scope": "basic_fact",
+          "quote": "绘制装饰壁画的扬·托岁普（Jan Toorop, 1858—1928年）和理查德·尼古拉斯·罗兰·霍斯特"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "为阿姆斯特丹证券交易所绘制装饰壁画",
+          "span": "L266",
+          "claim": "源文给出协作内容。",
+          "scope": "source_claim",
+          "quote": "绘制装饰壁画的扬·托岁普（Jan Toorop, 1858—1928年）和理查德·尼古拉斯·罗兰·霍斯特（Richard Nikolaus Roland Holst, 1868—1938年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给壁画题材、生平与其他作品",
+          "span": "L266",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "理查德·尼古拉斯·罗兰·霍斯特"
+        }
+      ]
+    },
+    {
+      "slug": "anton-derkinderen",
+      "candidate_id": "anton-derkinderen-person",
+      "type": "person",
+      "title": "安顿·德肯德仁",
+      "name_en": "Anton Derkinderen",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L266",
+      "location": "第12章，`## · 尼德兰`第二段",
+      "sentence_summary": "比利时艺术家（1859—1925）；在贝尔拉格建造证券交易所时负责彩绘玻璃。",
+      "description_zh": "源文括注「安顿·德肯德仁（Anton Derkinderen, 1859—1925年）」，称其为「比利时艺术家」并记为「设计彩绘玻璃的」。[S1，L266]",
+      "description_en": "Anton Derkinderen (1859–1925), Belgian artist who designed stained glass for Berlage's Amsterdam Beurs.",
+      "source_context": "证券交易所协作群体中唯一被标注国籍者。",
+      "gaps": "源文未给彩绘玻璃题材、生平与其他作品。",
+      "confidence": "medium",
+      "relations_note": "与 `amsterdam-beurs`、`hendrik-petrus-berlage` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Anton Derkinderen",
+          "span": "L266",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Anton Derkinderen"
+        },
+        {
+          "name": "birth_death",
+          "value": "1859—1925年",
+          "span": "L266",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1859—1925年"
+        },
+        {
+          "name": "nationality",
+          "value": "比利时",
+          "span": "L266",
+          "claim": "源文明确标注。",
+          "scope": "basic_fact",
+          "quote": "比利时艺术家安顿·德肯德仁"
+        },
+        {
+          "name": "occupation",
+          "value": "设计彩绘玻璃",
+          "span": "L266",
+          "claim": "源文给出分工。",
+          "scope": "basic_fact",
+          "quote": "以及设计彩绘玻璃的比利时艺术家安顿·德肯德仁"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "为阿姆斯特丹证券交易所设计彩绘玻璃",
+          "span": "L266",
+          "claim": "源文给出协作内容。",
+          "scope": "source_claim",
+          "quote": "以及设计彩绘玻璃的比利时艺术家安顿·德肯德仁（Anton Derkinderen, 1859—1925年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给彩绘玻璃题材、生平与其他作品",
+          "span": "L266",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "安顿·德肯德仁"
+        }
+      ]
+    },
+    {
+      "slug": "binnenhuis",
+      "candidate_id": "binnenhuis-institution",
+      "type": "institution",
+      "title": "宾恩会斯",
+      "name_en": "Binnenhuis",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L268",
+      "location": "第12章，`## · 尼德兰`第四段",
+      "sentence_summary": "贝尔拉格 1900 年在证券交易所建设期间开办的工作室，制作朴实的便宜家具，项目未成功。",
+      "description_zh": "源文记「1900年，在证券交易所建设时，他开办了一个名为宾恩会斯（Binnenhuis）的工作室以制作朴实的便宜家具，尽管因为多方面原因这个项目并没有成功」。它与贝尔拉格「作为一名社会主义者，很注意作为他设计潜在客户的劳动阶级」直接相连，是其社会立场在经营上的体现。[S1，L268]",
+      "description_en": "Binnenhuis, a workshop Berlage opened in 1900 during the Beurs construction to make plain, inexpensive furniture for working-class customers; the venture failed.",
+      "source_context": "把 `hendrik-petrus-berlage` 的社会主义立场落到具体机构。",
+      "gaps": "源文未给地址、规模、存续年数、产品清单与失败的具体原因（只说「多方面原因」）。",
+      "confidence": "high",
+      "relations_note": "与 `hendrik-petrus-berlage` 在文字中互指；「开办」谓词表无机构对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Binnenhuis",
+          "span": "L268",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Binnenhuis"
+        },
+        {
+          "name": "name_zh",
+          "value": "宾恩会斯",
+          "span": "L268",
+          "claim": "源文中文译名。",
+          "scope": "entity_identity_only",
+          "quote": "一个名为宾恩会斯（Binnenhuis）的工作室"
+        },
+        {
+          "name": "institution_type",
+          "value": "工作室",
+          "span": "L268",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "的工作室以制作朴实的便宜家具"
+        },
+        {
+          "name": "founding_year",
+          "value": "1900年",
+          "span": "L268",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1900年，在证券交易所建设时"
+        },
+        {
+          "name": "functions",
+          "value": "制作朴实的便宜家具",
+          "span": "L268",
+          "claim": "源文给出业务。",
+          "scope": "basic_fact",
+          "quote": "以制作朴实的便宜家具"
+        },
+        {
+          "name": "historical_context",
+          "value": "贝尔拉格面向劳动阶级的项目；尽管因为多方面原因这个项目并没有成功",
+          "span": "L268",
+          "claim": "源文给出立场与结果。",
+          "scope": "source_claim",
+          "quote": "尽管因为多方面原因这个项目并没有成功"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给地址、规模、存续年数与失败的具体原因",
+          "span": "L268",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "这个项目并没有成功"
+        }
+      ]
+    },
+    {
+      "slug": "kp-c-de-bazel",
+      "candidate_id": "kp-c-de-bazel-person",
+      "type": "person",
+      "title": "德·巴赞",
+      "name_en": "K. P. C. De Bazel",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L268",
+      "location": "第12章，`## · 尼德兰`第四段",
+      "sentence_summary": "设计师（1869—1923）；曾在库帕斯事务所工作，与鲁威克斯、德·格洛特组成「兄弟建筑协会」。",
+      "description_zh": "源文括注「德·巴赞（K. P. C. De Bazel, 1869—1923年）」，列于「几个已经在库帕斯的事务所中工作的设计师」之首，三人「组成了“兄弟建筑协会”（Architectura et Amicitia society）」。[S1，L268]",
+      "description_en": "K. P. C. De Bazel (1869–1923), designer trained in Cuypers's office and co-founder of the Architectura et Amicitia society.",
+      "source_context": "从库帕斯事务所到兄弟建筑协会的过渡人物。",
+      "gaps": "源文未给个人作品、教育与其他任职。",
+      "confidence": "medium",
+      "relations_note": "与 `architectura-et-amicitia`、`pjh-cuypers` 在文字中互指；「组成／任职」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "K. P. C. De Bazel",
+          "span": "L268",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "K. P. C. De Bazel"
+        },
+        {
+          "name": "birth_death",
+          "value": "1869—1923年",
+          "span": "L268",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1869—1923年"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师",
+          "span": "L268",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "几个已经在库帕斯的事务所中工作的设计师德·巴赞"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "库帕斯的事务所；兄弟建筑协会",
+          "span": "L268",
+          "claim": "源文给出两处机构关联。",
+          "scope": "basic_fact",
+          "quote": "组成了“兄弟建筑协会”（Architectura et Amicitia society）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "组成兄弟建筑协会，将工作在不同领域的艺术家聚集起来",
+          "span": "L268",
+          "claim": "源文给出组织行为与宗旨。",
+          "scope": "source_claim",
+          "quote": "它将工作在不同领域的艺术家聚集了起来"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给个人作品、教育与其他任职",
+          "span": "L268",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "德·巴赞"
+        }
+      ]
+    },
+    {
+      "slug": "jl-m-lauweriks",
+      "candidate_id": "jl-m-lauweriks-person",
+      "type": "person",
+      "title": "鲁威克斯",
+      "name_en": "J. L. M. Lauweriks",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L268",
+      "location": "第12章，`## · 尼德兰`第四段",
+      "sentence_summary": "设计师（1864—1932）；曾在库帕斯事务所工作，与德·巴赞、德·格洛特组成「兄弟建筑协会」。",
+      "description_zh": "源文括注「鲁威克斯（J. L. M. Lauweriks, 1864—1932年）」，是「几个已经在库帕斯的事务所中工作的设计师」中的第二位。[S1，L268]",
+      "description_en": "J. L. M. Lauweriks (1864–1932), designer from Cuypers's office and co-founder of Architectura et Amicitia.",
+      "source_context": "兄弟建筑协会三人组之一。",
+      "gaps": "源文未给个人作品、教育与其他任职。",
+      "confidence": "medium",
+      "relations_note": "与 `architectura-et-amicitia`、`pjh-cuypers` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "J. L. M. Lauweriks",
+          "span": "L268",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "J. L. M. Lauweriks"
+        },
+        {
+          "name": "birth_death",
+          "value": "1864—1932年",
+          "span": "L268",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1864—1932年"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师",
+          "span": "L268",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "几个已经在库帕斯的事务所中工作的设计师德·巴赞"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "库帕斯的事务所；兄弟建筑协会",
+          "span": "L268",
+          "claim": "源文给出两处机构关联。",
+          "scope": "basic_fact",
+          "quote": "鲁威克斯（J. L. M. Lauweriks, 1864—1932年）和德·格洛特"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与另两位设计师组成兄弟建筑协会",
+          "span": "L268",
+          "claim": "源文给出组织行为。",
+          "scope": "source_claim",
+          "quote": "组成了“兄弟建筑协会”（Architectura et Amicitia society）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给个人作品、教育与其他任职",
+          "span": "L268",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "鲁威克斯"
+        }
+      ]
+    },
+    {
+      "slug": "jm-de-groot",
+      "candidate_id": "jm-de-groot-person",
+      "type": "person",
+      "title": "德·格洛特",
+      "name_en": "J. M. de Groot",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L268",
+      "location": "第12章，`## · 尼德兰`第四段",
+      "sentence_summary": "设计师，源文标注「生卒年不详」；曾在库帕斯事务所工作，为「兄弟建筑协会」三人之一。",
+      "description_zh": "源文括注「德·格洛特（J. M. de Groot，生卒年不详）」，其中「生卒年不详」为源文原有标注，按原样保留，不代查、不补写。三人组的第三位。[S1，L268]",
+      "description_en": "J. M. de Groot, designer from Cuypers's office and third co-founder of Architectura et Amicitia; the chapter explicitly marks his life dates as unknown, retained verbatim.",
+      "source_context": "兄弟建筑协会三人组之一；生卒年缺口的显式样例。",
+      "gaps": "源文明确标注生卒年不详；亦未给个人作品、教育与任职。",
+      "confidence": "medium",
+      "relations_note": "与 `architectura-et-amicitia`、`pjh-cuypers` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "J. M. de Groot",
+          "span": "L268",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "J. M. de Groot"
+        },
+        {
+          "name": "birth_death",
+          "value": "生卒年不详",
+          "span": "L268",
+          "claim": "源文原有标注，照录。",
+          "scope": "basic_fact",
+          "quote": "德·格洛特（J. M. de Groot，生卒年不详）"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师",
+          "span": "L268",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "几个已经在库帕斯的事务所中工作的设计师德·巴赞"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "库帕斯的事务所；兄弟建筑协会",
+          "span": "L268",
+          "claim": "源文给出两处机构关联。",
+          "scope": "basic_fact",
+          "quote": "和德·格洛特（J. M. de Groot，生卒年不详）组成了"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文明确标注生卒年不详，不代查、不补写",
+          "span": "L268",
+          "claim": "编辑处置说明：源文缺口。",
+          "scope": "source_claim",
+          "quote": "生卒年不详"
+        }
+      ]
+    },
+    {
+      "slug": "architectura-et-amicitia",
+      "candidate_id": "architectura-et-amicitia-institution",
+      "type": "institution",
+      "title": "兄弟建筑协会",
+      "name_en": "Architectura et Amicitia society",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L268",
+      "location": "第12章，`## · 尼德兰`第四段",
+      "sentence_summary": "由库帕斯事务所中三位设计师组成的协会，宗旨是把工作在不同领域的艺术家聚集起来。",
+      "description_zh": "源文记三人「组成了“兄弟建筑协会”（Architectura et Amicitia society）」，并说明「它将工作在不同领域的艺术家聚集了起来」。源文未给成立年份，只以「大约在同时」与 1900 年宾恩会斯、1898 年凡·韦斯林工作室并置。[S1，L268]",
+      "description_en": "Architectura et Amicitia society, formed by three designers from Cuypers's office to bring together artists working in different fields; no founding year is given.",
+      "source_context": "尼德兰段跨领域协作的组织形态，与 `binnenhuis`、`van-wisselingh-and-co` 并列。",
+      "gaps": "源文未给成立年份、会址、章程、成员名单（仅三人）与活动记录。",
+      "confidence": "high",
+      "relations_note": "与 `kp-c-de-bazel`、`jl-m-lauweriks`、`jm-de-groot`、`pjh-cuypers` 在文字中互指；「组成／任职」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Architectura et Amicitia society",
+          "span": "L268",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Architectura et Amicitia society"
+        },
+        {
+          "name": "name_zh",
+          "value": "兄弟建筑协会",
+          "span": "L268",
+          "claim": "源文中文译名。",
+          "scope": "entity_identity_only",
+          "quote": "组成了“兄弟建筑协会”"
+        },
+        {
+          "name": "institution_type",
+          "value": "协会",
+          "span": "L268",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "Architectura et Amicitia society"
+        },
+        {
+          "name": "functions",
+          "value": "将工作在不同领域的艺术家聚集了起来",
+          "span": "L268",
+          "claim": "源文给出宗旨。",
+          "scope": "basic_fact",
+          "quote": "它将工作在不同领域的艺术家聚集了起来"
+        },
+        {
+          "name": "associated_persons",
+          "value": "德·巴赞、鲁威克斯、德·格洛特",
+          "span": "L268",
+          "claim": "源文列出三位组建者。",
+          "scope": "basic_fact",
+          "quote": "德·巴赞（K. P. C. De Bazel, 1869—1923年）、鲁威克斯（J. L. M. Lauweriks, 1864—1932年）和德·格洛特"
+        },
+        {
+          "name": "historical_context",
+          "value": "由几个已经在库帕斯的事务所中工作的设计师组成",
+          "span": "L268",
+          "claim": "源文给出成员来源。",
+          "scope": "source_claim",
+          "quote": "几个已经在库帕斯的事务所中工作的设计师"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成立年份、会址、章程与活动记录",
+          "span": "L268",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "大约在同时"
+        }
+      ]
+    },
+    {
+      "slug": "van-wisselingh-and-co",
+      "candidate_id": "van-wisselingh-and-co-institution",
+      "type": "institution",
+      "title": "凡·韦斯林公司",
+      "name_en": "E. J. Van Wisselingh & Co.",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L268、L276（L276 见 F 批互指）",
+      "location": "第12章，`## · 尼德兰`第四段；`## 书籍设计`第二段",
+      "sentence_summary": "1898 年在阿姆斯特丹成立的工作室，为运河沿岸富有市民设计豪华家具与室内，由三位新艺术风格设计师负责。",
+      "description_zh": "源文记「在这之前几年的1898年，凡·韦斯林公司（E. J. Van Wisselingh & Co.）的工作室在阿姆斯特丹成立，为居住在城市运河沿岸的富有市民设计豪华家具和室内」，并说「工作室由三位明显与新艺术风格相关的设计师负责」，即迪塞霍夫、科柴特、纽文惠斯。L276/L278 另作「凡·韦斯林（Van Wisselingh）艺术商店」，与格罗斯伯格相关（见 F 批互指），名称与机构性质并列保留。[S1，L268]",
+      "description_en": "E. J. Van Wisselingh & Co., an Amsterdam workshop founded 1898 designing luxurious furniture and interiors for wealthy canal-side citizens, run by three Art Nouveau designers.",
+      "source_context": "与 `binnenhuis` 形成「富有市民／劳动阶级」的客户对照。",
+      "gaps": "源文未给地址、资本、存续时间与产品目录；L276 的「艺术商店」与本处「工作室」关系未说明。",
+      "confidence": "high",
+      "relations_note": "与 `gerrit-willem-dijsselhof`、`lion-cachet`、`teodoor-nieuwenhuis`、`klaas-groesbeek`（F 批）在文字中互指；「成立」「负责」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "E. J. Van Wisselingh & Co.",
+          "span": "L268",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "E. J. Van Wisselingh & Co."
+        },
+        {
+          "name": "name_zh",
+          "value": "凡·韦斯林公司",
+          "span": "L268",
+          "claim": "源文中文译名。",
+          "scope": "entity_identity_only",
+          "quote": "凡·韦斯林公司（E. J. Van Wisselingh & Co.）的工作室"
+        },
+        {
+          "name": "institution_type",
+          "value": "工作室",
+          "span": "L268",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "的工作室在阿姆斯特丹成立"
+        },
+        {
+          "name": "founding_year",
+          "value": "1898年",
+          "span": "L268",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "在这之前几年的1898年"
+        },
+        {
+          "name": "location",
+          "value": "阿姆斯特丹",
+          "span": "L268",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "的工作室在阿姆斯特丹成立"
+        },
+        {
+          "name": "functions",
+          "value": "为居住在城市运河沿岸的富有市民设计豪华家具和室内",
+          "span": "L268",
+          "claim": "源文给出业务与客户。",
+          "scope": "source_claim",
+          "quote": "为居住在城市运河沿岸的富有市民设计豪华家具和室内"
+        },
+        {
+          "name": "associated_persons",
+          "value": "格瑞特·威尔姆·迪塞霍夫、凯罗尔·阿道夫·莱恩·科柴特、泰多·威尔姆·纽文惠斯",
+          "span": "L268",
+          "claim": "源文列出三位负责设计师。",
+          "scope": "basic_fact",
+          "quote": "工作室由三位明显与新艺术风格相关的设计师负责"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L276 另作「凡·韦斯林（Van Wisselingh）艺术商店」，与本处「工作室」关系源文未说明，并列保留",
+          "span": "L268",
+          "claim": "编辑处置说明：跨段同名异称。",
+          "scope": "source_claim",
+          "quote": "凡·韦斯林公司（E. J. Van Wisselingh & Co.）"
+        }
+      ]
+    },
+    {
+      "slug": "gerrit-willem-dijsselhof",
+      "candidate_id": "gerrit-willem-dijsselhof-person",
+      "type": "person",
+      "title": "格瑞特·威尔姆·迪塞霍夫",
+      "name_en": "Gerrit Willem Dijsselhof",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L268、L270、L278（L278 见 F 批互指）",
+      "location": "第12章，`## · 尼德兰`第四段、第五段；`## 书籍设计`第二段",
+      "sentence_summary": "新艺术风格设计师（1866—1924）；凡·韦斯林工作室三位负责人之一，受蜡染启发为《装饰艺术的主张》设计封面。",
+      "description_zh": "源文括注「格瑞特·威尔姆·迪塞霍夫（Gerrit Willem Dijsselhof, 1866—1924年）」，列于凡·韦斯林工作室三位设计师之首；「他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练」。L270 又作「迪塞霍夫（Dijsselhof）」，说他「受蜡 染启发所设计的封面」。L278 记格罗斯伯格委托其设计克兰之书（见 F 批互指）。姓名两写并列保留。[S1，L268、L270]",
+      "description_en": "Gerrit Willem Dijsselhof (1866–1924), one of three designers running the Van Wisselingh workshop, trained at Cuypers's Rijksschool, and designer of the batik-inspired cover of The Claims of Decorative Art.",
+      "source_context": "连接工业艺术学院、凡·韦斯林工作室与荷兰书籍设计三条线。",
+      "gaps": "源文未给个人作品目录、教育与生卒地。",
+      "confidence": "high",
+      "relations_note": "与 `rijksschool-voor-kunstnijverheid`、`van-wisselingh-and-co`、`the-claims-of-decorative-art`、`batik` 在文字中互指；「受启发设计」不硬凑边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Gerrit Willem Dijsselhof",
+          "span": "L268",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Gerrit Willem Dijsselhof"
+        },
+        {
+          "name": "aliases",
+          "value": "迪塞霍夫（Dijsselhof）（L270）",
+          "span": "L268",
+          "claim": "源文同章两写，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "格瑞特·威尔姆·迪塞霍夫（Gerrit Willem Dijsselhof, 1866—1924年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1924年",
+          "span": "L268",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1866—1924年"
+        },
+        {
+          "name": "occupation",
+          "value": "新艺术风格设计师",
+          "span": "L268",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "工作室由三位明显与新艺术风格相关的设计师负责"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练",
+          "span": "L268",
+          "claim": "源文给出训练经历。",
+          "scope": "basic_fact",
+          "quote": "他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练"
+        },
+        {
+          "name": "representative_works",
+          "value": "受蜡染启发为《装饰艺术的主张》设计封面",
+          "span": "L270",
+          "claim": "源文给出封面设计。",
+          "scope": "source_claim",
+          "quote": "由迪塞霍夫（Dijsselhof）受蜡 染启发所设计的封面"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L278 的委托设计见 F 批互指，源文未给个人作品目录与生卒地",
+          "span": "L268",
+          "claim": "编辑处置说明：跨批归属。",
+          "scope": "source_claim",
+          "quote": "格瑞特·威尔姆·迪塞霍夫"
+        }
+      ]
+    },
+    {
+      "slug": "lion-cachet",
+      "candidate_id": "lion-cachet-person",
+      "type": "person",
+      "title": "凯罗尔·阿道夫·莱恩·科柴特",
+      "name_en": "Carol Adolph Lion Cachet",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L268",
+      "location": "第12章，`## · 尼德兰`第四段",
+      "sentence_summary": "设计师（1864—1945）；凡·韦斯林工作室三位负责人之一，曾在工业艺术学院受训。",
+      "description_zh": "源文括注「凯罗尔·阿道夫·莱恩·科柴特（Carol Adolph Lion Cachet, 1864—1945年）」，为三位负责设计师中的第二位；三人「都在库帕斯创建的工业艺术学院中接受过训练」。[S1，L268]",
+      "description_en": "Carol Adolph Lion Cachet (1864–1945), one of the three Van Wisselingh designers, trained at Cuypers's Rijksschool voor Kunstnijverheid.",
+      "source_context": "凡·韦斯林工作室三位负责人之一。",
+      "gaps": "源文未给个人作品、教育与生卒地。",
+      "confidence": "medium",
+      "relations_note": "与 `van-wisselingh-and-co`、`rijksschool-voor-kunstnijverheid`、`pjh-cuypers` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Carol Adolph Lion Cachet",
+          "span": "L268",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Carol Adolph Lion Cachet"
+        },
+        {
+          "name": "birth_death",
+          "value": "1864—1945年",
+          "span": "L268",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1864—1945年"
+        },
+        {
+          "name": "occupation",
+          "value": "新艺术风格设计师",
+          "span": "L268",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "工作室由三位明显与新艺术风格相关的设计师负责"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "凡·韦斯林公司工作室；工业艺术学院",
+          "span": "L268",
+          "claim": "源文给出两处机构关联。",
+          "scope": "basic_fact",
+          "quote": "凯罗尔·阿道夫·莱恩·科柴特（Carol Adolph Lion Cachet, 1864—1945年）"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "在库帕斯创建的工业艺术学院中接受训练",
+          "span": "L268",
+          "claim": "源文给出训练经历。",
+          "scope": "basic_fact",
+          "quote": "他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给个人作品、教育与生卒地",
+          "span": "L268",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "凯罗尔·阿道夫·莱恩·科柴特"
+        }
+      ]
+    },
+    {
+      "slug": "teodoor-nieuwenhuis",
+      "candidate_id": "teodoor-nieuwenhuis-person",
+      "type": "person",
+      "title": "泰多·威尔姆·纽文惠斯",
+      "name_en": "Teodoor Willem Nieuwenhuis",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L268",
+      "location": "第12章，`## · 尼德兰`第四段",
+      "sentence_summary": "设计师（1866—1951）；凡·韦斯林工作室三位负责人之一，曾在工业艺术学院受训。",
+      "description_zh": "源文括注「泰多·威尔姆·纽文惠斯（Teodoor Willem Nieuwenhuis, 1866—1951年）」，为三位负责设计师中的第三位；三人「都在库帕斯创建的工业艺术学院中接受过训练」。[S1，L268]",
+      "description_en": "Teodoor Willem Nieuwenhuis (1866–1951), third of the three Van Wisselingh designers, trained at Cuypers's Rijksschool.",
+      "source_context": "凡·韦斯林工作室三位负责人之一。",
+      "gaps": "源文未给个人作品、教育与生卒地。",
+      "confidence": "medium",
+      "relations_note": "与 `van-wisselingh-and-co`、`rijksschool-voor-kunstnijverheid`、`pjh-cuypers` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Teodoor Willem Nieuwenhuis",
+          "span": "L268",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Teodoor Willem Nieuwenhuis"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1951年",
+          "span": "L268",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1866—1951年"
+        },
+        {
+          "name": "occupation",
+          "value": "新艺术风格设计师",
+          "span": "L268",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "工作室由三位明显与新艺术风格相关的设计师负责"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "凡·韦斯林公司工作室；工业艺术学院",
+          "span": "L268",
+          "claim": "源文给出两处机构关联。",
+          "scope": "basic_fact",
+          "quote": "泰多·威尔姆·纽文惠斯（Teodoor Willem Nieuwenhuis, 1866—1951年）"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "在库帕斯创建的工业艺术学院中接受训练",
+          "span": "L268",
+          "claim": "源文给出训练经历。",
+          "scope": "basic_fact",
+          "quote": "他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给个人作品、教育与生卒地",
+          "span": "L268",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "泰多·威尔姆·纽文惠斯"
+        }
+      ]
+    },
+    {
+      "slug": "rijksschool-voor-kunstnijverheid",
+      "candidate_id": "rijksschool-voor-kunstnijverheid-institution",
+      "type": "institution",
+      "title": "工业艺术学院",
+      "name_en": "Rijksschool voor Kunstnijverheid",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L268",
+      "location": "第12章，`## · 尼德兰`第四段",
+      "sentence_summary": "库帕斯创建的学院；以维欧勒·勒·杜克的理性主义思想为基础，迪塞霍夫等三人在此受训。",
+      "description_zh": "源文记「他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练，当时国立博物馆（Rijksmuseum）正在建造之中」，并说「由于受库帕斯的影响，学院是以维欧勒·勒·杜克的理性主义思想为基础，在那里接受理性主义学习的新艺术风格设计师，后来又寻求解放他们自己」。[S1，L268]",
+      "description_en": "The Rijksschool voor Kunstnijverheid, founded by Cuypers and grounded in Viollet-le-Duc's rationalism, trained the three Van Wisselingh designers, who later sought to free themselves from it.",
+      "source_context": "把 `pjh-cuypers`、`eugene-viollet-le-duc`（A 批复用）与三位设计师串成教育链。",
+      "gaps": "源文未给创建年份、校址、学制、课程与教师名单。",
+      "confidence": "high",
+      "relations_note": "与 `pjh-cuypers`、`gerrit-willem-dijsselhof`、`lion-cachet`、`teodoor-nieuwenhuis` 在文字中互指；「创建／受训」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Rijksschool voor Kunstnijverheid",
+          "span": "L268",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Rijksschool voor Kunstnijverheid"
+        },
+        {
+          "name": "name_zh",
+          "value": "工业艺术学院",
+          "span": "L268",
+          "claim": "源文中文译名。",
+          "scope": "entity_identity_only",
+          "quote": "库帕斯创建的工业艺术学院"
+        },
+        {
+          "name": "institution_type",
+          "value": "工业艺术学院",
+          "span": "L268",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "工业艺术学院（Rijksschool voor Kunstnijverheid）"
+        },
+        {
+          "name": "functions",
+          "value": "以维欧勒·勒·杜克的理性主义思想为基础的训练",
+          "span": "L268",
+          "claim": "源文给出教学取向。",
+          "scope": "source_claim",
+          "quote": "由于受库帕斯的影响，学院是以维欧勒·勒·杜克的理性主义思想为基础"
+        },
+        {
+          "name": "associated_persons",
+          "value": "库帕斯创建；迪塞霍夫、科柴特、纽文惠斯在此受训",
+          "span": "L268",
+          "claim": "源文给出创建者与受训者。",
+          "scope": "basic_fact",
+          "quote": "他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练"
+        },
+        {
+          "name": "historical_context",
+          "value": "在那里接受理性主义学习的新艺术风格设计师，后来又寻求解放他们自己",
+          "span": "L268",
+          "claim": "源文给出后续转向。",
+          "scope": "source_claim",
+          "quote": "在那里接受理性主义学习的新艺术风格设计师，后来又寻求解放他们自己"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给创建年份、校址、学制、课程与教师名单",
+          "span": "L268",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "当时国立博物馆（Rijksmuseum）正在建造之中"
+        }
+      ]
+    },
+    {
+      "slug": "the-claims-of-decorative-art",
+      "candidate_id": "the-claims-of-decorative-art-publication",
+      "type": "publication",
+      "title": "《装饰艺术的主张》",
+      "name_en": "The Claims of Decorative Art",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L270、L278（L278 见 F 批互指）",
+      "location": "第12章，`## · 尼德兰`第五段；`## 书籍设计`第二段",
+      "sentence_summary": "瓦尔特·克兰著作，1894 年译成荷兰语；荷兰语版有装饰性木刻小插图与迪塞霍夫受蜡染启发的封面。",
+      "description_zh": "源文记「艺术与手工艺运动也对荷兰应用艺术产生了强烈影响，尤其是通过瓦尔特·克兰的《装饰艺术的主张》（The Claims of Decorative Art）一书」，并说「该书1894年被翻译成荷兰语，出版时有着装饰性木刻小插图和由迪塞霍夫（Dijsselhof）受蜡 染启发所设计的封面」。关于著者信息按史料层纪律不立 `author` 字段，克兰本人跨章复用。L278 另作「Clains of Decorative Art」（源文拼写不同），并列保留（见 F 批互指）。核心主张见源文「艺术家能够通过创造美的事物为一个新社会做出贡献」。[S1，L270]",
+      "description_en": "The Claims of Decorative Art by Walter Crane, translated into Dutch in 1894 with decorative woodcut vignettes and a batik-inspired cover by Dijsselhof; a major channel of Arts and Crafts influence on Dutch applied art.",
+      "source_context": "尼德兰段收束处，把英国艺术与手工艺运动与荷兰书籍设计连起来。",
+      "gaps": "源文未给出版社、出版地、页数、原版年份与版次；作者信息按史料层纪律只在文字中说明。",
+      "confidence": "high",
+      "relations_note": "与 `gerrit-willem-dijsselhof`、`batik`、`vank` 在文字中互指；著者不进内容层（CC-01 裁决 B），不硬凑边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Claims of Decorative Art",
+          "span": "L270",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "The Claims of Decorative Art"
+        },
+        {
+          "name": "publication_type",
+          "value": "书",
+          "span": "L270",
+          "claim": "源文用语「一书」。",
+          "scope": "basic_fact",
+          "quote": "（The Claims of Decorative Art）一书"
+        },
+        {
+          "name": "year",
+          "value": "1894年被翻译成荷兰语",
+          "span": "L270",
+          "claim": "源文给出译本年份。",
+          "scope": "basic_fact",
+          "quote": "该书1894年被翻译成荷兰语"
+        },
+        {
+          "name": "language",
+          "value": "荷兰语（1894 年译本）",
+          "span": "L270",
+          "claim": "源文给出译入语。",
+          "scope": "basic_fact",
+          "quote": "被翻译成荷兰语"
+        },
+        {
+          "name": "contents",
+          "value": "出版时有着装饰性木刻小插图和由迪塞霍夫（Dijsselhof）受蜡 染启发所设计的封面",
+          "span": "L270",
+          "claim": "源文给出装帧构成。",
+          "scope": "source_claim",
+          "quote": "出版时有着装饰性木刻小插图和由迪塞霍夫（Dijsselhof）受蜡 染启发所设计的封面"
+        },
+        {
+          "name": "core_arguments",
+          "value": "艺术家能够通过创造美的事物为一个新社会做出贡献",
+          "span": "L270",
+          "claim": "源文表述克兰的信念。",
+          "scope": "source_claim",
+          "quote": "艺术家能够通过创造美的事物为一个新社会做出贡献"
+        },
+        {
+          "name": "impact",
+          "value": "艺术与手工艺运动也通过此书对荷兰应用艺术产生了强烈影响",
+          "span": "L270",
+          "claim": "源文给出影响路径。",
+          "scope": "source_claim",
+          "quote": "艺术与手工艺运动也对荷兰应用艺术产生了强烈影响，尤其是通过瓦尔特·克兰的《装饰艺术的主张》"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给出版社、出版地、页数与原版年份；著者瓦尔特·克兰跨章复用，按 CC-01 裁决 B 不立 author 字段；L278 另作 Clains of Decorative Art，并列保留",
+          "span": "L270",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "瓦尔特·克兰的《装饰艺术的主张》"
+        }
+      ]
+    },
+    {
+      "slug": "vank",
+      "candidate_id": "vank-institution",
+      "type": "institution",
+      "title": "荷兰艺术与手工艺协会",
+      "name_en": "V.A.N.K.",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L270",
+      "location": "第12章，`## · 尼德兰`第五段",
+      "sentence_summary": "1904 年成立的协会；源文记其「同样推动了那场英国设计运动理想的扩散」。",
+      "description_zh": "源文括注「荷兰艺术与手工艺协会（V.A.N.K.）于1904年成立，同样推动了那场英国设计运动理想的扩散」。「那场英国设计运动」指同段前文的「艺术与手工艺运动」。缩写 V.A.N.K. 在源文中未展开，本卡不作全称还原。[S1，L270]",
+      "description_en": "V.A.N.K., the Dutch Arts and Crafts association founded in 1904, further spread the ideals of the British design movement in the Netherlands.",
+      "source_context": "尼德兰段末句，与 `the-claims-of-decorative-art` 同属英国影响的两条渠道。",
+      "gaps": "源文未给 V.A.N.K. 全称展开、会址、成员、章程与活动记录。",
+      "confidence": "medium",
+      "relations_note": "与 `the-claims-of-decorative-art` 在文字中互指；「推动扩散」谓词表无合适项，不硬凑边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "V.A.N.K.",
+          "span": "L270",
+          "claim": "源文括注缩写。",
+          "scope": "entity_identity_only",
+          "quote": "V.A.N.K."
+        },
+        {
+          "name": "name_zh",
+          "value": "荷兰艺术与手工艺协会",
+          "span": "L270",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "荷兰艺术与手工艺协会（V.A.N.K.）"
+        },
+        {
+          "name": "institution_type",
+          "value": "协会",
+          "span": "L270",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "荷兰艺术与手工艺协会"
+        },
+        {
+          "name": "founding_year",
+          "value": "1904年",
+          "span": "L270",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "于1904年成立"
+        },
+        {
+          "name": "functions",
+          "value": "推动了那场英国设计运动理想的扩散",
+          "span": "L270",
+          "claim": "源文给出作用。",
+          "scope": "source_claim",
+          "quote": "同样推动了那场英国设计运动理想的扩散"
+        },
+        {
+          "name": "historical_context",
+          "value": "艺术与手工艺运动对荷兰应用艺术产生强烈影响的组织渠道",
+          "span": "L270",
+          "claim": "由同段并列关系归纳。",
+          "scope": "interpretive_claim",
+          "quote": "艺术与手工艺运动也对荷兰应用艺术产生了强烈影响"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给缩写全称展开、会址、成员、章程与活动记录",
+          "span": "L270",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "V.A.N.K."
+        }
+      ]
+    }
+  ]
+}

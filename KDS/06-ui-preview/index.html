@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KDS 运行快照 · wdh-ch01</title>
+<style>
+  :root{--ink:#16181d;--muted:#6b7280;--line:#e6e8ec;--bg:#fff;--soft:#f7f8fa;--accent:#2f5d8a;--warn:#b45309}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:980px;margin:0 auto;padding:44px 28px 72px}
+  header{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:28px}
+  h1{font-size:23px;font-weight:650;margin:0 0 6px;letter-spacing:.2px}
+  .sub{color:var(--muted);font-size:13px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:24px 0 32px}
+  .card{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:var(--soft)}
+  .num{font-size:26px;font-weight:660;line-height:1.2;font-variant-numeric:tabular-nums}
+  .lbl{color:var(--muted);font-size:12px;margin-top:4px;letter-spacing:.3px}
+  h2{font-size:15px;font-weight:640;margin:34px 0 12px;padding-left:10px;border-left:3px solid var(--accent)}
+  table{border-collapse:collapse;width:100%;font-size:13.5px}
+  th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:560;font-size:12px;letter-spacing:.4px;background:var(--soft)}
+  td.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--muted)}
+  .bar{height:6px;border-radius:3px;background:var(--accent);opacity:.85}
+  .barwrap{display:flex;align-items:center;gap:10px}
+  .barwrap span{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px;min-width:26px}
+  .warn{border:1px solid #f0d9b5;background:#fdf6ec;border-radius:10px;padding:16px 18px;margin-top:14px}
+  .warn h3{margin:0 0 8px;font-size:13.5px;color:var(--warn);font-weight:640}
+  .warn li{font-size:13.5px;margin:5px 0}
+  ul{padding-left:18px;margin:8px 0}
+  .tree{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.8px;line-height:2;color:#2b2f36;
+        background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px 18px;overflow-x:auto;white-space:pre}
+  footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>KDS 运行快照</h1>
+  <div class="sub">依据《知识蒸馏系统搭建手册》九步流程 · 来源 wdh-ch01《世界设计史》I 第 1 章 史前时代（145 行）· 2026-12-03</div>
+</header>
+
+<div class="grid">
+  <div class="card"><div class="num">20</div><div class="lbl">知识元 KU</div></div>
+  <div class="card"><div class="num">101</div><div class="lbl">证据（9 列）</div></div>
+  <div class="card"><div class="num">101</div><div class="lbl">判读（负面 0）</div></div>
+  <div class="card"><div class="num">0</div><div class="lbl">机械错误</div></div>
+  <div class="card"><div class="num">26</div><div class="lbl">回归测试</div></div>
+  <div class="card"><div class="num">9</div><div class="lbl">关系边（全 C 层）</div></div>
+</div>
+
+<h2>类型分布</h2>
+<table>
+  <tr><th style="width:150px">类型</th><th style="width:90px">数量</th><th>占比</th></tr>
+  <tr><td>culture 文化</td><td>5</td><td><div class="barwrap"><div class="bar" style="width:100%"></div><span>25%</span></div></td></tr>
+  <tr><td>person 人物</td><td>7</td><td><div class="barwrap"><div class="bar" style="width:100%"></div><span>35%</span></div></td></tr>
+  <tr><td>place 地点</td><td>4</td><td><div class="barwrap"><div class="bar" style="width:80%"></div><span>20%</span></div></td></tr>
+  <tr><td>work 作品</td><td>2</td><td><div class="barwrap"><div class="bar" style="width:40%"></div><span>10%</span></div></td></tr>
+  <tr><td>procedure 工序</td><td>1</td><td><div class="barwrap"><div class="bar" style="width:20%"></div><span>5%</span></div></td></tr>
+  <tr><td>term 术语</td><td>1</td><td><div class="barwrap"><div class="bar" style="width:20%"></div><span>5%</span></div></td></tr>
+</table>
+
+<h2>知识元清单</h2>
+<table>
+  <tr><th style="width:38%">标题</th><th style="width:110px">类型</th><th style="width:120px">证据状态</th><th>定位</th></tr>
+  <tr><td>奥杜韦文化（Oldowan）</td><td>culture</td><td>source_backed</td><td class="mono">L38–L40</td></tr>
+  <tr><td>阿舍利文化（Acheulean）</td><td>culture</td><td>source_backed</td><td class="mono">L42–L46</td></tr>
+  <tr><td>莫斯特文化（Mousterian）</td><td>culture</td><td>source_backed</td><td class="mono">L75</td></tr>
+  <tr><td>奥瑞纳文化（Aurignacian）</td><td>culture</td><td>source_backed</td><td class="mono">L77</td></tr>
+  <tr><td>绳文文化（Jomon）</td><td>culture</td><td>source_backed</td><td class="mono">L106、L110</td></tr>
+  <tr><td>勒瓦卢瓦技术（Levallois technique）</td><td>procedure</td><td>source_backed</td><td class="mono">L75</td></tr>
+  <tr><td>候姆皋弓（Holmgaard bow）</td><td>work</td><td>source_backed</td><td class="mono">L79</td></tr>
+  <tr><td>兰代尔绿岩斧（Langdale greenstone axe）</td><td>work</td><td>source_backed</td><td class="mono">L89、L98</td></tr>
+  <tr><td>拉斯科洞窟（Lascaux）</td><td>place</td><td>source_backed</td><td class="mono">L116、L118</td></tr>
+  <tr><td>阿尔塔米拉洞窟（Altamira）</td><td>place</td><td>source_backed</td><td class="mono">L116、L118</td></tr>
+  <tr><td>兰代尔派克（Langdale Pike）</td><td>place</td><td>source_backed</td><td class="mono">L89、L98</td></tr>
+  <tr><td>阿杰尔高原（Tassili n'Ajjer）</td><td>place</td><td>source_backed</td><td class="mono">L126</td></tr>
+  <tr><td>三时代体系（three-age system）</td><td>term</td><td>source_backed</td><td class="mono">L16、L81、L83</td></tr>
+  <tr><td>托姆森（Jurgensen Thomsen）</td><td>person</td><td>source_backed</td><td class="mono">L81</td></tr>
+  <tr><td>丹尼尔·威尔逊（Daniel Wilson）</td><td>person</td><td>source_backed</td><td class="mono">L81</td></tr>
+  <tr><td>路易斯·利基（Louis Leakey）</td><td>person</td><td>source_backed</td><td class="mono">L38</td></tr>
+  <tr><td>克里斯托弗·斯特林格（Christopher Stringer）</td><td>person</td><td>source_backed</td><td class="mono">L30</td></tr>
+  <tr><td>米尔福德·沃尔波夫（Milford Wolpoff）</td><td>person</td><td>source_backed</td><td class="mono">L30</td></tr>
+  <tr><td>马雷克·科恩（Marek Kohn）</td><td>person</td><td>source_backed</td><td class="mono">L46</td></tr>
+  <tr><td>史蒂芬·米森（Steven Mithen）</td><td>person</td><td>source_backed</td><td class="mono">L46</td></tr>
+</table>
+
+<h2>关系（9 条边 · 全部经判读放行）</h2>
+<table>
+  <tr><th style="width:26%">主体</th><th style="width:150px">谓词</th><th style="width:26%">客体</th><th style="width:90px">出处</th><th>判读把握</th></tr>
+  <tr><td>莫斯特文化</td><td class="mono">derived_from 演变自</td><td>阿舍利文化</td><td class="mono">L75</td><td>直陈·端点概括</td></tr>
+  <tr><td>阿舍利文化</td><td class="mono">preceded_by 晚于</td><td>奥杜韦文化</td><td class="mono">L42</td><td>直陈·端点概括</td></tr>
+  <tr><td>勒瓦卢瓦技术</td><td class="mono">technique_of 工序</td><td>莫斯特文化</td><td class="mono">L75</td><td>直陈</td></tr>
+  <tr><td>路易斯·利基</td><td class="mono">discovered 发现</td><td>奥杜韦文化</td><td class="mono">L38</td><td>端点泛化</td></tr>
+  <tr><td>托姆森</td><td class="mono">formulated 总结</td><td>三时代体系</td><td class="mono">L81</td><td>定语推断</td></tr>
+  <tr><td>丹尼尔·威尔逊</td><td class="mono">based_on 依据</td><td>三时代体系</td><td class="mono">L81</td><td>直陈</td></tr>
+  <tr><td>丹尼尔·威尔逊</td><td class="mono">emulated 模仿</td><td>托姆森</td><td class="mono">L81</td><td>直陈·限陈列方式</td></tr>
+  <tr><td>兰代尔绿岩斧</td><td class="mono">produced_at 出产</td><td>兰代尔派克</td><td class="mono">图1.04</td><td>直陈（图注）</td></tr>
+  <tr><td>兰代尔派克</td><td class="mono">material_for 供料</td><td>兰代尔绿岩斧</td><td class="mono">L98</td><td>双句合读</td></tr>
+</table>
+
+<h2>谓词表分层（16 / 44）</h2>
+<table>
+  <tr><th style="width:190px">层</th><th style="width:70px">条数</th><th>权威来源</th></tr>
+  <tr><td class="mono">A_handbook_named</td><td>1</td><td>手册明文给出 ID 与 domain/range：<code>member_of</code></td></tr>
+  <tr><td class="mono">B_handbook_label</td><td>5</td><td>手册 §5.1 六个语义类别，ID 为受控转写：亲缘/师承/创作者/委托人/收藏</td></tr>
+  <tr><td class="mono">C_source_driven</td><td>10</td><td>手册未定义，由第 1 章真实文本驱动登记</td></tr>
+</table>
+<p class="sub" style="color:var(--muted);font-size:13px">本章 9 条边全在 C 层：这是考古学技术序列，关系为演变/工序/总结/依据/模仿/发现/出产/供料；A/B 层覆盖的亲缘/师承/创作者/委托人/收藏在本章无适用对象对。</p>
+
+<h2>知识结构（draft）</h2>
+<div class="tree">Domain  设计的发生：从工具制造到图像与器物
+├─ Dimension  时间框架与物质序列
+│   └─ Theme  技术演进如何被分期与分类
+│       ├─ Topic  石器工业的 Mode 序列            (5 KU)
+│       ├─ Topic  三时代体系的建立与传播          (3 KU)
+│       └─ Topic  武器/石器/容器的材料分化        (3 KU)
+└─ Dimension  造物意义的解释框架
+    └─ Theme  器物与图像的解释之争
+        ├─ Topic  现代人类起源的两种竞争理论      (2 KU)
+        ├─ Topic  手斧是实用工具还是象征展示      (3 KU)
+        └─ Topic  史前图像的地点与题材变化        (3 KU)</div>
+
+<h2>契约缺口</h2>
+<div class="warn">
+  <h3>下面几件事不是漏做，是做不了</h3>
+  <ul>
+    <li><b>谓词 16 / 44</b>：手册称有 44 条谓词，正文只给出 1 条具名（<code>member_of</code>）与 6 个语义类别。
+        本轮按三层登记 16 条，其余 28 条清单缺失，不得造名。</li>
+    <li><b>9 条边全为 C 层</b>：依赖来源驱动谓词。换学科来源须重新评估（手册 §8.5），A/B 层在本章 0 边。</li>
+    <li><b>3 条边是推断</b>（利基的端点泛化、托姆森的定语推断、兰代尔的双句合读），不得支撑强断言。</li>
+    <li><b>sub_type 全空</b>：受控子类表缺失（手册只给 institution 一组），填任何值都无法校验。</li>
+    <li>另：<code>named_after</code> 3 处实例卡在缺 place 卡；覆盖检查 skipped（缺 <code>content_list_v2.json</code>）；L12 跨栏丢字仍在只读快照里。</li>
+  </ul>
+</div>
+
+<footer>
+  由 05-scripts 生成数据，本页为静态快照，可能落后于 <code>03-knowledge/_index.json</code>。
+  完整过程见 <code>04-processing/reports/handbook-run-report.md</code>。
+</footer>
+
+</div>
+</body>
+</html>

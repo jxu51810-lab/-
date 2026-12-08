@@ -1,0 +1,1201 @@
+{
+  "batch": "2026-12-05-ch6-e",
+  "cards": [
+    {
+      "slug": "ottoman-empire",
+      "candidate_id": "ottoman-empire-polity",
+      "type": "polity",
+      "title": "奥斯曼帝国",
+      "name_en": "Ottoman Empire",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L642、L644、L646",
+      "location": "第6章，奥斯曼帝国，概述段落",
+      "sentence_summary": "奥斯曼帝国是15—16世纪世界最强国家之一，巅峰时版图覆盖东南欧、安纳托利亚大部、乌克兰中东部与含埃及的部分北非；1453年占君士坦丁堡并定都，伊斯兰教成为其行政、宗教、教育与金融组织的基础。",
+      "description_zh": "奥斯曼帝国是源文所述15世纪和16世纪世界上最强大的国家之一，部分原因是统治者在战争和武力征服中投入大量资源。其巅峰时期版图覆盖欧洲东南部安纳托利亚的大部分地区、乌克兰中东部大部分地区和包含埃及在内的部分北非地区；「奥斯曼」一词来自13世纪末建立该帝国的土耳其君主奥斯曼。扩张初期，奥斯曼与其臣子采用伊斯兰帝国的经济和社会机构设置，并融合拜占庭与中亚土耳其帝国的相应机构；1453年占领君士坦丁堡、改名伊斯坦布尔并定都，标志拜占庭帝国彻底瓦解。[S1，L642、L644]",
+      "description_en": "The Ottoman Empire, one of the most powerful states of the fifteenth and sixteenth centuries, at its height covered southeastern Europe, most of Anatolia, central-eastern Ukraine and parts of North Africa including Egypt; it took Constantinople in 1453, renamed it Istanbul and made it the capital, ending Byzantium, and made Islam the basis of its administrative, religious, educational and financial institutions. [S1, L642–L646]",
+      "source_context": "源文把奥斯曼与欧洲文艺复兴并列，说明两者的差异与可比性。",
+      "gaps": "源文未载帝国人口、行政层级与法律文本；版图为源文概述，无边界数据。",
+      "confidence": "high",
+      "relations_note": "与穆罕默德二世、苏莱曼为统治者关系，谓词表中无对应项（rulers 是字段而非谓词），未建边。",
+      "fields": [
+        {
+          "name": "polity_type",
+          "value": "帝国（源文称「奥斯曼帝国」）。",
+          "span": "L642",
+          "claim": "源文用「帝国」定位。",
+          "scope": "basic_fact",
+          "quote": "在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一"
+        },
+        {
+          "name": "territory",
+          "value": "巅峰时覆盖东南欧安纳托利亚大部、乌克兰中东部大部与含埃及的部分北非。",
+          "span": "L642",
+          "claim": "源文给出疆域概述。",
+          "scope": "source_claim",
+          "quote": "帝国版图覆盖了欧洲东南部安纳托利亚的大部分地区、乌克兰中东部大部分地区和包含埃及在内的部分北非地区"
+        },
+        {
+          "name": "historical_context",
+          "value": "1453年占君士坦丁堡、改名伊斯坦布尔并定都，拜占庭帝国彻底瓦解。",
+          "span": "L644",
+          "claim": "源文给出关键事件与后果。",
+          "scope": "source_claim",
+          "quote": "奥斯曼军队于1453年占领君士坦丁堡，将其改名为伊斯坦布尔并定都于此"
+        }
+      ]
+    },
+    {
+      "slug": "mehmed-ii",
+      "candidate_id": "mehmed-ii-person",
+      "type": "person",
+      "title": "穆罕默德二世",
+      "name_en": "Mehmed II",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L644、L648、L650",
+      "location": "第6章，奥斯曼帝国，苏丹段落",
+      "sentence_summary": "穆罕默德二世指挥1453年围攻君士坦丁堡，成为穆斯林世界最强大的君主；他减税招商、引进意大利工匠、招徕受迫害的犹太人，1465年建成托普卡皮宫殿。",
+      "description_zh": "穆罕默德二世是源文所述指挥围攻君士坦丁堡的苏丹，此举使他成为穆斯林世界最强大的君主（1453—1481年在位）。他的野心不止于征服，还试图在奥斯曼社会政治机构设置下重塑拜占庭帝国的荣耀。他最初的目标是通过对商人和工匠减税来促进伊斯坦布尔的工业和贸易复苏，把意大利工匠引进伊斯坦布尔，并推行特别措施吸引欧洲中部和西部持续遭受迫害的犹太人。[S1，L644、L648]",
+      "description_en": "Mehmed II commanded the 1453 siege of Constantinople, becoming the most powerful ruler in the Muslim world; he cut taxes on merchants and craftsmen to revive Istanbul's industry, brought in Italian craftsmen, attracted persecuted Jews, and built the Topkapi Palace in 1465. [S1, L644, L648]",
+      "source_context": "源文以穆罕默德二世说明奥斯曼的国家建设与经济政策。",
+      "gaps": "源文未载其生卒年（只给在位年）与具体法令。",
+      "confidence": "high",
+      "relations_note": "托普卡皮宫殿的营建关系：源文作「1465年建成的托普卡皮宫殿」，无委托动词，未建 commission 边。",
+      "fields": [
+        {
+          "name": "period",
+          "value": "1453—1481年在位。",
+          "span": "L650",
+          "claim": "源文括注在位年。",
+          "scope": "basic_fact",
+          "quote": "穆罕默德二世（1453—1481年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1453年攻占君士坦丁堡，成为穆斯林世界最强大的君主。",
+          "span": "L644",
+          "claim": "源文记其征服与地位。",
+          "scope": "source_claim",
+          "quote": "这使得指挥围攻君士坦丁堡的穆罕默德二世（Mehmed II）成了穆斯林世界最强大的君主"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "对商人与工匠减税、引进意大利工匠、吸引受迫害的犹太人。",
+          "span": "L648",
+          "claim": "源文列举其经济措施。",
+          "scope": "source_claim",
+          "quote": "穆罕默德最初的目标是通过对商人和工匠减税来促进伊斯坦布尔的工业和贸易复苏"
+        }
+      ]
+    },
+    {
+      "slug": "topkapi-palace",
+      "candidate_id": "topkapi-palace-work",
+      "type": "work",
+      "title": "托普卡皮宫殿",
+      "name_en": "Topkapi Palace",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L648",
+      "location": "第6章，奥斯曼帝国，宫殿段落",
+      "sentence_summary": "托普卡皮宫殿1465年建成，形似小型城池，有无数的房屋、庭院与花园，鼎盛时近四千人居住；其建造征用大量能工巧匠完成石工与木工，家具多委托法国工匠。",
+      "description_zh": "托普卡皮宫殿是源文所述穆罕默德二世最伟大的成就之一，1465年建成。这是一座宏伟的建筑，类似于一座小型城池，里面有无数的房屋、庭院和花园，鼎盛时期有接近四千人居住于此。与欧洲著名天主教堂或凯鲁万大清真寺一样，它征用了大量能工巧匠来完成石工、木工和其他基础建设工作；与凡尔赛宫的不同之处在于，路易十四成立自己的工厂生产宫殿家具与装饰品，而穆罕默德从中国进口大量陶瓷器、委托法国工匠生产大部分宫殿家具。[S1，L648]",
+      "description_en": "Topkapi Palace, completed in 1465, is described as a small city of courts, gardens and buildings housing nearly four thousand people, built by large numbers of skilled masons and carpenters; unlike Versailles, its furniture was largely commissioned from French craftsmen and its ceramics imported from China. [S1, L648]",
+      "source_context": "源文以宫殿说明奥斯曼宫廷的营建组织与跨地域采购。",
+      "gaps": "源文未载建筑面积、设计者与建造工期。",
+      "confidence": "high",
+      "relations_note": "委托关系对象为「法国工匠」（群体），无具名端点，commission 未建边。",
+      "fields": [
+        {
+          "name": "date",
+          "value": "1465年建成。",
+          "span": "L648",
+          "claim": "源文给出建成年份。",
+          "scope": "basic_fact",
+          "quote": "仅有1465年建成的托普卡皮宫殿（Topkapi Palace）"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "类似小型城池，有无数的房屋、庭院与花园，鼎盛时近四千人居住。",
+          "span": "L648",
+          "claim": "源文描述规模。",
+          "scope": "source_claim",
+          "quote": "这是一座宏伟的建筑，类似于一座小型城池，里面有无数的房屋、庭院和花园"
+        },
+        {
+          "name": "cultural_context",
+          "value": "征用大量能工巧匠完成石工与木工；陶瓷器自中国进口，家具多委托法国工匠。",
+          "span": "L648",
+          "claim": "源文说明建造与采购方式。",
+          "scope": "source_claim",
+          "quote": "委托法国工匠生产了大部分宫殿家具"
+        }
+      ]
+    },
+    {
+      "slug": "suleiman-the-magnificent",
+      "candidate_id": "suleiman-the-magnificent-person",
+      "type": "person",
+      "title": "苏莱曼大帝",
+      "name_en": "Suleiman the Magnificent",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L652、L654",
+      "location": "第6章，奥斯曼帝国，苏莱曼段落",
+      "sentence_summary": "苏莱曼（1520—1566）统治时帝国规模达顶峰，建成强大陆海军，形成「奥斯曼式」宫廷礼仪；他是艺术赞助者、诗人与金匠，资助皇家艺人团体 Ehl-i-Hiref。",
+      "description_zh": "苏莱曼是源文所述塞利姆一世之子（1520—1566年，又称苏莱曼大帝）。在其漫长统治时期内，帝国达到规模的顶峰，奥斯曼人建成强大的陆军和海军，形成被称为「奥斯曼式」的复杂宫廷礼仪；贸易商和工匠自发组成行会，设立质量和价格标准规范成员行为。他本人是艺术赞助者，还是一名诗人和金匠；在他的资助下，皇家艺人和工匠团体（Ehl-i-Hiref）在宫廷中繁盛起来，1526年左右的记录显示有40个团体、600多位成员，到17世纪人数达2,000人。[S1，L652、L654]",
+      "description_en": "Suleiman (1520–1566), under whom the empire peaked, built a powerful army and navy and a complex 'Ottoman' court ceremonial; a patron, poet and goldsmith, he supported the Ehl-i-Hiref corporate of royal craftsmen — 40 groups and over 600 members by 1526, rising to 2,000 in the seventeenth century. [S1, L652, L654]",
+      "source_context": "源文以苏莱曼说明奥斯曼宫廷工艺制度的鼎盛。",
+      "gaps": "源文未载其生卒年（只给在位年）、战役清单与建筑赞助细目。",
+      "confidence": "high",
+      "relations_note": "与 Ehl-i-Hiref 为资助关系，谓词表无对应项，未建边。",
+      "fields": [
+        {
+          "name": "period",
+          "value": "1520—1566年在位。",
+          "span": "L652",
+          "claim": "源文括注在位年。",
+          "scope": "basic_fact",
+          "quote": "苏莱曼（Suleiman, 1520—1566年，又称苏莱曼大帝）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "帝国规模达顶峰，建成强大陆海军，形成「奥斯曼式」宫廷礼仪。",
+          "span": "L652",
+          "claim": "源文说明其统治成就。",
+          "scope": "source_claim",
+          "quote": "帝国达到了规模的顶峰"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "艺术赞助者、诗人与金匠；资助皇家艺人团体 Ehl-i-Hiref。",
+          "span": "L654",
+          "claim": "源文说明其身份与赞助。",
+          "scope": "source_claim",
+          "quote": "苏莱曼是一位艺术赞助者，还是一名诗人和金匠"
+        }
+      ]
+    },
+    {
+      "slug": "ehl-i-hiref",
+      "candidate_id": "ehl-i-hiref-institution",
+      "type": "institution",
+      "title": "皇家艺人与工匠团体（Ehl-i-Hiref）",
+      "name_en": "Ehl-i-Hiref",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L654、L656",
+      "location": "第6章，奥斯曼帝国，宫廷工匠段落",
+      "sentence_summary": "Ehl-i-Hiref 是奥斯曼宫廷中的皇家艺人与工匠团体，与行会相互独立但都直接对苏莱曼负责；1526年约40个团体、600余成员，17世纪达2000人，成员含画师、装订师、书法家、珠宝工与金匠。",
+      "description_zh": "皇家艺人与工匠团体（Ehl-i-Hiref）是源文所述奥斯曼宫廷中繁盛的工匠组织。它们与工匠行会相互独立，但两者都对苏莱曼直接负责；苏莱曼会视察其工作，对杰出成就授予奖项。度过学徒期后，帝国最有天赋的艺人和工匠可在各自领域从学徒进阶到大师，并按季度获取工资。1526年左右的记录显示有40个团体、600多位成员，到17世纪人数达到2,000人；成员来自帝国各地区，包括画师、图书装订师、毛皮制作工、鞋匠、书法家、珠宝工和金匠。[S1，L654、L656]",
+      "description_en": "The Ehl-i-Hiref were the Ottoman palace corporates of royal artists and craftsmen, independent of the guilds but directly answerable to Suleiman, who inspected their work and gave awards; 40 groups with 600-plus members in 1526 grew to 2,000 by the seventeenth century, including painters, binders, calligraphers, jewellers and goldsmiths. [S1, L654, L656]",
+      "source_context": "源文以该团体说明宫廷工艺与行会工艺的双轨制。",
+      "gaps": "源文未载其设立年代、内部等级全貌与工资数额。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Ehl-i-Hiref（源文作「才艺人协会」的皇家艺人和工匠团体）。",
+          "span": "L654",
+          "claim": "源文给出名称与性质。",
+          "scope": "basic_fact",
+          "quote": "“才艺人协会”的许多皇家艺人和工匠团体（Ehl-i-Hiref）"
+        },
+        {
+          "name": "functions",
+          "value": "宫廷工艺生产；与行会独立但直接对苏丹负责，按季度发薪，学徒可升至大师。",
+          "span": "L654",
+          "claim": "源文说明组织与晋升制度。",
+          "scope": "source_claim",
+          "quote": "这些团体与工匠行会相互独立，但两者都对苏莱曼直接负责"
+        },
+        {
+          "name": "active_period",
+          "value": "1526年左右 40 个团体、600 余成员；17 世纪达 2,000 人。",
+          "span": "L654",
+          "claim": "源文给出规模变化。",
+          "scope": "source_claim",
+          "quote": "1526年左右的记录显示有40个团体，包含了600多位成员，到了17世纪，人数达到了2,000人"
+        }
+      ]
+    },
+    {
+      "slug": "saz-style",
+      "candidate_id": "saz-style-term",
+      "type": "term",
+      "title": "萨兹风格（saz）",
+      "name_en": "saz style",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L658",
+      "location": "第6章，奥斯曼帝国，装饰风格段落",
+      "sentence_summary": "萨兹风格是16世纪早期由巴格达画家沙阿·库鲁创造的装饰风格，受中国与亚洲内陆影响，表现神话鸟兽被大花长叶植物包裹，画法逼真；后出现在伊兹尼克瓷砖上。",
+      "description_zh": "萨兹风格（saz）是源文所述一种16世纪早期精美的装饰风格，由巴格达一位名叫沙阿·库鲁的画家创造。它来自一类绘画作品，受中国和亚洲内陆的影响；其装饰表现的是神话鸟兽被一种大花朵长叶子的植物所包裹的内容，绘画表现力非常逼真。在沙阿·库鲁时代，尽管伊兹尼克陶工创造出与皇家装饰工完全不同的风格，saz 风格还是出现在了伊兹尼克瓷砖上。[S1，L658]",
+      "description_en": "The saz style, created in Baghdad by Sah Kulu in the early sixteenth century, draws on Chinese and Inner Asian models, wrapping mythical birds and beasts in large flowered leaves with great naturalism, and later appears on Iznik tiles. [S1, L658]",
+      "source_context": "源文以萨兹说明奥斯曼装饰语汇的来源与扩散。",
+      "gaps": "源文未载技法细节、代表作品与延续时间。",
+      "confidence": "high",
+      "relations_note": "沙阿·库鲁→萨兹风格为创造关系，但 creation 的 range 不含 term，未建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "saz",
+          "span": "L658",
+          "claim": "源文给出名称。",
+          "scope": "basic_fact",
+          "quote": "一种被称为“saz”的16世纪早期精美的装饰风格"
+        },
+        {
+          "name": "definition",
+          "value": "以神话鸟兽被大花长叶植物包裹为母题、表现逼真的装饰风格。",
+          "span": "L658",
+          "claim": "源文描述母题。",
+          "scope": "source_claim",
+          "quote": "其装饰表现的是神话鸟兽被一种大花朵长叶子的植物所包裹的内容"
+        },
+        {
+          "name": "historical_context",
+          "value": "受中国和亚洲内陆影响；后出现在伊兹尼克瓷砖上。",
+          "span": "L658",
+          "claim": "源文说明来源与扩散。",
+          "scope": "source_claim",
+          "quote": "“saz”风格来自一类绘画作品，受中国和亚洲内陆的影响"
+        }
+      ]
+    },
+    {
+      "slug": "sah-kulu",
+      "candidate_id": "sah-kulu-person",
+      "type": "person",
+      "title": "沙阿·库鲁",
+      "name_en": "Sah Kulu",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L658",
+      "location": "第6章，奥斯曼帝国，装饰风格段落",
+      "sentence_summary": "沙阿·库鲁（生卒年不详）是巴格达画家，创造萨兹风格；约1520年入画室，1545年成为首席画师，工作至约1555年。",
+      "description_zh": "沙阿·库鲁是源文所述巴格达的一位画家（生卒年不详），萨兹风格的创造者。1520年左右他进入了画室，1545年成为首席画师，并在那里工作到了1555年左右。[S1，L658]",
+      "description_en": "Sah Kulu (dates unknown), a painter from Baghdad, created the saz style; he entered the palace workshop around 1520, became chief painter in 1545 and worked there until about 1555. [S1, L658]",
+      "source_context": "源文以他说明萨兹风格的作者与宫廷职位。",
+      "gaps": "源文未载其出生地与作品清单。",
+      "confidence": "medium",
+      "relations_note": "与萨兹风格的创造关系无对应谓词（creation range 不含 term），未建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "画家，后为宫廷首席画师。",
+          "span": "L658",
+          "claim": "源文标注其身份与升迁。",
+          "scope": "basic_fact",
+          "quote": "巴格达一位名叫沙阿·库鲁（Sah Kulu，生卒年不详）的 画家创造"
+        },
+        {
+          "name": "major_contributions",
+          "value": "创造萨兹（saz）装饰风格。",
+          "span": "L658",
+          "claim": "源文把该风格归于他。",
+          "scope": "source_claim",
+          "quote": "这种风格由巴格达一位名叫沙阿·库鲁"
+        }
+      ]
+    },
+    {
+      "slug": "kara-memi",
+      "candidate_id": "kara-memi-person",
+      "type": "person",
+      "title": "卡拉·梅米",
+      "name_en": "Kara Memi",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L658",
+      "location": "第6章，奥斯曼帝国，装饰风格段落",
+      "sentence_summary": "卡拉·梅米（1520—1566）是库鲁的徒弟，16世纪40年代创造以郁金香、玫瑰与风信子为主的花卉装饰风格，成为奥斯曼帝国装饰的主要主题。",
+      "description_zh": "卡拉·梅米是源文所述库鲁的徒弟（1520—1566年）。他在16世纪40年代创造了另一种装饰风格，以花朵为主要表现形式，包括郁金香、玫瑰和风信子，并成了奥斯曼帝国装饰的主要主题。[S1，L658]",
+      "description_en": "Kara Memi (1520–1566), Sah Kulu's pupil, created in the 1540s a floral style built on tulips, roses and hyacinths that became the dominant Ottoman decorative motif. [S1, L658]",
+      "source_context": "源文以他说明花卉母题的确立。",
+      "gaps": "源文未载其作品与在画室的职位。",
+      "confidence": "medium",
+      "relations_note": "与库鲁为师承关系，源文作「徒弟」，可建 mentorship 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1520—1566年",
+          "span": "L658",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "卡拉·梅米（Kara Memi, 1520—1566年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "16世纪40年代创造以郁金香、玫瑰、风信子为主的花卉装饰风格。",
+          "span": "L658",
+          "claim": "源文说明其风格与年代。",
+          "scope": "source_claim",
+          "quote": "他以花朵为主要表现形式，包括郁金香、玫瑰和风信子"
+        }
+      ]
+    },
+    {
+      "slug": "iznik-tiles",
+      "candidate_id": "iznik-tiles-term",
+      "type": "term",
+      "title": "伊兹尼克瓷砖",
+      "name_en": "Iznik tiles",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L662",
+      "location": "第6章，奥斯曼帝国，伊兹尼克段落，图 6.14",
+      "sentence_summary": "伊兹尼克瓷砖产自安纳托利亚小镇伊兹尼克，16世纪因陶瓷与搪瓷闻名；塞利姆一世派七百工匠开发本土陶瓷，色从松绿到绿、珊瑚红与硬蓝，图案含几何与宫廷花卉。",
+      "description_zh": "伊兹尼克瓷砖是源文所述16世纪安纳托利亚小镇伊兹尼克的陶瓷与搪瓷产品。小镇受到塞利姆一世青睐，他将七百位工匠送往伊斯坦布尔和伊兹尼克开发本土陶瓷，以与皇室精英喜爱的中国和波斯陶瓷竞争。其风格使用几种华美亮丽的颜色，从松绿色到后来的绿色，再到珊瑚红和硬蓝色；图案包括几何花纹与宫廷风格中借鉴的花朵图形（图6.14）。随着为宫殿、清真寺和大型建筑大量生产，其规模随之扩大，在1609至1616年建成的苏丹艾哈迈德清真寺中尤为显眼。[S1，L662]",
+      "description_en": "Iznik tiles are the ceramics of the Anatolian town of Iznik, which Selim I promoted by sending 700 craftsmen to develop local wares; their palette runs from pine green to green, coral red and hard blue, with geometric and courtly floral patterns, and they are prominent in the Sultan Ahmed Mosque of 1609–1616. [S1, L662]",
+      "source_context": "源文以伊兹尼克说明奥斯曼建筑装饰的产能与衰落。",
+      "gaps": "源文未载工艺配方、尺寸与产量数据。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "安纳托利亚伊兹尼克镇所产陶瓷与搪瓷制品，16世纪闻名。",
+          "span": "L662",
+          "claim": "源文给出产地与时期。",
+          "scope": "source_claim",
+          "quote": "一座位于安纳托利亚的小镇伊兹尼克（Iznik）因其陶瓷和搪瓷产品而闻名于世"
+        },
+        {
+          "name": "characteristics",
+          "value": "松绿、绿、珊瑚红与硬蓝等亮丽色彩，图案含几何花纹与宫廷花卉。",
+          "span": "L662",
+          "claim": "源文描述色彩与图案。",
+          "scope": "source_claim",
+          "quote": "从开始的松绿色到后来的绿色，再到珊瑚红和硬蓝色"
+        },
+        {
+          "name": "examples",
+          "value": "1609—1616年建成的伊斯坦布尔苏丹艾哈迈德清真寺。",
+          "span": "L662",
+          "claim": "源文举出建筑实例。",
+          "scope": "source_claim",
+          "quote": "伊兹尼克瓷砖在1609至1616年建成的宏伟的伊斯坦布尔苏丹艾哈迈德（Ahmed）清真寺中尤为显眼"
+        }
+      ]
+    },
+    {
+      "slug": "murassa",
+      "candidate_id": "murassa-term",
+      "type": "term",
+      "title": "穆拉萨（murassa，宝石镶嵌）",
+      "name_en": "murassa",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L676",
+      "location": "第6章，奥斯曼帝国，金属工艺段落",
+      "sentence_summary": "穆拉萨是16世纪中期奥斯曼金工形成的宝石镶嵌风格，把贵重宝石嵌在宝剑、匕首、书籍以及陶器与水晶表面。",
+      "description_zh": "穆拉萨（murassa，珍贵宝石装饰）是源文所述16世纪中期奥斯曼帝国金工形成的自身风格的代表性物件类型。工匠运用镶嵌技术，将价值连城的宝石嵌在宝剑、匕首、书籍以及陶器和水晶的表面上。源文指出，奥斯曼在巴尔干的征服为其带来珍稀金属资源与精通金属加工的工匠，击败马木路克所得战利品亦有类似的压模装饰与凹雕技术。[S1，L676]",
+      "description_en": "Murassa (precious-stone ornament) is the Ottoman goldsmithing style formed by the mid-sixteenth century, setting valuable stones into swords, daggers, books, ceramics and crystal. [S1, L676]",
+      "source_context": "源文以穆拉萨说明奥斯曼金属工艺风格的形成。",
+      "gaps": "源文未载具体器物、宝石种类与工艺步骤。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "murassa（源文括注「珍贵宝石装饰」）。",
+          "span": "L676",
+          "claim": "源文给出名称与释义。",
+          "scope": "basic_fact",
+          "quote": "一种叫作“murassa”（珍贵宝石装饰）的物件"
+        },
+        {
+          "name": "definition",
+          "value": "把贵重宝石镶嵌在宝剑、匕首、书籍、陶器与水晶表面的装饰工艺。",
+          "span": "L676",
+          "claim": "源文说明镶嵌对象。",
+          "scope": "source_claim",
+          "quote": "工匠运用镶嵌技术将价值连城的宝石嵌在宝剑、匕首、书籍以及陶器和水晶的表面上"
+        }
+      ]
+    },
+    {
+      "slug": "brazier",
+      "candidate_id": "brazier-term",
+      "type": "term",
+      "title": "火盆（苏雷曼尼亚火盆）",
+      "name_en": "brazier",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L678",
+      "location": "第6章，奥斯曼帝国，金属工艺段落",
+      "sentence_summary": "火盆是以铜、黄铜等制成的小型火炉，用于取暖或做饭；土耳其人将其改进为重要加热工具，伊斯坦布尔苏雷曼尼亚清真寺周边为锻造工坊区，产品称「苏雷曼尼亚火盆」。",
+      "description_zh": "火盆是源文所述普通百姓和贵族都要使用的一件金属制品，由铜、黄铜或其他金属材质制成，用于燃烧煤炭给房屋加热或做饭。虽然火盆由阿拉伯人最早使用，但土耳其人将其改进成一种重要的加热工具。在奥斯曼帝国时期，伊斯坦布尔的苏雷曼尼亚清真寺周围地区曾是锻造金属的工坊聚集区，生产出高质量金属制品与火盆并传播到帝国各处；因其工艺与外观被称为「苏雷曼尼亚火盆」，最常见的形制是四足、钟形盖子的圆身低火盆，另有六角形或八角形盆身。[S1，L678]",
+      "description_en": "The brazier is the copper or brass portable stove used for heating and cooking; the Ottomans developed it into an important heating tool, and those made around the Süleymaniye mosque in Istanbul were called 'Süleymaniye braziers', most commonly round-bodied with four feet and a bell lid, also hexagonal or octagonal. [S1, L678]",
+      "source_context": "源文以火盆说明奥斯曼金属日用品的地域品牌。",
+      "gaps": "源文未载尺寸、重量与产量。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "以铜、黄铜或其他金属制成的小型火炉，用于取暖或做饭。",
+          "span": "L678",
+          "claim": "源文给出形制与用途。",
+          "scope": "source_claim",
+          "quote": "它是由铜、黄铜或其他金属材质制成的小型火炉"
+        },
+        {
+          "name": "characteristics",
+          "value": "最常见为四足、钟形盖子的圆身低火盆，另有六角或八角盆身。",
+          "span": "L678",
+          "claim": "源文描述主要形制。",
+          "scope": "source_claim",
+          "quote": "最常见的产品是有四只脚、钟形盖子的圆身低火盆"
+        },
+        {
+          "name": "historical_context",
+          "value": "阿拉伯人最早使用，土耳其人改进；伊斯坦布尔苏雷曼尼亚清真寺周边为锻造工坊区。",
+          "span": "L678",
+          "claim": "源文说明来源与产地。",
+          "scope": "source_claim",
+          "quote": "虽然火盆是由阿拉伯人最早使用的，但是土耳其人将其改进成了一种重要的加热工具"
+        }
+      ]
+    },
+    {
+      "slug": "yatagan",
+      "candidate_id": "yatagan-work",
+      "type": "work",
+      "title": "亚塔安弯刀",
+      "name_en": "Yatagan",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L682",
+      "location": "第6章，奥斯曼帝国，武器段落，图 6.15",
+      "sentence_summary": "亚塔安弯刀是奥斯曼刀剑代表，具有轻弧线刀刃，刀柄用骨骼或象牙制造；经典外形在巴耶济德与苏莱曼一世时期形成，变得更短更直，刀刃常题字装饰。",
+      "description_zh": "亚塔安弯刀是源文所述奥斯曼人在15和16世纪制造的刀剑代表（图6.15），具有一种轻弧线刀刃，其刀柄由骨骼或象牙制造。这种刀剑的经典外形在巴耶济德和苏莱曼一世统治时期形成，并且变得更短、更直；工匠们通常在刀刃上题字装饰，或使用具有时代代表性的图案，这与「saz」风格的变迁类似。图注称其为「出自苏莱曼大帝宫廷」。[S1，L682]",
+      "description_en": "The yatagan, the Ottoman sword type of the fifteenth and sixteenth centuries, has a lightly curved blade and a hilt of bone or ivory; its classic form took shape under Bayezid and Suleiman, becoming shorter and straighter, with inscriptions or period ornament on the blade. [S1, L682]",
+      "source_context": "源文以弯刀说明奥斯曼武器制造的水平。",
+      "gaps": "源文未载具体尺寸、钢材与制作工坊；图注称出自苏莱曼宫廷，正文未言明。",
+      "confidence": "medium",
+      "relations_note": "无具名制作者，未建 creation 边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "亚塔安弯刀（Yatagan）",
+          "span": "L688",
+          "claim": "图注给出名称。",
+          "scope": "basic_fact",
+          "quote": "亚塔安湾刀（Yatagan）"
+        },
+        {
+          "name": "material_medium",
+          "value": "轻弧线刀刃；刀柄由骨骼或象牙制造。",
+          "span": "L682",
+          "claim": "源文说明材料。",
+          "scope": "source_claim",
+          "quote": "其刀柄由骨骼或象牙制造"
+        },
+        {
+          "name": "visual_features",
+          "value": "经典外形在巴耶济德与苏莱曼一世时期形成，变得更短、更直，刀刃常题字。",
+          "span": "L682",
+          "claim": "源文说明形制演变。",
+          "scope": "source_claim",
+          "quote": "这种刀剑的经典外形在巴耶济德和苏莱 曼一世统治时期形成，并且变得更短、更直"
+        }
+      ]
+    },
+    {
+      "slug": "orban",
+      "candidate_id": "orban-person",
+      "type": "person",
+      "title": "奥班",
+      "name_en": "Orban",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L692、L694",
+      "location": "第6章，奥斯曼帝国，火炮段落",
+      "sentence_summary": "奥班（卒于1453）是匈牙利加农炮工匠，铸造了「大土耳其射石炮」并效忠穆罕默德二世；他最初为康斯坦丁国王效力但被回绝。",
+      "description_zh": "奥班是源文所述匈牙利加农炮工匠（出生年不详—1453年），铸造了「大土耳其射石炮」，效忠于穆罕默德二世。他制造的大炮和其他较小的大炮帮助穆罕默德攻破君士坦丁堡的城墙，并最终埋葬了拜占庭帝国。具有讽刺意味的是，奥班最初为康斯坦丁国王效力，而国王却因费用问题回绝了他。[S1，L692、L694]",
+      "description_en": "Orban (d. 1453), a Hungarian cannon founder, cast the Great Turkish Bombard for Mehmed II; his guns helped breach the walls of Constantinople, ironically after Constantine had declined his services over cost. [S1, L692, L694]",
+      "source_context": "源文以奥班说明火炮技术与雇佣工匠的流动。",
+      "gaps": "源文未载其出生地、铸造工场与其它火炮。",
+      "confidence": "medium",
+      "relations_note": "奥班→大土耳其射石炮可建 creation 边（源文「铸造了这门大炮」）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "出生年不详—1453年",
+          "span": "L692",
+          "claim": "源文括注生卒年（跨 L692/L694 断行）。",
+          "scope": "basic_fact",
+          "quote": "奥班（Orban，出生年不详一"
+        },
+        {
+          "name": "occupation",
+          "value": "匈牙利加农炮工匠。",
+          "span": "L692",
+          "claim": "源文标注身份与国别。",
+          "scope": "basic_fact",
+          "quote": "一位匈牙利加农炮工匠奥班"
+        },
+        {
+          "name": "major_contributions",
+          "value": "铸造大土耳其射石炮，帮助穆罕默德二世攻破君士坦丁堡城墙。",
+          "span": "L694",
+          "claim": "源文说明其火炮的战果。",
+          "scope": "source_claim",
+          "quote": "奥班制造的这门炮和其他较小的大炮帮助穆罕默德攻破了君士但丁堡的城墙"
+        }
+      ]
+    },
+    {
+      "slug": "great-turkish-bombard",
+      "candidate_id": "great-turkish-bombard-work",
+      "type": "work",
+      "title": "大土耳其射石炮",
+      "name_en": "Great Turkish Bombard",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L692",
+      "location": "第6章，奥斯曼帝国，火炮段落",
+      "sentence_summary": "大土耳其射石炮是长27英尺（约8.23米）的加农炮，可发射1,000磅（约454公斤）石弹，用于攻城，由奥班铸造并效忠穆罕默德二世。",
+      "description_zh": "大土耳其射石炮是源文所述奥斯曼加农炮中最大的一门：长达27英尺（长约8.23米），可以发射1,000磅重（约454公斤）的石质炮弹。它主要用于攻城战役，由匈牙利工匠奥班铸造，效忠于穆罕默德二世；这门炮和其他较小的大炮帮助穆罕默德攻破君士坦丁堡城墙。[S1，L692、L694]",
+      "description_en": "The Great Turkish Bombard is the largest Ottoman cannon described: 27 feet (about 8.23 m) long, firing a 1,000-pound (about 454 kg) stone ball, cast by Orban for Mehmed II and used to breach the walls of Constantinople. [S1, L692, L694]",
+      "source_context": "源文以它说明奥斯曼攻城火器的规模。",
+      "gaps": "源文未载口径、重量、射程与现存情况。",
+      "confidence": "high",
+      "relations_note": "creator 为奥班，可建 creation 边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "大土耳其射石炮（Great Turkish Bombard）",
+          "span": "L692",
+          "claim": "源文给出英文名。",
+          "scope": "basic_fact",
+          "quote": "“大土耳其射石炮”（Great Turkish Bombard）"
+        },
+        {
+          "name": "dimensions",
+          "value": "长27英尺（约8.23米）；可发射1,000磅（约454公斤）石弹。",
+          "span": "L692",
+          "claim": "源文给出尺寸与弹重。",
+          "scope": "basic_fact",
+          "quote": "这是一门长达27英尺（长约8.23米）的加农炮，可以发射1,000磅重（约454公斤）的石质炮弹"
+        },
+        {
+          "name": "cultural_context",
+          "value": "主要用于攻城战役；由奥班铸造，助穆罕默德二世破君士坦丁堡城墙。",
+          "span": "L692",
+          "claim": "源文说明用途与战果。",
+          "scope": "source_claim",
+          "quote": "奥斯曼人的加农炮和射石炮体型巨大，主要用于攻城战役中"
+        }
+      ]
+    },
+    {
+      "slug": "tophane-foundry",
+      "candidate_id": "tophane-foundry-institution",
+      "type": "institution",
+      "title": "托普哈内铸造厂",
+      "name_en": "Tophane foundry",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L694",
+      "location": "第6章，奥斯曼帝国，火炮铸造段落",
+      "sentence_summary": "托普哈内铸造厂是伊斯坦布尔最著名的加农炮铸造厂，制造各种尺寸的大炮，1562年制造1,012支火枪。",
+      "description_zh": "托普哈内铸造厂是源文所述穆罕默德为制造铜质大炮和石质炮弹而建造的众多加农炮铸造厂中最著名的一座，位于伊斯坦布尔。它制造了各种尺寸的大炮，并于1562年制造了1,012支火枪。[S1，L694]",
+      "description_en": "The Tophane foundry in Istanbul, the best known of Mehmed's cannon foundries, cast guns of all sizes and in 1562 produced 1,012 muskets. [S1, L694]",
+      "source_context": "源文以铸造厂说明奥斯曼军工的产能。",
+      "gaps": "源文未载建厂年份、炉数与工匠人数。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "location",
+          "value": "伊斯坦布尔。",
+          "span": "L694",
+          "claim": "源文给出所在地。",
+          "scope": "basic_fact",
+          "quote": "其中最著名的是伊斯坦布尔的托普哈内（Tophane）铸造厂"
+        },
+        {
+          "name": "functions",
+          "value": "制造各种尺寸的大炮；1562年制造1,012支火枪。",
+          "span": "L694",
+          "claim": "源文给出产品与产量。",
+          "scope": "source_claim",
+          "quote": "它制造了各种尺寸的大炮，并于1562年制造了1,012支火枪"
+        }
+      ]
+    },
+    {
+      "slug": "light-galley",
+      "candidate_id": "light-galley-term",
+      "type": "term",
+      "title": "地中海轻帆船",
+      "name_en": "light galley (kadirga)",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L696、L708",
+      "location": "第6章，奥斯曼帝国，船舶段落，图 6.16",
+      "sentence_summary": "地中海轻帆船是伊斯坦布尔最常见的船只，载人穿越金角湾与博斯普鲁斯海峡；小型一双桨载数人，大型三至四双桨载50—60人，皇家用十六双桨并饰楼阁与镀金破浪神。",
+      "description_zh": "地中海轻帆船是源文所述伊斯坦布尔最常见的船只，载着人们穿越金角湾和博斯普鲁斯海峡（图6.16）。小型船配备一双桨，只能载几名乘客；大型船配备三双或四双桨，可装载50到60名乘客；在海况较差时，这些船可以抬起船首船尾缓冲海浪。皇家使用的地中海轻帆船体型更大，配备十六双桨，船尾有装饰华丽的楼阁，船首镀金并装饰有破浪神，一般是张开双翅的鹰。[S1，L696]",
+      "description_en": "The light galley was Istanbul's commonest craft, ferrying people across the Golden Horn and the Bosporus: one pair of oars for a few passengers, three or four pairs for 50–60, and sixteen pairs for the royal barge with its gilded prow figure of a spread-winged eagle. [S1, L696]",
+      "source_context": "源文以它说明奥斯曼的城市水上交通与船型分级。",
+      "gaps": "源文未载船长、吃水与「kadirga」等土耳其语名称；图注年代作 1877，晚于本章主体时段。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "伊斯坦布尔最常见的船只，载人穿越金角湾与博斯普鲁斯海峡。",
+          "span": "L696",
+          "claim": "源文给出用途。",
+          "scope": "source_claim",
+          "quote": "地中海轻帆船是一种在伊斯坦布尔最常见的船 只"
+        },
+        {
+          "name": "characteristics",
+          "value": "小型一双桨载数人；大型三至四双桨载50—60人；皇家用十六双桨，饰楼阁与镀金破浪神。",
+          "span": "L696",
+          "claim": "源文给出分级与技术特征。",
+          "scope": "source_claim",
+          "quote": "小型的地中海轻帆船配备了一双桨，只能载几名乘客"
+        }
+      ]
+    },
+    {
+      "slug": "naval-engineers-school",
+      "candidate_id": "naval-engineers-school-institution",
+      "type": "institution",
+      "title": "皇家海军工程学校",
+      "name_en": "Naval Engineers School",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L708",
+      "location": "第6章，奥斯曼帝国，造船段落",
+      "sentence_summary": "皇家海军工程学校由苏丹穆斯塔法三世1773年成立，培养造船师与制图师，促进奥斯曼船舶设计的改良。",
+      "description_zh": "皇家海军工程学校是源文所述苏丹穆斯塔法三世于1773年成立的机构，致力于培养造船师和制图师，促进了奥斯曼船舶设计的改良。[S1，L708]",
+      "description_en": "The Naval Engineers School, founded by Sultan Mustafa III in 1773, trained shipwrights and draughtsmen and improved Ottoman ship design. [S1, L708]",
+      "source_context": "源文以该校说明奥斯曼造船在18世纪的技术转向。",
+      "gaps": "源文未载校址、课程与毕业生人数。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1773年。",
+          "span": "L708",
+          "claim": "源文给出成立年与创办人。",
+          "scope": "basic_fact",
+          "quote": "苏丹·穆斯塔法三世（Sultan Mustafa III）于1773年成立了皇家海军工程学校（Naval Engineers School）"
+        },
+        {
+          "name": "functions",
+          "value": "培养造船师和制图师，促进船舶设计改良。",
+          "span": "L708",
+          "claim": "源文说明其职能与作用。",
+          "scope": "source_claim",
+          "quote": "致力于培养造船师和制图师，促进了奥斯曼船舶设计的改良"
+        }
+      ]
+    },
+    {
+      "slug": "diwani-script",
+      "candidate_id": "diwani-script-term",
+      "type": "term",
+      "title": "迪瓦尼体",
+      "name_en": "Diwani",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L712",
+      "location": "第6章，奥斯曼帝国，书法段落",
+      "sentence_summary": "迪瓦尼是15世纪晚期到17世纪早期发展起来的奥斯曼草体字，由胡萨姆·卢米发明，因用于苏丹内阁公文而得名，分 Riq'a Diwani 与 Jeli Diwani 两体。",
+      "description_zh": "迪瓦尼是源文所述奥斯曼帝国手稿使用的草体字，15世纪晚期到17世纪早期发展起来，由胡萨姆·卢米发明，并在苏莱曼大帝统治时期流行开来。它很可能因在苏丹的「迪瓦尼」（内阁、顾问）中广泛使用而得名，他们在所有公文命令和决议中都使用这种字体。「Riq'a Diwani」笔画横平竖直、无多余装饰；「Jeli Diwani」装饰性更浓，字体在一个图形中相互交错书写；因其书写困难，在《古兰经》复制中不受待见，但因不易伪造而用于官方公文。[S1，L712]",
+      "description_en": "Diwani is the Ottoman cursive developed between the late fifteenth and early seventeenth centuries by Husam Rumi and current under Suleiman, probably named after the sultan's divan whose edicts used it; Riq'a Diwani is plain, Jeli Diwani more ornamental and interlocked in figures, and its difficulty made it useful against forgery. [S1, L712]",
+      "source_context": "源文以迪瓦尼说明书法在奥斯曼行政中的地位。",
+      "gaps": "源文未载字体谱系、书写工具与书写规范。",
+      "confidence": "high",
+      "relations_note": "胡萨姆·卢米→迪瓦尼为发明关系，creation 的 range 不含 term，未建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Diwani（源文汉译「迪瓦尼」）。",
+          "span": "L712",
+          "claim": "源文给出名称。",
+          "scope": "basic_fact",
+          "quote": "奥斯曼帝国的手稿被称为“迪瓦尼”（Diwani）"
+        },
+        {
+          "name": "proposed_by",
+          "value": "由胡萨姆·卢米发明，苏莱曼大帝统治时期流行。",
+          "span": "L712",
+          "claim": "源文给出发明者与流行期。",
+          "scope": "source_claim",
+          "quote": "由胡萨姆·卢米（Husam Rumi，生卒年不详）发明"
+        },
+        {
+          "name": "narrower_terms",
+          "value": "Riq'a Diwani（笔画横平竖直、无装饰）与 Jeli Diwani（装饰性浓、字形交错）。",
+          "span": "L712",
+          "claim": "源文区分两种子风格。",
+          "scope": "source_claim",
+          "quote": "“Riq'a Diwani”是一种风格，特点是除了字体下半部分，其他的笔画横平竖直，没有多余的装饰"
+        }
+      ]
+    },
+    {
+      "slug": "husam-rumi",
+      "candidate_id": "husam-rumi-person",
+      "type": "person",
+      "title": "胡萨姆·卢米",
+      "name_en": "Husam Rumi",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L712",
+      "location": "第6章，奥斯曼帝国，书法段落",
+      "sentence_summary": "胡萨姆·卢米（生卒年不详）是迪瓦尼体的发明者。",
+      "description_zh": "胡萨姆·卢米是源文所述迪瓦尼草体字的发明者（生卒年不详）。[S1，L712]",
+      "description_en": "Husam Rumi (dates unknown) is named as the inventor of the Diwani cursive. [S1, L712]",
+      "source_context": "源文在说明迪瓦尼来源时提到他。",
+      "gaps": "源文未载其生平、职位与其他书体；仅出现一次。",
+      "confidence": "low",
+      "relations_note": "其发明对象为 term，creation 的 range 不含 term，未建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "发明迪瓦尼草体字。",
+          "span": "L712",
+          "claim": "源文把该字体归于他。",
+          "scope": "source_claim",
+          "quote": "由胡萨姆·卢米（Husam Rumi，生卒年不详）发明"
+        }
+      ]
+    },
+    {
+      "slug": "tughra",
+      "candidate_id": "tughra-term",
+      "type": "term",
+      "title": "图格拉（tughra）",
+      "name_en": "tughra",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L714、L727",
+      "location": "第6章，奥斯曼帝国，书法段落，图 6.17",
+      "sentence_summary": "图格拉是等同于玉玺图章或皇家印章的书法形式，意为「封闭的花园」，发源于苏莱曼时期，由皇室抄写员 tughrakesh 为每份公文新设计，见于硬币、建筑与公文。",
+      "description_zh": "图格拉是源文所述官员使用的书法形式，等同于玉玺图章或皇家印章。在阿拉伯语中，图格拉的意思是「封闭的花园」，它发源于苏莱曼统治时期；仅为皇家服务的皇室抄写员被称为「tughrakesh」，他们为每个公文文件设计一种新的图格拉，标志苏丹或其他受封徽章官员的权威。它出现在硬币、建筑和官方公文中；苏莱曼自己的图格拉用花体阿拉伯文字宣称自己为「永恒的胜利者」（图6.17）。[S1，L714]",
+      "description_en": "The tughra is the calligraphic equivalent of a seal or royal cipher, meaning 'enclosed garden', originating under Suleiman; palace scribes called tughrakesh designed a new one for each document, and it appears on coins, buildings and edicts. [S1, L714]",
+      "source_context": "源文以图格拉说明书法与权力的结合。",
+      "gaps": "源文未载图格拉的构成规则与尺寸。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Tughra",
+          "span": "L714",
+          "claim": "源文给出名称。",
+          "scope": "basic_fact",
+          "quote": "图格拉（Tughra）等同于玉玺图章或皇家印章"
+        },
+        {
+          "name": "definition",
+          "value": "等同于玉玺或皇家印章的书法形式，阿拉伯语意为「封闭的花园」。",
+          "span": "L714",
+          "claim": "源文给出释义。",
+          "scope": "source_claim",
+          "quote": "在阿拉伯语中，图格拉的意思是“封闭的花园”"
+        },
+        {
+          "name": "historical_context",
+          "value": "发源于苏莱曼统治时期；由 tughrakesh 为每份公文新设计；见于硬币、建筑与公文。",
+          "span": "L714",
+          "claim": "源文说明起源与使用场合。",
+          "scope": "source_claim",
+          "quote": "它发源于苏莱曼统治时期"
+        }
+      ]
+    },
+    {
+      "slug": "nakkas-osman",
+      "candidate_id": "nakkas-osman-person",
+      "type": "person",
+      "title": "那卡斯·奥斯曼",
+      "name_en": "Nakkas Osman",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L731",
+      "location": "第6章，奥斯曼帝国，宫廷绘画段落",
+      "sentence_summary": "那卡斯·奥斯曼（生卒年不详）任首席微型画画师，16世纪晚期发展出经典绘画形式；1560—1570年间完成最早的书籍插画，为波斯手稿的土耳其语译本作画。",
+      "description_zh": "那卡斯·奥斯曼是源文所述16世纪晚期的首席微型画画师（生卒年不详），发展出了一种经典风格的绘画形式。1560—1570年间，他完成的最早的书籍插画是一份波斯手稿的土耳其语译本；他还为官方历史和几百年前先知穆罕默德的传记史诗完成插画。其绘画以对细节的关注闻名，对继任宫廷画师产生重要影响。[S1，L731]",
+      "description_en": "Nakkas Osman, chief miniaturist in the late sixteenth century, developed a classicising manner; his earliest book illustrations, 1560–70, were for a Turkish translation of a Persian manuscript, and he also illustrated official histories and a life of the Prophet, influencing later court painters. [S1, L731]",
+      "source_context": "源文以他说明皇家画室的绘画成就。",
+      "gaps": "源文未载其出生地、师承与作品清单。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "首席微型画画师（宫廷画师）。",
+          "span": "L731",
+          "claim": "源文标注职位。",
+          "scope": "basic_fact",
+          "quote": "那卡斯·奥斯曼（Nakkas Osman，生卒年不详）在任首席微型画画师期间"
+        },
+        {
+          "name": "major_contributions",
+          "value": "16世纪晚期发展出经典风格的绘画形式；1560—1570年完成最早的书籍插画。",
+          "span": "L731",
+          "claim": "源文说明其风格与早期作品。",
+          "scope": "source_claim",
+          "quote": "1560—1570年间，他完成的最早的书籍插画是一份波斯手稿的土耳其语译本"
+        }
+      ]
+    },
+    {
+      "slug": "ibrahim-muteferrika",
+      "candidate_id": "ibrahim-muteferrika-person",
+      "type": "person",
+      "title": "易卜拉欣·穆特菲卡",
+      "name_en": "Ibrahim Muteferrika",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L735、L737、L739、L741",
+      "location": "第6章，奥斯曼帝国，印刷段落，图 6.18",
+      "sentence_summary": "穆特菲卡（1674—1745）生于特兰西瓦尼亚，原为匈牙利一神论教徒后皈依伊斯兰教，1729年在伊斯坦布尔设出版社，获准只印非宗教书籍，到1743年出书17种并自制阿拉伯文字体。",
+      "description_zh": "易卜拉欣·穆特菲卡是源文所述奥斯曼印刷的开启者（1674—1745年），生于特兰西瓦尼亚，原先是匈牙利一神论教徒，后来皈依伊斯兰教；作为帝国大使，他还兼具经济学家、天文学家、地理学家、史学家、神学家和社会学家身份。在伊斯兰政府的资助下，第一份印刷品于1729年由其设于伊斯坦布尔的出版社出版；宗教领袖担忧印刷会排挤以抄写《古兰经》为生的抄写员而反对，艾哈迈德三世最终允许其印刷活动，前提是只能出版非宗教内容的书籍。到1743年他已出版17种图书，并设计制作了自己的阿拉伯文字体。[S1，L735—L741]",
+      "description_en": "Ibrahim Muteferrika (1674–1745), a Transylvanian convert from Unitarianism and Ottoman ambassador, established the first state-backed Muslim press in Istanbul in 1729, licensed by Ahmed III to print only non-religious works; by 1743 he had issued 17 titles and cut his own Arabic type resembling nashki. [S1, L735–L741]",
+      "source_context": "源文以他说明奥斯曼印刷的迟来与限制条件。",
+      "gaps": "源文未载其皈依年份、出版社社址与印数。",
+      "confidence": "high",
+      "relations_note": "穆特菲卡→《国家的秩序》可建 creation 边（源文「自己的一本书」）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1674—1745年",
+          "span": "L735",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "易卜拉欣·穆特菲卡（Ibrahim Muteferrika, 1674—1745年）"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "生于特兰西瓦尼亚，原为匈牙利一神论教徒，后皈依伊斯兰教；曾任帝国大使。",
+          "span": "L735",
+          "claim": "源文说明出身与宗教转变。",
+          "scope": "source_claim",
+          "quote": "他原先是匈牙利一神论教徒，后来皈依了伊斯兰教"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1729年设出版社；到1743年出版17种图书；自制阿拉伯文字体（近纳什基体）。",
+          "span": "L739",
+          "claim": "源文给出出版规模。",
+          "scope": "source_claim",
+          "quote": "到1743年，他已经出版了17种图书"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "获准只出版非宗教内容书籍，因宗教领袖担忧排挤抄写员。",
+          "span": "L735",
+          "claim": "源文说明许可的限制条件。",
+          "scope": "source_claim",
+          "quote": "之后，艾哈迈德三世允许了他的印刷活动，前提是只能出版非宗教内容的书籍"
+        }
+      ]
+    },
+    {
+      "slug": "muteferrika-press",
+      "candidate_id": "muteferrika-press-institution",
+      "type": "institution",
+      "title": "穆特菲卡出版社",
+      "name_en": "Muteferrika Press",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L735、L739",
+      "location": "第6章，奥斯曼帝国，印刷段落",
+      "sentence_summary": "穆特菲卡出版社1729年设于伊斯坦布尔，是伊斯兰政府资助下的第一家印刷机构；出书17种，含世界地图集、阿拉伯词典、海事史与伊斯兰第一本插画书。",
+      "description_zh": "穆特菲卡出版社是源文所述在伊斯兰政府资助下、1729年由易卜拉欣·穆特菲卡设立于伊斯坦布尔的出版社。它出版了世界地图集、土耳其语的阿拉伯词典、土耳其人的海事历史以及美洲大陆的发现历史——伊斯兰的第一本插画图书（图6.18）；《世界之镜》是伊斯兰世界出版的第一本讨论伽利略、哥白尼和第谷·布拉赫观点的书籍；在穆特菲卡逝世后，出版社也停止运营，帝国在相当长一段时期里没有印刷事务。[S1，L735、L739]",
+      "description_en": "The Muteferrika Press, founded in Istanbul in 1729 under state patronage, issued a world atlas, an Arabic-Turkish dictionary, a maritime history and the first illustrated Islamic book on the discovery of America; its Jihan-Numah was the first Islamic publication discussing Galileo, Copernicus and Tycho Brahe, and the press closed at Muteferrika's death. [S1, L735, L739]",
+      "source_context": "源文以它说明奥斯曼印刷的短暂开端与终止。",
+      "gaps": "源文未载印工数、设备来源与首印书名清单全貌。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1729年。",
+          "span": "L735",
+          "claim": "源文给出首印年份。",
+          "scope": "basic_fact",
+          "quote": "第一份印刷品于1729年由易卜拉欣·穆特菲卡"
+        },
+        {
+          "name": "publishing_roles",
+          "value": "出版世界地图集、阿拉伯词典、海事史、美洲发现史与《世界之镜》等17种书。",
+          "span": "L739",
+          "claim": "源文列举书目类型。",
+          "scope": "source_claim",
+          "quote": "世界地图集、土耳其语的阿拉伯词典、土耳其人的海事历史以及美洲大陆的发现历史"
+        },
+        {
+          "name": "active_period",
+          "value": "1729年起；穆特菲卡逝世后停止运营。",
+          "span": "L739",
+          "claim": "源文给出终止。",
+          "scope": "source_claim",
+          "quote": "在穆特菲卡逝世后，出版社也停止了运营"
+        }
+      ]
+    },
+    {
+      "slug": "gregorio-de-gregori",
+      "candidate_id": "gregorio-de-gregori-person",
+      "type": "person",
+      "title": "格雷戈里奥·德·格里高利",
+      "name_en": "Gregorio de Gregori",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L743",
+      "location": "第6章，奥斯曼帝国，阿拉伯活字段落",
+      "sentence_summary": "格里高利（1480—1528）是威尼斯印刷匠，受教皇尤利乌斯二世之命，1514年在意大利法诺印出第一本活字阿拉伯语书籍《Kitab salat al-sawa'i》。",
+      "description_zh": "格雷戈里奥·德·格里高利是源文所述威尼斯印刷匠（1480—1528年）。受命于教皇尤利乌斯二世，他于1514年在意大利的法诺印刷出版了第一本使用活字印刷的阿拉伯语书籍 Kitab salat al-sawa'i；这是一本用花朵图形镶边、用阿拉伯文书写的祈祷书，装饰风格类似拉特多特，目的基本上是为在叙利亚境内的基督教社区传播教义。[S1，L743]",
+      "description_en": "Gregorio de Gregori (1480–1528), a Venetian printer working on papal commission, printed the first Arabic book in movable type, the Kitab salat al-sawa'i, at Fano in 1514 — a prayer book with floral borders in the manner of Ratdolt, intended for Christian communities in Syria. [S1, L743]",
+      "source_context": "源文以它说明阿拉伯活字的首次尝试。",
+      "gaps": "源文未载其印刷所、字模数量与印数。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1480—1528年",
+          "span": "L743",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "格雷戈里奥·德·格里高利（Gregorio de Gregori, 1480—1528 年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1514年在法诺印出第一本活字阿拉伯语书籍。",
+          "span": "L743",
+          "claim": "源文记其首印。",
+          "scope": "source_claim",
+          "quote": "它出现在 1514 年意大利的法诺"
+        }
+      ]
+    },
+    {
+      "slug": "kitab-salat-al-sawai",
+      "candidate_id": "kitab-salat-al-sawai-publication",
+      "type": "publication",
+      "title": "《Kitab salat al-sawa'i》",
+      "name_en": "Kitab salat al-sawa'i",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L743",
+      "location": "第6章，奥斯曼帝国，阿拉伯活字段落",
+      "sentence_summary": "该书1514年在法诺印出，是第一本活字印刷的阿拉伯语书籍，内容为基督教祈祷文，用花朵图形镶边，字体粗糙但是阿拉伯手抄书过渡到金属字体的最初尝试。",
+      "description_zh": "《Kitab salat al-sawa'i》是源文所述第一本使用活字印刷的阿拉伯语书籍，内容关于基督教祈祷，1514年出现在意大利的法诺。它是一本用花朵图形镶边、用阿拉伯文书写的祈祷书，装饰风格类似拉特多特，目的基本上是为在叙利亚境内的基督教社区传播教义；即便字体设计粗糙，它仍是阿拉伯手抄书过渡到金属字体的最初尝试。[S1，L743]",
+      "description_en": "The Kitab salat al-sawa'i, printed at Fano in 1514, is the first Arabic book in movable type: a Christian prayer book with floral borders in Ratdolt's manner, crudely cut but the first attempt to move Arabic from manuscript to metal type. [S1, L743]",
+      "source_context": "源文以它说明阿拉伯活字的开端。",
+      "gaps": "源文未载开本、页数、印数与现存部数。",
+      "confidence": "high",
+      "relations_note": "印者为格里高利，非创作者，未建 creation 边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Kitab salat al-sawa'i",
+          "span": "L743",
+          "claim": "源文给出书名。",
+          "scope": "basic_fact",
+          "quote": "第一本使用活字印刷的阿拉伯语书籍 Kitab salat al-sawa'i"
+        },
+        {
+          "name": "publication_year",
+          "value": "1514年。",
+          "span": "L743",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "它出现在 1514 年意大利的法诺"
+        },
+        {
+          "name": "contents",
+          "value": "基督教祈祷内容；花朵图形镶边、阿拉伯文书写。",
+          "span": "L743",
+          "claim": "源文说明内容与装饰。",
+          "scope": "source_claim",
+          "quote": "这是一本用花朵图形镶边、用阿拉伯文书写的祈祷书"
+        }
+      ]
+    },
+    {
+      "slug": "medici-press",
+      "candidate_id": "medici-press-institution",
+      "type": "institution",
+      "title": "梅蒂奇出版社（罗马）",
+      "name_en": "Medici Press (Tipografia Medicea)",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L745、L767",
+      "location": "第6章，奥斯曼帝国，阿拉伯字体段落，图 6.19",
+      "sentence_summary": "梅蒂奇出版社受罗马教廷资助，在罗马设计并出版阿拉伯文字体；格兰荣据雷蒙迪的书法设计制作活字，用于阿维森纳《用药标准》；1592年发行《阿拉伯语字母表》说明。",
+      "description_zh": "梅蒂奇出版社是源文所述受罗马教廷资助、在罗马进行阿拉伯文字体设计与出版的机构。曾设计拉丁与希腊字母的法国印刷工罗伯特·格兰荣帮助设计了一种改良的阿拉伯字体；数年后，在也懂阿拉伯语的出版社主管吉奥梵·巴蒂斯塔·雷蒙迪的书法设计基础上，格兰荣制作了相当数量的活字模，阿维森纳《用药标准》使用了其三种字号。1592年，出版社发行了一份阿拉伯字模的使用说明《阿拉伯语字母表》（图6.19）；到1594年，在成立十年之后被出售，大部分库存无从查找。[S1，L745、L767]",
+      "description_en": "The Medici Press in Rome, funded by the papacy, developed Arabic types: Garamond cut founts from Raimondi's calligraphic designs, three sizes were used in Avicenna's Canon, and in 1592 it issued the Alphabetum Arabicum; sold in 1594, its stock largely disappeared, some matrices surviving at the Propaganda Fide. [S1, L745, L767]",
+      "source_context": "源文以它说明欧洲对阿拉伯活字的持续投入。",
+      "gaps": "源文未载成立年份、主持人与出版书目全貌。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "location",
+          "value": "罗马。",
+          "span": "L745",
+          "claim": "源文给出所在地。",
+          "scope": "basic_fact",
+          "quote": "受罗马教廷资助，梅蒂奇出版社在罗马也进行了阿拉伯文字体的设计和出版"
+        },
+        {
+          "name": "publishing_roles",
+          "value": "设计并出版阿拉伯文字体；出版《阿拉伯语字母表》说明；部分字模存于传信善会。",
+          "span": "L767",
+          "claim": "源文说明其出版与存续。",
+          "scope": "source_claim",
+          "quote": "份阿拉伯字模的使用说明《阿拉伯语字母表》（Alphabetum Arabicum，图6.19）"
+        }
+      ]
+    },
+    {
+      "slug": "giovan-battista-raimondi",
+      "candidate_id": "giovan-battista-raimondi-person",
+      "type": "person",
+      "title": "吉奥梵·巴蒂斯塔·雷蒙迪",
+      "name_en": "Giovan Battista Raimondi",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L745",
+      "location": "第6章，奥斯曼帝国，阿拉伯字体段落",
+      "sentence_summary": "雷蒙迪（约1536—1614）是懂阿拉伯语的梅蒂奇出版社主管，其书法设计成为格兰荣制作阿拉伯活字的基础。",
+      "description_zh": "吉奥梵·巴蒂斯塔·雷蒙迪是源文所述梅蒂奇出版社的主管（约1536—1614年），也懂得阿拉伯语。在数年之后，以他的书法设计为基础，格兰荣制作了相当数量的阿拉伯活字模。[S1，L745]",
+      "description_en": "Giovan Battista Raimondi (c. 1536–1614), an Arabist and director of the Medici Press, provided the calligraphic designs from which Garamond cut a substantial quantity of Arabic type. [S1, L745]",
+      "source_context": "源文以他说明阿拉伯字体的设计来源。",
+      "gaps": "源文未载其出生地、学历与其它出版物。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1536—1614年",
+          "span": "L745",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "吉奥梵·巴蒂斯塔·雷蒙迪（Giovan Battista Raimondi，约1536—1614年）"
+        },
+        {
+          "name": "occupation",
+          "value": "梅蒂奇出版社主管，懂阿拉伯语。",
+          "span": "L745",
+          "claim": "源文标注职位与语言能力。",
+          "scope": "basic_fact",
+          "quote": "在也懂得阿拉伯语的出版社主管吉奥梵·巴蒂斯塔·雷蒙迪"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "其书法设计成为格兰荣制作阿拉伯活字的基础。",
+          "span": "L745",
+          "claim": "源文说明其设计的作用。",
+          "scope": "source_claim",
+          "quote": "的书法设计基础上，格兰荣制作了相当数量的活字模"
+        }
+      ]
+    },
+    {
+      "slug": "alphabetum-arabicum",
+      "candidate_id": "alphabetum-arabicum-publication",
+      "type": "publication",
+      "title": "《阿拉伯语字母表》",
+      "name_en": "Alphabetum Arabicum",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L767",
+      "location": "第6章，奥斯曼帝国，阿拉伯字体段落，图 6.19",
+      "sentence_summary": "《阿拉伯语字母表》1591/1592年由梅蒂奇出版社发行，是阿拉伯字模的使用说明；出版社1594年出售，部分字模与铸模存于梵蒂冈传信善会。",
+      "description_zh": "《阿拉伯语字母表》是源文所述梅蒂奇出版社发行的一份阿拉伯字模使用说明（图6.19）。到了1594年，在出版社成立十年之后被出售，大部分库存无从查找；其中一些字模和铸模保存在梵蒂冈的传信善会公共办公室，人们在那里进行阿拉伯语宗教书籍的印制。[S1，L767]",
+      "description_en": "The Alphabetum Arabicum, issued by the Medici Press, explains its Arabic founts; after the press was sold in 1594 some matrices and punches ended up at the Propaganda Fide in the Vatican, where Arabic religious books were printed. [S1, L767]",
+      "source_context": "源文以它说明阿拉伯活字的存续。",
+      "gaps": "源文正文未给出版年（图注作 1591 年），只说「份」前有断行；年份以图注为准并标注差异。",
+      "confidence": "medium",
+      "relations_note": "出版者为梅蒂奇出版社，无 creation 端点，未建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《阿拉伯语字母表》（Alphabetum Arabicum）",
+          "span": "L767",
+          "claim": "源文给出题名。",
+          "scope": "basic_fact",
+          "quote": "《阿拉伯语字母表》（Alphabetum Arabicum，图6.19）"
+        },
+        {
+          "name": "contents",
+          "value": "阿拉伯字模的使用说明。",
+          "span": "L767",
+          "claim": "源文说明其性质。",
+          "scope": "source_claim",
+          "quote": "份阿拉伯字模的使用说明"
+        },
+        {
+          "name": "publication_year",
+          "value": "图注作 1591 年；正文只说出版社 1594 年被出售。",
+          "span": "L760",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "图 6.19: 《阿拉伯语字母表》，1591 年。"
+        }
+      ]
+    },
+    {
+      "slug": "abd-allah-zakhir",
+      "candidate_id": "abd-allah-zakhir-person",
+      "type": "person",
+      "title": "阿布德·阿拉·扎克希尔",
+      "name_en": "Abd Allah Zakhir",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L769、L775",
+      "location": "第6章，奥斯曼帝国，黎巴嫩印刷段落",
+      "sentence_summary": "扎克希尔（生卒年不详）是希腊东正教僧侣、金匠学徒，未见印刷运作即完成母版雕刻与字模雕铸；其字模印出1706年基督教赞美诗，1706—1711年间该社印书约九种。",
+      "description_zh": "阿布德·阿拉·扎克希尔是源文所述希腊东正教僧侣（生卒年不详），也是一位金匠学徒。1704年叙利亚的希腊东正教主教在黎巴嫩山设立出版社印制阿拉伯语礼拜仪式书籍，所用字模由他制作；即便从没见过出版社印刷如何运行，他还是完成了母版雕刻、制作相关工具并完成字模雕铸。其第一份字模较粗糙，印了1706年的一份基督教赞美诗；之后他放弃最初字模，又制作两种更接近纳什基体的新字模；1706到1711年间该社印制了大概九种书。[S1，L769、L775]",
+      "description_en": "Abd Allah Zakhir, an Orthodox monk and former goldsmith's apprentice, cut the punches and matrices for the press founded on Mount Lebanon in 1704 without ever having seen printing; his first fount printed a hymn in 1706, two later founts came closer to nashki, and the press issued about nine books between 1706 and 1711. [S1, L769, L775]",
+      "source_context": "源文以他说明阿拉伯活字在近东的本土化。",
+      "gaps": "源文未载其生卒年、修院名与字模存世情况。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "希腊东正教僧侣，金匠学徒出身。",
+          "span": "L775",
+          "claim": "源文标注身份。",
+          "scope": "basic_fact",
+          "quote": "（Abd Allah Zakhir，生卒年不详）制作，他是一位金匠学徒"
+        },
+        {
+          "name": "major_contributions",
+          "value": "未见印刷运作即完成母版雕刻与字模雕铸；共制作三种字模。",
+          "span": "L775",
+          "claim": "源文说明其技术成就。",
+          "scope": "source_claim",
+          "quote": "即便从没见过出版社印刷是如何运行的，他还是完成了母版的雕刻"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "首份字模印1706年基督教赞美诗；1706—1711年该社印书约九种。",
+          "span": "L775",
+          "claim": "源文给出成果与产量。",
+          "scope": "source_claim",
+          "quote": "在1706到1711年间，这个出版社印制了大概九种书"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+version: "candidate-1"
+status: "candidate_predicates_not_kds_contract"
+kds_authoritative_count: 16
+kds_declared_count: 44
+kds_unavailable_count: 28
+contract_note: "本文件是 my-agent 的候选谓词池，不是 KDS 原始 predicates.yml；不得计入 44 条，也不得用于 formal_kds 边。"
+promotion_rule_source: "《知识蒸馏系统搭建手册》§8.5"
+promotion_rule_text: "谓词缺口 → 进候选关系池，攒够 ≥5 条或跨 3 来源再评估"
+current_instances: 6
+current_independent_groups: 1
+eligible_for_promotion: false
+promotion_blocker_1: "原始 44 条 predicates.yml 未提供，无法判断候选 ID 是否为已有谓词的别名"
+promotion_blocker_2: "6 条关系同属 book_world-design-history 一个独立性组，未达跨 3 来源"
+promotion_blocker_3: "候选 ID 若与原始 44 条重名但语义不同，必须合并或改名，不能直接转正"
+
+predicates:
+
+  bears_inscription_in:
+    label: 承载铭文
+    domain: [work]
+    range: [term]
+    inverse: null
+    candidate_status: pending_contract
+    provenance: source_driven_candidate
+    instances: [rel-ahiram-sarcophagus-alphabet]
+    basis: "L119 图注「刻有腓尼基铭文」；L124「最早的腓尼基字母雕刻在……石棺上」"
+    note: "不是 KDS 44 条成员；不得计入 44；不得用于 formal_kds 边。"
+
+  part_of:
+    label: 部分—整体
+    domain: [place, term, work, event, institution, culture, polity]
+    range: [term, place, institution, event]
+    inverse: null
+    candidate_status: pending_contract
+    provenance: source_driven_candidate
+    instances: [rel-mohenjo-daro-indus]
+    basis: "L183「摩亨佐达罗是印度河流域的哈拉帕文化城市」；L191 图注「摩亨佐达罗，印度河流域文明」"
+    note: "只承载城市属于文明/文化整体，不表示地理包含；不是 KDS 44 条成员。"
+
+  used_in:
+    label: 使用于
+    domain: [procedure]
+    range: [place, culture, polity]
+    inverse: null
+    candidate_status: pending_contract
+    provenance: source_driven_candidate
+    instances: [rel-papyrus-egypt]
+    basis: "L136「埃及人用纸莎草植物制作书写材料」"
+    note: "工艺在某一地点/文化/政治体使用；不是 KDS 44 条成员。"
+
+  owned_by:
+    label: 归属于
+    domain: [work, publication]
+    range: [person, institution, culture]
+    inverse: null
+    candidate_status: pending_contract
+    provenance: source_driven_candidate
+    instances: [rel-ahiram-sarcophagus-ahiram]
+    basis: "L119「比布鲁斯国王阿希雷姆石棺」；L124「比布鲁斯国王阿希雷姆的石棺」"
+    note: "所有权/归属；与委托、收藏、安放分开；不是 KDS 44 条成员。"
+
+  made_with:
+    label: 以……制作
+    domain: [work, term]
+    range: [procedure]
+    inverse: null
+    candidate_status: pending_contract
+    provenance: source_driven_candidate
+    instances: [rel-ding-piece-mold]
+    basis: "L224 二里头青铜工坊「极有可能利用……范铸法」；L230「青铜还是被更多地用于制作各种礼器。一种流行的器型被称作鼎」"
+    note: "term 仅用于器型类别，不表示具体单品；由器型与工艺同章出现推断，confidence low；不是 KDS 44 条成员。"
+
+  made_by_culture:
+    label: 文化归属制作
+    domain: [work]
+    range: [culture, term]
+    inverse: null
+    candidate_status: pending_contract
+    provenance: source_driven_candidate
+    instances: [rel-harvester-vase-minoan]
+    basis: "L171「米诺斯文明的雕刻家还用装饰性石材制作礼器，其中……『丰收者陶罐』就是例证」"
+    note: "文化归属；不自动指定具体作者；不是 KDS 44 条成员。"

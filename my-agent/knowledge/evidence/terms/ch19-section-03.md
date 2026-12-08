@@ -1,0 +1,6 @@
+# 证据表：海上战争
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ch19-section-03-001 | units/terms/ch19-section-03 | term_original | world-design-history-ch19 | L23 | ## ·海上战争 | entity_identity_only | book_world-design-history | — |
+| evd-ch19-section-03-002 | units/terms/ch19-section-03 | definition | world-design-history-ch19 | L25 | 战争开始时，英国和德国在欧洲是两大海洋 强国。英国有许多的战舰，但德国人想依靠潜艇或U型潜水艇来挑战英国众多的战舰。虽然英国比德国有更多的战舰，但是德国人并不惧怕，而是利用他们的潜水艇进行猛烈的攻击，首先通过发射水下鱼雷，对一连串的商船进行攻击。另外，在1915年，德国军队又击沉了英国游轮卢西塔尼亚号（Lusitania），船上有近2,000名乘客和工作人员。1916年，德国设计师生产了更大、行驶距离更远的UA潜艇，这艘潜艇配有甲板枪，可以装载19枚鱼雷，不过这些潜艇在战争结束之前很少投入使用。战争末期协约国开发新的反潜技术，包括深水炸弹和地雷。除此之外，再加上大量的巡逻队，德国潜水艇不得不花费更多的时间和路线绕过英吉利海峡才能到达大西洋，协约国最终打败了德国潜水艇。但在此之前，数百名协约国船只沉没了。 | source_claim | book_world-design-history | — |

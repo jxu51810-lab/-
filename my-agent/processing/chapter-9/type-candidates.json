@@ -1,0 +1,2759 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch9/full.md",
+  "source_sha256": "51413B38C16BE56702A4221C58613632DA9B37A9AA2734977972BAA17B066CB2",
+  "source_line_count": 477,
+  "note": "第 9 章：7 类共 120 张卡（person 31 / publication 31 / institution 23 / work 21 / term 11 / procedure 2 / event 1；无 place / culture / polity）。本章的 `##` 标题共 18 条，其中 16 条是真小节、2 条是书影排字（L214 `## OUR ADDRESS.` 与 L236 `## DESTRICTION OF THE CITY OF HAMBURCH BY FIRE.`，均在《伦敦新闻画报》第一期头版书影内），另有唯一一级标题 L201 `# THE ILLUSTRATED` 同属该页。evidence.section 一律按 REAL_SECTIONS 回算，跳过假标题；non_section_headings 逐条列出，供校验器反查它们确实仍在源文中且确实不是小节。另注：L470「论文」是无 `#` 的纯文本行，不是标题，故论文类条目（L477 莱瑟恩）的 section 落到上一个真小节「## 著作章节」，属版面事实而非回算错误。",
+  "non_section_headings": [
+    "## OUR ADDRESS.",
+    "## DESTRICTION OF THE CITY OF HAMBURCH BY FIRE."
+  ],
+  "candidates": [
+    {
+      "id": "great-exhibition-1851-event",
+      "label": "万国工业博览会（1851）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "location",
+        "cause",
+        "participants",
+        "process",
+        "outputs",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 7,
+          "line_end": 93,
+          "anchor": "万国工业博览会（The Great Exhibition of the Works of Industry of All"
+        }
+      ],
+      "decision_note": "1851 年 5 月在伦敦水晶宫开幕的首届世界博览会，由亨利·科尔与阿尔伯特亲王领头策划，约 14,000 名参展商、十万多件展品，参观者超过 600 万人且盈利颇丰。（来源：L7—L93；字段 8 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/great-exhibition-1851.md"
+    },
+    {
+      "id": "crystal-palace-work",
+      "label": "水晶宫",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "visual_features",
+        "design_analysis",
+        "current_location",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 7,
+          "line_end": 83,
+          "anchor": "在位于伦敦的水晶宫开幕"
+        }
+      ],
+      "decision_note": "1851 年世博会的场馆，玻璃与钢铁建成，由曾设计温室的造园师帕克斯顿设计，九个月建成于海德公园；其名出自《Punch》一位编辑的讽刺评论。（来源：L7—L83；字段 7 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/crystal-palace.md"
+    },
+    {
+      "id": "joseph-paxton-person",
+      "label": "约瑟夫·帕克斯顿",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 11,
+          "line_end": 83,
+          "anchor": "约瑟夫·帕克斯顿（Joseph Paxton）"
+        }
+      ],
+      "decision_note": "帕克斯顿（1801—1865）是曾设计温室的造园师，1851 年凭早年温室经验提出铁与玻璃的建筑方案，九个月建成水晶宫。（来源：L11—L83；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/joseph-paxton.md"
+    },
+    {
+      "id": "henry-cole-person",
+      "label": "亨利·科尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "associated_institutions",
+        "major_contributions",
+        "business_practice",
+        "education_and_associations"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 11,
+          "line_end": 69,
+          "anchor": "英国官员亨利·科尔（Henry Cole）"
+        }
+      ],
+      "decision_note": "科尔（1808—1882）是英国公务员与设计改革者，世博会主要策划人，创办《设计与制造学报》与萨默利艺术产品公司，后建南肯辛顿博物馆与艺术学校体系。（来源：L11—L69；字段 8 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/henry-cole.md"
+    },
+    {
+      "id": "albert-prince-consort-person",
+      "label": "阿尔伯特亲王",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "family",
+        "major_contributions",
+        "contribution_scope",
+        "associated_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 11,
+          "line_end": 83,
+          "anchor": "阿尔伯特（Albert）亲王"
+        }
+      ],
+      "decision_note": "维多利亚女王的丈夫，与科尔共同领头策划 1851 年世博会，采纳年度国家展览的倡议并把规模扩大到世界范围。（来源：L11—L83；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/albert-prince-consort.md"
+    },
+    {
+      "id": "select-committee-arts-manufactures-institution",
+      "label": "艺术与制造特选委员会",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "institution_type",
+        "functions",
+        "parent_institution",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 1835—1836 年特选委员会与设计学校",
+          "line_start": 15,
+          "line_end": 15,
+          "anchor": "成立了艺术与制造特选委员会（Select Committee on Arts and Manufactures）"
+        }
+      ],
+      "decision_note": "1835 年英国政府为应对法国出口威胁而成立的特选委员会，宗旨是在民众特别是制造业群体中传播艺术知识与设计原则，其调查直接催生设计学校。（来源：L15—L15；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/select-committee-arts-manufactures.md"
+    },
+    {
+      "id": "government-school-of-design-institution",
+      "label": "设计学校（伦敦）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_zh",
+        "founding_year",
+        "location",
+        "institution_type",
+        "functions",
+        "associated_persons",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 1835—1836 年特选委员会与设计学校",
+          "line_start": 19,
+          "line_end": 21,
+          "anchor": "设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就"
+        }
+      ],
+      "decision_note": "1837 年在伦敦开班的第一所设计学校，宗旨是培养设计师而非艺术家，以绘画课为主、以有历史价值的产品替代人体模特，1840 年起在工业城市设分校。（来源：L19—L21；字段 7 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/government-school-of-design.md"
+    },
+    {
+      "id": "william-dyce-person",
+      "label": "威廉·戴斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "associated_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 1835—1836 年特选委员会与设计学校",
+          "line_start": 19,
+          "line_end": 44,
+          "anchor": "威廉·戴斯（William Dyce, 1806—1864年）"
+        }
+      ],
+      "decision_note": "戴斯（1806—1864）是教师与艺术家，强调伦敦设计学校应以装饰设计为重点，后来为萨默利艺术产品公司提供艺术家资源。（来源：L19—L44；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/william-dyce.md"
+    },
+    {
+      "id": "ornamental-art-term",
+      "label": "装饰品艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "term_original",
+        "definition",
+        "distinctions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 1835—1836 年特选委员会与设计学校",
+          "line_start": 19,
+          "line_end": 19,
+          "anchor": "“装饰品艺术”（ornamental art）"
+        }
+      ],
+      "decision_note": "学院派对设计的命名，与「传统的室内艺术」相对；设计学校曾长期讨论如何把两者区分开来。（来源：L19—L19；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ornamental-art.md"
+    },
+    {
+      "id": "grammar-of-ornament-concept-term",
+      "label": "装饰规则（概念）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "term_original",
+        "definition",
+        "applications",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 1835—1836 年特选委员会与设计学校",
+          "line_start": 19,
+          "line_end": 19,
+          "anchor": "产生了“装饰规则”（grammar of ornament）的概念"
+        }
+      ],
+      "decision_note": "设计学校辩论中产生的概念，指一系列可用于产品设计的装饰性元素的合集；符合此概念者被称为装饰设计师。（来源：L19—L19；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/grammar-of-ornament-concept.md"
+    },
+    {
+      "id": "female-school-of-design-institution",
+      "label": "女子设计学校（伦敦）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_zh",
+        "founding_year",
+        "location",
+        "parent_institution",
+        "associated_persons",
+        "functions",
+        "active_period"
+      ],
+      "evidence": [
+        {
+          "section": "## · 1835—1836 年特选委员会与设计学校",
+          "line_start": 21,
+          "line_end": 21,
+          "anchor": "一所政府下设的女子设计学校"
+        }
+      ],
+      "decision_note": "1843 年在伦敦开学的政府下设女子设计学校，校长为范尼·麦克兰，45 名中上流社会年轻女性同室学习；1857 年后转为私立。（来源：L21—L21；字段 7 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/female-school-of-design.md"
+    },
+    {
+      "id": "fanny-mclan-person",
+      "label": "范尼·麦克兰",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "aliases",
+        "birth_death",
+        "occupation",
+        "associated_institutions",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 1835—1836 年特选委员会与设计学校",
+          "line_start": 21,
+          "line_end": 471,
+          "anchor": "范尼·麦克兰（Fanny Mclan, 1814—1897 年）"
+        }
+      ],
+      "decision_note": "麦克兰（1814—1897）是艺术家，1843 年起任伦敦女子设计学校校长，直到 1857 年疑似被迫离职。（来源：L21—L471；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/fanny-mclan.md"
+    },
+    {
+      "id": "provincial-design-schools-institution",
+      "label": "公办设计分校（21 所）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_zh",
+        "active_period",
+        "location",
+        "institution_type",
+        "functions",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## · 1835—1836 年特选委员会与设计学校",
+          "line_start": 23,
+          "line_end": 23,
+          "anchor": "总共有 21 家公办分校"
+        }
+      ],
+      "decision_note": "1842—1852 年间在曼彻斯特、伯明翰等工业城市创立或捐建的 21 家公办设计分校，为本地工业培养设计师，学生含夜校工人及其子女。（来源：L23—L23；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/provincial-design-schools.md"
+    },
+    {
+      "id": "isambard-kingdom-brunel-person",
+      "label": "伊桑巴德·金德姆·布鲁内尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "nationality",
+        "major_contributions",
+        "associated_institutions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 9,
+          "line_end": 167,
+          "anchor": "工程师伊桑巴德·金德姆·布鲁内尔成功设计了蒸汽船之后"
+        }
+      ],
+      "decision_note": "英国工程师，为欧洲及其他大陆多国建造当地第一条铁路，设计蒸汽船，并任 1851 年世博会展览委员会成员。（来源：L9—L167；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/isambard-kingdom-brunel.md"
+    },
+    {
+      "id": "summerly-art-manufactures-institution",
+      "label": "萨默利艺术产品公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "institution_type",
+        "functions",
+        "products",
+        "associated_persons",
+        "active_period"
+      ],
+      "evidence": [
+        {
+          "section": "## ·费列克斯·萨默利的艺术产品公司",
+          "line_start": 44,
+          "line_end": 48,
+          "anchor": "萨默利艺术产品公司（Summerly's Art Manufactures）"
+        }
+      ],
+      "decision_note": "科尔 1847 年创建的英国最早设计公司之一，聚拢学院派艺术家与顶尖制造商，生产花瓶、餐具、灯具、衣帽架、洗礼杯具与文房用具，1849 年前持续在艺术协会展出。（来源：L44—L48；字段 7 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/summerly-art-manufactures.md"
+    },
+    {
+      "id": "summerly-tea-service-work",
+      "label": "科尔设计的日用茶具",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "visual_features",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·费列克斯·萨默利的艺术产品公司",
+          "line_start": 35,
+          "line_end": 42,
+          "anchor": "图 9.01：亨利·科尔（即费列克斯·萨默利），茶具，1846—1871 年"
+        }
+      ],
+      "decision_note": "科尔 1846 年为艺术协会竞赛设计的素白骨瓷茶具，奶壶仿希腊广口水壶，把手作公羊羊头、壶嘴作动物头，由明顿生产，销售理想。（来源：L35—L42；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/summerly-tea-service.md"
+    },
+    {
+      "id": "first-christmas-card-work",
+      "label": "第一张圣诞节贺卡",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "visual_features",
+        "cultural_context",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·费列克斯·萨默利的艺术产品公司",
+          "line_start": 29,
+          "line_end": 29,
+          "anchor": "他还制作了第一张圣诞节贺卡"
+        }
+      ],
+      "decision_note": "科尔制作的第一张圣诞节贺卡，插图由霍斯利设计，因画中儿童喝酒引发争议。（来源：L29—L29；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/first-christmas-card.md"
+    },
+    {
+      "id": "john-callcott-horsley-person",
+      "label": "约翰·考克特·霍斯利",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·费列克斯·萨默利的艺术产品公司",
+          "line_start": 29,
+          "line_end": 29,
+          "anchor": "约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）"
+        }
+      ],
+      "decision_note": "霍斯利（1817—1903）是艺术家，为科尔制作的第一张圣诞节贺卡设计插图，画中儿童喝酒引发争议。（来源：L29—L29；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-callcott-horsley.md"
+    },
+    {
+      "id": "richard-redgrave-person",
+      "label": "理查德·瑞德格瑞福",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "associated_institutions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·费列克斯·萨默利的艺术产品公司",
+          "line_start": 44,
+          "line_end": 69,
+          "anchor": "理查德·瑞德格瑞福（Richard Redgrave, 1804—1888年）"
+        }
+      ],
+      "decision_note": "瑞德格瑞福（1804—1888）是艺术家，萨默利公司的合作者、洗礼杯具图纸绘制者、《设计与制造学报》主编，主张装饰应是产品结构的一部分。（来源：L44—L69；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/richard-redgrave.md"
+    },
+    {
+      "id": "john-bell-person",
+      "label": "约翰·贝尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "birth_death",
+        "associated_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·费列克斯·萨默利的艺术产品公司",
+          "line_start": 44,
+          "line_end": 46,
+          "anchor": "Bell，生卒年不详）"
+        }
+      ],
+      "decision_note": "贝尔是学院派雕塑家，萨默利艺术产品公司聚拢的艺术家之一，生卒年源文记作不详。（来源：L44—L46；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-bell.md"
+    },
+    {
+      "id": "minton-institution",
+      "label": "明顿（瓷器制造商）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "products",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## ·费列克斯·萨默利的艺术产品公司",
+          "line_start": 42,
+          "line_end": 42,
+          "anchor": "著名的瓷器制造商明顿（Minton）"
+        }
+      ],
+      "decision_note": "英国瓷器制造商，被科尔说服以其名义生产 1846 年设计的日用茶具，销售情况理想。（来源：L42—L42；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/minton.md"
+    },
+    {
+      "id": "society-of-arts-institution",
+      "label": "艺术协会",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "associated_works",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·费列克斯·萨默利的艺术产品公司",
+          "line_start": 42,
+          "line_end": 83,
+          "anchor": "艺术协会（Society of Arts）"
+        }
+      ],
+      "decision_note": "英国艺术协会，1846 年举办茶具设计竞赛，长期展出萨默利公司作品，其主席采纳科尔关于年度国家展览的倡议并将规模扩至世界范围。（来源：L42—L83；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/society-of-arts.md"
+    },
+    {
+      "id": "redgrave-mug-work",
+      "label": "瑞德格瑞福设计的马克杯",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "visual_features",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·费列克斯·萨默利的艺术产品公司",
+          "line_start": 48,
+          "line_end": 48,
+          "anchor": "瑞德格瑞福1848年为萨默利艺术产品公司设计的马克杯"
+        }
+      ],
+      "decision_note": "瑞德格瑞福 1848 年为萨默利公司设计、1865 年才投产的马克杯，规避历史风格、加浮雕天使，与其本人装饰观念相冲突。（来源：L48—L48；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/redgrave-mug.md"
+    },
+    {
+      "id": "gothic-revival-term",
+      "label": "哥特风格复兴",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "distinctions",
+        "characteristics",
+        "theoretical_lineage",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## · A. W. N. 普金与哥特风格的复兴",
+          "line_start": 52,
+          "line_end": 61,
+          "anchor": "却提倡哥特风格的整体回归"
+        }
+      ],
+      "decision_note": "19 世纪英国的建筑与装饰潮流：制造商多把它当装饰手法使用，普金则主张整体回归，认为哥特形式蕴含精神内涵、装饰应丰富结构。（来源：L52—L61；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/gothic-revival.md"
+    },
+    {
+      "id": "contrasts-pugin-publication",
+      "label": "《对照》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "contents",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## · A. W. N. 普金与哥特风格的复兴",
+          "line_start": 52,
+          "line_end": 61,
+          "anchor": "一本蚀刻版画合集"
+        }
+      ],
+      "decision_note": "普金 1836 年出版的蚀刻版画合集，逐项对比中世纪城镇与现代工业城市，以图版论证中世纪作品的优势。（来源：L52—L61；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/contrasts-pugin.md"
+    },
+    {
+      "id": "true-principles-of-pointed-or-christian-architecture-publication",
+      "label": "《尖顶或基督教建筑的真正原理》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "core_arguments",
+        "impact",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · A. W. N. 普金与哥特风格的复兴",
+          "line_start": 61,
+          "line_end": 61,
+          "anchor": "在普金1841年出版的《尖顶或基督教建筑的真正原理》"
+        }
+      ],
+      "decision_note": "普金 1841 年出版的著作，明确主张以中世纪形式作为当代建筑与装饰艺术的源泉，其原则获拉斯金、伊斯特莱克、莫里斯支持。（来源：L61—L61；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/true-principles-of-pointed-or-christian-architecture.md"
+    },
+    {
+      "id": "houses-of-parliament-work",
+      "label": "议会大厦",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "visual_features",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · A. W. N. 普金与哥特风格的复兴",
+          "line_start": 65,
+          "line_end": 65,
+          "anchor": "议会大厦（Houses of Parliament）"
+        }
+      ],
+      "decision_note": "巴里与普金合作设计的哥特复兴风格建筑，1837 年始建、1860 年完工；普金负责正面哥特式装潢与上议院室内，从宝座到彩窗细节繁复。（来源：L65—L65；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/houses-of-parliament.md"
+    },
+    {
+      "id": "charles-barry-person",
+      "label": "查尔斯·巴里爵士",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "associated_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## · A. W. N. 普金与哥特风格的复兴",
+          "line_start": 65,
+          "line_end": 83,
+          "anchor": "查尔斯·巴里爵士（Sir Charles Barry）"
+        }
+      ],
+      "decision_note": "英国建筑师，与普金合作设计哥特复兴风格的议会大厦，并任 1851 年世博会展览委员会成员。（来源：L65—L83；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/charles-barry.md"
+    },
+    {
+      "id": "john-hardman-person",
+      "label": "约翰·哈德曼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "business_practice",
+        "associated_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## · A. W. N. 普金与哥特风格的复兴",
+          "line_start": 63,
+          "line_end": 63,
+          "anchor": "他与约翰·哈德曼（John Hardman）合伙开办"
+        }
+      ],
+      "decision_note": "普金的合伙人，二人合办一家面向普通大众销售的金属工艺品加工厂，生产普金设计的锁、铰链、钉子及宗教用具等。（来源：L63—L63；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-hardman.md"
+    },
+    {
+      "id": "j-g-crace-person",
+      "label": "J. G. 克瑞斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · A. W. N. 普金与哥特风格的复兴",
+          "line_start": 63,
+          "line_end": 63,
+          "anchor": "与J.G.克瑞斯（J.G.Crace）共同设计墙纸、纺织品和家具等产品"
+        }
+      ],
+      "decision_note": "与普金共同设计墙纸、纺织品和家具，并合作完成装潢设计生意的合伙人式合作者。（来源：L63—L63；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/j-g-crace.md"
+    },
+    {
+      "id": "strawberry-hill-work",
+      "label": "草莓山庄",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "visual_features",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · A. W. N. 普金与哥特风格的复兴",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "后者的宅邸草莓山庄（Strawberry Hill）"
+        }
+      ],
+      "decision_note": "贺瑞斯·沃普尔的宅邸，充斥着对哥特样式的仿制，被源文用作与普金「结构优先」主张相对照的反例。（来源：L59—L59；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/strawberry-hill.md"
+    },
+    {
+      "id": "horace-walpole-person",
+      "label": "贺瑞斯·沃普尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "contribution_scope",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## · A. W. N. 普金与哥特风格的复兴",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "贺瑞斯·沃普尔（Horace Walpole）"
+        }
+      ],
+      "decision_note": "草莓山庄的主人，其早期观点与普金相左：把哥特当作可仿制的样式，而非结构原则。（来源：L59—L59；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/horace-walpole.md"
+    },
+    {
+      "id": "design-and-manufactures-journal-publication",
+      "label": "《设计与制造学报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "editor",
+        "core_arguments",
+        "impact",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·水晶宫展览",
+          "line_start": 69,
+          "line_end": 71,
+          "anchor": "《设计与制造学报》实际上是一份艺术评论期刊"
+        }
+      ],
+      "decision_note": "科尔 1849 年创办、瑞德格瑞福主编的设计杂志，发行三年，实为艺术评论期刊，主张平面图案取代浮雕效果，并批评普金的哥特取向不适用于现代产品。（来源：L69—L71；字段 7 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/design-and-manufactures-journal.md"
+    },
+    {
+      "id": "gas-chandelier-cornelius-work",
+      "label": "科尼利厄斯的燃气水晶吊灯",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "visual_features",
+        "design_analysis",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## ·水晶宫展览",
+          "line_start": 87,
+          "line_end": 87,
+          "anchor": "科尼利厄斯（Cornelius）的燃气水晶吊灯（Gas Chandelier）"
+        }
+      ],
+      "decision_note": "水晶宫展出的燃气水晶吊灯，把外部装饰细节融入基本结构，承重柱与基座向外延伸装饰件；此种做法曾遭普金与《设计与制造学报》反对。（来源：L87—L87；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/gas-chandelier-cornelius.md"
+    },
+    {
+      "id": "jenning-and-bettridge-institution",
+      "label": "詹宁和贝特里奇公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "products",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## ·水晶宫展览",
+          "line_start": 87,
+          "line_end": 87,
+          "anchor": "詹宁和贝特里奇（Jennens & Bettridge）公司"
+        }
+      ],
+      "decision_note": "英国公司，其“空想家”扶手椅由 H. 菲茨·库克设计，以按压成模的纸浆混凝纸制作，是这种材料首次用于椅子等大型产品。（来源：L87—L87；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/jenning-and-bettridge.md"
+    },
+    {
+      "id": "daydreamer-chair-work",
+      "label": "“空想家”扶手椅",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "material_medium",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·水晶宫展览",
+          "line_start": 87,
+          "line_end": 87,
+          "anchor": "“空想家”（Daydreamer）扶手椅"
+        }
+      ],
+      "decision_note": "H. 菲茨·库克为詹宁和贝特里奇公司设计、在水晶宫展出的扶手椅，以按压成模的纸浆混凝纸制作，是此种材料首次用于大型产品。（来源：L87—L87；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/daydreamer-chair.md"
+    },
+    {
+      "id": "h-fitz-cook-person",
+      "label": "H. 菲茨·库克",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·水晶宫展览",
+          "line_start": 87,
+          "line_end": 87,
+          "anchor": "H.菲茨·库克（H.Fitz Cook）"
+        }
+      ],
+      "decision_note": "设计师，“空想家”扶手椅的设计者，该椅以纸浆混凝纸制作并在水晶宫展出。（来源：L87—L87；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/h-fitz-cook.md"
+    },
+    {
+      "id": "erhard-and-sons-institution",
+      "label": "艾哈德公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_zh",
+        "institution_type",
+        "products",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## ·水晶宫展览",
+          "line_start": 87,
+          "line_end": 87,
+          "anchor": "艾哈德公司"
+        }
+      ],
+      "decision_note": "水晶宫参展商，其产品被源文举为「仿古风格滥用」的典型：把伊丽莎白时代装饰风格用在立式钢琴上。（来源：L87—L87；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/erhard-and-sons.md"
+    },
+    {
+      "id": "garrard-institution",
+      "label": "加拉德公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "products",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## ·水晶宫展览",
+          "line_start": 87,
+          "line_end": 87,
+          "anchor": "加拉德公司（Garrard，译者注：英国著名的王室珠宝商）"
+        }
+      ],
+      "decision_note": "英国王室珠宝商，为俄国沙皇制作刻绘赫拉克勒斯第八项任务故事的敞口水壶，被源文举为「以人物形象强调叙事情节」的例子。（来源：L87—L87；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/garrard.md"
+    },
+    {
+      "id": "garrard-hercules-jug-work",
+      "label": "加拉德为沙皇制作的敞口水壶",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "visual_features",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## ·水晶宫展览",
+          "line_start": 87,
+          "line_end": 87,
+          "anchor": "为俄国沙皇制作的敞口水壶"
+        }
+      ],
+      "decision_note": "加拉德公司为俄国沙皇制作的敞口水壶，壶身刻绘赫拉克勒斯第八项任务的故事，含大量微型人物与动物形象，是「叙事性装饰」的典型。（来源：L87—L87；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/garrard-hercules-jug.md"
+    },
+    {
+      "id": "robert-stephenson-person",
+      "label": "罗伯特·史蒂芬孙",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "family",
+        "associated_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·水晶宫展览",
+          "line_start": 83,
+          "line_end": 83,
+          "anchor": "蒸汽机车发明家的儿子罗伯特·史蒂芬孙"
+        }
+      ],
+      "decision_note": "蒸汽机车发明家之子，1851 年世博会展览委员会成员。（来源：L83—L83；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/robert-stephenson.md"
+    },
+    {
+      "id": "south-kensington-museum-institution",
+      "label": "南肯辛顿博物馆",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "aliases",
+        "founding_year",
+        "functions",
+        "academic_significance",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## · 水晶宫展览之后",
+          "line_start": 95,
+          "line_end": 103,
+          "anchor": "1857年改称为南肯辛顿博物馆"
+        }
+      ],
+      "decision_note": "科尔展后在产品博物馆基础上建成的博物馆，1857 年改称南肯辛顿博物馆（后改称维多利亚和阿尔伯特博物馆），以展示历代优秀产品设计来改良英国装饰艺术制造业。（来源：L95—L103；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/south-kensington-museum.md"
+    },
+    {
+      "id": "college-of-applied-art-institution",
+      "label": "应用艺术学院（计划）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "active_period",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 水晶宫展览之后",
+          "line_start": 95,
+          "line_end": 95,
+          "anchor": "将设计学校改建为应用艺术学院（College of Applied Art）"
+        }
+      ],
+      "decision_note": "科尔与阿尔伯特亲王商定的计划之一：把设计学校改建为应用艺术学院；但学校尚未建成，科尔即被调去接管艺术学校行政。（来源：L95—L95；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/college-of-applied-art.md"
+    },
+    {
+      "id": "department-of-science-and-art-institution",
+      "label": "科学与艺术系",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "parent_institution",
+        "functions",
+        "active_period",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## · 水晶宫展览之后",
+          "line_start": 95,
+          "line_end": 99,
+          "anchor": "一年之 后改称为科学与艺术系"
+        }
+      ],
+      "decision_note": "科尔受贸易委员会主席委派后组建的「实用艺术系」，一年后改称科学与艺术系，统管艺术学校；1864 年时艺术学校已达 90 所、学生约 16,000 人。（来源：L95—L99；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/department-of-science-and-art.md"
+    },
+    {
+      "id": "design-education-system-term",
+      "label": "英国设计教育体系（1837—1864）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "characteristics",
+        "historical_context",
+        "critiques",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 水晶宫展览之后",
+          "line_start": 99,
+          "line_end": 99,
+          "anchor": "艺术学校的规模已经达到90所"
+        }
+      ],
+      "decision_note": "从 1837 年第一所设计学校到 1864 年 90 所学校的体系；课程由人物绘画转向几何与装饰图案，但制造商拒绝创新，教学沦为精确仿制。（来源：L99—L99；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/design-education-system.md"
+    },
+    {
+      "id": "gottfried-semper-person",
+      "label": "戈特弗里德·森佩尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "major_contributions",
+        "associated_institutions",
+        "contribution_scope",
+        "influenced_by"
+      ],
+      "evidence": [
+        {
+          "section": "## ·戈特弗里德·森佩尔的理论",
+          "line_start": 103,
+          "line_end": 107,
+          "anchor": "戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）"
+        }
+      ],
+      "decision_note": "森佩尔（1803—1879）是德国建筑师与理论家，1849 年因参与革命被逐出德国，在伦敦参与世博会场馆事务并执教，1852 年出版《科学、工业与艺术》，1855 年赴苏黎世联邦理工学院任建筑系主任。（来源：L103—L107；字段 8 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/gottfried-semper.md"
+    },
+    {
+      "id": "science-industry-and-art-publication",
+      "label": "《科学、工业与艺术》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "language",
+        "core_arguments",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## ·戈特弗里德·森佩尔的理论",
+          "line_start": 103,
+          "line_end": 105,
+          "anchor": "森佩尔用德语出版了一本小书"
+        }
+      ],
+      "decision_note": "森佩尔 1852 年用德语出版的小书，批评水晶宫世博会上各种风格的杂乱混合，主张自然为装饰提供模板、风格由功能与基本原型演化而来。（来源：L103—L105；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/science-industry-and-art.md"
+    },
+    {
+      "id": "zurich-polytechnic-institution",
+      "label": "苏黎世联邦理工学院",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## ·戈特弗里德·森佩尔的理论",
+          "line_start": 107,
+          "line_end": 107,
+          "anchor": "苏黎世联邦理工学院（Zurich Polytechnic）"
+        }
+      ],
+      "decision_note": "森佩尔 1855 年离开英国后任该校建筑学系主任的机构。（来源：L107—L107；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/zurich-polytechnic.md"
+    },
+    {
+      "id": "owen-jones-person",
+      "label": "欧文·琼斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "associated_institutions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·欧文·琼斯与《装饰法则》",
+          "line_start": 111,
+          "line_end": 117,
+          "anchor": "建筑师、设计师和理论家欧文·琼斯（1809—1874年）"
+        }
+      ],
+      "decision_note": "琼斯（1809—1874）是建筑师、设计师与理论家，科尔的圈中好友，1856 年出版《装饰法则》，主张装饰源自建筑、应以几何结构为基础，并拒绝按文化等级排列装饰。（来源：L111—L117；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/owen-jones.md"
+    },
+    {
+      "id": "grammar-of-ornament-publication",
+      "label": "《装饰法则》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "contents",
+        "core_arguments",
+        "impact",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·欧文·琼斯与《装饰法则》",
+          "line_start": 111,
+          "line_end": 119,
+          "anchor": "《装饰法则》收纳了112幅平版印刷的彩页"
+        }
+      ],
+      "decision_note": "琼斯 1856 年的装饰学巨著：112 幅平版彩页、2,400 多幅案例、37 项设计原则，主张装饰源自建筑、所有装饰应建于几何结构之上。（来源：L111—L119；字段 7 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/grammar-of-ornament.md"
+    },
+    {
+      "id": "alhambra-plans-publication",
+      "label": "《阿尔汉布拉宫的平面、立面、截面与细节》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "volume_issue",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## ·欧文·琼斯与《装饰法则》",
+          "line_start": 111,
+          "line_end": 111,
+          "anchor": "一本重要书籍《阿尔汉布拉宫的平面、立面、截面与细节》"
+        }
+      ],
+      "decision_note": "琼斯 1834—1845 年间参与合著的重要图集，共十二个部分，涵盖格拉纳达摩尔王宫的彩色灰泥板与装饰。（来源：L111—L111；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/alhambra-plans.md"
+    },
+    {
+      "id": "alhambra-work",
+      "label": "阿尔汉布拉宫",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "current_location",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## ·欧文·琼斯与《装饰法则》",
+          "line_start": 111,
+          "line_end": 111,
+          "anchor": "西班牙格拉纳达（Granada）摩尔（Moorish）王宫（译者注：即阿尔汉布拉宫）"
+        }
+      ],
+      "decision_note": "西班牙格拉纳达的摩尔王宫，以精致的彩色灰泥板与装饰著称，是琼斯图集与《装饰法则》的重要材料来源。（来源：L111—L111；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/alhambra.md"
+    },
+    {
+      "id": "christopher-dresser-person",
+      "label": "克里斯托弗·德雷瑟",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "education",
+        "major_contributions",
+        "associated_institutions",
+        "influences",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·戈特弗里德·森佩尔的理论",
+          "line_start": 107,
+          "line_end": 143,
+          "anchor": "克里斯托弗·德雷瑟（Christopher Dresser）"
+        }
+      ],
+      "decision_note": "德雷瑟（1834—1904）是设计学校培养出的「艺术产品」设计师，兼具植物学素养与企业家精神，为多家厂商设计金属与玻璃器，被视为现代风格鼻祖但源文认为他并非先驱。（来源：L107—L143；字段 8 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/christopher-dresser.md"
+    },
+    {
+      "id": "art-of-decoration-publication",
+      "label": "《装饰艺术》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "core_arguments",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## · 克里斯托弗 · 德雷瑟的艺术",
+          "line_start": 129,
+          "line_end": 139,
+          "anchor": "他出版的第一本装饰理论书籍"
+        }
+      ],
+      "decision_note": "德雷瑟 1862 年出版的第一本装饰理论书，主张少数兴盛的装饰风格也缺乏某些美学特点；书中提出「顺应性理论」，其器具外形据此设计。（来源：L129—L139；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/art-of-decoration.md"
+    },
+    {
+      "id": "modern-ornamentation-publication",
+      "label": "《现代装饰品》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "core_arguments",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 克里斯托弗 · 德雷瑟的艺术",
+          "line_start": 141,
+          "line_end": 141,
+          "anchor": "他才将此写于《现代装饰品》（Modern Ornamentation）中"
+        }
+      ],
+      "decision_note": "德雷瑟 1886 年的著作，其中记述他受中国、阿拉伯等民族风格影响的程度，也是他把日本研究的结论落笔之处。（来源：L141—L141；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/modern-ornamentation.md"
+    },
+    {
+      "id": "hukin-and-heath-institution",
+      "label": "休金和希思公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "location",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## · 克里斯托弗 · 德雷瑟的艺术",
+          "line_start": 139,
+          "line_end": 139,
+          "anchor": "休金和希思公司（Hukin & Heath）"
+        }
+      ],
+      "decision_note": "伯明翰玻璃制品生产商，1879—1881 年由德雷瑟设计敞口葡萄酒壶，把玻璃弧线与电镀金属配件、乌木手柄结合为一体。（来源：L139—L139；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/hukin-and-heath.md"
+    },
+    {
+      "id": "james-dixon-and-sons-institution",
+      "label": "詹姆斯·迪克森公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "location",
+        "products",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## · 克里斯托弗 · 德雷瑟的艺术",
+          "line_start": 139,
+          "line_end": 139,
+          "anchor": "詹姆斯·迪克森公司（James Dixon & Sons）"
+        }
+      ],
+      "decision_note": "谢菲尔德的金属器公司，设有实验室试验镀银工艺与合金，1880 年生产德雷瑟设计的电镀茶具。（来源：L139—L139；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/james-dixon-and-sons.md"
+    },
+    {
+      "id": "dresser-claret-jug-work",
+      "label": "德雷瑟设计的敞口葡萄酒壶",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 克里斯托弗 · 德雷瑟的艺术",
+          "line_start": 139,
+          "line_end": 139,
+          "anchor": "设计了敞口葡萄酒壶"
+        }
+      ],
+      "decision_note": "1879—1881 年为休金和希思公司设计，玻璃壶身配以电镀金属壶嘴、手柄托与乌木手柄，是德雷瑟玻璃—金属复合器的代表。（来源：L139—L139；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/dresser-claret-jug.md"
+    },
+    {
+      "id": "dresser-electroplated-tea-set-work",
+      "label": "德雷瑟设计的电镀茶具",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "visual_features",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## · 克里斯托弗 · 德雷瑟的艺术",
+          "line_start": 135,
+          "line_end": 139,
+          "anchor": "图 9.04：克里斯托弗·德雷瑟，镀镍银茶具，1880 年"
+        }
+      ],
+      "decision_note": "1880 年由詹姆斯·迪克森公司生产的电镀茶具（图 9.04），含茶壶、奶壶、糖碗，型号与配件可选，把手角度按使用功能推敲。（来源：L135—L139；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/dresser-electroplated-tea-set.md"
+    },
+    {
+      "id": "rover-safety-bicycle-work",
+      "label": "“安全漫游者”自行车",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "visual_features",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 自行车革命",
+          "line_start": 147,
+          "line_end": 161,
+          "anchor": "在 1885 年推出“安全漫游者”自行车（the Rover Safety）"
+        }
+      ],
+      "decision_note": "斯塔里与萨顿公司 1885 年推出的安全型自行车，前后轮近似等大、靠背座椅、车把与连接前后轮的铰链，取代了便士法辛车。（来源：L147—L161；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/rover-safety-bicycle.md"
+    },
+    {
+      "id": "john-kemp-starley-person",
+      "label": "约翰·肯普·斯塔里",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "associated_institutions",
+        "family"
+      ],
+      "evidence": [
+        {
+          "section": "## · 自行车革命",
+          "line_start": 147,
+          "line_end": 147,
+          "anchor": "约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）"
+        }
+      ],
+      "decision_note": "斯塔里（1854—1901）是“漫游者”自行车的设计者，与萨顿在考文垂开办公司，1885 年推出“安全漫游者”。（来源：L147—L147；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-kemp-starley.md"
+    },
+    {
+      "id": "starley-and-sutton-institution",
+      "label": "斯塔里与萨顿公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "location",
+        "institution_type",
+        "products",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## · 自行车革命",
+          "line_start": 147,
+          "line_end": 159,
+          "anchor": "斯塔里与萨顿公司（Starley & Sutton）"
+        }
+      ],
+      "decision_note": "考文垂的自行车公司，1885 年推出“安全漫游者”；广告署「Meteor Works, West Orchard, Coventry」。（来源：L147—L159；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/starley-and-sutton.md"
+    },
+    {
+      "id": "penny-farthing-term",
+      "label": "便士法辛车",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "term_original",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 自行车革命",
+          "line_start": 147,
+          "line_end": 147,
+          "anchor": "这就是人们所知的“便士法辛车”（penny farthing）"
+        }
+      ],
+      "decision_note": "前轮远大于后轮、脚踏板直接焊在前轮上的早期自行车，因两轮大小对比像英国便士与法辛两种硬币并置而得名，1885 年被安全型取代。（来源：L147—L147；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/penny-farthing.md"
+    },
+    {
+      "id": "john-starley-person",
+      "label": "约翰·斯塔里",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "family"
+      ],
+      "evidence": [
+        {
+          "section": "## · 自行车革命",
+          "line_start": 147,
+          "line_end": 147,
+          "anchor": "约翰·斯塔里（John Starley，生卒年不详）"
+        }
+      ],
+      "decision_note": "约翰·肯普·斯塔里的叔叔，纺织机械制造商，1876 年申请第一辆三轮车专利并投入生产，也是便士法辛车的制造者。（来源：L147—L147；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-starley.md"
+    },
+    {
+      "id": "j-j-larson-person",
+      "label": "J. J. 拉尔森",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "nationality",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 自行车革命",
+          "line_start": 147,
+          "line_end": 147,
+          "anchor": "J. J. 拉尔森（J. J. Larson，生卒年不详）"
+        }
+      ],
+      "decision_note": "英国人，发明第一辆连接前后轮的链传动自行车，但该设计未获普及。（来源：L147—L147；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/j-j-larson.md"
+    },
+    {
+      "id": "raleigh-company-institution",
+      "label": "雷利公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "location",
+        "institution_type",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## · 自行车革命",
+          "line_start": 147,
+          "line_end": 147,
+          "anchor": "现在的雷利公司（Raleigh Company）"
+        }
+      ],
+      "decision_note": "诺丁汉的自行车公司，斯塔里与萨顿的竞争对手，其设计的宝石型车架一直沿用至今。（来源：L147—L147；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/raleigh-company.md"
+    },
+    {
+      "id": "pneumatic-tyre-term",
+      "label": "充气轮胎",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "proposed_by",
+        "proposed_period",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 自行车革命",
+          "line_start": 147,
+          "line_end": 147,
+          "anchor": "发明的充气轮胎"
+        }
+      ],
+      "decision_note": "1888 年由贝尔法斯特的邓禄普发明的自行车轮胎，与轻质车架并列为自行车革命的后期改进。（来源：L147—L147；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/pneumatic-tyre.md"
+    },
+    {
+      "id": "john-boyd-dunlop-person",
+      "label": "J. B. 邓禄普",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "birthplace",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 自行车革命",
+          "line_start": 147,
+          "line_end": 147,
+          "anchor": "J. B. 邓禄普（J. B. Dunlop, 1840—1921 年）"
+        }
+      ],
+      "decision_note": "邓禄普（1840—1921）是贝尔法斯特人，1888 年发明充气轮胎。（来源：L147—L147；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-boyd-dunlop.md"
+    },
+    {
+      "id": "thames-ironworks-institution",
+      "label": "泰晤士钢铁与造船公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "institution_type",
+        "functions",
+        "business_practice",
+        "products",
+        "geographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·造船与武器",
+          "line_start": 169,
+          "line_end": 171,
+          "anchor": "泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）"
+        }
+      ],
+      "decision_note": "1857 年成立、曾为英国最大造船厂之一，建造商船与皇家海军战船，工种分工类似大型工厂，客户远及丹麦、希腊、俄国、奥斯曼与日本。（来源：L169—L171；字段 7 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/thames-ironworks.md"
+    },
+    {
+      "id": "hms-warrior-work",
+      "label": "“勇士号”（HMS Warrior）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·造船与武器",
+          "line_start": 171,
+          "line_end": 171,
+          "anchor": "英国皇家海军舰艇“勇士号”（HMS Warrior）"
+        }
+      ],
+      "decision_note": "1860 年由泰晤士钢铁与造船公司为英国海军部建造的铁制船身三桅帆船，是该厂承接的第一项海军订单。（来源：L171—L171；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/hms-warrior.md"
+    },
+    {
+      "id": "sans-pareil-work",
+      "label": "“绝伦号”（Sans Pareil）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "technical_specification",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## ·造船与武器",
+          "line_start": 171,
+          "line_end": 171,
+          "anchor": "1890年完工的“绝伦号”（Sans Pareil）"
+        }
+      ],
+      "decision_note": "1890 年完工的皇家海军战舰，装两门 111 吨 16.25 英寸炮，直到一战结束都是英国战船上口径最大的火炮。（来源：L171—L171；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/sans-pareil.md"
+    },
+    {
+      "id": "wg-armstrong-institution",
+      "label": "W. G. 阿姆斯特朗公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "institution_type",
+        "products",
+        "business_practice",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·造船与武器",
+          "line_start": 173,
+          "line_end": 179,
+          "anchor": "W. G. 阿姆斯特朗公司（W. G. Armstrong）"
+        }
+      ],
+      "decision_note": "1847 年成立的机械制造厂，原产液压机器，受军方委托转产火炮，1859 年制成后膛装填野战加农炮，并扩展到舰船与多类军备。（来源：L173—L179；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/wg-armstrong.md"
+    },
+    {
+      "id": "armstrong-breechloading-cannon-work",
+      "label": "阿姆斯特朗后膛装填野战加农炮",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "technical_specification",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·造船与武器",
+          "line_start": 173,
+          "line_end": 179,
+          "anchor": "一门后膛装填野战加农炮"
+        }
+      ],
+      "decision_note": "1859 年制成的后膛装填野战加农炮，钢制炮筒可发射榴霰弹、霰弹或开花弹，各国军队竞相购买。（来源：L173—L179；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/armstrong-breechloading-cannon.md"
+    },
+    {
+      "id": "shikishima-work",
+      "label": "“敷岛号”（Shikishima）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "instance_boundary",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## ·造船与武器",
+          "line_start": 171,
+          "line_end": 171,
+          "anchor": "“敷岛号”（Shikishima）"
+        }
+      ],
+      "decision_note": "泰晤士钢铁公司为日本海军建造的战列舰，1898 年下水，是日本第一艘战列舰。（来源：L171—L171；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/shikishima.md"
+    },
+    {
+      "id": "illustrated-london-news-publication",
+      "label": "《伦敦新闻画报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "contents",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 191,
+          "line_end": 191,
+          "anchor": "却无疑是这座城市的第一份带插图周刊"
+        }
+      ],
+      "decision_note": "1842 年起每周发行的伦敦第一份带插图周刊，以木刻印版与木刻活字印制图文，成为大西洋两岸图片新闻业的标杆。（来源：L191—L191；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/illustrated-london-news.md"
+    },
+    {
+      "id": "penny-magazine-publication",
+      "label": "《便士杂志》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "publication_place"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 191,
+          "line_end": 191,
+          "anchor": "伦敦的第一份周刊出版物"
+        }
+      ],
+      "decision_note": "1832—1846 年发行的伦敦第一份周刊出版物，早于《伦敦新闻画报》，但不带插图。（来源：L191—L191；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/penny-magazine.md"
+    },
+    {
+      "id": "art-director-term",
+      "label": "艺术总监",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context",
+        "characteristics",
+        "distinctions",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 195,
+          "line_end": 195,
+          "anchor": "一位匿名英国出版商开始使用“艺术总监”的职位名"
+        }
+      ],
+      "decision_note": "因每周画报需要协调艺术师、木刻工、排版工、排字工与出版人而出现的职位，1848 年首次被匿名英国出版商用于招聘，职责是监督指导图片准备。（来源：L195—L195；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/art-director.md"
+    },
+    {
+      "id": "matthew-digby-wyatt-person",
+      "label": "马修·迪格比·怀亚特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 197,
+          "line_end": 197,
+          "anchor": "马修·迪格比·怀亚特（Matthew Digby Wyatt）"
+        }
+      ],
+      "decision_note": "《十九世纪工业艺术》的编者与生产组织者，组织 20 名艺术家在水晶宫绘展品、协调平版转印与付印，自己处理绘图、印刷、排版细节。（来源：L197—L197；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/matthew-digby-wyatt.md"
+    },
+    {
+      "id": "industrial-art-of-the-nineteenth-century-publication",
+      "label": "《十九世纪工业艺术》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "contents",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 197,
+          "line_end": 197,
+          "anchor": "这是一套两卷的作品集"
+        }
+      ],
+      "decision_note": "怀亚特编的两卷本水晶宫展品图集，1851—1853 年分部出版，以彩色平版复制展品，比博览会目录的木刻雕版更生动。（来源：L197—L197；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/industrial-art-of-the-nineteenth-century.md"
+    },
+    {
+      "id": "william-pickering-person",
+      "label": "威廉·皮克林",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 189,
+          "line_end": 189,
+          "anchor": "出版商威廉·皮克林（William Pickering, 1796—1854年）"
+        }
+      ],
+      "decision_note": "皮克林（1796—1854）是出版商，19 世纪 40 年代策动卡斯隆古体字复兴，将其广泛用于宗教书籍，并把仿哥特黑体用于篇章开头与标题。（来源：L189—L189；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/william-pickering.md"
+    },
+    {
+      "id": "miller-and-richard-institution",
+      "label": "米勒和理查德",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "products",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 189,
+          "line_end": 189,
+          "anchor": "米勒和理查德（Miller & Richard）"
+        }
+      ],
+      "decision_note": "字体铸造厂，其古都铎黑体呈现传统样式，唤起对手工印刷的记忆，在机械化高速印刷时代构成一种复古现象。（来源：L189—L189；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/miller-and-richard.md"
+    },
+    {
+      "id": "old-tudor-black-term",
+      "label": "古都铎黑体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 189,
+          "line_end": 189,
+          "anchor": "古都铎黑体字（Old Tudor Black）"
+        }
+      ],
+      "decision_note": "米勒和理查德出品的黑体字型，以传统样式唤起对手工印刷的记忆，在机械化印刷时代构成复古现象。（来源：L189—L189；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/old-tudor-black.md"
+    },
+    {
+      "id": "heraldic-type-term",
+      "label": "纹章字型",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "term_original",
+        "proposed_period",
+        "theoretical_lineage",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 187,
+          "line_end": 187,
+          "anchor": "纹章（Heraldic）字型"
+        }
+      ],
+      "decision_note": "1881 年卡斯隆铸造厂生产的字型，借鉴中世纪字型设计，是源文所说「新奇字体」潮流中复古倾向的一例。（来源：L187—L187；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/heraldic-type.md"
+    },
+    {
+      "id": "caslon-foundry-institution",
+      "label": "卡斯隆铸造厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_zh",
+        "institution_type",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 187,
+          "line_end": 187,
+          "anchor": "1881年卡斯隆铸造厂生产的纹章（Heraldic）字型"
+        }
+      ],
+      "decision_note": "1881 年生产纹章字型的字体铸造厂，是卡斯隆字系在 19 世纪末的继承机构。（来源：L187—L187；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/caslon-foundry.md"
+    },
+    {
+      "id": "theatre-poster-term",
+      "label": "剧场海报",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 251,
+          "line_end": 257,
+          "anchor": "剧场海报尤其如此"
+        }
+      ],
+      "decision_note": "19 世纪英国以多种字型排印的戏剧宣传海报，列举角色与演员、用不同字体描述场景；除标语外多由印刷工设计，艺术家很少介入。（来源：L251—L257；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/theatre-poster.md"
+    },
+    {
+      "id": "frederick-walker-person",
+      "label": "弗雷德里克·沃克",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 251,
+          "line_end": 267,
+          "anchor": "克·沃克（Frederick Walker, 1840—1875年）"
+        }
+      ],
+      "decision_note": "沃克（1840—1875）是传统学院派画家，认为海报可成为新艺术形式，为《白衣女郎》改编剧绘制宣传画，是皇家学院艺术家创作海报的第一例。（来源：L251—L267；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/frederick-walker.md"
+    },
+    {
+      "id": "woman-in-white-poster-work",
+      "label": "《白衣女郎》木刻雕版海报",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "visual_features",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 264,
+          "line_end": 267,
+          "anchor": "图 9.09：弗雷德里克·沃克，《白衣女郎》，木刻雕版海报，1871 年"
+        }
+      ],
+      "decision_note": "1871 年为威尔基·柯林斯《白衣女郎》改编剧绘制的宣传海报，沃克作画、他人刻版，是第一份由皇家学院艺术家创作的海报。（来源：L264—L267；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/woman-in-white-poster.md"
+    },
+    {
+      "id": "wilkie-collins-person",
+      "label": "威尔基·柯林斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 267,
+          "line_end": 267,
+          "anchor": "威尔基·柯林斯(Wilkie Collins)"
+        }
+      ],
+      "decision_note": "英国作家，《白衣女郎》的作者，该小说的改编剧海报由沃克绘制。（来源：L267—L267；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/wilkie-collins.md"
+    },
+    {
+      "id": "pears-soap-institution",
+      "label": "皮尔斯肥皂公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "business_practice",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 269,
+          "line_end": 279,
+          "anchor": "皮尔斯肥皂（Pears Soap）公司"
+        }
+      ],
+      "decision_note": "英国肥皂公司，购买米莱斯的《泡泡》后加上公司名制成海报，并在《伦敦新闻画报》刊登广告，是「买画加字」保守做法的典型。（来源：L269—L279；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/pears-soap.md"
+    },
+    {
+      "id": "bubbles-millais-work",
+      "label": "《泡泡》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "visual_features",
+        "material_medium",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 269,
+          "line_end": 279,
+          "anchor": "一幅内容感性的绘画《泡泡》（Bubbles）"
+        }
+      ],
+      "decision_note": "米莱斯的绘画，画一小男孩用陶土管吹肥皂泡；被皮尔斯公司买下后加公司名制成海报，图注作《皮尔斯公司的肥皂》，1888 年。（来源：L269—L279；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/bubbles-millais.md"
+    },
+    {
+      "id": "john-everett-millais-person",
+      "label": "约翰·埃弗雷特·米莱斯爵士",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 269,
+          "line_end": 269,
+          "anchor": "约翰·埃弗雷特·米莱斯爵士（Sir John Everett Millais）"
+        }
+      ],
+      "decision_note": "英国学院派画家，作《泡泡》，该画被皮尔斯肥皂公司买下制成广告海报。（来源：L269—L269；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-everett-millais.md"
+    },
+    {
+      "id": "new-frock-work",
+      "label": "《新连衣裙》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "visual_features",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 271,
+          "line_end": 271,
+          "anchor": "学院派画作《新连衣裙》（The New Frock）"
+        }
+      ],
+      "decision_note": "W. P. 弗里斯的学院派画作，画一女孩炫耀新衣，被改成阳光香皂广告，只加一句「真干净」。（来源：L271—L271；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/new-frock.md"
+    },
+    {
+      "id": "beggarstaff-brothers-term",
+      "label": "贝格斯塔夫兄弟",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "term_original",
+        "definition",
+        "characteristics",
+        "historical_context",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 273,
+          "line_end": 273,
+          "anchor": "称自己为“贝格斯塔夫兄弟”（Beggarstaff Brothers）"
+        }
+      ],
+      "decision_note": "威廉·尼古尔森与内弟詹姆斯·普莱德的合作化名，1894—1899 年间以剪纸拼贴的彩色形状创立新型简约海报，作品不多但影响大。（来源：L273—L273；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/beggarstaff-brothers.md"
+    },
+    {
+      "id": "william-nicholson-person",
+      "label": "威廉·尼古尔森",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "family"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 273,
+          "line_end": 273,
+          "anchor": "威廉·尼古尔森（William Nicholson, 1872—1949年）"
+        }
+      ],
+      "decision_note": "尼古尔森（1872—1949）是学院派画家，「贝格斯塔夫兄弟」成员之一，与内弟普莱德合作创作简约风格海报。（来源：L273—L273；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/william-nicholson.md"
+    },
+    {
+      "id": "james-pryde-person",
+      "label": "詹姆斯·普莱德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "family"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 273,
+          "line_end": 273,
+          "anchor": "詹姆斯·普莱德（James Pryde, 1866—1941年）"
+        }
+      ],
+      "decision_note": "普莱德（1866—1941）是学院派画家，尼古尔森的内弟，「贝格斯塔夫兄弟」成员之一。（来源：L273—L273；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/james-pryde.md"
+    },
+    {
+      "id": "rowntree-cocoa-poster-work",
+      "label": "朗特里可可公司海报",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "visual_features",
+        "design_analysis",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 273,
+          "line_end": 273,
+          "anchor": "1895年贝格斯塔夫兄弟为朗特里可可公司（Rowntree Cocoa）设计的海报"
+        }
+      ],
+      "decision_note": "1895 年贝格斯塔夫兄弟为朗特里可可公司设计的海报（彩图28），一杯浓热可可与三位不同时代服饰的人形简图，成为商业艺术的标志。（来源：L273—L273；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/rowntree-cocoa-poster.md"
+    },
+    {
+      "id": "dudley-hardy-person",
+      "label": "达德利·哈迪",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "contribution_scope",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 273,
+          "line_end": 288,
+          "anchor": "达德利·哈迪（Dudley Hardy, 1866—1922年）"
+        }
+      ],
+      "decision_note": "哈迪（1866—1922）是海报设计师，作品在伦敦街头常见，特点是加工单个人物形象使其具备图形展示效果，形式创新有限。（来源：L273—L288；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/dudley-hardy.md"
+    },
+    {
+      "id": "jules-cheret-person",
+      "label": "朱尔斯·谢雷",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "nationality",
+        "occupation",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 273,
+          "line_end": 273,
+          "anchor": "朱尔斯·谢雷（Jules Chéret）"
+        }
+      ],
+      "decision_note": "法国海报设计师，其设计在伦敦比哈迪更流行，被源文称作「蹩脚设计」。（来源：L273—L273；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/jules-cheret.md"
+    },
+    {
+      "id": "from-gothic-revival-to-functional-form-publication",
+      "label": "《从哥特式复兴到功能形式》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 286,
+          "line_end": 310,
+          "anchor": "已经成为经典著作"
+        }
+      ],
+      "decision_note": "波耶 1957 年的专著，被视为研究维多利亚时期设计理论的经典与开创之作。（来源：L286—L310；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/from-gothic-revival-to-functional-form.md"
+    },
+    {
+      "id": "pioneers-of-modern-design-publication",
+      "label": "《现代设计的先驱们》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "core_arguments",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 286,
+          "line_end": 438,
+          "anchor": "是一本叙述体文献"
+        }
+      ],
+      "decision_note": "佩夫斯纳的叙述体文献，从首届世博会写到德国早期现代建筑，是研究维多利亚设计不可或缺之作，但在当代引起不少争议。（来源：L286—L438；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/pioneers-of-modern-design.md"
+    },
+    {
+      "id": "high-victorian-design-publication",
+      "label": "《高质量的维多利亚时期设计》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 286,
+          "line_end": 420,
+          "anchor": "A Study of the Exhibits of 1851"
+        }
+      ],
+      "decision_note": "佩夫斯纳对 1851 年博览会参展作品的研究，1951 年由伦敦 Architectural Press 出版，是本书的重要参考之一。（来源：L286—L420；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/high-victorian-design.md"
+    },
+    {
+      "id": "some-architectural-writers-of-the-nineteenth-century-publication",
+      "label": "《十九世纪建筑学作家介绍》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 426,
+          "anchor": "《十九世纪建筑学作家介绍》"
+        }
+      ],
+      "decision_note": "佩夫斯纳 1972 年的著作，牛津 Clarendon Press 出版，与《高质量的维多利亚时期设计》同为本文参考。（来源：L290—L426；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/some-architectural-writers-of-the-nineteenth-century.md"
+    },
+    {
+      "id": "academies-of-art-past-and-present-publication",
+      "label": "《前期和当代艺术学院》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 432,
+          "anchor": "这两本开创性的研究著作"
+        }
+      ],
+      "decision_note": "佩夫斯纳 1973 年的著作，纽约 Da Capo Press 出版；与贝尔《设计学校》并列为审视早期英国设计教育的开创性研究。（来源：L290—L432；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/academies-of-art-past-and-present.md"
+    },
+    {
+      "id": "great-exhibition-a-nation-on-display-publication",
+      "label": "《1851 年万国博览会：一个国家的展示》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 298,
+          "anchor": "后来的学者，如杰弗里·A.奥尔巴赫"
+        }
+      ],
+      "decision_note": "奥尔巴赫 1999 年的研究，耶鲁大学出版社出版，对世博会与维多利亚设计界持更深入的批评态度。（来源：L290—L298；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/great-exhibition-a-nation-on-display.md"
+    },
+    {
+      "id": "great-exhibition-new-interdisciplinary-essays-publication",
+      "label": "《1851 年世界博览会：跨学科新研究》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 450,
+          "anchor": "Purbrick, Louise, ed."
+        }
+      ],
+      "decision_note": "佩伯里克编的跨学科论文集，2001 年由曼彻斯特大学出版社出版，与奥尔巴赫同属批评性研究。（来源：L290—L450；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/great-exhibition-new-interdisciplinary-essays.md"
+    },
+    {
+      "id": "art-apart-publication",
+      "label": "《艺术分化》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 468,
+          "anchor": "in Marcia Pointon, ed. Art Apart"
+        }
+      ],
+      "decision_note": "波因顿编的文集，收录佩伯里克研究南肯辛顿博物馆的论文，主题是英美的艺术机构与意识形态。（来源：L290—L468；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/art-apart.md"
+    },
+    {
+      "id": "schools-of-design-bell-publication",
+      "label": "《设计学校》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 304,
+          "anchor": "这两本开创性的研究著作"
+        }
+      ],
+      "decision_note": "贝尔 1963 年的开创性研究，伦敦 Routledge & Kegan Paul 出版，部分章节审视早期英国设计教育。（来源：L290—L304；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/schools-of-design-bell.md"
+    },
+    {
+      "id": "christopher-dresser-halen-publication",
+      "label": "《克里斯托弗·德雷瑟》（哈伦）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 346,
+          "anchor": "深入的专题论文"
+        }
+      ],
+      "decision_note": "哈伦 1990 年的专题论文，牛津 Phaidon/Christie's 出版，是德雷瑟研究的三部经典之一。（来源：L290—L346；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/christopher-dresser-halen.md"
+    },
+    {
+      "id": "christopher-dresser-primo-industrial-designer-publication",
+      "label": "《克里斯托弗·德雷瑟：第一位工业设计师》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 414,
+          "anchor": "Pasca, Vanni and Lucia Pietroni, eds."
+        }
+      ],
+      "decision_note": "帕斯与皮耶特罗尼合编的文集，2001 年米兰 Editori di Communicazione 出版，把德雷瑟定位为「第一位工业设计师」。（来源：L290—L414；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/christopher-dresser-primo-industrial-designer.md"
+    },
+    {
+      "id": "pugin-stanton-publication",
+      "label": "《普金》（斯坦顿）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 462,
+          "anchor": "对于独立设计师和建筑师的经典研究著作"
+        }
+      ],
+      "decision_note": "斯坦顿 1972 年的普金研究，纽约 Viking Press 出版，是普金研究的三部经典之一。（来源：L290—L462；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/pugin-stanton.md"
+    },
+    {
+      "id": "ornament-industrial-revolution-to-today-publication",
+      "label": "《装饰：从工业革命到当代》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 328,
+          "anchor": "装饰研究文献包括斯图亚特·杜兰特"
+        }
+      ],
+      "decision_note": "杜兰特 1986 年的装饰研究，Woodstock 的 Overlook Press 出版，与琼斯《装饰法则》并列。（来源：L290—L328；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/ornament-industrial-revolution-to-today.md"
+    },
+    {
+      "id": "commodity-culture-of-victorian-england-publication",
+      "label": "《维多利亚时期英国的商品文化》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 456,
+          "anchor": "本文的文献来源还包括了"
+        }
+      ],
+      "decision_note": "理查兹 1990 年的研究，斯坦福大学出版社出版；源文说它只涉及产品质量提升，不涉及生产与分销。（来源：L290—L456；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/commodity-culture-of-victorian-england.md"
+    },
+    {
+      "id": "nineteenth-century-ornamented-typefaces-publication",
+      "label": "《十九世纪装饰型字型》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 292,
+          "line_end": 340,
+          "anchor": "其中的核心书籍"
+        }
+      ],
+      "decision_note": "格雷 1976 年的字型研究，加州大学出版社出版，是源文所称该领域「核心书籍」，含纳什所写美国装饰字型一章。（来源：L292—L340；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/nineteenth-century-ornamented-typefaces.md"
+    },
+    {
+      "id": "printed-ephemera-publication",
+      "label": "《快速印刷》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 292,
+          "line_end": 371,
+          "anchor": "其他涵盖19世纪英国印刷文化方 面内容的书籍包括约翰·里维斯"
+        }
+      ],
+      "decision_note": "里维斯 1969 年的印刷品研究，伦敦 Faber and Faber 出版，属 19 世纪英国印刷文化文献。（来源：L292—L371；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/printed-ephemera.md"
+    },
+    {
+      "id": "playbill-typographic-style-publication",
+      "label": "《节目单：排版风格变迁》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 292,
+          "line_end": 377,
+          "anchor": "世界博览会产品册《节目单：排版风格变迁》"
+        }
+      ],
+      "decision_note": "马丁 1963 年的节目单研究，芝加哥 Institute of Design 出版；源文称其为「世界博览会产品册」。（来源：L292—L377；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/playbill-typographic-style.md"
+    },
+    {
+      "id": "victorian-illustrated-books-publication",
+      "label": "《维多利亚插画书》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 292,
+          "line_end": 395,
+          "anchor": "以及佩西·米尔（Percy Muir）的《维多利亚插画书》"
+        }
+      ],
+      "decision_note": "米尔 1971 年的插画书研究，纽约与华盛顿的 Praeger 出版，属 19 世纪英国印刷文化文献。（来源：L292—L395；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/victorian-illustrated-books.md"
+    },
+    {
+      "id": "archeology-of-the-art-director-publication",
+      "label": "《对艺术总监的考察》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "volume_issue",
+        "publication_year",
+        "chicago_citation",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 292,
+          "line_end": 477,
+          "anchor": "登载于《设计史学报6，第四期》（1993年）的开创性文章"
+        }
+      ],
+      "decision_note": "莱瑟恩 1993 年发表于《设计史学报》的论文，考察 19 世纪中期英国出版业艺术总监的实例，是该研究方向的有价值介绍。（来源：L292—L477；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/archeology-of-the-art-director.md"
+    },
+    {
+      "id": "south-kensington-museum-house-of-henry-cole-publication",
+      "label": "《南肯辛顿博物馆：亨利·科尔家族的建筑》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_type",
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 290,
+          "line_end": 468,
+          "anchor": "Purbrick, Louise, “The South Kensington Museum: The Building"
+        }
+      ],
+      "decision_note": "佩伯里克研究南肯辛顿博物馆的论文，收入波因顿编《艺术分化》，1994 年曼彻斯特大学出版社出版。（来源：L290—L468；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/south-kensington-museum-house-of-henry-cole.md"
+    },
+    {
+      "id": "wood-engraving-assembly-line-procedure",
+      "label": "木刻雕版制作组装线",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "developed_by",
+        "period_developed",
+        "process_steps",
+        "roles",
+        "constraints",
+        "significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 大众传媒的成长",
+          "line_start": 191,
+          "line_end": 195,
+          "anchor": "这推动了木刻雕版制作组装线的诞生"
+        }
+      ],
+      "decision_note": "画报的图片需求把木刻雕版拆成多道工序，木刻工不再独控绘画与雕刻的全过程，改为多工种协作完成。（来源：L191—L195；字段 7 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/wood-engraving-assembly-line.md"
+    },
+    {
+      "id": "electroplating-procedure",
+      "label": "电镀（镀银）",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "developed_by",
+        "materials_used",
+        "outputs",
+        "period_developed",
+        "significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 克里斯托弗 · 德雷瑟的艺术",
+          "line_start": 139,
+          "line_end": 139,
+          "anchor": "用来进行镀银工艺和合金材料生产的试验"
+        }
+      ],
+      "decision_note": "德雷瑟合作的谢菲尔德与伯明翰厂家设实验室试制镀银与合金，电镀使器物的金属部分得以用低价材料替代纯银。（来源：L139—L139；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/electroplating.md"
+    }
+  ]
+}

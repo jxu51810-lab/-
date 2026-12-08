@@ -1,0 +1,290 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch2/full.md",
+  "source_sha256": "74F0D1A9B1307207751C8116A0EE5EC8E86EC09990CF4691C0293525C66D8496",
+  "source_line_count": 368,
+  "note": "第 13 章：10 类共 14 张卡（term 14）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [],
+  "candidates": [
+    {
+      "id": "ch2-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 5,
+          "line_end": 7,
+          "anchor": "## · 简介"
+        }
+      ],
+      "decision_note": "第 2 章「简介」小节（源文 L5）。（来源：L5—L7；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-01.md"
+    },
+    {
+      "id": "ch2-section-02-term",
+      "label": "美索不达米亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 美索不达米亚",
+          "line_start": 9,
+          "line_end": 11,
+          "anchor": "## · 美索不达米亚"
+        }
+      ],
+      "decision_note": "第 2 章「美索不达米亚」小节（源文 L9）。（来源：L9—L11；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-02.md"
+    },
+    {
+      "id": "ch2-section-03-term",
+      "label": "腓尼基",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·腓尼基",
+          "line_start": 93,
+          "line_end": 95,
+          "anchor": "## ·腓尼基"
+        }
+      ],
+      "decision_note": "第 2 章「腓尼基」小节（源文 L93）。（来源：L93—L95；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-03.md"
+    },
+    {
+      "id": "ch2-section-04-term",
+      "label": "埃及",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·埃及",
+          "line_start": 126,
+          "line_end": 128,
+          "anchor": "## ·埃及"
+        }
+      ],
+      "decision_note": "第 2 章「埃及」小节（源文 L126）。（来源：L126—L128；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-04.md"
+    },
+    {
+      "id": "ch2-section-05-term",
+      "label": "爱琴海文明",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 爱琴海文明",
+          "line_start": 167,
+          "line_end": 169,
+          "anchor": "## · 爱琴海文明"
+        }
+      ],
+      "decision_note": "第 2 章「爱琴海文明」小节（源文 L167）。（来源：L167—L169；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-05.md"
+    },
+    {
+      "id": "ch2-section-06-term",
+      "label": "印度河流域文明",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度河流域文明",
+          "line_start": 179,
+          "line_end": 181,
+          "anchor": "## ·印度河流域文明"
+        }
+      ],
+      "decision_note": "第 2 章「印度河流域文明」小节（源文 L179）。（来源：L179—L181；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-06.md"
+    },
+    {
+      "id": "ch2-section-07-term",
+      "label": "中国",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·中国",
+          "line_start": 212,
+          "line_end": 214,
+          "anchor": "## ·中国"
+        }
+      ],
+      "decision_note": "第 2 章「中国」小节（源文 L212）。（来源：L212—L214；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-07.md"
+    },
+    {
+      "id": "ch2-section-08-term",
+      "label": "中国汉字",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 中国汉字",
+          "line_start": 264,
+          "line_end": 266,
+          "anchor": "## 中国汉字"
+        }
+      ],
+      "decision_note": "第 2 章「中国汉字」小节（源文 L264）。（来源：L264—L266；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-08.md"
+    },
+    {
+      "id": "ch2-section-09-term",
+      "label": "其他早期文化",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 其他早期文化",
+          "line_start": 268,
+          "line_end": 270,
+          "anchor": "## · 其他早期文化"
+        }
+      ],
+      "decision_note": "第 2 章「其他早期文化」小节（源文 L268）。（来源：L268—L270；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-09.md"
+    },
+    {
+      "id": "ch2-section-10-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 286,
+          "line_end": 286,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 2 章「参考文献」小节（源文 L286）。（来源：L286—L286；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-10.md"
+    },
+    {
+      "id": "ch2-section-11-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 288,
+          "line_end": 290,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 2 章「文献综述」小节（源文 L288）。（来源：L288—L290；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-11.md"
+    },
+    {
+      "id": "ch2-section-12-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 294,
+          "line_end": 298,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 2 章「著作」小节（源文 L294）。（来源：L294—L298；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-12.md"
+    },
+    {
+      "id": "ch2-section-13-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 338,
+          "line_end": 342,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 2 章「论文」小节（源文 L338）。（来源：L338—L342；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-13.md"
+    },
+    {
+      "id": "ch2-section-14-term",
+      "label": "网络资料",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 网络资料",
+          "line_start": 360,
+          "line_end": 362,
+          "anchor": "## 网络资料"
+        }
+      ],
+      "decision_note": "第 2 章「网络资料」小节（源文 L360）。（来源：L360—L362；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch2-section-14.md"
+    }
+  ]
+}

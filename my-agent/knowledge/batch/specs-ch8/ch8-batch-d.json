@@ -1,0 +1,1305 @@
+{
+  "batch": "ch8-D",
+  "cards": [
+    {
+      "slug": "old-style-type",
+      "candidate_id": "old-style-type-term",
+      "type": "term",
+      "title": "古体字",
+      "name_en": "Old Style",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L143",
+      "location": "第8章，`## 排版、印刷与广告`，字体比较段",
+      "sentence_summary": "古体字是卡斯隆字体的归类，字形类于书写员早期书法体与早期正体，笔画粗细区分不明显，衬线与横画相接处多用粗弧线。",
+      "description_zh": "「古体字」（Old Style）是源文对卡斯隆字体的归类：字母字体与书写员早期的书法字体以及早期正体字母类似；笔画粗细区分不明显；若竖直衬线或类似线条与水平笔画相连，则通常以粗弧线连接（图 8.07）。源文以它作参照系，把巴斯克维尔字体定为「古体字」与现代字体之间的过渡形态，并称其更开放、更优雅。[S1，L143]",
+      "description_en": "Old Style is the category the source assigns to Caslon's types: letterforms close to scribal hands and early roman, with little contrast between thick and thin strokes and thick bracketed joins between vertical serifs and horizontals. Baskerville's type is placed as a transition between Old Style and modern faces.",
+      "source_context": "字体比较段的第一块基石，后面粗黑体、埃及体、无衬线体都相对它定位。",
+      "gaps": "源文未给该体的年代区间、代表字号与字模尺寸；「粗弧线」是描述性用语，非术语定义。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Old Style",
+          "span": "L143",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "“古体字”（Old Style）"
+        },
+        {
+          "name": "definition",
+          "value": "类于书写员早期书法体与早期正体字母的字体类型",
+          "span": "L143",
+          "claim": "源文给出归类依据。",
+          "scope": "source_claim",
+          "quote": "即字母字体与书写员早期的书法字体以及早期正体字母类似"
+        },
+        {
+          "name": "characteristics",
+          "value": "笔画粗细区分不明显；竖衬线与横画相接处多用粗弧线",
+          "span": "L143",
+          "claim": "源文给出两项特征。",
+          "scope": "source_claim",
+          "quote": "其字体中笔画的粗细区分不是很明显"
+        },
+        {
+          "name": "examples",
+          "value": "卡斯隆字体",
+          "span": "L143",
+          "claim": "源文把卡斯隆字体归入此类。",
+          "scope": "source_claim",
+          "quote": "卡斯隆的字体应归类于“古体字”（Old Style）"
+        }
+      ]
+    },
+    {
+      "slug": "baskerville-type",
+      "candidate_id": "baskerville-type-term",
+      "type": "term",
+      "title": "巴斯克维尔体",
+      "name_en": "Baskerville type",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L143、L147、L149",
+      "location": "第8章，`## 排版、印刷与广告`，字体比较段与巴斯克维尔段",
+      "sentence_summary": "巴斯克维尔体被源文定为「古体字」与现代字体之间的过渡形态，更开放、更优雅，版面极为简单并留出超常空白。",
+      "description_zh": "巴斯克维尔体在源文中被定为「古体字」和现代字体之间的过渡形态：字体较卡斯隆更开放，且因其作者早年的书法家经历而更为优雅。其版面设计在当时显得极为简单，有意规避欧洲大陆主流的插图与繁复边框装饰；在书籍中轴两侧均匀排版，行间与字母周围留出超乎寻常的空白。代表作是 1763 年为剑桥大学刊印的约 50 册对开本《圣经》，源文称其简洁明朗与新古典主义风格「有异曲同工之妙」。[S1，L143、L147、L149]",
+      "description_en": "Baskerville's type is classed as a transition between Old Style and modern faces: more open than Caslon's and more elegant because of his earlier career as a calligrapher. His page design was notably plain, avoiding continental illustration and elaborate borders, with even setting either side of the axis and unusual whitespace. His masterpiece is the c. 50 folio Bibles printed for Cambridge in 1763.",
+      "source_context": "与卡斯隆体并列，构成英国 18 世纪字体的两翼。",
+      "gaps": "源文未给字模尺寸、冲切与铸造细节；「过渡形态」是字体史分期用语，源文未给分期依据。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "巴斯克维尔体",
+          "span": "L143",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态"
+        },
+        {
+          "name": "definition",
+          "value": "古体字与现代字体之间的过渡形态",
+          "span": "L143",
+          "claim": "源文给出分期定位。",
+          "scope": "source_claim",
+          "quote": "被认为是“古体字”和现代字体之间的过渡形态"
+        },
+        {
+          "name": "characteristics",
+          "value": "较卡斯隆更开放、更优雅；版面极简、留白超常",
+          "span": "L147",
+          "claim": "源文给出字体与版面两方面特征。",
+          "scope": "source_claim",
+          "quote": "在行与行之间以及字母周围留出了超乎寻常的空白"
+        },
+        {
+          "name": "examples",
+          "value": "1763 年为剑桥大学刊印约 50 册对开本《圣经》",
+          "span": "L149",
+          "claim": "源文给出代表应用。",
+          "scope": "source_claim",
+          "quote": "巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》"
+        }
+      ]
+    },
+    {
+      "slug": "john-baskerville",
+      "candidate_id": "john-baskerville-person",
+      "type": "person",
+      "title": "约翰·巴斯克维尔",
+      "name_en": "John Baskerville",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L143、L147、L149",
+      "location": "第8章，`## 排版、印刷与广告`，巴斯克维尔段",
+      "sentence_summary": "巴斯克维尔在伯明翰以日式涂漆装饰物件起家，后自设出版社，改良纸墨、简化版面，其书籍在英国反应平平却在法意引起热烈反响。",
+      "description_zh": "约翰·巴斯克维尔（John Baskerville）在源文中是英国字体与书籍设计的另一极：卡斯隆专注字体设计，他的兴趣在「整个印刷的过程」，因对纸张、墨水、设计和排版质量的关注而名声斐然。他在伯明翰度过青年时期，靠生产日式风格的涂漆与装饰物件获利，并借此开设自己的出版社；在社内参与印刷流程各步，包括高光泽白纸与浓厚黑墨水的改良。其版面设计极为简单，有意规避欧洲大陆的插图与繁复边框；1757 年出版的维吉尔《牧歌》《农事诗集》《埃涅阿斯纪》扉页即体现这一点。1763 年为剑桥大学刊印的约 50 册对开本《圣经》被认为是其代表作。源文记其书籍设计「在英国反应平平，但在法国和意大利却引起了热烈反响」。[S1，L143、L147、L149]",
+      "description_en": "John Baskerville is the other pole of British book design: where Caslon concentrated on letterforms, Baskerville took on the whole printing process, winning fame for paper, ink, design and setting. Making his money in japanned and decorative goods in Birmingham, he set up his own press, improved glossy white paper and dense black ink, and designed severely plain pages — visible in the 1757 Virgil — culminating in the c. 50 folio Bibles for Cambridge in 1763. British response was muted; France and Italy responded warmly.",
+      "source_context": "与卡斯隆并列，构成「字体／整过程」的分工对照。",
+      "gaps": "源文未给其生卒年、出版社名称与地点细节；「日式风格的涂漆」未给具体工艺名（japanning）。",
+      "confidence": "medium",
+      "relations_note": "源文明写他「开设了自己的出版社」，属创办机构语义，KDS 16 条谓词无「创办」项，不建边。",
+      "fields": [
+        {
+          "name": "aliases",
+          "value": "约翰·巴斯克维尔（源文未给英文原名，仅给中文名）",
+          "span": "L147",
+          "claim": "源文全篇只写中文名，不自行回填英文。",
+          "scope": "interpretive_claim",
+          "quote": "巴斯克维尔在伯明翰度过了青年时期"
+        },
+        {
+          "name": "occupation",
+          "value": "印刷商、字体设计者、出版社创办者",
+          "span": "L147",
+          "claim": "源文给出其活动范围。",
+          "scope": "source_claim",
+          "quote": "他通过生产日式风格的涂漆和装饰物件获得了利润，并借此开设了自己的出版社"
+        },
+        {
+          "name": "major_contributions",
+          "value": "改良高光泽白纸与浓厚黑墨水；版面极简；1763 年剑桥对开本《圣经》",
+          "span": "L147",
+          "claim": "源文列出改良内容与代表作。",
+          "scope": "source_claim",
+          "quote": "包括高光泽白纸和浓厚黑墨水的改良"
+        },
+        {
+          "name": "influences",
+          "value": "在英国反应平平，在法国和意大利引起热烈反响",
+          "span": "L149",
+          "claim": "源文给出接受差异。",
+          "scope": "source_claim",
+          "quote": "虽然巴斯克维尔的书籍设计在英国反应平平，但在法国和意大利却引起了热烈反响"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-bewick",
+      "candidate_id": "thomas-bewick-person",
+      "type": "person",
+      "title": "托马斯·比威克",
+      "name_en": "Thomas Bewick",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L151、L395、L415",
+      "location": "第8章，`## 排版、印刷与广告`，木刻雕版段",
+      "sentence_summary": "比威克（1753—1828）是纽卡斯尔的制版工与插画师，以「白线」技艺复兴木刻雕版，著有《四足动物通史》与《英国鸟类史》。",
+      "description_zh": "托马斯·比威克（Thomas Bewick，1753—1828 年）是来自纽卡斯尔的制版工和插画师。源文把「重新将木刻雕版术发扬光大」归给他：在跟铜版雕工做学徒期间，他发明了用「錾刀」处理木头粗糙根部纹路的技艺，用土耳其黄杨木制版，创造出以微型插图为代表的「白线」（white-line）技艺，比木刻能呈现更精细、更暗的色调，效果接近铜版与钢雕。他本人是观鸟爱好者与自然主义者，1790 年出版《四足动物通史》，1797 年与 1804 年出版两卷《英国鸟类史》（图 8.09）。[S1，L151、L395、L415]",
+      "description_en": "Thomas Bewick (1753–1828), engraver and illustrator from Newcastle, is credited with reviving wood engraving. As an apprentice to a copperplate engraver he developed the use of the burin on the end-grain of Turkish boxwood, creating the white-line technique that gave finer, darker tones close to copperplate and steel engraving. A birdwatcher and naturalist, he published A General History of Quadrupeds in 1790 and two volumes of History of British Birds in 1797 and 1804.",
+      "source_context": "在卡斯隆与巴斯克维尔之后，作为「图像印刷」这条线的补足。",
+      "gaps": "源文未给其出生地、学徒年限、工坊地址与《英国鸟类史》的卷次细节；「白线」技艺的操作细节未展开。",
+      "confidence": "medium",
+      "relations_note": "作者→著作，`creation`（person → publication）可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Thomas Bewick",
+          "span": "L151",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "托马斯·比威克（Thomas Bewick, 1753—1828年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1753—1828 年",
+          "span": "L151",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Thomas Bewick, 1753—1828年"
+        },
+        {
+          "name": "occupation",
+          "value": "制版工、插画师",
+          "span": "L151",
+          "claim": "源文给出身份与籍贯。",
+          "scope": "source_claim",
+          "quote": "来自纽卡斯尔的制版工和插画师托马斯·比威克"
+        },
+        {
+          "name": "major_contributions",
+          "value": "以錾刀与黄杨木创「白线」技艺，复兴木刻雕版",
+          "span": "L395",
+          "claim": "源文给出技艺与材料。",
+          "scope": "source_claim",
+          "quote": "比威克使用土耳其黄杨木制作雕版，创造了以微型插图为代表的“白线”（white-line）技艺"
+        },
+        {
+          "name": "representative_works",
+          "value": "《四足动物通史》（1790）、《英国鸟类史》（1797、1804）",
+          "span": "L415",
+          "claim": "源文给出书名与年份。",
+          "scope": "source_claim",
+          "quote": "他在1790年出版发行了自己的巨著《四足动物通史》（A General History of Quadrupeds）"
+        }
+      ]
+    },
+    {
+      "slug": "wood-engraving",
+      "candidate_id": "wood-engraving-procedure",
+      "type": "procedure",
+      "title": "木刻雕版",
+      "name_en": "Wood engraving",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L151、L393、L395",
+      "location": "第8章，`## 排版、印刷与广告`，木刻雕版段",
+      "sentence_summary": "木刻雕版是传统木刻的改良版，用凸起表面一次印刷，19 世纪大部分时间成为凸版印刷中印制图片的主要手段。",
+      "description_zh": "木刻雕版是源文所述「传统木刻技术的改良版本」，经凸起的表面印刷制成，使整个印刷过程只在凸起表面印一次。19 世纪大部分时间内，它成为凸版印刷中印制图片的主要手段。比威克的改良是用「錾刀」处理木头粗糙的根部纹路、以土耳其黄杨木制版，从而得到比传统木刻更精细的线条与更暗的色调。[S1，L151、L393、L395]",
+      "description_en": "Wood engraving is the improved form of woodcut described in the source: printed from the raised surface in a single pass. Through most of the nineteenth century it was the main means of printing pictures in relief. Bewick's version used the burin on end-grain boxwood to obtain finer lines and darker tones than woodcut.",
+      "source_context": "把「字体」与「图像」两条印刷史线索接起来。",
+      "gaps": "源文未给版材厚度、刻刀规格、印刷压力与产量；与铜版凹印的两步流程对比只给了一句。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "在木板上雕刻凸起图文并以凸版一次印刷",
+          "span": "L151",
+          "claim": "源文给出印刷方式。",
+          "scope": "source_claim",
+          "quote": "经由凸起的表面印刷制成，使得整个印刷过程只用在凸起的表面印刷一次"
+        },
+        {
+          "name": "materials_used",
+          "value": "土耳其黄杨木",
+          "span": "L395",
+          "claim": "源文给出木材。",
+          "scope": "source_claim",
+          "quote": "比威克使用土耳其黄杨木制作雕版"
+        },
+        {
+          "name": "step_attribution",
+          "value": "比威克以「錾刀」处理粗糙根部纹路，形成「白线」技艺",
+          "span": "L395",
+          "claim": "源文给出关键工序与归属。",
+          "scope": "source_claim",
+          "quote": "用称为“錾刀”的锋利雕刻工具来处理木头粗糙的根部纹路"
+        },
+        {
+          "name": "outputs",
+          "value": "较木刻更精细的线条与更暗的色调，接近铜版与钢雕效果",
+          "span": "L395",
+          "claim": "源文给出效果对比。",
+          "scope": "source_claim",
+          "quote": "这项技巧相比木刻能够呈现出更精细以及更暗的色调"
+        },
+        {
+          "name": "significance",
+          "value": "19 世纪大部分时间为凸版印刷印制图片的主要手段",
+          "span": "L393",
+          "claim": "源文给出历史地位。",
+          "scope": "source_claim",
+          "quote": "在19世纪大部分时间内，木刻雕版成为凸版印刷中印制图片的主要手段"
+        }
+      ]
+    },
+    {
+      "slug": "general-history-of-quadrupeds",
+      "candidate_id": "general-history-of-quadrupeds-publication",
+      "type": "publication",
+      "title": "四足动物通史",
+      "name_en": "A General History of Quadrupeds",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L415",
+      "location": "第8章，`## 排版、印刷与广告`，比威克段",
+      "sentence_summary": "《四足动物通史》是比威克 1790 年出版的著作，插图为木刻雕版。",
+      "description_zh": "《四足动物通史》（A General History of Quadrupeds）是比威克 1790 年「出版发行」的著作，源文称其为「巨著」。源文把它与比威克为 18 世纪作者绘制书籍插图的经历并列，未给出版社、册数与图版数。[S1，L415]",
+      "description_en": "A General History of Quadrupeds is Bewick's own work, published in 1790 and called a major book in the source. It is mentioned alongside his illustration work for eighteenth-century authors; publisher, volume count and plate count are not given.",
+      "source_context": "比威克段的后半，与《英国鸟类史》并列。",
+      "gaps": "无出版社、册数、图版数、印量与售价。",
+      "confidence": "medium",
+      "relations_note": "作者→著作，`creation` 可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "A General History of Quadrupeds",
+          "span": "L415",
+          "claim": "源文给出英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《四足动物通史》（A General History of Quadrupeds）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1790 年",
+          "span": "L415",
+          "claim": "源文给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "他在1790年出版发行"
+        }
+      ]
+    },
+    {
+      "slug": "history-of-british-birds",
+      "candidate_id": "history-of-british-birds-publication",
+      "type": "publication",
+      "title": "英国鸟类史",
+      "name_en": "History of British Birds",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L415、L436",
+      "location": "第8章，`## 排版、印刷与广告`，比威克段",
+      "sentence_summary": "《英国鸟类史》是比威克两卷本著作，分别于 1797 年与 1804 年出版，图 8.09 为其中「麻鹂」插图。",
+      "description_zh": "《英国鸟类史》（History of British Birds）是比威克的两卷本著作，源文记其分别在 1797 年与 1804 年出版。图 8.09 取自该书，图注为「麻鹂」（The Curlew），年代标为 1794—1804 年。[S1，L415、L436]",
+      "description_en": "History of British Birds is Bewick's two-volume work, published in 1797 and 1804. Figure 8.09 reproduces 'The Curlew' from it, dated 1794–1804 in the caption.",
+      "source_context": "与《四足动物通史》并列，作为比威克木刻插图的载体。",
+      "gaps": "无出版社、册数与图版数；图注年代（1794—1804）与正文出版年（1797、1804）不完全一致，本库并列照录。",
+      "confidence": "medium",
+      "relations_note": "作者→著作，`creation` 可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "History of British Birds",
+          "span": "L415",
+          "claim": "源文给出英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "两卷《英国鸟类史》（History of British Birds）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1797 年与 1804 年（图注作 1794—1804 年）",
+          "span": "L415",
+          "claim": "源文正文给两个年份；图注另有区间。",
+          "scope": "bibliographic_fact",
+          "quote": "分别在1797年和1804年出版了两卷"
+        },
+        {
+          "name": "contents",
+          "value": "含「麻鹂」（The Curlew）等插图（图 8.09）",
+          "span": "L436",
+          "claim": "图注给出图例与出处。",
+          "scope": "bibliographic_fact",
+          "quote": "图 8.09：托马斯·比威克，“麻鹂”（The Curlew），摘自《英国鸟类史》，1794—1804 年。"
+        }
+      ]
+    },
+    {
+      "slug": "advertising",
+      "candidate_id": "advertising-term",
+      "type": "term",
+      "title": "广告（工业革命时期）",
+      "name_en": "Advertising",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L417、L421、L425",
+      "location": "第8章，`## 排版、印刷与广告`，广告段",
+      "sentence_summary": "源文称广告是工业革命的必然产物，17 世纪起迅速发展、19 世纪广为使用；早期形式为小幅印制通告，图片使用长期保守。",
+      "description_zh": "广告在源文中被定为「工业革命的必然产物」，成为各类产品生产和销售过程不可或缺的一部分；17 世纪起迅速发展，到 19 世纪已广为使用。其形态演变在源文中有清晰层次：第一批是很不显眼的小幅印制通告；霍顿引入首字母下沉、首词大写、手指型指向标志与三星号段落标记等视觉手段；18 世纪末报纸广告主要是首页专栏中的小幅文字广告，编辑对图片态度保守，而传单与海报用图相当随意；到 19 世纪 20 年代报纸才接纳小型非商标类图片。[S1，L417、L421、L425]",
+      "description_en": "Advertising is called the inevitable product of the Industrial Revolution and an indispensable part of producing and selling goods, growing from the seventeenth century and widespread by the nineteenth. Its forms run from inconspicuous small printed notices through Houghton's visual devices, to text-only newspaper columns with editors resisting images while handbills and posters used them freely.",
+      "source_context": "印刷段与展示字体段之间的枢纽，说明「为什么要更大的字」。",
+      "gaps": "源文未给广告支出、投放量、报刊发行量与代理制度；「17 世纪起迅速发展」无具体数据。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "广告",
+          "span": "L417",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "广告是工业革命的必然产物"
+        },
+        {
+          "name": "definition",
+          "value": "产品生产与销售过程中不可或缺的一环",
+          "span": "L417",
+          "claim": "源文给出其地位。",
+          "scope": "source_claim",
+          "quote": "成了各类产品的生产和销售过程不可或缺的一部分"
+        },
+        {
+          "name": "historical_context",
+          "value": "17 世纪起迅速发展，19 世纪广为使用",
+          "span": "L417",
+          "claim": "源文给出时间跨度。",
+          "scope": "source_claim",
+          "quote": "17世纪起，广告业迅速发展，到19世纪已经广为使用"
+        },
+        {
+          "name": "examples",
+          "value": "小幅印制通告；首字母下沉、首词大写、指向标志、三星号标记",
+          "span": "L421",
+          "claim": "源文给出早期形式与手法。",
+          "scope": "source_claim",
+          "quote": "如首字母下沉一行、首词大写、手指型指向标志和三星号段落标记等"
+        },
+        {
+          "name": "characteristics",
+          "value": "报纸编辑长期拒用图片，传单与海报用图随意",
+          "span": "L425",
+          "claim": "源文给出两类媒介的差别。",
+          "scope": "source_claim",
+          "quote": "在涉及图片的使用时，编辑们的态度极为保守，大部分人拒绝使用图片来推销产品或表述新闻"
+        }
+      ]
+    },
+    {
+      "slug": "daily-courant",
+      "candidate_id": "daily-courant-publication",
+      "type": "publication",
+      "title": "每日新闻",
+      "name_en": "Daily Courant",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L419",
+      "location": "第8章，`## 排版、印刷与广告`，报纸段",
+      "sentence_summary": "《每日新闻》1702 年创刊，是英国第一份日报。",
+      "description_zh": "《每日新闻》（Daily Courant）于 1702 年创刊，源文称其为「英国第一份日报」。源文未给创办人、出版地、版面与发行量。[S1，L419]",
+      "description_en": "The Daily Courant, founded in 1702, is called the first British daily newspaper in the source. Founder, place of publication, format and circulation are not given.",
+      "source_context": "与《泰晤士报》并列，构成英国报纸的两个时间点。",
+      "gaps": "无创办人、出版地、版面、发行量与停刊年。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Daily Courant",
+          "span": "L419",
+          "claim": "源文给出英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "《每日新闻》（Daily Courant）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1702 年",
+          "span": "L419",
+          "claim": "源文给出创刊年。",
+          "scope": "bibliographic_fact",
+          "quote": "英国第一份日报是1702年创刊的《每日新闻》（Daily Courant）"
+        },
+        {
+          "name": "impact",
+          "value": "英国第一份日报",
+          "span": "L419",
+          "claim": "源文的判断句。",
+          "scope": "source_claim",
+          "quote": "英国第一份日报"
+        }
+      ]
+    },
+    {
+      "slug": "london-times",
+      "candidate_id": "london-times-publication",
+      "type": "publication",
+      "title": "泰晤士报",
+      "name_en": "London Times",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L419、L549、L551",
+      "location": "第8章，`## 排版、印刷与广告`，报纸段与印刷技术段",
+      "sentence_summary": "《泰晤士报》1785 年创刊，比《每日新闻》更广为人知且发行更久；它资助康尼格与柯珀的印刷机改良，并因提速扩大发行量。",
+      "description_zh": "《泰晤士报》（London Times）于 1785 年创刊，源文称其「更广为人知且发行时间更久」。它在印刷技术段出现两次：为康尼格印刷机改良版本的完善提供经济支持，并受益于印刷速度提升而扩大发行量；1827 年向柯珀与奥普加斯订购四缸蒸汽印刷机，双侧各每小时四千份。[S1，L419、L549、L551]",
+      "description_en": "The London Times, founded in 1785, is described as better known and longer-lived than the Daily Courant. It appears twice in the printing-technology section: backing Koenig's presses and expanding its circulation on the strength of faster printing, and ordering a four-cylinder steam press from Cowper and Appelgarth in 1827.",
+      "source_context": "把报纸史与印刷机史串起来的中介。",
+      "gaps": "源文未给创办人、原名（The Times）、编辑方针与具体发行数字。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "London Times",
+          "span": "L419",
+          "claim": "源文给出英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "《泰晤士报》（London Times）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1785 年",
+          "span": "L419",
+          "claim": "源文给出创刊年。",
+          "scope": "bibliographic_fact",
+          "quote": "则直到1785年才创刊"
+        },
+        {
+          "name": "impact",
+          "value": "资助康尼格印刷机改良，并因提速扩大发行量",
+          "span": "L549",
+          "claim": "源文给出资助与技术收益。",
+          "scope": "source_claim",
+          "quote": "《泰晤士报》为康尼格印刷机改良版本的完善提供经济支持"
+        },
+        {
+          "name": "core_arguments",
+          "value": "1827 年订购四缸蒸汽印刷机，双侧各每小时四千份",
+          "span": "L551",
+          "claim": "源文给出年份、设备与产能。",
+          "scope": "source_claim",
+          "quote": "1827年，《泰晤士报》向柯珀和其合伙人安布罗斯·奥普加斯"
+        }
+      ]
+    },
+    {
+      "slug": "john-houghton",
+      "candidate_id": "john-houghton-person",
+      "type": "person",
+      "title": "约翰·霍顿",
+      "name_en": "John Houghton",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L419、L421",
+      "location": "第8章，`## 排版、印刷与广告`，广告段",
+      "sentence_summary": "霍顿是药剂师兼宣传员，生卒年不详，是报纸与期刊广告的创新者，以视觉手段提升广告可读性。",
+      "description_zh": "约翰·霍顿（John Houghton，生卒年不详）在源文中被写作「一名药剂师和宣传员」，是报纸和期刊广告发展的创新者：不仅向商人和出版商展示广告的作用，还大量运用视觉设计引起对广告的关注，如首字母下沉一行、首词大写、手指型指向标志和三星号段落标记等。源文补充说，书籍印刷商很早就采用这些方法，但经霍顿处理后效果更好。[S1，L419、L421]",
+      "description_en": "John Houghton, an apothecary and publicist of unknown dates, is called an innovator in newspaper and periodical advertising: he showed merchants and publishers what advertising could do and used visual devices — dropped initials, capitalised first words, pointing hands, asterism marks — that printers had long known but that worked better in his hands.",
+      "source_context": "广告段的第一位具名人物，后面接沃伦鞋油广告与克鲁克山。",
+      "gaps": "源文未给其生卒年（明写「生卒年不详」）、活动年代与刊物名。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "John Houghton",
+          "span": "L419",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "约翰·霍顿（John Houghton，生卒年不详）"
+        },
+        {
+          "name": "birth_death",
+          "value": "生卒年不详",
+          "span": "L419",
+          "claim": "源文明确标注不详，不得回填。",
+          "scope": "entity_identity_only",
+          "quote": "生卒年不详"
+        },
+        {
+          "name": "occupation",
+          "value": "药剂师、宣传员",
+          "span": "L419",
+          "claim": "源文给出双重身份。",
+          "scope": "source_claim",
+          "quote": "作为一名药剂师和宣传员"
+        },
+        {
+          "name": "major_contributions",
+          "value": "向商人与出版商展示广告作用，并大量运用视觉设计",
+          "span": "L419",
+          "claim": "源文给出其贡献。",
+          "scope": "source_claim",
+          "quote": "他不仅向商人和出版商展示了广告的作用，还大量运用视觉设计来引起对广告的关注"
+        }
+      ]
+    },
+    {
+      "slug": "warren-shoe-polish-advertisement",
+      "candidate_id": "warren-shoe-polish-advertisement-work",
+      "type": "work",
+      "title": "沃伦鞋油广告",
+      "name_en": "Warren's shoe polish advertisement",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L427、L438",
+      "location": "第8章，`## 排版、印刷与广告`，广告段",
+      "sentence_summary": "沃伦公司的鞋油广告被广告史学家普利斯布瑞称为第一个「观点呈现型」广告，由一张猫照靴子倒影的图与几行打油诗组成，插画由克鲁克山绘制。",
+      "description_zh": "沃伦（Warren）公司的鞋油广告是源文所述报纸用图局限的例外。广告史学家弗兰克·普利斯布瑞（Frank Presbrey）称其为第一个「观点呈现型」（idea illustration）广告，亦可认为是现今所说的「概念型广告」。该广告由一张图片与几行打油诗组成，图片描绘一只猫从闪亮的靴子中看自己倒影；沃伦邀请以画讽刺漫画和为狄更斯小说画插图闻名的乔治·克鲁克山绘制，克鲁克山把靴子的闪亮表现为像镜子一样的反射面。源文认为这种夸张手法在 19 世纪广告的视觉与文字修饰策略中十分普遍。[S1，L427、L438]",
+      "description_en": "Warren's shoe-polish advertisement is the exception to the press's reluctance to use images. The advertising historian Frank Presbrey calls it the first 'idea illustration' — an image plus a few lines of doggerel showing a cat admiring itself in a polished boot — drawn by George Cruikshank, who rendered the shine as a mirror-like surface, an exaggeration the source finds typical of nineteenth-century advertising.",
+      "source_context": "作为「图片可以卖货」的第一个明确例证出现。",
+      "gaps": "源文未给刊出年份、刊物名、版式尺寸与文案全文；「第一个」是普利斯布瑞的判断，源文以转述方式引用。",
+      "confidence": "medium",
+      "relations_note": "源文写「沃伦邀请……克鲁克山绘制了这则广告」，属委托语义；`commission` 的 range 只到 work/publication，本卡正是 work，形状可承接，但源文用「邀请……绘制」，建边时须谨慎判读，本卡不预判。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Warren's shoe polish advertisement（源文未给正式标题，仅称「沃伦公司的鞋油广告」）",
+          "span": "L427",
+          "claim": "源文以描述代标题。",
+          "scope": "interpretive_claim",
+          "quote": "生产鞋油的沃伦（Warren）公司发起的广告攻势"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "一张猫从闪亮靴子中看倒影的图，配几行打油诗",
+          "span": "L427",
+          "claim": "源文给出图文构成。",
+          "scope": "source_claim",
+          "quote": "这一广告由一张图片和几行打油诗组成，图片中描绘的是一只猫从闪亮的靴子中看自己倒影的情形"
+        },
+        {
+          "name": "academic_significance",
+          "value": "被普利斯布瑞称为第一个「观点呈现型」广告",
+          "span": "L427",
+          "claim": "源文转述广告史学家的判断。",
+          "scope": "source_claim",
+          "quote": "将沃伦公司的鞋油广告称为第一个“观点呈现型”（idea illustration）广告"
+        },
+        {
+          "name": "visual_features",
+          "value": "把靴面闪光夸张为镜面反射",
+          "span": "L438",
+          "claim": "源文给出画面手法。",
+          "scope": "source_claim",
+          "quote": "克鲁克山的绘画将靴子的闪亮突出表现为像镜子一样的反射面"
+        }
+      ]
+    },
+    {
+      "slug": "george-cruikshank",
+      "candidate_id": "george-cruikshank-person",
+      "type": "person",
+      "title": "乔治·克鲁克山",
+      "name_en": "George Cruikshank",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L438",
+      "location": "第8章，`## 排版、印刷与广告`，广告段",
+      "sentence_summary": "克鲁克山（1792—1878）以讽刺漫画与狄更斯小说插图闻名，绘制了沃伦鞋油广告。",
+      "description_zh": "乔治·克鲁克山（George Cruikshank，1792—1878 年）在源文中以「以画讽刺漫画和为查尔斯·狄更斯小说画插图闻名的插画师」身份出现，受沃伦之邀绘制鞋油广告。[S1，L438]",
+      "description_en": "George Cruikshank (1792–1878) appears as the illustrator famous for caricature and for his illustrations to Dickens's novels, engaged by Warren to draw the shoe-polish advertisement.",
+      "source_context": "广告段唯一的插画家具名人物。",
+      "gaps": "源文未给其出生地、作品清单与版画技法；「为狄更斯小说画插图」只作身份限定，未举书名。",
+      "confidence": "medium",
+      "relations_note": "源文写「沃伦邀请……绘制了这则广告」，委托语义，`commission`（person → work）形状可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "George Cruikshank",
+          "span": "L438",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "乔治·克鲁克山（George Cruikshank, 1792—1878年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1792—1878 年",
+          "span": "L438",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "George Cruikshank, 1792—1878年"
+        },
+        {
+          "name": "occupation",
+          "value": "插画师、讽刺漫画作者",
+          "span": "L438",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "尔斯·狄更斯（Charles Dickens）小说画插图闻名的插画师"
+        },
+        {
+          "name": "representative_works",
+          "value": "沃伦鞋油广告插画",
+          "span": "L438",
+          "claim": "源文给出其在本章的具体作品。",
+          "scope": "source_claim",
+          "quote": "绘制了这则广告"
+        }
+      ]
+    },
+    {
+      "slug": "william-hogarth",
+      "candidate_id": "william-hogarth-person",
+      "type": "person",
+      "title": "威廉·荷加斯",
+      "name_en": "William Hogarth",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L442",
+      "location": "第8章，`## 排版、印刷与广告`，传单段",
+      "sentence_summary": "荷加斯（1697—1764）是商店传单印刷雕刻工中的佼佼者，代表作《浪子回头》，与比威克一样少年学金属雕版。",
+      "description_zh": "威廉·荷加斯（William Hogarth，1697—1764 年）被源文称为当时商店传单印刷雕刻工中的「佼佼者之一」，代表作是系列组画与讽刺版画《浪子回头》（A Rake's Progress，完成于 1732—1735 年间）。和比威克一样，他在成为艺术家前于年轻时学习金属雕版术。源文指出：在图形设计专业出现前，像他一样的画师与雕刻师成为第一批广告设计师，为商店传单提供版画插图、华丽装饰边框与少量精致文本，也为图书插图、票据与其他临时印刷品刻版。[S1，L442]",
+      "description_en": "William Hogarth (1697–1764) is called one of the best of the shopbill engravers, his masterpiece being A Rake's Progress (1732–35). Like Bewick he learned metal engraving as a young man. Before graphic design existed as a profession, the source says, such artists and engravers became the first advertising designers, supplying etchings, ornamental borders and brief texts for shopbills.",
+      "source_context": "把广告段与「第一批广告设计师」这一判断连起来。",
+      "gaps": "源文未给其出生地、学徒年限、版画技法与《浪子回头》的版数。",
+      "confidence": "medium",
+      "relations_note": "作者→作品，`creation`（person → work）可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "William Hogarth",
+          "span": "L442",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "威廉·荷加斯（William Hogarth, 1697—1764年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1697—1764 年",
+          "span": "L442",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "William Hogarth, 1697—1764年"
+        },
+        {
+          "name": "occupation",
+          "value": "版画家、雕刻师",
+          "span": "L442",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "英国版画家威廉·荷加斯"
+        },
+        {
+          "name": "representative_works",
+          "value": "《浪子回头》（A Rake's Progress，1732—1735）",
+          "span": "L442",
+          "claim": "源文给出作品与年代。",
+          "scope": "source_claim",
+          "quote": "他的代表作是系列组画和讽刺版画《浪子回头》（A Rake's Progress，完成于1732—1735年间）"
+        }
+      ]
+    },
+    {
+      "slug": "rakes-progress",
+      "candidate_id": "rakes-progress-work",
+      "type": "work",
+      "title": "浪子回头",
+      "name_en": "A Rake's Progress",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L442",
+      "location": "第8章，`## 排版、印刷与广告`，传单段",
+      "sentence_summary": "《浪子回头》是荷加斯的系列组画与讽刺版画，完成于 1732—1735 年间。",
+      "description_zh": "《浪子回头》（A Rake's Progress）是荷加斯的代表作，源文称其为「系列组画和讽刺版画」，完成于 1732—1735 年间。源文未给版数、尺寸、出版者与现存地点。[S1，L442]",
+      "description_en": "A Rake's Progress is Hogarth's masterpiece, described as a series of paintings and satirical engravings completed in 1732–1735. Plate count, dimensions, publisher and present location are not given.",
+      "source_context": "作为荷加斯身份的证据出现，与本段「广告设计师」主题只有间接关系。",
+      "gaps": "无版数、尺寸、出版者、收藏地；「系列组画」与「讽刺版画」两种载体源文并称，未区分。",
+      "confidence": "medium",
+      "relations_note": "作者→作品，`creation` 可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "A Rake's Progress",
+          "span": "L442",
+          "claim": "源文给出英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "《浪子回头》（A Rake's Progress"
+        },
+        {
+          "name": "date",
+          "value": "完成于 1732—1735 年间",
+          "span": "L442",
+          "claim": "源文给出年代区间。",
+          "scope": "bibliographic_fact",
+          "quote": "完成于1732—1735年间"
+        },
+        {
+          "name": "format",
+          "value": "系列组画与讽刺版画",
+          "span": "L442",
+          "claim": "源文给出载体形式。",
+          "scope": "source_claim",
+          "quote": "系列组画和讽刺版画"
+        }
+      ]
+    },
+    {
+      "slug": "joseph-jackson",
+      "candidate_id": "joseph-jackson-person",
+      "type": "person",
+      "title": "约瑟夫·杰克逊",
+      "name_en": "Joseph Jackson",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L444、L464",
+      "location": "第8章，`## 排版、印刷与广告`，展示字体段",
+      "sentence_summary": "杰克逊（1733—1792）是卡斯隆过去的学徒之一，首批尝试新展示字体设计；费金斯是他的学徒。",
+      "description_zh": "约瑟夫·杰克逊（Joseph Jackson，1733—1792 年）是源文所列「几位威廉·卡斯隆过去的学徒」之一，属首批尝试新字体设计的人。他的学徒文森特·费金斯在 1792 年他逝世后成立了自己的铸造厂。[S1，L444、L464]",
+      "description_en": "Joseph Jackson (1733–1792), one of Caslon's former apprentices, was among the first to try the new display types; Vincent Figgins, his apprentice, set up his own foundry after Jackson's death in 1792.",
+      "source_context": "展示字体段的第一代人物，通过师徒链把费金斯接上。",
+      "gaps": "源文未给其铸造厂名、字体作品与地址。",
+      "confidence": "medium",
+      "relations_note": "师徒关系属 `mentorship`，KDS 中有该谓词（B 层 handbook_label）；源文写「费金斯是约瑟夫·杰克逊的学徒」，形状可承接（person → person），建边时判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Joseph Jackson",
+          "span": "L444",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "约瑟夫·杰克逊（Joseph Jackson, 1733—1792 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1733—1792 年",
+          "span": "L444",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Joseph Jackson, 1733—1792 年"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "卡斯隆过去的学徒",
+          "span": "L444",
+          "claim": "源文给出师承。",
+          "scope": "source_claim",
+          "quote": "首批尝试新字体设计的有几位威廉·卡斯隆过去的学徒"
+        },
+        {
+          "name": "major_contributions",
+          "value": "首批尝试新展示字体设计",
+          "span": "L444",
+          "claim": "源文给出其位置。",
+          "scope": "source_claim",
+          "quote": "首批尝试新字体设计"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-cotterell",
+      "candidate_id": "thomas-cotterell-person",
+      "type": "person",
+      "title": "托马斯·科特罗",
+      "name_en": "Thomas Cotterell",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L444、L446",
+      "location": "第8章，`## 排版、印刷与广告`，展示字体段",
+      "sentence_summary": "科特罗（卒于 1785）以沙模铸造两英寸高金属字母，比卡斯隆与巴斯克维尔大十倍以上，1766 年列入铸造产品目录出售。",
+      "description_zh": "托马斯·科特罗（Thomas Cotterell，出生年不详—1785 年）与约瑟夫·杰克逊同列为首批尝试新字体设计者。在户外广告海报广泛应用之前，他找到了一种沙模铸造两英寸高金属字母的方法，比卡斯隆和巴斯克维尔的字体大十倍以上，并在 1766 年出版的铸造产品目录中出售。其他字体设计师采用了他的大号字方法，设计出更宽、更圆的字体。[S1，L444、L446]",
+      "description_en": "Thomas Cotterell (d. 1785), with Jackson, was among the first to try the new display types. Before posters were widespread he found a way to cast two-inch metal letters in sand moulds — more than ten times the size of Caslon's and Baskerville's — and listed them in a foundry catalogue in 1766. Others adopted the method for wider, rounder letters.",
+      "source_context": "展示字体段的技术突破点，后接粗黑体。",
+      "gaps": "源文未给其铸造厂名、地址与沙模工艺细节；生年明写「出生年不详」。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Thomas Cotterell",
+          "span": "L444",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "托马斯·科特罗（Thomas Cotterell，出生年不详—1785 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "出生年不详—1785 年",
+          "span": "L444",
+          "claim": "源文给出卒年，生年明写不详。",
+          "scope": "entity_identity_only",
+          "quote": "出生年不详—1785 年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "沙模铸造两英寸高金属字母，比卡斯隆与巴斯克维尔大十倍以上",
+          "span": "L446",
+          "claim": "源文给出方法与量级。",
+          "scope": "source_claim",
+          "quote": "科特罗找到了一种沙模铸造两英寸高金属字母的方法，这比卡斯隆和巴斯克维尔的字体大十倍以上"
+        },
+        {
+          "name": "representative_works",
+          "value": "1766 年列入铸造产品目录出售",
+          "span": "L446",
+          "claim": "源文给出年份与销售方式。",
+          "scope": "source_claim",
+          "quote": "他将该字体列入1766年出版的铸造产品目录中进行出售"
+        }
+      ]
+    },
+    {
+      "slug": "display-type",
+      "candidate_id": "display-type-term",
+      "type": "term",
+      "title": "展示字体",
+      "name_en": "Display type",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L444",
+      "location": "第8章，`## 排版、印刷与广告`，展示字体段",
+      "sentence_summary": "展示字体是为海报等鼓噪宣传而生、区别于阅读用小字的新字体类型，首批尝试者是卡斯隆的几位学徒。",
+      "description_zh": "展示字体在源文中被界定为：广告形式从商店传单转为海报后，要求印刷字体更适合鼓噪宣传，即字母应比传统书籍字体更大且更富创意，由此发展出的「一种新型字体，用以区分阅读所用的小型书本字体」。首批尝试者是威廉·卡斯隆过去的几位学徒，包括约瑟夫·杰克逊与托马斯·科特罗。[S1，L444]",
+      "description_en": "Display type is defined as the new class of letter developed when advertising moved from shopbills to posters and demanded type larger and more inventive than book type — a type distinct from the small letters used for reading. Caslon's former apprentices Jackson and Cotterell were among the first to attempt it.",
+      "source_context": "本节的核心概念，后面粗黑体、埃及体、无衬线体都是它的分支。",
+      "gaps": "源文未给字号体系、分类名与生产方法细节（沙模法在科特罗卡内）。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "展示字体",
+          "span": "L444",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "这促使了展示字体的发展"
+        },
+        {
+          "name": "definition",
+          "value": "区别于阅读用小字、更大更富创意的新型字体",
+          "span": "L444",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "展示字体是一种新型字体，用以区分阅读所用的小型书本字体"
+        },
+        {
+          "name": "historical_context",
+          "value": "广告从商店传单转为海报，要求字体更适合鼓噪宣传",
+          "span": "L444",
+          "claim": "源文给出成因。",
+          "scope": "source_claim",
+          "quote": "这要求印刷字体更适合鼓噪宣传，即字母应比传统书籍的印刷字体更大且更富创意"
+        },
+        {
+          "name": "proposed_by",
+          "value": "约瑟夫·杰克逊、托马斯·科特罗",
+          "span": "L444",
+          "claim": "源文点名首批尝试者。",
+          "scope": "source_claim",
+          "quote": "包括了约瑟夫·杰克逊（Joseph Jackson, 1733—1792 年）和托马斯·科特罗"
+        }
+      ]
+    },
+    {
+      "slug": "fat-face",
+      "candidate_id": "fat-face-term",
+      "type": "term",
+      "title": "粗黑体",
+      "name_en": "Fat Face",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L446、L462",
+      "location": "第8章，`## 排版、印刷与广告`，展示字体段",
+      "sentence_summary": "粗黑体是夸张放大粗细线条对比的罗马风格字体，一般观点认为索恩 1803 年发明，身后由索罗古德购得版权并于 1821 年公开使用。",
+      "description_zh": "粗黑体（Fat Face）在源文中是「一种夸张地放大粗细线条对比的罗马风格字体」。从科特罗的大号罗马字母到粗黑体的转变「需要打破原有的字母设计形态」；两者另一差别在竖线与衬线连接处——粗黑体呈一定角度，科特罗的大号字呈一定弧度。一般观点认为罗伯特·索恩在 1803 年发明了粗黑体，其逝世后威廉·索罗古德购得版权，并在 1821 年的样本图书中首次面向公众使用（图 8.10）。[S1，L446、L462]",
+      "description_en": "Fat Face is a roman-style face with exaggerated contrast between thick and thin strokes. Moving from Cotterell's large romans to Fat Face required breaking the existing letterforms; the join between stem and serif is angled rather than curved. The common view credits Robert Thorne with its invention in 1803; after his death William Thorowgood bought the rights and first showed it publicly in an 1821 specimen.",
+      "source_context": "展示字体三种创新中的第一种（另两种为埃及体、无衬线体）。",
+      "gaps": "源文未给字重、字宽数值与设计者手稿；「一般观点认为」表明发明归属非定论。",
+      "confidence": "medium",
+      "relations_note": "源文写「索恩在 1803 年发明了粗黑体」，属发明者→字体（term）语义，谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Fat Face",
+          "span": "L446",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "圆润粗黑体（Fat Face）"
+        },
+        {
+          "name": "definition",
+          "value": "夸张放大粗细线条对比的罗马风格字体",
+          "span": "L446",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "粗黑体是一种夸张地放大粗细线条对比的罗马风格字体"
+        },
+        {
+          "name": "proposed_by",
+          "value": "罗伯特·索恩（1803 年，一般观点）",
+          "span": "L446",
+          "claim": "源文以「一般观点认为」限定。",
+          "scope": "source_claim",
+          "quote": "一般观点认为，罗伯特·索恩（Robert Throne，出生年不详—1820年）"
+        },
+        {
+          "name": "distinctions",
+          "value": "与科特罗大号字的差别在竖线与衬线连接处：角度 vs 弧度",
+          "span": "L446",
+          "claim": "源文给出形态差别。",
+          "scope": "source_claim",
+          "quote": "粗黑体与科特罗大号字体之间的另一区别是竖线与衬线之间连接处，前者呈现一定的角度而后者呈现一定的弧度"
+        },
+        {
+          "name": "historical_context",
+          "value": "索罗古德购得版权，1821 年样本图书首次公开使用",
+          "span": "L462",
+          "claim": "源文给出权利转移与公开时间。",
+          "scope": "source_claim",
+          "quote": "威廉·索罗古德（William Thorowgood，出生年不详—1877年）购买了其版权，并在1821年的样本图书中首次面向公众使用"
+        }
+      ]
+    },
+    {
+      "slug": "robert-thorne",
+      "candidate_id": "robert-thorne-person",
+      "type": "person",
+      "title": "罗伯特·索恩",
+      "name_en": "Robert Thorne",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L446、L462",
+      "location": "第8章，`## 排版、印刷与广告`，展示字体段",
+      "sentence_summary": "索恩（卒于 1820）一般被认为是粗黑体的发明者（1803 年），其版权身后由索罗古德购得。",
+      "description_zh": "罗伯特·索恩（源文拼作 Robert Throne，出生年不详—1820 年）在源文中以「一般观点认为」的方式被指为粗黑体的发明者（1803 年）。他逝世后，威廉·索罗古德购买了其版权。源文未给其铸造厂名、地址与其他字体作品。[S1，L446、L462]",
+      "description_en": "Robert Thorne (spelled 'Throne' in the source; d. 1820) is credited, 'by common view', with inventing Fat Face in 1803; after his death William Thorowgood bought the rights. Foundry name, address and other types are not given.",
+      "source_context": "与费金斯并列为「索恩的竞争对手」一侧。",
+      "gaps": "生年不详；源文拼作 Throne（通行为 Thorne），本库照录并注明；无铸造厂与作品清单。",
+      "confidence": "medium",
+      "relations_note": "发明者→字体（term），谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Robert Throne（源文拼写；通行为 Thorne）",
+          "span": "L446",
+          "claim": "源文给出拼写，与通行拼法不同。",
+          "scope": "entity_identity_only",
+          "quote": "罗伯特·索恩（Robert Throne，出生年不详—1820年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "出生年不详—1820年",
+          "span": "L446",
+          "claim": "源文给出卒年，生年不详。",
+          "scope": "entity_identity_only",
+          "quote": "出生年不详—1820年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "一般观点认为 1803 年发明粗黑体",
+          "span": "L446",
+          "claim": "源文以「一般观点认为」限定。",
+          "scope": "source_claim",
+          "quote": "在1803年发"
+        },
+        {
+          "name": "influences",
+          "value": "逝世后版权由威廉·索罗古德购得",
+          "span": "L462",
+          "claim": "源文给出身后处置。",
+          "scope": "source_claim",
+          "quote": "而在其逝世后，威廉·索罗古德（William Thorowgood，出生年不详—1877年）购买了其版权"
+        }
+      ]
+    },
+    {
+      "slug": "william-thorowgood",
+      "candidate_id": "william-thorowgood-person",
+      "type": "person",
+      "title": "威廉·索罗古德",
+      "name_en": "William Thorowgood",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L462、L520",
+      "location": "第8章，`## 排版、印刷与广告`，展示字体段",
+      "sentence_summary": "索罗古德（卒于 1877）购得索恩粗黑体版权并于 1821 年公开使用，把自己的无衬线体称作「畸形字体」。",
+      "description_zh": "威廉·索罗古德（William Thorowgood，出生年不详—1877 年）在索恩逝世后购得其粗黑体版权，并在 1821 年的样本图书中首次面向公众使用。源文另记他把自己的无衬线字体称为「畸形字体」（grotesques），此称谓一直延续到 20 世纪。[S1，L462、L520]",
+      "description_en": "William Thorowgood (d. 1877) bought the rights to Thorne's Fat Face and first showed it publicly in an 1821 specimen. The source also notes that he called his sans serif 'grotesques', a name that lasted into the twentieth century.",
+      "source_context": "展示字体段的第二代，同时是「无衬线体命名」一节的关键人物。",
+      "gaps": "生年不详；源文未给其铸造厂名与地址。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "William Thorowgood",
+          "span": "L462",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "威廉·索罗古德（William Thorowgood，出生年不详—1877年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "出生年不详—1877 年",
+          "span": "L462",
+          "claim": "源文给出卒年，生年不详。",
+          "scope": "entity_identity_only",
+          "quote": "出生年不详—1877年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "购得粗黑体版权并于 1821 年样本图书公开使用",
+          "span": "L462",
+          "claim": "源文给出权利与时间。",
+          "scope": "source_claim",
+          "quote": "购买了其版权，并在1821年的样本图书中首次面向公众使用"
+        },
+        {
+          "name": "influences",
+          "value": "把自己的无衬线字体称为「畸形字体」（grotesques）",
+          "span": "L520",
+          "claim": "源文给出命名。",
+          "scope": "source_claim",
+          "quote": "索罗古德称自己的无衬线字体为“畸形字体”（grotesques）"
+        }
+      ]
+    },
+    {
+      "slug": "vincent-figgins",
+      "candidate_id": "vincent-figgins-person",
+      "type": "person",
+      "title": "文森特·费金斯",
+      "name_en": "Vincent Figgins",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L459、L464、L520、L522",
+      "location": "第8章，`## 排版、印刷与广告`，埃及体与无衬线段",
+      "sentence_summary": "费金斯（1766—1844）是杰克逊的学徒，1792 年自立铸造厂，1815 年样本首现埃及体，并最早使用「无衬线」这一名称。",
+      "description_zh": "文森特·费金斯（Vincent Figgins，1766—1844 年）是约瑟夫·杰克逊的学徒，在 1792 年杰克逊逝世后成立自己的铸造厂，生产了一系列完整的罗马字型、外文字型以及许多从数学、天文学等学科提取的符号。他的 1815 年样本书中首次出现粗体拉丁体（埃及体）；1816 年威廉·卡斯隆的样本书以「英式埃及体」名义出现无衬线体，表明受其影响。源文记「只有费金斯定义其为无衬线字体并沿用至今」，成为使用最广的名称；托斯卡纳体也早在 1815 年就出现在他的产品目录中。图 8.11 为其四行十二点字体古埃及语。[S1，L459、L464、L520、L522]",
+      "description_en": "Vincent Figgins (1766–1844), apprentice of Joseph Jackson, set up his own foundry after Jackson's death in 1792 and produced full roman and foreign series plus mathematical, astronomical and other symbols. His 1815 specimen first showed the Egyptian; Caslon's 1816 specimen carried a sans serif under the name 'English Egyptian'. Only Figgins's term 'sans serif' survived, and Tuscan appeared in his 1815 catalogue.",
+      "source_context": "埃及体、无衬线体、托斯卡纳体三条线在他身上汇合。",
+      "gaps": "源文未给铸造厂地址、字体数量与样本册数；「1792 年」为杰克逊逝世年，源文以此定时。",
+      "confidence": "medium",
+      "relations_note": "源文明写「费金斯是约瑟夫·杰克逊的学徒」，属 `mentorship`（person → person），可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Vincent Figgins",
+          "span": "L464",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "文森特·费金斯（Vincent Figgins, 1766—1844年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1766—1844 年",
+          "span": "L464",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Vincent Figgins, 1766—1844年"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "约瑟夫·杰克逊的学徒；1792 年自设铸造厂",
+          "span": "L464",
+          "claim": "源文给出师承与自立年份。",
+          "scope": "source_claim",
+          "quote": "费金斯是约瑟夫·杰克逊的学徒，他在1792年杰克逊逝世后成立了自己的铸造厂"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1815 年样本首现埃及体；托斯卡纳体 1815 年入目录；「无衬线」命名沿用至今",
+          "span": "L464",
+          "claim": "源文给出三件事。",
+          "scope": "source_claim",
+          "quote": "这在索恩的竞争对手文森特·费金斯（Vincent Figgins, 1766—1844年）1815年的样本书中首次出现"
+        }
+      ]
+    },
+    {
+      "slug": "egyptian-type",
+      "candidate_id": "egyptian-type-term",
+      "type": "term",
+      "title": "埃及体",
+      "name_en": "Egyptian (slab serif)",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L464",
+      "location": "第8章，`## 排版、印刷与广告`，埃及体段",
+      "sentence_summary": "埃及体是带厚实衬线与短延长线的粗体拉丁字体，1815 年首现于费金斯样本，得名可能与拿破仑远征埃及有关。",
+      "description_zh": "埃及体（粗体拉丁体）在源文中被描述为：厚实衬线，有些字母带向下短延长线，线条较粗且相对均匀，上下出头部分较短，竖直笔画延伸出文字主体。它 1815 年首次出现在费金斯的样本书中。得名「据考可能」与拿破仑 1798—1799 年入侵埃及有关，反映当时对埃及文化的狂热。源文另记两种变形：爱奥尼亚字体（把棱角直角换成较圆滑曲线）与黑体罗马字体（收缩版，粗细对比更明显、衬线较浅）。[S1，L464]",
+      "description_en": "The Egyptian, or slab serif, has heavy serifs, short downward extensions on some letters, relatively uniform thick strokes, short ascenders and descenders, and stems extending beyond the body. It first appeared in Figgins's 1815 specimen; its name is thought to reflect the enthusiasm for Egypt after Napoleon's 1798–99 campaign. Two variants are noted: Ionic, with rounded instead of right-angled corners, and a condensed 'black roman'.",
+      "source_context": "展示字体三种创新中的第二种，介于粗黑体与无衬线体之间。",
+      "gaps": "源文未给字重、字宽与具体字号；得名以「据考可能」限定，非定论。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "埃及体（粗体拉丁体）",
+          "span": "L464",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "第二类印刷字体是粗体拉丁体或埃及体"
+        },
+        {
+          "name": "characteristics",
+          "value": "厚实衬线、短延长线、线条粗而均匀、上下出头短",
+          "span": "L464",
+          "claim": "源文给出形态特征。",
+          "scope": "source_claim",
+          "quote": "该字体具有厚实的衬线，有些字母还带有向下的短延长线"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1815 年首现于费金斯样本书",
+          "span": "L464",
+          "claim": "源文给出时间与出处。",
+          "scope": "source_claim",
+          "quote": "1815年的样本书中首次出现"
+        },
+        {
+          "name": "historical_context",
+          "value": "得名可能与拿破仑 1798—1799 年入侵埃及有关（「据考可能」）",
+          "span": "L464",
+          "claim": "源文以推测语气给出词源。",
+          "scope": "source_claim",
+          "quote": "据考可能是拿破仑·波拿巴（Napoleon Bonaparte）1798—1799年入侵埃及期间得名"
+        },
+        {
+          "name": "narrower_terms",
+          "value": "爱奥尼亚字体、黑体罗马字体",
+          "span": "L464",
+          "claim": "源文列出两种变形。",
+          "scope": "source_claim",
+          "quote": "埃及字体有两种变形：一是爱奥尼亚字体"
+        }
+      ]
+    },
+    {
+      "slug": "sans-serif-type",
+      "candidate_id": "sans-serif-type-term",
+      "type": "term",
+      "title": "无衬线字体",
+      "name_en": "Sans serif",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L520",
+      "location": "第8章，`## 排版、印刷与广告`，无衬线段",
+      "sentence_summary": "无衬线体是 19 世纪早期第三种字体创新，1816 年以「英式埃及体」名义出现在卡斯隆样本中，名称最终由费金斯的「无衬线」胜出。",
+      "description_zh": "无衬线字体在源文中是「印刷字体的第三种创新」，即仅由无衬线的字母构成。它 1816 年以「英式埃及体」的名义出现在威廉·卡斯隆的样本书中，表明受费金斯 1815 年埃及体影响；卡斯隆的字母结构匀称、粗细均匀，「颇具都市风」，而 1832 年费金斯等后期版本则结构臃肿、缺乏美感。名称有多种：索罗古德称「畸形字体」（grotesques），美国波士顿字体与铅版铸造厂称「哥特体」，只有费金斯定义其为无衬线字体并沿用至今。[S1，L520]",
+      "description_en": "The sans serif is the third innovation: letters without serifs. It appeared in Caslon's 1816 specimen as 'English Egyptian', showing Figgins's 1815 Egyptian influence. Caslon's letters were even and uniform, 'urban' in look, while later versions such as Figgins's of 1832 were bloated. Names varied — grotesques in Thorowgood, gothic in America — and only Figgins's 'sans serif' survived.",
+      "source_context": "三种字体创新的收束，之后转向「新奇字体」。",
+      "gaps": "源文未给字重、x 高与具体字号；1816 年是否为首创，源文只说「出现在」卡斯隆样本中。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "无衬线字体",
+          "span": "L520",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "第三种创新是19世纪早期的无衬线字体"
+        },
+        {
+          "name": "definition",
+          "value": "仅由无衬线的字母构成的字体",
+          "span": "L520",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "即仅由无衬线的字母构成"
+        },
+        {
+          "name": "historical_context",
+          "value": "1816 年以「英式埃及体」名义出现在威廉·卡斯隆样本书中",
+          "span": "L520",
+          "claim": "源文给出年份与名义。",
+          "scope": "source_claim",
+          "quote": "它以英式埃及体的名义出现在1816年威廉·卡斯隆的样本书中"
+        },
+        {
+          "name": "term_zh_variants",
+          "value": "畸形字体（grotesques）／哥特体／无衬线体",
+          "span": "L520",
+          "claim": "源文列出三种称法。",
+          "scope": "source_claim",
+          "quote": "索罗古德称自己的无衬线字体为“畸形字体”（grotesques）"
+        }
+      ]
+    },
+    {
+      "slug": "tuscan-type",
+      "candidate_id": "tuscan-type-term",
+      "type": "term",
+      "title": "托斯卡纳体",
+      "name_en": "Tuscan",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L522",
+      "location": "第8章，`## 排版、印刷与广告`，新奇字体段",
+      "sentence_summary": "托斯卡纳体是衬线在中央处断裂的装饰字体，1815 年入费金斯目录，1825 年各大铸造厂推出仿制版。",
+      "description_zh": "托斯卡纳体（Tuscan）在源文中被称作早期新奇字体中「最华丽的」一种，特征是衬线在中央处断裂。它早在 1815 年就出现在费金斯的产品目录中，到 1825 年其他主要铸造厂也推出各自的仿制版本。源文把新奇字体的种类列为：空心字、装饰艺术字、阴影字、透视立体字等，并称最具表现力的是「字母看起来像是树枝」的乡村风格设计。[S1，L522]",
+      "description_en": "Tuscan, the most ornate of the early novelty types, is marked by serifs split at the centre. It appeared in Figgins's 1815 catalogue and by 1825 other foundries had imitations. The source lists outline, ornamental, shadowed and perspective letters among the novelties, and calls the rustic, branch-like design the most expressive.",
+      "source_context": "新奇字体段的代表，用来展示「展示字体」的装饰化极端。",
+      "gaps": "源文未给字重、字号与设计者；1815 年入目录不等于首创，源文未作首创判断。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Tuscan",
+          "span": "L522",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "衬线于中央处断裂的托斯卡纳体（Tuscan）"
+        },
+        {
+          "name": "definition",
+          "value": "衬线在中央处断裂的装饰字体",
+          "span": "L522",
+          "claim": "源文给出识别特征。",
+          "scope": "source_claim",
+          "quote": "其中最华丽的当属衬线于中央处断裂的托斯卡纳体（Tuscan）"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1815 年出现在费金斯产品目录；1825 年各厂推出仿制版",
+          "span": "L522",
+          "claim": "源文给出两个年份。",
+          "scope": "source_claim",
+          "quote": "早在1815年托斯卡纳体就出现在费金斯的产品目录中，到了1825年其他主要铸造厂也推出各自的仿制版本"
+        },
+        {
+          "name": "related_terms",
+          "value": "空心字、装饰艺术字、阴影字、透视立体字、树枝状乡村风格",
+          "span": "L522",
+          "claim": "源文列出同类新奇字体。",
+          "scope": "source_claim",
+          "quote": "字母仅用线条勾勒出轮廓的空心字，装饰艺术字，看起来有三维效果的阴影字体，呈现出倾斜角度的透视立体字"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source_id": "world-design-history-ch8",
+  "kind": "text",
+  "path": "sources/world-design-history-ch8/full.md",
+  "original_pdf": null,
+  "original_filename": "8.md（微信接收，无 MinerU 前缀；正文结构与前七章 MinerU 输出一致）",
+  "work_id": "world-design-history",
+  "independence_group": "book_world-design-history",
+  "sha256": "20E6F1CEC9374D8075C66B2B1846A47CB206AE5836857C962B0C4E464212034B",
+  "line_count": 984,
+  "char_count": 58456,
+  "byte_count": 117726,
+  "pages": null,
+  "empty_text_pages": null,
+  "extraction": {
+    "tool": "MinerU",
+    "version": "user-provided 2026-12-05",
+    "status": "provided_transcription_unreviewed"
+  },
+  "page_map": "sources/world-design-history-ch8/page-map.json",
+  "previous_transcription": null,
+  "previous_page_map": null,
+  "notes": [
+    "用户提供的 Markdown（微信接收文件名 8.md）；按字节原样入库，未做任何字符替换，保留原文。",
+    "未提供对应 PDF，故 pages/empty_text_pages 为空、无页级映射；行号仅对应本 Markdown。",
+    "**章题不在标题层**：L1 为 `第8章 欧洲与美国的工业革命 (1750—1830)` 的纯文本行（无 `#`），故文件内没有任何 `# 第8章…` 标题；第一个 `##` 是 L3 `## · 起源于英国`。",
+    "**假 `##` 标题数量为全库之最（46 个）**：L165–L391 是威廉·卡斯隆 1734 年样张书影的排字（`## French Casser.`、`## DOUBLE PICA ROMAN.`、`## Small Pica ROMAN, No.1.`、`## Pica Black.`、`## English Greek.` 等 43 条，其中两条同名 `## [Unreadable]` 分别落在 L246 与 L342），L488/L495/L508 是 1821 年天文学演讲单页广告的排字（`## 2nd. GRAND SCENE.` 等 3 条）。这些都不是章内小节边界，建卡时一律排除（见 processing/chapter-8/type-candidates.json 的 non_section_headings）。",
+    "**六个一级标题也不是章内小节**，而是书影上的排字标题：`# A SPECIMEN`（L153）、`# By W. CASLON, Letter-Founder…`（L155）、`# THE LOTTERY DRAWS Numidian time £123456789`（L457）、`# THEATRE OF ASTRONOMY,`（L466）、`# MR. LLOYD`（L475）、`# Ho for Kansas!`（L779）。`section` 一律按最近的 `##` 小节回算，这些不参与判定。",
+    "**同名小节重复**：`## 排版` 出现两次（L649 德国与奥地利、L655 意大利）；`## 排版与书籍设计`（L600，法国）与 `## 排版、印刷与出版`（L689，俄罗斯）不同名但同义，引用时须靠行号区分。文献综述自 L806 `## · 参考文献` 起，其中 `## 著作`(L816) `## 综合`(L818) `## 英国`(L923) `## 德国和奥地利`(L944) `## 俄国`(L948) `## 美国`(L964) `## 论文`(L974) `## 网络资料`(L982) 是书目分类，不是章内叙述；注意书目作「德国和奥地利」（L944）而正文作「德国与奥地利」（L639），一字之差。",
+    "**版面切裂（残句/断行）**：L141 以「英国人在印刷艺术上投入的」断在半句，续文未落在 L143（L143 另起「卡斯隆的精力主要放在了字体设计上」），中间推断缺页；L99「其瓶身由德比郡」被图 8.05 切入，续在 L112「（Derbyshire）一种叫作萤石」；L415 图注与正文被挤在同一行（末句「本人是一名观鸟爱好者…」实为比威克段续文）；L438 同样图注与正文同处一行（末句「尔斯·狄更斯（Charles Dickens）」前缺「查」）；L604「Essai d'un Nouvelle」断行，书名后半「Typographie」落在 L606 行首；L625「一个儿子皮埃尔·莱内」后整段被图 8.17 切断，L635 才接上；L678「常用黄铜制成，」后插入版权信息行，L687 才接「底部有水龙头」；L711「白人奴」断在行末，下句「隶主进行黑奴贩卖的基础。」紧接在图注之后；L737「杰斯罗·伍德（Jethro Wood,」断行，生卒年续在 L739；L777「但19」断行，L786 以「世纪早期木刻活字…」续；L788「达利斯·威尔斯（Darius」断行，L800 以「Wells, 1800—1875 年）」续。",
+    "**书影段落不得当正文引用**：L153–L391（卡斯隆样张，拉丁文与大小写字样表）、L397–L411（巴斯克维尔印维吉尔诗集扉页拉丁文）、L455–L514（费金斯样张与天文学演讲单页广告英文）、L779–L781（《冲向堪萨斯》单页广告英文）均为书影 OCR，错拼严重（如 Quofque / Quoufque / Quotique 三写并存）。建卡只引用其行号作为「图版所在位置」，不引用其文字作事实来源。",
+    "L810/L812/L814 为中文撰写的文献综述段（Electa 三部曲、阿米蒂奇、芬奇、弗莱明与布罗克赫斯特、克莱姆、古迪逊、海、欧文、佛蒂、麦肯德里克等、爱德华兹、卢西·史密斯、迈耶斯、威尔基、布里登博、基里琴科、普罗斯、查普尔、路易斯、梅格斯、普雷斯布雷、斯坦伯格、莱维特、格雷、凯利、马丁、奥斯瓦尔德、贝尼格与罗宾、巴罗），是本库可直接建 `source_publication` 卡的材料；L822 之后的英文条目多为断行残条（如 L852–L853、L889–L895），不据其建卡。",
+    "**同章两说（须并列照录，不取舍）**：① 第 8 章标题把工业革命定为 1750—1830，而 L5 正文作「从1760年延续至大约1830年」；② 珍妮纺纱机在图注 L13 作「1764 年」，正文 L22 亦作「1764年发明」，但通行的 1764/1765 两说并存，本库只照录源文；③ 布尔的「小皮卡」等样张字号名与正文行号混排，不作为字体命名依据。",
+    "章节末无 PDF，故 `pages: null`；文件末尾无换行，按 split 计 984 行。",
+    "引用前仍须对照纸本原页；不得据未逐页校对的行号写 original_quote。"
+  ]
+}

@@ -1,0 +1,753 @@
+{
+  "batch": "ch36-fast-import",
+  "cards": [
+    {
+      "slug": "ch36-section-01",
+      "candidate_id": "ch36-section-01-term",
+      "type": "term",
+      "title": "简介",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L5",
+      "location": "第36章，`## ·简介`",
+      "sentence_summary": "第 36 章「简介」小节（源文 L5）。",
+      "description_zh": "第 36 章「简介」小节，机械导入条目：日本在从1868年到1912年明治天皇逝世的明治时代（The Meiji era）开始崛起成为亚洲主要的经济军事力量强国。在此期间，日本野心勃勃地开展工业，刺激重工业的快速增长，并在1894年至1895年的甲午中日战争和1904年至1905",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L5）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "简介",
+          "span": "L5",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·简介"
+        },
+        {
+          "name": "definition",
+          "value": "日本在从1868年到1912年明治天皇逝世的明治时代（The Meiji era）开始崛起成为亚洲主要的经济军事力量强国。在此期间，日本野心勃勃地开展工业，刺激重工业的快速增长，并在1894年至1895年的甲午中日战争和1904年至1905年的日俄战争中获得了胜利。日本在第一次世界大战中支持同盟国，并在战后获得了中国德",
+          "span": "L7",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "日本在从1868年到1912年明治天皇逝世的明治时代（The Meiji era）开始崛起成为亚洲主要的经济军事力量强国。在此期间，日本野心勃勃地开展工业，刺激重工业的快速增长，并在1894年至1895年的甲午中日战争和1904年至1905年的日俄战争中获得了胜利。日本在第一次世界大战中支持同盟国，并在战后获得了中国德租界地的控制权。"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-02",
+      "candidate_id": "ch36-section-02-term",
+      "type": "term",
+      "title": "发展设计的策略",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L19",
+      "location": "第36章，`## · 发展设计的策略`",
+      "sentence_summary": "第 36 章「发展设计的策略」小节（源文 L19）。",
+      "description_zh": "第 36 章「发展设计的策略」小节，机械导入条目：明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。但是这一时期日本在工业上最大的成功，不是大规模生产消费品（因为它认为这不是经济发展的主要方面），而是发展重工业和生产制造军事装备。尽管如此，1881年成立的农业部和商业部，",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L19）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "发展设计的策略",
+          "span": "L19",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 发展设计的策略"
+        },
+        {
+          "name": "definition",
+          "value": "明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。但是这一时期日本在工业上最大的成功，不是大规模生产消费品（因为它认为这不是经济发展的主要方面），而是发展重工业和生产制造军事装备。尽管如此，1881年成立的农业部和商业部，仍表现出了对于发展国际贸易的重大兴趣。初期，它们最成功的战略就是将西方消费市场定",
+          "span": "L21",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。但是这一时期日本在工业上最大的成功，不是大规模生产消费品（因为它认为这不是经济发展的主要方面），而是发展重工业和生产制造军事装备。尽管如此，1881年成立的农业部和商业部，仍表现出了对于发展国际贸易的重大兴趣。初期，它们最成功的战略就是将西方消费市场定位为商业目标。而这一商业目标的确定，也为英国设计师E.W.戈德温(E.W.Godwin)和克里斯多佛·德雷瑟（Christopher Dresser）带来了机会。他们在日本的出口商品中发现一种很受欢迎的欧洲复兴时期的复古装饰。受之影响，1893年芝加哥世界博览会和1900年的巴黎世界博览会上的日本馆都是以这种形式作为设计风格来显示日本的东方形象的。当时日本正在积极地进行工业化，此后不久，诸如漆器和陶瓷这类的日本传统工艺品市场开始走下坡路"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-03",
+      "candidate_id": "ch36-section-03-term",
+      "type": "term",
+      "title": "法国的影响",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L29",
+      "location": "第36章，`## · 法国的影响`",
+      "sentence_summary": "第 36 章「法国的影响」小节（源文 L29）。",
+      "description_zh": "第 36 章「法国的影响」小节，机械导入条目：19世纪末期，一些日本艺术家和工艺师开始对西方的绘画和装饰艺术感兴趣。在日本工艺师中，板古波山（Itaya Hazan, 1872—1963）基于其在英国设计杂志工作室中看到的图片，使用了一些新式艺术风格元素，1901年，曾经在巴黎学习艺术",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L29）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "法国的影响",
+          "span": "L29",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 法国的影响"
+        },
+        {
+          "name": "definition",
+          "value": "19世纪末期，一些日本艺术家和工艺师开始对西方的绘画和装饰艺术感兴趣。在日本工艺师中，板古波山（Itaya Hazan, 1872—1963）基于其在英国设计杂志工作室中看到的图片，使用了一些新式艺术风格元素，1901年，曾经在巴黎学习艺术的评论家、编辑、设计教育者福田正一（Fukuchi Mataichi, 1862",
+          "span": "L31",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "19世纪末期，一些日本艺术家和工艺师开始对西方的绘画和装饰艺术感兴趣。在日本工艺师中，板古波山（Itaya Hazan, 1872—1963）基于其在英国设计杂志工作室中看到的图片，使用了一些新式艺术风格元素，1901年，曾经在巴黎学习艺术的评论家、编辑、设计教育者福田正一（Fukuchi Mataichi, 1862—1909），组织了新式艺术风格的日本展览。1903年，大阪第五届全国工业展览会上也重点展出了新式艺术风格的陶艺、纺织工艺和绘画。"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-04",
+      "candidate_id": "ch36-section-04-term",
+      "type": "term",
+      "title": "工业合理化运动",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L41",
+      "location": "第36章，`## ·工业合理化运动`",
+      "sentence_summary": "第 36 章「工业合理化运动」小节（源文 L41）。",
+      "description_zh": "第 36 章「工业合理化运动」小节，机械导入条目：1925年3月，农商部一分为二。曾居于这个古老部门主导地位的农业逐渐将其相关职务转交给新成立的农林部，而该部门的商业事务则转",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L41）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "工业合理化运动",
+          "span": "L41",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·工业合理化运动"
+        },
+        {
+          "name": "definition",
+          "value": "1925年3月，农商部一分为二。曾居于这个古老部门主导地位的农业逐渐将其相关职务转交给新成立的农林部，而该部门的商业事务则转",
+          "span": "L43",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "1925年3月，农商部一分为二。曾居于这个古老部门主导地位的农业逐渐将其相关职务转交给新成立的农林部，而该部门的商业事务则转"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-05",
+      "candidate_id": "ch36-section-05-term",
+      "type": "term",
+      "title": "生活方式改革和西式产品",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L92",
+      "location": "第36章，`## ·生活方式改革和西式产品`",
+      "sentence_summary": "第 36 章「生活方式改革和西式产品」小节（源文 L92）。",
+      "description_zh": "第 36 章「生活方式改革和西式产品」小节，机械导入条目：自明治时代起，西方的风俗习惯和文化物质便在日本占有举足轻重的地位。大正时代，随着新中产阶级在城市兴起，多种多样的渠道如百货商场、大众传媒报刊、学校课本和社会组织大大推广了西方生活方式的方方面面。政府就女性领域出台了家庭促进政策，于是女性成为",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L92）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "生活方式改革和西式产品",
+          "span": "L92",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·生活方式改革和西式产品"
+        },
+        {
+          "name": "definition",
+          "value": "自明治时代起，西方的风俗习惯和文化物质便在日本占有举足轻重的地位。大正时代，随着新中产阶级在城市兴起，多种多样的渠道如百货商场、大众传媒报刊、学校课本和社会组织大大推广了西方生活方式的方方面面。政府就女性领域出台了家庭促进政策，于是女性成为这些活动的主要对象。",
+          "span": "L94",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "自明治时代起，西方的风俗习惯和文化物质便在日本占有举足轻重的地位。大正时代，随着新中产阶级在城市兴起，多种多样的渠道如百货商场、大众传媒报刊、学校课本和社会组织大大推广了西方生活方式的方方面面。政府就女性领域出台了家庭促进政策，于是女性成为这些活动的主要对象。"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-06",
+      "candidate_id": "ch36-section-06-term",
+      "type": "term",
+      "title": "民间艺术和新兴民间艺术",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L122",
+      "location": "第36章，`## ·民间艺术和新兴民间艺术`",
+      "sentence_summary": "第 36 章「民间艺术和新兴民间艺术」小节（源文 L122）。",
+      "description_zh": "第 36 章「民间艺术和新兴民间艺术」小节，机械导入条目：设计领域对宣传西式生活做出了巨大的努力，与此同时，由柳宗悦为首以及其他设计师则大力发展民间艺术理论，大力推广日本的本土 工艺传统。日语中民间艺术是由两个汉字以及日语词缩写构成的，也表示“流行工艺”。柳宗悦是为市场提供日常用品的厂商，也是收藏",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L122）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "民间艺术和新兴民间艺术",
+          "span": "L122",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·民间艺术和新兴民间艺术"
+        },
+        {
+          "name": "definition",
+          "value": "设计领域对宣传西式生活做出了巨大的努力，与此同时，由柳宗悦为首以及其他设计师则大力发展民间艺术理论，大力推广日本的本土 工艺传统。日语中民间艺术是由两个汉字以及日语词缩写构成的，也表示“流行工艺”。柳宗悦是为市场提供日常用品的厂商，也是收藏家。他将民间艺术严格定义为默默无闻的手工艺家创造的家庭日常用品。他视这些手工艺品",
+          "span": "L124",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "设计领域对宣传西式生活做出了巨大的努力，与此同时，由柳宗悦为首以及其他设计师则大力发展民间艺术理论，大力推广日本的本土 工艺传统。日语中民间艺术是由两个汉字以及日语词缩写构成的，也表示“流行工艺”。柳宗悦是为市场提供日常用品的厂商，也是收藏家。他将民间艺术严格定义为默默无闻的手工艺家创造的家庭日常用品。他视这些手工艺品为针对普通人的低级工艺品。柳宗悦对民间艺术的兴趣在某种程度上类似于威廉·莫里斯对极少艺术的兴趣，他们都同样渴望将这些艺术拔高到一个更高的地位。虽然说莫里斯和约翰·拉斯金对柳宗悦和日本的其他艺术家产生了深远的影响，但柳宗悦也将英国思想家的思想和价值观与佛学融合为一体。"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-07",
+      "candidate_id": "ch36-section-07-term",
+      "type": "term",
+      "title": "重工业和交通",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L138",
+      "location": "第36章，`## ·重工业和交通`",
+      "sentence_summary": "第 36 章「重工业和交通」小节（源文 L138）。",
+      "description_zh": "第 36 章「重工业和交通」小节，机械导入条目：如果说日本的中小型工业发展进程比西方批量生产的现代技术发展缓慢，那么在明治时代晚期，钢铁化工生产等重工业大企业则迅速地吸收西方技术，到20世纪初期已大大地减少了对西方专家的依赖。在涉及设计的领域，尤其是交通行业，工程师学会了管控需要复杂技术",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L138）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "重工业和交通",
+          "span": "L138",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·重工业和交通"
+        },
+        {
+          "name": "definition",
+          "value": "如果说日本的中小型工业发展进程比西方批量生产的现代技术发展缓慢，那么在明治时代晚期，钢铁化工生产等重工业大企业则迅速地吸收西方技术，到20世纪初期已大大地减少了对西方专家的依赖。在涉及设计的领域，尤其是交通行业，工程师学会了管控需要复杂技术的大型项目。这些工程师主要受训于东京大学，同时，政府也派送了大量的学生出国学习，",
+          "span": "L140",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "如果说日本的中小型工业发展进程比西方批量生产的现代技术发展缓慢，那么在明治时代晚期，钢铁化工生产等重工业大企业则迅速地吸收西方技术，到20世纪初期已大大地减少了对西方专家的依赖。在涉及设计的领域，尤其是交通行业，工程师学会了管控需要复杂技术的大型项目。这些工程师主要受训于东京大学，同时，政府也派送了大量的学生出国学习，其中很多人继续在日本从事基础工程研究。尽管在很多技术领域，日本远远落后于西欧和美国，但是它培育了一批勇敢上进的企业，它们毫无畏惧地开创大型项目，最后取得了成功。"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-08",
+      "candidate_id": "ch36-section-08-term",
+      "type": "term",
+      "title": "平面设计",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L194",
+      "location": "第36章，`## ·平面设计`",
+      "sentence_summary": "第 36 章「平面设计」小节（源文 L194）。",
+      "description_zh": "第 36 章「平面设计」小节，机械导入条目：自20世纪起，欧洲的新艺术和设计运动深深地影响着日本的平面设计。而早在19世纪时，这些新艺术和设计运动就已经适应了先进的日本视觉文化。江户时代时，凸版印刷在日本欣欣向荣。18世纪时，彩色木刻版画即浮世绘受各种各样的因素影响而发展。到19世纪",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L194）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "平面设计",
+          "span": "L194",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·平面设计"
+        },
+        {
+          "name": "definition",
+          "value": "自20世纪起，欧洲的新艺术和设计运动深深地影响着日本的平面设计。而早在19世纪时，这些新艺术和设计运动就已经适应了先进的日本视觉文化。江户时代时，凸版印刷在日本欣欣向荣。18世纪时，彩色木刻版画即浮世绘受各种各样的因素影响而发展。到19世纪晚期，各种各样的技术运用于书本插画印刷、广告印刷和包装印刷。后者则包括从火柴盒的",
+          "span": "L196",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "自20世纪起，欧洲的新艺术和设计运动深深地影响着日本的平面设计。而早在19世纪时，这些新艺术和设计运动就已经适应了先进的日本视觉文化。江户时代时，凸版印刷在日本欣欣向荣。18世纪时，彩色木刻版画即浮世绘受各种各样的因素影响而发展。到19世纪晚期，各种各样的技术运用于书本插画印刷、广告印刷和包装印刷。后者则包括从火柴盒的封面和啤酒、葡萄酒和酱油瓶的标签的印刷到香烟和化妆盒的印刷。1888年左右，影印取代了金属凸版印刷报纸。与此同时，日本开始引进美国进口机器用于彩色平板印刷术，印刷香烟标签。1903年，日本第 一幅石版印刷麒麟啤酒宣传海报诞生了。"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-09",
+      "candidate_id": "ch36-section-09-term",
+      "type": "term",
+      "title": "平面设计的诞生",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L212",
+      "location": "第36章，`## 平面设计的诞生`",
+      "sentence_summary": "第 36 章「平面设计的诞生」小节（源文 L212）。",
+      "description_zh": "第 36 章「平面设计的诞生」小节，机械导入条目：20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。这些杂志主要发表西方文学和艺术的新趋势以及受该趋势影响的日本文化。虽然它们并没有独树一帜的固定版面，但是其封面多以画家和版画家的作品为特色，很大程度上利用了新艺术、表现主义",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L212）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "平面设计的诞生",
+          "span": "L212",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 平面设计的诞生"
+        },
+        {
+          "name": "definition",
+          "value": "20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。这些杂志主要发表西方文学和艺术的新趋势以及受该趋势影响的日本文化。虽然它们并没有独树一帜的固定版面，但是其封面多以画家和版画家的作品为特色，很大程度上利用了新艺术、表现主义和其他西方运动的视觉技术。1900年到1908年《晨星》创立到结束期间，艺术家藤",
+          "span": "L214",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。这些杂志主要发表西方文学和艺术的新趋势以及受该趋势影响的日本文化。虽然它们并没有独树一帜的固定版面，但是其封面多以画家和版画家的作品为特色，很大程度上利用了新艺术、表现主义和其他西方运动的视觉技术。1900年到1908年《晨星》创立到结束期间，艺术家藤岛武二（Fujishima Takeji, 1867—1943）为其设计的封面表明了他对阿尔丰斯·穆夏以及其他西方艺术家的借鉴。事实上，1904年，《晨星》发表了一篇关于穆夏的文章。在神户的外销产品展览会中，穆夏对画家兼版画家的北野（Tsunetomi Kitano, 1880—1947）的平版海报设计产生了显著的影响。他曾经绘画了一幅穆夏似的日本女子，身着轻盈的薄纱礼服，飘浮在神户港口上空，并用花边装饰图画（彩图78）。为《白桦》设计"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-10",
+      "candidate_id": "ch36-section-10-term",
+      "type": "term",
+      "title": "美人画海报",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L253",
+      "location": "第36章，`## 美人画海报`",
+      "sentence_summary": "第 36 章「美人画海报」小节（源文 L253）。",
+      "description_zh": "第 36 章「美人画海报」小节，机械导入条目：Bijin-ga 意为 “美人”，本义为描述 18 世纪江户时代的木版画中的妓女形象。但是到后面，它以印刷、平版印刷或是绘画的方式制作，用以形容身着传统服饰的日本女性。20 世纪初期，美人图运用于广告海报上，创造了一种本土的商业艺术形式。虽",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L253）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "美人画海报",
+          "span": "L253",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 美人画海报"
+        },
+        {
+          "name": "definition",
+          "value": "Bijin-ga 意为 “美人”，本义为描述 18 世纪江户时代的木版画中的妓女形象。但是到后面，它以印刷、平版印刷或是绘画的方式制作，用以形容身着传统服饰的日本女性。20 世纪初期，美人图运用于广告海报上，创造了一种本土的商业艺术形式。虽然早在 19 世纪晚期，西方国家已在广告中将美丽的女性和成品相关联。但在日本，这",
+          "span": "L255",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Bijin-ga 意为 “美人”，本义为描述 18 世纪江户时代的木版画中的妓女形象。但是到后面，它以印刷、平版印刷或是绘画的方式制作，用以形容身着传统服饰的日本女性。20 世纪初期，美人图运用于广告海报上，创造了一种本土的商业艺术形式。虽然早在 19 世纪晚期，西方国家已在广告中将美丽的女性和成品相关联。但在日本，这女性服饰的富裕感和面部表情的微妙感使广告海报成为了一种新境界的优雅。"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-11",
+      "candidate_id": "ch36-section-11-term",
+      "type": "term",
+      "title": "美术设计的成熟期",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L292",
+      "location": "第36章，`## 美术设计的成熟期`",
+      "sentence_summary": "第 36 章「美术设计的成熟期」小节（源文 L292）。",
+      "description_zh": "第 36 章「美术设计的成熟期」小节，机械导入条目：20世纪20年代后期，在两大领军人物——设计师杉浦非水和理论家滨田益二（1892—",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L292）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "美术设计的成熟期",
+          "span": "L292",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 美术设计的成熟期"
+        },
+        {
+          "name": "definition",
+          "value": "20世纪20年代后期，在两大领军人物——设计师杉浦非水和理论家滨田益二（1892—",
+          "span": "L294",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "20世纪20年代后期，在两大领军人物——设计师杉浦非水和理论家滨田益二（1892—"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-12",
+      "candidate_id": "ch36-section-12-term",
+      "type": "term",
+      "title": "前卫和无产阶级美术",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L346",
+      "location": "第36章，`## 前卫和无产阶级美术`",
+      "sentence_summary": "第 36 章「前卫和无产阶级美术」小节（源文 L346）。",
+      "description_zh": "第 36 章「前卫和无产阶级美术」小节，机械导入条目：20世纪20年代和30年代期间，从法国的立体主义和未来主义到德国的表达主义、达达主义和苏维埃的结构主义，日本艺术家积极地参与到欧洲前卫运动中。在欧洲，前卫派创造了大 部分的日本实验海报，并进行书面排版和周刊封面设计。前卫派的中心人物是多面派",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L346）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "前卫和无产阶级美术",
+          "span": "L346",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 前卫和无产阶级美术"
+        },
+        {
+          "name": "definition",
+          "value": "20世纪20年代和30年代期间，从法国的立体主义和未来主义到德国的表达主义、达达主义和苏维埃的结构主义，日本艺术家积极地参与到欧洲前卫运动中。在欧洲，前卫派创造了大 部分的日本实验海报，并进行书面排版和周刊封面设计。前卫派的中心人物是多面派艺术家村山知义（1901—1977），他于1921年到1923年在柏林发现了欧洲",
+          "span": "L348",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "20世纪20年代和30年代期间，从法国的立体主义和未来主义到德国的表达主义、达达主义和苏维埃的结构主义，日本艺术家积极地参与到欧洲前卫运动中。在欧洲，前卫派创造了大 部分的日本实验海报，并进行书面排版和周刊封面设计。前卫派的中心人物是多面派艺术家村山知义（1901—1977），他于1921年到1923年在柏林发现了欧洲的前卫派。返回日本后，他便成立了马沃（Mavo）小组，成员主要有艺术家柳濑正梦（Yanase Masamu, 1900—1945），尾形龟之助（Ogata Kamenosuke, 1900—1942），大浦周造（Oura Shuzo, 1890—1928）和冈田达夫（Okada Tatsuo, 1900—1937）以及诗人萩原恭次郎（Hagiwara Kyojiro, 1899—1938）。马沃是一个自创词，是该小组于1923年到192"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-13",
+      "candidate_id": "ch36-section-13-term",
+      "type": "term",
+      "title": "广告和出版物中的摄影",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L382",
+      "location": "第36章，`## 广告和出版物中的摄影`",
+      "sentence_summary": "第 36 章「广告和出版物中的摄影」小节（源文 L382）。",
+      "description_zh": "第 36 章「广告和出版物中的摄影」小节，机械导入条目：与传统的画意摄影模式不同，德国新摄影术将重心放在画面、新颖的拍摄角度以及城市印象 方面，因此受到日本人的追捧。画刊中的报道摄影如《柏林画报》以及慕尼黑图片发布会中的作品，以及一些生活杂志中的摄影作品如《新线》和《新女性》同样也深受日本人的欢",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L382）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "广告和出版物中的摄影",
+          "span": "L382",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 广告和出版物中的摄影"
+        },
+        {
+          "name": "definition",
+          "value": "与传统的画意摄影模式不同，德国新摄影术将重心放在画面、新颖的拍摄角度以及城市印象 方面，因此受到日本人的追捧。画刊中的报道摄影如《柏林画报》以及慕尼黑图片发布会中的作品，以及一些生活杂志中的摄影作品如《新线》和《新女性》同样也深受日本人的欢迎。",
+          "span": "L384",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "与传统的画意摄影模式不同，德国新摄影术将重心放在画面、新颖的拍摄角度以及城市印象 方面，因此受到日本人的追捧。画刊中的报道摄影如《柏林画报》以及慕尼黑图片发布会中的作品，以及一些生活杂志中的摄影作品如《新线》和《新女性》同样也深受日本人的欢迎。"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-14",
+      "candidate_id": "ch36-section-14-term",
+      "type": "term",
+      "title": "海外的日本人",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L440",
+      "location": "第36章，`## · 海外的日本人`",
+      "sentence_summary": "第 36 章「海外的日本人」小节（源文 L440）。",
+      "description_zh": "第 36 章「海外的日本人」小节，机械导入条目：1869年合并北海道及10年后合并琉球群岛，日本开始创建海外王国基地，此时的基地成长比较温和，在面积上没有触犯任何欧洲国家的权利。1895年，日本在中日甲午战争中击败中国，与中国签订了《马关条约》，中国台湾及其附属岛屿给日本。《条约》的内容",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L440）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "海外的日本人",
+          "span": "L440",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 海外的日本人"
+        },
+        {
+          "name": "definition",
+          "value": "1869年合并北海道及10年后合并琉球群岛，日本开始创建海外王国基地，此时的基地成长比较温和，在面积上没有触犯任何欧洲国家的权利。1895年，日本在中日甲午战争中击败中国，与中国签订了《马关条约》，中国台湾及其附属岛屿给日本。《条约》的内容使中国意识到了韩国的独立，也为日本15年后侵略中国开辟了道路。",
+          "span": "L442",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "1869年合并北海道及10年后合并琉球群岛，日本开始创建海外王国基地，此时的基地成长比较温和，在面积上没有触犯任何欧洲国家的权利。1895年，日本在中日甲午战争中击败中国，与中国签订了《马关条约》，中国台湾及其附属岛屿给日本。《条约》的内容使中国意识到了韩国的独立，也为日本15年后侵略中国开辟了道路。"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-15",
+      "candidate_id": "ch36-section-15-term",
+      "type": "term",
+      "title": "参考文献",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L552",
+      "location": "第36章，`## · 参考文献`",
+      "sentence_summary": "第 36 章「参考文献」小节（源文 L552）。",
+      "description_zh": "第 36 章「参考文献」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L552）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "参考文献",
+          "span": "L552",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 参考文献"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-16",
+      "candidate_id": "ch36-section-16-term",
+      "type": "term",
+      "title": "文献综述",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L554",
+      "location": "第36章，`## 文献综述`",
+      "sentence_summary": "第 36 章「文献综述」小节（源文 L554）。",
+      "description_zh": "第 36 章「文献综述」小节，机械导入条目：对 1900 年至 1939 年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20 世纪第 6 卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝国》。米琪索·汉的《日本简史》则对这一时期做了精简的说明。大多数针",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L554）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "文献综述",
+          "span": "L554",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 文献综述"
+        },
+        {
+          "name": "definition",
+          "value": "对 1900 年至 1939 年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20 世纪第 6 卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝国》。米琪索·汉的《日本简史》则对这一时期做了精简的说明。大多数针对工业设计的研究都将重点放在了战后时期，关于 1900 年到第二次世界大战时期的",
+          "span": "L556",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "对 1900 年至 1939 年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20 世纪第 6 卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝国》。米琪索·汉的《日本简史》则对这一时期做了精简的说明。大多数针对工业设计的研究都将重点放在了战后时期，关于 1900 年到第二次世界大战时期的研究作品，几乎没有。其中主要的文献有加藤和子的散文《日本：从无名技艺到西方典范的成长史》《工业设计历史》，以及 1919 年至 1990 年出版的《设计领域》，以及柏木博的作品《论理性主义和民族生活方式》。对 20 世纪二三十年代日本设计作品的分析，则主要来源于爱丽丝·蒂普顿以及约翰·克拉克的《日本现代化进程：20 世纪初期到 30 年代的日本文化及社会状况》。"
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-17",
+      "candidate_id": "ch36-section-17-term",
+      "type": "term",
+      "title": "著作",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L570",
+      "location": "第36章，`## 著作`",
+      "sentence_summary": "第 36 章「著作」小节（源文 L570）。",
+      "description_zh": "第 36 章「著作」小节，机械导入条目：Art Directors' Club of Tokyo. Packaging in Japan, 1858—1956. Tokyo: Bijutsu Shuppan-sha, 1968.",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L570）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "著作",
+          "span": "L570",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 著作"
+        },
+        {
+          "name": "definition",
+          "value": "Art Directors' Club of Tokyo. Packaging in Japan, 1858—1956. Tokyo: Bijutsu Shuppan-sha, 1968.",
+          "span": "L574",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Art Directors' Club of Tokyo. Packaging in Japan, 1858—1956. Tokyo: Bijutsu Shuppan-sha, 1968."
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-18",
+      "candidate_id": "ch36-section-18-term",
+      "type": "term",
+      "title": "著作章节",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L856",
+      "location": "第36章，`## 著作章节`",
+      "sentence_summary": "第 36 章「著作章节」小节（源文 L856）。",
+      "description_zh": "第 36 章「著作章节」小节，机械导入条目：Jackson, Anna, Art Deco in East Asia, in Charlotte Benton, Tim Benton, and Ghislaine Wood, eds. Art Deco 1910–1939. Bost",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L856）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "著作章节",
+          "span": "L856",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 著作章节"
+        },
+        {
+          "name": "definition",
+          "value": "Jackson, Anna, Art Deco in East Asia, in Charlotte Benton, Tim Benton, and Ghislaine Wood, eds. Art Deco 1910–1939. Boston, New York, and London: Bul nch Press,",
+          "span": "L860",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Jackson, Anna, Art Deco in East Asia, in Charlotte Benton, Tim Benton, and Ghislaine Wood, eds. Art Deco 1910–1939. Boston, New York, and London: Bul nch Press, 2003."
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-19",
+      "candidate_id": "ch36-section-19-term",
+      "type": "term",
+      "title": "文章和会议论文",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L894",
+      "location": "第36章，`## 文章和会议论文`",
+      "sentence_summary": "第 36 章「文章和会议论文」小节（源文 L894）。",
+      "description_zh": "第 36 章「文章和会议论文」小节，机械导入条目：Altman, Albert A., Korea's First Newspaper: e Japanese Chōsen shinpō, The Journal of Asian Studies 43, no. 4 (August 198",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L894）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "文章和会议论文",
+          "span": "L894",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 文章和会议论文"
+        },
+        {
+          "name": "definition",
+          "value": "Altman, Albert A., Korea's First Newspaper: e Japanese Chōsen shinpō, The Journal of Asian Studies 43, no. 4 (August 1984).",
+          "span": "L896",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Altman, Albert A., Korea's First Newspaper: e Japanese Chōsen shinpō, The Journal of Asian Studies 43, no. 4 (August 1984)."
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-20",
+      "candidate_id": "ch36-section-20-term",
+      "type": "term",
+      "title": "论文",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L926",
+      "location": "第36章，`## 论文`",
+      "sentence_summary": "第 36 章「论文」小节（源文 L926）。",
+      "description_zh": "第 36 章「论文」小节，机械导入条目：Dees, Jan., Facing Modern Times: e Revival of Japanese Lacquer Art, 1890—1950, PhD dissertation, University of Leiden, 2",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L926）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "论文",
+          "span": "L926",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 论文"
+        },
+        {
+          "name": "definition",
+          "value": "Dees, Jan., Facing Modern Times: e Revival of Japanese Lacquer Art, 1890—1950, PhD dissertation, University of Leiden, 2007. http://openaccess.leidenuniv.nl/bit",
+          "span": "L928",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Dees, Jan., Facing Modern Times: e Revival of Japanese Lacquer Art, 1890—1950, PhD dissertation, University of Leiden, 2007. http://openaccess.leidenuniv.nl/bitstream/1887/11458/6/Jan%2BDees%2BBW%2Bcompleet-1.pdf - (accessed October 2, 2014)."
+        }
+      ]
+    },
+    {
+      "slug": "ch36-section-21",
+      "candidate_id": "ch36-section-21-term",
+      "type": "term",
+      "title": "网络",
+      "name_en": null,
+      "doc_id": "world-design-history-ch36",
+      "chapter_id": "ch36",
+      "citation": "《世界设计史》第36章，L930",
+      "location": "第36章，`## 网络`",
+      "sentence_summary": "第 36 章「网络」小节（源文 L930）。",
+      "description_zh": "第 36 章「网络」小节，机械导入条目：Allen, Joseph R., Exhibiting the Colony, Suggesting the Nation: e Taiwan Exhibition, 1935, http://www.cwru.edu/affil/sce",
+      "description_en": null,
+      "source_context": "第 36 章小节级导入条目（源文 L930）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "网络",
+          "span": "L930",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 网络"
+        },
+        {
+          "name": "definition",
+          "value": "Allen, Joseph R., Exhibiting the Colony, Suggesting the Nation: e Taiwan Exhibition, 1935, http://www.cwru.edu/affil/sce/Texts_2005/Allen%20 MLA%202005%20w%20il",
+          "span": "L932",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Allen, Joseph R., Exhibiting the Colony, Suggesting the Nation: e Taiwan Exhibition, 1935, http://www.cwru.edu/affil/sce/Texts_2005/Allen%20 MLA%202005%20w%20illustrations.pdf (accessed July 12, 2013)."
+        }
+      ]
+    }
+  ]
+}

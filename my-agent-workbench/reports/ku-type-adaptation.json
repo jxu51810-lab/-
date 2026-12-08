@@ -1,0 +1,140 @@
+{
+  "generated_at_utc": "2026-12-01T12:14:55.488581+00:00",
+  "source_root": "E:\\知识库\\COPYS\\knowledge-distillation-workflow",
+  "counts": {
+    "source_contract_files": 21,
+    "unit_types": 8,
+    "required_fields": 12,
+    "recommended_fields": 3,
+    "optional_fields": 30,
+    "structure_dirs": 4,
+    "relation_types": 67,
+    "legacy_relation_types": 6,
+    "inverse_mappings": 56,
+    "role_vocab": 13,
+    "state_markers": 8,
+    "domain_leftover_hits": 20,
+    "source_inconsistencies": 4,
+    "knowledge_unit_instances": 0
+  },
+  "required_matches_document": true,
+  "inconsistency_ids": [
+    "structure-node-count",
+    "empty-migration-map",
+    "type-specific-field-naming",
+    "authority-chain-tension"
+  ],
+  "not_verified": [
+    "new domain configuration and semantic adaptation",
+    "real design-history chapter ingestion (step 3)",
+    "any actual Knowledge Unit instance",
+    "client hook / skill discovery on this machine"
+  ],
+  "source_file_hashes": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 9864,
+      "sha256": "490164d611ceec91d09ff24c9dd88b7b49f907a1693bb39c278490ad84eb1a46"
+    },
+    {
+      "path": "01-domain/index.md",
+      "bytes": 2895,
+      "sha256": "8958f7ac832b8d82cbd0ec295020c0c2d99c2ed0f04b813abbbe876ab535d9c8"
+    },
+    {
+      "path": "01-domain/taxonomy-registry.md",
+      "bytes": 3061,
+      "sha256": "cae17ad3e05129dff77d05b1b6ded56cc0054752a44dfd6ee859d9d8975250b7"
+    },
+    {
+      "path": "01-domain/domain-registry.md",
+      "bytes": 1637,
+      "sha256": "c0d8859ffa190948d48f4849b37b747c0348b005cc34da39df87f45f01b6b37d"
+    },
+    {
+      "path": "01-domain/dimension-registry.md",
+      "bytes": 4178,
+      "sha256": "f731a510b16b84b7e3e60482596972cd67e3c2ebd7aee13d4ce576926eb0b4c5"
+    },
+    {
+      "path": "01-domain/workflow-overrides.md",
+      "bytes": 2419,
+      "sha256": "6d415aff84e65446edf8d36254705d7ebc0f80180fd5834770f1b6a692f37798"
+    },
+    {
+      "path": "01-domain/naming-conventions.md",
+      "bytes": 2687,
+      "sha256": "86118ff92fceff1155431056552bfc4b2d2029ecd07e9c0d7575b7b30c2c4ac7"
+    },
+    {
+      "path": ".agents/guards/state-honesty.md",
+      "bytes": 1893,
+      "sha256": "0672e5822c95da0e7bf2e0c50211a9a17ec053b8ab074519ccbabcc981069c24"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/SKILL.md",
+      "bytes": 5976,
+      "sha256": "9d52cb4c9511e2d6de67e89158490a1d5a8db849898f4477e19dd67cccacd41f"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/distillation-system-contract.md",
+      "bytes": 2572,
+      "sha256": "cb9d86a548619facf5ba73fcd72df8393aedf22f6c85def8a368a5a3de9cc26a"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md",
+      "bytes": 6159,
+      "sha256": "021af99136738675e37ac5cba4d0ccf32f8a6aa1c450558a7803ee5506ed9128"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/taxonomy.md",
+      "bytes": 11779,
+      "sha256": "ccf6427569161ba3e1250c63a624c6a625b8e1971c56e95c35c7d7e55efb88cb"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/body-template.md",
+      "bytes": 3508,
+      "sha256": "0bd9114797c0238a4f5a4878f95696764ec7a7e88a141dbd60291bc0a8e248c3"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/hierarchy-field.md",
+      "bytes": 3730,
+      "sha256": "cfc60d29a0de78a3dc55ae801036bd0888ecaa0ef6cd4815209359f15ed87ac5"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/relation-types.md",
+      "bytes": 2430,
+      "sha256": "dbefb183d3f35b33df3bd4e5ee65de8651019843a9e07cf64964e30119a5af7d"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/relation-types.yml",
+      "bytes": 2974,
+      "sha256": "7b97958c53b2f1ef4c72dcf8d37592816802e3634b73ac3801501037065c3f54"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/citation.md",
+      "bytes": 1237,
+      "sha256": "4e67e0dc3438155639aedbec085a1b4646d360489c7ec429bf2f22e3e4e34296"
+    },
+    {
+      "path": "scripts/audit_repo.py",
+      "bytes": 83642,
+      "sha256": "1f9cebe90cebcd335f925de3f1d8efa4ef8ba79a71cfaea3932256ba9c974bf1"
+    },
+    {
+      "path": "06-runtime/governance/taxonomy-migration-map.json",
+      "bytes": 73,
+      "sha256": "b7243b95c7b825f08ca7be8c43f9c2e2b57f449aafe541779a44dc6566094dba"
+    },
+    {
+      "path": "04-knowledge/quality/claim-registry.yml",
+      "bytes": 42,
+      "sha256": "f85139109274659a0b63783f2c9396e198accf24d866cd9170a68366df0ba9d7"
+    },
+    {
+      "path": "04-knowledge/quality/relation-index.yml",
+      "bytes": 73,
+      "sha256": "5c79b86c2bd46291926641debaefb5bd78e7e96eb8d267f4dac3a6f0b898d1a2"
+    }
+  ]
+}

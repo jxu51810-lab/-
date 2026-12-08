@@ -1,0 +1,871 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch24/full.md",
+  "source_sha256": "DCAAE3AD5376D0AC8A8D9D39E62DD46B7479F499B35FF631E500F343C068602D",
+  "source_line_count": 1220,
+  "note": "第 13 章：10 类共 43 张卡（term 43）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L212 # LUTETIA ROMEIN",
+    "L407 # G G H L N E E M E N E O T E G I N EN 21",
+    "L880 # Η ΠΑΝΑΓΙΑ ΜΑΖΙΤΟΥ"
+  ],
+  "candidates": [
+    {
+      "id": "ch24-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 141 · 简介",
+          "line_start": 7,
+          "line_end": 9,
+          "anchor": "## 141 · 简介"
+        }
+      ],
+      "decision_note": "第 24 章「简介」小节（源文 L7）。（来源：L7—L9；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-01.md"
+    },
+    {
+      "id": "ch24-section-02-term",
+      "label": "荷兰",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·荷兰",
+          "line_start": 15,
+          "line_end": 17,
+          "anchor": "## ·荷兰"
+        }
+      ],
+      "decision_note": "第 24 章「荷兰」小节（源文 L15）。（来源：L15—L17；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-02.md"
+    },
+    {
+      "id": "ch24-section-03-term",
+      "label": "阿姆斯特丹学派",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 阿姆斯特丹学派",
+          "line_start": 38,
+          "line_end": 40,
+          "anchor": "## 阿姆斯特丹学派"
+        }
+      ],
+      "decision_note": "第 24 章「阿姆斯特丹学派」小节（源文 L38）。（来源：L38—L40；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-03.md"
+    },
+    {
+      "id": "ch24-section-04-term",
+      "label": "海牙学派",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 海牙学派",
+          "line_start": 73,
+          "line_end": 75,
+          "anchor": "## 海牙学派"
+        }
+      ],
+      "decision_note": "第 24 章「海牙学派」小节（源文 L73）。（来源：L73—L75；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-04.md"
+    },
+    {
+      "id": "ch24-section-05-term",
+      "label": "风格派",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 风格派",
+          "line_start": 87,
+          "line_end": 89,
+          "anchor": "## 风格派"
+        }
+      ],
+      "decision_note": "第 24 章「风格派」小节（源文 L87）。（来源：L87—L89；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-05.md"
+    },
+    {
+      "id": "ch24-section-06-term",
+      "label": "荷兰功能主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 荷兰功能主义",
+          "line_start": 120,
+          "line_end": 122,
+          "anchor": "## 荷兰功能主义"
+        }
+      ],
+      "decision_note": "第 24 章「荷兰功能主义」小节（源文 L120）。（来源：L120—L122；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-06.md"
+    },
+    {
+      "id": "ch24-section-07-term",
+      "label": "飞利浦公司和福克公司",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 飞利浦公司和福克公司",
+          "line_start": 164,
+          "line_end": 166,
+          "anchor": "## 飞利浦公司和福克公司"
+        }
+      ],
+      "decision_note": "第 24 章「飞利浦公司和福克公司」小节（源文 L164）。（来源：L164—L166；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-07.md"
+    },
+    {
+      "id": "ch24-section-08-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 182,
+          "line_end": 184,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 24 章「平面设计」小节（源文 L182）。（来源：L182—L184；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-08.md"
+    },
+    {
+      "id": "ch24-section-09-term",
+      "label": "字体和书籍设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 字体和书籍设计",
+          "line_start": 202,
+          "line_end": 204,
+          "anchor": "## 字体和书籍设计"
+        }
+      ],
+      "decision_note": "第 24 章「字体和书籍设计」小节（源文 L202）。（来源：L202—L204；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-09.md"
+    },
+    {
+      "id": "ch24-section-10-term",
+      "label": "LETTERGIETERIJ HAARLEM",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## LETTERGIETERIJ HAARLEM",
+          "line_start": 210,
+          "line_end": 210,
+          "anchor": "## LETTERGIETERIJ HAARLEM"
+        }
+      ],
+      "decision_note": "第 24 章「LETTERGIETERIJ HAARLEM」小节（源文 L210）。（来源：L210—L210；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-10.md"
+    },
+    {
+      "id": "ch24-section-11-term",
+      "label": "广告和海报设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告和海报设计",
+          "line_start": 249,
+          "line_end": 251,
+          "anchor": "## 广告和海报设计"
+        }
+      ],
+      "decision_note": "第 24 章「广告和海报设计」小节（源文 L249）。（来源：L249—L251；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-11.md"
+    },
+    {
+      "id": "ch24-section-12-term",
+      "label": "“新版面”及其荷兰信徒",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## “新版面”及其荷兰信徒",
+          "line_start": 271,
+          "line_end": 273,
+          "anchor": "## “新版面”及其荷兰信徒"
+        }
+      ],
+      "decision_note": "第 24 章「“新版面”及其荷兰信徒」小节（源文 L271）。（来源：L271—L273；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-12.md"
+    },
+    {
+      "id": "ch24-section-13-term",
+      "label": "荷兰邮局（PTT）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 荷兰邮局（PTT）",
+          "line_start": 328,
+          "line_end": 330,
+          "anchor": "## 荷兰邮局（PTT）"
+        }
+      ],
+      "decision_note": "第 24 章「荷兰邮局（PTT）」小节（源文 L328）。（来源：L328—L330；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-13.md"
+    },
+    {
+      "id": "ch24-section-14-term",
+      "label": "其他荷兰现代主义者",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 其他荷兰现代主义者",
+          "line_start": 342,
+          "line_end": 344,
+          "anchor": "## 其他荷兰现代主义者"
+        }
+      ],
+      "decision_note": "第 24 章「其他荷兰现代主义者」小节（源文 L342）。（来源：L342—L344；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-14.md"
+    },
+    {
+      "id": "ch24-section-15-term",
+      "label": "比利时",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 比利时",
+          "line_start": 360,
+          "line_end": 360,
+          "anchor": "## · 比利时"
+        }
+      ],
+      "decision_note": "第 24 章「比利时」小节（源文 L360）。（来源：L360—L360；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-15.md"
+    },
+    {
+      "id": "ch24-section-16-term",
+      "label": "亨利·凡·德·威尔德",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 亨利·凡·德·威尔德",
+          "line_start": 362,
+          "line_end": 364,
+          "anchor": "## 亨利·凡·德·威尔德"
+        }
+      ],
+      "decision_note": "第 24 章「亨利·凡·德·威尔德」小节（源文 L362）。（来源：L362—L364；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-16.md"
+    },
+    {
+      "id": "ch24-section-17-term",
+      "label": "艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 7 艺术",
+          "line_start": 376,
+          "line_end": 378,
+          "anchor": "## 7 艺术"
+        }
+      ],
+      "decision_note": "第 24 章「艺术」小节（源文 L376）。（来源：L376—L378；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-17.md"
+    },
+    {
+      "id": "ch24-section-18-term",
+      "label": "世纪 30 年代的设计与展览",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 20 世纪 30 年代的设计与展览",
+          "line_start": 384,
+          "line_end": 386,
+          "anchor": "## 20 世纪 30 年代的设计与展览"
+        }
+      ],
+      "decision_note": "第 24 章「世纪 30 年代的设计与展览」小节（源文 L384）。（来源：L384—L386；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-18.md"
+    },
+    {
+      "id": "ch24-section-19-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 401,
+          "line_end": 403,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 24 章「平面设计」小节（源文 L401）。（来源：L401—L403；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-19.md"
+    },
+    {
+      "id": "ch24-section-20-term",
+      "label": "瑞士",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·瑞士",
+          "line_start": 442,
+          "line_end": 444,
+          "anchor": "## ·瑞士"
+        }
+      ],
+      "decision_note": "第 24 章「瑞士」小节（源文 L442）。（来源：L442—L444；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-20.md"
+    },
+    {
+      "id": "ch24-section-21-term",
+      "label": "从商业艺术到平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 从商业艺术到平面设计",
+          "line_start": 484,
+          "line_end": 486,
+          "anchor": "## 从商业艺术到平面设计"
+        }
+      ],
+      "decision_note": "第 24 章「从商业艺术到平面设计」小节（源文 L484）。（来源：L484—L486；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-21.md"
+    },
+    {
+      "id": "ch24-section-22-term",
+      "label": "欧洲先锋派和“新版面”运动",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 欧洲先锋派和“新版面”运动",
+          "line_start": 523,
+          "line_end": 525,
+          "anchor": "## 欧洲先锋派和“新版面”运动"
+        }
+      ],
+      "decision_note": "第 24 章「欧洲先锋派和“新版面”运动」小节（源文 L523）。（来源：L523—L525；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-22.md"
+    },
+    {
+      "id": "ch24-section-23-term",
+      "label": "其他平面设计取向",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 其他平面设计取向",
+          "line_start": 628,
+          "line_end": 630,
+          "anchor": "## 其他平面设计取向"
+        }
+      ],
+      "decision_note": "第 24 章「其他平面设计取向」小节（源文 L628）。（来源：L628—L630；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-23.md"
+    },
+    {
+      "id": "ch24-section-24-term",
+      "label": "西班牙",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·西班牙",
+          "line_start": 671,
+          "line_end": 673,
+          "anchor": "## ·西班牙"
+        }
+      ],
+      "decision_note": "第 24 章「西班牙」小节（源文 L671）。（来源：L671—L673；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-24.md"
+    },
+    {
+      "id": "ch24-section-25-term",
+      "label": "传统主义和现代主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 传统主义和现代主义",
+          "line_start": 679,
+          "line_end": 681,
+          "anchor": "## 传统主义和现代主义"
+        }
+      ],
+      "decision_note": "第 24 章「传统主义和现代主义」小节（源文 L679）。（来源：L679—L681；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-25.md"
+    },
+    {
+      "id": "ch24-section-26-term",
+      "label": "商业艺术、排版和编辑设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 商业艺术、排版和编辑设计",
+          "line_start": 728,
+          "line_end": 730,
+          "anchor": "## 商业艺术、排版和编辑设计"
+        }
+      ],
+      "decision_note": "第 24 章「商业艺术、排版和编辑设计」小节（源文 L728）。（来源：L728—L730；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-26.md"
+    },
+    {
+      "id": "ch24-section-27-term",
+      "label": "西班牙内战",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 西班牙内战",
+          "line_start": 768,
+          "line_end": 770,
+          "anchor": "## 西班牙内战"
+        }
+      ],
+      "decision_note": "第 24 章「西班牙内战」小节（源文 L768）。（来源：L768—L770；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-27.md"
+    },
+    {
+      "id": "ch24-section-28-term",
+      "label": "希腊",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·希腊",
+          "line_start": 804,
+          "line_end": 806,
+          "anchor": "## ·希腊"
+        }
+      ],
+      "decision_note": "第 24 章「希腊」小节（源文 L804）。（来源：L804—L806；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-28.md"
+    },
+    {
+      "id": "ch24-section-29-term",
+      "label": "工业化的冲动",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的冲动",
+          "line_start": 816,
+          "line_end": 818,
+          "anchor": "## 工业化的冲动"
+        }
+      ],
+      "decision_note": "第 24 章「工业化的冲动」小节（源文 L816）。（来源：L816—L818；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-29.md"
+    },
+    {
+      "id": "ch24-section-30-term",
+      "label": "广告和商业艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告和商业艺术",
+          "line_start": 846,
+          "line_end": 848,
+          "anchor": "## 广告和商业艺术"
+        }
+      ],
+      "decision_note": "第 24 章「广告和商业艺术」小节（源文 L846）。（来源：L846—L848；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-30.md"
+    },
+    {
+      "id": "ch24-section-31-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 886,
+          "line_end": 886,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 24 章「参考文献」小节（源文 L886）。（来源：L886—L886；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-31.md"
+    },
+    {
+      "id": "ch24-section-32-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 888,
+          "line_end": 890,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 24 章「文献综述」小节（源文 L888）。（来源：L888—L890；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-32.md"
+    },
+    {
+      "id": "ch24-section-33-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 906,
+          "line_end": 906,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 24 章「著作」小节（源文 L906）。（来源：L906—L906；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-33.md"
+    },
+    {
+      "id": "ch24-section-34-term",
+      "label": "综合",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 908,
+          "line_end": 912,
+          "anchor": "## 综合"
+        }
+      ],
+      "decision_note": "第 24 章「综合」小节（源文 L908）。（来源：L908—L912；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-34.md"
+    },
+    {
+      "id": "ch24-section-35-term",
+      "label": "荷兰",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 荷兰",
+          "line_start": 936,
+          "line_end": 940,
+          "anchor": "## 荷兰"
+        }
+      ],
+      "decision_note": "第 24 章「荷兰」小节（源文 L936）。（来源：L936—L940；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-35.md"
+    },
+    {
+      "id": "ch24-section-36-term",
+      "label": "比利时",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 比利时",
+          "line_start": 1050,
+          "line_end": 1052,
+          "anchor": "## 比利时"
+        }
+      ],
+      "decision_note": "第 24 章「比利时」小节（源文 L1050）。（来源：L1050—L1052；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-36.md"
+    },
+    {
+      "id": "ch24-section-37-term",
+      "label": "瑞士",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 瑞士",
+          "line_start": 1070,
+          "line_end": 1074,
+          "anchor": "## 瑞士"
+        }
+      ],
+      "decision_note": "第 24 章「瑞士」小节（源文 L1070）。（来源：L1070—L1074；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-37.md"
+    },
+    {
+      "id": "ch24-section-38-term",
+      "label": "西班牙",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 西班牙",
+          "line_start": 1143,
+          "line_end": 1145,
+          "anchor": "## 西班牙"
+        }
+      ],
+      "decision_note": "第 24 章「西班牙」小节（源文 L1143）。（来源：L1143—L1145；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-38.md"
+    },
+    {
+      "id": "ch24-section-39-term",
+      "label": "希腊",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 希腊",
+          "line_start": 1158,
+          "line_end": 1160,
+          "anchor": "## 希腊"
+        }
+      ],
+      "decision_note": "第 24 章「希腊」小节（源文 L1158）。（来源：L1158—L1160；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-39.md"
+    },
+    {
+      "id": "ch24-section-40-term",
+      "label": "著作章节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 1164,
+          "line_end": 1166,
+          "anchor": "## 著作章节"
+        }
+      ],
+      "decision_note": "第 24 章「著作章节」小节（源文 L1164）。（来源：L1164—L1166；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-40.md"
+    },
+    {
+      "id": "ch24-section-41-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 1200,
+          "line_end": 1202,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 24 章「论文」小节（源文 L1200）。（来源：L1200—L1202；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-41.md"
+    },
+    {
+      "id": "ch24-section-42-term",
+      "label": "博硕士论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 博硕士论文",
+          "line_start": 1210,
+          "line_end": 1212,
+          "anchor": "## 博硕士论文"
+        }
+      ],
+      "decision_note": "第 24 章「博硕士论文」小节（源文 L1210）。（来源：L1210—L1212；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-42.md"
+    },
+    {
+      "id": "ch24-section-43-term",
+      "label": "网络资料",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 网络资料",
+          "line_start": 1214,
+          "line_end": 1216,
+          "anchor": "## 网络资料"
+        }
+      ],
+      "decision_note": "第 24 章「网络资料」小节（源文 L1214）。（来源：L1214—L1216；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch24-section-43.md"
+    }
+  ]
+}

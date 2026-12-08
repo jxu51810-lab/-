@@ -1,0 +1,8 @@
+version: 1
+note: "my-agent 用 term 承载考古文化；KDS 谓词用 culture。此映射只用于 KDS domain/range 核对，不改变卡片 type。"
+mappings:
+  units/terms/oldowan: culture
+  units/terms/ubaid-culture: culture
+  units/terms/uruk-culture: culture
+  units/terms/erligang-culture: culture
+  units/terms/erlitou-culture: culture

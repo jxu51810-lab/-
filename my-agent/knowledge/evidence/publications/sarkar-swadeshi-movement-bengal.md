@@ -1,0 +1,10 @@
+# 证据表：The Swadeshi Movement in Bengal, 1903—1908
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-sarkar-swadeshi-movement-bengal-001 | units/publications/sarkar-swadeshi-movement-bengal | title_original | world-design-history-ch16 | L409 | Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973. | bibliographic_fact | book_world-design-history | — |
+| evd-sarkar-swadeshi-movement-bengal-002 | units/publications/sarkar-swadeshi-movement-bengal | publication_type | world-design-history-ch16 | L409 | Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973. | entity_identity_only | book_world-design-history | — |
+| evd-sarkar-swadeshi-movement-bengal-003 | units/publications/sarkar-swadeshi-movement-bengal | chicago_citation | world-design-history-ch16 | L409 | Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973. | bibliographic_fact | book_world-design-history | — |
+| evd-sarkar-swadeshi-movement-bengal-004 | units/publications/sarkar-swadeshi-movement-bengal | bibliographic_boundary | world-design-history-ch16 | L409 | Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973. | entity_identity_only | book_world-design-history | — |
+| evd-sarkar-swadeshi-movement-bengal-005 | units/publications/sarkar-swadeshi-movement-bengal | publisher | world-design-history-ch16 | L409 | Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973. | bibliographic_fact | book_world-design-history | — |
+| evd-sarkar-swadeshi-movement-bengal-006 | units/publications/sarkar-swadeshi-movement-bengal | publication_year | world-design-history-ch16 | L409 | Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. New Delhi: People's Publishing House, 1973. | bibliographic_fact | book_world-design-history | — |

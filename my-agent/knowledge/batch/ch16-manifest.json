@@ -1,0 +1,894 @@
+{
+  "batch": "2026-12-07-ch16",
+  "count": 111,
+  "cards": [
+    {
+      "candidate_id": "western-economic-hegemony-19c-event",
+      "slug": "western-economic-hegemony-19c",
+      "type": "event",
+      "ku_id": "units/events/western-economic-hegemony-19c",
+      "card": "knowledge/units/events/western-economic-hegemony-19c.md",
+      "evidence": "knowledge/evidence/events/western-economic-hegemony-19c.md"
+    },
+    {
+      "candidate_id": "colonial-native-display-term",
+      "slug": "colonial-native-display",
+      "type": "term",
+      "ku_id": "units/terms/colonial-native-display",
+      "card": "knowledge/units/terms/colonial-native-display.md",
+      "evidence": "knowledge/evidence/terms/colonial-native-display.md"
+    },
+    {
+      "candidate_id": "craft-production-outside-industrial-system-term",
+      "slug": "craft-production-outside-industrial-system",
+      "type": "term",
+      "ku_id": "units/terms/craft-production-outside-industrial-system",
+      "card": "knowledge/units/terms/craft-production-outside-industrial-system.md",
+      "evidence": "knowledge/evidence/terms/craft-production-outside-industrial-system.md"
+    },
+    {
+      "candidate_id": "indian-court-1851-exhibition-event",
+      "slug": "indian-court-1851-exhibition",
+      "type": "event",
+      "ku_id": "units/events/indian-court-1851-exhibition",
+      "card": "knowledge/units/events/indian-court-1851-exhibition.md",
+      "evidence": "knowledge/evidence/events/indian-court-1851-exhibition.md"
+    },
+    {
+      "candidate_id": "john-forbes-royale-person",
+      "slug": "john-forbes-royale",
+      "type": "person",
+      "ku_id": "units/persons/john-forbes-royale",
+      "card": "knowledge/units/persons/john-forbes-royale.md",
+      "evidence": "knowledge/evidence/persons/john-forbes-royale.md"
+    },
+    {
+      "candidate_id": "elephant-gift-queen-victoria-work",
+      "slug": "elephant-gift-queen-victoria",
+      "type": "work",
+      "ku_id": "units/works/elephant-gift-queen-victoria",
+      "card": "knowledge/units/works/elephant-gift-queen-victoria.md",
+      "evidence": "knowledge/evidence/works/elephant-gift-queen-victoria.md"
+    },
+    {
+      "candidate_id": "british-annexation-bengal-event",
+      "slug": "british-annexation-bengal",
+      "type": "event",
+      "ku_id": "units/events/british-annexation-bengal",
+      "card": "knowledge/units/events/british-annexation-bengal.md",
+      "evidence": "knowledge/evidence/events/british-annexation-bengal.md"
+    },
+    {
+      "candidate_id": "indian-rebellion-1857-event",
+      "slug": "indian-rebellion-1857",
+      "type": "event",
+      "ku_id": "units/events/indian-rebellion-1857",
+      "card": "knowledge/units/events/indian-rebellion-1857.md",
+      "evidence": "knowledge/evidence/events/indian-rebellion-1857.md"
+    },
+    {
+      "candidate_id": "lord-dalhousie-person",
+      "slug": "lord-dalhousie",
+      "type": "person",
+      "ku_id": "units/persons/lord-dalhousie",
+      "card": "knowledge/units/persons/lord-dalhousie.md",
+      "evidence": "knowledge/evidence/persons/lord-dalhousie.md"
+    },
+    {
+      "candidate_id": "indian-railway-expansion-event",
+      "slug": "indian-railway-expansion",
+      "type": "event",
+      "ku_id": "units/events/indian-railway-expansion",
+      "card": "knowledge/units/events/indian-railway-expansion.md",
+      "evidence": "knowledge/evidence/events/indian-railway-expansion.md"
+    },
+    {
+      "candidate_id": "double-decker-carriage-work",
+      "slug": "double-decker-carriage",
+      "type": "work",
+      "ku_id": "units/works/double-decker-carriage",
+      "card": "knowledge/units/works/double-decker-carriage.md",
+      "evidence": "knowledge/evidence/works/double-decker-carriage.md"
+    },
+    {
+      "candidate_id": "railway-coach-color-coding-term",
+      "slug": "railway-coach-color-coding",
+      "type": "term",
+      "ku_id": "units/terms/railway-coach-color-coding",
+      "card": "knowledge/units/terms/railway-coach-color-coding.md",
+      "evidence": "knowledge/evidence/terms/railway-coach-color-coding.md"
+    },
+    {
+      "candidate_id": "indian-de-industrialization-term",
+      "slug": "indian-de-industrialization",
+      "type": "term",
+      "ku_id": "units/terms/indian-de-industrialization",
+      "card": "knowledge/units/terms/indian-de-industrialization.md",
+      "evidence": "knowledge/evidence/terms/indian-de-industrialization.md"
+    },
+    {
+      "candidate_id": "calcutta-mechanics-institution-institution",
+      "slug": "calcutta-mechanics-institution",
+      "type": "institution",
+      "ku_id": "units/institutions/calcutta-mechanics-institution",
+      "card": "knowledge/units/institutions/calcutta-mechanics-institution.md",
+      "evidence": "knowledge/evidence/institutions/calcutta-mechanics-institution.md"
+    },
+    {
+      "candidate_id": "frederick-corbyn-person",
+      "slug": "frederick-corbyn",
+      "type": "person",
+      "ku_id": "units/persons/frederick-corbyn",
+      "card": "knowledge/units/persons/frederick-corbyn.md",
+      "evidence": "knowledge/evidence/persons/frederick-corbyn.md"
+    },
+    {
+      "candidate_id": "madras-hunter-schools-institution",
+      "slug": "madras-hunter-schools",
+      "type": "institution",
+      "ku_id": "units/institutions/madras-hunter-schools",
+      "card": "knowledge/units/institutions/madras-hunter-schools.md",
+      "evidence": "knowledge/evidence/institutions/madras-hunter-schools.md"
+    },
+    {
+      "candidate_id": "alexander-hunter-person",
+      "slug": "alexander-hunter",
+      "type": "person",
+      "ku_id": "units/persons/alexander-hunter",
+      "card": "knowledge/units/persons/alexander-hunter.md",
+      "evidence": "knowledge/evidence/persons/alexander-hunter.md"
+    },
+    {
+      "candidate_id": "raw-products-of-india-publication",
+      "slug": "raw-products-of-india",
+      "type": "publication",
+      "ku_id": "units/publications/raw-products-of-india",
+      "card": "knowledge/units/publications/raw-products-of-india.md",
+      "evidence": "knowledge/evidence/publications/raw-products-of-india.md"
+    },
+    {
+      "candidate_id": "sir-jj-school-of-art-institution",
+      "slug": "sir-jj-school-of-art",
+      "type": "institution",
+      "ku_id": "units/institutions/sir-jj-school-of-art",
+      "card": "knowledge/units/institutions/sir-jj-school-of-art.md",
+      "evidence": "knowledge/evidence/institutions/sir-jj-school-of-art.md"
+    },
+    {
+      "candidate_id": "jamshedji-jijibhai-person",
+      "slug": "jamshedji-jijibhai",
+      "type": "person",
+      "ku_id": "units/persons/jamshedji-jijibhai",
+      "card": "knowledge/units/persons/jamshedji-jijibhai.md",
+      "evidence": "knowledge/evidence/persons/jamshedji-jijibhai.md"
+    },
+    {
+      "candidate_id": "john-lockwood-kipling-person",
+      "slug": "john-lockwood-kipling",
+      "type": "person",
+      "ku_id": "units/persons/john-lockwood-kipling",
+      "card": "knowledge/units/persons/john-lockwood-kipling.md",
+      "evidence": "knowledge/evidence/persons/john-lockwood-kipling.md"
+    },
+    {
+      "candidate_id": "mayo-school-of-arts-institution",
+      "slug": "mayo-school-of-arts",
+      "type": "institution",
+      "ku_id": "units/institutions/mayo-school-of-arts",
+      "card": "knowledge/units/institutions/mayo-school-of-arts.md",
+      "evidence": "knowledge/evidence/institutions/mayo-school-of-arts.md"
+    },
+    {
+      "candidate_id": "bhai-ram-singh-person",
+      "slug": "bhai-ram-singh",
+      "type": "person",
+      "ku_id": "units/persons/bhai-ram-singh",
+      "card": "knowledge/units/persons/bhai-ram-singh.md",
+      "evidence": "knowledge/evidence/persons/bhai-ram-singh.md"
+    },
+    {
+      "candidate_id": "osborne-house-durbar-room-work",
+      "slug": "osborne-house-durbar-room",
+      "type": "work",
+      "ku_id": "units/works/osborne-house-durbar-room",
+      "card": "knowledge/units/works/osborne-house-durbar-room.md",
+      "evidence": "knowledge/evidence/works/osborne-house-durbar-room.md"
+    },
+    {
+      "candidate_id": "journal-of-indian-art-publication",
+      "slug": "journal-of-indian-art",
+      "type": "publication",
+      "ku_id": "units/publications/journal-of-indian-art",
+      "card": "knowledge/units/publications/journal-of-indian-art.md",
+      "evidence": "knowledge/evidence/publications/journal-of-indian-art.md"
+    },
+    {
+      "candidate_id": "george-birdwood-person",
+      "slug": "george-birdwood",
+      "type": "person",
+      "ku_id": "units/persons/george-birdwood",
+      "card": "knowledge/units/persons/george-birdwood.md",
+      "evidence": "knowledge/evidence/persons/george-birdwood.md"
+    },
+    {
+      "candidate_id": "industrial-arts-of-india-publication",
+      "slug": "industrial-arts-of-india",
+      "type": "publication",
+      "ku_id": "units/publications/industrial-arts-of-india",
+      "card": "knowledge/units/publications/industrial-arts-of-india.md",
+      "evidence": "knowledge/evidence/publications/industrial-arts-of-india.md"
+    },
+    {
+      "candidate_id": "jaipur-school-of-art-institution",
+      "slug": "jaipur-school-of-art",
+      "type": "institution",
+      "ku_id": "units/institutions/jaipur-school-of-art",
+      "card": "knowledge/units/institutions/jaipur-school-of-art.md",
+      "evidence": "knowledge/evidence/institutions/jaipur-school-of-art.md"
+    },
+    {
+      "candidate_id": "madho-singh-ii-person",
+      "slug": "madho-singh-ii",
+      "type": "person",
+      "ku_id": "units/persons/madho-singh-ii",
+      "card": "knowledge/units/persons/madho-singh-ii.md",
+      "evidence": "knowledge/evidence/persons/madho-singh-ii.md"
+    },
+    {
+      "candidate_id": "koftgari-procedure",
+      "slug": "koftgari",
+      "type": "procedure",
+      "ku_id": "units/procedures/koftgari",
+      "card": "knowledge/units/procedures/koftgari.md",
+      "evidence": "knowledge/evidence/procedures/koftgari.md"
+    },
+    {
+      "candidate_id": "jaipur-exhibition-1883-event",
+      "slug": "jaipur-exhibition-1883",
+      "type": "event",
+      "ku_id": "units/events/jaipur-exhibition-1883",
+      "card": "knowledge/units/events/jaipur-exhibition-1883.md",
+      "evidence": "knowledge/evidence/events/jaipur-exhibition-1883.md"
+    },
+    {
+      "candidate_id": "thomas-holbein-hendley-person",
+      "slug": "thomas-holbein-hendley",
+      "type": "person",
+      "ku_id": "units/persons/thomas-holbein-hendley",
+      "card": "knowledge/units/persons/thomas-holbein-hendley.md",
+      "evidence": "knowledge/evidence/persons/thomas-holbein-hendley.md"
+    },
+    {
+      "candidate_id": "colonial-exhibition-london-1886-event",
+      "slug": "colonial-exhibition-london-1886",
+      "type": "event",
+      "ku_id": "units/events/colonial-exhibition-london-1886",
+      "card": "knowledge/units/events/colonial-exhibition-london-1886.md",
+      "evidence": "knowledge/evidence/events/colonial-exhibition-london-1886.md"
+    },
+    {
+      "candidate_id": "gwalior-gateway-work",
+      "slug": "gwalior-gateway",
+      "type": "work",
+      "ku_id": "units/works/gwalior-gateway",
+      "card": "knowledge/units/works/gwalior-gateway.md",
+      "evidence": "knowledge/evidence/works/gwalior-gateway.md"
+    },
+    {
+      "candidate_id": "ranade-person",
+      "slug": "ranade",
+      "type": "person",
+      "ku_id": "units/persons/ranade",
+      "card": "knowledge/units/persons/ranade.md",
+      "evidence": "knowledge/evidence/persons/ranade.md"
+    },
+    {
+      "candidate_id": "swadeshi-term",
+      "slug": "swadeshi",
+      "type": "term",
+      "ku_id": "units/terms/swadeshi",
+      "card": "knowledge/units/terms/swadeshi.md",
+      "evidence": "knowledge/evidence/terms/swadeshi.md"
+    },
+    {
+      "candidate_id": "pramathanath-bose-person",
+      "slug": "pramathanath-bose",
+      "type": "person",
+      "ku_id": "units/persons/pramathanath-bose",
+      "card": "knowledge/units/persons/pramathanath-bose.md",
+      "evidence": "knowledge/evidence/persons/pramathanath-bose.md"
+    },
+    {
+      "candidate_id": "science-industries-term",
+      "slug": "science-industries",
+      "type": "term",
+      "ku_id": "units/terms/science-industries",
+      "card": "knowledge/units/terms/science-industries.md",
+      "evidence": "knowledge/evidence/terms/science-industries.md"
+    },
+    {
+      "candidate_id": "indian-industrial-association-institution",
+      "slug": "indian-industrial-association",
+      "type": "institution",
+      "ku_id": "units/institutions/indian-industrial-association",
+      "card": "knowledge/units/institutions/indian-industrial-association.md",
+      "evidence": "knowledge/evidence/institutions/indian-industrial-association.md"
+    },
+    {
+      "candidate_id": "indian-national-congress-institution",
+      "slug": "indian-national-congress",
+      "type": "institution",
+      "ku_id": "units/institutions/indian-national-congress",
+      "card": "knowledge/units/institutions/indian-national-congress.md",
+      "evidence": "knowledge/evidence/institutions/indian-national-congress.md"
+    },
+    {
+      "candidate_id": "dadabhai-naoroji-person",
+      "slug": "dadabhai-naoroji",
+      "type": "person",
+      "ku_id": "units/persons/dadabhai-naoroji",
+      "card": "knowledge/units/persons/dadabhai-naoroji.md",
+      "evidence": "knowledge/evidence/persons/dadabhai-naoroji.md"
+    },
+    {
+      "candidate_id": "bengal-gazette-publication",
+      "slug": "bengal-gazette",
+      "type": "publication",
+      "ku_id": "units/publications/bengal-gazette",
+      "card": "knowledge/units/publications/bengal-gazette.md",
+      "evidence": "knowledge/evidence/publications/bengal-gazette.md"
+    },
+    {
+      "candidate_id": "charles-wilkins-person",
+      "slug": "charles-wilkins",
+      "type": "person",
+      "ku_id": "units/persons/charles-wilkins",
+      "card": "knowledge/units/persons/charles-wilkins.md",
+      "evidence": "knowledge/evidence/persons/charles-wilkins.md"
+    },
+    {
+      "candidate_id": "panchanan-karmakar-person",
+      "slug": "panchanan-karmakar",
+      "type": "person",
+      "ku_id": "units/persons/panchanan-karmakar",
+      "card": "knowledge/units/persons/panchanan-karmakar.md",
+      "evidence": "knowledge/evidence/persons/panchanan-karmakar.md"
+    },
+    {
+      "candidate_id": "bengali-grammar-work",
+      "slug": "bengali-grammar",
+      "type": "work",
+      "ku_id": "units/works/bengali-grammar",
+      "card": "knowledge/units/works/bengali-grammar.md",
+      "evidence": "knowledge/evidence/works/bengali-grammar.md"
+    },
+    {
+      "candidate_id": "serampore-mission-press-institution",
+      "slug": "serampore-mission-press",
+      "type": "institution",
+      "ku_id": "units/institutions/serampore-mission-press",
+      "card": "knowledge/units/institutions/serampore-mission-press.md",
+      "evidence": "knowledge/evidence/institutions/serampore-mission-press.md"
+    },
+    {
+      "candidate_id": "william-carey-person",
+      "slug": "william-carey",
+      "type": "person",
+      "ku_id": "units/persons/william-carey",
+      "card": "knowledge/units/persons/william-carey.md",
+      "evidence": "knowledge/evidence/persons/william-carey.md"
+    },
+    {
+      "candidate_id": "annada-prasad-bagchi-person",
+      "slug": "annada-prasad-bagchi",
+      "type": "person",
+      "ku_id": "units/persons/annada-prasad-bagchi",
+      "card": "knowledge/units/persons/annada-prasad-bagchi.md",
+      "evidence": "knowledge/evidence/persons/annada-prasad-bagchi.md"
+    },
+    {
+      "candidate_id": "calcutta-art-studio-institution",
+      "slug": "calcutta-art-studio",
+      "type": "institution",
+      "ku_id": "units/institutions/calcutta-art-studio",
+      "card": "knowledge/units/institutions/calcutta-art-studio.md",
+      "evidence": "knowledge/evidence/institutions/calcutta-art-studio.md"
+    },
+    {
+      "candidate_id": "raja-ravi-varma-person",
+      "slug": "raja-ravi-varma",
+      "type": "person",
+      "ku_id": "units/persons/raja-ravi-varma",
+      "card": "knowledge/units/persons/raja-ravi-varma.md",
+      "evidence": "knowledge/evidence/persons/raja-ravi-varma.md"
+    },
+    {
+      "candidate_id": "ravi-varma-press-institution",
+      "slug": "ravi-varma-press",
+      "type": "institution",
+      "ku_id": "units/institutions/ravi-varma-press",
+      "card": "knowledge/units/institutions/ravi-varma-press.md",
+      "evidence": "knowledge/evidence/institutions/ravi-varma-press.md"
+    },
+    {
+      "candidate_id": "birth-of-shakuntala-work",
+      "slug": "birth-of-shakuntala",
+      "type": "work",
+      "ku_id": "units/works/birth-of-shakuntala",
+      "card": "knowledge/units/works/birth-of-shakuntala.md",
+      "evidence": "knowledge/evidence/works/birth-of-shakuntala.md"
+    },
+    {
+      "candidate_id": "delhi-sketchbook-publication",
+      "slug": "delhi-sketchbook",
+      "type": "publication",
+      "ku_id": "units/publications/delhi-sketchbook",
+      "card": "knowledge/units/publications/delhi-sketchbook.md",
+      "evidence": "knowledge/evidence/publications/delhi-sketchbook.md"
+    },
+    {
+      "candidate_id": "basantak-publication",
+      "slug": "basantak",
+      "type": "publication",
+      "ku_id": "units/publications/basantak",
+      "card": "knowledge/units/publications/basantak.md",
+      "evidence": "knowledge/evidence/publications/basantak.md"
+    },
+    {
+      "candidate_id": "scramble-for-africa-event",
+      "slug": "scramble-for-africa",
+      "type": "event",
+      "ku_id": "units/events/scramble-for-africa",
+      "card": "knowledge/units/events/scramble-for-africa.md",
+      "evidence": "knowledge/evidence/events/scramble-for-africa.md"
+    },
+    {
+      "candidate_id": "richard-jordan-gatling-person",
+      "slug": "richard-jordan-gatling",
+      "type": "person",
+      "ku_id": "units/persons/richard-jordan-gatling",
+      "card": "knowledge/units/persons/richard-jordan-gatling.md",
+      "evidence": "knowledge/evidence/persons/richard-jordan-gatling.md"
+    },
+    {
+      "candidate_id": "gatling-gun-work",
+      "slug": "gatling-gun",
+      "type": "work",
+      "ku_id": "units/works/gatling-gun",
+      "card": "knowledge/units/works/gatling-gun.md",
+      "evidence": "knowledge/evidence/works/gatling-gun.md"
+    },
+    {
+      "candidate_id": "hiram-maxim-person",
+      "slug": "hiram-maxim",
+      "type": "person",
+      "ku_id": "units/persons/hiram-maxim",
+      "card": "knowledge/units/persons/hiram-maxim.md",
+      "evidence": "knowledge/evidence/persons/hiram-maxim.md"
+    },
+    {
+      "candidate_id": "maxim-gun-work",
+      "slug": "maxim-gun",
+      "type": "work",
+      "ku_id": "units/works/maxim-gun",
+      "card": "knowledge/units/works/maxim-gun.md",
+      "evidence": "knowledge/evidence/works/maxim-gun.md"
+    },
+    {
+      "candidate_id": "sudan-campaign-1898-event",
+      "slug": "sudan-campaign-1898",
+      "type": "event",
+      "ku_id": "units/events/sudan-campaign-1898",
+      "card": "knowledge/units/events/sudan-campaign-1898.md",
+      "evidence": "knowledge/evidence/events/sudan-campaign-1898.md"
+    },
+    {
+      "candidate_id": "african-household-crafts-culture",
+      "slug": "african-household-crafts",
+      "type": "culture",
+      "ku_id": "units/cultures/african-household-crafts",
+      "card": "knowledge/units/cultures/african-household-crafts.md",
+      "evidence": "knowledge/evidence/cultures/african-household-crafts.md"
+    },
+    {
+      "candidate_id": "dan-gun-term",
+      "slug": "dan-gun",
+      "type": "term",
+      "ku_id": "units/terms/dan-gun",
+      "card": "knowledge/units/terms/dan-gun.md",
+      "evidence": "knowledge/evidence/terms/dan-gun.md"
+    },
+    {
+      "candidate_id": "cape-colony-history-event",
+      "slug": "cape-colony-history",
+      "type": "event",
+      "ku_id": "units/events/cape-colony-history",
+      "card": "knowledge/units/events/cape-colony-history.md",
+      "evidence": "knowledge/evidence/events/cape-colony-history.md"
+    },
+    {
+      "candidate_id": "south-africa-union-1910-event",
+      "slug": "south-africa-union-1910",
+      "type": "event",
+      "ku_id": "units/events/south-africa-union-1910",
+      "card": "knowledge/units/events/south-africa-union-1910.md",
+      "evidence": "knowledge/evidence/events/south-africa-union-1910.md"
+    },
+    {
+      "candidate_id": "cecil-rhodes-person",
+      "slug": "cecil-rhodes",
+      "type": "person",
+      "ku_id": "units/persons/cecil-rhodes",
+      "card": "knowledge/units/persons/cecil-rhodes.md",
+      "evidence": "knowledge/evidence/persons/cecil-rhodes.md"
+    },
+    {
+      "candidate_id": "de-beers-institution",
+      "slug": "de-beers",
+      "type": "institution",
+      "ku_id": "units/institutions/de-beers",
+      "card": "knowledge/units/institutions/de-beers.md",
+      "evidence": "knowledge/evidence/institutions/de-beers.md"
+    },
+    {
+      "candidate_id": "pears-sudan-ad-work",
+      "slug": "pears-sudan-ad",
+      "type": "work",
+      "ku_id": "units/works/pears-sudan-ad",
+      "card": "knowledge/units/works/pears-sudan-ad.md",
+      "evidence": "knowledge/evidence/works/pears-sudan-ad.md"
+    },
+    {
+      "candidate_id": "bamba-shoe-polish-work",
+      "slug": "bamba-shoe-polish",
+      "type": "work",
+      "ku_id": "units/works/bamba-shoe-polish",
+      "card": "knowledge/units/works/bamba-shoe-polish.md",
+      "evidence": "knowledge/evidence/works/bamba-shoe-polish.md"
+    },
+    {
+      "candidate_id": "folies-bergere-zulu-poster-work",
+      "slug": "folies-bergere-zulu-poster",
+      "type": "work",
+      "ku_id": "units/works/folies-bergere-zulu-poster",
+      "card": "knowledge/units/works/folies-bergere-zulu-poster.md",
+      "evidence": "knowledge/evidence/works/folies-bergere-zulu-poster.md"
+    },
+    {
+      "candidate_id": "french-invasion-vietnam-event",
+      "slug": "french-invasion-vietnam",
+      "type": "event",
+      "ku_id": "units/events/french-invasion-vietnam",
+      "card": "knowledge/units/events/french-invasion-vietnam.md",
+      "evidence": "knowledge/evidence/events/french-invasion-vietnam.md"
+    },
+    {
+      "candidate_id": "paul-doumer-person",
+      "slug": "paul-doumer",
+      "type": "person",
+      "ku_id": "units/persons/paul-doumer",
+      "card": "knowledge/units/persons/paul-doumer.md",
+      "evidence": "knowledge/evidence/persons/paul-doumer.md"
+    },
+    {
+      "candidate_id": "hanoi-expo-1902-event",
+      "slug": "hanoi-expo-1902",
+      "type": "event",
+      "ku_id": "units/events/hanoi-expo-1902",
+      "card": "knowledge/units/events/hanoi-expo-1902.md",
+      "evidence": "knowledge/evidence/events/hanoi-expo-1902.md"
+    },
+    {
+      "candidate_id": "clementine-helene-dufau-person",
+      "slug": "clementine-helene-dufau",
+      "type": "person",
+      "ku_id": "units/persons/clementine-helene-dufau",
+      "card": "knowledge/units/persons/clementine-helene-dufau.md",
+      "evidence": "knowledge/evidence/persons/clementine-helene-dufau.md"
+    },
+    {
+      "candidate_id": "cultivation-system-term",
+      "slug": "cultivation-system",
+      "type": "term",
+      "ku_id": "units/terms/cultivation-system",
+      "card": "knowledge/units/terms/cultivation-system.md",
+      "evidence": "knowledge/evidence/terms/cultivation-system.md"
+    },
+    {
+      "candidate_id": "javanese-court-crafts-culture",
+      "slug": "javanese-court-crafts",
+      "type": "culture",
+      "ku_id": "units/cultures/javanese-court-crafts",
+      "card": "knowledge/units/cultures/javanese-court-crafts.md",
+      "evidence": "knowledge/evidence/cultures/javanese-court-crafts.md"
+    },
+    {
+      "candidate_id": "colonial-expo-semarang-1914-event",
+      "slug": "colonial-expo-semarang-1914",
+      "type": "event",
+      "ku_id": "units/events/colonial-expo-semarang-1914",
+      "card": "knowledge/units/events/colonial-expo-semarang-1914.md",
+      "evidence": "knowledge/evidence/events/colonial-expo-semarang-1914.md"
+    },
+    {
+      "candidate_id": "albert-pieter-hahn-person",
+      "slug": "albert-pieter-hahn",
+      "type": "person",
+      "ku_id": "units/persons/albert-pieter-hahn",
+      "card": "knowledge/units/persons/albert-pieter-hahn.md",
+      "evidence": "knowledge/evidence/persons/albert-pieter-hahn.md"
+    },
+    {
+      "candidate_id": "siam-polity",
+      "slug": "siam",
+      "type": "polity",
+      "ku_id": "units/polities/siam",
+      "card": "knowledge/units/polities/siam.md",
+      "evidence": "knowledge/evidence/polities/siam.md"
+    },
+    {
+      "candidate_id": "thai-grammar-printing-work",
+      "slug": "thai-grammar-printing",
+      "type": "work",
+      "ku_id": "units/works/thai-grammar-printing",
+      "card": "knowledge/units/works/thai-grammar-printing.md",
+      "evidence": "knowledge/evidence/works/thai-grammar-printing.md"
+    },
+    {
+      "candidate_id": "dan-beach-bradley-person",
+      "slug": "dan-beach-bradley",
+      "type": "person",
+      "ku_id": "units/persons/dan-beach-bradley",
+      "card": "knowledge/units/persons/dan-beach-bradley.md",
+      "evidence": "knowledge/evidence/persons/dan-beach-bradley.md"
+    },
+    {
+      "candidate_id": "bangkok-recorder-publication",
+      "slug": "bangkok-recorder",
+      "type": "publication",
+      "ku_id": "units/publications/bangkok-recorder",
+      "card": "knowledge/units/publications/bangkok-recorder.md",
+      "evidence": "knowledge/evidence/publications/bangkok-recorder.md"
+    },
+    {
+      "candidate_id": "king-mongkut-person",
+      "slug": "king-mongkut",
+      "type": "person",
+      "ku_id": "units/persons/king-mongkut",
+      "card": "knowledge/units/persons/king-mongkut.md",
+      "evidence": "knowledge/evidence/persons/king-mongkut.md"
+    },
+    {
+      "candidate_id": "royal-gazette-publication",
+      "slug": "royal-gazette",
+      "type": "publication",
+      "ku_id": "units/publications/royal-gazette",
+      "card": "knowledge/units/publications/royal-gazette.md",
+      "evidence": "knowledge/evidence/publications/royal-gazette.md"
+    },
+    {
+      "candidate_id": "poulain-chocolate-card-work",
+      "slug": "poulain-chocolate-card",
+      "type": "work",
+      "ku_id": "units/works/poulain-chocolate-card",
+      "card": "knowledge/units/works/poulain-chocolate-card.md",
+      "evidence": "knowledge/evidence/works/poulain-chocolate-card.md"
+    },
+    {
+      "candidate_id": "auerbach-great-exhibition-1851-publication",
+      "slug": "auerbach-great-exhibition-1851",
+      "type": "publication",
+      "ku_id": "units/publications/auerbach-great-exhibition-1851",
+      "card": "knowledge/units/publications/auerbach-great-exhibition-1851.md",
+      "evidence": "knowledge/evidence/publications/auerbach-great-exhibition-1851.md"
+    },
+    {
+      "candidate_id": "bachollet-negri-pub-publication",
+      "slug": "bachollet-negri-pub",
+      "type": "publication",
+      "ku_id": "units/publications/bachollet-negri-pub",
+      "card": "knowledge/units/publications/bachollet-negri-pub.md",
+      "evidence": "knowledge/evidence/publications/bachollet-negri-pub.md"
+    },
+    {
+      "candidate_id": "greenhalgh-ephemeral-vistas-publication",
+      "slug": "greenhalgh-ephemeral-vistas",
+      "type": "publication",
+      "ku_id": "units/publications/greenhalgh-ephemeral-vistas",
+      "card": "knowledge/units/publications/greenhalgh-ephemeral-vistas.md",
+      "evidence": "knowledge/evidence/publications/greenhalgh-ephemeral-vistas.md"
+    },
+    {
+      "candidate_id": "hobsbawm-industry-and-empire-publication",
+      "slug": "hobsbawm-industry-and-empire",
+      "type": "publication",
+      "ku_id": "units/publications/hobsbawm-industry-and-empire",
+      "card": "knowledge/units/publications/hobsbawm-industry-and-empire.md",
+      "evidence": "knowledge/evidence/publications/hobsbawm-industry-and-empire.md"
+    },
+    {
+      "candidate_id": "hoffenberg-empire-on-display-publication",
+      "slug": "hoffenberg-empire-on-display",
+      "type": "publication",
+      "ku_id": "units/publications/hoffenberg-empire-on-display",
+      "card": "knowledge/units/publications/hoffenberg-empire-on-display.md",
+      "evidence": "knowledge/evidence/publications/hoffenberg-empire-on-display.md"
+    },
+    {
+      "candidate_id": "obrien-railways-western-europe-publication",
+      "slug": "obrien-railways-western-europe",
+      "type": "publication",
+      "ku_id": "units/publications/obrien-railways-western-europe",
+      "card": "knowledge/units/publications/obrien-railways-western-europe.md",
+      "evidence": "knowledge/evidence/publications/obrien-railways-western-europe.md"
+    },
+    {
+      "candidate_id": "purbrick-great-exhibition-1851-essays-publication",
+      "slug": "purbrick-great-exhibition-1851-essays",
+      "type": "publication",
+      "ku_id": "units/publications/purbrick-great-exhibition-1851-essays",
+      "card": "knowledge/units/publications/purbrick-great-exhibition-1851-essays.md",
+      "evidence": "knowledge/evidence/publications/purbrick-great-exhibition-1851-essays.md"
+    },
+    {
+      "candidate_id": "richards-commodity-culture-publication",
+      "slug": "richards-commodity-culture",
+      "type": "publication",
+      "ku_id": "units/publications/richards-commodity-culture",
+      "card": "knowledge/units/publications/richards-commodity-culture.md",
+      "evidence": "knowledge/evidence/publications/richards-commodity-culture.md"
+    },
+    {
+      "candidate_id": "chandra-economic-nationalism-india-publication",
+      "slug": "chandra-economic-nationalism-india",
+      "type": "publication",
+      "ku_id": "units/publications/chandra-economic-nationalism-india",
+      "card": "knowledge/units/publications/chandra-economic-nationalism-india.md",
+      "evidence": "knowledge/evidence/publications/chandra-economic-nationalism-india.md"
+    },
+    {
+      "candidate_id": "deschweinitz-rise-fall-british-india-publication",
+      "slug": "deschweinitz-rise-fall-british-india",
+      "type": "publication",
+      "ku_id": "units/publications/deschweinitz-rise-fall-british-india",
+      "card": "knowledge/units/publications/deschweinitz-rise-fall-british-india.md",
+      "evidence": "knowledge/evidence/publications/deschweinitz-rise-fall-british-india.md"
+    },
+    {
+      "candidate_id": "ghosh-power-in-print-publication",
+      "slug": "ghosh-power-in-print",
+      "type": "publication",
+      "ku_id": "units/publications/ghosh-power-in-print",
+      "card": "knowledge/units/publications/ghosh-power-in-print.md",
+      "evidence": "knowledge/evidence/publications/ghosh-power-in-print.md"
+    },
+    {
+      "candidate_id": "guha-thakurta-new-indian-art-publication",
+      "slug": "guha-thakurta-new-indian-art",
+      "type": "publication",
+      "ku_id": "units/publications/guha-thakurta-new-indian-art",
+      "card": "knowledge/units/publications/guha-thakurta-new-indian-art.md",
+      "evidence": "knowledge/evidence/publications/guha-thakurta-new-indian-art.md"
+    },
+    {
+      "candidate_id": "mathur-india-by-design-publication",
+      "slug": "mathur-india-by-design",
+      "type": "publication",
+      "ku_id": "units/publications/mathur-india-by-design",
+      "card": "knowledge/units/publications/mathur-india-by-design.md",
+      "evidence": "knowledge/evidence/publications/mathur-india-by-design.md"
+    },
+    {
+      "candidate_id": "mitter-art-nationalism-colonial-india-publication",
+      "slug": "mitter-art-nationalism-colonial-india",
+      "type": "publication",
+      "ku_id": "units/publications/mitter-art-nationalism-colonial-india",
+      "card": "knowledge/units/publications/mitter-art-nationalism-colonial-india.md",
+      "evidence": "knowledge/evidence/publications/mitter-art-nationalism-colonial-india.md"
+    },
+    {
+      "candidate_id": "mitter-much-maligned-monsters-publication",
+      "slug": "mitter-much-maligned-monsters",
+      "type": "publication",
+      "ku_id": "units/publications/mitter-much-maligned-monsters",
+      "card": "knowledge/units/publications/mitter-much-maligned-monsters.md",
+      "evidence": "knowledge/evidence/publications/mitter-much-maligned-monsters.md"
+    },
+    {
+      "candidate_id": "pinney-photos-of-the-gods-publication",
+      "slug": "pinney-photos-of-the-gods",
+      "type": "publication",
+      "ku_id": "units/publications/pinney-photos-of-the-gods",
+      "card": "knowledge/units/publications/pinney-photos-of-the-gods.md",
+      "evidence": "knowledge/evidence/publications/pinney-photos-of-the-gods.md"
+    },
+    {
+      "candidate_id": "sarkar-swadeshi-movement-bengal-publication",
+      "slug": "sarkar-swadeshi-movement-bengal",
+      "type": "publication",
+      "ku_id": "units/publications/sarkar-swadeshi-movement-bengal",
+      "card": "knowledge/units/publications/sarkar-swadeshi-movement-bengal.md",
+      "evidence": "knowledge/evidence/publications/sarkar-swadeshi-movement-bengal.md"
+    },
+    {
+      "candidate_id": "sen-economic-policy-development-india-publication",
+      "slug": "sen-economic-policy-development-india",
+      "type": "publication",
+      "ku_id": "units/publications/sen-economic-policy-development-india",
+      "card": "knowledge/units/publications/sen-economic-policy-development-india.md",
+      "evidence": "knowledge/evidence/publications/sen-economic-policy-development-india.md"
+    },
+    {
+      "candidate_id": "austen-african-economic-history-publication",
+      "slug": "austen-african-economic-history",
+      "type": "publication",
+      "ku_id": "units/publications/austen-african-economic-history",
+      "card": "knowledge/units/publications/austen-african-economic-history.md",
+      "evidence": "knowledge/evidence/publications/austen-african-economic-history.md"
+    },
+    {
+      "candidate_id": "munro-africa-international-economy-publication",
+      "slug": "munro-africa-international-economy",
+      "type": "publication",
+      "ku_id": "units/publications/munro-africa-international-economy",
+      "card": "knowledge/units/publications/munro-africa-international-economy.md",
+      "evidence": "knowledge/evidence/publications/munro-africa-international-economy.md"
+    },
+    {
+      "candidate_id": "sieber-african-furniture-household-publication",
+      "slug": "sieber-african-furniture-household",
+      "type": "publication",
+      "ku_id": "units/publications/sieber-african-furniture-household",
+      "card": "knowledge/units/publications/sieber-african-furniture-household.md",
+      "evidence": "knowledge/evidence/publications/sieber-african-furniture-household.md"
+    },
+    {
+      "candidate_id": "bloembergen-colonial-spectacles-publication",
+      "slug": "bloembergen-colonial-spectacles",
+      "type": "publication",
+      "ku_id": "units/publications/bloembergen-colonial-spectacles",
+      "card": "knowledge/units/publications/bloembergen-colonial-spectacles.md",
+      "evidence": "knowledge/evidence/publications/bloembergen-colonial-spectacles.md"
+    },
+    {
+      "candidate_id": "nawigamune-century-thai-graphic-design-publication",
+      "slug": "nawigamune-century-thai-graphic-design",
+      "type": "publication",
+      "ku_id": "units/publications/nawigamune-century-thai-graphic-design",
+      "card": "knowledge/units/publications/nawigamune-century-thai-graphic-design.md",
+      "evidence": "knowledge/evidence/publications/nawigamune-century-thai-graphic-design.md"
+    },
+    {
+      "candidate_id": "levell-reproducing-india-publication",
+      "slug": "levell-reproducing-india",
+      "type": "publication",
+      "ku_id": "units/publications/levell-reproducing-india",
+      "card": "knowledge/units/publications/levell-reproducing-india.md",
+      "evidence": "knowledge/evidence/publications/levell-reproducing-india.md"
+    },
+    {
+      "candidate_id": "spear-south-kensington-gateway-gwalior-publication",
+      "slug": "spear-south-kensington-gateway-gwalior",
+      "type": "publication",
+      "ku_id": "units/publications/spear-south-kensington-gateway-gwalior",
+      "card": "knowledge/units/publications/spear-south-kensington-gateway-gwalior.md",
+      "evidence": "knowledge/evidence/publications/spear-south-kensington-gateway-gwalior.md"
+    },
+    {
+      "candidate_id": "tillotson-jaipur-exhibition-1883-publication",
+      "slug": "tillotson-jaipur-exhibition-1883",
+      "type": "publication",
+      "ku_id": "units/publications/tillotson-jaipur-exhibition-1883",
+      "card": "knowledge/units/publications/tillotson-jaipur-exhibition-1883.md",
+      "evidence": "knowledge/evidence/publications/tillotson-jaipur-exhibition-1883.md"
+    },
+    {
+      "candidate_id": "roy-typography-in-bengal-publication",
+      "slug": "roy-typography-in-bengal",
+      "type": "publication",
+      "ku_id": "units/publications/roy-typography-in-bengal",
+      "card": "knowledge/units/publications/roy-typography-in-bengal.md",
+      "evidence": "knowledge/evidence/publications/roy-typography-in-bengal.md"
+    }
+  ]
+}

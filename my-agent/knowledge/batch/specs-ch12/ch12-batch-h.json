@@ -1,0 +1,1009 @@
+{
+  "batch": "ch12-h",
+  "cards": [
+    {
+      "slug": "mackintosh-grid",
+      "candidate_id": "mackintosh-grid-term",
+      "type": "term",
+      "title": "方格子",
+      "name_en": "grid / square motif",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L298、L307、L309",
+      "location": "第12章，`## · 苏格兰`第四段（跨图注）、第五段",
+      "sentence_summary": "麦金托什因其而闻名的方格子；源文记其被维也纳人以同样的热情接纳，并在希尔住宅梯背椅上延续。",
+      "description_zh": "L298 作「对于麦金托什因其而闻名的方格子，也被维」于行末断行，L307 行首接「也纳人以同样的热情接纳」——两句之间插入了 L300 图片、L304 图 12.14 图注与 L307 行首版权信息，属版面切裂，「维也纳人」按行内逐字取引文、不代补。L309 又记希尔住宅卧室的「网格梯背椅（图12.15）」。[S1，L298、L307、L309]",
+      "description_en": "The square grid for which Mackintosh is known, said to have been taken up with equal enthusiasm in Vienna; it recurs in the ladder-back chair at Hill House. The word 'Viennese' is split across a figure break in the source.",
+      "source_context": "与 A 批 `whiplash-line`（鞭形线）构成新艺术两种基本图案的对照；图注插入是本段最大版面异常。",
+      "gaps": "源文未给方格子的形式定义、比例与提出年份；L298/L307 之间句子被图注切断。",
+      "confidence": "high",
+      "relations_note": "与 `haus-eines-kunstfreundes`、`ladder-back-chair`、`charles-rennie-mackintosh`（跨章复用）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "方格子",
+          "span": "L298",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "对于麦金托什因其而闻名的方格子"
+        },
+        {
+          "name": "definition",
+          "value": "麦金托什因其而闻名的方格子",
+          "span": "L298",
+          "claim": "源文给出归属。",
+          "scope": "basic_fact",
+          "quote": "对于麦金托什因其而闻名的方格子"
+        },
+        {
+          "name": "historical_context",
+          "value": "也被维也纳人以同样的热情接纳（L298 行末「维」+ L307 行首「也纳人」跨行拼合）",
+          "span": "L307",
+          "claim": "源文给出传播；跨行拼合写进 claim。",
+          "scope": "source_claim",
+          "quote": "也纳人以同样的热情接纳"
+        },
+        {
+          "name": "applications",
+          "value": "卧室的网格梯背椅（图12.15）",
+          "span": "L309",
+          "claim": "源文给出应用实例。",
+          "scope": "source_claim",
+          "quote": "包括卧室的网格梯背椅（图12.15）"
+        },
+        {
+          "name": "scope_note",
+          "value": "源文未给方格子的形式定义与比例",
+          "span": "L298",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "方格子"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L298 行末「也被维」与 L307 行首「也纳人」之间插入 L300 图片、L304 图 12.14 图注与 L307 行首版权信息；按行内逐字取引文，不代补「维也纳人」",
+          "span": "L298",
+          "claim": "编辑处置说明：版面切裂。",
+          "scope": "source_claim",
+          "quote": "对于麦金托什因其而闻名的方格子，也被维"
+        }
+      ]
+    },
+    {
+      "slug": "celtic-mythology",
+      "candidate_id": "celtic-mythology-culture",
+      "type": "culture",
+      "title": "凯尔特神话",
+      "name_en": "Celtic mythology",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L307",
+      "location": "第12章，`## · 苏格兰`第四段（跨图注后）",
+      "sentence_summary": "玛格丽特·麦克唐纳视觉形式的参考来源之一；与象征主义绘画、日本艺术、比亚兹莱图画并列。",
+      "description_zh": "源文括注「凯尔特神话（Celtic mythology）」，说玛格丽特「在她的作品中显示出了一种更为神秘和折中的情感，她的视觉形式参考了包括凯尔特神话（Celtic mythology）、象征主义绘画、日本艺术和奥博利·比亚兹莱的图画」。仅列名，未展开。[S1，L307]",
+      "description_en": "Celtic mythology, one of the visual sources of Margaret Macdonald's more mystical and eclectic work, listed alongside Symbolist painting, Japanese art and Beardsley's drawings.",
+      "source_context": "L307 玛格丽特「更为神秘和折中的情感」的四项参考之一。",
+      "gaps": "源文未给神话内容、具体作品与年代。",
+      "confidence": "medium",
+      "relations_note": "与 `japanese-art`、`margaret-macdonald`（G 批）、`symbolism`（A 批复用）、`aubrey-beardsley`（跨章复用）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Celtic mythology",
+          "span": "L307",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Celtic mythology"
+        },
+        {
+          "name": "term_zh",
+          "value": "凯尔特神话",
+          "span": "L307",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "包括凯尔特神话（Celtic mythology）"
+        },
+        {
+          "name": "definition",
+          "value": "玛格丽特·麦克唐纳视觉形式的参考来源之一",
+          "span": "L307",
+          "claim": "由「参考了包括」归纳。",
+          "scope": "basic_fact",
+          "quote": "她的视觉形式参考了包括凯尔特神话（Celtic mythology）、象征主义绘画、日本艺术和奥博利·比亚兹莱的图画"
+        },
+        {
+          "name": "historical_context",
+          "value": "在她的作品中显示出了一种更为神秘和折中的情感",
+          "span": "L307",
+          "claim": "源文给出情感基调。",
+          "scope": "source_claim",
+          "quote": "在她的作品中显示出了一种更为神秘和折中的情感"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名，未给神话内容、具体作品与年代",
+          "span": "L307",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Celtic mythology"
+        }
+      ]
+    },
+    {
+      "slug": "japanese-art",
+      "candidate_id": "japanese-art-culture",
+      "type": "culture",
+      "title": "日本艺术",
+      "name_en": "Japanese art",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L307",
+      "location": "第12章，`## · 苏格兰`第四段（跨图注后）",
+      "sentence_summary": "玛格丽特·麦克唐纳视觉形式的参考来源之一；与凯尔特神话、象征主义绘画、比亚兹莱图画并列。",
+      "description_zh": "源文在「她的视觉形式参考了包括凯尔特神话（Celtic mythology）、象征主义绘画、日本艺术和奥博利·比亚兹莱的图画」一句中列出「日本艺术」，仅列名，未展开。[S1，L307]",
+      "description_en": "Japanese art, listed as one of the visual sources of Margaret Macdonald's work alongside Celtic mythology, Symbolist painting and Beardsley.",
+      "source_context": "L307 四项参考之一；源文未给英文原名，本卡 en 字段按通行译名标注，不冒充源文括注。",
+      "gaps": "源文未给具体作品、流派、年代与传入路径；未给英文原名。",
+      "confidence": "medium",
+      "relations_note": "与 `celtic-mythology`、`margaret-macdonald`（G 批）、`symbolism`（A 批复用）、`aubrey-beardsley`（跨章复用）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "日本艺术",
+          "span": "L307",
+          "claim": "源文用语。",
+          "scope": "entity_identity_only",
+          "quote": "象征主义绘画、日本艺术和奥博利·比亚兹莱的图画"
+        },
+        {
+          "name": "definition",
+          "value": "玛格丽特·麦克唐纳视觉形式的参考来源之一",
+          "span": "L307",
+          "claim": "由「参考了包括」归纳。",
+          "scope": "basic_fact",
+          "quote": "她的视觉形式参考了包括凯尔特神话（Celtic mythology）、象征主义绘画、日本艺术和奥博利·比亚兹莱的图画"
+        },
+        {
+          "name": "historical_context",
+          "value": "与凯尔特神话、象征主义绘画、奥博利·比亚兹莱的图画并列",
+          "span": "L307",
+          "claim": "源文给出并列关系。",
+          "scope": "source_claim",
+          "quote": "象征主义绘画、日本艺术和奥博利·比亚兹莱的图画"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品、流派、年代与英文原名，不代补",
+          "span": "L307",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "日本艺术"
+        }
+      ]
+    },
+    {
+      "slug": "haus-eines-kunstfreundes",
+      "candidate_id": "haus-eines-kunstfreundes-work",
+      "type": "work",
+      "title": "艺术爱好者之家",
+      "name_en": "Haus eines Kunstfreundes",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L307、L309",
+      "location": "第12章，`## · 苏格兰`第四段（跨图注后）、第五段",
+      "sentence_summary": "1901 年《室内设计杂志》出版商亚历山大·科赫发起的竞赛项目；音乐室建议结合直线理性与曲线女性形象。",
+      "description_zh": "源文括注「“艺术爱好者之家”（Haus eines Kunstfreundes）」，说「在1901年的竞赛项目…中，麦金托什对于这两种情感的结合很明显」，项目「由达姆施塔特（Darmstadt）的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）的出版商亚历山大·科赫（Alexander Koch, 186C—1939年）发起」。音乐室建议「平衡了直线型垂直元素的强烈理性…室内设计中拉长的托洛普式女人的曲线形象使墙显得优雅」，且「玫瑰图案被嵌入照明灯具中，并以其他形式分布于房间总体设计中」。L309 记「“艺术爱好者之家”中的许多元素被吸收到…“希尔住宅”中」。发起者与设计者信息按 CC-01 不进内容层受监视字段。[S1，L307、L309]",
+      "description_en": "Haus eines Kunstfreundes, the 1901 competition initiated by publisher Alexander Koch; Mackintosh's music-room proposal balanced rectilinear vertical rationality with elongated curving female figures and rose motifs.",
+      "source_context": "把 G 批的「两种情感」（麦金托什的理性与玛格丽特的神秘折中）落到具体竞赛方案。",
+      "gaps": "源文未给竞赛名次、评审、图纸与是否建成；「186C」为源文原有字样。",
+      "confidence": "high",
+      "relations_note": "与 `zeitschrift-fur-innendekoration`、`alexander-koch`、`darmstadt`、`hill-house`、`mackintosh-grid`、`margaret-macdonald`（G 批）、`jan-toorop`（E 批）在文字中互指；「发起」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Haus eines Kunstfreundes",
+          "span": "L307",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Haus eines Kunstfreundes"
+        },
+        {
+          "name": "aliases",
+          "value": "艺术爱好者之家",
+          "span": "L307",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "竞赛项目“艺术爱好者之家”（Haus eines Kunstfreundes）"
+        },
+        {
+          "name": "date",
+          "value": "1901年",
+          "span": "L307",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "在1901年的竞赛项目“艺术爱好者之家”"
+        },
+        {
+          "name": "format",
+          "value": "竞赛项目",
+          "span": "L307",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "的竞赛项目“艺术爱好者之家”"
+        },
+        {
+          "name": "design_analysis",
+          "value": "对于音乐室的建议平衡了直线型垂直元素的强烈理性，这种理性特征在椅背、花架以及支撑着对称式排列的方形设备的照明设备中很明显，室内设计中拉长的托洛普式女人的曲线形象使墙显得优雅",
+          "span": "L307",
+          "claim": "源文给出音乐室方案；设计者写进本字段。",
+          "scope": "source_claim",
+          "quote": "对于音乐室的建议平衡了直线型垂直元素的强烈理性，这种理性特征在椅背、花架以及支撑着对称式排列的方形设备的照明设备中很明显，室内设计中拉长的托洛普式女人的曲线形象使墙显得优雅"
+        },
+        {
+          "name": "visual_features",
+          "value": "玫瑰图案被嵌入照明灯具中，并以其他形式分布于房间总体设计中",
+          "span": "L307",
+          "claim": "源文给出母题分布。",
+          "scope": "source_claim",
+          "quote": "玫瑰图案被嵌入照明灯具中，并以其他形式分布于房间总体设计中"
+        },
+        {
+          "name": "cultural_context",
+          "value": "该项目由达姆施塔特的德国装饰艺术杂志《室内设计杂志》的出版商亚历山大·科赫发起",
+          "span": "L307",
+          "claim": "源文给出发起者；写进本字段，避开受监视字段。",
+          "scope": "basic_fact",
+          "quote": "该项目由达姆施塔特（Darmstadt）的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）的出版商亚历山大·科赫"
+        },
+        {
+          "name": "academic_significance",
+          "value": "麦金托什对于这两种情感的结合很明显；“艺术爱好者之家”中的许多元素被吸收到希尔住宅中",
+          "span": "L307",
+          "claim": "源文给出意义与后续影响。",
+          "scope": "interpretive_claim",
+          "quote": "麦金托什对于这两种情感的结合很明显"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L307 作「托洛普式女人」，与 L266「扬·托岁普」同章异译（见 E 批 jan-toorop）；括注「186C—1939年」为源文原有字样，照录不代改",
+          "span": "L307",
+          "claim": "编辑处置说明：异译与 OCR 错字。",
+          "scope": "source_claim",
+          "quote": "托洛普式女人"
+        }
+      ]
+    },
+    {
+      "slug": "darmstadt",
+      "candidate_id": "darmstadt-place",
+      "type": "place",
+      "title": "达姆施塔特",
+      "name_en": "Darmstadt",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L307",
+      "location": "第12章，`## · 苏格兰`第四段（跨图注后）",
+      "sentence_summary": "德国城市；源文以《室内设计杂志》出版商亚历山大·科赫所在地提及。",
+      "description_zh": "源文括注「达姆施塔特（Darmstadt）的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）的出版商亚历山大·科赫」，是本章唯一一处提及该城。[S1，L307]",
+      "description_en": "Darmstadt, the German city named as the location of the publisher of Zeitschrift für Innendekoration, Alexander Koch.",
+      "source_context": "与 `zeitschrift-fur-innendekoration`、`alexander-koch` 绑定，只作地点锚点。",
+      "gaps": "源文未给地理坐标、行政沿革、人口与艺术家 colonies 等信息。",
+      "confidence": "medium",
+      "relations_note": "与 `zeitschrift-fur-innendekoration`、`alexander-koch`、`haus-eines-kunstfreundes` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "达姆施塔特",
+          "span": "L307",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "由达姆施塔特（Darmstadt）的德国装饰艺术杂志"
+        },
+        {
+          "name": "place_type",
+          "value": "城市（德国）",
+          "span": "L307",
+          "claim": "由「德国装饰艺术杂志」归纳。",
+          "scope": "basic_fact",
+          "quote": "达姆施塔特（Darmstadt）的德国装饰艺术杂志"
+        },
+        {
+          "name": "country",
+          "value": "德国",
+          "span": "L307",
+          "claim": "源文给出国别。",
+          "scope": "basic_fact",
+          "quote": "德国装饰艺术杂志"
+        },
+        {
+          "name": "historical_context",
+          "value": "《室内设计杂志》出版商亚历山大·科赫所在城市",
+          "span": "L307",
+          "claim": "源文给出关联。",
+          "scope": "source_claim",
+          "quote": "该项目由达姆施塔特（Darmstadt）的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）的出版商亚历山大·科赫"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给地理坐标、行政沿革与人口",
+          "span": "L307",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Darmstadt"
+        }
+      ]
+    },
+    {
+      "slug": "zeitschrift-fur-innendekoration",
+      "candidate_id": "zeitschrift-fur-innendekoration-publication",
+      "type": "publication",
+      "title": "《室内设计杂志》",
+      "name_en": "Zeitschrift für Innendekoration",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L307",
+      "location": "第12章，`## · 苏格兰`第四段（跨图注后）",
+      "sentence_summary": "德国装饰艺术杂志；其出版商亚历山大·科赫发起 1901 年「艺术爱好者之家」竞赛项目。",
+      "description_zh": "源文括注「德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）」，并说其出版商亚历山大·科赫发起了 1901 年竞赛项目「艺术爱好者之家」。源文未给创刊年、期号与页数。[S1，L307]",
+      "description_en": "Zeitschrift für Innendekoration, a German decorative-arts journal whose publisher Alexander Koch initiated the 1901 Haus eines Kunstfreundes competition.",
+      "source_context": "连接 `darmstadt`、`alexander-koch`、`haus-eines-kunstfreundes`。",
+      "gaps": "源文未给创刊年、出版地、期号、页数与办刊宗旨。",
+      "confidence": "high",
+      "relations_note": "与 `alexander-koch`、`darmstadt`、`haus-eines-kunstfreundes` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Zeitschrift für Innendekoration",
+          "span": "L307",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Zeitschrift für Innendekoration"
+        },
+        {
+          "name": "aliases",
+          "value": "《室内设计杂志》",
+          "span": "L307",
+          "claim": "源文中文题名。",
+          "scope": "entity_identity_only",
+          "quote": "德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）"
+        },
+        {
+          "name": "publication_type",
+          "value": "德国装饰艺术杂志",
+          "span": "L307",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "德国装饰艺术杂志《室内设计杂志》"
+        },
+        {
+          "name": "publisher",
+          "value": "亚历山大·科赫",
+          "span": "L307",
+          "claim": "源文给出出版商（非 CC-01 受监视字段）。",
+          "scope": "basic_fact",
+          "quote": "的出版商亚历山大·科赫（Alexander Koch, 186C—1939年）"
+        },
+        {
+          "name": "publication_place",
+          "value": "达姆施塔特",
+          "span": "L307",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "由达姆施塔特（Darmstadt）的德国装饰艺术杂志"
+        },
+        {
+          "name": "historical_context",
+          "value": "出版商发起 1901 年竞赛项目“艺术爱好者之家”",
+          "span": "L307",
+          "claim": "源文给出关联事件。",
+          "scope": "source_claim",
+          "quote": "该项目由达姆施塔特（Darmstadt）的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）的出版商亚历山大·科赫"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给创刊年、期号、页数与办刊宗旨；括注 186C—1939年 为源文原有字样",
+          "span": "L307",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Zeitschrift für Innendekoration"
+        }
+      ]
+    },
+    {
+      "slug": "alexander-koch",
+      "candidate_id": "alexander-koch-person",
+      "type": "person",
+      "title": "亚历山大·科赫",
+      "name_en": "Alexander Koch",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L307",
+      "location": "第12章，`## · 苏格兰`第四段（跨图注后）",
+      "sentence_summary": "《室内设计杂志》出版商（源文括注 186C—1939年）；发起 1901 年「艺术爱好者之家」竞赛项目。",
+      "description_zh": "源文括注「亚历山大·科赫（Alexander Koch, 186C—1939年）」，称其为「达姆施塔特（Darmstadt）的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）的出版商」，并记该项目由其「发起」。括注中「186C」为源文原有字样（疑为 OCR 之误），按纪律照录、不代改为 1860 或其他年份。[S1，L307]",
+      "description_en": "Alexander Koch, publisher of Zeitschrift für Innendekoration, who initiated the 1901 Haus eines Kunstfreundes competition; the source's life-date '186C' is retained as printed.",
+      "source_context": "竞赛项目的发起者，把杂志、城市与竞赛三者串起。",
+      "gaps": "源文未给生卒地、生平与其他出版活动；生卒年含源文错字。",
+      "confidence": "medium",
+      "relations_note": "与 `zeitschrift-fur-innendekoration`、`darmstadt`、`haus-eines-kunstfreundes` 在文字中互指；「发起」谓词表无合适项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Alexander Koch",
+          "span": "L307",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Alexander Koch"
+        },
+        {
+          "name": "birth_death",
+          "value": "186C—1939年",
+          "span": "L307",
+          "claim": "源文括注（含原有字样 186C），照录。",
+          "scope": "basic_fact",
+          "quote": "186C—1939年"
+        },
+        {
+          "name": "occupation",
+          "value": "德国装饰艺术杂志《室内设计杂志》的出版商",
+          "span": "L307",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "的出版商亚历山大·科赫（Alexander Koch, 186C—1939年）发起"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发起 1901 年竞赛项目“艺术爱好者之家”",
+          "span": "L307",
+          "claim": "源文给出行为。",
+          "scope": "source_claim",
+          "quote": "该项目由达姆施塔特（Darmstadt）的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）的出版商亚历山大·科赫（Alexander Koch, 186C—1939年）发起"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "《室内设计杂志》",
+          "span": "L307",
+          "claim": "源文给出机构关联。",
+          "scope": "basic_fact",
+          "quote": "Zeitschrift für Innendekoration"
+        },
+        {
+          "name": "research_boundary",
+          "value": "括注生卒年作「186C—1939年」，186C 为源文原有字样（疑 OCR），照录不代改；源文未给生卒地与其他出版活动",
+          "span": "L307",
+          "claim": "编辑处置说明：源文错字。",
+          "scope": "source_claim",
+          "quote": "186C—1939年"
+        }
+      ]
+    },
+    {
+      "slug": "hill-house",
+      "candidate_id": "hill-house-work",
+      "type": "work",
+      "title": "希尔住宅",
+      "name_en": "Hill House",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L309、L315",
+      "location": "第12章，`## · 苏格兰`第五段",
+      "sentence_summary": "麦金托什为出版商瓦尔特·布兰奇设计的住宅；吸收「艺术爱好者之家」元素，与沃塞乡村别墅及苏格兰城堡惯例双重关联。",
+      "description_zh": "源文括注「“希尔住宅”（Hill House）」，记「“艺术爱好者之家”中的许多元素被吸收到麦金托什为出版商瓦尔特·布兰奇（Walter Blackie）设计的“希尔住宅”（Hill House）中」。外观「在一定程度上在简洁性方面与查尔斯·艾奈斯立·沃塞的英国乡村别墅一致，但该建筑的不规则形式、窗户设置以及其他独特的元素标志着它的原创性」，且「与苏格兰贵族密集的传统城堡的惯例有着强烈联系」。室内「麦金托什与玛格丽特一起，为室内设计了家具，包括卧室的网格梯背椅（图12.15）以及装饰性墙壁嵌板、窗帘，甚至包括一个大厅钟」。委托与设计者信息按 CC-01 不进内容层受监视字段。[S1，L309、L315]",
+      "description_en": "Hill House, designed by Mackintosh for publisher Walter Blackie, absorbed elements of Haus eines Kunstfreundes; its exterior relates both to Voysey's English country houses and to Scottish castle conventions.",
+      "source_context": "把竞赛方案、出版商、书籍设计师与梯背椅串到一处住宅。",
+      "gaps": "源文未给地址、建造年代、材料与造价；L315 图注的 1904 年属梯背椅。",
+      "confidence": "high",
+      "relations_note": "与 `haus-eines-kunstfreundes`、`walter-blackie`、`talwyn-morris`、`ladder-back-chair`、`margaret-macdonald`（G 批）、`charles-voysey`（跨章复用）在文字中互指；「设计／委托」关系层另议。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Hill House",
+          "span": "L309",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Hill House"
+        },
+        {
+          "name": "aliases",
+          "value": "希尔住宅",
+          "span": "L309",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "设计的“希尔住宅”（Hill House）中"
+        },
+        {
+          "name": "design_analysis",
+          "value": "外观在一定程度上在简洁性方面与查尔斯·艾奈斯立·沃塞的英国乡村别墅一致，但该建筑的不规则形式、窗户设置以及其他独特的元素标志着它的原创性",
+          "span": "L309",
+          "claim": "源文给出外观判断。",
+          "scope": "interpretive_claim",
+          "quote": "“希尔住宅”的外观在一定程度上在简洁性方面与查尔斯·艾奈斯立·沃塞的英国乡村别墅一致，但该建筑的不规则形式、窗户设置以及其他独特的元素标志着它的原创性"
+        },
+        {
+          "name": "cultural_context",
+          "value": "尽管作为一种类型，它与苏格兰贵族密集的传统城堡的惯例有着强烈联系",
+          "span": "L309",
+          "claim": "源文给出类型关联。",
+          "scope": "source_claim",
+          "quote": "尽管作为一种类型，它与苏格兰贵族密集的传统城堡的惯例有着强烈联系"
+        },
+        {
+          "name": "visual_features",
+          "value": "麦金托什与玛格丽特一起，为室内设计了家具，包括卧室的网格梯背椅（图12.15）以及装饰性墙壁嵌板、窗帘，甚至包括一个大厅钟",
+          "span": "L309",
+          "claim": "源文给出室内内容。",
+          "scope": "source_claim",
+          "quote": "麦金托什与玛格丽特一起，为室内设计了家具，包括卧室的网格梯背椅（图12.15）以及装饰性墙壁嵌板、窗帘，甚至包括一个大厅钟"
+        },
+        {
+          "name": "academic_significance",
+          "value": "“艺术爱好者之家”中的许多元素被吸收到麦金托什为出版商瓦尔特·布兰奇设计的“希尔住宅”中",
+          "span": "L309",
+          "claim": "源文给出方案延续。",
+          "scope": "source_claim",
+          "quote": "“艺术爱好者之家”中的许多元素被吸收到麦金托什为出版商瓦尔特·布兰奇（Walter Blackie）设计的“希尔住宅”（Hill House）中"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L309 作「查尔斯·艾奈斯立·沃塞」，与全库 charles-voysey 同指，并列保留；L315 图注作「查尔斯·雷尼·麦金托什，梯背椅，希尔住宅，1904 年。」",
+          "span": "L309",
+          "claim": "编辑处置说明：异译与图注年份。",
+          "scope": "source_claim",
+          "quote": "查尔斯·艾奈斯立·沃塞的英国乡村别墅"
+        }
+      ]
+    },
+    {
+      "slug": "walter-blackie",
+      "candidate_id": "walter-blackie-person",
+      "type": "person",
+      "title": "瓦尔特·布兰奇",
+      "name_en": "Walter Blackie",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L309",
+      "location": "第12章，`## · 苏格兰`第五段",
+      "sentence_summary": "出版商；希尔住宅的委托方，因书籍设计师托文·莫里斯而与麦金托什相识。",
+      "description_zh": "源文括注「瓦尔特·布兰奇（Walter Blackie）」，称「出版商」，并记「他和布兰奇因为在布兰奇的出版公司工作的书籍设计师托文·莫里斯（Talwyn Morris, 1865—1911年）而相识」。委托关系按 CC-01 只进关系层，不在内容层写受监视字段。[S1，L309]",
+      "description_en": "Walter Blackie, publisher who commissioned Hill House and met Mackintosh through the book designer Talwyn Morris working at Blackie's publishing company.",
+      "source_context": "连接 `hill-house` 与 `talwyn-morris` 的委托人。",
+      "gaps": "源文未给生卒年、公司名、地址与著作。",
+      "confidence": "medium",
+      "relations_note": "与 `hill-house`、`talwyn-morris` 在文字中互指；「委托」按 CC-01 只登记 relations_note，不硬凑边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Walter Blackie",
+          "span": "L309",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Walter Blackie"
+        },
+        {
+          "name": "occupation",
+          "value": "出版商",
+          "span": "L309",
+          "claim": "源文用语。",
+          "scope": "basic_fact",
+          "quote": "麦金托什为出版商瓦尔特·布兰奇（Walter Blackie）设计的“希尔住宅”"
+        },
+        {
+          "name": "major_contributions",
+          "value": "委托麦金托什设计“希尔住宅”；因托文·莫里斯而与麦金托什相识",
+          "span": "L309",
+          "claim": "源文给出委托与相识经过。",
+          "scope": "source_claim",
+          "quote": "他和布兰奇因为在布兰奇的出版公司工作的书籍设计师托文·莫里斯（Talwyn Morris, 1865—1911年）而相识"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "布兰奇的出版公司",
+          "span": "L309",
+          "claim": "源文给出机构。",
+          "scope": "basic_fact",
+          "quote": "在布兰奇的出版公司工作的书籍设计师托文·莫里斯"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年、公司名、地址与著作",
+          "span": "L309",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Walter Blackie"
+        }
+      ]
+    },
+    {
+      "slug": "talwyn-morris",
+      "candidate_id": "talwyn-morris-person",
+      "type": "person",
+      "title": "托文·莫里斯",
+      "name_en": "Talwyn Morris",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L309",
+      "location": "第12章，`## · 苏格兰`第五段",
+      "sentence_summary": "布兰奇出版公司的书籍设计师（1865—1911）；其书展示艺术与手工艺的方法，促成麦金托什与布兰奇相识。",
+      "description_zh": "源文括注「托文·莫里斯（Talwyn Morris, 1865—1911年）」，称「在布兰奇的出版公司工作的书籍设计师」，并记「托文在这里所设计的书展示了艺术与手工艺的方法」。[S1，L309]",
+      "description_en": "Talwyn Morris (1865–1911), book designer at Blackie's publishing company whose books showed the Arts and Crafts approach; through him Mackintosh and Blackie met.",
+      "source_context": "把英国艺术与手工艺方法与希尔住宅委托链连起来。",
+      "gaps": "源文未给具体书名、教育与生卒地。",
+      "confidence": "medium",
+      "relations_note": "与 `walter-blackie`、`hill-house`、`charles-rennie-mackintosh`（跨章复用）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Talwyn Morris",
+          "span": "L309",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Talwyn Morris"
+        },
+        {
+          "name": "birth_death",
+          "value": "1865—1911年",
+          "span": "L309",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1865—1911年"
+        },
+        {
+          "name": "occupation",
+          "value": "在布兰奇的出版公司工作的书籍设计师",
+          "span": "L309",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "在布兰奇的出版公司工作的书籍设计师托文·莫里斯（Talwyn Morris, 1865—1911年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "托文在这里所设计的书展示了艺术与手工艺的方法",
+          "span": "L309",
+          "claim": "源文给出方法取向。",
+          "scope": "source_claim",
+          "quote": "托文在这里所设计的书展示了艺术与手工艺的方法"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "因他而使麦金托什与布兰奇相识",
+          "span": "L309",
+          "claim": "源文给出人际关联。",
+          "scope": "source_claim",
+          "quote": "他和布兰奇因为在布兰奇的出版公司工作的书籍设计师托文·莫里斯"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体书名、教育与生卒地",
+          "span": "L309",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Talwyn Morris"
+        }
+      ]
+    },
+    {
+      "slug": "ladder-back-chair",
+      "candidate_id": "ladder-back-chair-work",
+      "type": "work",
+      "title": "网格梯背椅",
+      "name_en": "ladder-back chair",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L309、L315",
+      "location": "第12章，`## · 苏格兰`第五段；图 12.15 图注",
+      "sentence_summary": "希尔住宅卧室的梯背椅；L309 作「网格梯背椅（图12.15）」，L315 图注标 1904 年。",
+      "description_zh": "L309 记「麦金托什与玛格丽特一起，为室内设计了家具，包括卧室的网格梯背椅（图12.15）」，L315 图注作「图 12.15：查尔斯·雷尼·麦金托什，梯背椅，希尔住宅，1904 年。」两种称法与年份并列保留。设计者信息按 CC-01 不进内容层受监视字段。[S1，L309、L315]",
+      "description_en": "The ladder-back chair for the Hill House bedroom, called 'grid ladder-back chair' at L309 and dated 1904 in the caption to fig. 12.15.",
+      "source_context": "把 `mackintosh-grid` 的方格子母题落到具体家具。",
+      "gaps": "源文未给材质、尺寸与现存地点。",
+      "confidence": "high",
+      "relations_note": "与 `hill-house`、`mackintosh-grid`、`margaret-macdonald`（G 批）、`charles-rennie-mackintosh`（跨章复用）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "网格梯背椅",
+          "span": "L309",
+          "claim": "源文用语。",
+          "scope": "entity_identity_only",
+          "quote": "包括卧室的网格梯背椅（图12.15）"
+        },
+        {
+          "name": "aliases",
+          "value": "梯背椅（L315 图注）",
+          "span": "L315",
+          "claim": "源文图注用语，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "图 12.15：查尔斯·雷尼·麦金托什，梯背椅，希尔住宅，1904 年。"
+        },
+        {
+          "name": "date",
+          "value": "1904 年",
+          "span": "L315",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "梯背椅，希尔住宅，1904 年"
+        },
+        {
+          "name": "cultural_context",
+          "value": "为希尔住宅卧室所设计，属麦金托什与玛格丽特共同设计的室内家具",
+          "span": "L309",
+          "claim": "源文给出归属。",
+          "scope": "source_claim",
+          "quote": "麦金托什与玛格丽特一起，为室内设计了家具，包括卧室的网格梯背椅"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L309 作「网格梯背椅（图12.15）」，L315 图注作「梯背椅，希尔住宅，1904 年。」，并列保留",
+          "span": "L309",
+          "claim": "编辑处置说明：异写与图注。",
+          "scope": "source_claim",
+          "quote": "（图12.15）"
+        }
+      ]
+    },
+    {
+      "slug": "glasgow-school-of-art-1896-poster",
+      "candidate_id": "glasgow-school-of-art-1896-poster-work",
+      "type": "work",
+      "title": "格拉斯哥美术学院 1896 年展览海报",
+      "name_en": "Glasgow School of Art 1896 exhibition poster",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L322",
+      "location": "第12章，`## · 苏格兰`第六段",
+      "sentence_summary": "麦克奈尔与麦克唐纳姐妹为 1896 年展览设计的海报；画面以中性裸体人物与弧形长发体现性别认同融合。",
+      "description_zh": "源文记「更为流畅的性别认同融合在赫伯特·麦克奈尔、玛格丽特·麦克唐纳和弗朗西斯·麦克唐纳为该市主要文化机构之一，格拉斯哥美术学院1896年展览所设计的海报中也很明显。画面表现的是一个身体修长的女性被一个中性的裸体人物所包围，后者长长的弧形头发成为背景图案的一部分」。L322 作「格拉斯哥美术学院」，与 L286「格拉斯哥艺术学院」异称并列保留。[S1，L322]",
+      "description_en": "The 1896 exhibition poster by MacNair and the Macdonald sisters, whose elongated female figure surrounded by a nude androgynous figure embodies the Glasgow Style's fusion of gendered elements.",
+      "source_context": "L322「性别认同融合」的具体作品例证。",
+      "gaps": "源文未给尺寸、媒材、印刷厂与现存地点；展览全称未给。",
+      "confidence": "high",
+      "relations_note": "与 `herbert-macnair`（G 批）、`margaret-macdonald`（G 批）、`frances-macdonald`（G 批）、`glasgow-style`（G 批）、`glasgow-school-of-art`（G 批）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "格拉斯哥美术学院1896年展览海报",
+          "span": "L322",
+          "claim": "源文指称。",
+          "scope": "entity_identity_only",
+          "quote": "格拉斯哥美术学院1896年展览所设计的海报"
+        },
+        {
+          "name": "date",
+          "value": "1896年",
+          "span": "L322",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "格拉斯哥美术学院1896年展览"
+        },
+        {
+          "name": "design_analysis",
+          "value": "画面表现的是一个身体修长的女性被一个中性的裸体人物所包围，后者长长的弧形头发成为背景图案的一部分",
+          "span": "L322",
+          "claim": "源文给出画面。",
+          "scope": "source_claim",
+          "quote": "画面表现的是一个身体修长的女性被一个中性的裸体人物所包围，后者长长的弧形头发成为背景图案的一部分"
+        },
+        {
+          "name": "cultural_context",
+          "value": "更为流畅的性别认同融合在赫伯特·麦克奈尔、玛格丽特·麦克唐纳和弗朗西斯·麦克唐纳…所设计的海报中也很明显",
+          "span": "L322",
+          "claim": "源文给出作者与意义。",
+          "scope": "source_claim",
+          "quote": "更为流畅的性别认同融合在赫伯特·麦克奈尔、玛格丽特·麦克唐纳和弗朗西斯·麦克唐纳为该市主要文化机构之一，格拉斯哥美术学院1896年展览所设计的海报中也很明显"
+        },
+        {
+          "name": "academic_significance",
+          "value": "使格拉斯哥风格如此有特色的原因是对已经被传统地分别看作是男性化和女性化元素的统一",
+          "span": "L322",
+          "claim": "源文给出风格判断。",
+          "scope": "interpretive_claim",
+          "quote": "使格拉斯哥风格如此有特色的原因是对已经被传统地分别看作是男性化和女性化元素的统一"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L322 作「格拉斯哥美术学院」，与 L286「格拉斯哥艺术学院」同章异称，见 G 批",
+          "span": "L322",
+          "claim": "编辑处置说明：异称。",
+          "scope": "source_claim",
+          "quote": "格拉斯哥美术学院1896年展览"
+        }
+      ]
+    },
+    {
+      "slug": "catherine-cranston",
+      "candidate_id": "catherine-cranston-person",
+      "type": "person",
+      "title": "凯瑟琳·克兰斯顿",
+      "name_en": "Catherine Cranston",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L324",
+      "location": "第12章，`## · 苏格兰`第七段",
+      "sentence_summary": "格拉斯哥女性赞助人的领头人物（1849—1934）；1901—1917 年间委托麦金托什设计四个公共茶馆。",
+      "description_zh": "源文括注「凯瑟琳·克兰斯顿（Catherine Cranston, 1849—1934年）」，说「在格拉斯哥，女性作为赞助人同样对设计产生了影响。她们中的领头人物是凯瑟琳·克兰斯顿」，并记「在1901至1917年间，她委托麦金托什设计了四个公共茶馆」。委托关系按 CC-01 只进关系层，不在内容层写受监视字段。[S1，L324]",
+      "description_en": "Catherine Cranston (1849–1934), leading Glasgow woman patron who between 1901 and 1917 commissioned Mackintosh to design four public tea rooms.",
+      "source_context": "L324「女性作为赞助人」的核心人物，与 G 批女性设计师群形成「创作／赞助」两面。",
+      "gaps": "源文未给生卒地、职业与其他赞助活动。",
+      "confidence": "high",
+      "relations_note": "与 `cranston-tea-rooms`、`willow-tea-rooms`、`charles-rennie-mackintosh`（跨章复用）在文字中互指；「委托」按 CC-01 只登记 relations_note，不硬凑边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Catherine Cranston",
+          "span": "L324",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Catherine Cranston"
+        },
+        {
+          "name": "birth_death",
+          "value": "1849—1934年",
+          "span": "L324",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1849—1934年"
+        },
+        {
+          "name": "occupation",
+          "value": "格拉斯哥女性赞助人中的领头人物",
+          "span": "L324",
+          "claim": "源文给出定位。",
+          "scope": "basic_fact",
+          "quote": "她们中的领头人物是凯瑟琳·克兰斯顿（Catherine Cranston, 1849—1934年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "在1901至1917年间，委托麦金托什设计了四个公共茶馆",
+          "span": "L324",
+          "claim": "源文给出委托行为。",
+          "scope": "source_claim",
+          "quote": "在1901至1917年间，她委托麦金托什设计了四个公共茶馆"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "在格拉斯哥，女性作为赞助人同样对设计产生了影响",
+          "span": "L324",
+          "claim": "源文给出作用。",
+          "scope": "source_claim",
+          "quote": "在格拉斯哥，女性作为赞助人同样对设计产生了影响"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒地、职业与其他赞助活动",
+          "span": "L324",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Catherine Cranston"
+        }
+      ]
+    },
+    {
+      "slug": "cranston-tea-rooms",
+      "candidate_id": "cranston-tea-rooms-work",
+      "type": "work",
+      "title": "克兰斯顿的四个公共茶馆",
+      "name_en": "Cranston's four public tea rooms",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L324",
+      "location": "第12章，`## · 苏格兰`第七段",
+      "sentence_summary": "1901—1917 年间麦金托什为凯瑟琳·克兰斯顿设计的四个公共茶馆；其家具体现比家用市场更自由的想象力。",
+      "description_zh": "源文记「在1901至1917年间，她委托麦金托什设计了四个公共茶馆」，并说「麦金托什的一些最有特色的家具就是为这些茶馆所设计的，这些家具为设计师提供了比家用家具市场所能接受的一些更具想象力东西的可能」，又记「当时，多功能家具的生产足以满足茶馆布置的所需，但这些设计从未面向更广泛的大众批量化生产」。源文未给四个茶馆各自名称（柳茶茶馆另立 `willow-tea-rooms`）。[S1，L324]",
+      "description_en": "Four public tea rooms commissioned from Mackintosh by Catherine Cranston (1901–1917), whose furniture allowed a freedom the domestic market would not accept but was never mass-produced.",
+      "source_context": "L324 委托关系的作品侧，与 `willow-tea-rooms` 为整体／个体关系。",
+      "gaps": "源文未给四个茶馆各自名称、地址与开业年；未给批量化失败的进一步原因。",
+      "confidence": "high",
+      "relations_note": "与 `catherine-cranston`、`willow-tea-rooms`、`charles-rennie-mackintosh`（跨章复用）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "四个公共茶馆",
+          "span": "L324",
+          "claim": "源文用语。",
+          "scope": "entity_identity_only",
+          "quote": "她委托麦金托什设计了四个公共茶馆"
+        },
+        {
+          "name": "date",
+          "value": "1901至1917年间",
+          "span": "L324",
+          "claim": "源文给出时段。",
+          "scope": "basic_fact",
+          "quote": "在1901至1917年间，她委托麦金托什设计了四个公共茶馆"
+        },
+        {
+          "name": "design_analysis",
+          "value": "麦金托什的一些最有特色的家具就是为这些茶馆所设计的",
+          "span": "L324",
+          "claim": "源文给出家具定位。",
+          "scope": "source_claim",
+          "quote": "麦金托什的一些最有特色的家具就是为这些茶馆所设计的"
+        },
+        {
+          "name": "cultural_context",
+          "value": "这些家具为设计师提供了比家用家具市场所能接受的一些更具想象力东西的可能",
+          "span": "L324",
+          "claim": "源文给出创作条件。",
+          "scope": "source_claim",
+          "quote": "这些家具为设计师提供了比家用家具市场所能接受的一些更具想象力东西的可能"
+        },
+        {
+          "name": "intended_audience",
+          "value": "当时，多功能家具的生产足以满足茶馆布置的所需，但这些设计从未面向更广泛的大众批量化生产",
+          "span": "L324",
+          "claim": "源文给出流通范围；work 类型无 historical_context，归位到 intended_audience。",
+          "scope": "source_claim",
+          "quote": "当时，多功能家具的生产足以满足茶馆布置的所需，但这些设计从未面向更广泛的大众批量化生产"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给四个茶馆各自名称（柳茶茶馆另立 willow-tea-rooms）",
+          "span": "L324",
+          "claim": "编辑处置说明：整体／个体。",
+          "scope": "source_claim",
+          "quote": "四个公共茶馆"
+        }
+      ]
+    },
+    {
+      "slug": "willow-tea-rooms",
+      "candidate_id": "willow-tea-rooms-work",
+      "type": "work",
+      "title": "柳茶茶馆",
+      "name_en": "Willow Tea Rooms",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L324",
+      "location": "第12章，`## · 苏格兰`第七段",
+      "sentence_summary": "四个公共茶馆之一；装饰以杨柳树与杨柳叶为主题，含玛格丽特受罗塞蒂十四行诗启发的石膏板。",
+      "description_zh": "源文括注「柳茶茶馆（Willow Tea Rooms）」，说「其装饰元素详细表现了杨柳树和杨柳叶。这在铁制品、各种配件和石膏雕塑中很明显，包括玛格丽特·麦克唐纳受英国艺术家但丁·迦百利·罗 塞蒂的十四行诗所启发的石膏板」。「罗 塞蒂」中间有版面空格，与全库 `dante-gabriel-rossetti` 同指，并列保留、不代改。[S1，L324]",
+      "description_en": "Willow Tea Rooms, one of Cranston's tea rooms, decorated with willow trees and leaves in ironwork, fittings and plaster panels, including Margaret Macdonald's panels inspired by a sonnet of Dante Gabriel Rossetti.",
+      "source_context": "`cranston-tea-rooms` 中唯一被源文点名展开装饰的个体。",
+      "gaps": "源文未给地址、开业年、设计者与完整室内清单；「罗 塞蒂」为版面空格。",
+      "confidence": "high",
+      "relations_note": "与 `cranston-tea-rooms`、`catherine-cranston`、`margaret-macdonald`（G 批）、`dante-gabriel-rossetti`（跨章复用）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Willow Tea Rooms",
+          "span": "L324",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Willow Tea Rooms"
+        },
+        {
+          "name": "aliases",
+          "value": "柳茶茶馆",
+          "span": "L324",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "在柳茶茶馆（Willow Tea Rooms）中"
+        },
+        {
+          "name": "visual_features",
+          "value": "其装饰元素详细表现了杨柳树和杨柳叶。这在铁制品、各种配件和石膏雕塑中很明显",
+          "span": "L324",
+          "claim": "源文给出装饰主题与载体。",
+          "scope": "source_claim",
+          "quote": "其装饰元素详细表现了杨柳树和杨柳叶。这在铁制品、各种配件和石膏雕塑中很明显"
+        },
+        {
+          "name": "cultural_context",
+          "value": "包括玛格丽特·麦克唐纳受英国艺术家但丁·迦百利·罗 塞蒂的十四行诗所启发的石膏板",
+          "span": "L324",
+          "claim": "源文给出石膏板来源。",
+          "scope": "source_claim",
+          "quote": "包括玛格丽特·麦克唐纳受英国艺术家但丁·迦百利·罗 塞蒂的十四行诗所启发的石膏板"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L324「罗 塞蒂」为版面空格，与全库 dante-gabriel-rossetti 同指，并列保留",
+          "span": "L324",
+          "claim": "编辑处置说明：版面空格与跨章复用。",
+          "scope": "source_claim",
+          "quote": "但丁·迦百利·罗 塞蒂的十四行诗"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1041 @@
+{
+  "batch": "2026-12-04-ch5-c",
+  "cards": [
+    {
+      "slug": "shotoku-tenno",
+      "candidate_id": "shotoku-tenno-person",
+      "type": "person",
+      "title": "孝谦天皇",
+      "name_en": "Empress Shotoku (source: Shotuku)",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L113",
+      "location": "第5章，日本，雕版印刷传入段落",
+      "sentence_summary": "孝谦（Shotuku）天皇于764年命令把佛教经文微型卷轴置于木塔，分发全日本寺庙供奉，以感念当年平息叛乱。",
+      "description_zh": "孝谦天皇是源文所述于764年命令将佛教经文微型卷轴放于木塔之中、分发到全日本寺庙供奉的君主，用意是感念当年平息叛乱。源文括注的罗马字为 Shotuku。[S1，L113]",
+      "description_en": "Empress Shotoku, whose name the source romanises as Shotuku, ordered in 764 that miniature scrolls of Buddhist scripture be placed in wooden pagodas and distributed to temples across Japan in thanks for quelling a rebellion. [S1, L113]",
+      "source_context": "源文以该命令说明日本早期雕版印刷品的用途与流布方式。",
+      "gaps": "源文未载其在位年限、年号与政治事迹；罗马字 Shotuku 与通行拼写不同，属源文原样。命令的对象是放置与分发，未及雕造。",
+      "confidence": "medium",
+      "relations_note": "与微型卷轴的委托关系未建边：原文命令的对象是「放于木塔」而非制作（见 rel-shotoku-dharani，判为证据不足）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "孝谦（Shotuku）天皇",
+          "span": "L113",
+          "claim": "源文以「孝谦（Shotuku）天皇」称该君主。",
+          "scope": "basic_fact",
+          "quote": "孝谦（Shotuku）天皇"
+        },
+        {
+          "name": "period",
+          "value": "764年。",
+          "span": "L113",
+          "claim": "源文把该命令定在764年。",
+          "scope": "basic_fact",
+          "quote": "于764年命令将这种卷轴放于木塔之中"
+        },
+        {
+          "name": "major_contributions",
+          "value": "命令把经文卷轴置于木塔并分发全国寺庙供奉，以感念平息叛乱。",
+          "span": "L113",
+          "claim": "源文记载该命令的内容与用意。",
+          "scope": "source_claim",
+          "quote": "分发到全日本的寺庙中供奉，以感念当年平息叛乱"
+        }
+      ]
+    },
+    {
+      "slug": "printed-dharani",
+      "candidate_id": "printed-dharani-work",
+      "type": "work",
+      "title": "日本佛教经文微型卷轴",
+      "name_en": "miniature printed sutra scrolls",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L113",
+      "location": "第5章，日本，雕版印刷传入段落",
+      "sentence_summary": "日本最早雕版印刷的范本是佛教经文的微型卷轴，8世纪随雕版印刷书籍从中国寺庙传入，764年被置于木塔分发全国。",
+      "description_zh": "日本佛教经文微型卷轴是源文所述日本最早雕版印刷的范本。8世纪，雕版印刷的书籍从中国的寺庙传入日本；764年，孝谦天皇命令将这种卷轴放于木塔之中，分发到全日本的寺庙中供奉。[S1，L113]",
+      "description_en": "These miniature scrolls of Buddhist scripture are the earliest Japanese woodblock-printed works named by the source. Printed books reached Japan from Chinese temples in the eighth century, and in 764 the empress ordered such scrolls placed in wooden pagodas and distributed to temples nationwide. [S1, L113]",
+      "source_context": "源文以这批卷轴作为日本印刷史的起点。",
+      "gaps": "源文未载卷轴尺寸、数量、所刻经文与现存实例；未说是日本刻印还是中国传入后翻刻。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "佛教经文的微型卷轴",
+          "span": "L113",
+          "claim": "源文以「佛教经文的微型卷轴」称该批印刷品。",
+          "scope": "basic_fact",
+          "quote": "日本最早雕版印刷的范本是佛教经文的微型卷轴"
+        },
+        {
+          "name": "format",
+          "value": "微型卷轴（经文）。",
+          "span": "L113",
+          "claim": "源文给出其装帧形式。",
+          "scope": "source_claim",
+          "quote": "佛教经文的微型卷轴"
+        },
+        {
+          "name": "cultural_context",
+          "value": "8世纪雕版印刷的书籍从中国的寺庙传入日本。",
+          "span": "L113",
+          "claim": "源文给出印刷术传入日本的时间与路径。",
+          "scope": "source_claim",
+          "quote": "早在8世纪，雕版印刷的书籍就从中国的寺庙传入日本"
+        },
+        {
+          "name": "intended_audience",
+          "value": "764年被置于木塔、分发全国寺庙供奉。",
+          "span": "L113",
+          "claim": "源文记载该批卷轴的安置与用途。",
+          "scope": "source_claim",
+          "quote": "命令将这种卷轴放于木塔之中"
+        }
+      ]
+    },
+    {
+      "slug": "nihonto",
+      "candidate_id": "nihonto-term",
+      "type": "term",
+      "title": "日本刀",
+      "name_en": "Japanese sword",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L115",
+      "location": "第5章，日本，宫廷工艺与刀剑段落",
+      "sentence_summary": "日本刀是双手握住、用于削切而非刺的刀，刀锋微微弯曲，对抗骑兵更有效，其技术来自与唐朝、西伯利亚和阿伊努人的贸易。",
+      "description_zh": "日本刀是源文所述日本铸剑技术的产物：一种用双手握住、用来削切而不是用来刺的刀。它的刀锋微微弯曲，使其成为更有效的对抗骑兵的武器，受欢迎程度随骑兵成为主要战斗单位而增强。铸剑工匠通过与中国唐朝、西伯利亚和占据日本北部领土的阿伊努人贸易获得技术。[S1，L115]",
+      "description_en": "The Japanese sword is the product of the smithing technique described by the source: a two-handed cutting weapon rather than a thrusting one, with a slightly curved edge that made it more effective against cavalry, growing in popularity as cavalry became the main combat arm. Smiths obtained techniques through trade with Tang China, Siberia and the Ainu. [S1, L115]",
+      "source_context": "源文以日本刀说明朝廷之外的工艺如何受外来技术影响。",
+      "gaps": "源文未载锻造工序、钢材与刀身尺寸；也未载具体刀工或传世作品。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "日本刀",
+          "span": "L115",
+          "claim": "源文以日本刀称该武器。",
+          "scope": "basic_fact",
+          "quote": "这些技术影响了日本刀的设计"
+        },
+        {
+          "name": "definition",
+          "value": "用双手握住、用来削切而不是用来刺的刀。",
+          "span": "L115",
+          "claim": "源文以握法与用途界定日本刀。",
+          "scope": "source_claim",
+          "quote": "这是一种用双手握住用来削切的刀而不是用来刺的剑"
+        },
+        {
+          "name": "characteristics",
+          "value": "刀锋微微弯曲，是对抗骑兵更有效的武器。",
+          "span": "L115",
+          "claim": "源文以刀锋形态说明其战术优势。",
+          "scope": "source_claim",
+          "quote": "它的刀锋微微弯曲，使其成为一种更有效的对抗骑兵的武器"
+        },
+        {
+          "name": "historical_context",
+          "value": "铸剑技术来自与唐朝、西伯利亚和阿伊努人的贸易；受欢迎程度随骑兵成为主要战斗单位而增强。",
+          "span": "L115",
+          "claim": "源文给出技术来源与流行原因。",
+          "scope": "source_claim",
+          "quote": "它的受欢迎程度随着骑兵发展成为主要的战斗单位而得到增强"
+        }
+      ]
+    },
+    {
+      "slug": "minamoto-yoritomo",
+      "candidate_id": "minamoto-yoritomo-person",
+      "type": "person",
+      "title": "源赖朝",
+      "name_en": "Minamoto Yoritomo",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L117",
+      "location": "第5章，日本，武士与幕府段落",
+      "sentence_summary": "源赖朝在长期部落战争中胜利后在镰仓建立军事政府，开始持续到1868年明治维新的军事割据，被视为日本幕府时代的开始。",
+      "description_zh": "源赖朝（Minamoto Yoritomo）在长期的部落战争中胜利后，在镰仓建立了一个军事政府，开始了一直持续到1868年明治维新时期的长期军事力量割据。源文称镰仓幕府虽未真正废除朝廷，但成功对抗其权威，被认为是日本幕府时代的开始。[S1，L117]",
+      "description_en": "After winning prolonged clan warfare, Minamoto Yoritomo established a military government at Kamakura, beginning a long period of military partition that lasted until the Meiji Restoration of 1868. [S1, L117]",
+      "source_context": "源文以源赖朝的胜利说明武士阶层如何取代平安宫廷的精致生活。",
+      "gaps": "源文未载其生卒年、官职与战役经过；「长期部落战争」的具体对象亦未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与镰仓幕府的创建关系为原文直述，但 KDS 16 条谓词无「创建机构」项，故不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "源赖朝（Minamoto Yoritomo）",
+          "span": "L117",
+          "claim": "源文以源赖朝（Minamoto Yoritomo）称其人。",
+          "scope": "basic_fact",
+          "quote": "源赖朝（Minamoto Yoritomo）"
+        },
+        {
+          "name": "occupation",
+          "value": "武士首领，镰仓军事政府的建立者。",
+          "span": "L117",
+          "claim": "源文以其建立军事政府界定其身份。",
+          "scope": "source_claim",
+          "quote": "在镰仓建立了一个军事政府"
+        },
+        {
+          "name": "major_contributions",
+          "value": "部落战争胜利后建立镰仓军事政府，开启直至1868年的军事割据。",
+          "span": "L117",
+          "claim": "源文给出其建立幕府与长期割据的后果。",
+          "scope": "source_claim",
+          "quote": "开始了一直持续到1868年明治维新时期的长期军事力量割据"
+        }
+      ]
+    },
+    {
+      "slug": "kamakura-shogunate",
+      "candidate_id": "kamakura-shogunate-institution",
+      "type": "institution",
+      "title": "镰仓幕府",
+      "name_en": "Kamakura shogunate",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L117",
+      "location": "第5章，日本，武士与幕府段落",
+      "sentence_summary": "镰仓幕府是源赖朝在镰仓建立的军事政府，未真正废除朝廷但成功对抗其权威，被认为是日本幕府时代的开始。",
+      "description_zh": "镰仓幕府是源赖朝在镰仓建立的一个军事政府。源文称它尽管没有真正废除朝廷，但成功地对抗了其权威，被认为是日本幕府时代的开始；其开启的军事割据延续到1868年明治维新。[S1，L117]",
+      "description_en": "The Kamakura shogunate is the military government Yoritomo established at Kamakura. Without abolishing the court, it successfully contested its authority and is treated as the beginning of Japan's shogunal era, opening a military partition that lasted until 1868. [S1, L117]",
+      "source_context": "源文以镰仓幕府作为武士阶层的制度化结果。",
+      "gaps": "源文未载其机构设置、成立年与官职体系；「幕府时代」的下限亦未给出。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "镰仓幕府",
+          "span": "L117",
+          "claim": "源文以镰仓幕府称该政府。",
+          "scope": "basic_fact",
+          "quote": "镰仓幕府尽管没有真正废除朝廷"
+        },
+        {
+          "name": "institution_type",
+          "value": "军事政府（幕府）。",
+          "span": "L117",
+          "claim": "源文称其为军事政府。",
+          "scope": "basic_fact",
+          "quote": "在镰仓建立了一个军事政府"
+        },
+        {
+          "name": "functions",
+          "value": "未真正废除朝廷，但成功对抗其权威。",
+          "span": "L117",
+          "claim": "源文说明其与朝廷的权力关系。",
+          "scope": "source_claim",
+          "quote": "成功地对抗了其权威"
+        },
+        {
+          "name": "academic_significance",
+          "value": "被认为是日本幕府时代的开始；军事割据延续至1868年明治维新。",
+          "span": "L117",
+          "claim": "源文给出其历史定位与时段。",
+          "scope": "source_claim",
+          "quote": "被认为是日本幕府时代的开始"
+        }
+      ]
+    },
+    {
+      "slug": "kana",
+      "candidate_id": "kana-term",
+      "type": "term",
+      "title": "假名（平假名与片假名）",
+      "name_en": "kana",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L129、L131",
+      "location": "第5章，日本，写作和书法段落",
+      "sentence_summary": "9世纪日本在简化汉字基础上创建平假名与片假名两个音节表以代表语音；平假名源于草书，最初在女性间流行，被称为女性书写。",
+      "description_zh": "假名是源文所述日本在9世纪、以简化汉字为基础创建的两个音节表——平假名和片假名，用来代表语音。平假名来源于中国书法的草书；在采用音节表之前，男性用楷书（“男手”），女性用草书，因此平假名最初在女性之间流行，被称为“onnade”或女性书写。最终，汉字加假名的混合书写成为书面日语的标准。[S1，L129、L131]",
+      "description_en": "Kana are the two syllabaries, hiragana and katakana, created in ninth-century Japan by simplifying Chinese characters to represent sound. Hiragana derived from cursive calligraphy, was used first by women and called onnade; a mixed script of characters plus kana became standard written Japanese. [S1, L129, L131]",
+      "source_context": "源文以假名的创制说明日本在切断与中国的联系后本土文化的萌发。",
+      "gaps": "源文未载两套假名的字形来源差异、制定者与使用场合细分。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "假名（平假名、片假名）",
+          "span": "L129",
+          "claim": "源文以假名统称两个音节表。",
+          "scope": "basic_fact",
+          "quote": "这两者都是假名"
+        },
+        {
+          "name": "definition",
+          "value": "9世纪在简化汉字基础上创建的两个音节表，用来代表语音。",
+          "span": "L129",
+          "claim": "源文给出假名的创制时间、基础与功能。",
+          "scope": "source_claim",
+          "quote": "他们又创建了两个音节表——平假名和片假名，用此来代表语音"
+        },
+        {
+          "name": "characteristics",
+          "value": "平假名文字来源于中国书法的草书。",
+          "span": "L131",
+          "claim": "源文说明平假名的字形来源。",
+          "scope": "source_claim",
+          "quote": "平假名文字来源于中国书法的草书"
+        },
+        {
+          "name": "historical_context",
+          "value": "最初在女性之间流行，被称为“onnade”或女性书写；汉字加假名的混合书写成为书面日语标准。",
+          "span": "L131",
+          "claim": "源文给出假名的社会使用史与最终地位。",
+          "scope": "source_claim",
+          "quote": "由于女性的采用，它被称为“onnade”或女性书写"
+        }
+      ]
+    },
+    {
+      "slug": "tale-of-genji",
+      "candidate_id": "tale-of-genji-publication",
+      "type": "publication",
+      "title": "《源氏物语》",
+      "name_en": "The Tale of Genji",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L133",
+      "location": "第5章，日本，写作和书法段落",
+      "sentence_summary": "《源氏物语》是藤原紫式部的长篇小说，最初为手绘插图的画卷，流通副本由手工完成，17世纪才用雕版批量印刷。",
+      "description_zh": "《源氏物语》（The Tale of Genji）是源文所述藤原紫式部的长篇小说，与清少纳言的《枕草子》同为平安时代女性文学的代表。最初两本书都是手绘插图的画卷，第一次作为流通的副本也由手工完成，直到17世纪才用雕版批量印刷。[S1，L133]",
+      "description_en": "The Tale of Genji is the novel by Murasaki Shikibu named by the source as a leading example of Heian women's literature. Both it and the Pillow Book were first illustrated handscrolls, hand-copied for circulation, and only block-printed in bulk in the seventeenth century. [S1, L133]",
+      "source_context": "源文以该书说明假名书写与女性文学的关系。",
+      "gaps": "源文未载卷数、成书年代与现存写本；「17世纪雕版批量印刷」未给出处。",
+      "confidence": "medium",
+      "relations_note": "与紫式部的创作关系为原文直述，已建 creation 正式边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《源氏物语》（The Tale of Genji）",
+          "span": "L133",
+          "claim": "源文给出中文名与英文名。",
+          "scope": "basic_fact",
+          "quote": "《源氏物语》（The Tale of Genji）"
+        },
+        {
+          "name": "publication_type",
+          "value": "长篇小说。",
+          "span": "L133",
+          "claim": "源文称其为长篇小说。",
+          "scope": "basic_fact",
+          "quote": "藤原紫式部的长篇小说《源氏物语》"
+        },
+        {
+          "name": "impact",
+          "value": "最初为手绘插图的画卷；流通副本由手工完成，17世纪才雕版批量印刷。",
+          "span": "L133",
+          "claim": "源文给出其装帧与复制方式的变化。",
+          "scope": "source_claim",
+          "quote": "最初两本书都是手绘插图的画卷"
+        }
+      ]
+    },
+    {
+      "slug": "murasaki-shikibu",
+      "candidate_id": "murasaki-shikibu-person",
+      "type": "person",
+      "title": "藤原紫式部",
+      "name_en": "Murasaki Shikibu",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L133",
+      "location": "第5章，日本，写作和书法段落",
+      "sentence_summary": "藤原紫式部是《源氏物语》的作者，属平安时代创作经久不衰文学的女性。",
+      "description_zh": "藤原紫式部是源文所述《源氏物语》的作者。源文把她与清少纳言并举，作为平安时代女性创作经久不衰文学的代表。[S1，L133]",
+      "description_en": "Murasaki Shikibu is the author of The Tale of Genji, named by the source alongside Sei Shonagon as a representative of the enduring literature written by Heian women. [S1, L133]",
+      "source_context": "源文以她说明女性在假名书写普及后的文学地位。",
+      "gaps": "源文未载其生卒年、家世与宫廷职位。",
+      "confidence": "medium",
+      "relations_note": "与《源氏物语》的创作关系为原文直述，已建 creation 正式边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "藤原紫式部",
+          "span": "L133",
+          "claim": "源文称其为藤原紫式部。",
+          "scope": "basic_fact",
+          "quote": "藤原紫式部的长篇小说"
+        },
+        {
+          "name": "occupation",
+          "value": "长篇小说作者。",
+          "span": "L133",
+          "claim": "源文以其著作界定其身份。",
+          "scope": "source_claim",
+          "quote": "藤原紫式部的长篇小说《源氏物语》"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《源氏物语》——平安时代女性文学的代表作之一。",
+          "span": "L133",
+          "claim": "源文把该书列为经久不衰文学的代表。",
+          "scope": "source_claim",
+          "quote": "在平安时代，女性创作了经久不衰的文学"
+        }
+      ]
+    },
+    {
+      "slug": "pillow-book",
+      "candidate_id": "pillow-book-publication",
+      "type": "publication",
+      "title": "《枕草子》",
+      "name_en": "The Pillow Book",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L133",
+      "location": "第5章，日本，写作和书法段落",
+      "sentence_summary": "《枕草子》是清少纳言的宫廷生活回忆录，最初为手绘插图的画卷，17世纪才雕版批量印刷。",
+      "description_zh": "《枕草子》（The Pillow Book）是源文所述清少纳言的宫廷生活回忆录。最初它是手绘插图的画卷，第一次作为流通的副本也由手工完成，直到17世纪才用雕版批量印刷。[S1，L133]",
+      "description_en": "The Pillow Book is Sei Shonagon's memoir of court life, as named by the source. It began as an illustrated handscroll, was hand-copied for circulation, and was only block-printed in bulk in the seventeenth century. [S1, L133]",
+      "source_context": "源文以该书与《源氏物语》并列说明平安女性文学。",
+      "gaps": "源文未载成书年代、卷数与现存写本。",
+      "confidence": "medium",
+      "relations_note": "与清少纳言的创作关系为原文直述，已建 creation 正式边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《枕草子》（The Pillow Book）",
+          "span": "L133",
+          "claim": "源文给出中文名与英文名。",
+          "scope": "basic_fact",
+          "quote": "《枕草子》（The Pillow Book）"
+        },
+        {
+          "name": "publication_type",
+          "value": "宫廷生活回忆录。",
+          "span": "L133",
+          "claim": "源文界定其文体。",
+          "scope": "source_claim",
+          "quote": "宫廷生活回忆录《枕草子》"
+        },
+        {
+          "name": "impact",
+          "value": "最初为手绘插图的画卷；17世纪才雕版批量印刷。",
+          "span": "L133",
+          "claim": "源文给出其复制方式的演变。",
+          "scope": "source_claim",
+          "quote": "直到17世纪的时候才用雕版批量印刷"
+        }
+      ]
+    },
+    {
+      "slug": "sei-shonagon",
+      "candidate_id": "sei-shonagon-person",
+      "type": "person",
+      "title": "清少纳言",
+      "name_en": "Sei Shonagon",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L133",
+      "location": "第5章，日本，写作和书法段落",
+      "sentence_summary": "清少纳言（Sei Shonagon）是《枕草子》的作者，该书记述宫廷生活。",
+      "description_zh": "清少纳言（Sei Shonagon）是源文所述《枕草子》的作者，该书是宫廷生活的回忆录。源文把她与藤原紫式部并列为平安时代女性文学的代表。[S1，L133]",
+      "description_en": "Sei Shonagon is the author of The Pillow Book, a memoir of court life, named by the source alongside Murasaki Shikibu. [S1, L133]",
+      "source_context": "源文以她与紫式部并举，说明平安宫廷女性写作的成就。",
+      "gaps": "源文未载其生卒年、家世与宫廷职务。",
+      "confidence": "medium",
+      "relations_note": "与《枕草子》的创作关系为原文直述，已建 creation 正式边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "清少纳言（Sei Shonagon）",
+          "span": "L133",
+          "claim": "源文给出其中文名与罗马字。",
+          "scope": "basic_fact",
+          "quote": "清少纳言（Sei Shonagon）"
+        },
+        {
+          "name": "occupation",
+          "value": "宫廷生活回忆录的作者。",
+          "span": "L133",
+          "claim": "源文以其著作界定其身份。",
+          "scope": "source_claim",
+          "quote": "清少纳言（Sei Shonagon）的宫廷生活回忆录"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《枕草子》。",
+          "span": "L133",
+          "claim": "源文把该书列为其代表作。",
+          "scope": "source_claim",
+          "quote": "宫廷生活回忆录《枕草子》（The Pillow Book）都是突出的代表"
+        }
+      ]
+    },
+    {
+      "slug": "ono-no-michikaze",
+      "candidate_id": "ono-no-michikaze-person",
+      "type": "person",
+      "title": "小野道风",
+      "name_en": "Ono no Michikaze",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L135",
+      "location": "第5章，日本，写作和书法段落",
+      "sentence_summary": "小野道风（894—966年）是政府官员、诗人、书法家，日本新书法风格的创始人，受王羲之影响，与藤原佐理、藤原行成并称“三迹”。",
+      "description_zh": "小野道风（894—966年）是源文所述日本新书法风格的创始人，身份为政府官员、诗人和书法家。其作品受到4世纪中国行书大家王羲之的一些影响；他在原本有严格结构的中国书法基础上增添了更多的自由运动感。藤原佐理与藤原行成精炼了他的创新，三人并称日本书法史上的“三迹”。[S1，L135]",
+      "description_en": "Ono no Michikaze (894–966), an official, poet and calligrapher, founded the new Japanese calligraphic style. Influenced by the fourth-century Chinese master Wang Xizhi, he added freer movement to the strict Chinese structure; Fujiwara Sukemasa and Fujiwara Yukinari refined his innovations, and the three are called the Sanpitsu. [S1, L135]",
+      "source_context": "源文以道风说明日本书法风格在8世纪后的独立成形。",
+      "gaps": "源文未载其具体官职、传世书迹与“三迹”之称的出处。",
+      "confidence": "medium",
+      "relations_note": "与王羲之的关系原文只说「受到……一些影响」，未说师承或模仿，未建边，只在内容层以 `influenced_by` 记录。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "小野道风（Ono Michikaze）",
+          "span": "L135",
+          "claim": "源文给出中文名与罗马字。",
+          "scope": "basic_fact",
+          "quote": "小野道风（Ono Michikaze, 894—966年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "894—966年。",
+          "span": "L135",
+          "claim": "源文括注其生卒年。",
+          "scope": "basic_fact",
+          "quote": "894—966年"
+        },
+        {
+          "name": "occupation",
+          "value": "政府官员、诗人、书法家。",
+          "span": "L135",
+          "claim": "源文给出其三重身份。",
+          "scope": "basic_fact",
+          "quote": "是一位政府官员，也是一个诗人和书法家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "日本新书法风格的创始人；在中国书法的严格结构上增添自由运动感；与藤原佐理、藤原行成并称“三迹”。",
+          "span": "L135",
+          "claim": "源文给出其书法史地位。",
+          "scope": "source_claim",
+          "quote": "他是这种新书法风格的创始人"
+        },
+        {
+          "name": "influenced_by",
+          "value": "受4世纪中国行书大家王羲之的一些影响。",
+          "span": "L135",
+          "claim": "源文指出王羲之对其的影响。",
+          "scope": "source_claim",
+          "quote": "他的作品受到4世纪中国行书大家王羲之（年代不详）的一些影响"
+        }
+      ]
+    },
+    {
+      "slug": "caste-system",
+      "candidate_id": "caste-system-term",
+      "type": "term",
+      "title": "种姓制度",
+      "name_en": "caste system",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L139",
+      "location": "第5章，印度，社会结构与工艺段落",
+      "sentence_summary": "种姓制度严格限制个人只能做特定工作，是印度生产与印刷文化发展缓慢的原因之一；工匠的社会等级远在战士、艺术家和管理员之下。",
+      "description_zh": "种姓制度是源文所述印度社会的高度分层制度。它严格限制个人只能做特定的工作，被源文列为印度在生产和印刷文化方面发展缓慢的原因之一。在这种分层中，工匠的社会等级远在战士、艺术家和管理员之下。[S1，L139]",
+      "description_en": "The caste system is the stratified social order the source describes: it restricted individuals to specific work, is named as one reason India's production and print culture developed slowly, and placed craftsmen well below warriors, artists and administrators. [S1, L139]",
+      "source_context": "源文以种姓制度解释印度工艺发展的迟缓。",
+      "gaps": "源文未载四大种姓的名称、内部层级与具体职业对应；也未给出制度形成年代。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "种姓制度",
+          "span": "L139",
+          "claim": "源文以种姓制度称该社会制度。",
+          "scope": "basic_fact",
+          "quote": "原因之一是种姓制度"
+        },
+        {
+          "name": "definition",
+          "value": "严格限制个人只能做特定工作的社会分层制度。",
+          "span": "L139",
+          "claim": "源文以职业限制界定该制度。",
+          "scope": "source_claim",
+          "quote": "它严格限制个人，只能做特定的工作"
+        },
+        {
+          "name": "characteristics",
+          "value": "工匠的社会等级远在战士、艺术家和管理员之下。",
+          "span": "L139",
+          "claim": "源文给出工匠在该制度中的位置。",
+          "scope": "source_claim",
+          "quote": "而工匠们的社会等级远在战士、艺术家和管理员之下"
+        },
+        {
+          "name": "historical_context",
+          "value": "被源文列为印度生产与印刷文化发展缓慢的原因之一。",
+          "span": "L139",
+          "claim": "源文把制度与工艺发展速度联系起来。",
+          "scope": "interpretive_claim",
+          "quote": "但其在生产和印刷文化方面的发展要缓慢得多"
+        }
+      ]
+    },
+    {
+      "slug": "cotton-muslin",
+      "candidate_id": "cotton-muslin-term",
+      "type": "term",
+      "title": "印度棉布与薄纱",
+      "name_en": "Indian cotton and muslin",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L139、L147",
+      "location": "第5章，印度，棉纺织段落",
+      "sentence_summary": "棉花是印度最引人注目的早期产品，轻飘飘的薄纱被罗马人称为“编织的风”；棉布大规模生产使其成为重要贸易商品，白色棉布出口波斯、土耳其、阿拉伯和埃及。",
+      "description_zh": "印度棉布与薄纱是源文所述印度最引人注目的早期产品。其中轻飘飘的薄纱被罗马人称为“编织的风”（woven wind）。棉布的大规模生产使其成为印度商人的重要贸易商品；用未漂白棉花平纹编织的白色棉布出口到波斯、土耳其、阿拉伯和埃及。[S1，L139、L147]",
+      "description_en": "Indian cotton and muslin are the most striking early products the source names; the sheer muslin was called 'woven wind' by the Romans. Mass production made cotton cloth a major trade good, with undyed plain-weave white cloth exported to Persia, Turkey, Arabia and Egypt. [S1, L139, L147]",
+      "source_context": "源文以棉布说明印度在金属之外的另一项主要输出。",
+      "gaps": "源文未载纺纱与织造工序、产地与产量；“编织的风”只给出罗马人的称法。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "棉布、薄纱",
+          "span": "L139",
+          "claim": "源文以棉花与薄纱称该类产品。",
+          "scope": "basic_fact",
+          "quote": "最引人注目的印度早期产品是棉花"
+        },
+        {
+          "name": "characteristics",
+          "value": "轻飘飘的薄纱，罗马人称之为“编织的风”（woven wind）。",
+          "span": "L139",
+          "claim": "源文给出薄纱的质地与罗马人的称法。",
+          "scope": "source_claim",
+          "quote": "尤其是轻飘飘的薄纱，罗马人称之为“编织的风”（woven wind）"
+        },
+        {
+          "name": "applications",
+          "value": "棉布的大规模生产使其成为印度商人的重要贸易商品。",
+          "span": "L139",
+          "claim": "源文说明棉布的贸易地位。",
+          "scope": "source_claim",
+          "quote": "棉布的大规模生产使其成为印度商人的重要贸易商品"
+        },
+        {
+          "name": "historical_context",
+          "value": "未漂白棉花平纹编织的白色棉布出口波斯、土耳其、阿拉伯和埃及。",
+          "span": "L147",
+          "claim": "源文列出白色棉布的出口地。",
+          "scope": "source_claim",
+          "quote": "用未漂白的棉花平纹编织的白色棉布出口到波斯、土耳其、阿拉伯和埃及"
+        }
+      ]
+    },
+    {
+      "slug": "chola-dynasty",
+      "candidate_id": "chola-dynasty-polity",
+      "type": "polity",
+      "title": "朱罗王朝",
+      "name_en": "Chola dynasty",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L143",
+      "location": "第5章，印度，王朝与寺庙段落",
+      "sentence_summary": "朱罗王朝是中世纪早期南亚南方的主导力量，影响扩及斯里兰卡，源自泰米尔族，以精心雕刻人像的寺庙闻名。",
+      "description_zh": "朱罗王朝是源文所述中世纪早期南方的主导力量，它将其影响扩展到南亚其他部分地区，包括今天的斯里兰卡岛。朱罗人源自印度南部和斯里兰卡的土著泰米尔族，有丰富的艺术文化，朱罗王朝正是以精心雕刻人像的寺庙而闻名。[S1，L143]",
+      "description_en": "The Chola dynasty was the dominant power in the south in the early medieval period, extending influence to Sri Lanka. Originating among the Tamil people of southern India and Sri Lanka, it is known for temples with finely carved figures. [S1, L143]",
+      "source_context": "源文以朱罗与北方三王朝并置，勾出印度中世纪的政治格局。",
+      "gaps": "源文未载其起讫年、都城、统治者与具体寺庙。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "朱罗（Chola）王朝",
+          "span": "L143",
+          "claim": "源文以朱罗王朝称该政权。",
+          "scope": "basic_fact",
+          "quote": "南方的主导力量是朱罗（Chola）王朝"
+        },
+        {
+          "name": "active_period",
+          "value": "中世纪早期（源文未给具体年份）。",
+          "span": "L143",
+          "claim": "源文只给出「中世纪早期」这一时段。",
+          "scope": "source_claim",
+          "quote": "在中世纪早期，南方的主导力量是朱罗（Chola）王朝"
+        },
+        {
+          "name": "territory",
+          "value": "影响扩展到南亚其他部分地区，包括今天的斯里兰卡岛。",
+          "span": "L143",
+          "claim": "源文给出其影响范围。",
+          "scope": "source_claim",
+          "quote": "它将其影响扩展到南亚其他部分地区，包括今天的斯里兰卡岛"
+        },
+        {
+          "name": "historical_context",
+          "value": "源自泰米尔族；以精心雕刻人像的寺庙闻名。",
+          "span": "L143",
+          "claim": "源文给出其族群来源与艺术特征。",
+          "scope": "source_claim",
+          "quote": "朱罗王朝正是以精心雕刻人像的寺庙而闻名"
+        }
+      ]
+    },
+    {
+      "slug": "delhi-sultanate",
+      "candidate_id": "delhi-sultanate-polity",
+      "type": "polity",
+      "title": "德里苏丹国",
+      "name_en": "Delhi Sultanate",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L143",
+      "location": "第5章，印度，王朝与寺庙段落",
+      "sentence_summary": "约1206年德里苏丹国成立，开创印度与穆斯林文化相融合的时期。",
+      "description_zh": "德里苏丹国是源文所述约1206年成立的政权。其成立之前，土耳其人和阿富汗人已入侵印度北部；苏丹国的建立开创了一段印度和穆斯林文化相融合的时期。[S1，L143]",
+      "description_en": "The Delhi Sultanate was established around 1206, after Turkish and Afghan incursions into northern India. Its founding opened a period of fusion between Indian and Muslim cultures. [S1, L143]",
+      "source_context": "源文以德里苏丹国作为印度中世纪政治史的分期标志。",
+      "gaps": "源文未载其统治者序列、疆域与制度；融合的具体表现亦未展开。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "德里苏丹国（Delhi Sultanate）",
+          "span": "L143",
+          "claim": "源文给出中文名与英文名。",
+          "scope": "basic_fact",
+          "quote": "德里苏丹国（Delhi Sultanate）成立"
+        },
+        {
+          "name": "active_period",
+          "value": "约1206年成立。",
+          "span": "L143",
+          "claim": "源文给出成立年代。",
+          "scope": "basic_fact",
+          "quote": "约1206年德里苏丹国（Delhi Sultanate）成立"
+        },
+        {
+          "name": "historical_context",
+          "value": "开创印度和穆斯林文化相融合的时期；此前土耳其人和阿富汗人已入侵印度北部。",
+          "span": "L143",
+          "claim": "源文给出其成立背景与文化后果。",
+          "scope": "source_claim",
+          "quote": "开创了一段印度和穆斯林文化相融合的时期"
+        }
+      ]
+    },
+    {
+      "slug": "khajuraho",
+      "candidate_id": "khajuraho-place",
+      "type": "place",
+      "title": "克久拉霍",
+      "name_en": "Khajuraho",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L141",
+      "location": "第5章，印度，寺庙建筑段落",
+      "sentence_summary": "克久拉霍是昌德拉王朝在印度中部建立的首都，以80多个印度教和耆那教寺庙闻名，特点是精心雕刻的情色雕塑。",
+      "description_zh": "克久拉霍（Khajuraho）是源文所述昌德拉（Chandela）王朝在印度中部建立的首都。该地以建立了80多个印度教和耆那教寺庙而闻名，其特点是精心雕刻的情色雕塑。[S1，L141]",
+      "description_en": "Khajuraho was the capital the Chandela dynasty established in central India, known for more than eighty Hindu and Jain temples distinguished by elaborately carved erotic sculpture. [S1, L141]",
+      "source_context": "源文以小王国修庙的浪潮说明印度中世纪的建筑活动。",
+      "gaps": "源文未载寺庙的建造年代、形制与现存数量；也未给城市规模。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "克久拉霍（Khajuraho）",
+          "span": "L141",
+          "claim": "源文给出该地名。",
+          "scope": "basic_fact",
+          "quote": "在克久拉霍（Khajuraho）建立了首都"
+        },
+        {
+          "name": "place_type",
+          "value": "王朝首都。",
+          "span": "L141",
+          "claim": "源文称其为昌德拉王朝的首都。",
+          "scope": "source_claim",
+          "quote": "昌德拉（Chandela）王朝在克久拉霍（Khajuraho）建立了首都"
+        },
+        {
+          "name": "historical_context",
+          "value": "以建立80多个印度教和耆那教寺庙闻名，特点是精心雕刻的情色雕塑。",
+          "span": "L141",
+          "claim": "源文给出该地的建筑与雕塑特征。",
+          "scope": "source_claim",
+          "quote": "并以建立了80多个印度教和耆那教寺庙而闻名，其特点是精心雕刻的情色雕塑"
+        }
+      ]
+    },
+    {
+      "slug": "vishwakarma",
+      "candidate_id": "vishwakarma-term",
+      "type": "term",
+      "title": "维什瓦卡玛（工匠群体）",
+      "name_en": "Vishwakarma",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L151、L153",
+      "location": "第5章，印度，工匠与寺庙经济段落",
+      "sentence_summary": "维什瓦卡玛是印度南部朱罗王朝建筑师与工匠的自称，含金匠、铜匠、铁匠、木匠、石匠五个工艺群体，12世纪起见于铭文，随城镇商业化而凝聚力下降。",
+      "description_zh": "维什瓦卡玛（Vishwakarma）是源文所述印度南部朱罗王朝建筑师和工匠的自称，受印度教的神统摄，形成金匠、铜匠、铁匠、木匠和石匠五个工艺群体。它是12世纪开始出现在铭文上的术语，起源于建设寺庙过程中的密切合作关系。随着城镇商业活动的兴起，工匠被吸引到不同领域，其凝聚力下降。[S1，L151、L153]",
+      "description_en": "Vishwakarma is the self-designation of Chola-period architects and craftsmen in South India, organised into five groups — goldsmiths, coppersmiths, blacksmiths, carpenters and masons. The term appears in inscriptions from the twelfth century, arising from temple construction, and its cohesion declined as towns commercialised. [S1, L151, L153]",
+      "source_context": "源文引拉马斯瓦米的研究，说明寺庙如何成为工艺活动的中心。",
+      "gaps": "源文未载五个群体的内部等级、行会章程与分布范围；「受印度教的神统摄」的具体含义未展开。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与寺庙经济的关系属制度描述，契约无对应谓词。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "维什瓦卡玛（Vishwakarma）",
+          "span": "L151",
+          "claim": "源文给出该术语的中文音译与原文。",
+          "scope": "basic_fact",
+          "quote": "建筑师和工匠们自称维什瓦卡玛（Vishwakarma）"
+        },
+        {
+          "name": "definition",
+          "value": "朱罗王朝建筑师与工匠的自称，含金匠、铜匠、铁匠、木匠、石匠五个工艺群体。",
+          "span": "L151",
+          "claim": "源文给出该术语的所指与构成。",
+          "scope": "source_claim",
+          "quote": "并且形成了五个工艺群体——金匠、铜匠、铁匠、木匠和石匠"
+        },
+        {
+          "name": "proposed_period",
+          "value": "12世纪开始出现在铭文上。",
+          "span": "L151",
+          "claim": "源文给出该术语见于文献的时间。",
+          "scope": "source_claim",
+          "quote": "维什瓦卡玛是一个在12世纪开始出现在铭文上的术语"
+        },
+        {
+          "name": "historical_context",
+          "value": "随城镇商业活动兴起，工匠被吸引到不同领域，凝聚力下降。",
+          "span": "L153",
+          "claim": "源文说明该群体解体的原因。",
+          "scope": "source_claim",
+          "quote": "随着时间的推移，维什瓦卡玛工匠的凝聚力下降"
+        }
+      ]
+    },
+    {
+      "slug": "damascus-steel",
+      "candidate_id": "damascus-steel-term",
+      "type": "term",
+      "title": "大马士革钢",
+      "name_en": "Damascus steel",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L149",
+      "location": "第5章，印度，金属工艺段落",
+      "sentence_summary": "印度早在公元200年已发展出生产优质钢的技术，这种钢被称为大马士革钢，与欧洲、中国和阿拉伯世界广泛贸易，剑远销国外。",
+      "description_zh": "大马士革钢（Damascus steel）是源文所述印度优质钢的称法。印度缺乏金银矿，但早在公元200年已发展出生产优质钢的技术，并与古老的欧洲、中国和阿拉伯世界广泛贸易。印度工匠成为生产匕首和不同种类钢刃剑的专家，大马士革作坊生产的剑远销国外。[S1，L149]",
+      "description_en": "Damascus steel is the name the source gives to India's high-quality steel. Lacking gold and silver mines, India had developed the technique by 200 CE and traded widely with Europe, China and the Arab world; Indian smiths specialised in daggers and steel-bladed swords exported abroad. [S1, L149]",
+      "source_context": "源文以钢铁与棉布并列为印度两项主要外销品。",
+      "gaps": "源文未载冶炼工序、成分与产地；「大马士革」一名与叙利亚之关系亦未说明。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "大马士革钢（Damascus steel）",
+          "span": "L149",
+          "claim": "源文给出该钢种名称。",
+          "scope": "basic_fact",
+          "quote": "这种钢被称作大马士革钢（Damascus steel）"
+        },
+        {
+          "name": "definition",
+          "value": "印度早在公元200年已能生产的优质钢。",
+          "span": "L149",
+          "claim": "源文给出该钢的产地与最早年代。",
+          "scope": "source_claim",
+          "quote": "早在公元200年，这个国家已经发展出了生产优质钢的技术"
+        },
+        {
+          "name": "applications",
+          "value": "用于匕首与不同种类钢刃剑；作坊产品远销国外。",
+          "span": "L149",
+          "claim": "源文给出该钢的制品与销路。",
+          "scope": "source_claim",
+          "quote": "印度大马士革作坊生产的剑远销国外"
+        },
+        {
+          "name": "historical_context",
+          "value": "与古老的欧洲、中国和阿拉伯世界广泛进行贸易；印度缺乏金银矿，须进口这些金属。",
+          "span": "L149",
+          "claim": "源文给出该钢的贸易范围与资源条件。",
+          "scope": "source_claim",
+          "quote": "并与古老的欧洲、中国和阿拉伯世界广泛进行贸易"
+        }
+      ]
+    },
+    {
+      "slug": "brahmi",
+      "candidate_id": "brahmi-term",
+      "type": "term",
+      "title": "婆罗米文",
+      "name_en": "Brahmi",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L155",
+      "location": "第5章，印度，文字系统段落",
+      "sentence_summary": "婆罗米文是印度第一个文字系统，由阿拉姆语派生，可追溯到公元前7或8世纪，由闪米特商人传授给印度商人。",
+      "description_zh": "婆罗米文（Brahmi）是源文所述印度的第一个文字系统，是阿拉姆语（Aramaic）派生出来的语言，可以追溯到公元前7世纪或8世纪。来自闪米特文化的商人将其传授给了印度商人。源文并指出这些文字代表着统治者权力的延伸，而没有与范围更大的社会共同体的文化联系在一起。[S1，L155]",
+      "description_en": "Brahmi is India's first writing system, derived from Aramaic and dated to the seventh or eighth century BCE; merchants from Semitic cultures taught it to Indian traders. The source notes that such writing extended rulers' power rather than tying to a wider social community's culture. [S1, L155]",
+      "source_context": "源文以婆罗米文与佉卢文说明印度早期文字均由外部输入。",
+      "gaps": "源文未载字母数量、书写方向与载体变化；「阿拉姆语派生」的依据未给出。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；阿育王与婆罗米文的关系属使用关系，契约无对应谓词。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "婆罗米文（Brahmi）",
+          "span": "L155",
+          "claim": "源文给出中文名与原文名。",
+          "scope": "basic_fact",
+          "quote": "印度的第一个文字系统婆罗米文（Brahmi）"
+        },
+        {
+          "name": "definition",
+          "value": "印度第一个文字系统，由阿拉姆语派生，可追溯到公元前7或8世纪。",
+          "span": "L155",
+          "claim": "源文给出其地位、来源与年代。",
+          "scope": "source_claim",
+          "quote": "是阿拉姆语（Aramaic）派生出来的语言"
+        },
+        {
+          "name": "historical_context",
+          "value": "来自闪米特文化的商人将其传授给印度商人。",
+          "span": "L155",
+          "claim": "源文给出该文字传入的途径。",
+          "scope": "source_claim",
+          "quote": "来自闪米特文化的商人将其传授给了印度商人"
+        },
+        {
+          "name": "source_interpretation",
+          "value": "源文认为这些文字代表统治者权力的延伸，未与更大社会共同体的文化联系。",
+          "span": "L155",
+          "claim": "源文对该文字的社会功能给出判断。",
+          "scope": "interpretive_claim",
+          "quote": "这些文字代表着统治者权力的延伸，而没有与范围更大的社会共同体的文化联系在一起"
+        }
+      ]
+    },
+    {
+      "slug": "ashoka",
+      "candidate_id": "ashoka-person",
+      "type": "person",
+      "title": "阿育王",
+      "name_en": "Ashoka",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L155",
+      "location": "第5章，印度，文字系统段落",
+      "sentence_summary": "阿育王是公元前269至前232年间统治印度次大陆大部分地区的摩揭陀王朝皇帝，用婆罗米文发布法令，刻于印度北部的许多大柱上。",
+      "description_zh": "阿育（Ashoka）王是源文所述公元前269年到公元前232年之间统治印度次大陆大部分地区的摩揭陀（Maura）王朝皇帝。他使用婆罗米文发布一系列法令，这些文字被雕刻在遍布印度北部的许多大柱子上；在一枚大概是4世纪阿育王统治时期发行的硬币上也发现了婆罗米文。[S1，L155]",
+      "description_en": "Ashoka was the Mauryan emperor who ruled most of the Indian subcontinent between 269 and 232 BCE. He issued edicts in Brahmi, carved on pillars across northern India; Brahmi also appears on a coin attributed to his reign. [S1, L155]",
+      "source_context": "源文以阿育王的石柱法令作为婆罗米文最早的大规模官方使用。",
+      "gaps": "源文未载其即位与卒年细节、帝国疆域与法令内容；王朝名拼作 Maura（通常作 Maurya），属源文原样。",
+      "confidence": "medium",
+      "relations_note": "与婆罗米文的关系属使用，契约无 person→term 的使用谓词，未建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "阿育（Ashoka）王",
+          "span": "L155",
+          "claim": "源文称其为阿育（Ashoka）王。",
+          "scope": "basic_fact",
+          "quote": "阿育（Ashoka）王"
+        },
+        {
+          "name": "period",
+          "value": "公元前269年至公元前232年在位。",
+          "span": "L155",
+          "claim": "源文给出其在位时段。",
+          "scope": "basic_fact",
+          "quote": "公元前269年到公元前232年之间统治印度次大陆大部分地区"
+        },
+        {
+          "name": "occupation",
+          "value": "摩揭陀（Maura）王朝皇帝。",
+          "span": "L155",
+          "claim": "源文给出其王朝与身份。",
+          "scope": "basic_fact",
+          "quote": "摩揭陀（Maura）王朝皇帝"
+        },
+        {
+          "name": "major_contributions",
+          "value": "以婆罗米文发布法令，刻于印度北部许多大柱上。",
+          "span": "L155",
+          "claim": "源文记载其法令的书写方式与载体。",
+          "scope": "source_claim",
+          "quote": "他使用这种文字发布一系列的法令"
+        }
+      ]
+    },
+    {
+      "slug": "devanagari",
+      "candidate_id": "devanagari-term",
+      "type": "term",
+      "title": "梵文字母（天城文）",
+      "name_en": "Devanagari",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L157",
+      "location": "第5章，印度，文字系统段落",
+      "sentence_summary": "梵文字母7世纪开始使用并逐渐成熟，图形一致，特征是顶部有长长的水平笔画，独立单词上有一条连贯水平线。",
+      "description_zh": "梵文字母（Devanagari）是源文所述7世纪开始使用、并在那段时期逐渐成熟的字母系统。它受笈多文影响；与包含不同开放和封闭标记的婆罗米语不同，梵文字母图形一致，特征是所有文字的顶部都有长长的水平笔画，组成的独立单词上有一条连贯的水平线。[S1，L157]",
+      "description_en": "Devanagari came into use in the seventh century and matured thereafter. Unlike Brahmi with its varying open and closed marks, its letterforms are uniform, each character carrying a long horizontal stroke at the top so that a word is joined by a continuous line. [S1, L157]",
+      "source_context": "源文以笈多文—梵文字母的线索引出印度文字的后续演变。",
+      "gaps": "源文未载字母数量、元音标记方式与现代使用范围；笈多文本身的形制亦未描述。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "梵文字母（Devanagari）",
+          "span": "L157",
+          "claim": "源文给出中文名与原文名。",
+          "scope": "basic_fact",
+          "quote": "包括用来书写梵文（Devanagari）字母"
+        },
+        {
+          "name": "proposed_period",
+          "value": "7世纪开始使用，并在那段时期逐渐成熟。",
+          "span": "L157",
+          "claim": "源文给出其启用与成熟时段。",
+          "scope": "basic_fact",
+          "quote": "梵文字母在7世纪开始使用，并在那段时期逐渐成熟"
+        },
+        {
+          "name": "characteristics",
+          "value": "图形一致；顶部有长长的水平笔画，独立单词上有一条连贯的水平线。",
+          "span": "L157",
+          "claim": "源文描述其字形特征。",
+          "scope": "source_claim",
+          "quote": "它的特征是所有文字的顶部都有长长的水平笔画，组成的独立单词上有一条连贯的水平线"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "受笈多文影响；笈多文发源于婆罗米文。",
+          "span": "L157",
+          "claim": "源文给出其字母谱系。",
+          "scope": "source_claim",
+          "quote": "它发源于婆罗米文并且影响了其他的印度文字"
+        }
+      ]
+    }
+  ]
+}

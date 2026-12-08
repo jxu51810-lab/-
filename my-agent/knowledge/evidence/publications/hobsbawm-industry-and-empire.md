@@ -1,0 +1,10 @@
+# 证据表：Industry and Empire: From 1750 to the Present Day
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-hobsbawm-industry-and-empire-001 | units/publications/hobsbawm-industry-and-empire | title_original | world-design-history-ch16 | L321 | Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968. | bibliographic_fact | book_world-design-history | — |
+| evd-hobsbawm-industry-and-empire-002 | units/publications/hobsbawm-industry-and-empire | publication_type | world-design-history-ch16 | L321 | Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968. | entity_identity_only | book_world-design-history | — |
+| evd-hobsbawm-industry-and-empire-003 | units/publications/hobsbawm-industry-and-empire | chicago_citation | world-design-history-ch16 | L321 | Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968. | bibliographic_fact | book_world-design-history | — |
+| evd-hobsbawm-industry-and-empire-004 | units/publications/hobsbawm-industry-and-empire | bibliographic_boundary | world-design-history-ch16 | L321 | Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968. | entity_identity_only | book_world-design-history | — |
+| evd-hobsbawm-industry-and-empire-005 | units/publications/hobsbawm-industry-and-empire | publisher | world-design-history-ch16 | L321 | Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968. | bibliographic_fact | book_world-design-history | — |
+| evd-hobsbawm-industry-and-empire-006 | units/publications/hobsbawm-industry-and-empire | publication_year | world-design-history-ch16 | L321 | Hobsbawm, E. J. Industry and Empire: From 1750 to the Present Day. Harmondsworth: Penguin Books, 1968. | bibliographic_fact | book_world-design-history | — |

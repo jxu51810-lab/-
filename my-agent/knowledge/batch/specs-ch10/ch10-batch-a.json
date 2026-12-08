@@ -1,0 +1,1217 @@
+{
+  "batch": "ch10-a",
+  "cards": [
+    {
+      "slug": "arts-and-crafts-movement",
+      "candidate_id": "arts-and-crafts-movement-term",
+      "type": "term",
+      "title": "艺术与手工艺运动",
+      "name_en": "Arts and Crafts Movement",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L33、L35、L37、L39",
+      "location": "第10章，`## ·英国艺术与手工艺运动`首三段",
+      "sentence_summary": "19 世纪后半叶以英国为中心、以手工艺与制作质量为核心的一组设计师与团体的实践；术语自 1887 年 5 月起使用，但参与者既无共同美学，也无对手工的一致偏好。",
+      "description_zh": "「艺术与手工艺」这一术语到 1887 年 5 月才开始被使用：装订商科布登-桑德森提议把它吸收进新社团「艺术与手工艺展览协会」的名字，此后被用来描述一群由威廉·莫里斯所领导的英国设计师。源文对这顶帽子相当审慎：学者们常把他们的举动看作一场运动，「这在一定程度上有些道理」，但实际上当时的设计师既没有一种共同的美学，也没有对技艺而不是机器持有共同的偏好；把他们联合起来的只是对质量的关注和制作美好物品的愿望。他们的产品主要是家用的、偶尔用于教会，消费者主要是中产阶级——因为单件或小批量不可能以很低的价格出售。[S1，L33、L35、L37]",
+      "description_en": "The term 'Arts and Crafts' came into use only in May 1887, when the binder T. J. Cobden-Sanderson proposed it for the name of the Arts and Crafts Exhibition Society; it then described a group of British designers led by William Morris. The source is careful about the label: the designers shared neither an aesthetic nor a preference for craft over the machine, only a concern for quality and a wish to make good things. Their output was mostly domestic and bought by the middle class, since single or small-batch production could not be cheap.",
+      "source_context": "本节先从术语的来历写起，再逐段交代莫里斯的角色、产品的阶级分布，以及运动目标与现实之间的距离。",
+      "gaps": "源文未给运动的起止年代、成员名单或组织章程；「主要被中产阶级消费」为定性判断，无销售数据。",
+      "confidence": "medium",
+      "relations_note": "本卡为概念卡，不建关系边；与 `arts-and-crafts-exhibition-society`、`william-morris` 在文字中互指。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "艺术与手工艺运动",
+          "span": "L33",
+          "claim": "源文使用该中文名。",
+          "scope": "entity_identity_only",
+          "quote": "艺术与手工艺"
+        },
+        {
+          "name": "term_original",
+          "value": "Arts and Crafts Movement",
+          "span": "L33",
+          "claim": "源文给出英文社团名 The Arts and Crafts Exhibition Society，运动名按同一词根。",
+          "scope": "entity_identity_only",
+          "quote": "The Arts and Crafts Exhibition Society"
+        },
+        {
+          "name": "definition",
+          "value": "19 世纪后半叶以英国为中心、以手工艺与制作质量为核心的一组设计师与团体的实践",
+          "span": "L35",
+          "claim": "源文以「共同信念」界定这群人。",
+          "scope": "source_claim",
+          "quote": "他们的共同信念是，相对于为市场生产劣质商品的商业，设计意味着更多"
+        },
+        {
+          "name": "historical_context",
+          "value": "术语自 1887 年 5 月起使用，由科布登-桑德森提议并入「艺术与手工艺展览协会」之名",
+          "span": "L33",
+          "claim": "源文给出术语使用的起点与提议者。",
+          "scope": "source_claim",
+          "quote": "这一术语才开始被使用"
+        },
+        {
+          "name": "scope_note",
+          "value": "参与者既无共同美学，也无对手工而非机器的一致偏好，称之为「运动」只是部分成立",
+          "span": "L33",
+          "claim": "源文明确限定「运动」一词的适用程度。",
+          "scope": "interpretive_claim",
+          "quote": "当时的设计师们既没有一种共同的美学，也没有对技艺而不是机器持有共同的偏好"
+        },
+        {
+          "name": "characteristics",
+          "value": "作品以家用为主、偶尔用于教会；消费者主要是中产阶级",
+          "span": "L37",
+          "claim": "源文给出产品用途与消费群体。",
+          "scope": "source_claim",
+          "quote": "艺术与手工艺设计师的作品主要是被中产阶级所消费"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-carlyle",
+      "candidate_id": "thomas-carlyle-person",
+      "type": "person",
+      "title": "托马斯·卡莱尔",
+      "name_en": "Thomas Carlyle",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L9",
+      "location": "第10章，`## ·简介`第三段",
+      "sentence_summary": "英国历史学者、散文家（1795—1881），1829 年以《时代的标志》把当下命名为「机械时代」，其工业化批评强烈影响了拉斯金。",
+      "description_zh": "托马斯·卡莱尔是英国历史学者与散文家（1795—1881 年）。1829 年，在第一次议会改革于英国开始设计改革的数年前，他在《时代的标志》一文中哀叹现代生活中道德和精神内容的缺失，把当下命名为「机械时代」，以区别于他认为更富英雄主义、虔诚、崇高及道德的时代。源文强调他赋予「机械」一词的含义远比机器的控制要多：他关心的是工业化如何最大程度地改变生活方式——同胞们全神贯注于发展精确科学以解释和管理社会生活，却把灵感从生存中挤压出去。[S1，L9]",
+      "description_en": "Thomas Carlyle (1795–1881), British historian and essayist, argued in 'Signs of the Times' (1829) that the present was a 'Mechanical Age' marked by the loss of moral and spiritual content. The source stresses that his 'mechanical' meant far more than machine control: it named a whole transformation of how life was lived.",
+      "source_context": "卡莱尔在本章只出现于简介，作用是为拉斯金提供思想起点；后文反复以「克莱尔」这一异写指他。",
+      "gaps": "源文未给《时代的标志》的发表刊物、篇幅与其后著作；「第一次议会改革」的年代（1832）也未写出。",
+      "confidence": "high",
+      "relations_note": "源文明写其批评「强烈影响了」拉斯金，属 `influenced_by` 的逆向表述；KDS 16 条谓词无「影响」项，不建边，只在 `john-ruskin.influenced_by` 与 `relations_note` 中记录。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Thomas Carlyle",
+          "span": "L9",
+          "claim": "源文作 Tomas Carlyle（单 n），通行拼写为 Thomas。",
+          "scope": "entity_identity_only",
+          "quote": "托马斯·卡莱尔（Tomas Carlyle）"
+        },
+        {
+          "name": "aliases",
+          "value": "源文拼作 Tomas Carlyle；本节后文又写作「克莱尔」（L11、L13、L15）",
+          "span": "L9",
+          "claim": "源文自身的拼写形式，照录。",
+          "scope": "entity_identity_only",
+          "quote": "Tomas Carlyle"
+        },
+        {
+          "name": "birth_death",
+          "value": "1795—1881",
+          "span": "L9",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "卡莱尔（1795—1881年）"
+        },
+        {
+          "name": "occupation",
+          "value": "历史学者、散文家",
+          "span": "L9",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "英国历史学者、散文家托马斯·卡莱尔"
+        },
+        {
+          "name": "major_contributions",
+          "value": "以《时代的标志》把当下命名为「机械时代」，批评工业化造成道德与精神内容的缺失",
+          "span": "L9",
+          "claim": "源文概述其论旨。",
+          "scope": "source_claim",
+          "quote": "关于工业化的批评强烈影响了后来成为艺术与手工艺运动设计师的约翰·拉斯金"
+        },
+        {
+          "name": "key_publications",
+          "value": "《时代的标志》（Signs of the Times, 1829）",
+          "span": "L9",
+          "claim": "源文给出篇名与年份。",
+          "scope": "bibliographic_fact",
+          "quote": "在他的《时代的标志》（Signs of the Times）一文中"
+        }
+      ]
+    },
+    {
+      "slug": "signs-of-the-times",
+      "candidate_id": "signs-of-the-times-publication",
+      "type": "publication",
+      "title": "《时代的标志》",
+      "name_en": "Signs of the Times",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L9",
+      "location": "第10章，`## ·简介`第三段",
+      "sentence_summary": "卡莱尔 1829 年的文章，哀叹现代生活中道德与精神内容的缺失，把当下命名为「机械时代」。",
+      "description_zh": "《时代的标志》是卡莱尔 1829 年发表的文章。源文引其要旨：他哀叹现代生活中道德和精神内容的缺失，将当下命名为「机械时代」，以区别于之前那个他认为更加富有英雄主义、虔诚、崇高及道德的时代；并引其原话，说人类「在对外部事物的管理中」优于任何时代，而在「纯粹道德本性的任何层面」或许劣于大多数文明时代。[S1，L9]",
+      "description_en": "'Signs of the Times' (1829) is Carlyle's essay lamenting the loss of moral and spiritual content in modern life and naming the age 'Mechanical'. The source quotes his contrast between mastery over external things and inferiority in moral nature.",
+      "source_context": "该文是本章思想线的起点：卡莱尔→拉斯金→莫里斯。",
+      "gaps": "源文未给发表刊物、期号与文章篇幅；引文为中文转译，未附英文原文。",
+      "confidence": "high",
+      "relations_note": "源文明写作者为卡莱尔，属 `creation` 的「人→文本」语义；但本章对现代文本一律不建边（创作类边只覆盖设计作品与一手文本），故只在 `thomas-carlyle.key_publications` 记录。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Signs of the Times",
+          "span": "L9",
+          "claim": "源文给出英文篇名。",
+          "scope": "entity_identity_only",
+          "quote": "（Signs of the Times）"
+        },
+        {
+          "name": "publication_type",
+          "value": "文章",
+          "span": "L9",
+          "claim": "源文称其为「一文」。",
+          "scope": "bibliographic_fact",
+          "quote": "一文中哀叹"
+        },
+        {
+          "name": "publication_year",
+          "value": "1829",
+          "span": "L9",
+          "claim": "源文给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1829年"
+        },
+        {
+          "name": "contents",
+          "value": "哀叹现代生活中道德与精神内容的缺失，把当下命名为「机械时代」",
+          "span": "L9",
+          "claim": "源文概述文章内容。",
+          "scope": "source_claim",
+          "quote": "道德和精神内容的缺失"
+        },
+        {
+          "name": "impact",
+          "value": "其工业化批评强烈影响了后来成为艺术与手工艺运动设计师的拉斯金",
+          "span": "L9",
+          "claim": "源文给出影响关系。",
+          "scope": "source_claim",
+          "quote": "关于工业化的批评强烈影响了后来成为艺术与手工艺运动设计师的约翰·拉斯金"
+        }
+      ]
+    },
+    {
+      "slug": "mechanical-age",
+      "candidate_id": "mechanical-age-term",
+      "type": "term",
+      "title": "机械时代",
+      "name_en": "Mechanical Age",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L9",
+      "location": "第10章，`## ·简介`第三段",
+      "sentence_summary": "卡莱尔在《时代的标志》中对当下时代的命名，用以区别于更富英雄主义、虔诚、崇高及道德的时代；「机械」远不止机器的控制。",
+      "description_zh": "「机械时代」是卡莱尔 1829 年在《时代的标志》中给当下所起的名字，用来区别于之前那个他认为更加富有英雄主义、虔诚、崇高及道德的时代。源文特意指出，卡莱尔赋予「机械」一词的含义远比机器的控制要多得多：他关心的是工业化如何最大程度地改变生活方式，而不只是机器本身。[S1，L9]",
+      "description_en": "The 'Mechanical Age' is Carlyle's name, coined in 1829, for the present era, set against an earlier age he regarded as more heroic, devout, exalted and moral. The source insists that 'mechanical' meant far more than machine control: it concerned how industrialisation transformed the whole conduct of life.",
+      "source_context": "该词是本章对工业化批评的标签，后文拉斯金对「机器取代技工」的批评可视为其展开。",
+      "gaps": "源文未给该词在卡莱尔著作中的完整上下文，也未讨论其与「工业革命」概念的区别。",
+      "confidence": "high",
+      "relations_note": "概念卡，不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Mechanical Age",
+          "span": "L9",
+          "claim": "源文给出英文原词。",
+          "scope": "entity_identity_only",
+          "quote": "（Mechanical Age）"
+        },
+        {
+          "name": "term_zh",
+          "value": "机械时代",
+          "span": "L9",
+          "claim": "源文给出中文译名。",
+          "scope": "entity_identity_only",
+          "quote": "机械时代"
+        },
+        {
+          "name": "definition",
+          "value": "卡莱尔对当下时代的命名，用以区别于他认为更富英雄主义、虔诚、崇高及道德的时代",
+          "span": "L9",
+          "claim": "源文给出定义与对照项。",
+          "scope": "source_claim",
+          "quote": "以区分于之前的那个他认为更加富有英雄主义、虔诚、崇高及道德的时代"
+        },
+        {
+          "name": "scope_note",
+          "value": "「机械」的含义远不止机器的控制，指向工业化对生活方式的整体改变",
+          "span": "L9",
+          "claim": "源文明确限定词义范围。",
+          "scope": "interpretive_claim",
+          "quote": "的含义远比机器的控制要多得多"
+        },
+        {
+          "name": "historical_context",
+          "value": "出自 1829 年《时代的标志》，早于英国设计改革的启动",
+          "span": "L9",
+          "claim": "源文给出年份与思想史位置。",
+          "scope": "source_claim",
+          "quote": "1829年"
+        }
+      ]
+    },
+    {
+      "slug": "seven-lamps-of-architecture",
+      "candidate_id": "seven-lamps-of-architecture-publication",
+      "type": "publication",
+      "title": "《建筑的七盏灯》",
+      "name_en": "The Seven Lamps of Architecture",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L11",
+      "location": "第10章，`## ·简介`第四段",
+      "sentence_summary": "拉斯金 1849 年的著作，提出手工艺的道德、材料的诚实与设计的简洁性等后来成为艺术与手工艺实践标志的准则。",
+      "description_zh": "《建筑的七盏灯》出版于 1849 年，是拉斯金的早期代表作。源文把它列为艺术与手工艺实践的准则来源：书中提出手工艺的道德、材料的诚实，以及置身其中的设计的简洁性——这些后来成为指导该运动的标志性准则。[S1，L11]",
+      "description_en": "The Seven Lamps of Architecture (1849) is where Ruskin set out the morality of craft, the honesty of materials and simplicity of design — principles that later became hallmarks of Arts and Crafts practice.",
+      "source_context": "该书与《威尼斯之石》一起，构成本章反复引用的理论底座。",
+      "gaps": "源文未给出版社、版次、七盏灯的具体名目与各章内容。",
+      "confidence": "high",
+      "relations_note": "现代著作，不建关系边；作者信息见 `author` 字段。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Seven Lamps of Architecture",
+          "span": "L11",
+          "claim": "源文给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "（The Seven Lamps of Architecture, 1849年）"
+        },
+        {
+          "name": "publication_type",
+          "value": "著作",
+          "span": "L11",
+          "claim": "源文称「一书」。",
+          "scope": "bibliographic_fact",
+          "quote": "一书中"
+        },
+        {
+          "name": "publication_year",
+          "value": "1849",
+          "span": "L11",
+          "claim": "源文给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1849年"
+        },
+        {
+          "name": "contents",
+          "value": "提出手工艺的道德、材料的诚实与设计的简洁性",
+          "span": "L11",
+          "claim": "源文列出三项准则。",
+          "scope": "source_claim",
+          "quote": "手工艺的道德、材料的诚实，以及置身其中的设计的简洁性"
+        },
+        {
+          "name": "impact",
+          "value": "这些准则后来成为指导艺术与手工艺实践的标志性准则",
+          "span": "L11",
+          "claim": "源文给出其影响。",
+          "scope": "interpretive_claim",
+          "quote": "拉斯金提出了许多后来成为指导艺术与手工艺实践的标志性准则"
+        }
+      ]
+    },
+    {
+      "slug": "stones-of-venice",
+      "candidate_id": "stones-of-venice-publication",
+      "type": "publication",
+      "title": "《威尼斯之石》",
+      "name_en": "The Stones of Venice",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L11、L15",
+      "location": "第10章，`## ·简介`第四、五段",
+      "sentence_summary": "拉斯金 1853 年的著作，延续普金关于哥特艺术的论断而支持较适度的威尼斯哥特式；「哥特的天性」一章转向建造者的劳动实践。",
+      "description_zh": "《威尼斯之石》出版于 1853 年，延续了普金几年前关于哥特艺术的论断，但拉斯金支持较为适度的威尼斯哥特式，而不是启迪普金大多数设计的大教堂新哥特式；他并非普金那样的虔诚信徒，对宣扬一种宗教风格并无兴趣。在著名章节「哥特的天性」中，他越过风格而指向威尼斯建造者的劳动实践，赞扬手与眼之间错综复杂的关系。[S1，L11]",
+      "description_en": "The Stones of Venice (1853) continued Pugin's argument about Gothic, but Ruskin favoured a more modest Venetian Gothic rather than the cathedral Gothic that inspired most of Pugin's designs; he was not a believer like Pugin and had no interest in promoting a religious style. In 'The Nature of Gothic' he looked past style to the labour of the Venetian builders, praising the intricate relation between hand and eye.",
+      "source_context": "该书是本章「哥特—劳动」这条线的关键文本，后文莫里斯与阿什比都回到「手与眼」的论题。",
+      "gaps": "源文未给卷次、出版社与「哥特的天性」一章的完整译文；同一章在 L15 又译作「哥特艺术的本质」，两种译名并存。",
+      "confidence": "high",
+      "relations_note": "现代著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Stones of Venice",
+          "span": "L11",
+          "claim": "源文给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "（The Stones of Venice）"
+        },
+        {
+          "name": "publication_type",
+          "value": "著作",
+          "span": "L11",
+          "claim": "源文称「此书」。",
+          "scope": "bibliographic_fact",
+          "quote": "此书"
+        },
+        {
+          "name": "publication_year",
+          "value": "1853",
+          "span": "L11",
+          "claim": "源文给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1853年，他出版了《威尼斯之石》"
+        },
+        {
+          "name": "contents",
+          "value": "延续普金关于哥特艺术的论断，支持较适度的威尼斯哥特式；「哥特的天性」转向建造者的劳动实践",
+          "span": "L11",
+          "claim": "源文概述其论点与章节。",
+          "scope": "source_claim",
+          "quote": "他越过风格而指向威尼斯建造者的劳动实践"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "同一章在 L15 译作「哥特艺术的本质」（The Nature of Gothic），与 L11 的「哥特的天性」并存",
+          "span": "L15",
+          "claim": "源文自身两种译名，照录不统一。",
+          "scope": "bibliographic_fact",
+          "quote": "（The Nature of Gothic）中认为"
+        }
+      ]
+    },
+    {
+      "slug": "unto-this-last",
+      "candidate_id": "unto-this-last-publication",
+      "type": "publication",
+      "title": "《给未来者言》",
+      "name_en": "Unto This Last",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L27",
+      "location": "第10章，`## ·简介`第九段",
+      "sentence_summary": "拉斯金 1862 年出版的政治经济学文集，先在《康希尔》杂志连载，第四篇被撤稿；被甘地称为「我生命的转折点」。",
+      "description_zh": "《给未来者言》由拉斯金 1860 年发表于《康希尔》杂志的一系列政治经济学文章结集而成，1862 年以书名出版。文中他严厉斥责富人剥削那些为他们工作的人，呼吁正义感而非雇佣者与被雇佣者之间的剥削关系，并提出为所有劳动者制定标准工资的激进建议。三期之后杂志读者被激怒，第四篇文章被撤稿，这些文章后来在拉斯金以书的形式出版后才为人所知。该书后来被甘地称作「我生命的转折点」。[S1，L27]",
+      "description_en": "Unto This Last (1862) collects Ruskin's Cornhill essays on political economy. He denounced the rich for exploiting those who worked for them, called for justice rather than an exploitative relation between employer and employed, and proposed a standard wage for all labour. After three instalments readers were outraged and the fourth was withdrawn; the essays became known only when published as a book, which Gandhi called 'the turning point of my life'.",
+      "source_context": "该书标志拉斯金从艺术批评转向社会批评，也是本章「设计与社会正义」论题的文本依据。",
+      "gaps": "源文未给出版社、篇数与各篇标题；「标准工资」的具体数额与实施办法未述。",
+      "confidence": "high",
+      "relations_note": "现代著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Unto This Last",
+          "span": "L27",
+          "claim": "源文给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "（Unto This Last）"
+        },
+        {
+          "name": "publication_type",
+          "value": "文集",
+          "span": "L27",
+          "claim": "源文称「这些文章以……为名出版」。",
+          "scope": "bibliographic_fact",
+          "quote": "这些文章以《给未来者言》（Unto This Last）为名出版"
+        },
+        {
+          "name": "publication_year",
+          "value": "1862",
+          "span": "L27",
+          "claim": "源文给出出版年份。",
+          "scope": "bibliographic_fact",
+          "quote": "两年后，这些文章以"
+        },
+        {
+          "name": "contents",
+          "value": "斥责富人剥削劳动者，呼吁正义感而非剥削关系，主张为所有劳动者制定标准工资",
+          "span": "L27",
+          "claim": "源文概述其主张。",
+          "scope": "source_claim",
+          "quote": "他呼吁一种正义感而非雇佣者与被雇佣者之间的剥削关系"
+        },
+        {
+          "name": "impact",
+          "value": "被甘地称为「我生命的转折点」",
+          "span": "L27",
+          "claim": "源文给出甘地的评价。",
+          "scope": "source_claim",
+          "quote": "该书后来被印度政治领袖莫罕达斯·甘地（Mohandas Gandhi）称作"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "先在《康希尔》杂志连载，第四篇被撤稿，后以书的形式出版",
+          "span": "L27",
+          "claim": "源文交代发表过程。",
+          "scope": "bibliographic_fact",
+          "quote": "第四篇文章被撤稿"
+        }
+      ]
+    },
+    {
+      "slug": "cornhill-magazine",
+      "candidate_id": "cornhill-magazine-publication",
+      "type": "publication",
+      "title": "《康希尔》杂志",
+      "name_en": "Cornhill Magazine",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L27",
+      "location": "第10章，`## ·简介`第九段",
+      "sentence_summary": "1860 年刊载拉斯金政治经济学系列文章的杂志；三期后读者被激怒，第四篇被撤稿。",
+      "description_zh": "《康希尔》杂志是拉斯金 1860 年发表政治经济学系列文章的刊物。源文称它为「新的《康希尔》杂志」，并记载了连载的结局：三期之后杂志读者被激怒，第四篇文章被撤稿。[S1，L27]",
+      "description_en": "The Cornhill Magazine, described as 'new', carried Ruskin's series on political economy in 1860. After three instalments its readers were outraged and the fourth was withdrawn.",
+      "source_context": "该刊是《给未来者言》的初刊处，在源文中只出现一次。",
+      "gaps": "源文未给出版者、主编、创刊年与发行量；「新的」一词所指不明。",
+      "confidence": "medium",
+      "relations_note": "刊物卡，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Cornhill",
+          "span": "L27",
+          "claim": "源文给出英文刊名。",
+          "scope": "entity_identity_only",
+          "quote": "（Cornhill）"
+        },
+        {
+          "name": "publication_type",
+          "value": "杂志",
+          "span": "L27",
+          "claim": "源文称「杂志」。",
+          "scope": "bibliographic_fact",
+          "quote": "发表于新的《康希尔》（Cornhill）杂志上"
+        },
+        {
+          "name": "contents",
+          "value": "刊载拉斯金关于政治经济学的系列文章",
+          "span": "L27",
+          "claim": "源文给出连载内容。",
+          "scope": "source_claim",
+          "quote": "一系列政治经济学方面的文章"
+        },
+        {
+          "name": "impact",
+          "value": "三期之后读者被激怒，第四篇文章被撤稿",
+          "span": "L27",
+          "claim": "源文给出连载的中断。",
+          "scope": "source_claim",
+          "quote": "三期之后，杂志读者们被激怒了"
+        }
+      ]
+    },
+    {
+      "slug": "working-mens-college",
+      "candidate_id": "working-mens-college-institution",
+      "type": "institution",
+      "title": "伦敦工人学院",
+      "name_en": "Working Men's College",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L23、L25",
+      "location": "第10章，`## ·简介`第七段",
+      "sentence_summary": "1854 年由莫里斯（F. D. Maurice）等人在伦敦东区创办的工人教育机构；拉斯金在此教授制图与设计，罗塞蒂、布朗、伯恩·琼斯在此授课。",
+      "description_zh": "伦敦工人学院位于伦敦东区，1854 年由「基督教社会主义运动」中的杰出人物弗里德里克·丹尼森·莫里斯创办。同年，拉斯金在这里开始实施他做一名教师的人生理想，教授制图与设计；学院令人联想此前已在英格兰和美国组建的技工学院，目的是为工人提供比工厂所能接受到的更深层次的知识，课程包括制图、历史、科学与艺术。拉斯金说服罗塞蒂和马多克斯·布朗到学院授课，伯恩·琼斯也加入。学院的另一位行政人员马克穆多数年后成立了世纪行会。[S1，L23]",
+      "description_en": "The Working Men's College in London's East End was founded in 1854 by F. D. Maurice, a leading figure of the Christian Socialist movement. Ruskin began teaching drawing and design there the same year; the college aimed to give workers deeper knowledge than the factory could, through courses in drawing, history, science and art. Rossetti, Madox Brown and Burne-Jones also taught, and Mackmurdo, another administrator, later founded the Century Guild.",
+      "source_context": "工人学院在源文中作为「另一种设计教育」与科尔的设计院校体系对照：拉斯金认为设计技术只是更宽广文化结构的一部分。",
+      "gaps": "源文未给学院地址、学生人数、经费来源与课程年限；「那一年」指 1854 年，由前句「1854年」推得。",
+      "confidence": "high",
+      "relations_note": "源文明写拉斯金「说服」罗塞蒂与布朗授课，属「任职/受雇」类语义，KDS 16 条谓词无对应项，不建边；创办人关系（莫里斯→学院）属「创办机构」缺口，同样只记 `relations_note`。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Working Men's College",
+          "span": "L23",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Working Men's College）"
+        },
+        {
+          "name": "name_zh",
+          "value": "伦敦工人学院",
+          "span": "L23",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "伦敦工人学院"
+        },
+        {
+          "name": "institution_type",
+          "value": "工人教育机构",
+          "span": "L23",
+          "claim": "源文称「学院」，并说明其对象为工人。",
+          "scope": "basic_fact",
+          "quote": "工人学院"
+        },
+        {
+          "name": "founding_year",
+          "value": "1854",
+          "span": "L23",
+          "claim": "源文给出创立年份。",
+          "scope": "basic_fact",
+          "quote": "这个学院在那一年刚刚由"
+        },
+        {
+          "name": "functions",
+          "value": "为工人提供比工厂所能接受到的更深层次的知识，课程含制图、历史、科学与艺术",
+          "span": "L23",
+          "claim": "源文给出办学目的与课程。",
+          "scope": "source_claim",
+          "quote": "工人学院的目的是为工人提供一种比他们在工厂所能接受到的更深层次的知识"
+        },
+        {
+          "name": "associated_persons",
+          "value": "F. D. 莫里斯创办；拉斯金教授制图与设计；罗塞蒂、马多克斯·布朗、伯恩·琼斯授课",
+          "span": "L23",
+          "claim": "源文列出相关人员。",
+          "scope": "source_claim",
+          "quote": "斯金说服了罗塞蒂和马多克斯·布朗到学院里授课"
+        }
+      ]
+    },
+    {
+      "slug": "frederick-denison-maurice",
+      "candidate_id": "frederick-denison-maurice-person",
+      "type": "person",
+      "title": "弗里德里克·丹尼森·莫里斯",
+      "name_en": "F. D. Maurice",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L23",
+      "location": "第10章，`## ·简介`第七段",
+      "sentence_summary": "基督教社会主义运动人物（1805—1872），1854 年创办伦敦工人学院。",
+      "description_zh": "弗里德里克·丹尼森·莫里斯（1805—1872 年）是「基督教社会主义运动」中的杰出人物。1854 年，他在伦敦东区创办了伦敦工人学院，拉斯金随即在这里开始其教学生涯。[S1，L23]",
+      "description_en": "F. D. Maurice (1805–1872) was a leading figure of the Christian Socialist movement. In 1854 he founded the Working Men's College in London's East End, where Ruskin then began teaching.",
+      "source_context": "源文只提其身份与创办行为，未展开其神学或社会思想。",
+      "gaps": "源文未给其著作、教职与在运动中的具体角色；与威廉·莫里斯同姓不同人，源文未作区分说明。",
+      "confidence": "high",
+      "relations_note": "「创办机构」属 KDS 谓词缺口（person→institution），不建边，记录在 `relations_note`。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "F. D. Maurice",
+          "span": "L23",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（F. D. Maurice, 1805—1872年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1805—1872",
+          "span": "L23",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1805—1872年"
+        },
+        {
+          "name": "occupation",
+          "value": "基督教社会主义运动人物、伦敦工人学院创办人",
+          "span": "L23",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "基督教社会主义运动"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "伦敦工人学院",
+          "span": "L23",
+          "claim": "源文给出创办关系。",
+          "scope": "basic_fact",
+          "quote": "这个学院在那一年刚刚由"
+        }
+      ]
+    },
+    {
+      "slug": "pre-raphaelite-brotherhood",
+      "candidate_id": "pre-raphaelite-brotherhood-institution",
+      "type": "institution",
+      "title": "拉斐尔前派兄弟会",
+      "name_en": "Pre-Raphaelite Brotherhood",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L21",
+      "location": "第10章，`## ·简介`第六段",
+      "sentence_summary": "1851—1854 年间受拉斯金支持的画家团体，反对皇家学院的生硬绘画，在中世纪主题中寻找更富浪漫与精神视角的描绘。",
+      "description_zh": "拉斐尔前派兄弟会是一群画家自命的团体，1851 至 1854 年间受到拉斯金的公开支持。他们受 15、16 世纪意大利艺术启发，反对皇家学院的生硬绘画，在所推崇的中世纪主题中寻找对生活更富浪漫和精神视角的描绘。团体成员中，罗塞蒂与马多克斯·布朗后来积极与莫里斯、伯恩·琼斯联系；伯恩·琼斯在自己的绘画以及与莫里斯合作的项目中反复采用该派的中世纪主题。[S1，L21]",
+      "description_en": "The Pre-Raphaelite Brotherhood was a group of painters supported by Ruskin between 1851 and 1854. Inspired by 15th- and 16th-century Italian art, they opposed the stiffness of Royal Academy painting and sought a more romantic and spiritual view of life in medieval subjects. Rossetti and Madox Brown later connected with Morris and Burne-Jones, the latter repeatedly using their medieval themes.",
+      "source_context": "该团体是拉斯金艺术观的组织化体现，也是莫里斯商行视觉风格的前史。",
+      "gaps": "源文未给成立年份（通行说法为 1848）、成员完整名单与解散时间；「受支持」的具体形式（资助、评论、授课）未述。",
+      "confidence": "medium",
+      "relations_note": "拉斯金「支持」该团体，属无谓词语义；成员关系（罗塞蒂等→兄弟会）属 `member_of` 语义，但本章未给成员名册，不硬凑边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Pre-Raphaelite Brotherhood",
+          "span": "L21",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Pre-Raphaelite Brotherhood）"
+        },
+        {
+          "name": "name_zh",
+          "value": "拉斐尔前派兄弟会",
+          "span": "L21",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "拉斐尔前派兄弟会"
+        },
+        {
+          "name": "institution_type",
+          "value": "画家团体",
+          "span": "L21",
+          "claim": "源文称其为「一群……的画家」。",
+          "scope": "basic_fact",
+          "quote": "一群自称为"
+        },
+        {
+          "name": "active_period",
+          "value": "1851—1854 年间受拉斯金支持",
+          "span": "L21",
+          "claim": "源文给出支持期，非团体存续期。",
+          "scope": "source_claim",
+          "quote": "在1851至1854年间，他支持一群自称为"
+        },
+        {
+          "name": "functions",
+          "value": "反对皇家学院的生硬绘画，在中世纪主题中寻找更富浪漫与精神视角的描绘",
+          "span": "L21",
+          "claim": "源文给出艺术主张。",
+          "scope": "source_claim",
+          "quote": "因为反对皇家学院的生硬绘画"
+        },
+        {
+          "name": "associated_persons",
+          "value": "罗塞蒂、马多克斯·布朗、伯恩·琼斯",
+          "span": "L21",
+          "claim": "源文列出相关画家。",
+          "scope": "source_claim",
+          "quote": "但丁·迦百利·罗塞蒂（Dante Gabriel Rosetti, 1828—1882年）、福特·马多克斯·布朗（Ford Maddox Brown, 1821—1893年）"
+        }
+      ]
+    },
+    {
+      "slug": "dante-gabriel-rossetti",
+      "candidate_id": "dante-gabriel-rossetti-person",
+      "type": "person",
+      "title": "但丁·迦百利·罗塞蒂",
+      "name_en": "Dante Gabriel Rossetti",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L21、L47、L102",
+      "location": "第10章，`## ·简介`第六段；`## ·英国艺术与手工艺运动`第三、十二段",
+      "sentence_summary": "英国画家、诗人（1828—1882），拉斐尔前派成员，后加入莫里斯商行；据说构思了商行的木制藤编扶手椅。",
+      "description_zh": "但丁·迦百利·罗塞蒂（1828—1882 年）是拉斐尔前派画家。在与莫里斯合作之前，他和朋友们已讨论过成立一家生产装饰品的公司；莫里斯开办公司时，他与马多克斯·布朗没有另起炉灶，而是加入莫里斯那里。商行最有经济价值的简易乡村家具系列，起点据说就是他构思的木制藤编扶手椅。[S1，L21、L47、L102]",
+      "description_en": "Dante Gabriel Rossetti (1828–1882) was a Pre-Raphaelite painter. Before working with Morris he and his friends had discussed a company to produce decorative objects; when Morris founded his firm, Rossetti and Madox Brown joined it rather than starting their own. The firm's most commercially valuable range of simple country furniture began with a wooden cane-seated armchair said to have been conceived by Rossetti.",
+      "source_context": "罗塞蒂在源文中出现三次：作为拉斐尔前派成员、作为商行加入者、作为藤编椅的构思者。",
+      "gaps": "源文未给其具体画作、诗歌作品与在商行的职务；「据说」表明构思一事属传闻，源文自身已加限定。",
+      "confidence": "medium",
+      "relations_note": "「加入商行」属成员关系（`member_of`），但源文只写「加入莫里斯那里」，未写正式身份，不建边；藤编椅的构思属 `creation` 语义但带「据说」，与 `direct` 不符，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Dante Gabriel Rosetti",
+          "span": "L21",
+          "claim": "源文拼作 Rosetti（单 t），通行拼写为 Rossetti。",
+          "scope": "entity_identity_only",
+          "quote": "（Dante Gabriel Rosetti, 1828—1882年）"
+        },
+        {
+          "name": "aliases",
+          "value": "源文拼作 Rosetti；L182 中文又作「罗塞蒂」",
+          "span": "L21",
+          "claim": "源文自身拼写，照录。",
+          "scope": "entity_identity_only",
+          "quote": "Dante Gabriel Rosetti"
+        },
+        {
+          "name": "birth_death",
+          "value": "1828—1882",
+          "span": "L21",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1828—1882年"
+        },
+        {
+          "name": "occupation",
+          "value": "画家（拉斐尔前派成员）",
+          "span": "L21",
+          "claim": "源文将其列为该团体的画家。",
+          "scope": "basic_fact",
+          "quote": "的画家，因为他们受到了15世纪"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "莫里斯－马歇尔－福克纳公司（商行）",
+          "span": "L47",
+          "claim": "源文写他加入莫里斯的公司。",
+          "scope": "source_claim",
+          "quote": "罗塞蒂和福特·马多克斯·布朗不是着手自己的公司"
+        },
+        {
+          "name": "representative_works",
+          "value": "木制藤编扶手椅（据说由他构思）",
+          "span": "L102",
+          "claim": "源文以「据说」限定。",
+          "scope": "source_claim",
+          "quote": "从据说由但丁·迦百利·罗塞蒂（Dante Gabriel Rosetti, 1828—1882年）构思的木制藤编扶手椅开始"
+        }
+      ]
+    },
+    {
+      "slug": "ford-madox-brown",
+      "candidate_id": "ford-madox-brown-person",
+      "type": "person",
+      "title": "福特·马多克斯·布朗",
+      "name_en": "Ford Madox Brown",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L21、L23、L47、L104",
+      "location": "第10章，`## ·简介`第六、七段；`## ·英国艺术与手工艺运动`第三、十三段",
+      "sentence_summary": "英国画家（1821—1893），拉斐尔前派相关画家，伦敦工人学院授课，后加入莫里斯商行；可能设计过商行的圆形藤编椅。",
+      "description_zh": "福特·马多克斯·布朗（1821—1893 年）是拉斐尔前派圈中的画家。拉斯金说服他与罗塞蒂到伦敦工人学院授课；莫里斯开办公司时，他与罗塞蒂一起加入。商行的藤编椅系列中，还有一款圆形藤编椅被源文称为「或许已经设计过」他的作品。[S1，L21、L23、L47、L104]",
+      "description_en": "Ford Madox Brown (1821–1893) was a painter in the Pre-Raphaelite circle. Ruskin persuaded him and Rossetti to teach at the Working Men's College, and he joined Morris's firm with Rossetti. A round cane chair in the firm's range is described as perhaps designed by him.",
+      "source_context": "布朗在源文中是连接拉斐尔前派、工人学院与商行的中间人物。",
+      "gaps": "源文未给其代表作与在商行的具体职责；圆形藤编椅的归属以「或许」限定，不能作确定归属。",
+      "confidence": "medium",
+      "relations_note": "「或许已经设计过」带推测，不建 `creation` 边；授课属任职缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Ford Maddox Brown",
+          "span": "L21",
+          "claim": "源文拼作 Maddox，通行拼写亦作 Madox。",
+          "scope": "entity_identity_only",
+          "quote": "（Ford Maddox Brown, 1821—1893年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1821—1893",
+          "span": "L21",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1821—1893年"
+        },
+        {
+          "name": "occupation",
+          "value": "画家",
+          "span": "L104",
+          "claim": "源文称其为「拉斐尔前派艺术家」。",
+          "scope": "basic_fact",
+          "quote": "被拉斐尔前派艺术家福特·马多克斯·布朗"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "伦敦工人学院（授课）；莫里斯商行（加入）",
+          "span": "L23",
+          "claim": "源文给出授课与加入两事。",
+          "scope": "source_claim",
+          "quote": "斯金说服了罗塞蒂和马多克斯·布朗到学院里授课"
+        },
+        {
+          "name": "representative_works",
+          "value": "圆形藤编椅（源文称「或许已经设计过」）",
+          "span": "L104",
+          "claim": "源文以「或许」限定归属。",
+          "scope": "source_claim",
+          "quote": "或许已经设计过的一个圆形藤编椅"
+        }
+      ]
+    },
+    {
+      "slug": "edward-burne-jones",
+      "candidate_id": "edward-burne-jones-person",
+      "type": "person",
+      "title": "爱德华·伯恩·琼斯",
+      "name_en": "Edward Burne-Jones",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L21、L41、L84、L96",
+      "location": "第10章，`## ·简介`第六段；`## ·英国艺术与手工艺运动`第五、九、十八段",
+      "sentence_summary": "英国画家（1833—1898），莫里斯在牛津结识的终生朋友，商行合伙人；负责彩绘玻璃、黄道十二宫嵌板与圣杯挂毯的纹章设计。",
+      "description_zh": "爱德华·伯恩·琼斯（1833—1898 年）是极有天赋的画家。1853 年莫里斯入牛津大学时与他相识，两人成为终生密友；两人都受拉斐尔前派画家以及卡莱尔、拉斯金著作的影响。他在自己的绘画以及与莫里斯合作的项目中反复采用拉斐尔前派的中世纪主题。在商行，他为「绿色餐厅」设计了绘有黄道十二宫标志的嵌板与大量彩绘玻璃；在圣杯挂毯项目中负责纹章设计。[S1，L21、L41、L84、L96]",
+      "description_en": "Edward Burne-Jones (1833–1898) was a highly gifted painter. He met Morris at Oxford in 1853 and became a lifelong friend; both were influenced by the Pre-Raphaelites and by Carlyle and Ruskin. He repeatedly used Pre-Raphaelite medieval themes in his own painting and in collaborations with Morris. For the firm he designed the zodiac panels and much of the stained glass of the Green Dining Room, and the heraldry of the Holy Grail tapestries.",
+      "source_context": "伯恩-琼斯是商行视觉形象的主要作者之一，源文三次给出具体作品分工。",
+      "gaps": "源文未给其代表作清单、与莫里斯的具体合作项目名；生卒年在 L21 与 L41 两处一致。",
+      "confidence": "high",
+      "relations_note": "「商行合伙人」属成员关系；「为绿色餐厅设计嵌板/彩绘玻璃」「为挂毯设计纹章」属 `creation` 语义，可建边（direct）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Edward Burne-Jones",
+          "span": "L21",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Edward Burne-Jones, 1833—1898年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1833—1898",
+          "span": "L21",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1833—1898年"
+        },
+        {
+          "name": "occupation",
+          "value": "画家",
+          "span": "L21",
+          "claim": "源文称其为「非常有天赋的画家」。",
+          "scope": "basic_fact",
+          "quote": "琼斯是一个非常有天赋的画家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "在绘画与与莫里斯合作的项目中采用拉斐尔前派的中世纪主题",
+          "span": "L21",
+          "claim": "源文给出风格贡献。",
+          "scope": "source_claim",
+          "quote": "他在自己的绘画以及与莫里斯合作的很多项目中都采用"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "莫里斯－马歇尔－福克纳公司；牛津大学（与莫里斯结识）",
+          "span": "L41",
+          "claim": "源文给出结识地点与商行身份。",
+          "scope": "source_claim",
+          "quote": "在那儿他认识了爱德华·伯恩-琼斯（Edward Burne-Jones, 1833—1898年）"
+        },
+        {
+          "name": "representative_works",
+          "value": "绿色餐厅黄道十二宫嵌板与彩绘玻璃；圣杯挂毯纹章",
+          "span": "L84",
+          "claim": "源文给出具体分工。",
+          "scope": "source_claim",
+          "quote": "伯恩-琼斯绘制的包含着黄道十二宫的标志以表现不同月份的其他嵌板点缀其间"
+        }
+      ]
+    },
+    {
+      "slug": "arthur-heygate-mackmurdo",
+      "candidate_id": "arthur-heygate-mackmurdo-person",
+      "type": "person",
+      "title": "阿瑟·赫吉特·马克穆多",
+      "name_en": "Arthur Heygate Mackmurdo",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L23、L130、L134、L136、L138",
+      "location": "第10章，`## ·简介`第七段；`## ·世纪行会`第一、三、四段",
+      "sentence_summary": "英国建筑师、设计师（1851—1942），1882 年与伊米奇创办世纪行会；1883 年设计《雷恩市教堂》扉页，其旋转线条常被视为新艺术的早期例子。",
+      "description_zh": "阿瑟·赫吉特·马克穆多（1851—1942 年）是建筑师出身的英国设计师。他先是伦敦工人学院的行政人员，后于 1882 年与希文·伊米奇创办世纪行会，目的在把普通物品的生产提升至艺术领域；他提议「在绘画和雕塑之外恢复建筑、装饰、玻璃彩绘、陶器、木刻和金属工艺的应有地位」。他对拉斯金的追随比对莫里斯更紧，逐期阅读《福斯·克拉维基亚》。1883 年，他为《雷恩市教堂》设计的扉页展现出卓越的绘图技巧，佩夫斯纳等学者认为上面的弯曲线条是新艺术的早期例子——源文对此持保留，认为这种看法只建立在形式类比上。[S1，L130、L134、L138]",
+      "description_en": "Arthur Heygate Mackmurdo (1851–1942) was an architect-trained designer. An administrator at the Working Men's College, he founded the Century Guild with Selwyn Image in 1882 to raise ordinary production to art, proposing to restore architecture, decoration, glass-painting, pottery, wood-engraving and metalwork to their proper place beside painting and sculpture. He followed Ruskin more closely than Morris, reading Fors Clavigera instalment by instalment. His 1883 title page for Wren's City Churches displays his draughtsmanship; Pevsner and others see its curved lines as an early instance of Art Nouveau, a view the source treats cautiously as resting on formal analogy alone.",
+      "source_context": "马克穆多是本章从莫里斯过渡到新艺术的关键人物，源文对他的评价带有明确的史学批判。",
+      "gaps": "源文未给其建筑作品清单、在工人学院的具体职务与晚年著述的完整书目；《人民宪章》的年份写作 1933，与其生卒年（1851—1942）尚可相容，但书名与内容未述。",
+      "confidence": "high",
+      "relations_note": "「创办世纪行会」属创办机构缺口（person→institution）；「设计《雷恩市教堂》扉页」属 `creation`，可建边（direct）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Arthur Heygate Mackmurdo",
+          "span": "L130",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Arthur Heygate Mackmurdo, 1851—1942 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1851—1942",
+          "span": "L130",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1851—1942 年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师、设计师",
+          "span": "L150",
+          "claim": "源文明确其建筑学训练。",
+          "scope": "basic_fact",
+          "quote": "马克穆多所受的是建筑学训练"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1882 年与伊米奇创办世纪行会；1883 年设计《雷恩市教堂》扉页",
+          "span": "L130",
+          "claim": "源文给出创办与设计两事。",
+          "scope": "source_claim",
+          "quote": "怀着将普通物品的生产提升至艺术领域的目的在 1882 年成立了"
+        },
+        {
+          "name": "influenced_by",
+          "value": "约翰·拉斯金（影响大于莫里斯）",
+          "span": "L130",
+          "claim": "源文给出影响比较。",
+          "scope": "source_claim",
+          "quote": "不过，拉斯金比莫里斯对马克穆多有着更大的影响"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "世纪行会；伦敦工人学院（行政人员）",
+          "span": "L23",
+          "claim": "源文给出两处身份。",
+          "scope": "source_claim",
+          "quote": "学院的另一位行政人员阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo）数年之后成立了"
+        }
+      ]
+    },
+    {
+      "slug": "century-guild",
+      "candidate_id": "century-guild-institution",
+      "type": "institution",
+      "title": "世纪行会",
+      "name_en": "Century Guild",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L130、L136、L152、L289",
+      "location": "第10章，`## ·世纪行会`全节；`## · 木马行会…`第二段",
+      "sentence_summary": "1882 年由马克穆多与伊米奇创办、1888 年解散的设计行会；产品含金工、壁纸、纺织品与家具，1884 年创办《木马》。",
+      "description_zh": "世纪行会由马克穆多与希文·伊米奇于 1882 年创办，目的在把普通物品的生产提升至艺术领域，遵循莫里斯对「次要艺术」的呼吁以消除美术与装饰艺术的分离。行会的许多工作以马克穆多的设计为基础；相当一部分设计交由已成立的制造商生产：壁纸是杰弗里公司，纺织品是辛普森－古德里公司，家具是柯林斯－洛克公司。它把铁和黄铜的门扣、合页、板材、烛台等金工制品，与壁纸设计、纺织品和商业公司生产的家具一起，结合到个人室内设计委托中。1888 年行会解散，原因不是财务困难，而是成员发展出其他兴趣、各自走路。1884 年起它发行季刊《木马》。[S1，L130、L136、L152、L289]",
+      "description_en": "The Century Guild was founded in 1882 by Mackmurdo and Selwyn Image to raise ordinary production to art, following Morris's call for the 'Lesser Arts' to dissolve the hierarchy between fine and decorative art. Much of its work was based on Mackmurdo's designs and much was made by established manufacturers: wallpaper by Jeffrey and Co., textiles by Simpson & Godlee, furniture by Collins & Lock. It combined metalwork, wallpaper, textiles and commercially made furniture within domestic interior commissions, and from 1884 issued the quarterly Hobby Horse. It dissolved in 1888 not for financial reasons but because members developed other interests.",
+      "source_context": "世纪行会是本章第一个「行会型」组织，后文的艺术工作者协会、手工艺行会与学校都以它为参照。",
+      "gaps": "源文未给行会成员名单、章程、展览记录与解散的确切月份；「仅仅六年」与 1882—1888 一致。",
+      "confidence": "high",
+      "relations_note": "「创办」属缺口；「设计交制造商生产」属机构→机构的生产关系，KDS 无对应谓词；行会成员的作品可建 `creation` 边（马克穆多→《雷恩市教堂》扉页）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Century Guild",
+          "span": "L130",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Century Guild）"
+        },
+        {
+          "name": "name_zh",
+          "value": "世纪行会",
+          "span": "L130",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "世纪行会"
+        },
+        {
+          "name": "institution_type",
+          "value": "设计行会",
+          "span": "L130",
+          "claim": "源文称「行会」。",
+          "scope": "basic_fact",
+          "quote": "世纪行会"
+        },
+        {
+          "name": "founding_year",
+          "value": "1882",
+          "span": "L130",
+          "claim": "源文给出创办年份。",
+          "scope": "basic_fact",
+          "quote": "在 1882 年成立了"
+        },
+        {
+          "name": "active_period",
+          "value": "1882—1888",
+          "span": "L152",
+          "claim": "源文给出解散年份。",
+          "scope": "basic_fact",
+          "quote": "仅仅六年之后，1888年世纪行会就解散了"
+        },
+        {
+          "name": "functions",
+          "value": "把手工艺产品（金工、壁纸、纺织品、家具）结合到个人室内设计委托中",
+          "span": "L152",
+          "claim": "源文给出业务范围。",
+          "scope": "source_claim",
+          "quote": "世纪行会将手工艺产品，尤其是铁和黄铜的门扣、合页、板材、烛台"
+        },
+        {
+          "name": "products",
+          "value": "壁纸（杰弗里公司）、纺织品（辛普森－古德里公司）、家具（柯林斯－洛克公司）",
+          "span": "L136",
+          "claim": "源文列出三家制造商。",
+          "scope": "source_claim",
+          "quote": "壁纸是杰弗里公司（Jeffrey and Co.），纺织品是辛普森－古德里公司（Simpson & Godlee），家具是柯林斯－洛克公司（Collins & Lock）"
+        },
+        {
+          "name": "associated_persons",
+          "value": "马克穆多、伊米奇、霍恩",
+          "span": "L289",
+          "claim": "源文给出《木马》编辑。",
+          "scope": "source_claim",
+          "quote": "该杂志的编辑是马克穆多和赫伯特·霍恩"
+        }
+      ]
+    },
+    {
+      "slug": "guild-of-st-george",
+      "candidate_id": "guild-of-st-george-institution",
+      "type": "institution",
+      "title": "圣乔治公会",
+      "name_en": "Guild of St. George",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L132",
+      "location": "第10章，`## ·世纪行会`第二段",
+      "sentence_summary": "拉斯金 1871 年成立的公会，意图建立以中世纪理想生活为基础的艺术家与技工社区以对抗工业社会弊病，实际成果有限。",
+      "description_zh": "圣乔治公会由拉斯金于 1871 年成立，目的是通过建立一个以中世纪理想生活为基础的艺术家和技工社区，对抗工业社会的弊病。但源文对其成效评价很低：除一个小村舍博物馆和一点显露出对工人阶级屈尊俯就的工人住所外，公会并没有什么成果。[S1，L132]",
+      "description_en": "The Guild of St. George was founded by Ruskin in 1871 to set up a community of artists and craftsmen modelled on an idealised medieval life, as a counter to the ills of industrial society. The source judges its results meagre: apart from a small cottage museum and some workers' housing that betrayed condescension, it achieved little.",
+      "source_context": "该公会是拉斯金社会理想的制度化尝试，与莫里斯的商行形成对照：一个失败，一个在商业上成功。",
+      "gaps": "源文未给公会章程、成员、资产与现存状态；「小村舍博物馆」的地点未述。",
+      "confidence": "high",
+      "relations_note": "「创办」属缺口；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Guild of St. George",
+          "span": "L132",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Guild of St. George）"
+        },
+        {
+          "name": "name_zh",
+          "value": "圣乔治公会",
+          "span": "L132",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "圣乔治公会"
+        },
+        {
+          "name": "founding_year",
+          "value": "1871",
+          "span": "L132",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "他在1871年成立该公会"
+        },
+        {
+          "name": "functions",
+          "value": "建立以中世纪理想生活为基础的艺术家与技工社区，对抗工业社会弊病",
+          "span": "L132",
+          "claim": "源文给出宗旨。",
+          "scope": "source_claim",
+          "quote": "通过建立一个以中世纪理想生活为基础的艺术家和技工社区，以对抗工业社会的弊病"
+        },
+        {
+          "name": "academic_significance",
+          "value": "除一个小村舍博物馆与一点工人住所外，公会并没有什么成果",
+          "span": "L132",
+          "claim": "源文给出成效评价。",
+          "scope": "interpretive_claim",
+          "quote": "公会并没有什么成果"
+        }
+      ]
+    },
+    {
+      "slug": "fors-clavigera",
+      "candidate_id": "fors-clavigera-publication",
+      "type": "publication",
+      "title": "《福斯·克拉维基亚》",
+      "name_en": "Fors Clavigera",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L130",
+      "location": "第10章，`## ·世纪行会`第一段",
+      "sentence_summary": "拉斯金 1871 年起自办的月刊，连载其社会理论；马克穆多逐期阅读。",
+      "description_zh": "《福斯·克拉维基亚》是拉斯金自办的月刊，1871 年开始发行。源文用一条译者注解释刊名由三个拉丁词截取组合而成，分别代表人类的天赋、选择适当时机和努力进取。在该刊中，拉斯金提出了他曾在《给未来者言》中首次明确提出的一些社会理论；马克穆多热切地追随着它的每一期。[S1，L130]",
+      "description_en": "Fors Clavigera was Ruskin's own monthly, begun in 1871. A translator's note in the source explains the title as a compression of Latin words for human endowment, the choice of the right moment, and persevering effort. In its pages Ruskin set out social theories first broached in Unto This Last; Mackmurdo followed every instalment eagerly.",
+      "source_context": "该刊是拉斯金与年轻一代（马克穆多）之间的传播渠道，也是圣乔治公会的宣告处。",
+      "gaps": "源文未给期数、停刊年、印量与撰稿人名单；刊名释义来自译者注，非源文正文。",
+      "confidence": "high",
+      "relations_note": "刊物卡，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Fors Clavigera",
+          "span": "L130",
+          "claim": "源文给出英文刊名。",
+          "scope": "entity_identity_only",
+          "quote": "Fors Clavigera"
+        },
+        {
+          "name": "publication_type",
+          "value": "月刊",
+          "span": "L130",
+          "claim": "源文称「月刊」。",
+          "scope": "bibliographic_fact",
+          "quote": "拉斯金的月刊"
+        },
+        {
+          "name": "publication_year",
+          "value": "1871 年起发行",
+          "span": "L130",
+          "claim": "源文给出发行年份。",
+          "scope": "bibliographic_fact",
+          "quote": "在该杂志 1871 年开始发行的前一年"
+        },
+        {
+          "name": "contents",
+          "value": "连载拉斯金的社会理论，并宣布圣乔治公会的成立",
+          "span": "L132",
+          "claim": "源文给出刊物内容与其中一项宣告。",
+          "scope": "source_claim",
+          "quote": "在最早的几期《福斯·克拉维基亚》中，拉斯金宣布了圣乔治公会"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "刊名释义出自译者注（三个拉丁词截取组合），非拉斯金原文",
+          "span": "L130",
+          "claim": "源文以方括号标明译者注。",
+          "scope": "bibliographic_fact",
+          "quote": "译者注"
+        }
+      ]
+    },
+    {
+      "slug": "selwyn-image",
+      "candidate_id": "selwyn-image-person",
+      "type": "person",
+      "title": "希文·伊米奇",
+      "name_en": "Selwyn Image",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L130、L289、L292、L297",
+      "location": "第10章，`## ·世纪行会`第一段；`## · 木马行会…`第二、四段",
+      "sentence_summary": "英国设计师、作家（1849—1930），1882 年与马克穆多共同创办世纪行会，《木马》编辑与封面设计者之一。",
+      "description_zh": "希文·伊米奇（1849—1930 年）与马克穆多怀着将普通物品的生产提升至艺术领域的目的，于 1882 年共同创办世纪行会。他为《木马》设计木版插图、首字母与相关配饰，并做出颇为耗费的黑白线书脊，上面是一位骑在马背上的骑士，或许是对莫里斯中世纪兴趣的致敬。源文对他的中文译名不统一，另有「希尔文·伊米奇」「塞尔文·伊米奇」两种写法。[S1，L130、L289、L292、L297]",
+      "description_en": "Selwyn Image (1849–1930) co-founded the Century Guild with Mackmurdo in 1882. For Hobby Horse he designed woodcut illustrations, initials and ornaments, and made the laborious black-and-white line spine showing a knight on horseback, perhaps a nod to Morris's medievalism. The source spells his Chinese name three different ways.",
+      "source_context": "伊米奇是世纪行会的第二位创办人，在《木马》的视觉设计中承担主要工作。",
+      "gaps": "源文未给其教育背景、其他设计作品与著作；三种中文译名并存，未统一。",
+      "confidence": "medium",
+      "relations_note": "「共同创办」属缺口；「设计《木马》封面/书脊」属 `creation`，可建边（direct）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Selwyn Image",
+          "span": "L130",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Selwyn Image, 1849—1930 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1849—1930",
+          "span": "L130",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1849—1930 年"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师、作家",
+          "span": "L130",
+          "claim": "源文将其与马克穆多并列为行会创办人，并在 L289 记其散文。",
+          "scope": "basic_fact",
+          "quote": "希文·伊米奇（Selwyn Image, 1849—1930 年）怀着"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "世纪行会（共同创办人）；《木马》（编辑）",
+          "span": "L130",
+          "claim": "源文给出创办关系。",
+          "scope": "source_claim",
+          "quote": "马克穆多和希文·伊米奇"
+        },
+        {
+          "name": "aliases",
+          "value": "源文另作「希尔文·伊米奇」（L289）、「塞尔文·伊米奇」（L292）",
+          "span": "L289",
+          "claim": "源文自身三种写法，照录。",
+          "scope": "entity_identity_only",
+          "quote": "希尔文·伊米奇"
+        }
+      ]
+    }
+  ]
+}

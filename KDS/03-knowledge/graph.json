@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-12-04T03:21:29+00:00",
+  "predicate_table": {
+    "declared_by_manual": 44,
+    "available": 16,
+    "gap": "G-01"
+  },
+  "nodes": [
+    {
+      "id": "units/cultures/acheulean",
+      "label": "阿舍利文化（Acheulean）",
+      "type": "culture",
+      "status": "source_backed",
+      "degree": 2
+    },
+    {
+      "id": "units/cultures/aurignacian",
+      "label": "奥瑞纳文化（Aurignacian）",
+      "type": "culture",
+      "status": "source_backed",
+      "degree": 0
+    },
+    {
+      "id": "units/cultures/jomon",
+      "label": "绳文文化（Jomon）",
+      "type": "culture",
+      "status": "source_backed",
+      "degree": 0
+    },
+    {
+      "id": "units/cultures/mousterian",
+      "label": "莫斯特文化（Mousterian）",
+      "type": "culture",
+      "status": "source_backed",
+      "degree": 2
+    },
+    {
+      "id": "units/cultures/oldowan",
+      "label": "奥杜韦文化（Oldowan）",
+      "type": "culture",
+      "status": "source_backed",
+      "degree": 2
+    },
+    {
+      "id": "units/persons/christopher-stringer",
+      "label": "克里斯托弗·斯特林格（Christopher Stringer）",
+      "type": "person",
+      "status": "source_backed",
+      "degree": 0
+    },
+    {
+      "id": "units/persons/daniel-wilson",
+      "label": "丹尼尔·威尔逊（Daniel Wilson）",
+      "type": "person",
+      "status": "source_backed",
+      "degree": 2
+    },
+    {
+      "id": "units/persons/louis-leakey",
+      "label": "路易斯·利基（Louis Leakey）",
+      "type": "person",
+      "status": "source_backed",
+      "degree": 1
+    },
+    {
+      "id": "units/persons/marek-kohn",
+      "label": "马雷克·科恩（Marek Kohn）",
+      "type": "person",
+      "status": "source_backed",
+      "degree": 0
+    },
+    {
+      "id": "units/persons/milford-wolpoff",
+      "label": "米尔福德·沃尔波夫（Milford Wolpoff）",
+      "type": "person",
+      "status": "source_backed",
+      "degree": 0
+    },
+    {
+      "id": "units/persons/steven-mithen",
+      "label": "史蒂芬·米森（Steven Mithen）",
+      "type": "person",
+      "status": "source_backed",
+      "degree": 0
+    },
+    {
+      "id": "units/persons/thomsen",
+      "label": "托姆森（Jurgensen Thomsen）",
+      "type": "person",
+      "status": "source_backed",
+      "degree": 2
+    },
+    {
+      "id": "units/places/altamira",
+      "label": "阿尔塔米拉洞窟（Altamira）",
+      "type": "place",
+      "status": "source_backed",
+      "degree": 0
+    },
+    {
+      "id": "units/places/langdale-pike",
+      "label": "兰代尔派克斧头工场（Langdale Pike）",
+      "type": "place",
+      "status": "source_backed",
+      "degree": 2
+    },
+    {
+      "id": "units/places/lascaux",
+      "label": "拉斯科洞窟（Lascaux）",
+      "type": "place",
+      "status": "source_backed",
+      "degree": 0
+    },
+    {
+      "id": "units/places/tassili-n-ajjer",
+      "label": "阿杰尔高原（Tassili n'Ajjer）",
+      "type": "place",
+      "status": "source_backed",
+      "degree": 0
+    },
+    {
+      "id": "units/procedures/levallois-technique",
+      "label": "勒瓦卢瓦技术（Levallois technique）",
+      "type": "procedure",
+      "status": "source_backed",
+      "degree": 1
+    },
+    {
+      "id": "units/terms/three-age-system",
+      "label": "三时代体系（three-age system）",
+      "type": "term",
+      "status": "source_backed",
+      "degree": 2
+    },
+    {
+      "id": "units/works/holmgaard-bow",
+      "label": "候姆皋弓（Holmgaard bow）",
+      "type": "work",
+      "status": "source_backed",
+      "degree": 0
+    },
+    {
+      "id": "units/works/langdale-greenstone-axe",
+      "label": "兰代尔绿岩斧（Langdale greenstone axe）",
+      "type": "work",
+      "status": "source_backed",
+      "degree": 2
+    }
+  ],
+  "edges": [],
+  "provisional_edges": [
+    {
+      "edge_id": "edge-d2ff7b30c8415796",
+      "subject": "units/cultures/mousterian",
+      "predicate": "derived_from",
+      "object": "units/cultures/acheulean",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L75"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-019c0aba230ca2e4",
+      "subject": "units/cultures/acheulean",
+      "predicate": "preceded_by",
+      "object": "units/cultures/oldowan",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L42"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-b6a084a0bb6b677c",
+      "subject": "units/procedures/levallois-technique",
+      "predicate": "technique_of",
+      "object": "units/cultures/mousterian",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L75"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-edc322f5c5c66b47",
+      "subject": "units/persons/louis-leakey",
+      "predicate": "discovered",
+      "object": "units/cultures/oldowan",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L38"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-c8f64f3139b142af",
+      "subject": "units/persons/daniel-wilson",
+      "predicate": "based_on",
+      "object": "units/terms/three-age-system",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L81"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-f9274e4f472cb41f",
+      "subject": "units/persons/daniel-wilson",
+      "predicate": "emulated",
+      "object": "units/persons/thomsen",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L81"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-df8888933f2014a5",
+      "subject": "units/persons/thomsen",
+      "predicate": "formulated",
+      "object": "units/terms/three-age-system",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L81"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-e3478e54233f0ab3",
+      "subject": "units/works/langdale-greenstone-axe",
+      "predicate": "produced_at",
+      "object": "units/places/langdale-pike",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L89"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-40de9620302d0d8f",
+      "subject": "units/places/langdale-pike",
+      "predicate": "material_for",
+      "object": "units/works/langdale-greenstone-axe",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L98"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    }
+  ],
+  "pending_edges": [],
+  "rejected_edges": [],
+  "counts": {
+    "nodes": 20,
+    "edges": 0,
+    "provisional": 9,
+    "pending": 0,
+    "rejected": 0,
+    "merged_duplicates": 9,
+    "by_tier": {
+      "C_source_driven": 9
+    }
+  }
+}

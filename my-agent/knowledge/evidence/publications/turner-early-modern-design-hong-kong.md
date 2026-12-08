@@ -1,0 +1,10 @@
+# 证据表：Early Modern Design in Hong Kong
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-turner-early-modern-design-hong-kong-001 | units/publications/turner-early-modern-design-hong-kong | title_original | world-design-history-ch15 | L692 | Turner, Matthew, “Early Modern Design in Hong Kong,” Design Issues 6, no. 1 (Fall 1989). | bibliographic_fact | book_world-design-history | — |
+| evd-turner-early-modern-design-hong-kong-002 | units/publications/turner-early-modern-design-hong-kong | publication_type | world-design-history-ch15 | L692 | Turner, Matthew, “Early Modern Design in Hong Kong,” Design Issues 6, no. 1 (Fall 1989). | entity_identity_only | book_world-design-history | — |
+| evd-turner-early-modern-design-hong-kong-003 | units/publications/turner-early-modern-design-hong-kong | chicago_citation | world-design-history-ch15 | L692 | Turner, Matthew, “Early Modern Design in Hong Kong,” Design Issues 6, no. 1 (Fall 1989). | bibliographic_fact | book_world-design-history | — |
+| evd-turner-early-modern-design-hong-kong-004 | units/publications/turner-early-modern-design-hong-kong | bibliographic_boundary | world-design-history-ch15 | L692 | Turner, Matthew, “Early Modern Design in Hong Kong,” Design Issues 6, no. 1 (Fall 1989). | entity_identity_only | book_world-design-history | — |
+| evd-turner-early-modern-design-hong-kong-005 | units/publications/turner-early-modern-design-hong-kong | publisher | world-design-history-ch15 | L692 | Turner, Matthew, “Early Modern Design in Hong Kong,” Design Issues 6, no. 1 (Fall 1989). | bibliographic_fact | book_world-design-history | — |
+| evd-turner-early-modern-design-hong-kong-006 | units/publications/turner-early-modern-design-hong-kong | publication_year | world-design-history-ch15 | L692 | Turner, Matthew, “Early Modern Design in Hong Kong,” Design Issues 6, no. 1 (Fall 1989). | bibliographic_fact | book_world-design-history | — |

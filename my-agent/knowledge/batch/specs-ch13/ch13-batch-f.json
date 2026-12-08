@@ -1,0 +1,1173 @@
+{
+  "batch": "ch13-f",
+  "cards": [
+    {
+      "slug": "the-two-paths",
+      "candidate_id": "the-two-paths-publication",
+      "type": "publication",
+      "title": "《两条道路》",
+      "name_en": "The Two Paths",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L246",
+      "location": "第13章，`## · 美国工艺美术运动`第一段",
+      "sentence_summary": "拉斯金唯一写给装饰艺术的出版物；1859 年在美国出版，到 1892 年再版 19 次。",
+      "description_zh": "拉斯金的《两条道路》（The Two Paths），他唯一写给装饰艺术的出版物，1859 年在美国出版，这一年到 1892 年之间又再版了 19 次。",
+      "source_context": "作者拉斯金为 ch8 复用卡；本书是工艺美术运动影响美国的第一条路径（道德力量）的例证之一。",
+      "gaps": "「又 再版」处源文有版面空格。",
+      "confidence": "high",
+      "relations_note": "作者 john-ruskin 复用卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Two Paths",
+          "span": "L246",
+          "claim": "源文给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "拉斯金的《两条道路》（The Two Paths）一书，同时也是他唯一写给装饰艺术的出版物"
+        },
+        {
+          "name": "author",
+          "value": "拉斯金（John Ruskin）",
+          "span": "L246",
+          "claim": "源文明确作者。",
+          "scope": "basic_fact",
+          "quote": "拉斯金的《两条道路》（The Two Paths）一书"
+        },
+        {
+          "name": "publication_year",
+          "value": "1859年美国出版；到1892年再版19次",
+          "span": "L246",
+          "claim": "源文给出出版与再版信息。",
+          "scope": "bibliographic_fact",
+          "quote": "于1859年在美国出版，这一年到1892年之间，又 再版了19次"
+        },
+        {
+          "name": "impact",
+          "value": "唯一写给装饰艺术的出版物；在美国多次再版，传播工艺美术理想",
+          "span": "L246",
+          "claim": "源文给出地位与传播。",
+          "scope": "source_claim",
+          "quote": "同时也是他唯一写给装饰艺术的出版物"
+        }
+      ]
+    },
+    {
+      "slug": "boston-arts-and-crafts-society",
+      "candidate_id": "boston-arts-and-crafts-society-institution",
+      "type": "institution",
+      "title": "波士顿工艺美术社团",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L248",
+      "location": "第13章，`## · 美国工艺美术运动`第二段",
+      "sentence_summary": "19 世纪 90 年代建立的工艺美术社团；经营门市（评审认可后出售成员作品），1902—1904 出版《手工艺》期刊。",
+      "description_zh": "19 世纪 90 年代，工艺美术社团在波士顿、芝加哥和其他城市建立起来：举办讲座、开设课程、组织展览。波士顿社团还经营一家门市，成员作品经评审委员会认可后可在那里出售；1902 至 1904 年之间出版《手工艺》（Handicraft）小型期刊。",
+      "source_context": "源文未逐一给出各社团正式名称；本卡以波士顿社团为主体。",
+      "gaps": "社团正式英文名未给。",
+      "confidence": "high",
+      "relations_note": "handicraft-magazine 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "波士顿工艺美术社团",
+          "span": "L248",
+          "claim": "源文称「波士顿社团」。",
+          "scope": "entity_identity_only",
+          "quote": "19世纪90年代，工艺美术社团在波士顿、芝加哥和其他城市中建立起来"
+        },
+        {
+          "name": "functions",
+          "value": "举办讲座，开设课程，组织展览，广泛宣扬工艺美术运动的价值观；经营一家门市（评审委员会认可后出售成员作品）",
+          "span": "L248",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "他们举办讲座，开设课程，组织展览，广泛宣扬工艺美术运动的价值观"
+        },
+        {
+          "name": "publishing_roles",
+          "value": "1902年至1904年之间出版《手工艺》（Handicraft）小型期刊",
+          "span": "L248",
+          "claim": "源文给出出版活动。",
+          "scope": "bibliographic_fact",
+          "quote": "在1902年至1904年之间，社团出版了一种名为《手工艺》（Handicraft）的小型期刊"
+        }
+      ]
+    },
+    {
+      "slug": "handicraft-magazine",
+      "candidate_id": "handicraft-magazine-publication",
+      "type": "publication",
+      "title": "《手工艺》",
+      "name_en": "Handicraft",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L248",
+      "location": "第13章，`## · 美国工艺美术运动`第二段（另见 L945）",
+      "sentence_summary": "波士顿工艺美术社团 1902—1904 年出版的小型期刊，展现运动的思想。",
+      "description_zh": "波士顿工艺美术社团出版的《手工艺》（Handicraft）小型期刊（1902—1904），进一步展现了这场运动的思想。",
+      "source_context": "与斯蒂克利的《手工艺者》（The Craftsman，ch12 复用卡）是两种不同刊物；高迪夫妇曾在波士顿工艺美术社团的《手工艺》上读到「魏乐志手工艺」文章（L945）。",
+      "gaps": "出版地波士顿由社团语境推断，源文未明写。",
+      "confidence": "high",
+      "relations_note": "出版者为 boston-arts-and-crafts-society；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Handicraft",
+          "span": "L248",
+          "claim": "源文给出英文刊名。",
+          "scope": "entity_identity_only",
+          "quote": "社团出版了一种名为《手工艺》（Handicraft）的小型期刊"
+        },
+        {
+          "name": "publication_year",
+          "value": "1902年至1904年之间",
+          "span": "L248",
+          "claim": "源文给出出版时段。",
+          "scope": "bibliographic_fact",
+          "quote": "在1902年至1904年之间，社团出版了一种名为《手工艺》（Handicraft）的小型期刊"
+        },
+        {
+          "name": "publication_type",
+          "value": "小型期刊",
+          "span": "L248",
+          "claim": "源文给出体裁。",
+          "scope": "entity_identity_only",
+          "quote": "一种名为《手工艺》（Handicraft）的小型期刊"
+        }
+      ]
+    },
+    {
+      "slug": "hull-house",
+      "candidate_id": "hull-house-institution",
+      "type": "institution",
+      "title": "霍尔馆",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L250",
+      "location": "第13章，`## · 美国工艺美术运动`第三段",
+      "sentence_summary": "简·亚当斯与艾伦·盖茨·斯塔尔建立的慈善安居会；与芝加哥工艺美术社团联盟，设工坊与装订厂。",
+      "description_zh": "霍尔馆，简·亚当斯和艾伦·盖茨·斯塔尔建立的慈善安居会（芝加哥），与工艺美术社团结为联盟。亚当斯邀请当地手工艺者展示手艺，建立由住客掌管的工坊，教授木刻、家具制作、金属工艺；1902 年起教师与学生团队生产家具、纺织品、金属工艺品并向公众出售。斯塔尔 1899 年建立霍尔馆装订厂。",
+      "source_context": "赖特 1901 年「机器的工艺美术」演讲在此对芝加哥工艺美术运动社团发表（L369）。",
+      "gaps": "英文名 Hull House 源文未给；工坊与装订厂并入本卡不另立。",
+      "confidence": "high",
+      "relations_note": "jane-addams、ellen-gates-starr 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "霍尔馆",
+          "span": "L250",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会"
+        },
+        {
+          "name": "institution_type",
+          "value": "慈善安居会",
+          "span": "L250",
+          "claim": "源文给出性质。",
+          "scope": "entity_identity_only",
+          "quote": "该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会"
+        },
+        {
+          "name": "functions",
+          "value": "邀请当地手工艺者展示手艺；建立由住客掌管的工坊，向周围年轻人教授木刻、家具制作、金属工艺；1902年起教师与学生团队生产并出售家具、纺织品、金属工艺品",
+          "span": "L250",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "她邀请当地的手工艺者在那里展示他们的手艺，还建立起由几位住客掌管的工坊，向周围的年轻人教授木刻、家具制作、金属工艺"
+        },
+        {
+          "name": "associated_persons",
+          "value": "简·亚当斯（社工，建立者）；艾伦·盖茨·斯塔尔（建立者，1899年建霍尔馆装订厂）；住客工坊掌管者",
+          "span": "L250",
+          "claim": "源文给出人员。",
+          "scope": "basic_fact",
+          "quote": "该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会"
+        }
+      ]
+    },
+    {
+      "slug": "jane-addams",
+      "candidate_id": "jane-addams-person",
+      "type": "person",
+      "title": "简·亚当斯",
+      "name_en": "Jane Addams",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L250",
+      "location": "第13章，`## · 美国工艺美术运动`第三段",
+      "sentence_summary": "霍尔馆建立者之一；社工而非工匠，着手修改政府原则以适应芝加哥移民需求。",
+      "description_zh": "简·亚当斯，霍尔馆（慈善安居会）建立者之一。尽管她是一位社工，不是工匠，她还是着手修改政府原则，使之适应于芝加哥移民的特定需求——建立霍尔馆的目的正是为服务于这些移民。",
+      "source_context": "与艾伦·盖茨·斯塔尔共同建立霍尔馆。",
+      "gaps": "源文未给生卒年。",
+      "confidence": "high",
+      "relations_note": "hull-house 创建语义；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "社工、霍尔馆建立者之一",
+          "span": "L250",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "尽管亚当斯是一位社工，不是工匠，她还是着手修改政府原则，使之适应于芝加哥移民的特定需求"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "建立霍尔馆（服务于芝加哥移民）；邀请当地手工艺者展示手艺；建立住客掌管的工坊",
+          "span": "L250",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "建立霍尔馆的目的正是为服务于这些移民"
+        }
+      ]
+    },
+    {
+      "slug": "ellen-gates-starr",
+      "candidate_id": "ellen-gates-starr-person",
+      "type": "person",
+      "title": "艾伦·盖茨·斯塔尔",
+      "name_en": "Ellen Gates Starr",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L250",
+      "location": "第13章，`## · 美国工艺美术运动`第三段",
+      "sentence_summary": "霍尔馆建立者之一；1899 年建立霍尔馆装订厂，强调手工产品的完善带来快乐。",
+      "description_zh": "艾伦·盖茨·斯塔尔，霍尔馆建立者之一。赴英向工艺美术装订商 T.J.科布登·桑德森取经，回来后在 1899 年建立了霍尔馆装订厂；她强调工作本身的重要性，指出手工产品必须包括「其完善所带来的快乐」，而这种完善「使物品赋予使用以快乐」。",
+      "source_context": "高迪之妻贝莎同她一样做书籍装订（L939 语境）。",
+      "gaps": "源文未给生卒年；科布登·桑德森（1859—1940）一句提及不立卡，登记于本卡。",
+      "confidence": "high",
+      "relations_note": "hull-house 创建语义；装订厂并入 hull-house；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "霍尔馆建立者之一、装订厂创办人",
+          "span": "L250",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会"
+        },
+        {
+          "name": "major_contributions",
+          "value": "赴英向工艺美术装订商T.J.科布登·桑德森（T.J.Cobden-Sanderson, 1859—1940年）取经，回来后在1899年建立了霍尔馆装订厂",
+          "span": "L250",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "回来后在1899年建立了霍尔馆装订厂"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "强调工作本身的重要性：手工产品必须包括「其完善所带来的快乐」，而这种完善「使物品赋予使用以快乐」",
+          "span": "L250",
+          "claim": "源文给出理念。",
+          "scope": "source_claim",
+          "quote": "指出手工产品必须包括“其完善所带来的快乐”"
+        }
+      ]
+    },
+    {
+      "slug": "oscar-lovell-triggs",
+      "candidate_id": "oscar-lovell-triggs-person",
+      "type": "person",
+      "title": "奥斯卡·洛弗尔·特里格斯",
+      "name_en": "Oscar Lovell Triggs",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L252",
+      "location": "第13章，`## · 美国工艺美术运动`第四段",
+      "sentence_summary": "芝加哥大学教授（1865—1930）；提「新工业制度」激进建议，1899 年创建工业艺术联盟。",
+      "description_zh": "奥斯卡·洛弗尔·特里格斯（1865—1930），芝加哥工艺美术社团成员、芝加哥大学英文教授。基于拉斯金和莫里斯的小工坊理论提出「新工业制度」的激进建议：将工艺美术运动视作「跃出工厂阶段」的道路；1899 年创建工业艺术联盟（维持至 1904）；1904 年筹建社会主义大学「人民工业学院」（未实现），1907 年去加利福尼亚。",
+      "source_context": "泰曼与特里格斯都是芝加哥威廉·莫里斯社团的创始者（L367）。",
+      "gaps": "人民工业学院未实现，不立卡；土地捐赠有、学院无。",
+      "confidence": "high",
+      "relations_note": "industrial-art-league 创办语义；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1865—1930年",
+          "span": "L252",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs, 1865—1930年）提出了一个激进的建议"
+        },
+        {
+          "name": "occupation",
+          "value": "芝加哥大学的英文教授、芝加哥工艺美术社团成员",
+          "span": "L252",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "此人是芝加哥工艺美术社团的一位成员以及芝加哥大学的英文教授"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "提出创建一种「新工业制度」的激进建议：将工艺美术运动视作「跃出工厂阶段」的一条道路；诠释卡莱尔、拉斯金、莫里斯等前辈思想",
+          "span": "L252",
+          "claim": "源文给出主张。",
+          "scope": "source_claim",
+          "quote": "奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs, 1865—1930年）提出了一个激进的建议：创建一种“新工业制度”"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1899年创建工业艺术联盟（主办手工培训班、建立手工工坊生产家具）；1902年出版《工艺美术运动的篇章》；1904年筹建人民工业学院（未实现）",
+          "span": "L252",
+          "claim": "源文给出系列事迹。",
+          "scope": "source_claim",
+          "quote": "为了这个目的，他在1899年创建了工业艺术联盟"
+        }
+      ]
+    },
+    {
+      "slug": "industrial-art-league",
+      "candidate_id": "industrial-art-league-institution",
+      "type": "institution",
+      "title": "工业艺术联盟",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L252",
+      "location": "第13章，`## · 美国工艺美术运动`第四段",
+      "sentence_summary": "特里格斯 1899 年创建；主办手工培训班、建立手工工坊生产家具，维持到 1904 年。",
+      "description_zh": "工业艺术联盟：特里格斯 1899 年创建。主办手工培训班，建立几个手工工坊专门生产不同款式的家具；一直维持到 1904 年（那一年特里格斯开始筹建人民工业学院）。",
+      "source_context": "「新工业制度」理念的载体。",
+      "gaps": "英文名未给。",
+      "confidence": "high",
+      "relations_note": "创办者 oscar-lovell-triggs；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "工业艺术联盟",
+          "span": "L252",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "他在1899年创建了工业艺术联盟"
+        },
+        {
+          "name": "founding_year",
+          "value": "1899（维持至 1904）",
+          "span": "L252",
+          "claim": "源文给出存续。",
+          "scope": "basic_fact",
+          "quote": "工业艺术联盟一直维持到1904年"
+        },
+        {
+          "name": "functions",
+          "value": "主办手工培训班；建立几个手工工坊，专门生产不同款式的家具",
+          "span": "L252",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "该联盟主办了手工培训班，建立了几个手工工坊，专门生产不同款式的家具"
+        }
+      ]
+    },
+    {
+      "slug": "chapters-history-arts-crafts",
+      "candidate_id": "chapters-history-arts-crafts-publication",
+      "type": "publication",
+      "title": "《工艺美术运动的篇章》",
+      "name_en": "Chapters in the History of the Arts and Crafts Movement",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L252",
+      "location": "第13章，`## · 美国工艺美术运动`第四段",
+      "sentence_summary": "特里格斯 1902 年出版的著作，诠释卡莱尔、拉斯金、莫里斯等前辈思想。",
+      "description_zh": "特里格斯 1902 年出版的《工艺美术运动的篇章》，在书中诠释了卡莱尔、拉斯金、莫里斯以及其他前辈的思想。",
+      "source_context": "史料层另收 Triggs 著作条目（1971 重印本）。",
+      "gaps": "史料层条目著录为 1971 年 Benjamin Blom 重印（c. 1902），与正文 1902 初版不冲突。",
+      "confidence": "high",
+      "relations_note": "作者 oscar-lovell-triggs；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Chapters in the History of the Arts and Crafts Movement",
+          "span": "L252",
+          "claim": "源文给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "特里格斯出版了一本著作，名为《工艺美术运动的篇章》（Chapters in the History of the Arts and Crafts Movement）"
+        },
+        {
+          "name": "author",
+          "value": "奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs）",
+          "span": "L252",
+          "claim": "源文明确作者。",
+          "scope": "basic_fact",
+          "quote": "1902年，特里格斯出版了一本著作"
+        },
+        {
+          "name": "publication_year",
+          "value": "1902",
+          "span": "L252",
+          "claim": "源文给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "1902年，特里格斯出版了一本著作"
+        },
+        {
+          "name": "contents",
+          "value": "诠释卡莱尔、拉斯金、莫里斯以及其他前辈的思想",
+          "span": "L252",
+          "claim": "源文给出内容。",
+          "scope": "source_claim",
+          "quote": "他在书中诠释了卡莱尔、拉斯金、莫里斯以及其他前辈的思想"
+        }
+      ]
+    },
+    {
+      "slug": "craftsman-workshops",
+      "candidate_id": "craftsman-workshops-institution",
+      "type": "institution",
+      "title": "手艺人工坊",
+      "name_en": "Craftsman Workshops",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L256",
+      "location": "第13章，`## · 美国工艺美术运动`第五段",
+      "sentence_summary": "斯蒂克利 1901 年重建的公司（初名联合工艺）；生产「布道」家具，工作环境优于大型家具厂。",
+      "description_zh": "手艺人工坊（Craftsman Workshops）：斯蒂克利 1901 年在纽约锡拉丘兹重建的公司，起初叫联合工艺（United Crafts），很快更名。生产的「布道」家具简朴；有员工利益共享计划，工作环境优于大型家具制造厂。",
+      "source_context": "「布道」风格为其他生产商（含其两兄弟）采用推广；大急流域家具业报刊评其「简洁、优雅和实用」。",
+      "gaps": "存续期未给。",
+      "confidence": "high",
+      "relations_note": "创办者 gustave-stickley 复用 ch12 卡（ch13 译名「斯蒂克利」与 ch12「斯迪克里」异写，同人一卡）；founded 谓词缺口；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "手艺人工坊（Craftsman Workshops）",
+          "span": "L256",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "他起初叫它联合工艺（United Crafts），但很快又更名为手艺人工坊（Craftsman Workshops）"
+        },
+        {
+          "name": "location",
+          "value": "纽约锡拉丘兹",
+          "span": "L256",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "斯蒂克利重建了他在纽约锡拉丘兹的公司"
+        },
+        {
+          "name": "founding_year",
+          "value": "1901",
+          "span": "L256",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "在1901年回国后，斯蒂克利重建了他在纽约锡拉丘兹的公司"
+        },
+        {
+          "name": "products",
+          "value": "「布道」（Mission）风格家具：大型橡木椅子、桌子、靠椅和柜子，结实的框架和略薄的板条做椅背和柜门；按中世纪庄园的自耕农风格设计",
+          "span": "L258",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "斯蒂克利将其称作“布道”（Mission），这或许和加利福尼亚的西班牙布道所那厚重的家具有关（图13.09）"
+        },
+        {
+          "name": "business_practice",
+          "value": "有员工利益共享计划，提供的工作环境优于大型家具制造厂",
+          "span": "L256",
+          "claim": "源文给出用工。",
+          "scope": "source_claim",
+          "quote": "但它有一个员工利益共享计划，提供的工作环境也优于那些大型的家具制造厂"
+        },
+        {
+          "name": "historical_context",
+          "value": "创办人古斯塔夫·斯蒂克利（Gustav Stickley, 1857—1942）试图修正工艺美术工坊理念，使其适应中产阶级市场的家具生产；「布道」品位缘起于其 1876 年百年博览会上所见震颤派家具；1901 年创办自己的杂志（源文作「《手 《工艺者》（The Craftsman）》——双重书名号 OCR 照录；即 ch12 卡《工匠》，复用）；刊登自建家居图纸，采用并普及开放式格局和起居室",
+          "span": "L256",
+          "claim": "源文给出创办人理念与缘起（ch13 译名「斯蒂克利」）。",
+          "scope": "source_claim",
+          "quote": "他试图修正工艺美术工坊理念，使其适应于中产阶级市场的家具生产"
+        }
+      ]
+    },
+    {
+      "slug": "elbert-hubbard",
+      "candidate_id": "elbert-hubbard-person",
+      "type": "person",
+      "title": "阿尔伯特·哈伯德",
+      "name_en": "Elbert Hubbard",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L264",
+      "location": "第13章，`## · 美国工艺美术运动`第八—九段",
+      "sentence_summary": "前肥皂推销员（1856—1915）；1894 年参观莫里斯工坊后迷恋工艺美术；在东奥罗拉建工作社群与《非利士人》。",
+      "description_zh": "阿尔伯特·哈伯德（1856—1915），对工艺美术运动理念的态度不那么刻板。以前是肥皂推销员，1894 年参观莫里斯的默顿修道院后迷恋上工艺美术美学和生活方式；回到纽约东奥罗拉（布法罗附近），建立手工艺者和学徒的工作社群（以最松散方式仿照阿什比的英国祁坪凯姆敦手工艺行会）。",
+      "source_context": "「皇家佃农」（雇员称谓）生产「布道」家具变体、皮革制品与金属工艺品；企业管控严格；达得·亨特为其门下。",
+      "gaps": "「默顿修道院」为源文对 Kelmscott 的中译，照录；英文名史称 Elbert（源文「阿尔伯特」为汉译照录）。",
+      "confidence": "high",
+      "relations_note": "the-philistine、dard-hunter 关联；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1856—1915年",
+          "span": "L264",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "阿尔伯特·哈伯德（Elbert Hubbard, 1856—1915年）对工艺美术运动的理念的态度则不是那么刻板"
+        },
+        {
+          "name": "occupation",
+          "value": "前肥皂推销员、工艺美术企业家",
+          "span": "L264",
+          "claim": "源文给出履历。",
+          "scope": "basic_fact",
+          "quote": "他以前是肥皂推销员，在1894年参观了莫里斯的默顿修道院后迷恋上了工艺美术美学和生活方式"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "1894年参观莫里斯的默顿修道院后迷恋工艺美术美学；回到纽约东奥罗拉建立手工艺者和学徒的工作社群（仿照阿什比的英国祁坪凯姆敦手工艺行会）",
+          "span": "L348",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "在东奥罗拉，哈伯德建立起手工艺者和学徒的工作社群，它以最为松散的方式仿照了阿什比的英国祁坪凯姆敦的手工艺行会"
+        },
+        {
+          "name": "business_practice",
+          "value": "给雇员提供体面工作环境但保持企业严格管控；「皇家佃农」雇员生产斯蒂克利「布道」家具的变体及皮革制品和金属工艺品；是成功的企业家，推广了工艺美术运动风格",
+          "span": "L348",
+          "claim": "源文给出经营。",
+          "scope": "source_claim",
+          "quote": "尽管哈伯德给他的雇员提供了体面的工作环境，但他对企业还是保持了严格的管控"
+        }
+      ]
+    },
+    {
+      "slug": "the-philistine",
+      "candidate_id": "the-philistine-publication",
+      "type": "publication",
+      "title": "《非利士人》",
+      "name_en": "The Philistine",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L346",
+      "location": "第13章，`## · 美国工艺美术运动`（哈伯德段）",
+      "sentence_summary": "哈伯德 1895 年创办的刊物；由小众文学杂志演化为其自身思想的传播媒介。",
+      "description_zh": "哈伯德 1895 年创办的《非利士人》（The Philistine），由一本小众的文学杂志演化成为他自身思想的传播媒介；他将这些思想与拉斯金等人的文字调和在一起。《非利士人》十分通俗易懂，将新的艺术思想带给全国各地的读者。",
+      "source_context": "哈伯德以凯姆斯科特方式进行手工印刷。",
+      "gaps": "出版地（东奥罗拉）由语境推断。",
+      "confidence": "high",
+      "relations_note": "创办者 elbert-hubbard；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Philistine",
+          "span": "L346",
+          "claim": "源文给出英文刊名。",
+          "scope": "entity_identity_only",
+          "quote": "在1895年，他创办了《非利士人》（The Philistine）"
+        },
+        {
+          "name": "author",
+          "value": "阿尔伯特·哈伯德（创办）",
+          "span": "L346",
+          "claim": "源文明确创办者。",
+          "scope": "basic_fact",
+          "quote": "在1895年，他创办了《非利士人》（The Philistine）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1895",
+          "span": "L346",
+          "claim": "源文给出创办年。",
+          "scope": "bibliographic_fact",
+          "quote": "在1895年，他创办了《非利士人》（The Philistine）"
+        },
+        {
+          "name": "impact",
+          "value": "由小众文学杂志演化为其思想的传播媒介；通俗易懂，将新的艺术思想带给全国各地的读者",
+          "span": "L346",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "《非利士人》十分通俗易懂，但它还是将新的艺术思想带给了全国各地的读者们"
+        }
+      ]
+    },
+    {
+      "slug": "dard-hunter",
+      "candidate_id": "dard-hunter-person",
+      "type": "person",
+      "title": "达得·亨特",
+      "name_en": "Dard Hunter",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L348",
+      "location": "第13章，`## · 美国工艺美术运动`（哈伯德段）",
+      "sentence_summary": "哈伯德门下出众设计师（1883—1966）；制造枝形吊灯、壁灯、台灯等固定照明装置，图样融合自然与欧洲杂志集合图样。",
+      "description_zh": "达得·亨特（1883—1966），哈伯德手下才能出众的工匠设计师。哈伯德派他去纽约学习铅条镶嵌玻璃的制作；回来后开始制造各种固定照明装置：枝形吊灯、壁灯和台灯（图13.10）。装饰图样包括自然图像（花朵和蜻蜓）与欧洲杂志上的集合图样。",
+      "source_context": "欧洲杂志来源：哈伯德订阅的《装饰艺术》（Dekorative Kunst）与《德国艺术与装饰》（Deutsche Kunst und Dekoration）。",
+      "gaps": "无独立作品清单（照明装置类无专名）。",
+      "confidence": "high",
+      "relations_note": "dard-hunter-table-lamp creation 边在关系层处理。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1883—1966年",
+          "span": "L348",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "但达得·亨特（Dard Hunter, 1883—1966年）的设计却十分出众"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师（哈伯德门下工匠）",
+          "span": "L348",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "哈伯德手下工匠的才能良莠不齐，但达得·亨特（Dard Hunter, 1883—1966年）的设计却十分出众"
+        },
+        {
+          "name": "education",
+          "value": "哈伯德派他去纽约学习铅条镶嵌玻璃的制作",
+          "span": "L348",
+          "claim": "源文给出教育。",
+          "scope": "basic_fact",
+          "quote": "哈伯德派亨特去纽约学习铅条镶嵌玻璃的制作"
+        },
+        {
+          "name": "major_contributions",
+          "value": "制造各种固定照明装置：枝形吊灯、壁灯和台灯；装饰图样包括自然图像（花朵、蜻蜓）与欧洲杂志的集合图样",
+          "span": "L348",
+          "claim": "源文给出作品。",
+          "scope": "source_claim",
+          "quote": "回来以后，他开始制造各种固定照明装置，如枝形吊灯、壁灯和台灯（图13.10）"
+        }
+      ]
+    },
+    {
+      "slug": "dard-hunter-table-lamp",
+      "candidate_id": "dard-hunter-table-lamp-work",
+      "type": "work",
+      "title": "亨特台灯",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L348",
+      "location": "第13章，`## · 美国工艺美术运动`（哈伯德段，图13.10）",
+      "sentence_summary": "达得·亨特的台灯（图13.10）；工艺美术风格照明装置实例。",
+      "description_zh": "达得·亨特制造的台灯（图13.10），亨特的装饰图样包括自然图像如花朵和蜻蜓，以及欧洲杂志上的集合图样。",
+      "source_context": "与枝形吊灯、壁灯同类（无独立名称，以图注作品代表该类）。",
+      "gaps": "无制作年份与英文名；以图注件代表固定照明装置类。",
+      "confidence": "high",
+      "relations_note": "creation 边 dard-hunter → 本卡在关系层处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "台灯",
+          "span": "L358",
+          "claim": "图注名称。",
+          "scope": "entity_identity_only",
+          "quote": "图 13.10: 达得·亨特，台灯。"
+        },
+        {
+          "name": "visual_features",
+          "value": "装饰图样包括自然图像（花朵和蜻蜓）以及欧洲杂志上的集合图样；铅条镶嵌玻璃训练背景",
+          "span": "L348",
+          "claim": "源文给出特征。",
+          "scope": "source_claim",
+          "quote": "亨特的装饰图样包括自然图像，如花朵和蜻蜓，以及无疑是从一些欧洲杂志上收集来的集合图样"
+        },
+        {
+          "name": "image_assets",
+          "value": "图 13.10（版权：Rago Arts and Auction Center, Lambertville, NJ. ragoarts.com）",
+          "span": "L359",
+          "claim": "图注版权信息。",
+          "scope": "entity_identity_only",
+          "quote": "版权信息：Rago Arts and Auction Center, Lambertville, NJ."
+        }
+      ]
+    },
+    {
+      "slug": "house-beautiful",
+      "candidate_id": "house-beautiful-publication",
+      "type": "publication",
+      "title": "《美丽的家》",
+      "name_en": "House Beautiful",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L352",
+      "location": "第13章，`## · 美国工艺美术运动`（大众杂志段）",
+      "sentence_summary": "推广工艺美术趣味的大众性杂志之一。",
+      "description_zh": "《美丽的家》（House Beautiful），推广工艺美术运动趣味的大众性杂志之一（与《淑女之家杂志》并列）。",
+      "source_context": "高迪曾为《美丽之家》设计封面（L943，同刊异写照录）。",
+      "gaps": "「美丽的家」与 L943「美丽之家」同章异写照录；创刊信息源文未给。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "House Beautiful",
+          "span": "L352",
+          "claim": "源文给出英文刊名。",
+          "scope": "entity_identity_only",
+          "quote": "如《美丽的家》（House Beautiful）和《淑女之家杂志》（Ladies' Home Journal）"
+        },
+        {
+          "name": "publication_type",
+          "value": "大众性杂志",
+          "span": "L352",
+          "claim": "源文给出体裁。",
+          "scope": "entity_identity_only",
+          "quote": "工艺美术运动的趣味得以推广的另一种方式是大众性杂志"
+        },
+        {
+          "name": "contents",
+          "value": "推广工艺美术运动的趣味",
+          "span": "L352",
+          "claim": "源文给出内容定位。",
+          "scope": "source_claim",
+          "quote": "工艺美术运动的趣味得以推广的另一种方式是大众性杂志，如《美丽的家》（House Beautiful）和《淑女之家杂志》（Ladies' Home Journal）"
+        }
+      ]
+    },
+    {
+      "slug": "ladies-home-journal",
+      "candidate_id": "ladies-home-journal-publication",
+      "type": "publication",
+      "title": "《淑女之家杂志》",
+      "name_en": "Ladies' Home Journal",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L352",
+      "location": "第13章，`## · 美国工艺美术运动`（大众杂志段）",
+      "sentence_summary": "博克编辑的大众性杂志；成功发起改进火车车厢装饰的运动，发布《有品位和没品位》系列册页。",
+      "description_zh": "《淑女之家杂志》（Ladies' Home Journal），由爱德华·博克编辑。博克在杂志上成功发起改进美国火车车厢过分华丽装饰的运动；乘势呼吁居家装饰改进，发布《有品位和没品位》（Good Taste and Bad Taste）系列册页；指派威尔·布拉德利画一系列室内图（模仿沃塞、司各特风格）。",
+      "source_context": "与《美丽的家》并列为推广工艺美术趣味的大众杂志。",
+      "gaps": "创刊信息源文未给。",
+      "confidence": "high",
+      "relations_note": "编辑者 edward-bok 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Ladies' Home Journal",
+          "span": "L352",
+          "claim": "源文给出英文刊名。",
+          "scope": "entity_identity_only",
+          "quote": "如《美丽的家》（House Beautiful）和《淑女之家杂志》（Ladies' Home Journal）"
+        },
+        {
+          "name": "publication_type",
+          "value": "大众性杂志",
+          "span": "L352",
+          "claim": "源文给出体裁。",
+          "scope": "entity_identity_only",
+          "quote": "工艺美术运动的趣味得以推广的另一种方式是大众性杂志"
+        },
+        {
+          "name": "editor",
+          "value": "爱德华·博克（Edward Bok, 1863—1930）",
+          "span": "L363",
+          "claim": "源文给出编辑。",
+          "scope": "basic_fact",
+          "quote": "1863—1930年）编辑，这位设计改革家在《淑女之家杂志》成功地发起了一场运动"
+        }
+      ]
+    },
+    {
+      "slug": "edward-bok",
+      "candidate_id": "edward-bok-person",
+      "type": "person",
+      "title": "爱德华·博克",
+      "name_en": "Edward Bok",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L363",
+      "location": "第13章，`## · 美国工艺美术运动`（大众杂志段）",
+      "sentence_summary": "《淑女之家杂志》编辑（1863—1930）、设计改革家；发起火车车厢装饰改进运动与《有品位和没品位》册页。",
+      "description_zh": "爱德华·博克（1863—1930），《淑女之家杂志》编辑，设计改革家。在杂志上成功发起改进美国火车车厢过分华丽装饰的运动；发布《有品位和没品位》系列册页；钟爱工艺美术样式，指派威尔·布拉德利画室内图（模仿沃塞与司各特）。",
+      "source_context": "博克的车厢改进运动与美国铁路内饰语境（铂尔曼豪华路线）相呼应。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "ladies-home-journal 编辑语义；will-bradley 雇佣语义；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1863—1930年",
+          "span": "L363",
+          "claim": "源文给出生卒年（与 L352「（Edward Bok,」跨行切裂）。",
+          "scope": "basic_fact",
+          "quote": "1863—1930年）编辑，这位设计改革家在《淑女之家杂志》成功地发起了一场运动"
+        },
+        {
+          "name": "occupation",
+          "value": "《淑女之家杂志》编辑、设计改革家",
+          "span": "L363",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "这位设计改革家在《淑女之家杂志》成功地发起了一场运动"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发起改进美国火车车厢过分华丽装饰的运动；发布《有品位和没品位》（Good Taste and Bad Taste）系列册页",
+          "span": "L363",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "发布了名为《有品位和没品位》（Good Taste and Bad Taste）的系列册页，意在向读者解释为什么某些家居设计得很好而其他的设计得不好"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "指派平面设计师威尔·布拉德利画一系列室内图，模仿沃塞和司各特等工艺美术建筑师风格",
+          "span": "L363",
+          "claim": "源文给出用人。",
+          "scope": "source_claim",
+          "quote": "他指派平面设计师威尔·布拉德利（Will Bradley）画了一系列室内图，模仿工艺美术运动建筑师查尔斯·沃塞（Charles Voysey）和麦凯·休·贝利·司各特（Mackay Hugh Baillie Scott）等人的风格"
+        }
+      ]
+    },
+    {
+      "slug": "will-bradley",
+      "candidate_id": "will-bradley-person",
+      "type": "person",
+      "title": "威尔·布拉德利",
+      "name_en": "Will Bradley",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L955",
+      "location": "第13章，`## 职业平面设计`段（另见 L363、L926、L930、L939、L957、L959、L961）",
+      "sentence_summary": "自学成才的绘图师（1868—1962）；插画、排字、字体、书籍设计皆通；「美国的比亚兹莱」称呼被源文指出不准确。",
+      "description_zh": "威尔·布拉德利（1868—1962），自学成才的艺术家，受教于印刷业；卡通画家的儿子，孩童时代为印刷商工作；进入兰德·麦克纳利地图印刷公司设计部后开始芝加哥自由职业。受工艺美术运动美学与比亚兹莱绘画吸引（「美国的比亚兹莱」称呼不准确——他反对比亚兹莱的性挑逗，只采用其风格描绘温婉纯洁的任务）。1894 年为《尹兰德印刷》设计永久性封面并说服每月更换（1894—1896 共 12 套）；12 月封面衍生布拉德利体；为斯通和金博尔做《小伙子》招贴（「双妹」、黑白飞马）；1895 年创立韦赛德印刷所，出版《布拉德利：他的书》；1898 年后进入纽约艺术指导阶段。",
+      "source_context": "本章多处出现：博克指派（L363）、小型杂志海报（L926）、商业画家五行业（L930）、高迪同侪（L939、L943）、字体样本（图13.27）。",
+      "gaps": "「温婉纯洁的任务」疑为「人物」之误排，源文原样照录；详引文见 N 批职业平面设计段。",
+      "confidence": "high",
+      "relations_note": "will-bradley 的字体、招贴等作品卡在本章 N 批与 M 批按需登记；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1868—1962年",
+          "span": "L930",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "威尔·布拉德利（Will Bradley, 1868—1962年）一类的独立设计师们力求建立某种行业模式"
+        },
+        {
+          "name": "occupation",
+          "value": "独立设计师（插画、排字、字体、书籍设计、版式格局）",
+          "span": "L955",
+          "claim": "源文给出职业。",
+          "scope": "entity_identity_only",
+          "quote": "但威尔·布拉德利（Will Bradley）这样一位有才华的对于字体有着特殊灵感的绘图师还是可以游刃有余地从事包括插画、排字、字体、书籍设计和版式格局的行业"
+        },
+        {
+          "name": "education",
+          "value": "自学成才的艺术家，早先受教于印刷业；卡通画家的儿子，孩童时代就为一位印刷商工作",
+          "span": "L955",
+          "claim": "源文给出教育背景。",
+          "scope": "basic_fact",
+          "quote": "他是一位自学成才的艺术家，早先受教于印刷业"
+        },
+        {
+          "name": "influences",
+          "value": "为工艺美术运动美学如醉如痴；喜欢比亚兹莱那妖娆的绘画（可能是在《黄面志》上看到）；但「美国的比亚兹莱」称呼不准确——他反对比亚兹莱的性挑逗",
+          "span": "L955",
+          "claim": "源文给出评价与思想来源。",
+          "scope": "source_claim",
+          "quote": "布拉德利反对比亚兹莱那种性挑逗，他只是采用这位英国画家的风格来描绘自己温婉纯洁的任务而已"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1894年为《尹兰德印刷》设计封面并说服每月更换（1894—1896年12套封面）；1894年12月封面字体被美国铸字厂买下专利权（布拉德利体）；为斯通和金博尔设计《小伙子》招贴；1895年创立韦赛德印刷所",
+          "span": "L957",
+          "claim": "源文给出代表作。",
+          "scope": "source_claim",
+          "quote": "这使得该杂志在1894至1896年之间印刷了他设计的12套封面"
+        }
+      ]
+    },
+    {
+      "slug": "tobey-furniture-company",
+      "candidate_id": "tobey-furniture-company-institution",
+      "type": "institution",
+      "title": "托比家具公司",
+      "name_en": "Tobey Furniture Company",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L367",
+      "location": "第13章，`## · 美国工艺美术运动`（莫里斯椅段后）",
+      "sentence_summary": "芝加哥家具公司；销售斯蒂克利「布道」家具与职员泰曼的产品，设莫里斯纪念室。",
+      "description_zh": "芝加哥的托比家具公司，试图销售更为货真价实的工艺美术运动风格的家具。一开始销售斯蒂克利的「布道」家具批次，也推出职员约瑟夫·泰曼的产品；泰曼在门店设立莫里斯纪念室（满是莫里斯及其公司成员设计的壁纸、织物、纺织品、彩色玻璃和各式家具）。",
+      "source_context": "与销售仿制品的大众市场（莫里斯椅）相对照。",
+      "gaps": "创办年份未给。",
+      "confidence": "high",
+      "relations_note": "joseph-twyman 雇佣语义；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "托比家具公司",
+          "span": "L367",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "芝加哥的托比家具公司（Tobey Furniture Company）则试图销售更为货真价实的工艺美术运动风格的家具"
+        },
+        {
+          "name": "location",
+          "value": "芝加哥",
+          "span": "L367",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "相比之下，芝加哥的托比家具公司"
+        },
+        {
+          "name": "products",
+          "value": "销售斯蒂克利设计的「布道」家具批次；推出职员泰曼的产品（工艺美术运动理念在美国最杰出的诠释）",
+          "span": "L367",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "一开始，托比公司销售了一个批次的古斯塔夫·斯蒂克利设计的“布道”家具"
+        },
+        {
+          "name": "functions",
+          "value": "泰曼在门店设立莫里斯纪念室：满是莫里斯及其公司成员设计的壁纸、织物、纺织品、彩色玻璃和各式家具",
+          "span": "L367",
+          "claim": "源文给出门店功能。",
+          "scope": "source_claim",
+          "quote": "他还在托比公司的门店里设立了莫里斯纪念室，里面满是莫里斯及其公司成员所设计的壁纸、织物、纺织品、彩色玻璃和各式家具"
+        }
+      ]
+    },
+    {
+      "slug": "joseph-twyman",
+      "candidate_id": "joseph-twyman-person",
+      "type": "person",
+      "title": "约瑟夫·泰曼",
+      "name_en": "Joseph Twyman",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L367",
+      "location": "第13章，`## · 美国工艺美术运动`（托比段）",
+      "sentence_summary": "托比公司装饰部统领（1898 起，1842—1904）；工艺美术理念在美国最杰出的诠释者；芝加哥威廉·莫里斯社团创始者之一。",
+      "description_zh": "约瑟夫·泰曼（1842—1904），托比家具公司职员，自 1898 年统领其装饰部，费尽心力向客户介绍莫里斯风格的家具装饰；与特里格斯同为芝加哥威廉·莫里斯社团的创始者；在托比门店设立莫里斯纪念室。",
+      "source_context": "「工艺美术运动理念在美国最杰出的诠释者」为源文评价。",
+      "gaps": "芝加哥威廉·莫里斯社团不立卡（一句提及），登记于本卡。",
+      "confidence": "high",
+      "relations_note": "tobey-furniture-company 雇佣语义；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1842—1904年",
+          "span": "L367",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "公司也推出了自己职员约瑟夫·泰曼（Joseph Twyman, 1842—1904年）的产品"
+        },
+        {
+          "name": "occupation",
+          "value": "托比家具公司装饰部统领（1898 年起）",
+          "span": "L367",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "泰曼自1898年开始统领托比公司的装饰部"
+        },
+        {
+          "name": "critiques",
+          "value": "「这是工艺美术运动理念在美国最杰出的诠释者」",
+          "span": "L367",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "这是工艺美术运动理念在美国最杰出的诠释者"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "与特里格斯同为芝加哥威廉·莫里斯社团的创始者；在托比公司门店设立莫里斯纪念室",
+          "span": "L367",
+          "claim": "源文给出组织参与。",
+          "scope": "source_claim",
+          "quote": "泰曼与奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs）都是芝加哥威廉·莫里斯社团的创始者"
+        }
+      ]
+    },
+    {
+      "slug": "frank-lloyd-wright",
+      "candidate_id": "frank-lloyd-wright-person",
+      "type": "person",
+      "title": "弗兰克·劳埃德·赖特",
+      "name_en": "Frank Lloyd Wright",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L369",
+      "location": "第13章，`## · 美国工艺美术运动`末段（另见 L260、L375）",
+      "sentence_summary": "建筑师（1867—1959）；1901 年霍尔馆「机器的工艺美术」演讲反驳莫里斯的机器抵触；室内视为统一空间。",
+      "description_zh": "弗兰克·劳埃德·赖特（1867—1959），建筑师。1901 年 3 月 6 日在霍尔馆对芝加哥工艺美术运动社团做「机器的工艺美术」演讲（开山之作）：机器用得好可以创造极具审美品质的东西，以此反驳莫里斯对机器的抵触；批判大众市场镂刻伤害木料的精纯；机器最适合简约的、审美的。将室内设计看作统一空间，桌椅、灯具、壁柜橱柜与彩色玻璃窗交相辉映；喜欢平正家具与板条。",
+      "source_context": "与麦金托什、霍夫曼等欧洲建筑师设计相仿；罗比住宅餐厅套件（图13.11）；与聂德肯合作。源文 L260 另提其为有钱客户设计开放式格局和起居室的建筑师。",
+      "gaps": "麦金托什（ch12 复用 charles-rennie-mackintosh-1868-1928）、霍夫曼一句提及不立卡。",
+      "confidence": "high",
+      "relations_note": "robie-house-dining-furniture、george-niedecken 关联；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1867—1959 年",
+          "span": "L369",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "芝加哥也是弗兰克·劳埃德·赖特（Frank Lloyd Wright, 1867—1959 年）做题为“机器的工艺美术”演讲的地方"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L375",
+          "claim": "图注语境给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "图 13.11: 弗兰克·劳埃德·赖特, 餐厅家具, 罗比住宅, 芝加哥, 1908-1910 年。"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1901年3月6日在霍尔馆对芝加哥工艺美术运动社团做「机器的工艺美术」演讲（开山之作）：机器用得好可创造极具审美品质的东西，反驳莫里斯对机器的抵触",
+          "span": "L369",
+          "claim": "源文给出演讲。",
+          "scope": "source_claim",
+          "quote": "这篇 1901 年 3 月 6 日 在霍尔馆对芝加哥工艺美术运动社团所做的演讲堪称开山之作"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "关注机器使用引起的家具品质下降；批判盛行于大众市场的镂刻（伤害木料的精纯）；将室内设计看作统一的空间，桌椅、灯具、壁柜和橱柜与彩色玻璃窗交相辉映；喜欢平正的家具与板条",
+          "span": "L378",
+          "claim": "源文给出设计理念。",
+          "scope": "source_claim",
+          "quote": "他将他的室内设计看作统一的空间，桌椅、灯具、壁柜和橱柜都要与彩色玻璃窗的设计交相辉映"
+        },
+        {
+          "name": "representative_works",
+          "value": "为芝加哥罗比住宅设计餐厅套件（1908—1910）；与乔治·聂德肯合作设计罗比住宅家具及其他房屋装修",
+          "span": "L378",
+          "claim": "源文给出作品与合作。",
+          "scope": "source_claim",
+          "quote": "这在他为芝加哥的罗比住宅设计的餐厅套件中显而易见，这幢房子建于1908年至1910年（图13.11）"
+        }
+      ]
+    },
+    {
+      "slug": "robie-house-dining-furniture",
+      "candidate_id": "robie-house-dining-furniture-work",
+      "type": "work",
+      "title": "罗比住宅餐厅家具",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L375",
+      "location": "第13章，`## · 美国工艺美术运动`末段（图13.11）",
+      "sentence_summary": "赖特为芝加哥罗比住宅（1908—1910 年建）设计的餐厅套件；平正家具、板条椅背与支架。",
+      "description_zh": "赖特为芝加哥罗比住宅设计的餐厅套件（图13.11），房子建于 1908 至 1910 年。赖特喜欢平正的家具，有些椅背和桌子支架上还用了板条；室内设计作为统一空间与彩色玻璃窗交相辉映。",
+      "source_context": "体现赖特「机器的工艺美术」理念的建筑家具一体化。",
+      "gaps": "creator 属 CC-01 受监视字段：设计者 frank-lloyd-wright 另卡，语义归关系层；与聂德肯的分工不明。",
+      "confidence": "high",
+      "relations_note": "creation 边在关系层处理；niedecken 协作语义不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "餐厅家具（罗比住宅）",
+          "span": "L375",
+          "claim": "图注名称。",
+          "scope": "entity_identity_only",
+          "quote": "图 13.11: 弗兰克·劳埃德·赖特, 餐厅家具, 罗比住宅, 芝加哥, 1908-1910 年。"
+        },
+        {
+          "name": "date",
+          "value": "1908—1910 年（住宅建造期）",
+          "span": "L378",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "这在他为芝加哥的罗比住宅设计的餐厅套件中显而易见，这幢房子建于1908年至1910年（图13.11）"
+        },
+        {
+          "name": "visual_features",
+          "value": "平正的家具，有些椅背和桌子支架上用了板条；与彩色玻璃窗的设计交相辉映",
+          "span": "L378",
+          "claim": "源文给出特征。",
+          "scope": "source_claim",
+          "quote": "赖特很喜欢平正的家具，有些椅背和桌子支架上还用了板条"
+        },
+        {
+          "name": "image_assets",
+          "value": "图 13.11（版权：Library of Congress, HABS ILL, 16-CHIG, 33-7）",
+          "span": "L375",
+          "claim": "图注版权信息。",
+          "scope": "entity_identity_only",
+          "quote": "版权信息: Library of Congress, HABS ILL, 16-CHIG, 33-7"
+        }
+      ]
+    },
+    {
+      "slug": "george-niedecken",
+      "candidate_id": "george-niedecken-person",
+      "type": "person",
+      "title": "乔治·聂德肯",
+      "name_en": "George Niedecken",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L378",
+      "location": "第13章，`## · 美国工艺美术运动`末段",
+      "sentence_summary": "聂德肯-沃尔布里奇公司合伙人（1878—1945）；与赖特合作罗比住宅家具及装修。",
+      "description_zh": "乔治·聂德肯（1878—1945），密尔沃基聂德肯-沃尔布里奇公司合伙人；该公司专门制作设计图和透视图并监督装修的生产与安装。赖特与其合作设计罗比住宅的家具以及其他房屋的装修。",
+      "source_context": "赖特的合作者。",
+      "gaps": "独立作品未列。",
+      "confidence": "high",
+      "relations_note": "niedecken-walbridge-company；与 wright 的协作语义不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1878—1945年",
+          "span": "L378",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "赖特还与乔治·聂德肯（George Niedecken, 1878—1945年）合作"
+        },
+        {
+          "name": "occupation",
+          "value": "聂德肯-沃尔布里奇公司合伙人（室内装修）",
+          "span": "L378",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "后者是位于密尔沃基的一家公司的合伙人"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "聂德肯-沃尔布里奇公司（密尔沃基）；与赖特合作罗比住宅家具及其他房屋装修",
+          "span": "L378",
+          "claim": "源文给出公司与合作。",
+          "scope": "source_claim",
+          "quote": "为了设计罗比住宅的家具以及其他房屋的装修，赖特还与乔治·聂德肯（George Niedecken, 1878—1945年）合作"
+        }
+      ]
+    },
+    {
+      "slug": "niedecken-walbridge-company",
+      "candidate_id": "niedecken-walbridge-company-institution",
+      "type": "institution",
+      "title": "聂德肯-沃尔布里奇公司",
+      "name_en": "Niedecken-Walbridge Company",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L378",
+      "location": "第13章，`## · 美国工艺美术运动`末段",
+      "sentence_summary": "密尔沃基公司；专门制作设计图和透视图，监督装修的生产与安装。",
+      "description_zh": "聂德肯-沃尔布里奇公司（Niedecken-Walbridge Company），位于密尔沃基；专门制作设计图和透视图，并负责监督装修的生产与安装。",
+      "source_context": "聂德肯为其合伙人；承接赖特罗比住宅等项目。",
+      "gaps": "创办年份未给。",
+      "confidence": "high",
+      "relations_note": "george-niedecken 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "聂德肯-沃尔布里奇公司",
+          "span": "L378",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "即聂德肯-沃尔布里奇公司（Niedecken-Walbridge Company）"
+        },
+        {
+          "name": "location",
+          "value": "密尔沃基",
+          "span": "L378",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "后者是位于密尔沃基的一家公司的合伙人"
+        },
+        {
+          "name": "functions",
+          "value": "专门制作设计图和透视图，并负责监督装修的生产与安装（句尾「与安装」被图13.11 切裂至 L380）",
+          "span": "L378",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "该公司专门制作设计图和透视图，并负责监督装修的生产 "
+        }
+      ]
+    }
+  ]
+}

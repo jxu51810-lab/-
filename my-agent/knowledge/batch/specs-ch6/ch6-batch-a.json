@@ -1,0 +1,721 @@
+{
+  "batch": "2026-12-05-ch6-a",
+  "cards": [
+    {
+      "slug": "francis-bacon",
+      "candidate_id": "francis-bacon-person",
+      "type": "person",
+      "title": "弗朗西斯·培根",
+      "name_en": "Francis Bacon",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L22、L24",
+      "location": "第6章，简介，思想转变段落",
+      "sentence_summary": "英国哲学家培根（1561—1626）主张人应重视对自然的观察，而非把行为捆绑在神学理解上；其1620年《伟大的复兴》区分了失效的科学应用与不断完善的机械艺术。",
+      "description_zh": "弗朗西斯·培根是源文所述英国哲学家（1561—1626年），提出人类应当重视对自然的观察，而非将自己在世上的行为捆绑在对神学的理解上。阿诺德·佩斯认为培根的著作引导人们关注机械工具，将其视为人类进程和生产活动的象征。培根1620年著有短篇文章《伟大的复兴》。[S1，L22、L24]",
+      "description_en": "Francis Bacon (1561–1626) is the English philosopher cited by the source for urging observation of nature over binding human conduct to theological understanding; Arnold Pacey credits his writings with directing attention to mechanical tools as symbols of human progress, and Bacon published The Great Instauration in 1620. [S1, L22, L24]",
+      "source_context": "源文用培根说明文艺复兴时期思想变化如何影响发明创新与劳动力组织。",
+      "gaps": "源文未载其具体哲学体系名称、任职与著作全目；佩斯的评价是转述，非培根原文。",
+      "confidence": "medium",
+      "relations_note": "《伟大的复兴》与培根的 creation 关系在源文以「著有」表述，属内容层叙述，本批未建边（第 6 章关系层只建明确创作者—作品结构）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1561—1626年",
+          "span": "L22",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Francis Bacon, 1561—1626年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "提出人类应重视对自然的观察，而非把行为捆绑在对神学的理解上。",
+          "span": "L22",
+          "claim": "源文概述其主张。",
+          "scope": "source_claim",
+          "quote": "他提出人类应当重视对自然的观察，而非将自己在世上的行为捆绑在对神学的理解上"
+        },
+        {
+          "name": "representative_works",
+          "value": "《伟大的复兴》（The Great Instauration），1620年。",
+          "span": "L24",
+          "claim": "源文记其1620年著有该文。",
+          "scope": "source_claim",
+          "quote": "培根1620年著有短篇文章《伟大的复兴》"
+        }
+      ]
+    },
+    {
+      "slug": "galileo-galilei",
+      "candidate_id": "galileo-galilei-person",
+      "type": "person",
+      "title": "伽利略·伽利莱",
+      "name_en": "Galileo Galilei",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L26、L30",
+      "location": "第6章，简介，机械艺术思想家段落",
+      "sentence_summary": "伽利略（1564—1642）因地球绕日观点与机械工程著作闻名；他通过对木梁的数学分析证明尺度放大后自重增长快于承重力，并把结论推广为适用于任何机械与结构形式的平衡理论。",
+      "description_zh": "伽利略·伽利莱是源文所述机械艺术领域的重要思想家（1564—1642年），因提出地球围绕太阳公转以及机械工程与实践艺术上的著作闻名。他解决了机械设计的比例问题：通过木梁的数学分析证明随规格增大自重相对承重力增长更快，最终不能承载负荷，并总结为适用于任何机械和结构形式的平衡理论。[S1，L26、L30]",
+      "description_en": "Galileo Galilei (1564–1642) is presented as a key thinker on the mechanical arts; he resolved the problem of scale in machine design by showing mathematically that a beam's own weight grows faster than its load-bearing capacity, generalising the result into a theory of balance for all machines and structures. [S1, L26, L30]",
+      "source_context": "源文以伽利略说明理论如何为机械设计提供可行性评估的基础。",
+      "gaps": "源文未载其著作名、具体公式与实验条件；比例问题的结论未给数学形式。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边（其著作在源文未具名）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1564—1642年",
+          "span": "L26",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Galileo Galilei, 1564—1642年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "提出地球围绕太阳公转；在机械工程与实践艺术上有著作。",
+          "span": "L26",
+          "claim": "源文概括其成名的两点。",
+          "scope": "source_claim",
+          "quote": "他因提出地球围绕太阳公转的观点，以及其在机械工程和实践艺术上的著作而闻名于世"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "以木梁的数学分析证明尺度放大后自重相对承重力增长更快，并推广为机械与结构的平衡理论。",
+          "span": "L30",
+          "claim": "源文说明其比例问题的解法与推广。",
+          "scope": "source_claim",
+          "quote": "伽利略证明了随着木梁规格的增大，其自身重量相对于其承重力的增长更快"
+        }
+      ]
+    },
+    {
+      "slug": "ramelli-diverse-machines",
+      "candidate_id": "ramelli-diverse-machines-publication",
+      "type": "publication",
+      "title": "《阿戈斯蒂诺·拉梅利上校的多样人工机械》",
+      "name_en": "The Diverse and Artifactitious Machines of Captain Agostino Ramelli",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L28",
+      "location": "第6章，简介，机械著作段落",
+      "sentence_summary": "拉梅利1588年的机械著作与荣卡1607年的《机械博览》基本是对现存设备的描述，也包含仅存于想象中的设备，如永动机。",
+      "description_zh": "《阿戈斯蒂诺·拉梅利上校的多样人工机械》是源文所述1588年出版的机械著作。源文把它与荣卡1607年的《机械博览》并举，指出这类著作基本上是对现存设备的描述，但也包含对仅存于想象中的设备的描述，如不少作者预言过的永动机。[S1，L28]",
+      "description_en": "Ramelli's 1588 machine book is cited alongside Zonca's 1607 Theater of Machines as largely describing existing devices while also including machines that existed only in imagination, such as the perpetual-motion devices many authors predicted. [S1, L28]",
+      "source_context": "源文用它说明伽利略所挑战的机械设计设想来自何种文本。",
+      "gaps": "源文未载出版地、页数、插图数与具体机械条目。",
+      "confidence": "medium",
+      "relations_note": "拉梅利本人未单独立卡，作者—著作关系暂缺 domain 端点，未建边。",
+      "fields": [
+        {
+          "name": "publication_year",
+          "value": "1588年",
+          "span": "L28",
+          "claim": "源文给出出版年份。",
+          "scope": "basic_fact",
+          "quote": "1588年阿戈斯蒂诺·拉梅利"
+        },
+        {
+          "name": "contents",
+          "value": "基本是对现存设备的描述，也包含仅存于想象中的设备，如永动机。",
+          "span": "L28",
+          "claim": "源文概括两书内容性质。",
+          "scope": "source_claim",
+          "quote": "这些著作基本上是对现存设备的描述，但也包含了对仅存于想象中的设备描述"
+        }
+      ]
+    },
+    {
+      "slug": "zonca-theater-of-machines",
+      "candidate_id": "zonca-theater-of-machines-publication",
+      "type": "publication",
+      "title": "《机械博览》",
+      "name_en": "Theater of Machines",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L28",
+      "location": "第6章，简介，机械著作段落",
+      "sentence_summary": "维托里奥·荣卡1607年的《机械博览》与拉梅利1588年的著作同属描述现存设备、兼及想象设备的机械书。",
+      "description_zh": "《机械博览》是源文所述维托里奥·荣卡1607年出版的机械著作，与拉梅利1588年的《阿戈斯蒂诺·拉梅利上校的多样人工机械》并举。源文指出这类著作基本上是对现存设备的描述，但也包含对仅存于想象中的设备的描述。[S1，L28]",
+      "description_en": "Vittorio Zonca's Theater of Machines (1607) is cited together with Ramelli's 1588 volume as a machine book that mostly describes existing devices while also including imagined ones. [S1, L28]",
+      "source_context": "与拉梅利著作并列，作为伽利略所挑战的设计设想来源。",
+      "gaps": "源文未载出版地、篇幅与插图。",
+      "confidence": "medium",
+      "relations_note": "荣卡本人未立卡，作者—著作关系未建边。",
+      "fields": [
+        {
+          "name": "publication_year",
+          "value": "1607年",
+          "span": "L28",
+          "claim": "源文给出出版年份。",
+          "scope": "basic_fact",
+          "quote": "1607年维托里奥·荣卡"
+        },
+        {
+          "name": "title_original",
+          "value": "Theater of Machines",
+          "span": "L28",
+          "claim": "源文给出英文题名。",
+          "scope": "basic_fact",
+          "quote": "《机械博览》（Theater of Machines）"
+        }
+      ]
+    },
+    {
+      "slug": "william-petty",
+      "candidate_id": "william-petty-person",
+      "type": "person",
+      "title": "威廉·佩蒂",
+      "name_en": "William Petty",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L32",
+      "location": "第6章，简介，劳动分工段落",
+      "sentence_summary": "佩蒂（1623—1687）曾任克伦威尔军队随军医生，是劳动分工实践的先驱；他组织对爱尔兰的详细调查，按技术与专业分配工作，并把工坊生产工序拆给不同工匠专责。",
+      "description_zh": "威廉·佩蒂是源文所述劳动分工实践的先驱（1623—1687年），曾任爱尔兰奥利弗·克伦威尔军队中的随军医生。作为政府数据搜集的支持者，他组织了一项对爱尔兰的详细调查，根据人们的技术和专业分配相应工作，不仅包括调查员，也包括调查工具的生产，并把工坊中的生产工序拆分为多个分别行动、每部分由不同工匠专门负责。[S1，L32]",
+      "description_en": "William Petty (1623–1687), an army physician in Cromwell's Irish campaign, is cited as a pioneer of the division of labour: he organised a detailed survey of Ireland and allocated work by skill and trade, splitting workshop operations among specialised craftsmen a century before the factory system. [S1, L32]",
+      "source_context": "源文用佩蒂说明劳动分工早于英国工厂系统一百多年就已存在。",
+      "gaps": "源文未载调查名称、方法与成果；「先驱」是源文的评价。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1623—1687年",
+          "span": "L32",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "William Petty, 1623—1687年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "组织爱尔兰详细调查，按技术与专业分配工作，把生产工序拆分为不同工匠专责。",
+          "span": "L32",
+          "claim": "源文说明其劳动分工实践。",
+          "scope": "source_claim",
+          "quote": "他根据人们的技术和专业分配了相应的工作"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "被视为劳动分工实践的先驱，早于工厂系统广泛应用一百多年。",
+          "span": "L32",
+          "claim": "源文给出其历史定位。",
+          "scope": "interpretive_claim",
+          "quote": "是这种劳动分工实践的先驱"
+        }
+      ]
+    },
+    {
+      "slug": "bottega",
+      "candidate_id": "bottega-term",
+      "type": "term",
+      "title": "工坊（bottega）",
+      "name_en": "workshop (bottega)",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L42、L48、L50",
+      "location": "第6章，意大利，工坊与素描段落",
+      "sentence_summary": "工坊是意大利艺术生产的基础：艺术家仍留行会但可自选项目，工坊可生产绘画、雕塑、建筑与小件装饰品，承接委托并指导专家制造。",
+      "description_zh": "工坊是源文所述意大利艺术生产的基础。艺术家们仍留在行会中，但在选择工作项目时有更大的自由；15到16世纪所有艺术门类都归于「手艺」类别并受行会条例约束。文艺复兴时期的工坊可以进行绘画、雕塑、建筑和其他小型装饰物品的生产，承接委托并指导工坊专家制造这些产品。[S1，L42、L48]",
+      "description_en": "The workshop (bottega) is the basis of Italian art production in the source: artists remained in guilds but chose projects more freely, and a workshop could produce paintings, sculpture, architecture and small decorative objects, taking commissions and directing specialists in making them. [S1, L42, L48]",
+      "source_context": "源文以工坊为线索组织意大利段，说明委托、制图与制造的分工。",
+      "gaps": "源文未给出 bottega 的意大利语原文拼写；本卡标题中的括注为通行转写，非源文用字。",
+      "confidence": "medium",
+      "relations_note": "与 craft-guild（第 4 章行会卡）为同类但不同层的对象，源文未做比较，未建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "意大利艺术生产的基础单位：可生产绘画、雕塑、建筑与小型装饰物品。",
+          "span": "L48",
+          "claim": "源文界定工坊的生产范围。",
+          "scope": "source_claim",
+          "quote": "文艺复兴时期的工坊可以进行绘画、雕塑、建筑和其他小型装饰物品的生产"
+        },
+        {
+          "name": "historical_context",
+          "value": "艺术家仍留行会，15—16世纪各艺术门类归入「手艺」并受行会条例约束。",
+          "span": "L42",
+          "claim": "源文说明工坊与行会的关系。",
+          "scope": "source_claim",
+          "quote": "艺术家们仍留在行会中，但是在选择工作项目时有更大的自由"
+        },
+        {
+          "name": "applications",
+          "value": "承接绘画、雕塑、建筑或烛台等装饰品委托，并指导工坊专家制造。",
+          "span": "L48",
+          "claim": "源文说明工坊接单与指导制造的双重角色。",
+          "scope": "source_claim",
+          "quote": "艺术家也承接以上产品的设计委托，并指导工坊专家制造生产这些产品"
+        }
+      ]
+    },
+    {
+      "slug": "disegno",
+      "candidate_id": "disegno-term",
+      "type": "term",
+      "title": "素描（disegno）",
+      "name_en": "disegno",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L42、L44",
+      "location": "第6章，意大利，素描概念段落",
+      "sentence_summary": "文艺复兴时期看待艺术天赋的核心在素描或绘画；瓦萨里认为素描是观察自然、人体与动植物的协调比例而获得的心智力，汉兰达更把它扩为一种判断力品质。",
+      "description_zh": "素描（disegno）是源文所述文艺复兴时期看待艺术天赋或专业的核心。乔尔乔·瓦萨里讨论的结果是，素描的含义远非绘画能力所可涵盖，而是一种通过对自然、人体和动植物的协调和比例进行观察而获得的心智力。弗朗西斯科·德·汉兰达认为素描表达了一种判断力品质，从衣着的选择到田间的劳作，展现所有人类行为。[S1，L42、L44]",
+      "description_en": "Disegno is the core of artistic talent in the Renaissance as presented by the source: Vasari argues it is more than drawing skill, an intellectual power gained by observing proportion and harmony in nature and the body, while Hollanda widens it to a quality of judgement shown in all human activity. [S1, L42, L44]",
+      "source_context": "源文以 disegno 说明为何制图能力成为承接委托的前提。",
+      "gaps": "源文未给 disegno 的意大利语词形，仅以「素描（意大利语，disegno）」标注。",
+      "confidence": "high",
+      "relations_note": "与绘图—制造分工相关，但无对应谓词，未建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "disegno（源文括注为意大利语）",
+          "span": "L42",
+          "claim": "源文给出意大利语原词。",
+          "scope": "basic_fact",
+          "quote": "素描（意大利语，disegno）"
+        },
+        {
+          "name": "definition",
+          "value": "通过对自然、人体和动植物的协调和比例进行观察而获得的心智力，含义超出绘画能力。",
+          "span": "L42",
+          "claim": "源文引瓦萨里的界定。",
+          "scope": "source_claim",
+          "quote": "这是一种通过对自然、人体和动植物的协调和比例进行观察而获得的心智力"
+        },
+        {
+          "name": "distinctions",
+          "value": "汉兰达把素描扩为一种判断力品质，认为它展现所有人类行为，而非仅是绘画能力。",
+          "span": "L44",
+          "claim": "源文并列另一种更宽的定义。",
+          "scope": "source_claim",
+          "quote": "素描表达了一种判断力品质"
+        }
+      ]
+    },
+    {
+      "slug": "giorgio-vasari",
+      "candidate_id": "giorgio-vasari-person",
+      "type": "person",
+      "title": "乔尔乔·瓦萨里",
+      "name_en": "Giorgio Vasari",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L42",
+      "location": "第6章，意大利，素描概念段落",
+      "sentence_summary": "瓦萨里（1511—1574）作为艺术理论学家参与界定了素描的含义，认为它远非绘画能力所能涵盖，而是观察自然与人体比例获得的心智力。",
+      "description_zh": "乔尔乔·瓦萨里是源文所述艺术理论学家（1511—1574年）。源文以他的讨论说明素描的含义远非绘画能力所可涵盖，而是一种通过对自然、人体和动植物的协调和比例进行观察而获得的心智力。[S1，L42]",
+      "description_en": "Giorgio Vasari (1511–1574) is cited as the art theorist whose discussion defines disegno as far more than drawing ability — an intellectual power gained from observing proportion in nature and the body. [S1, L42]",
+      "source_context": "源文把瓦萨里列为界定 disegno 的理论家。",
+      "gaps": "源文未载其《名人传》等著作名与具体论述出处。",
+      "confidence": "medium",
+      "relations_note": "其著作在源文未具名，未建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1511—1574年",
+          "span": "L42",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Giorgio Vasari, 1511—1574年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术理论学家。",
+          "span": "L42",
+          "claim": "源文标注其身份。",
+          "scope": "basic_fact",
+          "quote": "艺术理论学家们，如乔尔乔·瓦萨里"
+        }
+      ]
+    },
+    {
+      "slug": "leon-battista-alberti",
+      "candidate_id": "leon-battista-alberti-person",
+      "type": "person",
+      "title": "里昂·巴蒂斯塔·阿尔贝蒂",
+      "name_en": "Leon Battista Alberti",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L42",
+      "location": "第6章，意大利，建筑理论段落",
+      "sentence_summary": "阿尔贝蒂（1404—1472）是建筑理论学家，认为素描的某些方面难以直接察觉却强烈影响建筑风格形式，并在《论建筑艺术》中提出建筑师应通过和谐的空间结构展现建筑形式。",
+      "description_zh": "里昂·巴蒂斯塔·阿尔贝蒂是源文所述建筑理论学家（1404—1472年）。他认为素描的某些方面难以被直接察觉，但却可以强烈地影响到建筑风格形式；他在著作《论建筑艺术》（其逝世后于1485年出版）中提出，建筑师的目的是通过一种和谐的空间结构展现出建筑的形式。[S1，L42]",
+      "description_en": "Leon Battista Alberti (1404–1472) is the architectural theorist cited for holding that certain aspects of disegno, though hard to perceive directly, strongly shape architectural form; in On the Art of Building (published 1485, after his death) he defines the architect's aim as revealing form through a harmonious spatial structure. [S1, L42]",
+      "source_context": "源文用阿尔贝蒂说明素描概念如何进入建筑理论。",
+      "gaps": "源文未载书名原文、版本与卷数。",
+      "confidence": "medium",
+      "relations_note": "《论建筑艺术》可建 alberti→publication 的 creation 边，依据为「在他的著作……中提出」；本批建边见关系层。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1404—1472年",
+          "span": "L42",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Leon Battista Alberti, 1404—1472年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑理论学家。",
+          "span": "L42",
+          "claim": "源文标注身份。",
+          "scope": "basic_fact",
+          "quote": "建筑理论学家里昂·巴蒂斯塔·阿尔贝蒂"
+        },
+        {
+          "name": "major_contributions",
+          "value": "认为建筑师的目的是通过和谐的空间结构展现建筑形式。",
+          "span": "L42",
+          "claim": "源文转述其建筑主张。",
+          "scope": "source_claim",
+          "quote": "建筑师的目的是通过一种和谐的空间结构展现出建筑的形式"
+        }
+      ]
+    },
+    {
+      "slug": "alberti-on-the-art-of-building",
+      "candidate_id": "alberti-on-the-art-of-building-publication",
+      "type": "publication",
+      "title": "《论建筑艺术》",
+      "name_en": "On the Art of Building",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L42",
+      "location": "第6章，意大利，建筑理论段落",
+      "sentence_summary": "阿尔贝蒂的《论建筑艺术》在其逝世后于1485年出版，书中提出建筑师的目的是通过和谐的空间结构展现建筑形式。",
+      "description_zh": "《论建筑艺术》是源文所述阿尔贝蒂的著作，于其逝世后公元1485年出版。书中提出，建筑师的目的是通过一种和谐的空间结构展现出建筑的形式。[S1，L42]",
+      "description_en": "On the Art of Building is Alberti's treatise, published in 1485 after his death; it holds that the architect's aim is to reveal architectural form through a harmonious spatial structure. [S1, L42]",
+      "source_context": "源文以此书作为阿尔贝蒂建筑理论的出处。",
+      "gaps": "源文未载原书名（拉丁/意大利语）、出版地与卷数。",
+      "confidence": "medium",
+      "relations_note": "作者为阿尔贝蒂，可建 creation 边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "On the Art of Building（源文所给英文题名）",
+          "span": "L42",
+          "claim": "源文括注英文题名。",
+          "scope": "basic_fact",
+          "quote": "《论建筑艺术》（On the Art of Building"
+        },
+        {
+          "name": "publication_year",
+          "value": "1485年（作者逝世后出版）",
+          "span": "L42",
+          "claim": "源文给出出版年份与身后出版。",
+          "scope": "basic_fact",
+          "quote": "其逝世后于公元1485年出版"
+        },
+        {
+          "name": "core_arguments",
+          "value": "建筑师的目的是通过和谐的空间结构展现建筑的形式。",
+          "span": "L42",
+          "claim": "源文转述书中主张。",
+          "scope": "source_claim",
+          "quote": "建筑师的目的是通过一种和谐的空间结构展现出建筑的形式"
+        }
+      ]
+    },
+    {
+      "slug": "francesco-de-hollanda",
+      "candidate_id": "francesco-de-hollanda-person",
+      "type": "person",
+      "title": "弗朗西斯科·德·汉兰达",
+      "name_en": "Francesco de Hollanda",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L44",
+      "location": "第6章，意大利，素描概念段落",
+      "sentence_summary": "汉兰达（约1517—1585）是来自葡萄牙的理论家、建筑师和艺术家，他认为素描表达一种判断力品质，从衣着选择到田间劳作都展现人类行为。",
+      "description_zh": "弗朗西斯科·德·汉兰达是源文所述来自葡萄牙的理论家、建筑师和艺术家（约1517—1585年）。他认为素描表达了一种判断力品质，从衣着的选择到田间的劳作，它展现出所有的人类行为；他对素描的定义较为宽广，是因为他希望找到一种特殊的思考方法来解释人类的活动。[S1，L44]",
+      "description_en": "Francesco de Hollanda (c. 1517–1585), a Portuguese theorist, architect and artist, is cited for defining disegno as a quality of judgement manifest in all human activity, from choice of dress to field labour — a deliberately broad definition meant to explain human action. [S1, L44]",
+      "source_context": "源文以汉兰达展示素描概念的扩张。",
+      "gaps": "源文未载其著作与在葡萄牙/意大利的具体经历。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1517—1585年",
+          "span": "L44",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Francesco de Hollanda，约1517—1585年"
+        },
+        {
+          "name": "occupation",
+          "value": "理论家、建筑师和艺术家。",
+          "span": "L44",
+          "claim": "源文标注三重身份。",
+          "scope": "basic_fact",
+          "quote": "另一位来自葡萄牙的理论家、建筑师和艺术家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "把素描界定为展现所有人类行为的判断力品质。",
+          "span": "L44",
+          "claim": "源文转述其定义。",
+          "scope": "source_claim",
+          "quote": "从衣着的选择到田间的劳作，它展现出了所有的人类行为"
+        }
+      ]
+    },
+    {
+      "slug": "andrea-del-verrocchio",
+      "candidate_id": "andrea-del-verrocchio-person",
+      "type": "person",
+      "title": "安德烈亚·韦罗基奥",
+      "name_en": "Andrea del Verrocchio",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L54、L58",
+      "location": "第6章，意大利，佛罗伦萨工坊段落",
+      "sentence_summary": "韦罗基奥（1435—1488）在佛罗伦萨开设最全能的工坊之一，金匠学徒出身后兼学绘画与雕塑，承接铜钟、陵墓、圣坛绘画、横幅与锦旗等多类委托。",
+      "description_zh": "安德烈亚·韦罗基奥是源文所述在佛罗伦萨开设最全能工坊之一的艺术家（1435—1488年）。他最早在一家金匠铺做学徒，之后才开始学习绘画并兼做雕塑，身边有许多助手协助，他在雕塑和绘画过程中给助手一些创作自由。他接受的委托种类很多，包括铸铜钟、设计主教陵墓与圣坛绘画、修建陵墓浮雕、绘制横幅、制作马上长矛比赛的三角旗等。[S1，L54]",
+      "description_en": "Andrea del Verrocchio (1435–1488) ran one of the most versatile Florentine workshops: trained first as a goldsmith, then as painter and sculptor, he took commissions ranging from a bronze bell and a bishop's tomb to altarpiece panels, banners and a jousting pennant. [S1, L54]",
+      "source_context": "源文以韦罗基奥工坊说明委托种类的多样与助手制。",
+      "gaps": "源文未载工坊规模、学徒名单（达·芬奇除外）与收费标准。",
+      "confidence": "high",
+      "relations_note": "与达·芬奇为师承关系，源文以「韦罗基奥众多年轻学徒中的一个」表述，可建 mentorship 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1435—1488年",
+          "span": "L54",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Andrea del Verrocchio, 1435—1488年"
+        },
+        {
+          "name": "education",
+          "value": "最早在一家金匠铺做学徒，之后学习绘画并兼做雕塑。",
+          "span": "L54",
+          "claim": "源文说明其学艺路径。",
+          "scope": "source_claim",
+          "quote": "韦罗基奥最早在一家金匠铺做学徒"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "开设佛罗伦萨最全能的工坊之一，承接铜钟、陵墓、圣坛绘画、横幅与锦旗等多类委托。",
+          "span": "L54",
+          "claim": "源文列举其委托类型。",
+          "scope": "source_claim",
+          "quote": "韦罗基奥接受的委托项目种类很多"
+        }
+      ]
+    },
+    {
+      "slug": "verrocchio-lamp",
+      "candidate_id": "verrocchio-lamp-work",
+      "type": "work",
+      "title": "韦罗基奥铜质灯台",
+      "name_en": "Verrocchio's bronze lamp",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L54、L56、L58",
+      "location": "第6章，意大利，佛罗伦萨工坊段落，图 6.01",
+      "sentence_summary": "1468年梅蒂奇家族委托韦罗基奥为领主宫小教堂制造铜质灯台，以纪念科莱奥尼战争结束；工艺含图纸、陶土模具、上蜡浮雕、蜡质文字与浇铸组装。",
+      "description_zh": "韦罗基奥铜质灯台是源文所述1468年梅蒂奇家族为领主宫一个小教堂委托制造的铜质灯台（图6.01），目的是纪念「科莱奥尼战争」的结束，作为佛罗伦萨在意大利半岛上树立的权威标志。制造运用了多种技巧，包括原创设计的图纸绘制、陶土制作成品模具、外层上蜡后浮雕装饰、底部用蜡质塑造文字，以及融化蜡质浇铸铜液后打磨组装。[S1，L54、L56]",
+      "description_en": "The bronze lamp commissioned by the Medici in 1468 for a chapel in the Palazzo della Signoria commemorated the end of the Colleoni War; its making involved design drawings, a clay mould, wax relief decoration, wax lettering at the base and casting, finishing and assembly. [S1, L54, L56]",
+      "source_context": "源文以灯台为例说明委托—制图—铸造的完整流程。",
+      "gaps": "源文未载尺寸、重量、铜料来源与现存地点；图注给出年代 1468—1469 年，与正文 1468 年略有差异，并列保留。",
+      "confidence": "high",
+      "relations_note": "creator 已按 CC-01 裁决 B 移出内容层，改建 creation 边至韦罗基奥（源文无「韦罗基奥制造」直述句，委托句主语是梅蒂奇家族，故判 inferred_attributive）；commission 未建——委托人梅蒂奇家族未立卡，且源文「委托任务」的对象是家族而非具名个人，判证据不足留档。",
+      "fields": [
+        {
+          "name": "date",
+          "value": "1468年（图注作 1468—1469 年）",
+          "span": "L54",
+          "claim": "正文与图注给出略有差异的年代。",
+          "scope": "basic_fact",
+          "quote": "即1468年为领主宫的一个小教堂制造铜质灯台"
+        },
+        {
+          "name": "design_analysis",
+          "value": "含图纸绘制、陶土模具、上蜡浮雕、蜡质文字、浇铸与打磨组装。",
+          "span": "L56",
+          "claim": "源文列出制造工序。",
+          "scope": "source_claim",
+          "quote": "使用陶土制作出成品模具，在外层上蜡后进行浮雕装饰"
+        }
+      ]
+    },
+    {
+      "slug": "leonardo-da-vinci",
+      "candidate_id": "leonardo-da-vinci-person",
+      "type": "person",
+      "title": "李奥纳多·达·芬奇",
+      "name_en": "Leonardo da Vinci",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L66、L68、L70、L72",
+      "location": "第6章，意大利，达·芬奇段落",
+      "sentence_summary": "达·芬奇（1452—1519）15岁入韦罗基奥工坊，学绘画、雕塑与机械艺术；1482年赴米兰为公爵服务，注册为「公爵阁下的画师与工程师」，管理大型工坊并任工程顾问。",
+      "description_zh": "李奥纳多·达·芬奇是源文所述韦罗基奥的年轻学徒之一（1452—1519年），15岁左右进入工坊，学习绘画、雕塑，并接受科技机械艺术的训练。1472年加入佛罗伦萨画师行会，1481年开始独立工作，翌年赴米兰为公爵卢多维克·斯福尔扎服务；在皇家王室正式注册中列为「公爵阁下的画师与工程师」。他在米兰度过十七年，管理一间大型工坊，并常被召为建筑工程、防御工事与军事事务的顾问。[S1，L66—L72]",
+      "description_en": "Leonardo da Vinci (1452–1519) entered Verrocchio's workshop at about fifteen, learning painting, sculpture and mechanical arts; after joining the Florentine painters' guild in 1472 and working independently from 1481, he moved to Milan the next year, was registered as 'painter and engineer of the duke', ran a large workshop and advised on fortifications and military works. [S1, L66–L72]",
+      "source_context": "源文用达·芬奇说明文艺复兴艺术家兼工程师的职业形态。",
+      "gaps": "源文未载其具体作品清单与手稿名称；「工程师」的职业描述为源文概括。",
+      "confidence": "high",
+      "relations_note": "与韦罗基奥为师承关系（源文「韦罗基奥众多年轻学徒中的一个」），可建 mentorship 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1452—1519年",
+          "span": "L66",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "李奥纳多·达·芬奇（1452—1519年）"
+        },
+        {
+          "name": "education",
+          "value": "15岁左右进入韦罗基奥工坊，学习绘画、雕塑与科技机械艺术。",
+          "span": "L66",
+          "claim": "源文说明其学徒经历。",
+          "scope": "source_claim",
+          "quote": "他在15岁左右进入了工坊"
+        },
+        {
+          "name": "occupation",
+          "value": "正式注册为「公爵阁下的画师与工程师」。",
+          "span": "L68",
+          "claim": "源文给出注册头衔。",
+          "scope": "source_claim",
+          "quote": "他被列为“公爵阁下的画师与工程师”"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "管理大型工坊，设计宫廷庆典，任建筑工程、防御工事与军事事务顾问，并设计纺织机械。",
+          "span": "L70",
+          "claim": "源文列举其在米兰的职能。",
+          "scope": "source_claim",
+          "quote": "他还经常被召唤担任建筑工程、防御工事和军事事务中的顾问"
+        }
+      ]
+    },
+    {
+      "slug": "cassone",
+      "candidate_id": "cassone-term",
+      "type": "term",
+      "title": "卡索奈长箱（cassone）",
+      "name_en": "cassone",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L76",
+      "location": "第6章，意大利，家具段落",
+      "sentence_summary": "卡索奈长箱是文艺复兴家庭常见的木质婚礼匣子，一般成对出现、由上一辈传给下一辈，箱体由专业工匠雕刻装饰，并绘有新婚夫妻纹章与叙事画。",
+      "description_zh": "卡索奈长箱是源文所述文艺复兴时期家庭中很常见的家具物件（彩图11），又称木质婚礼匣子。它一般成对出现，通常由上一辈流传给下一辈，箱体上一般会由专业工匠雕刻出大量装饰花纹；大部分情况下是为新婚夫妻准备的，上面绘着他们的纹章和一幅叙事性的绘画，绘画可能覆盖前面、侧面或盖子，主题可选古代历史或现代事件，例如薄伽丘的《十日谈》。[S1，L76]",
+      "description_en": "The cassone is the wooden marriage chest common in Renaissance households: usually made in pairs and handed down, carved with ornament by specialists and painted with the couple's arms and a narrative scene, sometimes drawn from ancient history or Boccaccio's Decameron. [S1, L76]",
+      "source_context": "源文以卡索奈说明印刷带来的图案传播如何进入家具装饰。",
+      "gaps": "源文未载尺寸、木种、产地与制作者。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "木质婚礼匣子，文艺复兴家庭常见家具，成对出现并世代相传。",
+          "span": "L76",
+          "claim": "源文给出形制与用途。",
+          "scope": "source_claim",
+          "quote": "卡索奈长箱一般成对出现，通常由上一辈流传给下一辈"
+        },
+        {
+          "name": "characteristics",
+          "value": "箱体由专业工匠雕刻大量装饰花纹，并绘纹章与叙事画。",
+          "span": "L76",
+          "claim": "源文说明装饰方式。",
+          "scope": "source_claim",
+          "quote": "箱体上一般会由专业的工匠雕刻出大量的装饰花纹"
+        },
+        {
+          "name": "examples",
+          "value": "绘画主题可选古代历史或现代事件，例如薄伽丘的《十日谈》。",
+          "span": "L76",
+          "claim": "源文给出题材例证。",
+          "scope": "source_claim",
+          "quote": "薄伽丘（Boccaccio）的《十日谈》（Decameron）"
+        }
+      ]
+    },
+    {
+      "slug": "murano-glass",
+      "candidate_id": "murano-glass-term",
+      "type": "term",
+      "title": "慕拉诺玻璃",
+      "name_en": "Murano glass",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L78、L80",
+      "location": "第6章，意大利，玻璃段落",
+      "sentence_summary": "慕拉诺是威尼斯的一座小岛、意大利玻璃业的中心；16世纪末岛上七千多人口中近半数参与玻璃制作，16世纪研发出形体轻盈、色彩生动、装饰丰富的自家式样。",
+      "description_zh": "慕拉诺玻璃是源文所述意大利玻璃物品设计与生产的代表。慕拉诺是现在威尼斯的一座小岛，曾是这个行业的中心；到16世纪末，在慕拉诺的七千多人口中几乎有半数人参与到玻璃品制作中。最初阿拉伯玻璃器皿影响力很大，但慕拉诺的玻璃匠在16世纪研发出自己的特色式样：形体轻盈、色彩应用生动、装饰内容丰富，如花、海马、龙等。[S1，L78、L80]",
+      "description_en": "Murano glass is the Italian glass production centred on the Venetian island: by the late sixteenth century nearly half of its 7,000-plus inhabitants worked in glass, and Murano makers developed their own light-bodied, vividly coloured, richly decorated wares after initially following Arab models. [S1, L78, L80]",
+      "source_context": "源文以慕拉诺说明意大利在玻璃设计与生产上的地位。",
+      "gaps": "源文未载具体工艺配方、代表性器物与工匠姓名。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "historical_context",
+          "value": "慕拉诺是威尼斯的一座小岛，曾是玻璃业中心。",
+          "span": "L78",
+          "claim": "源文给出地点与行业地位。",
+          "scope": "source_claim",
+          "quote": "慕拉诺（Murano）是现在威尼斯的一座小岛，曾是这个行业的中心"
+        },
+        {
+          "name": "characteristics",
+          "value": "形体轻盈、色彩应用生动、装饰内容丰富，如花、海马、龙等。",
+          "span": "L80",
+          "claim": "源文描述其特色式样。",
+          "scope": "source_claim",
+          "quote": "形体轻盈、色彩应用生动、装饰内容相当丰富"
+        }
+      ]
+    },
+    {
+      "slug": "venetian-arsenal",
+      "candidate_id": "venetian-arsenal-institution",
+      "type": "institution",
+      "title": "威尼斯军械厂",
+      "name_en": "Venetian Arsenal",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L82、L84",
+      "location": "第6章，意大利，造船段落",
+      "sentence_summary": "威尼斯军械厂约建于1104年，新军械厂1320年建成；它采用劳动力分配与标准件、并有水道生产线，16世纪早期雇工16000人，最高效时一天交付一艘船。",
+      "description_zh": "威尼斯军械厂是源文所述威尼斯造船业的核心机构，约建成于1104年，主要用作海军维修船只的船坞；新军械厂于1320年建成，比老厂更大、效率更高。军械厂采用领先的工业化手段，如劳动力分配、标准件制造，甚至建成一条水道生产线；16世纪早期雇用了16,000名工人，在最高效的生产时期能够在一天之内交付一艘建成的海军船只，一些学者认为它是欧洲工业革命之前最大的工业综合体。[S1，L82、L84]",
+      "description_en": "The Venetian Arsenal, founded around 1104 with a larger New Arsenal added in 1320, is described as using labour division, standardised parts and a waterway production line; in the early sixteenth century it employed 16,000 workers and could deliver a finished warship in a day, and some scholars call it Europe's largest industrial complex before the Industrial Revolution. [S1, L82, L84]",
+      "source_context": "源文用军械厂说明流水线与标准件早于福特数个世纪。",
+      "gaps": "源文未载厂区面积、船型数量与管理制度细节。",
+      "confidence": "high",
+      "relations_note": "与威尼斯（place 未立卡）的关系为所在关系，无对应谓词，未建边。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "约1104年（老厂）；新军械厂1320年建成。",
+          "span": "L82",
+          "claim": "源文给出两座厂的时间。",
+          "scope": "basic_fact",
+          "quote": "这里的军械厂（Arsenal）建成于1104年左右"
+        },
+        {
+          "name": "functions",
+          "value": "海军维修船只的船坞，并建造大型单层甲板划桨帆船。",
+          "span": "L82",
+          "claim": "源文说明其职能。",
+          "scope": "source_claim",
+          "quote": "主要用作威尼斯海军维修船只的船坞"
+        },
+        {
+          "name": "academic_significance",
+          "value": "16世纪早期雇工16,000人，最高效时一天交付一艘船，被视为工业革命前欧洲最大工业综合体。",
+          "span": "L84",
+          "claim": "源文给出规模与评价。",
+          "scope": "interpretive_claim",
+          "quote": "一些学者认为这家军械厂是欧洲工业革命之前最大的工业综合体"
+        }
+      ]
+    }
+  ]
+}

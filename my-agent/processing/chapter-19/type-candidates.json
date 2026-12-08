@@ -1,0 +1,210 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch19/full.md",
+  "source_sha256": "D98F3A8742057C0402F8D8B8F028180C96FCD209F66C65AA428F67F6505C33EE",
+  "source_line_count": 169,
+  "note": "第 13 章：10 类共 10 张卡（term 10）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [],
+  "candidates": [
+    {
+      "id": "ch19-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 5,
+          "line_end": 7,
+          "anchor": "## · 简介"
+        }
+      ],
+      "decision_note": "第 19 章「简介」小节（源文 L5）。（来源：L5—L7；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch19-section-01.md"
+    },
+    {
+      "id": "ch19-section-02-term",
+      "label": "武器与火炮",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·武器与火炮",
+          "line_start": 13,
+          "line_end": 15,
+          "anchor": "## ·武器与火炮"
+        }
+      ],
+      "decision_note": "第 19 章「武器与火炮」小节（源文 L13）。（来源：L13—L15；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch19-section-02.md"
+    },
+    {
+      "id": "ch19-section-03-term",
+      "label": "海上战争",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·海上战争",
+          "line_start": 23,
+          "line_end": 25,
+          "anchor": "## ·海上战争"
+        }
+      ],
+      "decision_note": "第 19 章「海上战争」小节（源文 L23）。（来源：L23—L25；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch19-section-03.md"
+    },
+    {
+      "id": "ch19-section-04-term",
+      "label": "空中战争",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 空中战争",
+          "line_start": 27,
+          "line_end": 29,
+          "anchor": "## · 空中战争"
+        }
+      ],
+      "decision_note": "第 19 章「空中战争」小节（源文 L27）。（来源：L27—L29；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch19-section-04.md"
+    },
+    {
+      "id": "ch19-section-05-term",
+      "label": "宣传",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·宣传",
+          "line_start": 68,
+          "line_end": 70,
+          "anchor": "## ·宣传"
+        }
+      ],
+      "decision_note": "第 19 章「宣传」小节（源文 L68）。（来源：L68—L70；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch19-section-05.md"
+    },
+    {
+      "id": "ch19-section-06-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 104,
+          "line_end": 104,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 19 章「参考文献」小节（源文 L104）。（来源：L104—L104；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch19-section-06.md"
+    },
+    {
+      "id": "ch19-section-07-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 106,
+          "line_end": 108,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 19 章「文献综述」小节（源文 L106）。（来源：L106—L108；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch19-section-07.md"
+    },
+    {
+      "id": "ch19-section-08-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 112,
+          "line_end": 116,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 19 章「著作」小节（源文 L112）。（来源：L112—L116；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch19-section-08.md"
+    },
+    {
+      "id": "ch19-section-09-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 163,
+          "line_end": 165,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 19 章「论文」小节（源文 L163）。（来源：L163—L165；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch19-section-09.md"
+    },
+    {
+      "id": "ch19-section-10-term",
+      "label": "网络资料",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 网络资料",
+          "line_start": 167,
+          "line_end": 169,
+          "anchor": "## 网络资料"
+        }
+      ],
+      "decision_note": "第 19 章「网络资料」小节（源文 L167）。（来源：L167—L169；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch19-section-10.md"
+    }
+  ]
+}

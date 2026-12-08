@@ -1,0 +1,80 @@
+{
+  "cards": [
+    {
+      "slug": "visual-arts-history",
+      "candidate_id": "visual-arts-history-publication",
+      "type": "publication",
+      "title": "The Visual Arts: A History（第四版）",
+      "name_en": "The Visual Arts: A History",
+      "doc_id": "world-design-history-ch1",
+      "chapter_id": "ch1",
+      "citation": "《世界设计史》第1章“史前时代”，L130、L133–L135",
+      "location": "第1章，文献综述与著作书目",
+      "sentence_summary": "Hugh Honour 与 John Fleming 的《The Visual Arts: A History》第四版，Prentice-Hall，1995年。",
+      "description_zh": "《The Visual Arts: A History》是 Hugh Honour 与 John Fleming 合著的艺术史调查文本；本章引用其第四版，出版信息为 Englewood Cliffs, NJ: Prentice-Hall, 1995。[S1，L130、L133–L135]",
+      "description_en": "*The Visual Arts: A History* is an art-history survey by Hugh Honour and John Fleming. The chapter cites the fourth edition, published by Prentice-Hall in Englewood Cliffs, NJ, in 1995. [S1, L130, L133–L135]",
+      "source_context": "源文在文献综述中把该书列为帮助构建叙述框架的艺术史调查文本，并在文末著作书目给出第四版出版信息。",
+      "gaps": "其他版本、译本、页码、ISBN 与具体使用章节未载；书目信息不等于全文已读。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与 Honour、Fleming、艺术史调查文本等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Visual Arts: A History",
+          "span": "L130",
+          "claim": "书名为 The Visual Arts: A History。",
+          "scope": "bibliographic_fact",
+          "quote": "《视觉艺术：历史（第四版）》（The Visual Arts: A History, 4th ed.）"
+        },
+        {
+          "name": "publication_type",
+          "value": "艺术史调查文本/专著",
+          "span": "L130",
+          "claim": "源文将其列为艺术史调查文本。",
+          "scope": "source_claim",
+          "quote": "还有一些艺术史调查文本对我也有所帮助"
+        },
+        {
+          "name": "author",
+          "value": "Hugh Honour; John Fleming",
+          "span": "L130",
+          "claim": "作者为 Hugh Honour 与 John Fleming。",
+          "scope": "bibliographic_fact",
+          "quote": "胡哈·安那尔（Hugh Honour）和约翰·弗莱明（John Fleming）"
+        },
+        {
+          "name": "edition",
+          "value": "4th ed.",
+          "span": "L135",
+          "claim": "所引版本为第四版。",
+          "scope": "bibliographic_fact",
+          "quote": "4th ed. Englewood Cliffs, NJ: Prentice-Hall, 1995"
+        },
+        {
+          "name": "publisher",
+          "value": "Prentice-Hall",
+          "span": "L135",
+          "claim": "出版者为 Prentice-Hall。",
+          "scope": "bibliographic_fact",
+          "quote": "Prentice-Hall, 1995"
+        },
+        {
+          "name": "publication_place",
+          "value": "Englewood Cliffs, NJ",
+          "span": "L135",
+          "claim": "出版地为 Englewood Cliffs, NJ。",
+          "scope": "bibliographic_fact",
+          "quote": "Englewood Cliffs, NJ"
+        },
+        {
+          "name": "publication_year",
+          "value": "1995",
+          "span": "L135",
+          "claim": "出版年为1995年。",
+          "scope": "bibliographic_fact",
+          "quote": "Prentice-Hall, 1995"
+        }
+      ]
+    }
+  ]
+}

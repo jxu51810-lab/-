@@ -1,0 +1,8 @@
+# 证据表：Confronting Design: Case Studies in the Design of Ceramics in New Zealand
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-thompson-confronting-design-case-studies-001 | units/publications/thompson-confronting-design-case-studies | title_original | world-design-history-ch14 | L742 | Thompson, Christopher. Confronting Design: Case Studies in the Design of Ceramics in New Zealand. M.A. thesis, Auckland University of Technology, 2003. | bibliographic_fact | book_world-design-history | — |
+| evd-thompson-confronting-design-case-studies-002 | units/publications/thompson-confronting-design-case-studies | publication_type | world-design-history-ch14 | L742 | Thompson, Christopher. Confronting Design: Case Studies in the Design of Ceramics in New Zealand. M.A. thesis, Auckland University of Technology, 2003. | entity_identity_only | book_world-design-history | — |
+| evd-thompson-confronting-design-case-studies-003 | units/publications/thompson-confronting-design-case-studies | chicago_citation | world-design-history-ch14 | L742 | Thompson, Christopher. Confronting Design: Case Studies in the Design of Ceramics in New Zealand. M.A. thesis, Auckland University of Technology, 2003. | bibliographic_fact | book_world-design-history | — |
+| evd-thompson-confronting-design-case-studies-004 | units/publications/thompson-confronting-design-case-studies | bibliographic_boundary | world-design-history-ch14 | L742 | Thompson, Christopher. Confronting Design: Case Studies in the Design of Ceramics in New Zealand. M.A. thesis, Auckland University of Technology, 2003. | entity_identity_only | book_world-design-history | — |

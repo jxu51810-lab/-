@@ -1,0 +1,1009 @@
+{
+  "batch": "ch18-fast-import",
+  "cards": [
+    {
+      "slug": "ch18-section-01",
+      "candidate_id": "ch18-section-01-term",
+      "type": "term",
+      "title": "简介",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L5",
+      "location": "第18章，`## ·简介`",
+      "sentence_summary": "第 18 章「简介」小节（源文 L5）。",
+      "description_zh": "第 18 章「简介」小节，机械导入条目：19世纪初，“先锋”（avant-garde）这一术语最开始是用来描述军队在战场上的位置，而现在也用来描述艺术。1845年，一个叫加布里埃尔·德西雷·拉夫丹（Gabriel Désiré Laverdant）的法国人，写了一篇关于艺术使命的",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L5）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "简介",
+          "span": "L5",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·简介"
+        },
+        {
+          "name": "definition",
+          "value": "19世纪初，“先锋”（avant-garde）这一术语最开始是用来描述军队在战场上的位置，而现在也用来描述艺术。1845年，一个叫加布里埃尔·德西雷·拉夫丹（Gabriel Désiré Laverdant）的法国人，写了一篇关于艺术使命的论文，意在说明最前卫的社会潮流，他声称艺术家的地位应在社会的前列。诗人、画家、设",
+          "span": "L7",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "19世纪初，“先锋”（avant-garde）这一术语最开始是用来描述军队在战场上的位置，而现在也用来描述艺术。1845年，一个叫加布里埃尔·德西雷·拉夫丹（Gabriel Désiré Laverdant）的法国人，写了一篇关于艺术使命的论文，意在说明最前卫的社会潮流，他声称艺术家的地位应在社会的前列。诗人、画家、设计师试图去把自己定位成一个激进程度适中的“先锋派”。然而，他们把更多的精力放在了语言创新、图像和形式创作，而不是像加布里埃尔·德西雷·拉夫丹预感的那样，思考人文学科未来的出路。"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-02",
+      "candidate_id": "ch18-section-02-term",
+      "type": "term",
+      "title": "表现主义",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L29",
+      "location": "第18章，`## · 表现主义`",
+      "sentence_summary": "第 18 章「表现主义」小节（源文 L29）。",
+      "description_zh": "第 18 章「表现主义」小节，机械导入条目：在塔希提岛的时候，高更对木版画有了新的认识，在几个世纪以前大规模生产图像的重要方式就是采用木版画。托马斯·比维克（Thomas Bewick）发明的木版雕刻艺术，因为不能画出优美的线条而被弃用，后来又因为平版印刷术的出现，旧式木版画遭受进一",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L29）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "表现主义",
+          "span": "L29",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 表现主义"
+        },
+        {
+          "name": "definition",
+          "value": "在塔希提岛的时候，高更对木版画有了新的认识，在几个世纪以前大规模生产图像的重要方式就是采用木版画。托马斯·比维克（Thomas Bewick）发明的木版雕刻艺术，因为不能画出优美的线条而被弃用，后来又因为平版印刷术的出现，旧式木版画遭受进一步遗弃。但是对高更而言，版画正是表达强烈情感的最佳载体，他以这种方式粗略地刻了他",
+          "span": "L31",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在塔希提岛的时候，高更对木版画有了新的认识，在几个世纪以前大规模生产图像的重要方式就是采用木版画。托马斯·比维克（Thomas Bewick）发明的木版雕刻艺术，因为不能画出优美的线条而被弃用，后来又因为平版印刷术的出现，旧式木版画遭受进一步遗弃。但是对高更而言，版画正是表达强烈情感的最佳载体，他以这种方式粗略地刻了他的插画《香味》（Noa Noa）（Fragrant Scent），作品诠释了他在塔希提岛的生活，该作品于1896年首次出版（图18.02）。"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-03",
+      "candidate_id": "ch18-section-03-term",
+      "type": "term",
+      "title": "立体主义和俄耳甫斯主义",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L62",
+      "location": "第18章，`## · 立体主义和俄耳甫斯主义`",
+      "sentence_summary": "第 18 章「立体主义和俄耳甫斯主义」小节（源文 L62）。",
+      "description_zh": "第 18 章「立体主义和俄耳甫斯主义」小节，机械导入条目：在所有的先锋派运动中，立体主义对商业艺术和图形设计的影响最大。立体主义是一场兴起于法国的运动，虽然不是所有参与运动的艺术家都来自法国。正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire），一个立体主义的领军支持者，在他1",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L62）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "立体主义和俄耳甫斯主义",
+          "span": "L62",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 立体主义和俄耳甫斯主义"
+        },
+        {
+          "name": "definition",
+          "value": "在所有的先锋派运动中，立体主义对商业艺术和图形设计的影响最大。立体主义是一场兴起于法国的运动，虽然不是所有参与运动的艺术家都来自法国。正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire），一个立体主义的领军支持者，在他1913年出版的论文集《立体主义画家》（Les Peintres cubistes",
+          "span": "L64",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在所有的先锋派运动中，立体主义对商业艺术和图形设计的影响最大。立体主义是一场兴起于法国的运动，虽然不是所有参与运动的艺术家都来自法国。正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire），一个立体主义的领军支持者，在他1913年出版的论文集《立体主义画家》（Les Peintres cubistes）（The Cubist Painters）写道，“立体主义与旧学派的画不一样，因为立体主义针对的不是艺术模仿，而是艺术创新”。阿波利奈尔指出，立体主义者不会用自然主义风格描绘他们作品的主体对象，而是构造一个新的词汇去描述一个人像或静止的生命，他的构图有自己的布局合理性所在。"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-04",
+      "candidate_id": "ch18-section-04-term",
+      "type": "term",
+      "title": "SOMMAIRE",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L231",
+      "location": "第18章，`## SOMMAIRE`",
+      "sentence_summary": "第 18 章「SOMMAIRE」小节（源文 L231）。",
+      "description_zh": "第 18 章「SOMMAIRE」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L231）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "SOMMAIRE",
+          "span": "L231",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## SOMMAIRE"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-05",
+      "candidate_id": "ch18-section-05-term",
+      "type": "term",
+      "title": "PAGE 1.2 ST.3",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L233",
+      "location": "第18章，`## PAGE 1.2 ST.3`",
+      "sentence_summary": "第 18 章「PAGE 1.2 ST.3」小节（源文 L233）。",
+      "description_zh": "第 18 章「PAGE 1.2 ST.3」小节，机械导入条目：La fortierienne : F.T. MARNETEL.",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L233）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "PAGE 1.2 ST.3",
+          "span": "L233",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## PAGE 1.2 ST.3"
+        },
+        {
+          "name": "definition",
+          "value": "La fortierienne : F.T. MARNETEL.",
+          "span": "L235",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "La fortierienne : F.T. MARNETEL."
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-06",
+      "candidate_id": "ch18-section-06-term",
+      "type": "term",
+      "title": "PAGE 4, 5 ET 8",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L247",
+      "location": "第18章，`## PAGE 4, 5 ET 8`",
+      "sentence_summary": "第 18 章「PAGE 4, 5 ET 8」小节（源文 L247）。",
+      "description_zh": "第 18 章「PAGE 4, 5 ET 8」小节，机械导入条目：La Mode au théâtre : GRENTE.",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L247）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "PAGE 4, 5 ET 8",
+          "span": "L247",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## PAGE 4, 5 ET 8"
+        },
+        {
+          "name": "definition",
+          "value": "La Mode au théâtre : GRENTE.",
+          "span": "L249",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "La Mode au théâtre : GRENTE."
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-07",
+      "candidate_id": "ch18-section-07-term",
+      "type": "term",
+      "title": "Le Futurisme",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L262",
+      "location": "第18章，`## Le Futurisme`",
+      "sentence_summary": "第 18 章「Le Futurisme」小节（源文 L262）。",
+      "description_zh": "第 18 章「Le Futurisme」小节，机械导入条目：M. Marinetti, le jeune polite italien et français, au trois remarquable et tougouves, que de retenissantes manifestation",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L262）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Le Futurisme",
+          "span": "L262",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## Le Futurisme"
+        },
+        {
+          "name": "definition",
+          "value": "M. Marinetti, le jeune polite italien et français, au trois remarquable et tougouves, que de retenissantes manifestations aut fait connaître dans tous les pays ",
+          "span": "L264",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "M. Marinetti, le jeune polite italien et français, au trois remarquable et tougouves, que de retenissantes manifestations aut fait connaître dans tous les pays insine, vaivit d'une plaisie d'entimmatiques directifs, vient de faander l'École du « Futurisme » dont les théorien dépassant en hardièse toutes gelles des écades antiécteurs ou contemporaines. Le Figure qui a déjà activ"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-08",
+      "candidate_id": "ch18-section-08-term",
+      "type": "term",
+      "title": "Manifesto da Futurisme",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L268",
+      "location": "第18章，`## Manifesto da Futurisme`",
+      "sentence_summary": "第 18 章「Manifesto da Futurisme」小节（源文 L268）。",
+      "description_zh": "第 18 章「Manifesto da Futurisme」小节，机械导入条目：4. Nous voies chanter l'amour du danger, l'habitude de l'énergie et de la lémérité.",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L268）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Manifesto da Futurisme",
+          "span": "L268",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## Manifesto da Futurisme"
+        },
+        {
+          "name": "definition",
+          "value": "4. Nous voies chanter l'amour du danger, l'habitude de l'énergie et de la lémérité.",
+          "span": "L270",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "4. Nous voies chanter l'amour du danger, l'habitude de l'énergie et de la lémérité."
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-09",
+      "candidate_id": "ch18-section-09-term",
+      "type": "term",
+      "title": "Les Courses",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L344",
+      "location": "第18章，`## Les Courses`",
+      "sentence_summary": "第 18 章「Les Courses」小节（源文 L344）。",
+      "description_zh": "第 18 章「Les Courses」小节，机械导入条目：Aujourd'roi, à 2 heures, Coursos à Vincennes. — Gagnants du Figaro :",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L344）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Les Courses",
+          "span": "L344",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## Les Courses"
+        },
+        {
+          "name": "definition",
+          "value": "Aujourd'roi, à 2 heures, Coursos à Vincennes. — Gagnants du Figaro :",
+          "span": "L346",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Aujourd'roi, à 2 heures, Coursos à Vincennes. — Gagnants du Figaro :"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-10",
+      "candidate_id": "ch18-section-10-term",
+      "type": "term",
+      "title": "A Travers Paris",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L356",
+      "location": "第18章，`## A Travers Paris`",
+      "sentence_summary": "第 18 章「A Travers Paris」小节（源文 L356）。",
+      "description_zh": "第 18 章「A Travers Paris」小节，机械导入条目：Le rei des Bulgares a chargé M. Stancioff, ministre de Bulgarie à Paris, de déposer en sou nom une couronné sur le céréu",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L356）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "A Travers Paris",
+          "span": "L356",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## A Travers Paris"
+        },
+        {
+          "name": "definition",
+          "value": "Le rei des Bulgares a chargé M. Stancioff, ministre de Bulgarie à Paris, de déposer en sou nom une couronné sur le céréuil du marques Costa de Beauregard et d'o",
+          "span": "L358",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Le rei des Bulgares a chargé M. Stancioff, ministre de Bulgarie à Paris, de déposer en sou nom une couronné sur le céréuil du marques Costa de Beauregard et d'obitrir ses constoléances à la famille du définit."
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-11",
+      "candidate_id": "ch18-section-11-term",
+      "type": "term",
+      "title": "[Unreadable]",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L360",
+      "location": "第18章，`## [Unreadable]`",
+      "sentence_summary": "第 18 章「[Unreadable]」小节（源文 L360）。",
+      "description_zh": "第 18 章「[Unreadable]」小节，机械导入条目：M. Jean Richepin a fait jeudi son entrée sous la Coupole au sun du tambour. Ces le Rite. Lorsqu un nouvel académien, vit",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L360）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "[Unreadable]",
+          "span": "L360",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## [Unreadable]"
+        },
+        {
+          "name": "definition",
+          "value": "M. Jean Richepin a fait jeudi son entrée sous la Coupole au sun du tambour. Ces le Rite. Lorsqu un nouvel académien, vite de ses habit neuf, se présente devant ",
+          "span": "L362",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "M. Jean Richepin a fait jeudi son entrée sous la Coupole au sun du tambour. Ces le Rite. Lorsqu un nouvel académien, vite de ses habit neuf, se présente devant la journée partie verte, des militaires portent les armes et le tambour bas aux champs. Depuis Napoléon 1 $^{e}$ , il y a toujours en dans le vestibule du païnis, aux jours de réception académique, un pesquet d'honneur e"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-12",
+      "candidate_id": "ch18-section-12-term",
+      "type": "term",
+      "title": "E. DE VILLIEMERANT Poulaissat",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L368",
+      "location": "第18章，`## E. DE VILLIEMERANT Poulaissat`",
+      "sentence_summary": "第 18 章「E. DE VILLIEMERANT Poulaissat」小节（源文 L368）。",
+      "description_zh": "第 18 章「E. DE VILLIEMERANT Poulaissat」小节，机械导入条目：RÉDACTION - ADMINISTRATION",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L368）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "E. DE VILLIEMERANT Poulaissat",
+          "span": "L368",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## E. DE VILLIEMERANT Poulaissat"
+        },
+        {
+          "name": "definition",
+          "value": "RÉDACTION - ADMINISTRATION",
+          "span": "L370",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "RÉDACTION - ADMINISTRATION"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-13",
+      "candidate_id": "ch18-section-13-term",
+      "type": "term",
+      "title": "1. 2014年1月1日",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L373",
+      "location": "第18章，`## 1. 2014年1月1日`",
+      "sentence_summary": "第 18 章「1. 2014年1月1日」小节（源文 L373）。",
+      "description_zh": "第 18 章「1. 2014年1月1日」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L373）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "1. 2014年1月1日",
+          "span": "L373",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 1. 2014年1月1日"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-14",
+      "candidate_id": "ch18-section-14-term",
+      "type": "term",
+      "title": "ARCHITECT",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L375",
+      "location": "第18章，`## ARCHITECT`",
+      "sentence_summary": "第 18 章「ARCHITECT」小节（源文 L375）。",
+      "description_zh": "第 18 章「ARCHITECT」小节，机械导入条目：Südner (1) Schan-40-Mil. 12, 3 85, 60, 90, 90",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L375）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "ARCHITECT",
+          "span": "L375",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ARCHITECT"
+        },
+        {
+          "name": "definition",
+          "value": "Südner (1) Schan-40-Mil. 12, 3 85, 60, 90, 90",
+          "span": "L377",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Südner (1) Schan-40-Mil. 12, 3 85, 60, 90, 90"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-15",
+      "candidate_id": "ch18-section-15-term",
+      "type": "term",
+      "title": "www.csc.com",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L394",
+      "location": "第18章，`## www.csc.com`",
+      "sentence_summary": "第 18 章「www.csc.com」小节（源文 L394）。",
+      "description_zh": "第 18 章「www.csc.com」小节，机械导入条目：Les réceptions académiques ont toujours été de très brillantes manifestations d'églance aux autres la Auguste Coûpée pré",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L394）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "www.csc.com",
+          "span": "L394",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## www.csc.com"
+        },
+        {
+          "name": "definition",
+          "value": "Les réceptions académiques ont toujours été de très brillantes manifestations d'églance aux autres la Auguste Coûpée précès ne peu de son imposants splennite. C",
+          "span": "L396",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Les réceptions académiques ont toujours été de très brillantes manifestations d'églance aux autres la Auguste Coûpée précès ne peu de son imposants splennite. Celle de M. Jean Héopén n'a point à fait à une tradition qui moins que toute autre risque du péricliser. Ainsi fer-telle pour le « Parfum de la Dame en Noir » comme un baptisme définitif de saprime élégance, comme une con"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-16",
+      "candidate_id": "ch18-section-16-term",
+      "type": "term",
+      "title": "俄国的未来主义",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L504",
+      "location": "第18章，`## ·俄国的未来主义`",
+      "sentence_summary": "第 18 章「俄国的未来主义」小节（源文 L504）。",
+      "description_zh": "第 18 章「俄国的未来主义」小节，机械导入条目：俄国的诗歌和艺术在19世纪末和20世纪初受到欧洲象征主义运动的强烈影响。俄国象征主义诗人如瓦列里·布赖森（Valery Bryusov）、安德烈·别雷（Andrey Bely）、亚历山大·勃洛克（Alexandr Blok）都对神秘主义感兴",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L504）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "俄国的未来主义",
+          "span": "L504",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·俄国的未来主义"
+        },
+        {
+          "name": "definition",
+          "value": "俄国的诗歌和艺术在19世纪末和20世纪初受到欧洲象征主义运动的强烈影响。俄国象征主义诗人如瓦列里·布赖森（Valery Bryusov）、安德烈·别雷（Andrey Bely）、亚历山大·勃洛克（Alexandr Blok）都对神秘主义感兴趣，同时受画家帕维尔·库兹涅佐夫（Pavel Kuznetsov, 1878—1",
+          "span": "L506",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "俄国的诗歌和艺术在19世纪末和20世纪初受到欧洲象征主义运动的强烈影响。俄国象征主义诗人如瓦列里·布赖森（Valery Bryusov）、安德烈·别雷（Andrey Bely）、亚历山大·勃洛克（Alexandr Blok）都对神秘主义感兴趣，同时受画家帕维尔·库兹涅佐夫（Pavel Kuznetsov, 1878—1968年）和尼古拉·米尔托（Nikolai Milioti, 1875—1943年）的影响。与米尔·伊斯库斯瓦（Mir Iskusstva）或艺术世界集团相比，其领军人物艺术家亚历山大·伯尼斯（Alexander Benois, 1870—1960年）和经理谢尔盖·列夫（Sergei Diaghilev）对欧洲艺术的新潮流，尤其是对高更、凡·高、塞尚所属的后印象派绘画给予关注和回应，因此他们将俄罗斯艺术家和作家的注意力更多地转向了当代欧"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-17",
+      "candidate_id": "ch18-section-17-term",
+      "type": "term",
+      "title": "旋涡主义画派",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L539",
+      "location": "第18章，`## ·旋涡主义画派`",
+      "sentence_summary": "第 18 章「旋涡主义画派」小节（源文 L539）。",
+      "description_zh": "第 18 章「旋涡主义画派」小节，机械导入条目：如果说马里内蒂对俄国的先锋派画家和诗人几乎没有影响，那他在英国的影响则是相当大的。他第一次向伦敦的观众朗诵他的“未来主义宣言”是在1910年，两年后在该市的萨克维尔画廊（Sackville Gallery）举行了一个关于意大利未来主义画家的",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L539）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "旋涡主义画派",
+          "span": "L539",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·旋涡主义画派"
+        },
+        {
+          "name": "definition",
+          "value": "如果说马里内蒂对俄国的先锋派画家和诗人几乎没有影响，那他在英国的影响则是相当大的。他第一次向伦敦的观众朗诵他的“未来主义宣言”是在1910年，两年后在该市的萨克维尔画廊（Sackville Gallery）举行了一个关于意大利未来主义画家的大型展览。一个重要的文学杂志《诗歌和戏剧》（Poetry and Drama）在",
+          "span": "L541",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "如果说马里内蒂对俄国的先锋派画家和诗人几乎没有影响，那他在英国的影响则是相当大的。他第一次向伦敦的观众朗诵他的“未来主义宣言”是在1910年，两年后在该市的萨克维尔画廊（Sackville Gallery）举行了一个关于意大利未来主义画家的大型展览。一个重要的文学杂志《诗歌和戏剧》（Poetry and Drama）在1913年将整个焦点都集中于未来主义，包括其翻译的马里内蒂的宣言“语法的破坏—无线想象力—言论自由”（Destruction of Syntax—Wireless Imagination—Words-in Freedom）。"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-18",
+      "candidate_id": "ch18-section-18-term",
+      "type": "term",
+      "title": "达达主义",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L571",
+      "location": "第18章，`## · 达达主义`",
+      "sentence_summary": "第 18 章「达达主义」小节（源文 L571）。",
+      "description_zh": "第 18 章「达达主义」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L571）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "达达主义",
+          "span": "L571",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 达达主义"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-19",
+      "candidate_id": "ch18-section-19-term",
+      "type": "term",
+      "title": "起源于苏黎世",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L573",
+      "location": "第18章，`## 起源于苏黎世`",
+      "sentence_summary": "第 18 章「起源于苏黎世」小节（源文 L573）。",
+      "description_zh": "第 18 章「起源于苏黎世」小节，机械导入条目：第一次世界大战期间，瑞士是一个中立的国家，因而成为反对这场战争的欧洲各地的艺术家和作家的避难所。其中有两个德国人，雨果·鲍 尔(Hugo Ball, 1886—1927年)和他的搭档艾美·亨宁（Emmy Hennings, 1885—194",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L573）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "起源于苏黎世",
+          "span": "L573",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 起源于苏黎世"
+        },
+        {
+          "name": "definition",
+          "value": "第一次世界大战期间，瑞士是一个中立的国家，因而成为反对这场战争的欧洲各地的艺术家和作家的避难所。其中有两个德国人，雨果·鲍 尔(Hugo Ball, 1886—1927年)和他的搭档艾美·亨宁（Emmy Hennings, 1885—1948年），亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）。在",
+          "span": "L575",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "第一次世界大战期间，瑞士是一个中立的国家，因而成为反对这场战争的欧洲各地的艺术家和作家的避难所。其中有两个德国人，雨果·鲍 尔(Hugo Ball, 1886—1927年)和他的搭档艾美·亨宁（Emmy Hennings, 1885—1948年），亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）。在那里，他们有新的挑衅表演，包括舞者、音乐家和诗人。鲍尔创作了语音诗（phonetic poem），由无意义音节组成，他有时在一个烦琐的圆柱形纸板服装上朗诵。他将歌舞表演的活动描述为对现行的社会秩序的抵制。“我们的歌舞表演是一种姿态，”他写道，“这里说的话和唱的每一句话都说明……这个屈辱的时代并没有赢得我们的尊敬。”"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-20",
+      "candidate_id": "ch18-section-20-term",
+      "type": "term",
+      "title": "纽约的杜尚与皮卡比亚",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L602",
+      "location": "第18章，`## 纽约的杜尚与皮卡比亚`",
+      "sentence_summary": "第 18 章「纽约的杜尚与皮卡比亚」小节（源文 L602）。",
+      "description_zh": "第 18 章「纽约的杜尚与皮卡比亚」小节，机械导入条目：国际现代艺术展览会(International Exhibition of Modern Art)，又称军械库展览，于1913年在纽约开幕，法国艺术家马塞尔·杜尚（Marcel Duchamp, 1887—1968年）的绘画作品《下楼梯的裸",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L602）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "纽约的杜尚与皮卡比亚",
+          "span": "L602",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 纽约的杜尚与皮卡比亚"
+        },
+        {
+          "name": "definition",
+          "value": "国际现代艺术展览会(International Exhibition of Modern Art)，又称军械库展览，于1913年在纽约开幕，法国艺术家马塞尔·杜尚（Marcel Duchamp, 1887—1968年）的绘画作品《下楼梯的裸女》（Nude Descending a Staircase）引起了人们的一片哗",
+          "span": "L604",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "国际现代艺术展览会(International Exhibition of Modern Art)，又称军械库展览，于1913年在纽约开幕，法国艺术家马塞尔·杜尚（Marcel Duchamp, 1887—1968年）的绘画作品《下楼梯的裸女》（Nude Descending a Staircase）引起了人们的一片哗然。类似于巴拉 的《拴着皮带的狗》，这幅画描绘了不同运动阶段的机械人物，走下楼梯，但像1910至1911年的最复杂的立体主义画面一样，它打破了以往对画作的理解。这种对艺术的普遍定义的挑战成为杜尚职业生涯的标志，并将大大扩大艺术家在艺术家画廊中可能展出的范围。1913年，杜尚建造了他的第一个“现成品”（readymades），日常生活的对象，如瓶架和安装在凳子上的自行车轮，他宣称是艺术，因为他把他们放在了展览上。"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-21",
+      "candidate_id": "ch18-section-21-term",
+      "type": "term",
+      "title": "苏黎世达达主义的衰落",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L629",
+      "location": "第18章，`## 苏黎世达达主义的衰落`",
+      "sentence_summary": "第 18 章「苏黎世达达主义的衰落」小节（源文 L629）。",
+      "description_zh": "第 18 章「苏黎世达达主义的衰落」小节，机械导入条目：1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报。他将之称为《391》，以此向斯蒂格利茨致敬。他的合作者包括马塞尔·杜尚和曼·雷（Man Ray, 1890—1976年），曼·雷是一位美国摄影师，在一战后成为巴黎达达主义和超现实主义的一",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L629）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "苏黎世达达主义的衰落",
+          "span": "L629",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 苏黎世达达主义的衰落"
+        },
+        {
+          "name": "definition",
+          "value": "1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报。他将之称为《391》，以此向斯蒂格利茨致敬。他的合作者包括马塞尔·杜尚和曼·雷（Man Ray, 1890—1976年），曼·雷是一位美国摄影师，在一战后成为巴黎达达主义和超现实主义的一分子。皮比亚于1918年抵达苏黎世，与达达主义者保持联系，并出版了另一期《391",
+          "span": "L631",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报。他将之称为《391》，以此向斯蒂格利茨致敬。他的合作者包括马塞尔·杜尚和曼·雷（Man Ray, 1890—1976年），曼·雷是一位美国摄影师，在一战后成为巴黎达达主义和超现实主义的一分子。皮比亚于1918年抵达苏黎世，与达达主义者保持联系，并出版了另一期《391》报纸，也为扎拉做编辑的《达达》第4-5期创作了机器图纸。"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-22",
+      "candidate_id": "ch18-section-22-term",
+      "type": "term",
+      "title": "参考文献",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L635",
+      "location": "第18章，`## · 参考文献`",
+      "sentence_summary": "第 18 章「参考文献」小节（源文 L635）。",
+      "description_zh": "第 18 章「参考文献」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L635）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "参考文献",
+          "span": "L635",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 参考文献"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-23",
+      "candidate_id": "ch18-section-23-term",
+      "type": "term",
+      "title": "文献综述",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L637",
+      "location": "第18章，`## 文献综述`",
+      "sentence_summary": "第 18 章「文献综述」小节（源文 L637）。",
+      "description_zh": "第 18 章「文献综述」小节，机械导入条目：雷纳托·波焦利(Renato Poggioli)的著作《先锋派理论》(The Theory of the Avant-Garde)在20世纪60年代末试图将先锋派的审美和社会意义上升到理论层面。马塔伊·卡莱恩斯丘（Matai Calines",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L637）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "文献综述",
+          "span": "L637",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 文献综述"
+        },
+        {
+          "name": "definition",
+          "value": "雷纳托·波焦利(Renato Poggioli)的著作《先锋派理论》(The Theory of the Avant-Garde)在20世纪60年代末试图将先锋派的审美和社会意义上升到理论层面。马塔伊·卡莱恩斯丘（Matai Calinescu）的《现代性的五个面孔：现代主义、前卫、颓废、媚俗、后现代主义》(Five ",
+          "span": "L639",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "雷纳托·波焦利(Renato Poggioli)的著作《先锋派理论》(The Theory of the Avant-Garde)在20世纪60年代末试图将先锋派的审美和社会意义上升到理论层面。马塔伊·卡莱恩斯丘（Matai Calinescu）的《现代性的五个面孔：现代主义、前卫、颓废、媚俗、后现代主义》(Five Faces of Modernity: Modernism, Avant-Garde, Decadence, Kitsch, Postmodernism)包含一篇关于该历史主题的经典文章。克里斯汀·波吉（Christine Poggi）的《无视绘画：立体主义、未来主义，和拼贴的发明》(In Defiance of Painting: Cubism, Futurism, and the Invention of Collage)讨论了立体"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-24",
+      "candidate_id": "ch18-section-24-term",
+      "type": "term",
+      "title": "著作",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L647",
+      "location": "第18章，`## 著作`",
+      "sentence_summary": "第 18 章「著作」小节（源文 L647）。",
+      "description_zh": "第 18 章「著作」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L647）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "著作",
+          "span": "L647",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 著作"
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-25",
+      "candidate_id": "ch18-section-25-term",
+      "type": "term",
+      "title": "综合",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L649",
+      "location": "第18章，`## 综合`",
+      "sentence_summary": "第 18 章「综合」小节（源文 L649）。",
+      "description_zh": "第 18 章「综合」小节，机械导入条目：Andel, Jaroslav. Avant-Garde Page Design, 1900—1950. New York: Delano Greenidge Editions, 2002.",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L649）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "综合",
+          "span": "L649",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 综合"
+        },
+        {
+          "name": "definition",
+          "value": "Andel, Jaroslav. Avant-Garde Page Design, 1900—1950. New York: Delano Greenidge Editions, 2002.",
+          "span": "L653",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Andel, Jaroslav. Avant-Garde Page Design, 1900—1950. New York: Delano Greenidge Editions, 2002."
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-26",
+      "candidate_id": "ch18-section-26-term",
+      "type": "term",
+      "title": "意大利未来主义",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L778",
+      "location": "第18章，`## 意大利未来主义`",
+      "sentence_summary": "第 18 章「意大利未来主义」小节（源文 L778）。",
+      "description_zh": "第 18 章「意大利未来主义」小节，机械导入条目：Apollonio, Umbro, ed. Futurist Manifestos. New York: Viking Press (The Documents of Modern Art), 1970.",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L778）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "意大利未来主义",
+          "span": "L778",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 意大利未来主义"
+        },
+        {
+          "name": "definition",
+          "value": "Apollonio, Umbro, ed. Futurist Manifestos. New York: Viking Press (The Documents of Modern Art), 1970.",
+          "span": "L780",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Apollonio, Umbro, ed. Futurist Manifestos. New York: Viking Press (The Documents of Modern Art), 1970."
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-27",
+      "candidate_id": "ch18-section-27-term",
+      "type": "term",
+      "title": "俄罗斯未来主义",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L796",
+      "location": "第18章，`## 俄罗斯未来主义`",
+      "sentence_summary": "第 18 章「俄罗斯未来主义」小节（源文 L796）。",
+      "description_zh": "第 18 章「俄罗斯未来主义」小节，机械导入条目：Compton, Susan. The World Backwards: Russian Futurist Books, 1912—1916. London: The British Library, 1978.",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L796）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "俄罗斯未来主义",
+          "span": "L796",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 俄罗斯未来主义"
+        },
+        {
+          "name": "definition",
+          "value": "Compton, Susan. The World Backwards: Russian Futurist Books, 1912—1916. London: The British Library, 1978.",
+          "span": "L798",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Compton, Susan. The World Backwards: Russian Futurist Books, 1912—1916. London: The British Library, 1978."
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-28",
+      "candidate_id": "ch18-section-28-term",
+      "type": "term",
+      "title": "旋涡主义画派",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L804",
+      "location": "第18章，`## 旋涡主义画派`",
+      "sentence_summary": "第 18 章「旋涡主义画派」小节（源文 L804）。",
+      "description_zh": "第 18 章「旋涡主义画派」小节，机械导入条目：Wees, William C. Vorticism and the English Avant-Garde. Toronto: University of Toronto Press, 1972.",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L804）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "旋涡主义画派",
+          "span": "L804",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 旋涡主义画派"
+        },
+        {
+          "name": "definition",
+          "value": "Wees, William C. Vorticism and the English Avant-Garde. Toronto: University of Toronto Press, 1972.",
+          "span": "L806",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Wees, William C. Vorticism and the English Avant-Garde. Toronto: University of Toronto Press, 1972."
+        }
+      ]
+    },
+    {
+      "slug": "ch18-section-29",
+      "candidate_id": "ch18-section-29-term",
+      "type": "term",
+      "title": "著作章节",
+      "name_en": null,
+      "doc_id": "world-design-history-ch18",
+      "chapter_id": "ch18",
+      "citation": "《世界设计史》第18章，L808",
+      "location": "第18章，`## 著作章节`",
+      "sentence_summary": "第 18 章「著作章节」小节（源文 L808）。",
+      "description_zh": "第 18 章「著作章节」小节，机械导入条目：Marchiò, Robert Baronti, “The Vortex in the Machine: Futurism in England,” Günther Bergius in International Futurism in ",
+      "description_en": null,
+      "source_context": "第 18 章小节级导入条目（源文 L808）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "著作章节",
+          "span": "L808",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 著作章节"
+        },
+        {
+          "name": "definition",
+          "value": "Marchiò, Robert Baronti, “The Vortex in the Machine: Futurism in England,” Günther Bergius in International Futurism in Arts and Literature, ed. Günter Berghaus",
+          "span": "L810",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Marchiò, Robert Baronti, “The Vortex in the Machine: Futurism in England,” Günther Bergius in International Futurism in Arts and Literature, ed. Günter Berghaus. Berlin and New York: Walter de Gruyter, 2000."
+        }
+      ]
+    }
+  ]
+}

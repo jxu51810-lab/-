@@ -1,0 +1,941 @@
+{
+  "batch": "ch13-h",
+  "cards": [
+    {
+      "slug": "ruth-schwarz-cowan",
+      "candidate_id": "ruth-schwarz-cowan-person",
+      "type": "person",
+      "title": "露丝·施瓦茨·柯旺",
+      "name_en": "Ruth Schwarz Cowan",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L440",
+      "location": "第13章，`## · 住宅和办公室的设计`第二段",
+      "sentence_summary": "历史学家；认为铸铁厨灶是第一种规模化生产的民用产品，且它并未节省劳力。",
+      "description_zh": "历史学家露丝·施瓦茨·柯旺认为，铸铁厨灶是第一种规模化生产的民用产品；她也指出，它不但没有节省劳力，反而为家庭主妇找了更多的活儿，因为它的多种功能提高了家人对于更高的饭菜质量的要求，用餐次数增加了，要的花样也增多了。",
+      "source_context": "家务劳动技术史研究的引用来源。",
+      "gaps": "源文未给生卒年与著作。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "历史学家",
+          "span": "L440",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "历史学家露丝·施瓦茨·柯旺（Ruth Schwarz Cowan）认为，铸铁厨灶是第一种规模化生产的民用产品"
+        },
+        {
+          "name": "major_contributions",
+          "value": "认为铸铁厨灶是第一种规模化生产的民用产品；指出它并未节省劳力，反而提高了家务质量要求",
+          "span": "L440",
+          "claim": "源文给出论点。",
+          "scope": "source_claim",
+          "quote": "当然，她也指出，它不但没有节省劳力，反而为家庭主妇找了更多的活儿"
+        }
+      ]
+    },
+    {
+      "slug": "cast-iron-cooking-stove",
+      "candidate_id": "cast-iron-cooking-stove-work",
+      "type": "work",
+      "title": "铸铁厨灶",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L440",
+      "location": "第13章，`## · 住宅和办公室的设计`第二段",
+      "sentence_summary": "居家技术转变的核心器具，最初形态形成于 19 世纪早期；第一种规模化生产的民用产品。",
+      "description_zh": "围绕居家技术转变的铸铁厨灶，最初形态形成于 19 世纪早期；常饰有繁密的洛可可装饰物。它取代了壁炉，灶顶开火眼可直烧锅具，烤炉可烘烤面包和肉类，既可烧柴又可烧炭。历史学家柯旺认为它是第一种规模化生产的民用产品，但并未节省劳力。",
+      "source_context": "取代壁炉成为家人团聚中心；饰洛可可装饰，实用设备强调技术革新而非审美的例证。",
+      "gaps": "无具体制造商与型号。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "铸铁厨灶",
+          "span": "L440",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "居家度日在技术上的转变是围绕着一种铸铁厨灶展开的"
+        },
+        {
+          "name": "date",
+          "value": "最初形态形成于 19 世纪早期",
+          "span": "L440",
+          "claim": "源文给出年代。",
+          "scope": "basic_fact",
+          "quote": "这种炉灶的最初形态形成于19世纪早期"
+        },
+        {
+          "name": "technical_specification",
+          "value": "灶顶开火眼可把锅直接放在火上；烤炉可烘烤面包和肉类；既可烧柴又可烧炭；常饰有繁密的洛可可装饰物",
+          "span": "L440",
+          "claim": "源文给出结构与装饰。",
+          "scope": "source_claim",
+          "quote": "这是因为灶顶上开了火眼"
+        },
+        {
+          "name": "academic_significance",
+          "value": "历史学家柯旺认为是第一种规模化生产的民用产品，但没有节省劳力反而为家庭主妇找了更多活儿",
+          "span": "L440",
+          "claim": "源文引用史家评价。",
+          "scope": "source_claim",
+          "quote": "铸铁厨灶是第一种规模化生产的民用产品"
+        }
+      ]
+    },
+    {
+      "slug": "catharine-beecher",
+      "candidate_id": "catharine-beecher-person",
+      "type": "person",
+      "title": "凯瑟琳·比切",
+      "name_en": "Catharine Beecher",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L450",
+      "location": "第13章，`## · 住宅和办公室的设计`第三段",
+      "sentence_summary": "（1800—1878）主张女性掌控家务、像运营企业一样管理家庭；推出节省燃料火炉，倡导有条理厨房组构与土坐便。",
+      "description_zh": "凯瑟琳·比切（1800—1878年）认为家务活儿是为了拥有权力而不是委身于人：如果女性做家务，她们就应该掌控这个家，并像男人运营企业一样把它管理得井井有条。她推崇在家用领域使用最先进的技术，与妹妹合写《美国妇女的家》（1869）；推出节省燃料的火炉，提倡有条理的厨房组构；建议每个卫生间安装「土坐便」以土带水，显示早期生态意识。",
+      "source_context": "其炉子见图 13.13（L446 图注《美国妇女之家》，与 L450 正文书名《美国妇女的家》异写照录）。",
+      "gaps": "「土坐便」未给英文对应词。",
+      "confidence": "high",
+      "relations_note": "american-womans-home、harriet-beecher-stowe 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1800—1878年",
+          "span": "L450",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "对于凯瑟琳·比切（Catharine Beecher, 1800—1878年）来说"
+        },
+        {
+          "name": "critiques",
+          "value": "家务是为了拥有权力而不是委身于人；女性应掌控家庭并像运营企业一样管理；推崇家用领域先进技术",
+          "span": "L450",
+          "claim": "源文给出主张。",
+          "scope": "source_claim",
+          "quote": "她相信，如果女性做家务，那么她们就应该来掌控这个家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "推出节省燃料的火炉；提倡有条理的厨房组构使家庭主妇时间和精力支出最低；建议每个卫生间安装「土坐便」（以土带水、排泄物做肥料）",
+          "span": "L450",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "她推出了一种节省燃料的火炉"
+        }
+      ]
+    },
+    {
+      "slug": "harriet-beecher-stowe",
+      "candidate_id": "harriet-beecher-stowe-person",
+      "type": "person",
+      "title": "哈丽叶特·比切·斯托",
+      "name_en": "Harriet Beecher Stowe",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L450",
+      "location": "第13章，`## · 住宅和办公室的设计`第三段",
+      "sentence_summary": "凯瑟琳·比切的妹妹；1869 年与姐姐合写《美国妇女的家》。",
+      "description_zh": "哈丽叶特·比切·斯托是凯瑟琳·比切的妹妹，两人于 1869 年合写了《美国妇女的家》。",
+      "source_context": "源文仅以合著者身份提及。",
+      "gaps": "源文未给生卒年与其他事迹。",
+      "confidence": "high",
+      "relations_note": "american-womans-home、catharine-beecher 另卡；不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "1869 年与姐姐凯瑟琳·比切合写《美国妇女的家》",
+          "span": "L450",
+          "claim": "源文给出合著关系。",
+          "scope": "basic_fact",
+          "quote": "她和妹妹哈丽叶特·比切·斯托（Harriet Beecher Stowe）在1869年合写了《美国妇女的家》"
+        }
+      ]
+    },
+    {
+      "slug": "american-womans-home",
+      "candidate_id": "american-womans-home-publication",
+      "type": "publication",
+      "title": "美国妇女的家",
+      "name_en": "The American Woman's Home",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L450",
+      "location": "第13章，`## · 住宅和办公室的设计`第三段",
+      "sentence_summary": "比切姐妹 1869 年合著；试图说明一个女人无须家仆的帮助就可以把家管好。",
+      "description_zh": "凯瑟琳·比切与妹妹哈丽叶特·比切·斯托 1869 年合写的《美国妇女的家》（The American Woman's Home）。在这本书里，比切试图说明，一个女人无须家仆的帮助就可以把家管好。",
+      "source_context": "L446 图 13.13 图注作《美国妇女之家》，书名异写照录。",
+      "gaps": "出版社未给。",
+      "confidence": "high",
+      "relations_note": "catharine-beecher、harriet-beecher-stowe 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《美国妇女的家》（The American Woman's Home）",
+          "span": "L450",
+          "claim": "源文书名。",
+          "scope": "entity_identity_only",
+          "quote": "她和妹妹哈丽叶特·比切·斯托（Harriet Beecher Stowe）在1869年合写了《美国妇女的家》（The American Woman's Home）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1869",
+          "span": "L450",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "在1869年合写了《美国妇女的家》"
+        },
+        {
+          "name": "author",
+          "value": "凯瑟琳·比切与哈丽叶特·比切·斯托合写",
+          "span": "L450",
+          "claim": "源文给出作者。",
+          "scope": "basic_fact",
+          "quote": "她和妹妹哈丽叶特·比切·斯托（Harriet Beecher Stowe）在1869年合写了《美国妇女的家》"
+        },
+        {
+          "name": "core_arguments",
+          "value": "试图说明一个女人无须家仆的帮助就可以把家管好",
+          "span": "L450",
+          "claim": "源文给出主旨。",
+          "scope": "source_claim",
+          "quote": "在这本书里，她试图说明，一个女人无须家仆的帮助就可以把家管好"
+        }
+      ]
+    },
+    {
+      "slug": "beecher-fuel-saving-stove",
+      "candidate_id": "beecher-fuel-saving-stove-work",
+      "type": "work",
+      "title": "比切节省燃料火炉",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L450",
+      "location": "第13章，`## · 住宅和办公室的设计`第三段（图 13.13）",
+      "sentence_summary": "比切推出的节省燃料火炉；赞颂用途广泛，不谙技术的妇女也可在有限范围内使用。",
+      "description_zh": "凯瑟琳·比切为目标做出的贡献之一：推出一种节省燃料的火炉，并认为符合家庭主妇的需求（图 13.13）。她赞颂其用途广泛，同时指出，不谙技术的妇女可以在有限的范围内使用它。",
+      "source_context": "图 13.13 图注：凯瑟琳·比切设计的炉子，《美国妇女之家》，1869 年（L446）。",
+      "gaps": "无制造商与具体型号。",
+      "confidence": "high",
+      "relations_note": "catharine-beecher 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "节省燃料的火炉",
+          "span": "L450",
+          "claim": "源文名称（图注作「凯瑟琳·比切设计的炉子」）。",
+          "scope": "entity_identity_only",
+          "quote": "她推出了一种节省燃料的火炉，并且认为符合家庭主妇的需求"
+        },
+        {
+          "name": "academic_significance",
+          "value": "符合家庭主妇的需求；用途广泛；不谙技术的妇女可以在有限的范围内使用",
+          "span": "L450",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "她赞颂其用途广泛，同时也指出，不谙技术的妇女可以在有限的范围内使用它"
+        }
+      ]
+    },
+    {
+      "slug": "elias-howe",
+      "candidate_id": "elias-howe-person",
+      "type": "person",
+      "title": "伊莱亚斯·豪",
+      "name_en": "Elias Howe",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L457",
+      "location": "第13章，`## · 住宅和办公室的设计`第四段",
+      "sentence_summary": "（1819—1867）1846 年获得缝纫机专利。",
+      "description_zh": "伊莱亚斯·豪（1819—1867年），其 1846 年获得专利的缝纫机给人们带来了两种期待：改善妇女的生活，同时增高了居家生产的期望值。",
+      "source_context": "缝纫机另卡（howe-sewing-machine）。",
+      "gaps": "源文未给其他事迹。",
+      "confidence": "high",
+      "relations_note": "howe-sewing-machine 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1819—1867年",
+          "span": "L457",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "伊莱亚斯·豪（Elias Howe, 1819—1867年）在1846年获得专利的缝纫机"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1846 年获得缝纫机专利",
+          "span": "L457",
+          "claim": "源文给出事迹。",
+          "scope": "basic_fact",
+          "quote": "伊莱亚斯·豪（Elias Howe, 1819—1867年）在1846年获得专利的缝纫机"
+        }
+      ]
+    },
+    {
+      "slug": "howe-sewing-machine",
+      "candidate_id": "howe-sewing-machine-work",
+      "type": "work",
+      "title": "伊莱亚斯·豪缝纫机",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L457",
+      "location": "第13章，`## · 住宅和办公室的设计`第四段",
+      "sentence_summary": "1846 年获专利的缝纫机；带来改善妇女生活与增高居家生产期望两种期待。",
+      "description_zh": "伊莱亚斯·豪 1846 年获得专利的缝纫机，给人们带来了两种期待：改善妇女的生活，同时增高了居家生产的期望值。美国制造的第一台缝纫机主要以工业用途上市，随着成本下降，家用市场水到渠成。",
+      "source_context": "后来的设计样本完全像一件家具：机械部分置于木桌之上，踏板两边都有抽屉（图 13.14，L457）；辛格泛美博览会纪念品见图 13.14（L453）。",
+      "gaps": "creator 归关系层（elias-howe 另卡）；无实物参数。",
+      "confidence": "high",
+      "relations_note": "elias-howe 另卡（person→work creation 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "缝纫机",
+          "span": "L457",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "伊莱亚斯·豪（Elias Howe, 1819—1867年）在1846年获得专利的缝纫机"
+        },
+        {
+          "name": "date",
+          "value": "1846 年获得专利",
+          "span": "L457",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "伊莱亚斯·豪（Elias Howe, 1819—1867年）在1846年获得专利的缝纫机"
+        },
+        {
+          "name": "academic_significance",
+          "value": "带来改善妇女生活与增高居家生产期望两种期待；促生新兴的成衣产业，并为工厂缝纫工提供成千上万工作岗位",
+          "span": "L459",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "缝纫机减少了手工缝纫的单调乏味，同时也促生了新兴的成衣产业"
+        }
+      ]
+    },
+    {
+      "slug": "wheeler-wilson-company",
+      "candidate_id": "wheeler-wilson-company-institution",
+      "type": "institution",
+      "title": "惠勒威尔森公司",
+      "name_en": "Wheeler & Wilson",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L457",
+      "location": "第13章，`## · 住宅和办公室的设计`第四段",
+      "sentence_summary": "19 世纪 50 年代锁定家用缝纫机的公司。",
+      "description_zh": "在 19 世纪 50 年代，惠勒威尔森公司（Wheeler & Wilson）锁定家用缝纫机，但其他公司迅速跟进，而辛格公司不久就成为首屈一指的生产商。",
+      "source_context": "缝纫机家用市场的先行者。",
+      "gaps": "创办信息未给。",
+      "confidence": "high",
+      "relations_note": "singer-company 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "惠勒威尔森公司",
+          "span": "L457",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "在19世纪50年代，惠勒威尔森公司（Wheeler & Wilson）锁定家用缝纫机"
+        },
+        {
+          "name": "business_practice",
+          "value": "19 世纪 50 年代锁定家用缝纫机市场",
+          "span": "L457",
+          "claim": "源文给出经营方向。",
+          "scope": "source_claim",
+          "quote": "在19世纪50年代，惠勒威尔森公司（Wheeler & Wilson）锁定家用缝纫机"
+        }
+      ]
+    },
+    {
+      "slug": "singer-company",
+      "candidate_id": "singer-company-institution",
+      "type": "institution",
+      "title": "辛格公司",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L459",
+      "location": "第13章，`## · 住宅和办公室的设计`第四、五段",
+      "sentence_summary": "缝纫机首屈一指的生产商；销售系统三要点：展示站、以旧换新、分期付款。",
+      "description_zh": "辛格公司不久就成为缝纫机首屈一指的生产商。成功原因之一在于其销售系统的三个基本点：一是建立展示站以消除妇女对机械的排斥；二是实行以旧换新，以新机器一半的价钱收购旧机器；三是允许消费者分期付款购买机器。这种观念有助于新技术的发明并极大促进其走入市场。",
+      "source_context": "缝纫机销售系统是新技术市场化模式的例证；辛格泛美博览会纪念品见图 13.14（L453）。",
+      "gaps": "源文未给创办人与年份。",
+      "confidence": "high",
+      "relations_note": "wheeler-wilson-company、howe-sewing-machine 另卡；不建边。",
+      "fields": [
+        {
+          "name": "business_practice",
+          "value": "销售系统三要点：建立展示站以消除妇女对机械的排斥；以旧换新（以新机器一半的价钱收购旧机器）；允许分期付款购买",
+          "span": "L459",
+          "claim": "源文给出销售系统。",
+          "scope": "source_claim",
+          "quote": "一是建立展示站，以消除妇女对于机械的排斥"
+        },
+        {
+          "name": "functions",
+          "value": "缝纫机首屈一指的生产商",
+          "span": "L457",
+          "claim": "源文给出行业地位。",
+          "scope": "source_claim",
+          "quote": "但其他公司迅速跟进，而辛格公司不久就成为首屈一指的生产商"
+        }
+      ]
+    },
+    {
+      "slug": "golden-age-american-invention",
+      "candidate_id": "golden-age-american-invention-term",
+      "type": "term",
+      "title": "发明黄金时代",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L473",
+      "location": "第13章，`## · 住宅和办公室的设计`第六段",
+      "sentence_summary": "吉迪恩视 19 世纪 50—60 年代为美国机械发明的「黄金时代」；至 1869 年已有近 2,000 个洗衣机专利版本。",
+      "description_zh": "吉迪恩视 19 世纪 50 年代和 60 年代为美国机械发明的「黄金时代」，自此以后发明家们不断为扫毯器、洗碗机和缝纫机等想法申请专利。到了 1869 年，已经出现了近 2,000 个各种版本的洗衣机的专利，尽管全自动洗衣机要到 20 世纪 30 年代后期才上市。",
+      "source_context": "家务效率在清扫工作中最能显现（吉迪恩论点）；特斯拉交流小型电动机对这些发明起关键作用。",
+      "gaps": "「黄金时代」源文未给英文原词；此为吉迪恩观点的术语化。",
+      "confidence": "high",
+      "relations_note": "siegfried-giedion（G 批卡，本卡引用不回写）、nikolai-tesla、tesla-ac-motor 另卡；不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "吉迪恩所称 19 世纪 50—60 年代美国机械发明的黄金时代；发明家不断为扫毯器、洗碗机、缝纫机申请专利；1869 年已有近 2,000 个洗衣机专利版本",
+          "span": "L473",
+          "claim": "源文给出定义与范围。",
+          "scope": "source_claim",
+          "quote": "吉迪恩视19世纪50年代和60年代为美国机械发明的“黄金时代”"
+        },
+        {
+          "name": "technical_specification",
+          "value": "全自动洗衣机在 20 世纪 30 年代后期才得以上市销售",
+          "span": "L473",
+          "claim": "源文给出后续发展。",
+          "scope": "basic_fact",
+          "quote": "尽管全自动洗衣机是在20世纪30年代后期才得以上市销售的"
+        }
+      ]
+    },
+    {
+      "slug": "tesla-ac-motor",
+      "candidate_id": "tesla-ac-motor-work",
+      "type": "work",
+      "title": "特斯拉交流小型电动机",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L473",
+      "location": "第13章，`## · 住宅和办公室的设计`第六段",
+      "sentence_summary": "特斯拉设计的基于交流电系统的小型电动机，对家用机械发明起关键作用。",
+      "description_zh": "尼古拉·特斯拉（源文此行英文作 Nicola Tesla）设计的基于交流电系统的小型电动机，对家用机械发明（扫毯器、洗碗机、缝纫机等）起到了关键性的作用。",
+      "source_context": "源文 L473 英文名拼写 Nicola Tesla，与 L420「Nikolai Tesla」异写照录。",
+      "gaps": "creator 归关系层（nikolai-tesla 另卡，G 批）；无实物参数。",
+      "confidence": "high",
+      "relations_note": "nikolai-tesla 另卡（person→work creation 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "基于交流电系统的小型电动机",
+          "span": "L473",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "尼古拉·特斯拉（Nicola Tesla）设计的基于交流电系统的小型电动机"
+        },
+        {
+          "name": "academic_significance",
+          "value": "对家用机械发明起到关键性作用",
+          "span": "L473",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "对这些发明起到了关键性的作用"
+        }
+      ]
+    },
+    {
+      "slug": "patent-furniture",
+      "candidate_id": "patent-furniture-term",
+      "type": "term",
+      "title": "美国专利家具",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L475",
+      "location": "第13章，`## · 住宅和办公室的设计`第七段",
+      "sentence_summary": "以功效为根基的家具类型：可从一种形态转化为另一种形态，发挥多种功效。",
+      "description_zh": "功效是美国专利家具繁荣的根基。这类家具的特征并不在于漂亮，而在于能够从一种形态转化为另一种形态，从而发挥多种功效。有些设计显得过分甚至可笑，如可变为长沙发的椅子或可变为钢琴的床；可收进墙壁里的客用床则很管用，可解决空间有限的问题。",
+      "source_context": "19 世纪家居设计以功效为主旋律，舒适、安全、宜人等观念与之并驾齐驱（L477）。",
+      "gaps": "源文未给英文原词；可变床未给专名（今称 Murphy bed，源文无此词不录）。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "以功效为根基的美国家具类型，特征在于能从一种形态转化为另一种形态、发挥多种功效",
+          "span": "L475",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "功效是美国专利家具繁荣的根基"
+        },
+        {
+          "name": "technical_specification",
+          "value": "实例：可变为长沙发的椅子、可变为钢琴的床、可收进墙壁里的客用床",
+          "span": "L475",
+          "claim": "源文给出实例。",
+          "scope": "source_claim",
+          "quote": "如可以变为长沙发的椅子或可以变为钢琴的床"
+        }
+      ]
+    },
+    {
+      "slug": "christopher-latham-sholes",
+      "candidate_id": "christopher-latham-sholes-person",
+      "type": "person",
+      "title": "克里斯托夫·拉森·肖尔斯",
+      "name_en": "Christopher Latham Sholes",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L479",
+      "location": "第13章，`## · 住宅和办公室的设计`第九至十一段",
+      "sentence_summary": "（1819—1890）机械工程师；第一架批量生产打字机（1868 年专利）的开发者，qwerty 键盘排布的提出者。",
+      "description_zh": "机械工程师克里斯托夫·拉森·肖尔斯（1819—1890年）与另外两人合伙开发出第一架批量生产的打字机（1868 年获得专利）。字母表顺序排键易卡打印杆，他以一项对字母对的研究重新排列键盘字符，减少临近键触碰的可能——即后来所称的「qwerty」系统。他无法自己生产，遂将专利卖给 E. 雷明顿父子公司。",
+      "source_context": "打字机另卡（sholes-typewriter）；qwerty 另卡（qwerty）。",
+      "gaps": "「另外两人」源文未给名。",
+      "confidence": "high",
+      "relations_note": "sholes-typewriter 另卡（person→work creation 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1819—1890年",
+          "span": "L479",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "由机械工程师克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes, 1819—1890年）与另外两人合伙开发"
+        },
+        {
+          "name": "occupation",
+          "value": "机械工程师",
+          "span": "L479",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "由机械工程师克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes, 1819—1890年）与另外两人合伙开发"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与另外两人合伙开发第一架批量生产的打字机（1868 年专利）；为解决打印杆卡住重排键盘字符，创 qwerty 系统；将专利卖给雷明顿父子公司",
+          "span": "L479",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "第一架批量生产的打字机于1868年获得专利"
+        }
+      ]
+    },
+    {
+      "slug": "sholes-typewriter",
+      "candidate_id": "sholes-typewriter-work",
+      "type": "work",
+      "title": "肖尔斯打字机",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L479",
+      "location": "第13章，`## · 住宅和办公室的设计`第九段起",
+      "sentence_summary": "第一架批量生产的打字机，1868 年获专利；类似小型印刷机，以蘸墨雕版字符击打纸面。",
+      "description_zh": "第一架批量生产的打字机于 1868 年获得专利，类似一种小型印刷机，由蘸墨的雕版字符击打纸面留下印记；打印杆由金属线与键盘相连。最初的肖尔斯打字机只有大写字母，后来的型号有了大小写字母打印杆并以换档键操作；字母表顺序排键效率不高，遂改为 qwerty 排布。",
+      "source_context": "办公工业化的先声之一（另一为爱迪生的口授留声机或口授机，L477）；专利卖给雷明顿后以「雷明顿 2 号」取得销售成功（L485）。",
+      "gaps": "creator 归关系层（christopher-latham-sholes 另卡）；「另外两人」未给名。",
+      "confidence": "high",
+      "relations_note": "christopher-latham-sholes、e-remington-and-son、remington-no-2-typewriter、qwerty 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "打字机（最初的肖尔斯打字机）",
+          "span": "L481",
+          "claim": "源文称「打字机」「最初的肖尔斯打字机」。",
+          "scope": "entity_identity_only",
+          "quote": "最初的肖尔斯打字机只有大写字母，但后来的型号就有了大小写字母的打印杆"
+        },
+        {
+          "name": "date",
+          "value": "1868 年获得专利",
+          "span": "L479",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "第一架批量生产的打字机于1868年获得专利"
+        },
+        {
+          "name": "technical_specification",
+          "value": "类似小型印刷机：由蘸墨的雕版字符击打纸面留下印记；打印杆由金属线与键盘相连；需操作回车机制进纸并回到空白处；最初只有大写字母",
+          "span": "L479",
+          "claim": "源文给出结构。",
+          "scope": "source_claim",
+          "quote": "这种打字机类似一种小型印刷机，由蘸墨的雕版字符击打纸面，留下印记"
+        },
+        {
+          "name": "academic_significance",
+          "value": "使书面交流标准化，确保正规业务文献清晰可读且非个人化；最初是妇女的符号（女秘书为主要用户）",
+          "span": "L485",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "它在办公室的价值在于，使书面交流标准化了"
+        }
+      ]
+    },
+    {
+      "slug": "qwerty",
+      "candidate_id": "qwerty-term",
+      "type": "term",
+      "title": "qwerty 系统",
+      "name_en": "qwerty",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L483",
+      "location": "第13章，`## · 住宅和办公室的设计`第十一段",
+      "sentence_summary": "键盘字符排列系统，以键盘第一排前六个字母命名；源起于减少临近键触碰的字母对研究。",
+      "description_zh": "肖尔斯为补救打印杆卡住的问题，运用一项对字母对的研究重新排列键盘字符，减少临近键触碰的可能性。键钮以及键盘上字符的排列后来被称为「qwerty」系统，以键盘第一排字母的前六个字母命名；键盘格局也成为专利图样的一个部分。",
+      "source_context": "打字机设计史的经典遗留问题。",
+      "gaps": "源文未给全称。",
+      "confidence": "high",
+      "relations_note": "sholes-typewriter、christopher-latham-sholes 另卡；不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "键钮与键盘字符的排列系统，以第一排前六个字母命名；为减少临近键触碰而设计",
+          "span": "L483",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "键钮以及键盘上字符的排列后来被称为“qwerty”系统"
+        },
+        {
+          "name": "technical_specification",
+          "value": "键盘格局成为专利图样的一个部分",
+          "span": "L483",
+          "claim": "源文给出补充。",
+          "scope": "basic_fact",
+          "quote": "键盘格局也成为专利图样的一个部分"
+        }
+      ]
+    },
+    {
+      "slug": "e-remington-and-son",
+      "candidate_id": "e-remington-and-son-institution",
+      "type": "institution",
+      "title": "E. 雷明顿父子公司",
+      "name_en": "E. Remington & Son",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L485",
+      "location": "第13章，`## · 住宅和办公室的设计`第十二段",
+      "sentence_summary": "军火生产商；购入肖尔斯打字机专利，1878 年后凭「雷明顿 2 号」取得销售成功。",
+      "description_zh": "肖尔斯自己无法生产，将专利卖给了军火生产商 E. 雷明顿父子公司（E. Remington & Son）。该公司自 1878 年后在销售上开始取得成功，归因于第二个版本「雷明顿 2 号」有了换档键。公司拥有批量生产来复枪的经验，来复枪与打字机一样有许多可替换零件，其机械与技术足以进行新产品开发。",
+      "source_context": "打字机以办公机械上市、漆成黑色的工业外观（L485）。",
+      "gaps": "创办信息未给。",
+      "confidence": "high",
+      "relations_note": "sholes-typewriter、remington-no-2-typewriter 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "E. 雷明顿父子公司",
+          "span": "L485",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "于是将专利卖给了军火生产商 E. 雷明顿父子公司（E. Remington & Son）"
+        },
+        {
+          "name": "business_practice",
+          "value": "购入肖尔斯打字机专利；凭批量生产来复枪的可替换零件经验开发办公机械",
+          "span": "L485",
+          "claim": "源文给出经营。",
+          "scope": "source_claim",
+          "quote": "但公司拥有批量生产来复枪的经验"
+        }
+      ]
+    },
+    {
+      "slug": "remington-no-2-typewriter",
+      "candidate_id": "remington-no-2-typewriter-work",
+      "type": "work",
+      "title": "雷明顿 2 号打字机",
+      "name_en": "Remington No. 2",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L485",
+      "location": "第13章，`## · 住宅和办公室的设计`第十二段（图 13.15）",
+      "sentence_summary": "雷明顿打字机第二个版本，约 1878 年；带换档键，使雷明顿销售取得成功。",
+      "description_zh": "雷明顿打字机的第二个版本「雷明顿 2 号」（Remington No. 2），有了换档键（图 13.15）；雷明顿公司自 1878 年后在销售上开始取得成功即归因于它。该打字机以办公机械上市，有一种工业外观，被漆成黑色。",
+      "source_context": "图 13.15：雷明顿打字机 2 号，1878 年左右（L491）。",
+      "gaps": "图注与正文间隔写法（「雷明顿 2 号」含空格）照录。",
+      "confidence": "high",
+      "relations_note": "e-remington-and-son、sholes-typewriter 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "雷明顿 2 号",
+          "span": "L485",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "这归因于打字机的第二个版本，“雷明顿 2 号”（Remington No. 2），它有了换档键"
+        },
+        {
+          "name": "date",
+          "value": "1878 年左右（图注）",
+          "span": "L491",
+          "claim": "图注给出年代。",
+          "scope": "basic_fact",
+          "quote": "图 13.15: 雷明顿打字机 2 号，1878 年左右。"
+        },
+        {
+          "name": "technical_specification",
+          "value": "带换档键；以办公机械上市，工业外观，漆成黑色",
+          "span": "L485",
+          "claim": "源文给出特征。",
+          "scope": "source_claim",
+          "quote": "它有了换档键"
+        }
+      ]
+    },
+    {
+      "slug": "daniel-burnham",
+      "candidate_id": "daniel-burnham-person",
+      "type": "person",
+      "title": "丹尼尔·彭汉",
+      "name_en": "Daniel Burnham",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L497",
+      "location": "第13章，`## · 1893 年世界哥伦比亚博览会`第一段",
+      "sentence_summary": "（1846—1912）领军 1893 年世界哥伦比亚博览会学院风格建筑。",
+      "description_zh": "丹尼尔·彭汉（1846—1912年）在 1893 年世界哥伦比亚博览会上领军学院风格的建筑；源文指出这些建筑并没有反映出电器新时代。",
+      "source_context": "博览会另卡（worlds-columbian-exposition-1893）。",
+      "gaps": "职业未明示（按上下文为建筑师，源文仅称「领军的学院风格的建筑」）。",
+      "confidence": "high",
+      "relations_note": "worlds-columbian-exposition-1893 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1846—1912年",
+          "span": "L497",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "博览会上丹尼尔·彭汉（Daniel Burnham, 1846—1912年）领军的学院风格的建筑"
+        },
+        {
+          "name": "major_contributions",
+          "value": "领军 1893 年世界哥伦比亚博览会学院风格建筑",
+          "span": "L497",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "博览会上丹尼尔·彭汉（Daniel Burnham, 1846—1912年）领军的学院风格的建筑并没有反映出这个新时代"
+        }
+      ]
+    },
+    {
+      "slug": "worlds-columbian-exposition-1893",
+      "candidate_id": "worlds-columbian-exposition-1893-event",
+      "type": "event",
+      "title": "1893 年世界哥伦比亚博览会",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L495",
+      "location": "第13章，`## · 1893 年世界哥伦比亚博览会`全节（L495—L513）",
+      "sentence_summary": "1893 年芝加哥博览会（「怀特城」）：蒸汽机时代终结、电器时代开始；电器大楼吸引最多观众；亦有殖民展与大都会—殖民分化的阴暗面。",
+      "description_zh": "1893 年世界哥伦比亚博览会（也称「怀特城」）在芝加哥举行：蒸汽机时代终结、电器时代开始；西屋电气建立了世界上最大的发电厂，产能据称相当于芝加哥商业区用电量的两到三倍。电器大楼吸引最多观众，众星捧月般存放爱迪生留声机、电灯泡与电影摄影机；凤凰玻璃公司建造 78 英尺高的爱迪生光之塔。妇女馆室内由坎迪斯·惠勒规划设计。工业世界与殖民地土著社会天差地别：达荷美村表演、「开罗街」仿制东方集市，殖民占有成为工业化的阴暗面。",
+      "source_context": "彭汉领军学院风格建筑；电灯每晚照亮夜空昭示未来；追随费城百年博览会设妇女馆。",
+      "gaps": "源文 L497 开头「1876年世界哥伦比亚博览会的核心象征是巨大的科利斯蒸汽机」年份疑误（科利斯蒸汽机属 1876 年费城百年博览会，源文照录不改动）；展期起止未给；达荷美村、开罗街不单独立卡，登记于本卡。",
+      "confidence": "high",
+      "relations_note": "corliss-steam-engine 复用 ch11 卡、philadelphia-centennial-exhibition、westinghouse-electric-company、thomas-alva-edison、womens-building-1893、edison-tower-of-light、candace-wheeler、maud-howe-elliott 等另卡；不建边。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "1893 年世界哥伦比亚博览会（也称「怀特城」）",
+          "span": "L497",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "17年后的哥伦比亚博览会上，蒸汽机时代终结，电器时代开始"
+        },
+        {
+          "name": "date_range",
+          "value": "1893 年（芝加哥博览会）",
+          "span": "L509",
+          "claim": "正文给出年份与城市。",
+          "scope": "basic_fact",
+          "quote": "追随费城百年博览会的脚步，芝加哥博览会也有一个妇女馆"
+        },
+        {
+          "name": "academic_significance",
+          "value": "蒸汽机时代终结、电器时代开始；电器大楼吸引最多观众，标志电能新的重要作用",
+          "span": "L497",
+          "claim": "源文给出意义。",
+          "scope": "source_claim",
+          "quote": "17年后的哥伦比亚博览会上，蒸汽机时代终结，电器时代开始"
+        },
+        {
+          "name": "result",
+          "value": "西屋电气建立世界上最大的发电厂，产能据称相当于芝加哥商业区用电量的两到三倍；工业世界与殖民地土著社会皂白分明，殖民占有是工业化的阴暗面",
+          "span": "L497",
+          "claim": "源文给出工程要点（殖民地评述见 L511/L513，进 gaps）。",
+          "scope": "source_claim",
+          "quote": "西屋电气公司（Westinghouse Company）建立了世界上最大的发电厂"
+        }
+      ]
+    },
+    {
+      "slug": "edison-tower-of-light",
+      "candidate_id": "edison-tower-of-light-work",
+      "type": "work",
+      "title": "爱迪生光之塔",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L499",
+      "location": "第13章，`## · 1893 年世界哥伦比亚博览会`第二段（图 13.16）",
+      "sentence_summary": "凤凰玻璃公司建造的 78 英尺高光之塔，饰彩色光球，塔顶冠以刻花玻璃白炽灯。",
+      "description_zh": "凤凰玻璃公司建造了爱迪生光之塔，拥有 78 英尺高的中轴，饰以各种彩色的光球，闪光时可呈现各种不同图案（图 13.16）；塔顶冠以一只巨大的用刻花玻璃制成的白炽灯。",
+      "source_context": "立于 1893 年博览会电器大楼。",
+      "gaps": "builder（凤凰玻璃公司）无卡，归关系层候选 blocked_endpoint（object_text：凤凰玻璃公司）；无独立英文原名。",
+      "confidence": "high",
+      "relations_note": "worlds-columbian-exposition-1893、thomas-alva-edison 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "爱迪生光之塔",
+          "span": "L499",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "凤凰玻璃公司建造了爱迪生光之塔"
+        },
+        {
+          "name": "technical_specification",
+          "value": "78 英尺高中轴，饰彩色光球，闪光时呈现不同图案；塔顶冠以巨大的刻花玻璃白炽灯",
+          "span": "L499",
+          "claim": "源文给出结构。",
+          "scope": "source_claim",
+          "quote": "它拥有78英尺高的中轴，饰以各种彩色的光球"
+        },
+        {
+          "name": "date",
+          "value": "1893 年（博览会电器大楼）",
+          "span": "L505",
+          "claim": "图注给出年代。",
+          "scope": "basic_fact",
+          "quote": "图 13.16: 托马斯·爱迪生，光之塔，电器大楼，世界哥伦比亚博览会，1893 年。"
+        }
+      ]
+    },
+    {
+      "slug": "womens-building-1893",
+      "candidate_id": "womens-building-1893-institution",
+      "type": "institution",
+      "title": "妇女馆（1893 年芝加哥博览会）",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L509",
+      "location": "第13章，`## · 1893 年世界哥伦比亚博览会`第三段",
+      "sentence_summary": "芝加哥博览会妇女馆，室内环境由坎迪斯·惠勒规划设计；体现妇女在美国经济中的边缘地位。",
+      "description_zh": "追随费城百年博览会的脚步，芝加哥博览会也有一个妇女馆，其室内环境由坎迪斯·惠勒规划和设计。展品目录《妇女馆的艺术与工艺》上并没有妇女参与技术革新的痕迹；对艺术与工艺的强调再次说明妇女在美国经济中处于边缘地位。筹划组织怀特城妇女馆的中产和上层社会妇女维护了宗法社会秩序：妇女可在艺术与工艺领地生产甚至经营工艺企业，但在国家新兴产业圆桌上不受欢迎。",
+      "source_context": "与 womens-building-1876（B 批）为不同届博览会建筑，分别立卡。",
+      "gaps": "源文未给英文馆名与建筑师（只给室内设计者惠勒）。",
+      "confidence": "high",
+      "relations_note": "candace-wheeler 复用 E 批卡（designer 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "functions",
+          "value": "芝加哥博览会妇女馆；室内环境由坎迪斯·惠勒规划和设计",
+          "span": "L509",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "芝加哥博览会也有一个妇女馆，其室内环境由坎迪斯·惠勒（Candace Wheeler）规划和设计"
+        },
+        {
+          "name": "historical_context",
+          "value": "展品目录无妇女参与技术革新的痕迹；对艺术与工艺的强调说明妇女在美国经济中的边缘地位；中产上层妇女维护宗法社会秩序",
+          "span": "L509",
+          "claim": "源文给出批判性评述。",
+          "scope": "source_claim",
+          "quote": "对于艺术与工艺的强调再次说明妇女在美国经济中处于边缘地位"
+        }
+      ]
+    },
+    {
+      "slug": "maud-howe-elliott",
+      "candidate_id": "maud-howe-elliott-person",
+      "type": "person",
+      "title": "莫德·豪·埃利奥特",
+      "name_en": "Maud Howe Elliott",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L509",
+      "location": "第13章，`## · 1893 年世界哥伦比亚博览会`第三段",
+      "sentence_summary": "编辑 1893 年博览会妇女馆展品目录《妇女馆的艺术与工艺》。",
+      "description_zh": "莫德·豪·埃利奥特编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录；源文指出该目录上并没有妇女参与技术革新的痕迹。",
+      "source_context": "目录另卡（art-and-handicraft-in-womens-building）。",
+      "gaps": "源文未给生卒年与其他身份。",
+      "confidence": "high",
+      "relations_note": "art-and-handicraft-in-womens-building 另卡（editor 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "编辑妇女馆展品目录《妇女馆的艺术与工艺》",
+          "span": "L509",
+          "claim": "源文给出事迹。",
+          "scope": "basic_fact",
+          "quote": "莫德·豪·埃利奥特（Maud Howe Elliott）编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录"
+        }
+      ]
+    },
+    {
+      "slug": "art-and-handicraft-in-womens-building",
+      "candidate_id": "art-and-handicraft-in-womens-building-publication",
+      "type": "publication",
+      "title": "妇女馆的艺术与工艺",
+      "name_en": "Art and Handicraft in the Women's Building",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L509",
+      "location": "第13章，`## · 1893 年世界哥伦比亚博览会`第三段",
+      "sentence_summary": "1893 年博览会妇女馆展品目录；上无妇女参与技术革新的痕迹。",
+      "description_zh": "莫德·豪·埃利奥特编辑的名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录，对应 1893 年芝加哥博览会妇女馆。该目录上并没有妇女参与技术革新的痕迹，费城百年博览会也是如此。",
+      "source_context": "editor 莫德·豪·埃利奥特另卡；与费城百年博览会目录形成对照。",
+      "gaps": "出版社与出版年未给。",
+      "confidence": "high",
+      "relations_note": "maud-howe-elliott、womens-building-1893 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）",
+          "span": "L509",
+          "claim": "源文书名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录"
+        },
+        {
+          "name": "publication_type",
+          "value": "展品目录",
+          "span": "L509",
+          "claim": "源文给出类型。",
+          "scope": "basic_fact",
+          "quote": "编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录"
+        },
+        {
+          "name": "editor",
+          "value": "莫德·豪·埃利奥特",
+          "span": "L509",
+          "claim": "源文给出编辑者。",
+          "scope": "entity_identity_only",
+          "quote": "莫德·豪·埃利奥特（Maud Howe Elliott）编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# 证据表：《阿道夫·卢斯〈装饰与罪恶〉的起源与语境》
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-origin-and-context-of-adolf-loos-ornament-and-crime-001 | units/publications/origin-and-context-of-adolf-loos-ornament-and-crime | publication_type | world-design-history-ch12 | L946 | Long, Christopher, “The Origin and Context of Adolf Loos’s ‘Ornament and Crime’,” Journal of the Society | bibliographic_fact | book_world-design-history | — |
+| evd-origin-and-context-of-adolf-loos-ornament-and-crime-002 | units/publications/origin-and-context-of-adolf-loos-ornament-and-crime | title_original | world-design-history-ch12 | L946 | “The Origin and Context of Adolf Loos’s ‘Ornament and Crime | entity_identity_only | book_world-design-history | — |
+| evd-origin-and-context-of-adolf-loos-ornament-and-crime-003 | units/publications/origin-and-context-of-adolf-loos-ornament-and-crime | journal | world-design-history-ch12 | L946 | Journal of the Society of Architectural Historians 68, no. 2 (June 2009) | bibliographic_fact | book_world-design-history | — |
+| evd-origin-and-context-of-adolf-loos-ornament-and-crime-004 | units/publications/origin-and-context-of-adolf-loos-ornament-and-crime | publication_year | world-design-history-ch12 | L946 | 2009 | bibliographic_fact | book_world-design-history | — |
+| evd-origin-and-context-of-adolf-loos-ornament-and-crime-005 | units/publications/origin-and-context-of-adolf-loos-ornament-and-crime | chicago_citation | world-design-history-ch12 | L946 | Long, Christopher, “The Origin and Context of Adolf Loos’s ‘Ornament and Crime’,” Journal of the Society of Architectural Historians 68, no. 2 (June 2009). | bibliographic_fact | book_world-design-history | — |
+| evd-origin-and-context-of-adolf-loos-ornament-and-crime-006 | units/publications/origin-and-context-of-adolf-loos-ornament-and-crime | bibliographic_boundary | world-design-history-ch12 | L946 | ‘Ornament and Crime’ | bibliographic_fact | book_world-design-history | — |

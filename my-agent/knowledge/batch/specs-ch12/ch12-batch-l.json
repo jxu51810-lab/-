@@ -1,0 +1,1449 @@
+{
+  "batch": "ch12-l",
+  "cards": [
+    {
+      "slug": "vienna",
+      "candidate_id": "vienna-place",
+      "type": "place",
+      "title": "维也纳",
+      "name_en": "Vienna",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L451、L453、L459",
+      "location": "第12章，`## 奥地利`多段",
+      "sentence_summary": "奥匈帝国两主要城市之一，对新艺术兴趣最强烈；分离派在此成立，环城大道、城市铁路与分离派建筑在此。",
+      "description_zh": "源文记「奥匈帝国的两个主要城市——维也纳和布达佩斯，也是对新艺术兴趣最强烈的城市。在这两个城市中，维也纳通过『分离派』的成立获得了最多的声名」；L453 记环城大道建设始于 1859 年，L455 记城市铁路系统车站，L459 记公众关注分离派展览。[S1，L451、L453、L455、L459]",
+      "description_en": "Vienna, one of the two main cities of Austria-Hungary and the one most strongly interested in Art Nouveau; seat of the Secession.",
+      "source_context": "奥地利段核心地理节点；与布达佩斯并列。",
+      "gaps": "源文未给城市的独立设计史叙述。",
+      "confidence": "high",
+      "relations_note": "与 `secession`、`ringstrasse`、`secession-building`、`otto-wagner` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "historical_names",
+          "value": "Wien（维也纳）",
+          "span": "L451",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "维也纳"
+        },
+        {
+          "name": "historical_context",
+          "value": "奥匈帝国两个主要城市之一，对新艺术兴趣最强烈；通过分离派成立获得最多声名",
+          "span": "L451",
+          "claim": "源文给出城市定位。",
+          "scope": "source_claim",
+          "quote": "维也纳通过“分离派”的成立获得了最多的声名"
+        },
+        {
+          "name": "related_events",
+          "value": "1897 年分离派起义；1898 年分离派建筑开放；1898—1905 年超过 20 场分离派展览",
+          "span": "L459",
+          "claim": "源文给出相关事件；引文在 L459。",
+          "scope": "source_claim",
+          "quote": "在1898至1905年间，“分离派”组织了超过20场展览"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给城市的独立设计史叙述",
+          "span": "L451",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "维也纳"
+        }
+      ]
+    },
+    {
+      "slug": "budapest",
+      "candidate_id": "budapest-place",
+      "type": "place",
+      "title": "布达佩斯",
+      "name_en": "Budapest",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L451",
+      "location": "第12章，`## 奥地利`第一段",
+      "sentence_summary": "奥匈帝国两主要城市之一，对新艺术兴趣最强烈；本章未展开其设计史。",
+      "description_zh": "源文记「奥匈帝国的两个主要城市——维也纳和布达佩斯，也是对新艺术兴趣最强烈的城市」；本章只对维也纳的分离派展开，布达佩斯仅列名。[S1，L451]",
+      "description_en": "Budapest, one of the two main cities of Austria-Hungary with the strongest interest in Art Nouveau; not developed in this chapter.",
+      "source_context": "奥匈帝国双城之一；与维也纳并列。",
+      "gaps": "源文仅列名，未展开布达佩斯的新艺术史实。",
+      "confidence": "low",
+      "relations_note": "与 `vienna` 并列；不建关系边。",
+      "fields": [
+        {
+          "name": "historical_names",
+          "value": "Budapest（布达佩斯）",
+          "span": "L451",
+          "claim": "源文中文名与括注转写。",
+          "scope": "entity_identity_only",
+          "quote": "布达佩斯"
+        },
+        {
+          "name": "historical_context",
+          "value": "奥匈帝国两个主要城市之一，对新艺术兴趣最强烈",
+          "span": "L451",
+          "claim": "源文给出城市定位。",
+          "scope": "source_claim",
+          "quote": "奥匈帝国的两个主要城市——维也纳和布达佩斯，也是对新艺术兴趣最强烈的城市"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名，未展开布达佩斯的新艺术史实",
+          "span": "L451",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "布达佩斯"
+        }
+      ]
+    },
+    {
+      "slug": "secession",
+      "candidate_id": "secession-event",
+      "type": "event",
+      "title": "维也纳分离派起义与成立",
+      "name_en": "Vienna Secession",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L451、L459",
+      "location": "第12章，`## 奥地利`第一段",
+      "sentence_summary": "1897 年一群艺术家占领艺术家博物馆，组成新展览组织『分离派』；格言『每个时代有它自己的艺术，艺术有它的自由』。",
+      "description_zh": "源文记「一群艺术家、建筑师和设计师『维也纳美术家协会』（Genossenschaft bildener Künstler Wiens）成员在1897年进行了一次起义，占领维也纳唯一的现代艺术展览场所——『艺术家博物馆』（Künstlerhaus）。尽管这次起义是由于执行委员会拒绝外国艺术家在该组织的展览中展出所引发的，它象征了年青一代艺术家对老一辈的孤立、传统观念的挫败」；起义由克里姆特领导，关键成员为奥布里兹、霍夫曼、穆萨；「它的格言是『每个时代有它自己的艺术，艺术有它的自由』」。[S1，L451]",
+      "description_en": "The 1897 Secession revolt and the new exhibition organization founded by Klimt, Olbrich, Hoffmann and Moser, with the motto 'To every age its art, to art its freedom'.",
+      "source_context": "维也纳新艺术的核心事件；与慕尼黑分离派、格拉斯哥四人并列。",
+      "gaps": "源文未给确切起义日期与展览场所完整清单；『bildener』拼写照录。",
+      "confidence": "high",
+      "relations_note": "领导者 `gustav-klimt`、成员 `joseph-maria-olbrich`(K 批)/`joseph-hofmann`/`koloman-moser`、场所 `kunstlerhaus`、建筑 `secession-building` 互指。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "Secession",
+          "span": "L451",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "“分离派”（Secession）"
+        },
+        {
+          "name": "date",
+          "value": "1897年",
+          "span": "L451",
+          "claim": "源文给出起义年。",
+          "scope": "basic_fact",
+          "quote": "成员在1897年进行了一次起义"
+        },
+        {
+          "name": "location",
+          "value": "维也纳艺术家博物馆（Künstlerhaus）",
+          "span": "L451",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "占领维也纳唯一的现代艺术展览场所——“艺术家博物馆”（Künstlerhaus）"
+        },
+        {
+          "name": "participants",
+          "value": "维也纳美术家协会成员；领导者古斯塔夫·克里姆特，关键成员奥布里兹、霍夫曼、穆萨",
+          "span": "L451",
+          "claim": "源文给出参与者。",
+          "scope": "source_claim",
+          "quote": "起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的"
+        },
+        {
+          "name": "cause",
+          "value": "执行委员会拒绝外国艺术家在该组织的展览中展出",
+          "span": "L451",
+          "claim": "源文给出起因。",
+          "scope": "source_claim",
+          "quote": "由于执行委员会拒绝外国艺术家在该组织的展览中展出所引发的"
+        },
+        {
+          "name": "result",
+          "value": "象征年青一代艺术家对老一辈孤立、传统观念的挫败；组成新展览组织",
+          "span": "L451",
+          "claim": "源文给出结果。",
+          "scope": "interpretive_claim",
+          "quote": "它象征了年青一代艺术家对老一辈的孤立、传统观念的挫败"
+        },
+        {
+          "name": "outcome",
+          "value": "格言『每个时代有它自己的艺术，艺术有它的自由』",
+          "span": "L451",
+          "claim": "源文给出格言；归位到 event 条件字段 outcome。",
+          "scope": "source_claim",
+          "quote": "它的格言是“每个时代有它自己的艺术，艺术有它的自由”（Der Zeit ihre Kunst-der Kunst ihre Freiheit）"
+        },
+        {
+          "name": "outcome_boundary",
+          "value": "源文未给确切起义日期与展览场所完整清单；『bildener』拼写照录",
+          "span": "L451",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Genossenschaft bildener Künstler Wiens"
+        }
+      ]
+    },
+    {
+      "slug": "kunstlerhaus",
+      "candidate_id": "kunstlerhaus-institution",
+      "type": "institution",
+      "title": "艺术家博物馆",
+      "name_en": "Künstlerhaus",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L451",
+      "location": "第12章，`## 奥地利`第一段",
+      "sentence_summary": "维也纳唯一的现代艺术展览场所；1897 年被分离派起义占领。",
+      "description_zh": "源文记「占领维也纳唯一的现代艺术展览场所——『艺术家博物馆』（Künstlerhaus）」。[S1，L451]",
+      "description_en": "Künstlerhaus, Vienna's only modern-art exhibition venue, occupied in the 1897 Secession revolt.",
+      "source_context": "分离派起义的直接对象；维也纳展览体制的旧势力所在。",
+      "gaps": "源文未给建筑沿革与展览史。",
+      "confidence": "medium",
+      "relations_note": "与 `secession`、`vienna` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Künstlerhaus",
+          "span": "L451",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Künstlerhaus"
+        },
+        {
+          "name": "name_zh",
+          "value": "艺术家博物馆",
+          "span": "L451",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "艺术家博物馆"
+        },
+        {
+          "name": "institution_type",
+          "value": "现代艺术展览场所",
+          "span": "L451",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "维也纳唯一的现代艺术展览场所"
+        },
+        {
+          "name": "historical_context",
+          "value": "1897 年被分离派起义占领",
+          "span": "L451",
+          "claim": "源文给出事件。",
+          "scope": "basic_fact",
+          "quote": "占领维也纳唯一的现代艺术展览场所——“艺术家博物馆”（Künstlerhaus）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给建筑沿革与展览史",
+          "span": "L451",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "艺术家博物馆"
+        }
+      ]
+    },
+    {
+      "slug": "gustav-klimt",
+      "candidate_id": "gustav-klimt-person",
+      "type": "person",
+      "title": "古斯塔夫·克里姆特",
+      "name_en": "Gustav Klimt",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L451、L514",
+      "location": "第12章，`## 奥地利`第一段、斯托克雷特宫段",
+      "sentence_summary": "1862—1918 年画家，分离派起义领导者；斯托克雷特宫餐厅有其马赛克壁画。",
+      "description_zh": "源文记「起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的」；L514 记斯托克雷特宫「餐厅里古斯塔夫·克里姆特的马赛克壁画」是宫内艺术绝对性存在的最佳体现。[S1，L451、L514]",
+      "description_en": "Gustav Klimt (1862–1918), painter who led the Secession revolt; his mosaic adorned the Stoclet Palace dining room.",
+      "source_context": "分离派的领导人物；与斯托克雷特宫壁画相连。",
+      "gaps": "源文未给其代表画作与完整履历。",
+      "confidence": "high",
+      "relations_note": "与 `secession`、`palais-stoclet`(M 批) 互指；领导与壁画创作语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Gustav Klimt",
+          "span": "L451",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Gustav Klimt, 1862—1918年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1862—1918年",
+          "span": "L451",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1862—1918年"
+        },
+        {
+          "name": "occupation",
+          "value": "画家",
+          "span": "L451",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "画家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "分离派起义的领导者；斯托克雷特宫餐厅马赛克壁画作者",
+          "span": "L451",
+          "claim": "源文给出贡献；领导与创作语义归关系层。",
+          "scope": "source_claim",
+          "quote": "起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的"
+        },
+        {
+          "name": "representative_works",
+          "value": "斯托克雷特宫餐厅马赛克壁画",
+          "span": "L514",
+          "claim": "源文给出作品。",
+          "scope": "source_claim",
+          "quote": "餐厅里古斯塔夫·克里姆特的马赛克壁画"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给代表画作与完整履历",
+          "span": "L451",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "古斯塔夫·克里姆特"
+        }
+      ]
+    },
+    {
+      "slug": "joseph-hofmann",
+      "candidate_id": "joseph-hofmann-person",
+      "type": "person",
+      "title": "约瑟夫·霍夫曼",
+      "name_en": "Joseph Hofmann",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L451、L453、L461、L463、L473、L485、L503、L514、L516、L518",
+      "location": "第12章，`## 奥地利`多段",
+      "sentence_summary": "1870—1956 年建筑师与设计师，瓦格纳学生、分离派关键成员；共创维也纳工作室，设计格子架、普科斯多夫疗养院、斯托克雷特宫。",
+      "description_zh": "源文记「约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）」为分离派关键成员，与奥布里兹同为瓦格纳学生；1900 年任应用艺术学院教授；1903 年与穆萨、威尔恩多佛创建维也纳工作室；发明『格子架』（Gitterwerk）技术并得昵称『小方块』；设计普科斯多夫疗养院、『坐的机器』椅、斯托克雷特宫。[S1，L451、L453、L461、L463、L473、L485、L503、L505]",
+      "description_en": "Joseph Hoffmann (1870–1956), architect and designer, Wagner pupil, Secession member, co-founder of the Wiener Werkstätte, designer of the Stoclet Palace.",
+      "source_context": "奥地利段最核心人物；贯穿分离派、工作室、建筑与家具。",
+      "gaps": "源文未给完整作品表；Hofmann 拼写与常见 Hoffmann 异写，按源文照录。",
+      "confidence": "high",
+      "relations_note": "与 `koloman-moser`、`otto-wagner`、`secession`、`wiener-werkstatte`、`gitterwerk`、`purkersdorf-sanatorium`、`palais-stoclet`(M 批)、`joseph-maria-olbrich`(K 批) 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Joseph Hofmann",
+          "span": "L451",
+          "claim": "源文括注原名，拼写照录。",
+          "scope": "entity_identity_only",
+          "quote": "Joseph Hofmann, 1870—1956年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1870—1956年",
+          "span": "L451",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1870—1956年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师、设计师",
+          "span": "L453",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "曾是维也纳美术学院建筑系主任奥托·瓦格纳（Otto Wagner, 1841—1918）的学生和宠儿"
+        },
+        {
+          "name": "education",
+          "value": "奥托·瓦格纳的学生和宠儿，维也纳美术学院建筑系",
+          "span": "L453",
+          "claim": "源文给出教育。",
+          "scope": "source_claim",
+          "quote": "奥布里兹和霍夫曼都曾是维也纳美术学院建筑系主任奥托·瓦格纳（Otto Wagner, 1841—1918）的学生和宠儿"
+        },
+        {
+          "name": "major_contributions",
+          "value": "分离派关键成员；1900 年任应用艺术学院教授；1903 年共创维也纳工作室；设计普科斯多夫疗养院与斯托克雷特宫",
+          "span": "L451",
+          "claim": "源文给出贡献；创办/设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）以及艺术家卡拉曼·穆萨"
+        },
+        {
+          "name": "representative_works",
+          "value": "格子架（Gitterwerk）金属片技术、『坐的机器』（Sitzmachine）椅、普科斯多夫疗养院、斯托克雷特宫",
+          "span": "L473",
+          "claim": "源文给出作品；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "他们用于这些物品的技术被称作“格子架”（Gitterwerk）"
+        },
+        {
+          "name": "critiques",
+          "value": "方块作装饰图案受麦金托什启发，但按自己美学制作，得昵称『小方块』（Quadratl）；采用方块因它与以往任何风格都无关联",
+          "span": "L473",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "霍夫曼将方块作为一种装饰图案的做法无疑是受麦金托什启发"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表；Hofmann 拼写照录",
+          "span": "L451",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "约瑟夫·霍夫曼"
+        }
+      ]
+    },
+    {
+      "slug": "koloman-moser",
+      "candidate_id": "koloman-moser-person",
+      "type": "person",
+      "title": "卡拉曼·穆萨",
+      "name_en": "Koloman Moser",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L451、L461、L463、L473、L514",
+      "location": "第12章，`## 奥地利`多段",
+      "sentence_summary": "1868—1918 年艺术家，分离派关键成员；1900 年任应用艺术学院教授，1903 年共创维也纳工作室。",
+      "description_zh": "源文记「艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）」为分离派关键成员；L461 记其与霍夫曼 1900 年被任命为应用艺术学院教授，与学生用简洁现代风格生产玻璃、陶瓷和金属制品；L463 记共创维也纳工作室。[S1，L451、L461、L463]",
+      "description_en": "Koloman Moser (1868–1918), artist, Secession member, professor at the Kunstgewerbeschule, co-founder of the Wiener Werkstätte.",
+      "source_context": "与霍夫曼并列的艺术指导；维也纳工作室共同创始人。",
+      "gaps": "源文未给完整作品表。",
+      "confidence": "high",
+      "relations_note": "与 `joseph-hofmann`、`secession`、`kunstgewerbeschule`、`wiener-werkstatte`、`palais-stoclet`(M 批) 互指；创办/设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Koloman Moser",
+          "span": "L451",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Koloman Moser, 1868—1918年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1868—1918年",
+          "span": "L451",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1868—1918年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家",
+          "span": "L451",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "艺术家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "分离派关键成员；1900 年任应用艺术学院教授；1903 年共创维也纳工作室",
+          "span": "L451",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "以及艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "在应用艺术学院与学生用简洁现代风格生产玻璃、陶瓷和金属制品",
+          "span": "L461",
+          "claim": "源文给出教学与生产结合；person 无 academic_significance，归位到 contribution_scope。",
+          "scope": "source_claim",
+          "quote": "在这里，他们和他们的学生开始用一种简洁的现代风格生产玻璃、陶瓷和金属制品"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L451",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "卡拉曼·穆萨"
+        }
+      ]
+    },
+    {
+      "slug": "otto-wagner",
+      "candidate_id": "otto-wagner-person",
+      "type": "person",
+      "title": "奥托·瓦格纳",
+      "name_en": "Otto Wagner",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L453、L455、L457",
+      "location": "第12章，`## 奥地利`第二段",
+      "sentence_summary": "1841—1918 年建筑师，维也纳美术学院建筑系主任；从历史主义转向理性秩序，设计 30 余座城市铁路车站并著《现代建筑》。",
+      "description_zh": "源文记「维也纳美术学院建筑系主任奥托·瓦格纳（Otto Wagner, 1841—1918）」，「瓦格纳或许是第一位从令人倒胃口的历史主义中跳出来的维也纳建筑师，他以一种更为理性和有秩序的风格进行设计」，「1894至1901年间，他为维也纳新的城市铁路系统设计了超过30座车站以及许多也是这个系统构成部分的高架桥、桥梁和隧道」；其 1895 年书籍《现代建筑》与教学影响深远。[S1，L453、L455、L457]",
+      "description_en": "Otto Wagner (1841–1918), architect and teacher who moved from historicism to a rational order, designing over thirty city railway stations.",
+      "source_context": "维也纳现代建筑的先声；霍夫曼与奥布里兹的老师。",
+      "gaps": "源文未给完整作品表；生卒年无「年」字（L453「1841—1918」），照录。",
+      "confidence": "high",
+      "relations_note": "与 `joseph-hofmann`、`joseph-maria-olbrich`(K 批)、`moderne-architektur`、`secession-building`、`ringstrasse` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Otto Wagner",
+          "span": "L453",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Otto Wagner, 1841—1918"
+        },
+        {
+          "name": "birth_death",
+          "value": "1841—1918",
+          "span": "L453",
+          "claim": "源文给出生卒年（无「年」字，照录）。",
+          "scope": "basic_fact",
+          "quote": "1841—1918"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师、美术学院建筑系主任",
+          "span": "L453",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "维也纳美术学院建筑系主任"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1894—1901 年为维也纳城市铁路设计超过 30 座车站及高架桥、桥梁、隧道；著《现代建筑》",
+          "span": "L455",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "他为维也纳新的城市铁路系统设计了超过30座车站以及许多也是这个系统构成部分的高架桥、桥梁和隧道"
+        },
+        {
+          "name": "critiques",
+          "value": "或许是第一位从令人倒胃口的历史主义中跳出来的维也纳建筑师，以更理性和有秩序的风格设计；其车站比吉玛德的巴黎地铁入口更有节制",
+          "span": "L455",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "瓦格纳或许是第一位从令人倒胃口的历史主义中跳出来的维也纳建筑师，他以一种更为理性和有秩序的风格进行设计，这种风格在他承担的大工程中展现出来。1894至1901年间，他为维也纳新的城市铁路系统设计了超过30座车站以及许多也是这个系统构成部分的高架桥、桥梁和隧道。瓦格纳参与公共城市建筑早于吉玛德在巴黎的同类活动。当他设计的车站为维也纳公共空间加入一种现代情感时，它们普遍比吉玛德的巴黎地铁入口要有节制，因此与已有建筑几乎没产生断裂"
+        },
+        {
+          "name": "influences",
+          "value": "1895 年《现代建筑》与教学对随后一代建筑师影响强大，最重要的是奥布里奇和霍夫曼",
+          "span": "L457",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）以及他在美术学院的教学对随后一代建筑师产生了强大的影响"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L453",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "奥托·瓦格纳"
+        }
+      ]
+    },
+    {
+      "slug": "ringstrasse",
+      "candidate_id": "ringstrasse-place",
+      "type": "place",
+      "title": "环城大道",
+      "name_en": "Ringstrasse",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L453",
+      "location": "第12章，`## 奥地利`第二段",
+      "sentence_summary": "维也纳的环路，建设始于 1859 年；沿线的历史风格公共建筑与私人住宅显示市民新财富。",
+      "description_zh": "源文记「在职业生涯的开始阶段，瓦格纳用历史性风格为维也纳环城大道设计了建筑，环城大道的建设始于1859年。环城大道一系列历史性风格的公共建筑和私人住宅已被证明显示了维也纳市民的新财富」。[S1，L453]",
+      "description_en": "Ringstrasse, Vienna's ring boulevard begun in 1859, lined with historicist buildings showing the city's new wealth.",
+      "source_context": "瓦格纳早期历史主义风格的语境；与市民趣味相连。",
+      "gaps": "源文未给道路全貌与建筑清单。",
+      "confidence": "medium",
+      "relations_note": "与 `otto-wagner`、`vienna`、`hans-makart` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "historical_names",
+          "value": "Ringstrasse（环城大道）",
+          "span": "L453",
+          "claim": "源文中文名与括注转写。",
+          "scope": "entity_identity_only",
+          "quote": "维也纳环城大道"
+        },
+        {
+          "name": "historical_context",
+          "value": "建设始于 1859 年；历史性风格公共建筑与私人住宅显示维也纳市民新财富",
+          "span": "L453",
+          "claim": "源文给出背景。",
+          "scope": "source_claim",
+          "quote": "环城大道的建设始于1859年"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给道路全貌与建筑清单",
+          "span": "L453",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "环城大道"
+        }
+      ]
+    },
+    {
+      "slug": "hans-makart",
+      "candidate_id": "hans-makart-person",
+      "type": "person",
+      "title": "汉斯·马卡特",
+      "name_en": "Hans Makart",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L453",
+      "location": "第12章，`## 奥地利`第二段",
+      "sentence_summary": "1840—1884 年艺术家，以浪漫主义历史绘画和装饰性室内设计为维也纳市民所欣赏。",
+      "description_zh": "源文记「与对建筑的折中主义的喜好一起，市民们欣赏浪漫主义历史绘画和艺术家汉斯·马卡特（Hans Makart, 1840—1884年）的装饰性室内设计」。[S1，L453]",
+      "description_en": "Hans Makart (1840–1884), artist whose Romantic history paintings and decorative interiors were admired by Vienna's citizens.",
+      "source_context": "瓦格纳所脱离的旧趣味代表；与环城大道折中主义并列。",
+      "gaps": "源文未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `ringstrasse`、`otto-wagner` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Hans Makart",
+          "span": "L453",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Hans Makart, 1840—1884年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1840—1884年",
+          "span": "L453",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1840—1884年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家",
+          "span": "L453",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "艺术家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "浪漫主义历史绘画与装饰性室内设计，为维也纳市民欣赏",
+          "span": "L453",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "市民们欣赏浪漫主义历史绘画和艺术家汉斯·马卡特（Hans Makart, 1840—1884年）的装饰性室内设计"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品",
+          "span": "L453",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "汉斯·马卡特"
+        }
+      ]
+    },
+    {
+      "slug": "moderne-architektur",
+      "candidate_id": "moderne-architektur-publication",
+      "type": "publication",
+      "title": "《现代建筑》",
+      "name_en": "Moderne Architektur",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L457",
+      "location": "第12章，`## 奥地利`第三段",
+      "sentence_summary": "瓦格纳 1895 年书籍，与教学一起对随后一代建筑师产生强大影响。",
+      "description_zh": "源文记「瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）以及他在美术学院的教学对随后一代建筑师产生了强大的影响，其中最重要的是奥布里奇和霍夫曼」。[S1，L457]",
+      "description_en": "Moderne Architektur (1895), Otto Wagner's book which, with his teaching, powerfully influenced the next generation of architects.",
+      "source_context": "维也纳现代建筑的理论载体；与分离派建筑相连。",
+      "gaps": "源文未给出版社、版次与内容纲要；著者信息按 CC-01 不建 author 字段。",
+      "confidence": "medium",
+      "relations_note": "著者 `otto-wagner`、受影响者 `joseph-hofmann`/`joseph-maria-olbrich`(K 批) 互指；著者语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Moderne Architektur",
+          "span": "L457",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《现代建筑》（Moderne Architektur）"
+        },
+        {
+          "name": "publication_type",
+          "value": "书籍",
+          "span": "L457",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "1895年的书籍"
+        },
+        {
+          "name": "year",
+          "value": "1895年",
+          "span": "L457",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1895年"
+        },
+        {
+          "name": "impact",
+          "value": "与瓦格纳在美术学院的教学一起对随后一代建筑师产生强大影响，最重要的是奥布里奇和霍夫曼",
+          "span": "L457",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）以及他在美术学院的教学对随后一代建筑师产生了强大的影响"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给出版社、版次与内容纲要；著者信息按 CC-01 不建 author 字段",
+          "span": "L457",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "《现代建筑》（Moderne Architektur）"
+        }
+      ]
+    },
+    {
+      "slug": "secession-building",
+      "candidate_id": "secession-building-work",
+      "type": "work",
+      "title": "分离派建筑",
+      "name_en": "Secession Building",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L457、L459、L469",
+      "location": "第12章，`## 奥地利`第三段",
+      "sentence_summary": "奥布里兹专为分离派展览设计的建筑，1898 年开放，顶部金属球被维也纳人戏称卷心菜。",
+      "description_zh": "L457 行末「其结构遵循瓦格纳所拥护的朴素形式，但在建筑顶部是一个巨大的想要把它塑造成献给艺术而不」+ L459 行首「是宗教的现代寺庙的金属球（图12.21）」——中间插入图注/版权信息，属版面切裂，「献给艺术而不是宗教的现代寺庙」按行内逐字取引文、不代补。源文记「维也纳人开玩笑地把它称作卷心菜」，图 12.21 图注作「约瑟夫·玛利亚·奥布里兹，分离派建筑，维也纳，1898 年」。[S1，L457、L459、L469]",
+      "description_en": "Secession Building by Olbrich, opened 1898; its metal sphere was jokingly called a cabbage by Viennese.",
+      "source_context": "分离派的展览场馆；与斯托克雷特宫同被比作艺术神殿。",
+      "gaps": "源文未给建筑尺寸与现存状况；L457/L459 跨行切裂。",
+      "confidence": "high",
+      "relations_note": "设计者 `joseph-maria-olbrich`(K 批)、场所 `vienna`、事件 `secession` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Secession Building",
+          "span": "L469",
+          "claim": "图注给出原名（英译）。",
+          "scope": "entity_identity_only",
+          "quote": "分离派建筑，维也纳"
+        },
+        {
+          "name": "date",
+          "value": "1898年",
+          "span": "L469",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "分离派建筑，维也纳，1898 年"
+        },
+        {
+          "name": "design_analysis",
+          "value": "结构遵循瓦格纳所拥护的朴素形式，但顶部是巨大的金属球，想塑造成献给艺术而不是宗教的现代寺庙",
+          "span": "L457",
+          "claim": "源文给出设计；跨图注切裂按行内逐字取引文。",
+          "scope": "source_claim",
+          "quote": "其结构遵循瓦格纳所拥护的朴素形式，但在建筑顶部是一个巨大的想要把它塑造成献给艺术而不"
+        },
+        {
+          "name": "visual_features",
+          "value": "顶部金属球；维也纳人开玩笑地把它称作卷心菜",
+          "span": "L459",
+          "claim": "源文给出外观与俗称。",
+          "scope": "source_claim",
+          "quote": "维也纳人开玩笑地把它称作卷心菜"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L457 行末「献给艺术而不」+ L459 行首「是宗教的现代寺庙的金属球」跨图注切断，不代补；源文未给建筑尺寸与现存状况。",
+          "span": "L457",
+          "claim": "编辑处置说明：版面切裂与缺口合并；work 无 research_boundary，归位到 instance_boundary。",
+          "scope": "source_claim",
+          "quote": "献给艺术而不"
+        }
+      ]
+    },
+    {
+      "slug": "secession-8th-exhibition-1900",
+      "candidate_id": "secession-8th-exhibition-1900-event",
+      "type": "event",
+      "title": "1900 年第八届分离派展览",
+      "name_en": "Eighth Secession Exhibition (1900)",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L459、L461",
+      "location": "第12章，`## 奥地利`第三段",
+      "sentence_summary": "1900 年秋举办，以欧洲其他地区新艺术典型作品为特色，含现代之家、英国手工艺协会、凡·德·维尔德与格拉斯哥四人苏格兰屋。",
+      "description_zh": "源文记「最值得纪念的是1900年秋天举办的第八届分离派展览，这次展览以欧洲其他地区新艺术的典型作品为特色。这次展品包括来自于麦耶-格拉非以巴黎为基础的商店『现代之家』（La Maison Moderne）的物品；查尔斯·罗伯特·阿什比的『英国手工艺协会』的物品；亨利·凡·德·维尔德的作品；和『格拉斯哥四人』的『苏格兰屋』（Scottish Room）」。[S1，L459]",
+      "description_en": "Eighth Secession Exhibition, autumn 1900, featuring European Art Nouveau including the Scottish Room of the Glasgow Four.",
+      "source_context": "国际新艺术在维也纳的集中展示；苏格兰屋影响现代维也纳家具方向。",
+      "gaps": "源文未给展期起讫与完整展品目录。",
+      "confidence": "high",
+      "relations_note": "与 `secession`、`la-maison-moderne`(C 批)、`charles-ashbee`(ch10)、`henry-van-de-velde`(ch12 B 批)、`scottish-room`、`charles-rennie-mackintosh`(G 批) 互指；展示语义归关系层。",
+      "fields": [
+        {
+          "name": "date",
+          "value": "1900年秋天",
+          "span": "L459",
+          "claim": "源文给出时间。",
+          "scope": "basic_fact",
+          "quote": "1900年秋天举办的第八届分离派展览"
+        },
+        {
+          "name": "location",
+          "value": "维也纳",
+          "span": "L459",
+          "claim": "源文给出地点。",
+          "scope": "entity_identity_only",
+          "quote": "分离派展览"
+        },
+        {
+          "name": "participants",
+          "value": "麦耶-格拉非的现代之家、阿什比的英国手工艺协会、凡·德·维尔德、格拉斯哥四人的苏格兰屋",
+          "span": "L459",
+          "claim": "源文给出参展方。",
+          "scope": "source_claim",
+          "quote": "这次展品包括来自于麦耶-格拉非以巴黎为基础的商店“现代之家”（La Maison Moderne）的物品"
+        },
+        {
+          "name": "associated_works",
+          "value": "苏格兰屋（Scottish Room）的室内设计",
+          "span": "L459",
+          "claim": "源文给出展品。",
+          "scope": "source_claim",
+          "quote": "和“格拉斯哥四人”的“苏格兰屋”（Scottish Room）"
+        },
+        {
+          "name": "academic_significance",
+          "value": "明确为分离派展览而设计的苏格兰屋室内强烈影响了现代维也纳家具和设计的方向",
+          "span": "L459",
+          "claim": "源文给出影响。",
+          "scope": "interpretive_claim",
+          "quote": "明确为“分离派”展览而设计的“苏格兰屋”里的室内设计则强烈影响了现代维也纳家 具和设计的方向"
+        },
+        {
+          "name": "outcome_boundary",
+          "value": "源文未给展期起讫与完整展品目录",
+          "span": "L459",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "1900年秋天举办的第八届分离派展览"
+        }
+      ]
+    },
+    {
+      "slug": "scottish-room",
+      "candidate_id": "scottish-room-work",
+      "type": "work",
+      "title": "苏格兰屋",
+      "name_en": "Scottish Room",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L459",
+      "location": "第12章，`## 奥地利`第三段",
+      "sentence_summary": "格拉斯哥四人为 1900 年第八届分离派展览设计的室内：白墙、麦金托什家具、玛格丽特·麦克唐纳拉长的女性人物嵌板。",
+      "description_zh": "源文记「明确为『分离派』展览而设计的『苏格兰屋』（Scottish Room）里的室内设计则强烈影响了现代维也纳家具和设计的方向。麦金托什创作了有着白色的墙和他自己家具的茶馆室内设计。墙上的嵌板以玛格丽特·麦克唐纳拉长的女性人物为特色」，维也纳批评家称其装饰「以一种精神诉求做出来的」。[S1，L459]",
+      "description_en": "Scottish Room, the Glasgow Four's interior at the 1900 Secession exhibition, with white walls, Mackintosh furniture and Macdonald's elongated female figures.",
+      "source_context": "格拉斯哥风格进入维也纳的关键展品；影响现代维也纳家具方向。",
+      "gaps": "源文未给展品尺寸与现存状况；设计语义归关系层。",
+      "confidence": "high",
+      "relations_note": "设计者 `charles-rennie-mackintosh`/`margaret-macdonald`(G 批)、展览 `secession-8th-exhibition-1900` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Scottish Room",
+          "span": "L459",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "“苏格兰屋”（Scottish Room）"
+        },
+        {
+          "name": "visual_features",
+          "value": "白色的墙、麦金托什自己的家具；墙上嵌板以玛格丽特·麦克唐纳拉长的女性人物为特色",
+          "span": "L459",
+          "claim": "源文给出形式特征。",
+          "scope": "source_claim",
+          "quote": "麦金托什创作了有着白色的墙和他自己家具的茶馆室内设计"
+        },
+        {
+          "name": "design_analysis",
+          "value": "维也纳批评家称房子的装饰是『以一种精神诉求做出来的』",
+          "span": "L459",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "房子的装饰是“以一种精神诉求做出来的”"
+        },
+        {
+          "name": "academic_significance",
+          "value": "明确为分离派展览而设计的室内强烈影响了现代维也纳家具和设计的方向",
+          "span": "L459",
+          "claim": "源文给出影响。",
+          "scope": "interpretive_claim",
+          "quote": "明确为“分离派”展览而设计的“苏格兰屋”里的室内设计则强烈影响了现代维也纳家 具和设计的方向"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给展品尺寸与现存状况",
+          "span": "L459",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "苏格兰屋"
+        }
+      ]
+    },
+    {
+      "slug": "kunstgewerbeschule",
+      "candidate_id": "kunstgewerbeschule-institution",
+      "type": "institution",
+      "title": "应用艺术学院",
+      "name_en": "Kunstgewerbeschule",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L461",
+      "location": "第12章，`## 奥地利`第四段",
+      "sentence_summary": "维也纳的应用艺术学院；1900 年霍夫曼与穆萨任教授，与学生以简洁现代风格生产玻璃、陶瓷和金属制品。",
+      "description_zh": "源文记「到1900年，霍夫曼和穆萨两人被任命为应用艺术学院（Kunstgewerbeschule）的教授，在这里，他们和他们的学生开始用一种简洁的现代风格生产玻璃、陶瓷和金属制品」。[S1，L461]",
+      "description_en": "Kunstgewerbeschule in Vienna, where Hoffmann and Moser became professors in 1900 and produced simple modern wares with their students.",
+      "source_context": "维也纳现代设计的教育与生产结合体；培养『家庭中的维也纳艺术』小组成员。",
+      "gaps": "源文未给成立年、校址与完整课程表。",
+      "confidence": "medium",
+      "relations_note": "教授 `joseph-hofmann`/`koloman-moser`、学生小组 `wiener-kunst-im-hause` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Kunstgewerbeschule",
+          "span": "L461",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Kunstgewerbeschule"
+        },
+        {
+          "name": "name_zh",
+          "value": "应用艺术学院",
+          "span": "L461",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "应用艺术学院"
+        },
+        {
+          "name": "institution_type",
+          "value": "应用艺术学院",
+          "span": "L461",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "应用艺术学院"
+        },
+        {
+          "name": "historical_context",
+          "value": "1900 年霍夫曼与穆萨被任命为教授；师生用简洁现代风格生产玻璃、陶瓷和金属制品",
+          "span": "L461",
+          "claim": "源文给出事件。",
+          "scope": "source_claim",
+          "quote": "到1900年，霍夫曼和穆萨两人被任命为应用艺术学院（Kunstgewerbeschule）的教授"
+        },
+        {
+          "name": "academic_significance",
+          "value": "为『家庭中的维也纳艺术』小组培养成员，进而影响维也纳工作室的想法",
+          "span": "L463",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "1902年，霍夫曼和穆萨教过的10个学生， 男女各半，组成了一个名为“家庭中的维也纳艺术”（Wiener Kunst im Hause）的小组"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成立年、校址与完整课程表",
+          "span": "L461",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "应用艺术学院"
+        }
+      ]
+    },
+    {
+      "slug": "wiener-kunst-im-hause",
+      "candidate_id": "wiener-kunst-im-hause-institution",
+      "type": "institution",
+      "title": "家庭中的维也纳艺术",
+      "name_en": "Wiener Kunst im Hause",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L463",
+      "location": "第12章，`## 奥地利`第五段",
+      "sentence_summary": "1902 年由霍夫曼与穆萨教过的 10 名学生（男女各半）组成，创作在不同展览中展出的一体化室内设计。",
+      "description_zh": "源文记「1902年，霍夫曼和穆萨教过的10个学生， 男女各半，组成了一个名为『家庭中的维也纳艺术』（Wiener Kunst im Hause）的小组，创造出在不同展览中展出的一体化室内设计。男性成员组织房间并设计家具，女性成员……因为设计小毯子、亚麻制品、瓷器和银器受到了更多关注」。[S1，L463]",
+      "description_en": "Wiener Kunst im Hause, a 1902 group of ten students of Hoffmann and Moser producing integrated interiors.",
+      "source_context": "维也纳工作室的前身；性别分工的展览小组。",
+      "gaps": "源文未给展览清单与解散年；『10个学生， 男女各半』有版面空格，照录。",
+      "confidence": "high",
+      "relations_note": "与 `kunstgewerbeschule`、`joseph-hofmann`、`koloman-moser`、`wiener-werkstatte`、女性成员卡互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Wiener Kunst im Hause",
+          "span": "L463",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Wiener Kunst im Hause"
+        },
+        {
+          "name": "name_zh",
+          "value": "家庭中的维也纳艺术",
+          "span": "L463",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "家庭中的维也纳艺术"
+        },
+        {
+          "name": "founding_year",
+          "value": "1902年",
+          "span": "L463",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "1902年"
+        },
+        {
+          "name": "functions",
+          "value": "由霍夫曼与穆萨教过的 10 名学生（男女各半）组成，创作在不同展览中展出的一体化室内设计",
+          "span": "L463",
+          "claim": "源文给出性质。",
+          "scope": "source_claim",
+          "quote": "霍夫曼和穆萨教过的10个学生， 男女各半，组成了一个名为“家庭中的维也纳艺术”（Wiener Kunst im Hause）的小组"
+        },
+        {
+          "name": "business_practice",
+          "value": "男性成员组织房间并设计家具，女性成员设计小毯子、亚麻制品、瓷器和银器并受更多关注",
+          "span": "L463",
+          "claim": "源文给出分工。",
+          "scope": "source_claim",
+          "quote": "男性成员组织房间并设计家具，女性成员"
+        },
+        {
+          "name": "historical_context",
+          "value": "其摆设良好的家庭样板间很有可能应归功于维也纳工作室的想法",
+          "span": "L463",
+          "claim": "源文给出与工作室的关系。",
+          "scope": "interpretive_claim",
+          "quote": "维纳·昆斯特·艾姆·豪斯（Wiener Kunst im Hause）做的摆设良好的家庭样板间很有可能应该归功于“维也纳工作室”（Wiener Werkstätte）的想法"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给展览清单与解散年；『10个学生， 男女各半』版面空格照录",
+          "span": "L463",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "10个学生， 男女各半"
+        }
+      ]
+    },
+    {
+      "slug": "else-unger",
+      "candidate_id": "else-unger-person",
+      "type": "person",
+      "title": "埃尔斯·昂格尔",
+      "name_en": "Else Unger",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L463",
+      "location": "第12章，`## 奥地利`第五段",
+      "sentence_summary": "1873—卒年不详，『家庭中的维也纳艺术』女性成员，设计小毯子、亚麻制品、瓷器和银器。",
+      "description_zh": "源文记「女性成员，如埃尔斯·昂格尔（Else Unger, 1873—卒年不详）……因为设计小毯子、亚麻制品、瓷器和银器受到了更多关注」。[S1，L463]",
+      "description_en": "Else Unger (1873–?), woman member of Wiener Kunst im Hause, designer of small carpets, linens, porcelain and silver.",
+      "source_context": "维也纳女性设计师群体成员；卒年源文未给。",
+      "gaps": "源文未给卒年与具体作品名，不代补。",
+      "confidence": "medium",
+      "relations_note": "与 `wiener-kunst-im-hause` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Else Unger",
+          "span": "L463",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Else Unger, 1873—卒年不详"
+        },
+        {
+          "name": "birth_death",
+          "value": "1873—卒年不详",
+          "span": "L463",
+          "claim": "源文给出；卒年未给不代补。",
+          "scope": "basic_fact",
+          "quote": "1873—卒年不详"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师",
+          "span": "L463",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "女性成员"
+        },
+        {
+          "name": "major_contributions",
+          "value": "家庭中的维也纳艺术女性成员，设计小毯子、亚麻制品、瓷器和银器",
+          "span": "L463",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "因为设计小毯子、亚麻制品、瓷器和银器受到了更多关注"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给卒年与具体作品名，不代补",
+          "span": "L463",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "埃尔斯·昂格尔"
+        }
+      ]
+    },
+    {
+      "slug": "gisela-falke-von-lilienstein",
+      "candidate_id": "gisela-falke-von-lilienstein-person",
+      "type": "person",
+      "title": "季思拉·付科·凡·利林斯顿",
+      "name_en": "Gisela Falke von Lilienstein",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L463",
+      "location": "第12章，`## 奥地利`第五段",
+      "sentence_summary": "1871—卒年不详，『家庭中的维也纳艺术』女性成员，设计小毯子、亚麻制品、瓷器和银器。",
+      "description_zh": "源文记「季思拉·付科·凡·利林斯顿（Gisela Falke von Lilienstein, 1871—卒年不详）」为女性成员之一。[S1，L463]",
+      "description_en": "Gisela Falke von Lilienstein (1871–?), woman member of Wiener Kunst im Hause.",
+      "source_context": "维也纳女性设计师群体成员；卒年源文未给。",
+      "gaps": "源文未给卒年与具体作品名，不代补。",
+      "confidence": "medium",
+      "relations_note": "与 `wiener-kunst-im-hause` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Gisela Falke von Lilienstein",
+          "span": "L463",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Gisela Falke von Lilienstein, 1871—卒年不详"
+        },
+        {
+          "name": "birth_death",
+          "value": "1871—卒年不详",
+          "span": "L463",
+          "claim": "源文给出；卒年未给不代补。",
+          "scope": "basic_fact",
+          "quote": "1871—卒年不详"
+        },
+        {
+          "name": "major_contributions",
+          "value": "家庭中的维也纳艺术女性成员，设计小毯子、亚麻制品、瓷器和银器",
+          "span": "L463",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "因为设计小毯子、亚麻制品、瓷器和银器受到了更多关注"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给卒年与具体作品名，不代补",
+          "span": "L463",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "季思拉·付科·凡·利林斯顿"
+        }
+      ]
+    },
+    {
+      "slug": "jutta-sika",
+      "candidate_id": "jutta-sika-person",
+      "type": "person",
+      "title": "朱塔·斯卡",
+      "name_en": "Jutta Sika",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L463",
+      "location": "第12章，`## 奥地利`第五段",
+      "sentence_summary": "1877—1944 年，『家庭中的维也纳艺术』女性成员，设计小毯子、亚麻制品、瓷器和银器。",
+      "description_zh": "源文记「朱塔·斯卡（Jutta Sika, 1877—1944年）」为女性成员之一。[S1，L463]",
+      "description_en": "Jutta Sika (1877–1944), woman member of Wiener Kunst im Hause.",
+      "source_context": "维也纳女性设计师群体成员。",
+      "gaps": "源文未给具体作品名。",
+      "confidence": "medium",
+      "relations_note": "与 `wiener-kunst-im-hause` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Jutta Sika",
+          "span": "L463",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Jutta Sika, 1877—1944年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1877—1944年",
+          "span": "L463",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1877—1944年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "家庭中的维也纳艺术女性成员，设计小毯子、亚麻制品、瓷器和银器",
+          "span": "L463",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "因为设计小毯子、亚麻制品、瓷器和银器受到了更多关注"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品名",
+          "span": "L463",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "朱塔·斯卡"
+        }
+      ]
+    },
+    {
+      "slug": "terese-trethan",
+      "candidate_id": "terese-trethan-person",
+      "type": "person",
+      "title": "特罗斯·苔森",
+      "name_en": "Terese Trethan",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L463",
+      "location": "第12章，`## 奥地利`第五段",
+      "sentence_summary": "1879—1957 年，『家庭中的维也纳艺术』女性成员，设计小毯子、亚麻制品、瓷器和银器。",
+      "description_zh": "源文记「特罗斯·苔森（Terese Trethan, 1879—1957年）」为女性成员之一。[S1，L463]",
+      "description_en": "Terese Trethan (1879–1957), woman member of Wiener Kunst im Hause.",
+      "source_context": "维也纳女性设计师群体成员。",
+      "gaps": "源文未给具体作品名。",
+      "confidence": "medium",
+      "relations_note": "与 `wiener-kunst-im-hause` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Terese Trethan",
+          "span": "L463",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Terese Trethan, 1879—1957年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1879—1957年",
+          "span": "L463",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1879—1957年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "家庭中的维也纳艺术女性成员，设计小毯子、亚麻制品、瓷器和银器",
+          "span": "L463",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "因为设计小毯子、亚麻制品、瓷器和银器受到了更多关注"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品名",
+          "span": "L463",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "特罗斯·苔森"
+        }
+      ]
+    },
+    {
+      "slug": "marietta-peyfuss",
+      "candidate_id": "marietta-peyfuss-person",
+      "type": "person",
+      "title": "玛丽塔·裴福思",
+      "name_en": "Marietta Peyfuss",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L463",
+      "location": "第12章，`## 奥地利`第五段",
+      "sentence_summary": "生卒年不详，『家庭中的维也纳艺术』女性成员，设计小毯子、亚麻制品、瓷器和银器。",
+      "description_zh": "源文记「玛丽塔·裴福思（Marietta Peyfuss，生卒年不详）」为女性成员之一。[S1，L463]",
+      "description_en": "Marietta Peyfuss (dates unknown), woman member of Wiener Kunst im Hause.",
+      "source_context": "维也纳女性设计师群体成员；生卒年源文未给。",
+      "gaps": "源文未给生卒年与具体作品名，不代补。",
+      "confidence": "medium",
+      "relations_note": "与 `wiener-kunst-im-hause` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Marietta Peyfuss",
+          "span": "L463",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Marietta Peyfuss，生卒年不详"
+        },
+        {
+          "name": "birth_death",
+          "value": "生卒年不详",
+          "span": "L463",
+          "claim": "源文给出；不代补。",
+          "scope": "basic_fact",
+          "quote": "生卒年不详"
+        },
+        {
+          "name": "major_contributions",
+          "value": "家庭中的维也纳艺术女性成员，设计小毯子、亚麻制品、瓷器和银器",
+          "span": "L463",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "因为设计小毯子、亚麻制品、瓷器和银器受到了更多关注"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年与具体作品名，不代补",
+          "span": "L463",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "玛丽塔·裴福思"
+        }
+      ]
+    },
+    {
+      "slug": "wiener-werkstatte",
+      "candidate_id": "wiener-werkstatte-institution",
+      "type": "institution",
+      "title": "维也纳工作室",
+      "name_en": "Wiener Werkstätte",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L463、L473、L514、L516",
+      "location": "第12章，`## 奥地利`第五段及后续",
+      "sentence_summary": "1903 年由霍夫曼、穆萨与富有顾客威尔恩多佛创建；不反对机器但保护工匠范畴，专为富有维也纳文化精英设计优雅家居物品。",
+      "description_zh": "源文记「由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建。尽管『维也纳工作室』受到了慕尼黑的『工作室联合会』以及英国艺术与手工艺运动的影响，但它在某些方面不同于这两者。霍夫曼和穆萨并不反对机器本身，但他们试图保护工匠的范畴而没有像『工作室联合会』指导者所乐于做的那样全面接受机器」，且「更少谈及为大众生产美，转而专心于为他们的富有客户——不断进取的维也纳文化精英设计优雅的家居物品」。[S1，L463]",
+      "description_en": "Wiener Werkstätte, founded 1903 by Hoffmann, Moser and Fritz Wärndorfer; producing elegant objects for wealthy Viennese clients.",
+      "source_context": "维也纳现代设计的核心工坊；与慕尼黑工作室联合会、英国艺术与手工艺对照。",
+      "gaps": "源文未给解散年与完整产品目录。",
+      "confidence": "high",
+      "relations_note": "创办者 `joseph-hofmann`/`koloman-moser`/`fritz-waerndorfer`、前身 `wiener-kunst-im-hause`、影响源 `vereinigte-werkstatten`(K 批) 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Wiener Werkstätte",
+          "span": "L463",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Wiener Werkstätte"
+        },
+        {
+          "name": "name_zh",
+          "value": "维也纳工作室",
+          "span": "L463",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "维也纳工作室"
+        },
+        {
+          "name": "founding_year",
+          "value": "1903年",
+          "span": "L463",
+          "claim": "源文给出创建年。",
+          "scope": "basic_fact",
+          "quote": "于1903年创建"
+        },
+        {
+          "name": "functions",
+          "value": "由霍夫曼、穆萨与富有顾客威尔恩多佛创建，生产书籍装帧、纺织品、皮革制品、家具、金属制品、搪瓷、珠宝和服装",
+          "span": "L473",
+          "claim": "源文给出创建与产品；创办语义归关系层；引文在 L473，『工 作室』版面空格照录。",
+          "scope": "source_claim",
+          "quote": "工 作室的产品包括书籍装帧、纺织品、皮革制品、家具、金属制品、搪瓷、珠宝和服装"
+        },
+        {
+          "name": "business_practice",
+          "value": "不反对机器本身但保护工匠范畴，未像工作室联合会那样全面接受机器；少谈为大众生产美，专为富有维也纳文化精英设计优雅家居物品",
+          "span": "L463",
+          "claim": "源文给出经营理念。",
+          "scope": "source_claim",
+          "quote": "他们也比英国先行者更少谈及为大众生产美，转而专心于为他们的富有客户——不断进取的维也纳文化精英设计优雅的家居物品"
+        },
+        {
+          "name": "historical_context",
+          "value": "受慕尼黑工作室联合会与英国艺术与手工艺运动影响，但有别于两者；早期霍夫曼与穆萨为艺术指导，雇用约 100 名工人含 37 名大师",
+          "span": "L463",
+          "claim": "源文给出背景与规模。",
+          "scope": "source_claim",
+          "quote": "尽管“维也纳工作室”受到了慕尼黑的“工作室联合会”以及英国艺术与手工艺运动的影响，但它在某些方面不同于这两者"
+        },
+        {
+          "name": "academic_significance",
+          "value": "1905 年工作室日程称其成立是为了提供『一个任何拉斯金和威廉莫里斯的信徒都将受到欢迎的安静的中心』",
+          "span": "L463",
+          "claim": "源文给出理念表述。",
+          "scope": "source_claim",
+          "quote": "一个任何拉斯金和威廉莫里斯的信徒都将受到欢迎的安静的中心"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给解散年与完整产品目录",
+          "span": "L463",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "维也纳工作室"
+        }
+      ]
+    },
+    {
+      "slug": "fritz-waerndorfer",
+      "candidate_id": "fritz-waerndorfer-person",
+      "type": "person",
+      "title": "弗里茨·威尔恩多佛",
+      "name_en": "Fritz Wärndorfer",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L463",
+      "location": "第12章，`## 奥地利`第五段",
+      "sentence_summary": "1868—1939 年富有顾客，与霍夫曼、穆萨于 1903 年共创维也纳工作室。",
+      "description_zh": "源文记「由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建」。[S1，L463]",
+      "description_en": "Fritz Wärndorfer (1868–1939), wealthy patron who co-founded the Wiener Werkstätte with Hoffmann and Moser.",
+      "source_context": "维也纳工作室的富有顾客与共创者；委托语义归关系层。",
+      "gaps": "源文未给其商业背景与完整履历。",
+      "confidence": "medium",
+      "relations_note": "与 `wiener-werkstatte`、`joseph-hofmann`、`koloman-moser` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Fritz Wärndorfer",
+          "span": "L463",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Fritz Wärndorfer, 1868—1939年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1868—1939年",
+          "span": "L463",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1868—1939年"
+        },
+        {
+          "name": "occupation",
+          "value": "富有顾客（资助人）",
+          "span": "L463",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "他们的富有顾客"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与霍夫曼、穆萨于 1903 年共创维也纳工作室",
+          "span": "L463",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给商业背景与完整履历",
+          "span": "L463",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "弗里茨·威尔恩多佛"
+        }
+      ]
+    }
+  ]
+}

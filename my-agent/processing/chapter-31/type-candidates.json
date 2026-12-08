@@ -1,0 +1,749 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch31/full.md",
+  "source_sha256": "2C59AA31933FCF97FF5F1A1B23DE7434BBFA98A3FAE3F96BB98E71593250C2F5",
+  "source_line_count": 1233,
+  "note": "第 13 章：10 类共 37 张卡（term 37）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L359 # FIRST AUSTRALIAN EXHIBITION OF WOMEN'S WORK.",
+    "L490 # WALKABOUT AUSTRALIA AND THE SOUTH SEAS"
+  ],
+  "candidates": [
+    {
+      "id": "ch31-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 3,
+          "line_end": 5,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 31 章「简介」小节（源文 L3）。（来源：L3—L5；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-01.md"
+    },
+    {
+      "id": "ch31-section-02-term",
+      "label": "加拿大",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 加拿大",
+          "line_start": 7,
+          "line_end": 9,
+          "anchor": "## · 加拿大"
+        }
+      ],
+      "decision_note": "第 31 章「加拿大」小节（源文 L7）。（来源：L7—L9；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-02.md"
+    },
+    {
+      "id": "ch31-section-03-term",
+      "label": "家具和国内商品",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 家具和国内商品",
+          "line_start": 21,
+          "line_end": 23,
+          "anchor": "## 家具和国内商品"
+        }
+      ],
+      "decision_note": "第 31 章「家具和国内商品」小节（源文 L21）。（来源：L21—L23；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-03.md"
+    },
+    {
+      "id": "ch31-section-04-term",
+      "label": "魁北克：家具、装饰艺术和工艺",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 魁北克：家具、装饰艺术和工艺",
+          "line_start": 39,
+          "line_end": 39,
+          "anchor": "## 魁北克：家具、装饰艺术和工艺"
+        }
+      ],
+      "decision_note": "第 31 章「魁北克：家具、装饰艺术和工艺」小节（源文 L39）。（来源：L39—L39；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-04.md"
+    },
+    {
+      "id": "ch31-section-05-term",
+      "label": "让·马利·高夫雷和家具学院",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 让·马利·高夫雷和家具学院",
+          "line_start": 41,
+          "line_end": 43,
+          "anchor": "## 让·马利·高夫雷和家具学院"
+        }
+      ],
+      "decision_note": "第 31 章「让·马利·高夫雷和家具学院」小节（源文 L41）。（来源：L41—L43；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-05.md"
+    },
+    {
+      "id": "ch31-section-06-term",
+      "label": "魁北克工艺品复兴",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 魁北克工艺品复兴",
+          "line_start": 59,
+          "line_end": 61,
+          "anchor": "## 魁北克工艺品复兴"
+        }
+      ],
+      "decision_note": "第 31 章「魁北克工艺品复兴」小节（源文 L59）。（来源：L59—L61；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-06.md"
+    },
+    {
+      "id": "ch31-section-07-term",
+      "label": "全国工艺品运动",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 全国工艺品运动",
+          "line_start": 73,
+          "line_end": 75,
+          "anchor": "## 全国工艺品运动"
+        }
+      ],
+      "decision_note": "第 31 章「全国工艺品运动」小节（源文 L73）。（来源：L73—L75；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-07.md"
+    },
+    {
+      "id": "ch31-section-08-term",
+      "label": "农具设备",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 农具设备",
+          "line_start": 107,
+          "line_end": 109,
+          "anchor": "## 农具设备"
+        }
+      ],
+      "decision_note": "第 31 章「农具设备」小节（源文 L107）。（来源：L107—L109；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-08.md"
+    },
+    {
+      "id": "ch31-section-09-term",
+      "label": "交通工具",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 交通工具",
+          "line_start": 119,
+          "line_end": 121,
+          "anchor": "## 交通工具"
+        }
+      ],
+      "decision_note": "第 31 章「交通工具」小节（源文 L119）。（来源：L119—L121；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-09.md"
+    },
+    {
+      "id": "ch31-section-10-term",
+      "label": "展示设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 展示设计",
+          "line_start": 169,
+          "line_end": 171,
+          "anchor": "## 展示设计"
+        }
+      ],
+      "decision_note": "第 31 章「展示设计」小节（源文 L169）。（来源：L169—L171；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-10.md"
+    },
+    {
+      "id": "ch31-section-11-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 179,
+          "line_end": 181,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 31 章「平面设计」小节（源文 L179）。（来源：L179—L181；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-11.md"
+    },
+    {
+      "id": "ch31-section-12-term",
+      "label": "商业艺术和书籍设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 商业艺术和书籍设计",
+          "line_start": 191,
+          "line_end": 193,
+          "anchor": "## 商业艺术和书籍设计"
+        }
+      ],
+      "decision_note": "第 31 章「商业艺术和书籍设计」小节（源文 L191）。（来源：L191—L193；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-12.md"
+    },
+    {
+      "id": "ch31-section-13-term",
+      "label": "澳大利亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·澳大利亚",
+          "line_start": 253,
+          "line_end": 255,
+          "anchor": "## ·澳大利亚"
+        }
+      ],
+      "decision_note": "第 31 章「澳大利亚」小节（源文 L253）。（来源：L253—L255；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-13.md"
+    },
+    {
+      "id": "ch31-section-14-term",
+      "label": "政府行业推广",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 政府行业推广",
+          "line_start": 263,
+          "line_end": 265,
+          "anchor": "## 政府行业推广"
+        }
+      ],
+      "decision_note": "第 31 章「政府行业推广」小节（源文 L263）。（来源：L263—L265；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-14.md"
+    },
+    {
+      "id": "ch31-section-15-term",
+      "label": "运输",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 运输",
+          "line_start": 319,
+          "line_end": 321,
+          "anchor": "## 运输"
+        }
+      ],
+      "decision_note": "第 31 章「运输」小节（源文 L319）。（来源：L319—L321；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-15.md"
+    },
+    {
+      "id": "ch31-section-16-term",
+      "label": "家居空间设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 家居空间设计",
+          "line_start": 348,
+          "line_end": 348,
+          "anchor": "## 家居空间设计"
+        }
+      ],
+      "decision_note": "第 31 章「家居空间设计」小节（源文 L348）。（来源：L348—L348；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-16.md"
+    },
+    {
+      "id": "ch31-section-17-term",
+      "label": "艺术与工艺",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术与工艺",
+          "line_start": 350,
+          "line_end": 352,
+          "anchor": "## 艺术与工艺"
+        }
+      ],
+      "decision_note": "第 31 章「艺术与工艺」小节（源文 L350）。（来源：L350—L352；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-17.md"
+    },
+    {
+      "id": "ch31-section-18-term",
+      "label": "家用设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 家用设计",
+          "line_start": 371,
+          "line_end": 373,
+          "anchor": "## 家用设计"
+        }
+      ],
+      "decision_note": "第 31 章「家用设计」小节（源文 L371）。（来源：L371—L373；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-18.md"
+    },
+    {
+      "id": "ch31-section-19-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 402,
+          "line_end": 406,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 31 章「平面设计」小节（源文 L402）。（来源：L402—L406；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-19.md"
+    },
+    {
+      "id": "ch31-section-20-term",
+      "label": "商标和包装",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 商标和包装",
+          "line_start": 449,
+          "line_end": 451,
+          "anchor": "## 商标和包装"
+        }
+      ],
+      "decision_note": "第 31 章「商标和包装」小节（源文 L449）。（来源：L449—L451；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-20.md"
+    },
+    {
+      "id": "ch31-section-21-term",
+      "label": "旅游图片",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 旅游图片",
+          "line_start": 468,
+          "line_end": 470,
+          "anchor": "## 旅游图片"
+        }
+      ],
+      "decision_note": "第 31 章「旅游图片」小节（源文 L468）。（来源：L468—L470；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-21.md"
+    },
+    {
+      "id": "ch31-section-22-term",
+      "label": "杂志和书籍",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志和书籍",
+          "line_start": 503,
+          "line_end": 505,
+          "anchor": "## 杂志和书籍"
+        }
+      ],
+      "decision_note": "第 31 章「杂志和书籍」小节（源文 L503）。（来源：L503—L505；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-22.md"
+    },
+    {
+      "id": "ch31-section-23-term",
+      "label": "平面设计的出现",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计的出现",
+          "line_start": 546,
+          "line_end": 548,
+          "anchor": "## 平面设计的出现"
+        }
+      ],
+      "decision_note": "第 31 章「平面设计的出现」小节（源文 L546）。（来源：L546—L548；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-23.md"
+    },
+    {
+      "id": "ch31-section-24-term",
+      "label": "展览馆",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 展览馆",
+          "line_start": 558,
+          "line_end": 560,
+          "anchor": "## 展览馆"
+        }
+      ],
+      "decision_note": "第 31 章「展览馆」小节（源文 L558）。（来源：L558—L560；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-24.md"
+    },
+    {
+      "id": "ch31-section-25-term",
+      "label": "新西兰",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 新西兰",
+          "line_start": 583,
+          "line_end": 585,
+          "anchor": "## · 新西兰"
+        }
+      ],
+      "decision_note": "第 31 章「新西兰」小节（源文 L583）。（来源：L583—L585；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-25.md"
+    },
+    {
+      "id": "ch31-section-26-term",
+      "label": "从艺术和手工业到原始工业",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 从艺术和手工业到原始工业",
+          "line_start": 595,
+          "line_end": 597,
+          "anchor": "## 从艺术和手工业到原始工业"
+        }
+      ],
+      "decision_note": "第 31 章「从艺术和手工业到原始工业」小节（源文 L595）。（来源：L595—L597；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-26.md"
+    },
+    {
+      "id": "ch31-section-27-term",
+      "label": "(604) 平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## (604) 平面设计",
+          "line_start": 656,
+          "line_end": 656,
+          "anchor": "## (604) 平面设计"
+        }
+      ],
+      "decision_note": "第 31 章「(604) 平面设计」小节（源文 L656）。（来源：L656—L656；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-27.md"
+    },
+    {
+      "id": "ch31-section-28-term",
+      "label": "杂志、报纸和图书出版",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志、报纸和图书出版",
+          "line_start": 658,
+          "line_end": 660,
+          "anchor": "## 杂志、报纸和图书出版"
+        }
+      ],
+      "decision_note": "第 31 章「杂志、报纸和图书出版」小节（源文 L658）。（来源：L658—L660；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-28.md"
+    },
+    {
+      "id": "ch31-section-29-term",
+      "label": "海报、广告和宣传活动",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 海报、广告和宣传活动",
+          "line_start": 674,
+          "line_end": 676,
+          "anchor": "## 海报、广告和宣传活动"
+        }
+      ],
+      "decision_note": "第 31 章「海报、广告和宣传活动」小节（源文 L674）。（来源：L674—L676；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-29.md"
+    },
+    {
+      "id": "ch31-section-30-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 703,
+          "line_end": 703,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 31 章「参考文献」小节（源文 L703）。（来源：L703—L703；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-30.md"
+    },
+    {
+      "id": "ch31-section-31-term",
+      "label": "参考文章",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 参考文章",
+          "line_start": 705,
+          "line_end": 707,
+          "anchor": "## 参考文章"
+        }
+      ],
+      "decision_note": "第 31 章「参考文章」小节（源文 L705）。（来源：L705—L707；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-31.md"
+    },
+    {
+      "id": "ch31-section-32-term",
+      "label": "图书",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 图书",
+          "line_start": 719,
+          "line_end": 719,
+          "anchor": "## 图书"
+        }
+      ],
+      "decision_note": "第 31 章「图书」小节（源文 L719）。（来源：L719—L719；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-32.md"
+    },
+    {
+      "id": "ch31-section-33-term",
+      "label": "加拿大",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 加拿大",
+          "line_start": 721,
+          "line_end": 725,
+          "anchor": "## 加拿大"
+        }
+      ],
+      "decision_note": "第 31 章「加拿大」小节（源文 L721）。（来源：L721—L725；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-33.md"
+    },
+    {
+      "id": "ch31-section-34-term",
+      "label": "澳大利亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 澳大利亚",
+          "line_start": 935,
+          "line_end": 939,
+          "anchor": "## 澳大利亚"
+        }
+      ],
+      "decision_note": "第 31 章「澳大利亚」小节（源文 L935）。（来源：L935—L939；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-34.md"
+    },
+    {
+      "id": "ch31-section-35-term",
+      "label": "新西兰",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 新西兰",
+          "line_start": 1164,
+          "line_end": 1166,
+          "anchor": "## 新西兰"
+        }
+      ],
+      "decision_note": "第 31 章「新西兰」小节（源文 L1164）。（来源：L1164—L1166；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-35.md"
+    },
+    {
+      "id": "ch31-section-36-term",
+      "label": "著作章节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 1186,
+          "line_end": 1188,
+          "anchor": "## 著作章节"
+        }
+      ],
+      "decision_note": "第 31 章「著作章节」小节（源文 L1186）。（来源：L1186—L1188；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-36.md"
+    },
+    {
+      "id": "ch31-section-37-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 1225,
+          "line_end": 1227,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 31 章「论文」小节（源文 L1225）。（来源：L1225—L1227；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch31-section-37.md"
+    }
+  ]
+}

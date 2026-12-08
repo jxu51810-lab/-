@@ -1,0 +1,1621 @@
+{
+  "batch": "ch10-b",
+  "cards": [
+    {
+      "slug": "philip-webb",
+      "candidate_id": "philip-webb-person",
+      "type": "person",
+      "title": "菲利普·韦伯",
+      "name_en": "Philip Webb",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L43、L57、L84、L100、L102",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第二、四、九、十二段",
+      "sentence_summary": "英国建筑师（1831—1915），1859 年为莫里斯设计红屋；商行的主要家具设计者，约 1866 年设计「莫里斯椅」，并为绿色餐厅与彩绘玻璃承担设计。",
+      "description_zh": "菲利普·韦伯（1831—1915 年）是建筑师，在斯特里特的事务所与莫里斯相识，后成为莫里斯的密友。1859 年他在伦敦南部为莫里斯设计了第一处私人住所「红屋」。商行成立后，彩绘玻璃由他先规划窗户，并绘画动物、字母以及纹章的细部；绿色餐厅中，他与莫里斯为木制品和灰泥选择蓝绿二色，并为墙面设置猎犬追逐野兔的重复性设计；商行大部分家具设计也由他与后来的乔治·杰克完成，约 1866 年设计的可调后背扶手椅即所谓「莫里斯椅」。[S1，L43、L57、L84、L100、L102]",
+      "description_en": "Philip Webb (1831–1915), an architect, met Morris at Street's office and became a close friend. In 1859 he designed Red House for Morris in south London. For the firm he planned the stained-glass windows and drew the animals, letters and heraldry; in the Green Dining Room he and Morris chose the blue and green for the woodwork and plaster and set a repeating frieze of hounds chasing hares; most of the firm's furniture was designed by him and later George Jack, including the adjustable-back armchair of c. 1866 known as the Morris chair.",
+      "source_context": "韦伯是莫里斯商行技术侧的核心：建筑、彩绘玻璃、家具三条线都落到他身上。",
+      "gaps": "源文未给其建筑作品清单、与莫里斯的合作年限与事务所名；「莫里斯椅」的设计年份带「约」字。",
+      "confidence": "high",
+      "relations_note": "「为莫里斯设计红屋」「设计莫里斯椅」「设计绿色餐厅墙面」均属 `creation`（人→作品），可建边（direct）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Philip Webb",
+          "span": "L43",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "菲利普·韦伯（Philip Webb, 1831—1915 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1831—1915",
+          "span": "L43",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1831—1915 年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L240",
+          "claim": "源文称其为「建筑师」，此处与莱斯比并列。",
+          "scope": "basic_fact",
+          "quote": "还有建筑师威廉·理查德·莱斯比"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1859 年设计红屋；商行主要家具设计者；绿色餐厅墙面与彩绘玻璃设计",
+          "span": "L43",
+          "claim": "源文给出设计事项。",
+          "scope": "source_claim",
+          "quote": "并于 1859 年在伦敦南部为莫里斯设计了第一处私人住所"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "莫里斯－马歇尔－福克纳公司（商行）",
+          "span": "L100",
+          "claim": "源文给出家具设计关系。",
+          "scope": "source_claim",
+          "quote": "商行的大部分家具设计是由菲利普·韦伯"
+        },
+        {
+          "name": "representative_works",
+          "value": "红屋（1859）；莫里斯椅（约 1866）",
+          "span": "L102",
+          "claim": "源文给出两件作品的年份或归属。",
+          "scope": "source_claim",
+          "quote": "由菲利普·韦伯约1866年设计"
+        }
+      ]
+    },
+    {
+      "slug": "red-house",
+      "candidate_id": "red-house-work",
+      "type": "work",
+      "title": "红屋",
+      "name_en": "Red House",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L43、L45",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第二段与图 10.01 图注",
+      "sentence_summary": "韦伯 1859 年为莫里斯在伦敦南部贝克斯利希斯设计的住宅，朴素红砖建造，避免过度装饰，为英国家庭建筑指出新方向。",
+      "description_zh": "红屋是菲利普·韦伯 1859 年在伦敦南部为莫里斯与新婚妻子珍妮设计的私人住所。它采用朴素的红砖建造，避免过度装饰；朴实无华的设计包括巨大的橡木楼梯、红瓷砖大厅和大砖砌烟囱，这为帮助英国家庭建筑脱离当时主流时代风格指出了新方向。红屋也为莫里斯与他的拉斐尔前派朋友提供了按自己品位设计简单定制家具的机会，这次经历促成了两年后商行的成立。[S1，L43、L45]",
+      "description_en": "Red House was designed by Philip Webb in 1859 for Morris and his bride Jane in south London. Built plainly in red brick and avoiding over-decoration, it has a great oak staircase, a red-tiled hall and large brick chimneys, and pointed British domestic architecture away from the prevailing style. It also let Morris and his Pre-Raphaelite friends design simple furniture to their own taste, an experience that led two years later to the firm.",
+      "source_context": "红屋在源文中是「住宅—家具—商行」三件事的连接点。",
+      "gaps": "源文未给建筑面积、房间数、造价与现存状态；图注给出地点「贝克斯利希斯」，正文只写「伦敦南部」。",
+      "confidence": "high",
+      "relations_note": "韦伯→红屋属 `creation`（direct），建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "红屋",
+          "span": "L43",
+          "claim": "源文给中文名，未给英文原名。",
+          "scope": "entity_identity_only",
+          "quote": "第一处私人住所"
+        },
+        {
+          "name": "year",
+          "value": "1859",
+          "span": "L43",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "并于 1859 年在伦敦南部"
+        },
+        {
+          "name": "material_medium",
+          "value": "朴素的红砖",
+          "span": "L45",
+          "claim": "源文给出主要材料。",
+          "scope": "source_claim",
+          "quote": "采用朴素的红砖进行建造，避免了过度装饰"
+        },
+        {
+          "name": "visual_features",
+          "value": "巨大的橡木楼梯、红瓷砖大厅和大砖砌烟囱",
+          "span": "L45",
+          "claim": "源文列出室内要素。",
+          "scope": "source_claim",
+          "quote": "它朴实无华的设计包括巨大的橡木楼梯、红瓷砖大厅和大砖砌烟囱"
+        },
+        {
+          "name": "current_location",
+          "value": "伦敦南部贝克斯利希斯",
+          "span": "L53",
+          "claim": "图注给出地点。",
+          "scope": "basic_fact",
+          "quote": "菲利普·韦伯，红屋，贝克斯利希斯，1859 年"
+        },
+        {
+          "name": "design_analysis",
+          "value": "为英国家庭建筑脱离当时主流时代风格指出了新方向",
+          "span": "L45",
+          "claim": "源文给出建筑史评价。",
+          "scope": "interpretive_claim",
+          "quote": "这为帮助英国家庭建筑脱离当时主流时代风格指出了新方向"
+        }
+      ]
+    },
+    {
+      "slug": "morris-marshall-faulkner",
+      "candidate_id": "morris-marshall-faulkner-institution",
+      "type": "institution",
+      "title": "莫里斯－马歇尔－福克纳公司（商行）",
+      "name_en": "Morris, Marshall, Faulkner and Co.",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L45、L47、L57、L63、L86",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第二至九段",
+      "sentence_summary": "1861 年由莫里斯等人成立、通称「商行」的装饰艺术公司；业务含彩绘玻璃、家具、室内、壁纸、织物、挂毯与刺绣，1875 年归莫里斯独有后更名。",
+      "description_zh": "莫里斯－马歇尔－福克纳公司一般被称作「商行」，由红屋的经历促成，成立于 1859 年之后两年（即 1861 年）。成员除几位主要负责人外，还包括伯恩·琼斯与韦伯；罗塞蒂与马多克斯·布朗也加入。招股说明声称英国在装饰艺术上几乎没有明显成功，公司成员将「承担任何种类的装饰、壁画或者其他的」制作。头几年许多业务是私人委托的彩绘玻璃、家具和室内设计，彩绘玻璃最成功；1867 年获得南肯辛顿博物馆绿色餐厅的装饰委托；1875 年莫里斯成为唯一所有人，公司更名莫里斯公司。[S1，L45、L47、L57、L63、L86]",
+      "description_en": "Morris, Marshall, Faulkner and Co., generally called 'the Firm', was founded two years after Red House (i.e. 1861). Its members included Burne-Jones and Webb alongside the principals, and Rossetti and Madox Brown joined. Its prospectus claimed that Britain had shown little success in decorative art and offered to undertake 'any species of decoration, mural or otherwise'. Early business was largely private commissions for stained glass, furniture and interiors, stained glass proving the most successful; in 1867 it won the Green Dining Room at the South Kensington Museum; in 1875 Morris became sole owner and renamed it Morris & Co.",
+      "source_context": "商行是本章的组织核心，几乎每一节的人物都在此交汇；1875 年的更名是组织史的分水岭。",
+      "gaps": "源文未给成立的确切日期、股本、合伙协议与各合伙人的出资比例；「1861」是由「1859 年红屋」+「两年后」推得，非源文明写。",
+      "confidence": "medium",
+      "relations_note": "「莫里斯创办商行」属创办机构缺口；「伯恩·琼斯/韦伯/罗塞蒂加入」属成员关系（`member_of`），但源文未给正式身份，只写「加入」，不硬凑边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Morris, Marshall, Faulkner and Co.",
+          "span": "L45",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Morris, Marshall, Faulkner and Co.）"
+        },
+        {
+          "name": "name_zh",
+          "value": "莫里斯－马歇尔－福克纳公司",
+          "span": "L45",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "莫里斯－马歇尔－福克纳公司"
+        },
+        {
+          "name": "institution_type",
+          "value": "装饰艺术公司",
+          "span": "L45",
+          "claim": "源文称其为「公司」，通称「商行」。",
+          "scope": "basic_fact",
+          "quote": "这家公司一般也被称作"
+        },
+        {
+          "name": "founding_year",
+          "value": "1861（据 L45「两年后」由红屋 1859 年推得，源文未明写）",
+          "span": "L45",
+          "claim": "源文只写「两年后」，年份为推算并已注明。",
+          "scope": "source_claim",
+          "quote": "这次经历促使两年后"
+        },
+        {
+          "name": "functions",
+          "value": "彩绘玻璃、家具、室内装饰、壁纸、织物、挂毯与刺绣的设计与生产",
+          "span": "L57",
+          "claim": "源文列举业务。",
+          "scope": "source_claim",
+          "quote": "商行头几年的许多业务是私人委托的彩绘玻璃、家具和室内设计"
+        },
+        {
+          "name": "associated_persons",
+          "value": "莫里斯、马歇尔、福克纳、伯恩·琼斯、韦伯、罗塞蒂、马多克斯·布朗",
+          "span": "L47",
+          "claim": "源文列出成员。",
+          "scope": "source_claim",
+          "quote": "还包括爱德华·伯恩－琼斯和菲利普·韦伯"
+        },
+        {
+          "name": "products",
+          "value": "彩绘玻璃、家具、壁纸、印花棉布、挂毯、刺绣",
+          "span": "L57",
+          "claim": "源文分类给出产品。",
+          "scope": "source_claim",
+          "quote": "起初，彩绘玻璃被证明是他们最成功的业务"
+        }
+      ]
+    },
+    {
+      "slug": "morris-and-co",
+      "candidate_id": "morris-and-co-institution",
+      "type": "institution",
+      "title": "莫里斯公司",
+      "name_en": "Morris & Co.",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L86、L88、L90、L94、L98",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第八至十一段",
+      "sentence_summary": "1875 年莫里斯成为商行唯一所有人后改名的公司；维持彩绘玻璃与室内业务，并越来越多地为批量化生产而设计。",
+      "description_zh": "1875 年，莫里斯成为商行的唯一所有人，公司更名为「莫里斯公司」（Morris & Co.）。它依然维持单次性的彩绘玻璃和室内业务，并越来越多地为批量化生产而设计。莫里斯在此时期的特殊技能是设计图案，创作了超过 70 件壁纸、印花棉布与纺织布料；壁纸雕版外包给杰弗里公司印制，织物则与斯塔福德郡的托马斯·瓦德合作，1881 年迁入莫顿修道院后开始印制自己的印花棉布。[S1，L86、L88、L90、L94]",
+      "description_en": "In 1875 Morris became sole owner and the firm was renamed Morris & Co. It kept its one-off stained glass and interior work while designing increasingly for batch production. Morris's particular skill was pattern: over seventy designs for wallpaper, chintzes and textiles, with wallpaper blocks subcontracted to Jeffrey and Co. and fabric printing developed with Thomas Wardle of Staffordshire; after the 1881 move to Merton Abbey the firm printed its own chintzes.",
+      "source_context": "莫里斯公司阶段的关键词是「批量化」：与商行早期的私人委托形成对照。",
+      "gaps": "源文未给更名的法律形式、股权与存续年限；「超过 70 件」为约数，无清单。",
+      "confidence": "high",
+      "relations_note": "本卡为莫里斯商行的后身，两卡在 `aliases`/文字中互指；不建机构沿革边（KDS 无对应谓词）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Morris & Co.",
+          "span": "L86",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Morris &"
+        },
+        {
+          "name": "name_zh",
+          "value": "莫里斯公司",
+          "span": "L86",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "莫里斯公司"
+        },
+        {
+          "name": "institution_type",
+          "value": "装饰艺术公司",
+          "span": "L86",
+          "claim": "源文称「公司」。",
+          "scope": "basic_fact",
+          "quote": "商会被更名为"
+        },
+        {
+          "name": "founding_year",
+          "value": "1875（更名之年）",
+          "span": "L86",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1875年，莫里斯成为商会的唯一所有人"
+        },
+        {
+          "name": "functions",
+          "value": "单次性彩绘玻璃与室内业务；批量化生产的图案设计（壁纸、印花棉布、纺织布料）",
+          "span": "L88",
+          "claim": "源文给出业务重心。",
+          "scope": "source_claim",
+          "quote": "该公司依然维持单次性的彩绘玻璃和室内业务，并越来越多地为批量化生产而设计"
+        },
+        {
+          "name": "products",
+          "value": "壁纸、印花棉布（chintzes）、纺织布料、挂毯、地毯、刺绣",
+          "span": "L88",
+          "claim": "源文列出产品类别。",
+          "scope": "source_claim",
+          "quote": "包括壁纸、棉织品［又被称作印花棉布（chintzes）］以及纺织布料"
+        },
+        {
+          "name": "associated_persons",
+          "value": "莫里斯（所有人）；韦伯、乔治·杰克（家具）；戴勒（花卉图案）；梅·莫里斯（刺绣）",
+          "span": "L100",
+          "claim": "源文给出分工。",
+          "scope": "source_claim",
+          "quote": "商行的大部分家具设计是由菲利普·韦伯"
+        }
+      ]
+    },
+    {
+      "slug": "green-dining-room",
+      "candidate_id": "green-dining-room-work",
+      "type": "work",
+      "title": "绿色餐厅（威廉·莫里斯之屋）",
+      "name_en": "Green Dining Room",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L63、L84",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第七、九段与图 10.03 图注",
+      "sentence_summary": "1867 年商行为南肯辛顿博物馆装饰的餐厅，后称「威廉·莫里斯之屋」；蓝绿木作、猎犬逐兔檐口饰带、黄道十二宫嵌板与彩绘玻璃。",
+      "description_zh": "绿色餐厅是商行 1867 年获得的最重要委托之一：为南肯辛顿博物馆作装饰，后来被称作「威廉·莫里斯之屋」。莫里斯与韦伯为木制品和灰泥选择蓝色与绿色；韦伯为墙面设置重复性设计，明亮檐口饰带上是猎犬追逐野兔的画面；视平线高度环绕房间的是一系列绘有树和挂果枝条的嵌板，伯恩·琼斯绘制的黄道十二宫嵌板点缀其间，他还设计了大量绘有被动物和花包围的穿长袍人物的彩绘玻璃。[S1，L63、L84]",
+      "description_en": "The Green Dining Room, later called the William Morris Room, was one of the firm's most important commissions, won in 1867 for the South Kensington Museum. Morris and Webb chose blue and green for the woodwork and plaster; Webb set a repeating wall design with a bright frieze of hounds chasing hares; at eye level ran panels of trees and fruiting branches interspersed with Burne-Jones's zodiac panels, and he designed much stained glass with robed figures among animals and flowers.",
+      "source_context": "该餐厅是商行早期综合能力的展示：家具、彩绘玻璃、墙面装饰同时出现。",
+      "gaps": "源文未给房间尺寸、现存状态与委托金额；「尚不清楚亨利·科尔是不是那个批准该委托的人」。",
+      "confidence": "high",
+      "relations_note": "商行→绿色餐厅属 `creation`（机构→作品）；韦伯/伯恩·琼斯的单件设计属 `creation`。机构作主语的 `creation` 在谓词表中 domain 是否允许需核，若不支持则只记 `relations_note`。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "绿色餐厅",
+          "span": "L63",
+          "claim": "源文给出中文名与英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Green Dining Room）"
+        },
+        {
+          "name": "aliases",
+          "value": "威廉·莫里斯之屋",
+          "span": "L84",
+          "claim": "源文给出后来的称呼。",
+          "scope": "entity_identity_only",
+          "quote": "它后来被称作"
+        },
+        {
+          "name": "year",
+          "value": "1867",
+          "span": "L63",
+          "claim": "源文给出委托年份。",
+          "scope": "basic_fact",
+          "quote": "1867年，商会获得了它最重要委托中的一项"
+        },
+        {
+          "name": "visual_features",
+          "value": "蓝绿木作与灰泥、猎犬逐兔檐口饰带、树与挂果枝条嵌板、黄道十二宫嵌板",
+          "span": "L84",
+          "claim": "源文逐项描述。",
+          "scope": "source_claim",
+          "quote": "莫里斯和韦伯为房间里的木制品和灰泥选择了蓝色和绿色"
+        }
+      ]
+    },
+    {
+      "slug": "william-de-morgan",
+      "candidate_id": "william-de-morgan-person",
+      "type": "person",
+      "title": "威廉·德·摩根",
+      "name_en": "William de Morgan",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L57",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第四段",
+      "sentence_summary": "英国陶艺家（1839—1917），早期为商行做彩绘玻璃，后成为主要瓷砖供应商；复制波斯图案瓷砖几可乱真。",
+      "description_zh": "威廉·德·摩根（1839—1917 年）最初为商行从事彩绘玻璃工作，后来成为主要的瓷砖供应商。他对传统技术有浓厚兴趣，所复制出的波斯图案瓷砖与原作相比难以分辨。[S1，L57]",
+      "description_en": "William de Morgan (1839–1917) began by making stained glass for the firm and later became its principal tile supplier. Deeply interested in traditional techniques, he copied Persian designs so closely that his tiles were hard to tell from the originals.",
+      "source_context": "德·摩根代表商行供应链上「技术复原」的一支，与莫里斯的图案设计形成互补。",
+      "gaps": "源文未给其窑场地点、釉料配方与代表作清单；「难以分辨」为定性描述。",
+      "confidence": "high",
+      "relations_note": "「为商行做彩绘玻璃」属任职/供货关系，无谓词；「复制波斯图案」属 `creation` 但对象为纹样传统，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "William de Morgan",
+          "span": "L57",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（William de Morgan, 1839—1917年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1839—1917",
+          "span": "L57",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1839—1917年"
+        },
+        {
+          "name": "occupation",
+          "value": "陶艺家、瓷砖供应商",
+          "span": "L57",
+          "claim": "源文给出身份变化。",
+          "scope": "basic_fact",
+          "quote": "他后来成为主要的瓷砖供应商"
+        },
+        {
+          "name": "major_contributions",
+          "value": "复制波斯图案瓷砖，与原作相比难以分辨",
+          "span": "L57",
+          "claim": "源文给出技术特征。",
+          "scope": "source_claim",
+          "quote": "他所复制出的波斯图案（Persian designs）瓷砖与原作相比难以分辨"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "莫里斯－马歇尔－福克纳公司（商行，早期彩绘玻璃）",
+          "span": "L57",
+          "claim": "源文给出合作。",
+          "scope": "source_claim",
+          "quote": "最初为商行从事彩绘玻璃工作的人中有一个叫作威廉·德·摩根"
+        }
+      ]
+    },
+    {
+      "slug": "georgiana-burne-jones",
+      "candidate_id": "georgiana-burne-jones-person",
+      "type": "person",
+      "title": "乔治亚娜·伯恩-琼斯",
+      "name_en": "Georgiana Burne-Jones",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L59、L98",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第五、十一段",
+      "sentence_summary": "爱德华·伯恩-琼斯之妻（1840—1920），商行中少数女性设计者之一，专事绘画瓷砖，后为商行精英群体成员。",
+      "description_zh": "乔治亚娜·伯恩-琼斯（1840—1920 年）是爱德华·伯恩-琼斯的妻子，也是商行中少数几位女性之一：源文说明这些女性多与男性合伙人或设计师有亲缘关系。她专门从事绘画瓷砖。到莫里斯公司时期，她与梅·莫里斯、福克纳姊妹一起，成为活跃在商行精英群体中的女性；尽管她们所从事的工作在更宽泛的文化范畴里一般被看作女红。[S1，L59、L98]",
+      "description_en": "Georgiana Burne-Jones (1840–1920), Edward's wife, was one of the few women in the firm, who, the source notes, were mostly related to male partners or designers. She specialised in painted tiles. In the Morris & Co. years she belonged, with May Morris and the Faulkner sisters, to the firm's elite circle, though their work was generally classed as needlework.",
+      "source_context": "源文对女性在商行中的位置有明确限定：亲缘关系进入、工作被归为女红。",
+      "gaps": "源文未给其具体瓷砖作品、生卒年之外的生平与在商行的正式职务。",
+      "confidence": "high",
+      "relations_note": "「专事绘画瓷砖」属 `creation`（人→作品类），但无具体作品卡，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Georgiana Burne-Jones",
+          "span": "L59",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Georgiana Burne-Jones, 1840—1920年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1840—1920",
+          "span": "L59",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1840—1920年"
+        },
+        {
+          "name": "occupation",
+          "value": "瓷砖绘画者",
+          "span": "L59",
+          "claim": "源文写她「专门从事于绘画瓷砖」。",
+          "scope": "basic_fact",
+          "quote": "专门从事于绘画瓷砖的"
+        },
+        {
+          "name": "family",
+          "value": "爱德华·伯恩-琼斯之妻",
+          "span": "L59",
+          "claim": "源文给出亲属关系。",
+          "scope": "basic_fact",
+          "quote": "爱德华的妻子乔治亚娜·伯恩-琼斯"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "莫里斯－马歇尔－福克纳公司（商行）",
+          "span": "L98",
+          "claim": "源文写她属于商行精英群体。",
+          "scope": "source_claim",
+          "quote": "成为活跃在莫里斯商行精英群体的一部分"
+        }
+      ]
+    },
+    {
+      "slug": "lucy-faulkner",
+      "candidate_id": "lucy-faulkner-person",
+      "type": "person",
+      "title": "露西·福克纳",
+      "name_en": "Lucy Faulkner",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L59、L61",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第五、六段",
+      "sentence_summary": "查尔斯·福克纳之妹（1839—1910），商行瓷砖设计者，擅长在家庭或教会室内创造叙事性场景的人物形象瓷砖。",
+      "description_zh": "露西·福克纳（1839—1910 年）是莫里斯的合伙人查尔斯·福克纳的妹妹。她擅长在家庭或教会室内创造叙事性场景的人物形象瓷砖。源文把她与凯特·福克纳并列为商行中少数女性设计者，并说明她们的进入与男性合伙人或设计师有亲缘关系。[S1，L59、L61]",
+      "description_en": "Lucy Faulkner (1839–1910), sister of Morris's partner Charles Faulkner, specialised in tiles with figures in narrative scenes for domestic and church interiors. The source lists her with Kate Faulkner among the firm's few women designers, noting their family ties to male partners.",
+      "source_context": "福克纳姊妹是商行瓷砖图案的主要作者，源文对二人分工有清楚区分：露西做人物叙事，凯特做可重复图案。",
+      "gaps": "源文未给其具体作品名、教育背景与在商行的年限；姓名在 L59 被版面切断（「露西·福克纳（Lucy」/「Faulkner）」）。",
+      "confidence": "high",
+      "relations_note": "「设计人物形象瓷砖」属 `creation`，但无具体作品卡，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Lucy Faulkner",
+          "span": "L59",
+          "claim": "源文姓名被版面切断：L59 作「露西（Lucy」、L61 作「Faulkner）」，两行拼合。",
+          "scope": "entity_identity_only",
+          "quote": "（Lucy, 1839—1910年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1839—1910",
+          "span": "L59",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "露西（Lucy, 1839—1910年）"
+        },
+        {
+          "name": "occupation",
+          "value": "瓷砖设计者",
+          "span": "L61",
+          "claim": "源文给出专长。",
+          "scope": "basic_fact",
+          "quote": "擅长于在家庭或教会室内创造叙事性场景的人物形象瓷砖"
+        },
+        {
+          "name": "family",
+          "value": "查尔斯·福克纳之妹；凯特·福克纳之姊",
+          "span": "L59",
+          "claim": "源文给出亲属关系。",
+          "scope": "basic_fact",
+          "quote": "莫里斯的合伙人查尔斯·福克纳（Charles Faulkner, 1833—1892年）的妹妹"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "莫里斯－马歇尔－福克纳公司（商行）",
+          "span": "L59",
+          "claim": "源文写她属于商行设计者。",
+          "scope": "source_claim",
+          "quote": "商行的设计师大部分为男性，很少的几个女性也与男性合伙人或设计师有着亲缘关系"
+        }
+      ]
+    },
+    {
+      "slug": "kate-faulkner",
+      "candidate_id": "kate-faulkner-person",
+      "type": "person",
+      "title": "凯特·福克纳",
+      "name_en": "Kate Faulkner",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L59、L61",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第五、六段与图 10.02 图注",
+      "sentence_summary": "查尔斯·福克纳之妹（1841—1898），商行图案瓷砖设计者，作品可重复用于房间或组合进家具；1880 年手绘牡丹图案。",
+      "description_zh": "凯特·福克纳（1841—1898 年）是查尔斯·福克纳的妹妹。她设计了大量图案瓷砖，这些图案可作为一种装饰设计重复运用于房间里，或者组合后融入家具。其中一种牡丹图案有着弯曲的茎和轻淡描绘的花朵，不像日本影响下的设计那么轻快，但比莫里斯繁缛重复的图案要明快得多；图 10.02 即她 1880 年的手绘牡丹图案。[S1，L59、L61、L69]",
+      "description_en": "Kate Faulkner (1841–1898), Charles's sister, designed numerous pattern tiles that could be repeated across a room or combined into furniture. One peony pattern, with curved stems and lightly drawn flowers, was less buoyant than Japanese-influenced designs but far lighter than Morris's dense repeats; figure 10.02 reproduces her hand-painted peony design of 1880.",
+      "source_context": "凯特的图案瓷砖是商行「可复制装饰」这条产品线的代表。",
+      "gaps": "源文未给其作品清单与在商行的年限；图注只给一件作品与年份。",
+      "confidence": "high",
+      "relations_note": "凯特→牡丹图案瓷砖属 `creation`（direct），可建边（作品有图注与年份）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Kate Faulkner",
+          "span": "L59",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "凯特·福克纳（Kate Faulkner, 1841—1898年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1841—1898",
+          "span": "L59",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1841—1898年"
+        },
+        {
+          "name": "occupation",
+          "value": "图案瓷砖设计者",
+          "span": "L61",
+          "claim": "源文给出专长。",
+          "scope": "basic_fact",
+          "quote": "凯特·福克纳则设计了大量图案瓷砖"
+        },
+        {
+          "name": "major_contributions",
+          "value": "图案可重复用于房间或组合进家具；牡丹图案介于日本影响的轻快与莫里斯的繁缛之间",
+          "span": "L61",
+          "claim": "源文给出设计特征与比较。",
+          "scope": "source_claim",
+          "quote": "它们可以作为一种装饰设计重复运用于房间里，或者组合后融入到家具中"
+        },
+        {
+          "name": "representative_works",
+          "value": "手绘牡丹图案（1880）",
+          "span": "L69",
+          "claim": "图注给出作品与年份。",
+          "scope": "basic_fact",
+          "quote": "图10.02：凯特·福克纳，手绘牡丹图案，1880年"
+        }
+      ]
+    },
+    {
+      "slug": "charles-faulkner",
+      "candidate_id": "charles-faulkner-person",
+      "type": "person",
+      "title": "查尔斯·福克纳",
+      "name_en": "Charles Faulkner",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L59",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第五段",
+      "sentence_summary": "莫里斯的合伙人（1833—1892），商行名称中的「福克纳」；其妹露西与凯特均为商行瓷砖设计者。",
+      "description_zh": "查尔斯·福克纳（1833—1892 年）是莫里斯的合伙人，商行名称「莫里斯－马歇尔－福克纳公司」中的第三位即其姓氏。源文只在此处提到他，作用是为两位妹妹露西与凯特的位置作说明。[S1，L59]",
+      "description_en": "Charles Faulkner (1833–1892) was Morris's partner and the 'Faulkner' of Morris, Marshall, Faulkner and Co. The source mentions him only here, to explain the position of his sisters Lucy and Kate.",
+      "source_context": "源文对查尔斯本人无独立叙述，其卡片的存在理由是商行名称与两位女性设计者的亲属关系。",
+      "gaps": "源文未给其职责、教育背景与在商行的具体贡献；除生卒年与合伙人身份外无其他事实。",
+      "confidence": "medium",
+      "relations_note": "「合伙人」属成员关系（`member_of`），但无机构成员名册，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Charles Faulkner",
+          "span": "L59",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Charles Faulkner, 1833—1892年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1833—1892",
+          "span": "L59",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1833—1892年"
+        },
+        {
+          "name": "occupation",
+          "value": "商行合伙人",
+          "span": "L59",
+          "claim": "源文称其为「莫里斯的合伙人」。",
+          "scope": "basic_fact",
+          "quote": "莫里斯的合伙人查尔斯·福克纳"
+        },
+        {
+          "name": "family",
+          "value": "露西·福克纳与凯特·福克纳之兄",
+          "span": "L59",
+          "claim": "源文以「妹妹」标明关系。",
+          "scope": "basic_fact",
+          "quote": "的妹妹露西（Lucy, 1839—1910年）和凯特·福克纳（Kate Faulkner, 1841—1898年）"
+        }
+      ]
+    },
+    {
+      "slug": "warrington-taylor",
+      "candidate_id": "warrington-taylor-person",
+      "type": "person",
+      "title": "沃灵顿·泰勒",
+      "name_en": "Warrington Taylor",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L63",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第七段",
+      "sentence_summary": "商行经理（生卒年不详），莫里斯任命后显著改善了公司的商业行为，包括佣金定价与人力资源管理。",
+      "description_zh": "沃灵顿·泰勒（生卒年不详）在商行迁到伦敦后被莫里斯任命为经理，由此显著改善了公司的商业行为，这既表现在佣金的价格机制方面，又表现在人力资源管理方面。源文只给他这一项事迹，未给其出身与任期。[S1，L63、L82]",
+      "description_en": "Warrington Taylor (dates unknown) was appointed manager by Morris after the firm moved to London, and markedly improved its business conduct, both in commission pricing and in personnel management. This is the only deed the source records for him.",
+      "source_context": "泰勒是商行从「艺术家合伙」转向「可运转的企业」的关键行政角色。",
+      "gaps": "源文未给其生卒年（明写「生卒年不详」）、任期与前任；「佣金的价格机制」的具体做法未述。",
+      "confidence": "medium",
+      "relations_note": "「被任命为经理」属任职/受雇缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Warrington Taylor",
+          "span": "L63",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Warrington Taylor，生卒年不详）"
+        },
+        {
+          "name": "birth_death",
+          "value": "生卒年不详",
+          "span": "L63",
+          "claim": "源文明确标注。",
+          "scope": "basic_fact",
+          "quote": "生卒年不详"
+        },
+        {
+          "name": "occupation",
+          "value": "商行经理",
+          "span": "L63",
+          "claim": "源文给出职务。",
+          "scope": "basic_fact",
+          "quote": "莫里斯任命沃灵顿·泰勒（Warrington Taylor，生卒年不详）为商会经理"
+        },
+        {
+          "name": "major_contributions",
+          "value": "改善佣金定价与人力资源管理",
+          "span": "L82",
+          "claim": "源文在跨图注后的续句给出两项改善。",
+          "scope": "source_claim",
+          "quote": "制方面又表现在人力资源管理方面"
+        }
+      ]
+    },
+    {
+      "slug": "trellis-wallpaper",
+      "candidate_id": "trellis-wallpaper-work",
+      "type": "work",
+      "title": "「格子」壁纸",
+      "name_en": "Trellis",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L88",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第八段",
+      "sentence_summary": "莫里斯的第一件壁纸图案，描绘开花的植物与蓝色背景上的木格子缠绕；韦伯在设计中画了与之融合的小鸟。",
+      "description_zh": "「格子」（Trellis）是莫里斯的第一件壁纸图案：一株开花的植物与蓝色背景上的一个木格子缠绕在一起。在这件作品上，合作人韦伯承担的工作是画了一些与设计相融合的小鸟（彩图 30）。[S1，L88]",
+      "description_en": "Trellis was Morris's first wallpaper design: a flowering plant entwined with a wooden trellis against a blue ground. Webb's contribution was to paint small birds integrated into the design (plate 30).",
+      "source_context": "源文以「格子」与「莨苕」对举，说明莫里斯图案从疏到密的变化。",
+      "gaps": "源文未给设计年份、印制公司与版数；彩图 30 未附。",
+      "confidence": "high",
+      "relations_note": "莫里斯→格子壁纸（`creation`，direct）；韦伯画小鸟属合作，可记为 `creation` 但源文只写「承担的工作是画了」，属 direct 的合作片段，建边可能重复，故只记 `relations_note`。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Trellis",
+          "span": "L88",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Trellis）"
+        },
+        {
+          "name": "visual_features",
+          "value": "开花的植物与蓝色背景上的木格子缠绕；韦伯画了与设计相融合的小鸟",
+          "span": "L88",
+          "claim": "源文描述构图与分工。",
+          "scope": "source_claim",
+          "quote": "描绘的是一株开花的植物与蓝色背景上的一个木格子缠绕在一起"
+        },
+        {
+          "name": "design_analysis",
+          "value": "莫里斯的第一件壁纸图案，与其后期繁密风格形成起点",
+          "span": "L88",
+          "claim": "源文以「第一件」定位。",
+          "scope": "source_claim",
+          "quote": "他的第一件壁纸图案"
+        }
+      ]
+    },
+    {
+      "slug": "acanthus-wallpaper",
+      "candidate_id": "acanthus-wallpaper-work",
+      "type": "work",
+      "title": "「莨苕」壁纸",
+      "name_en": "Acanthus",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L88",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第八段",
+      "sentence_summary": "莫里斯 1875 年的壁纸图案，缠绕的茂密叶子不留透气空间，代表其后期繁缛风格。",
+      "description_zh": "「莨苕」（Acanthus, 1875 年）是莫里斯后期的壁纸设计，描绘缠绕的茂密叶子，没有给主纹留下任何可以透气的空间。源文用它对照「格子」的疏朗，说明莫里斯的设计随图案制作技术提升而变得更为丰富和繁缛。[S1，L88]",
+      "description_en": "Acanthus (1875) is a late Morris wallpaper: dense, entwining foliage that leaves the main motif no room to breathe. The source uses it to contrast with Trellis and to show how Morris's designs grew richer and denser as his pattern-making technique improved.",
+      "source_context": "该作品是源文判断莫里斯「仍属维多利亚风格」的物证：拥挤形式、不留透气余地。",
+      "gaps": "源文未给印制公司与版数；「没有给主纹留下任何可以透气的空间」为形式判断。",
+      "confidence": "high",
+      "relations_note": "莫里斯→莨苕壁纸属 `creation`（direct），建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Acanthus",
+          "span": "L88",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Acanthus, 1875年）"
+        },
+        {
+          "name": "year",
+          "value": "1875",
+          "span": "L88",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1875年"
+        },
+        {
+          "name": "visual_features",
+          "value": "缠绕的茂密叶子，没有给主纹留下透气的空间",
+          "span": "L88",
+          "claim": "源文描述构图密度。",
+          "scope": "source_claim",
+          "quote": "描绘的是缠绕的茂密叶子，没有给主纹留下任何可以透气的空间"
+        },
+        {
+          "name": "design_analysis",
+          "value": "代表莫里斯后期更丰富、更繁缛的图案风格",
+          "span": "L88",
+          "claim": "源文给出风格演变判断。",
+          "scope": "interpretive_claim",
+          "quote": "莫里斯的设计变得更为丰富和繁缛"
+        }
+      ]
+    },
+    {
+      "slug": "evenlode-chintz",
+      "candidate_id": "evenlode-chintz-work",
+      "type": "work",
+      "title": "埃文洛德印花棉布",
+      "name_en": "Evenlode",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L94",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十段",
+      "sentence_summary": "莫里斯 1883 年设计的最丰富的印花棉布图案之一，旋转的花朵与缠绕的叶子，在莫顿修道院印制。",
+      "description_zh": "埃文洛德（Evenlode）印花棉布设计于 1883 年，是莫里斯所设计出来的最丰富的图案之一，有着旋转的花朵和缠绕的叶子。1881 年商行迁到莫顿修道院后，莫里斯开始在那里印制自己的印花棉布，这件作品属于该阶段。[S1，L94]",
+      "description_en": "Evenlode, designed in 1883, is among Morris's richest patterns, with swirling flowers and entwining leaves. It belongs to the Merton Abbey phase, after the 1881 move, when Morris began printing his own chintzes.",
+      "source_context": "该作品是莫顿修道院时期「设计—印染—织造」一体化的产物。",
+      "gaps": "源文未给尺寸、版数与现藏地；「最丰富的图案之一」为评价。",
+      "confidence": "high",
+      "relations_note": "莫里斯→埃文洛德属 `creation`（direct），建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Evenlode",
+          "span": "L94",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "埃文洛德（Evenlode）印花棉布"
+        },
+        {
+          "name": "year",
+          "value": "1883",
+          "span": "L94",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "设计于1883年的埃文洛德"
+        },
+        {
+          "name": "material_medium",
+          "value": "印花棉布",
+          "span": "L94",
+          "claim": "源文给出材质。",
+          "scope": "basic_fact",
+          "quote": "印花棉布"
+        },
+        {
+          "name": "visual_features",
+          "value": "旋转的花朵和缠绕的叶子",
+          "span": "L94",
+          "claim": "源文描述纹样。",
+          "scope": "source_claim",
+          "quote": "有着旋转的花朵和缠绕 的叶子"
+        }
+      ]
+    },
+    {
+      "slug": "jeffrey-and-co",
+      "candidate_id": "jeffrey-and-co-institution",
+      "type": "institution",
+      "title": "杰弗里公司",
+      "name_en": "Jeffrey and Co.",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L90、L136、L270",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第八段；`## ·世纪行会`第四段；`## ·利伯提公司`第六段",
+      "sentence_summary": "英国壁纸印制公司，承接莫里斯壁纸的雕版印制，也为世纪行会与利伯提供货。",
+      "description_zh": "杰弗里公司是一家非常成功的壁纸印制公司。莫里斯把自己的壁纸雕版从图纸中分割出来，外包给杰弗里公司印制；该公司生产了大量由艺术与手工艺设计师设计的图案，另一些图案来自与新艺术运动有关的风格。世纪行会的壁纸也由它生产，利伯提公司经营的壁纸同样来自该公司。[S1，L90、L136、L270]",
+      "description_en": "Jeffrey and Co. was a highly successful wallpaper printer. Morris subcontracted his wallpaper blocks to it; the firm printed many patterns by Arts and Crafts designers as well as others associated with Art Nouveau. The Century Guild's wallpapers were made there, and Liberty & Co. sold its papers.",
+      "source_context": "杰弗里公司是本章「设计者—制造商」分工的典型：设计在莫里斯，印制在杰弗里。",
+      "gaps": "源文未给公司成立年、所在地、规模与存续期；三处提及都只涉及其印制业务。",
+      "confidence": "medium",
+      "relations_note": "莫里斯→杰弗里属委托印制（无谓词）；机构→机构供货亦无谓词，只记 `relations_note`。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Jeffrey and Co.",
+          "span": "L90",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Jeffrey and Co.）"
+        },
+        {
+          "name": "name_zh",
+          "value": "杰弗里公司",
+          "span": "L90",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "杰弗里公司"
+        },
+        {
+          "name": "institution_type",
+          "value": "壁纸印制公司",
+          "span": "L90",
+          "claim": "源文称其为「非常成功的公司」，业务为印制壁纸。",
+          "scope": "basic_fact",
+          "quote": "这是一家非常成功的公司"
+        },
+        {
+          "name": "functions",
+          "value": "印制莫里斯与艺术与手工艺设计师的壁纸图案",
+          "span": "L90",
+          "claim": "源文给出业务。",
+          "scope": "source_claim",
+          "quote": "生产了大量由艺术与手工艺设计师设计的图案"
+        },
+        {
+          "name": "associated_persons",
+          "value": "威廉·莫里斯（外包雕版）；世纪行会；利伯提公司",
+          "span": "L90",
+          "claim": "源文给出三处业务关系。",
+          "scope": "source_claim",
+          "quote": "莫里斯将雕版从图纸中分割 出来外包给了杰弗里公司"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-wardle",
+      "candidate_id": "thomas-wardle-person",
+      "type": "person",
+      "title": "托马斯·瓦德",
+      "name_en": "Thomas Wardle",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L92",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第九段",
+      "sentence_summary": "斯塔福德郡的商业纺织印刷商（1831—1909），与莫里斯合作使其获得商业染料知识。",
+      "description_zh": "托马斯·瓦德（1831—1909 年）是斯塔福德郡的商业纺织印刷商，与莫里斯建立起密切的合作关系。与瓦德一起工作使莫里斯获得了关于商业染料的知识；1876 年莫里斯在伦敦建立了自己的印染工作室。[S1，L92]",
+      "description_en": "Thomas Wardle (1831–1909), a commercial textile printer in Staffordshire, worked closely with Morris and gave him his knowledge of commercial dyes; in 1876 Morris set up his own dye workshop in London.",
+      "source_context": "瓦德是莫里斯从「图案设计」进入「印染工艺」的引路人。",
+      "gaps": "源文未给其工厂名、合作起止年与具体技术内容。",
+      "confidence": "high",
+      "relations_note": "「合作」无对应谓词；不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Tomas Wardle",
+          "span": "L92",
+          "claim": "源文拼作 Tomas，通行拼写为 Thomas。",
+          "scope": "entity_identity_only",
+          "quote": "（Tomas Wardle, 1831—1909年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1831—1909",
+          "span": "L92",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1831—1909年"
+        },
+        {
+          "name": "occupation",
+          "value": "商业纺织印刷商",
+          "span": "L92",
+          "claim": "源文给出身份与地点。",
+          "scope": "basic_fact",
+          "quote": "商业纺织印刷商托马斯·瓦德"
+        },
+        {
+          "name": "major_contributions",
+          "value": "使莫里斯获得关于商业染料的知识",
+          "span": "L92",
+          "claim": "源文给出合作的知识转移。",
+          "scope": "source_claim",
+          "quote": "与瓦德一起工作使莫里斯获得了关于商业染料的知识"
+        }
+      ]
+    },
+    {
+      "slug": "merton-abbey",
+      "candidate_id": "merton-abbey-place",
+      "type": "place",
+      "title": "莫顿修道院",
+      "name_en": "Merton Abbey",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L94",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十段",
+      "sentence_summary": "萨里郡旺德尔河畔的老纺织品印刷厂，1881 年商行迁入，莫里斯在此印制印花棉布并设织机。",
+      "description_zh": "莫顿修道院是位于萨里郡、靠近旺德尔河的一处老纺织品印刷厂。1881 年商行搬到这里，莫里斯开始印制自己的印花棉布；他也在那里开始涉足编织，学会后把技术传授给雇员，安排织机生产挂毯、地毯以及悬挂在墙上的缎子。与商行的其他批量生产产品不同，编织工作室里的产品都是用手工完成的。[S1，L94]",
+      "description_en": "Merton Abbey was an old textile printing works in Surrey by the River Wandle. The firm moved there in 1881 and Morris began printing his own chintzes; he also took up weaving, then taught it to his employees and set up looms for tapestries, carpets and wall hangings. Unlike the firm's other batch products, the weaving workshop's output was entirely hand-made.",
+      "source_context": "莫顿修道院是莫里斯「手工生产」主张的落地场所，与外包给杰弗里的壁纸形成两条生产路径。",
+      "gaps": "源文未给建筑年代、面积、租金与厂区布局；「修道院」之名与实际宗教建筑的关系未述。",
+      "confidence": "high",
+      "relations_note": "商行→莫顿修道院属迁址（无谓词），不建边。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "莫顿修道院",
+          "span": "L94",
+          "claim": "源文给出中文名与英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Merton Abbey）"
+        },
+        {
+          "name": "place_type",
+          "value": "老纺织品印刷厂",
+          "span": "L94",
+          "claim": "源文界定其原用途。",
+          "scope": "basic_fact",
+          "quote": "一个位于萨里（Surrey）靠近旺德尔河（River Wandle）的老纺织品印刷厂"
+        },
+        {
+          "name": "country",
+          "value": "英国",
+          "span": "L94",
+          "claim": "源文给出萨里郡。",
+          "scope": "basic_fact",
+          "quote": "位于萨里（Surrey）"
+        },
+        {
+          "name": "historical_context",
+          "value": "1881 年商行迁入，莫里斯在此印制印花棉布并设织机生产挂毯、地毯与缎子",
+          "span": "L94",
+          "claim": "源文给出迁入年与生产内容。",
+          "scope": "source_claim",
+          "quote": "商行搬到了莫顿修道院（Merton Abbey）"
+        },
+        {
+          "name": "associated_persons",
+          "value": "威廉·莫里斯",
+          "span": "L94",
+          "claim": "源文写莫里斯在此工作。",
+          "scope": "source_claim",
+          "quote": "莫里斯开始印制他自己的印花棉布"
+        }
+      ]
+    },
+    {
+      "slug": "may-morris",
+      "candidate_id": "may-morris-person",
+      "type": "person",
+      "title": "梅·莫里斯",
+      "name_en": "May Morris",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L98",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十一段",
+      "sentence_summary": "莫里斯之女（1862—1938），负责公司刺绣工作室，成为该主题的首席专家。",
+      "description_zh": "梅·莫里斯（1862—1938 年）是莫里斯的女儿，负责公司的刺绣工作室，生产垫子套、床罩等零售与专门委托品。除指导了一些用于她家的刺绣设计外，她成为该主题的首席专家。源文把她与乔治亚娜·伯恩-琼斯、福克纳姊妹并列为商行精英群体中的活跃女性，同时指出她们的工作在更宽泛的文化范畴里一般被看作女红。[S1，L98]",
+      "description_en": "May Morris (1862–1938), Morris's daughter, ran the firm's embroidery workshop, producing cushion covers and bedcovers for sale and commission. Besides directing some designs for her own home, she became the leading expert in the field. The source places her with Georgiana Burne-Jones and the Faulkner sisters among the firm's active women, while noting their work was generally classed as needlework.",
+      "source_context": "梅·莫里斯是源文中少数被明确称为「首席专家」的女性，但仍被置于「女红」的文化分类下。",
+      "gaps": "源文未给其刺绣作品名、教育背景与在公司的正式职务。",
+      "confidence": "high",
+      "relations_note": "「负责刺绣工作室」属任职；「指导刺绣设计」属 `creation`，但无具体作品，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "May Morris",
+          "span": "L98",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（May, 1862—1938年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1862—1938",
+          "span": "L98",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1862—1938年"
+        },
+        {
+          "name": "occupation",
+          "value": "刺绣设计者、刺绣工作室负责人",
+          "span": "L98",
+          "claim": "源文给出职责。",
+          "scope": "basic_fact",
+          "quote": "这项工作由莫里斯的女儿梅"
+        },
+        {
+          "name": "family",
+          "value": "威廉·莫里斯之女",
+          "span": "L98",
+          "claim": "源文给出亲属关系。",
+          "scope": "basic_fact",
+          "quote": "莫里斯的女儿梅"
+        },
+        {
+          "name": "major_contributions",
+          "value": "负责公司刺绣工作室；成为刺绣主题的首席专家",
+          "span": "L98",
+          "claim": "源文给出专业地位。",
+          "scope": "source_claim",
+          "quote": "她成为该主题的首席专家"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "莫里斯公司（刺绣工作室）",
+          "span": "L98",
+          "claim": "源文给出所属。",
+          "scope": "source_claim",
+          "quote": "公司还有一个刺绣工作室"
+        }
+      ]
+    },
+    {
+      "slug": "john-henry-dearle",
+      "candidate_id": "john-henry-dearle-person",
+      "type": "person",
+      "title": "约翰·亨利·戴勒",
+      "name_en": "John Henry Dearle",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L96",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十段",
+      "sentence_summary": "莫里斯公司设计师（1860—1932），在圣杯挂毯项目中负责前景花卉与背景图案。",
+      "description_zh": "约翰·亨利·戴勒（1860—1932 年）在圣杯挂毯项目中负责前景花卉和背景图案。该项目由莫里斯设计、伯恩-琼斯负责纹章，是为富有的主顾威廉·达西在伦敦城外家中的餐厅所作的一套六件挂毯。[S1，L96]",
+      "description_en": "John Henry Dearle (1860–1932) was responsible for the foreground flowers and background patterns of the Holy Grail tapestries, designed by Morris with heraldry by Burne-Jones for the dining room of William D'Arcy's house outside London.",
+      "source_context": "戴勒在源文中只出现一次，但这一分工说明莫里斯公司的挂毯是三人协作的产物。",
+      "gaps": "源文未给其入职时间、职位与独立作品；仅此一处提及。",
+      "confidence": "medium",
+      "relations_note": "戴勒→圣杯挂毯（花卉与背景）属 `creation` 的合作片段；合作作品不宜拆成多边，故只记 `relations_note`。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "John Henry Dearle",
+          "span": "L96",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（John Henry Dearle, 1860—1932年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1860—1932",
+          "span": "L96",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1860—1932年"
+        },
+        {
+          "name": "occupation",
+          "value": "图案设计师",
+          "span": "L96",
+          "claim": "源文给出在项目中的分工。",
+          "scope": "basic_fact",
+          "quote": "负责前景花卉和背景图案"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "莫里斯公司",
+          "span": "L96",
+          "claim": "源文将其置于公司项目中。",
+          "scope": "source_claim",
+          "quote": "约翰·亨利·戴勒（John Henry Dearle, 1860—1932年）负责前景花卉和背景图案"
+        }
+      ]
+    },
+    {
+      "slug": "holy-grail-tapestry",
+      "candidate_id": "holy-grail-tapestry-work",
+      "type": "work",
+      "title": "圣杯挂毯组",
+      "name_en": "The Holy Grail tapestries",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L96",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十段与彩图 31",
+      "sentence_summary": "莫里斯设计、伯恩-琼斯绘纹章、戴勒作花卉背景的一套六件挂毯，描绘亚瑟王与寻找圣杯的传说，历时五年至 1890 年代初完成。",
+      "description_zh": "圣杯挂毯是一套六件挂毯，描绘亚瑟王及其寻找圣杯的传说。它受富有的主顾威廉·达西委托，为他伦敦城外家中的餐厅设计；莫里斯把伯恩-琼斯引入项目，由后者负责纹章设计，戴勒负责前景花卉与背景图案。这套挂毯花了长达五年时间，直到 19 世纪 90 年代初才完成。第一件是「圆桌骑士受奇异女的召唤寻找圣杯」，伯恩-琼斯在其中展现了对历史细节的细心关注，以及受早期意大利画家启发而来的造型与构图技巧（彩图 31）。[S1，L96]",
+      "description_en": "The Holy Grail tapestries are a set of six depicting King Arthur and the quest for the Grail. Commissioned by William D'Arcy for his dining room outside London, they were designed by Morris with Burne-Jones providing the heraldry and Dearle the foreground flowers and backgrounds. The set took five years and was finished only in the early 1890s; the first panel, 'The Knights of the Round Table Summoned to the Quest by the Strange Damsel', shows Burne-Jones's care for historical detail and his debt to early Italian painting (plate 31).",
+      "source_context": "该组挂毯是莫里斯公司「手工织造」产品线的顶点，也是源文唯一给出完整分工的协作作品。",
+      "gaps": "源文未给尺寸、经纬密度、现藏地与六件的完整题名；只给第一件题名与彩图编号。",
+      "confidence": "high",
+      "relations_note": "莫里斯→挂毯（设计）属 `creation`（direct）；伯恩-琼斯/戴勒为合作分工，不另建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "圣杯挂毯",
+          "span": "L96",
+          "claim": "源文未给英文总题，只给中文描述。",
+          "scope": "entity_identity_only",
+          "quote": "他设计过一套六件的挂毯"
+        },
+        {
+          "name": "date",
+          "value": "19 世纪 90 年代初完成（历时五年）",
+          "span": "L96",
+          "claim": "源文给完成时段与工期。",
+          "scope": "source_claim",
+          "quote": "这套挂毯花了长达五年的时间，直到19世纪90年代初才完成"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "亚瑟王及其寻找圣杯的传说；第一件为圆桌骑士受奇异女召唤",
+          "span": "L96",
+          "claim": "源文给出题材。",
+          "scope": "source_claim",
+          "quote": "上面描绘的是亚瑟王（King Arthur）及其寻找圣杯（Holy Grail）的传说"
+        },
+        {
+          "name": "material_medium",
+          "value": "挂毯（羊毛与丝织造）",
+          "span": "L94",
+          "claim": "源文说明织机用于羊毛与丝。",
+          "scope": "source_claim",
+          "quote": "莫里斯也开始使用羊毛和丝织造地毯和挂毯的织机"
+        }
+      ]
+    },
+    {
+      "slug": "morris-chair",
+      "candidate_id": "morris-chair-work",
+      "type": "work",
+      "title": "莫里斯椅",
+      "name_en": "Morris chair",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L102",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十二段",
+      "sentence_summary": "韦伯约 1866 年设计的后背可调节扶手椅，商行的软垫家具代表，通称「莫里斯椅」。",
+      "description_zh": "「莫里斯椅」是商行生产的软垫家具，指后背可调节的扶手椅，由菲利普·韦伯约 1866 年设计。源文把它与商行最有经济价值的简易乡村风格家具对举：前者是软垫类代表，后者才是销量与利润的支柱。[S1，L102]",
+      "description_en": "The Morris chair is the firm's upholstered adjustable-back armchair, designed by Philip Webb around 1866. The source contrasts it with the simple country furniture that was the firm's most commercially valuable line.",
+      "source_context": "该椅是后世最常被归到莫里斯名下的家具，源文明确其设计者为韦伯。",
+      "gaps": "源文未给尺寸、用料、售价与产量；设计年份带「约」字。",
+      "confidence": "high",
+      "relations_note": "韦伯→莫里斯椅属 `creation`（direct），建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "莫里斯椅",
+          "span": "L102",
+          "claim": "源文给出通称与英文对应（Morris chair 为通行名，源文只给中文）。",
+          "scope": "entity_identity_only",
+          "quote": "有时被称作"
+        },
+        {
+          "name": "year",
+          "value": "约 1866",
+          "span": "L102",
+          "claim": "源文给出年份并加「约」。",
+          "scope": "basic_fact",
+          "quote": "约1866年设计"
+        },
+        {
+          "name": "visual_features",
+          "value": "后背可调节的扶手椅",
+          "span": "L102",
+          "claim": "源文给出功能特征。",
+          "scope": "source_claim",
+          "quote": "后背可调节的扶手椅"
+        },
+        {
+          "name": "design_analysis",
+          "value": "属商行的软垫家具，与简易乡村家具并列为其产品类型",
+          "span": "L102",
+          "claim": "源文给出产品定位。",
+          "scope": "source_claim",
+          "quote": "尽管商行生产的软垫家具诸如后背可调节的扶手椅"
+        }
+      ]
+    },
+    {
+      "slug": "sussex-chair",
+      "candidate_id": "sussex-chair-work",
+      "type": "work",
+      "title": "萨塞克斯椅",
+      "name_en": "Sussex chair",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L102、L104",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十二、十三段与图 10.04 图注",
+      "sentence_summary": "商行仿萨塞克斯郡乡村椅发展出的系列产品，基于摄政风格原型，共用轴、水平架与腿等通用部件，可小批量生产。",
+      "description_zh": "「萨塞克斯椅」是商行在藤编扶手椅原型上发展出的一系列产品，包括从没有扶手的直背椅到宽一些带扶手的椅子，以及能同时让三人坐的椅子。名字源于它所仿制的是在萨塞克斯郡发现的一把乡村椅子，但设计其实基于摄政风格原型；藤条座位给它乡村特质。与商行其他家具不同，即便藤条增加了额外工作，简洁特质仍使它可实现小批量生产——改变来自共用轴、水平架和腿等通用部件。源文把它与维也纳的索耐特椅相比，认为它「在一定程度上不比」后者差，但仍便宜不到让工人阶级消费者用得起。[S1，L102、L104]",
+      "description_en": "The Sussex chair is a range developed from the cane-seated armchair prototype, from armless side chairs to wide seats for three. The name comes from a country chair found in Sussex, though the design rests on a Regency prototype; the cane seat gives it a rural character. Unlike the firm's other furniture, its simplicity allowed small-batch production through shared axles, stretchers and legs. The source compares it with Thonet chairs from Vienna, judging it not inferior, yet still too costly for working-class buyers.",
+      "source_context": "该椅是本章唯一被拿来与索耐特批量生产正面比较的产品，也是「理想与市场」矛盾的实证。",
+      "gaps": "源文未给具体型号、尺寸、售价与产量；图 10.04 是目录页，未给单件年代。",
+      "confidence": "high",
+      "relations_note": "商行→萨塞克斯椅属 `creation`（机构→作品）；机构作主语的 `creation` 若谓词 domain 不支持，则只记 `relations_note`。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Sussex chair",
+          "span": "L102",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Sussex chairs）"
+        },
+        {
+          "name": "visual_features",
+          "value": "从无扶手直背椅到宽扶手椅、三人椅；藤条座位",
+          "span": "L102",
+          "claim": "源文列出形式与材料。",
+          "scope": "source_claim",
+          "quote": "就包括了从没有扶手的直背椅到宽一些带扶手的椅子，以及能够同时让三个人坐的椅子"
+        },
+        {
+          "name": "design_analysis",
+          "value": "基于摄政风格原型；共用轴、水平架与腿等通用部件，可实现小批量生产",
+          "span": "L104",
+          "claim": "源文给出结构与生产逻辑。",
+          "scope": "source_claim",
+          "quote": "其中的改变是由于共用了一些通用部件如轴、水平架和腿"
+        },
+        {
+          "name": "cultural_context",
+          "value": "名字源于萨塞克斯郡发现的一把乡村椅",
+          "span": "L104",
+          "claim": "源文给出命名来历。",
+          "scope": "source_claim",
+          "quote": "名字源于它所仿制的是在萨塞克斯（Sussex）发现的一把乡村椅子"
+        }
+      ]
+    },
+    {
+      "slug": "george-jack",
+      "candidate_id": "george-jack-person",
+      "type": "person",
+      "title": "乔治·杰克",
+      "name_en": "George Jack",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L100",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十一段",
+      "sentence_summary": "商行后期家具设计者（1855—1932），与韦伯共同承担商行大部分家具设计。",
+      "description_zh": "乔治·杰克（1855—1932 年）是商行后期的家具设计者。源文写商行的大部分家具设计由菲利普·韦伯和后来的乔治·杰克完成。[S1，L100]",
+      "description_en": "George Jack (1855–1932) designed furniture for the firm in its later years; the source says most of its furniture was designed by Philip Webb and, later, by Jack.",
+      "source_context": "杰克的出现标记商行家具设计从韦伯一代向下一代交接。",
+      "gaps": "源文未给其入职年、教育背景与具体作品。",
+      "confidence": "high",
+      "relations_note": "任职关系，无谓词；不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "George Jack",
+          "span": "L100",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（George Jack, 1855—1932年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1855—1932",
+          "span": "L100",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1855—1932年"
+        },
+        {
+          "name": "occupation",
+          "value": "家具设计师",
+          "span": "L100",
+          "claim": "源文给出职责。",
+          "scope": "basic_fact",
+          "quote": "和后来的乔治·杰克设计"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "莫里斯公司（商行）",
+          "span": "L100",
+          "claim": "源文给出所属。",
+          "scope": "source_claim",
+          "quote": "商行的大部分家具设计是由菲利普·韦伯，和后来的乔治·杰克设计"
+        }
+      ]
+    },
+    {
+      "slug": "the-lesser-arts",
+      "candidate_id": "the-lesser-arts-publication",
+      "type": "publication",
+      "title": "《次要艺术》",
+      "name_en": "The Lesser Arts",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L116、L130",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十五段；`## ·世纪行会`第一段",
+      "sentence_summary": "莫里斯 1877 年的演讲，主张打破美术与装饰艺术的等级，尖锐批评科尔设计学校的机械方法。",
+      "description_zh": "《次要艺术》是莫里斯 1877 年的一篇演讲。他在其中尖锐批评了亨利·科尔的设计学校给学生们所教授的机械方法，并主张打破美术与装饰艺术之间的等级；源文说他的企业在实践上「成功打破了」这一等级。马克穆多后来也遵循这一呼吁，提出在绘画和雕塑之外恢复建筑、装饰、玻璃彩绘、陶器、木刻和金属工艺的应有地位。[S1，L116、L130]",
+      "description_en": "'The Lesser Arts' is Morris's 1877 lecture attacking the mechanical methods taught in Henry Cole's design schools and arguing against the hierarchy between fine and decorative art — a hierarchy the source says his business successfully broke down in practice. Mackmurdo later took up the same call.",
+      "source_context": "该演讲是本章「美术/装饰艺术等级」论题的核心文本，莫里斯与马克穆多两处引用。",
+      "gaps": "源文未给演讲地点、听众与出版情况；只称「演讲」，未说是先讲后刊还是先刊后讲。",
+      "confidence": "high",
+      "relations_note": "现代文本，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Lesser Arts",
+          "span": "L116",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（The Lesser Arts）"
+        },
+        {
+          "name": "publication_type",
+          "value": "演讲",
+          "span": "L116",
+          "claim": "源文称「演讲」。",
+          "scope": "bibliographic_fact",
+          "quote": "的演讲中所声称的美术与装饰艺术之间的等级"
+        },
+        {
+          "name": "publication_year",
+          "value": "1877",
+          "span": "L116",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1877年"
+        },
+        {
+          "name": "contents",
+          "value": "主张打破美术与装饰艺术的等级，批评科尔设计学校的机械方法",
+          "span": "L116",
+          "claim": "源文给出论旨。",
+          "scope": "source_claim",
+          "quote": "他尖锐批评了亨利·科尔的设计学校给学生们所教授的机械方法"
+        }
+      ]
+    },
+    {
+      "slug": "news-from-nowhere",
+      "candidate_id": "news-from-nowhere-publication",
+      "type": "publication",
+      "title": "《乌有乡消息》",
+      "name_en": "News from Nowhere",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L124",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十八段",
+      "sentence_summary": "莫里斯 1893 年的乌托邦小说，最全面地描述了他所设想的和平世界：人人生活在美好环境中、有令自己满意的工作。",
+      "description_zh": "《乌有乡消息》是莫里斯出版于 1893 年的乌托邦小说。源文说，莫里斯在许多演讲与文章中提出过和平世界的乌托邦场景——每个人都生活在美好的环境里，有着令自己满意的工作——这些在本书中「最为全面地被描述了出来」。[S1，L124]",
+      "description_en": "News from Nowhere (1893) is Morris's utopian novel, the fullest statement of the peaceful world he sketched in lectures and articles: everyone living in beautiful surroundings with satisfying work.",
+      "source_context": "该小说是莫里斯社会理想的文学化表达，与其公司实践形成对照。",
+      "gaps": "源文未给出版社、初刊处（《公共福利》）与篇幅；只给年份与题旨。",
+      "confidence": "high",
+      "relations_note": "现代文本，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "News from Nowhere",
+          "span": "L124",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（News from Nowhere）"
+        },
+        {
+          "name": "publication_type",
+          "value": "小说",
+          "span": "L124",
+          "claim": "源文称「乌托邦小说」。",
+          "scope": "bibliographic_fact",
+          "quote": "乌托邦小说"
+        },
+        {
+          "name": "publication_year",
+          "value": "1893",
+          "span": "L124",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1893年"
+        },
+        {
+          "name": "contents",
+          "value": "描述一个和平的乌托邦世界：人人生活在美好环境中，有令自己满意的工作",
+          "span": "L124",
+          "claim": "源文概述内容。",
+          "scope": "source_claim",
+          "quote": "每个人都生活在美好的环境里，有着令自己满意的工作"
+        }
+      ]
+    },
+    {
+      "slug": "commonweal",
+      "candidate_id": "commonweal-publication",
+      "type": "publication",
+      "title": "《公共福利》",
+      "name_en": "The Commonweal",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L124",
+      "location": "第10章，`## ·英国艺术与手工艺运动`第十八段",
+      "sentence_summary": "社会主义出版物，刊载莫里斯的许多文章，包括其乌托邦设想。",
+      "description_zh": "《公共福利》是社会主义出版物。源文说莫里斯的著作「其中很多出现在社会主义出版物上，如《公共福利》中」，他在这些文章里经常提出和平世界的乌托邦场景。[S1，L124]",
+      "description_en": "The Commonweal was a socialist publication in which much of Morris's writing appeared, including his recurring utopian vision of a peaceful world.",
+      "source_context": "该刊是莫里斯政治写作的主要发表渠道，与《乌有乡消息》的构思直接相关。",
+      "gaps": "源文未给创办年、主编、出版地与发行范围。",
+      "confidence": "medium",
+      "relations_note": "刊物卡，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Commonweal",
+          "span": "L124",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（The Commonweal）"
+        },
+        {
+          "name": "publication_type",
+          "value": "社会主义出版物",
+          "span": "L124",
+          "claim": "源文给出性质。",
+          "scope": "bibliographic_fact",
+          "quote": "社会主义出版物上"
+        },
+        {
+          "name": "contents",
+          "value": "刊载莫里斯的文章，含乌托邦场景的设想",
+          "span": "L124",
+          "claim": "源文给出内容。",
+          "scope": "source_claim",
+          "quote": "其中很多出现在社会主义出版物上，如《公共福利》（The Commonweal）中"
+        }
+      ]
+    },
+    {
+      "slug": "socialist-league",
+      "candidate_id": "socialist-league-institution",
+      "type": "institution",
+      "title": "社会主义联盟（铁匠支部）",
+      "name_en": "Socialist League, Hammersmith Branch",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L304",
+      "location": "第10章，`## · 木马行会，凯尔姆斯哥特印刷厂以及私人出版运动`第六段",
+      "sentence_summary": "英国社会主义组织，莫里斯与沃克 1885 年共同创办其铁匠支部。",
+      "description_zh": "社会主义联盟的铁匠支部由莫里斯与艾莫瑞·沃克于 1885 年共同创办；源文说，对于社会主义的共同兴趣把二人聚到一起。该支部是莫里斯政治活动与印刷事业交汇的组织节点。[S1，L304]",
+      "description_en": "The Hammersmith Branch of the Socialist League was co-founded in 1885 by Morris and Emery Walker; a shared interest in socialism had brought them together. It is where Morris's political activity and his printing work intersect.",
+      "source_context": "该支部在源文中只出现一次，作用是把莫里斯与沃克的合作从印刷史延伸到政治组织史。",
+      "gaps": "源文未给联盟的成立年、纲领、成员与解散时间；只给支部与共同创办一件事。",
+      "confidence": "medium",
+      "relations_note": "「共同创办」属创办机构缺口（person→institution），不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Hammersmith Branch of the Socialist League",
+          "span": "L304",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "（Hammersmith Branch of the Socialist League）"
+        },
+        {
+          "name": "name_zh",
+          "value": "社会主义联盟铁匠支部",
+          "span": "L304",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "社会主义联盟铁匠支部"
+        },
+        {
+          "name": "institution_type",
+          "value": "政治组织支部",
+          "span": "L304",
+          "claim": "源文称其为「支部」。",
+          "scope": "basic_fact",
+          "quote": "铁匠支部"
+        },
+        {
+          "name": "founding_year",
+          "value": "1885",
+          "span": "L304",
+          "claim": "源文给出共同创办年份。",
+          "scope": "basic_fact",
+          "quote": "他们在1885年成为"
+        },
+        {
+          "name": "associated_persons",
+          "value": "威廉·莫里斯、艾莫瑞·沃克（共同创办人）",
+          "span": "L304",
+          "claim": "源文给出共同创办人。",
+          "scope": "source_claim",
+          "quote": "他们在1885年成为社会主义联盟铁匠支部"
+        }
+      ]
+    },
+    {
+      "slug": "kendon-and-company",
+      "candidate_id": "kendon-and-company-institution",
+      "type": "institution",
+      "title": "肯顿公司",
+      "name_en": "Kendon and Company",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L240、L369",
+      "location": "第10章，`## · 其他行会和工作室`第九段；`## ·设计教育和艺术与手工艺`首段",
+      "sentence_summary": "1890 年成立的伦敦家具商行，由诺曼·肖事务所出来的设计师合伙经营；受莫里斯公司影响，1892 年因资金短缺倒闭。",
+      "description_zh": "肯顿公司是一家成立于 1890 年、由家具设计师和制造商组成的伦敦商行，合伙人包括莱斯比、吉姆森与巴恩斯利等来自诺曼·肖事务所的设计师。它缺乏莫里斯的社会变革理想，但源文称它是自世纪行会之后第一家受莫里斯公司影响的家具商行；两年后因资金短缺而倒闭，吉姆森与巴恩斯利兄弟随后迁往科茨沃尔德。源文在「设计教育」一节又写作「Kenton and Company」（L369），与本节拼写不一致。[S1，L240、L369]",
+      "description_en": "Kendon and Company was a London furniture firm founded in 1890 by designer-makers who had come from Norman Shaw's office, including Lethaby, Gimson and Barnsley. Without Morris's ideals of social change, it was nonetheless, the source says, the first furniture firm influenced by Morris & Co. after the Century Guild; it failed two years later for lack of funds, and Gimson and the Barnsley brothers moved to the Cotswolds. A later section spells it 'Kenton and Company'.",
+      "source_context": "肯顿公司是科茨沃尔德家具群体的前史：公司倒闭，人随之外迁。",
+      "gaps": "源文未给合伙人完整名单、股本与倒闭月份；公司名在同章有两种拼写（Kendon / Kenton），并列照录。",
+      "confidence": "medium",
+      "relations_note": "「合伙」属缺口（person→institution）；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Kendon and Company",
+          "span": "L240",
+          "claim": "源文给出英文名；L369 又作 Kenton and Company。",
+          "scope": "entity_identity_only",
+          "quote": "（Kendon and Company）"
+        },
+        {
+          "name": "name_zh",
+          "value": "肯顿公司",
+          "span": "L240",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "肯顿公司"
+        },
+        {
+          "name": "institution_type",
+          "value": "家具商行",
+          "span": "L240",
+          "claim": "源文称其为「伦敦商行」。",
+          "scope": "basic_fact",
+          "quote": "由家具设计师和制造商组成的伦敦商行"
+        },
+        {
+          "name": "founding_year",
+          "value": "1890",
+          "span": "L240",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "这是一家成立于1890年"
+        },
+        {
+          "name": "active_period",
+          "value": "1890—1892",
+          "span": "L240",
+          "claim": "源文给出倒闭时间。",
+          "scope": "basic_fact",
+          "quote": "当它两年后因资金短缺而倒闭时"
+        },
+        {
+          "name": "associated_persons",
+          "value": "莱斯比、吉姆森、巴恩斯利兄弟（合伙人）",
+          "span": "L240",
+          "claim": "源文列出合伙人。",
+          "scope": "source_claim",
+          "quote": "之前已经是肯顿公司（Kendon and Company）合伙人的设计师"
+        },
+        {
+          "name": "aliases",
+          "value": "源文 L369 写作 Kenton and Company",
+          "span": "L369",
+          "claim": "源文自身两种拼写，照录。",
+          "scope": "entity_identity_only",
+          "quote": "在肯顿公司（Kenton and Company）1892年转让之后"
+        }
+      ]
+    }
+  ]
+}

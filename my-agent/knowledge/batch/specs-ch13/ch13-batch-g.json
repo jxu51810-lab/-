@@ -1,0 +1,964 @@
+{
+  "batch": "ch13-g",
+  "cards": [
+    {
+      "slug": "glen-porter",
+      "candidate_id": "glen-porter-person",
+      "type": "person",
+      "title": "格伦·波特",
+      "name_en": "Glen Porter",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L386",
+      "location": "第13章，`## · 科技发明与机械艺术`第二段",
+      "sentence_summary": "历史学家；将企业集团多种功能的统一称作「垂直成长」。",
+      "description_zh": "历史学家格伦·波特将新型企业家把生产转化成大型企业集团的过程称作多种功能的统一，即垂直成长——这是这类企业逐渐掌控美国制造文化的手段。",
+      "source_context": "其著作见史料层（The Rise of Big Business, 1860—1910）。",
+      "gaps": "源文未给生卒年。",
+      "confidence": "high",
+      "relations_note": "史料层著作另卡；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "历史学家",
+          "span": "L386",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "历史学家格伦·波特（Glen Porter）将这种过程称作多种功能的统一，即垂直成长"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "将企业集团多种功能的统一称作「垂直成长」——这类企业逐渐掌控美国制造文化的手段",
+          "span": "L386",
+          "claim": "源文给出其论点。",
+          "scope": "source_claim",
+          "quote": "历史学家格伦·波特（Glen Porter）将这种过程称作多种功能的统一，即垂直成长，这是这类企业逐渐掌控美国制造文化的手段"
+        }
+      ]
+    },
+    {
+      "slug": "h-r-towne",
+      "candidate_id": "h-r-towne-person",
+      "type": "person",
+      "title": "H.R.唐恩",
+      "name_en": "H.R. Towne",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L390",
+      "location": "第13章，`## · 科技发明与机械艺术`第四段",
+      "sentence_summary": "在生产工程的发展上起了很大作用（1844—1924）；1868 年左右转型工厂专产电动升降机与起重机。",
+      "description_zh": "H.R.唐恩（1844—1924），在生产工程的发展上起了很大作用（生产工程结合工程与管理知识）。1868 年左右把为生产莱纳斯·耶鲁杠杆锁而建的工厂转型，专门生产电动升降机、测试机以及唐恩制造公司后来专门生产的起重机。",
+      "source_context": "源文以其为产品创制相关职业的示范。",
+      "gaps": "唐恩制造公司、莱纳斯·耶鲁杠杆锁各一句提及不立卡，登记于本卡；英文名「H.R.Towne」无空格照录。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1844—1924年",
+          "span": "L390",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "H.R.唐恩（H.R.Towne,1844—1924年）在生产工程的发展上起了很大作用"
+        },
+        {
+          "name": "occupation",
+          "value": "生产工程先驱、企业主",
+          "span": "L390",
+          "claim": "源文给出贡献。",
+          "scope": "entity_identity_only",
+          "quote": "H.R.唐恩（H.R.Towne,1844—1924年）在生产工程的发展上起了很大作用"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1868年左右将为生产莱纳斯·耶鲁（LinusYale）的杠杆锁而建立的工厂转型，专门生产电动升降机、测试机以及唐恩制造公司后来专门生产的起重机",
+          "span": "L390",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "唐恩在1868年左右将为生产莱纳斯·耶鲁（LinusYale）的杠杆锁而建立的工厂转型，专门生产电动升降机、测试机以及唐恩制造公司后来专门生产的起重机"
+        }
+      ]
+    },
+    {
+      "slug": "siegfried-giedion",
+      "candidate_id": "siegfried-giedion-person",
+      "type": "person",
+      "title": "希格弗莱德·吉迪恩",
+      "name_en": "Siegfried Giedion",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L392",
+      "location": "第13章，`## · 科技发明与机械艺术`末段（另见 L473）",
+      "sentence_summary": "机械化历史学家；注意生产机械化问题而非产品的复杂使用情况；视 1850—60 年代为美国机械发明的黄金时代。",
+      "description_zh": "研究机械化的历史学家希格弗莱德·吉迪恩：他很注意生产机械化的问题，而非新型机械化产品必然产生的复杂使用情况（源文指出这类历史学家不太理解产品服务是工业社会的重要组成成分）。另指出家务活的效率在清扫工作中最能显现，视 19 世纪 50—60 年代为美国机械发明的「黄金时代」。",
+      "source_context": "其著作见史料层（Mechanization Takes Command）；异写「希格弗来德·基顿」见 L1014 文献综述。",
+      "gaps": "同章异写「希格弗莱德·吉迪恩/希格弗来德·基顿」照录。",
+      "confidence": "high",
+      "relations_note": "史料层著作另卡；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "研究机械化的历史学家",
+          "span": "L392",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "这些人里包括希格弗莱德·吉迪恩（Siegfried Giedion），他很注意生产机械化的问题"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "注意生产机械化的问题，而非新型机械化产品必然产生的复杂的使用情况",
+          "span": "L392",
+          "claim": "源文给出取向。",
+          "scope": "source_claim",
+          "quote": "他很注意生产机械化的问题，而非新型机械化产品 必然产生的复杂的使用情况"
+        },
+        {
+          "name": "major_contributions",
+          "value": "指出家务活的效率在清扫工作中最能显现；视19世纪50年代和60年代为美国机械发明的「黄金时代」",
+          "span": "L473",
+          "claim": "源文给出论断。",
+          "scope": "source_claim",
+          "quote": "吉迪恩视19世纪50年代和60年代为美国机械发明的“黄金时代”"
+        }
+      ]
+    },
+    {
+      "slug": "michael-faraday",
+      "candidate_id": "michael-faraday-person",
+      "type": "person",
+      "title": "迈克尔·法拉第",
+      "name_en": "Michael Faraday",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L396",
+      "location": "第13章，`## · 电和声与光的传输`第一段",
+      "sentence_summary": "英国人；1820—1831 年间研发出以磁场产生电流的方法，使发明家思维超乎机械重复。",
+      "description_zh": "英国人迈克尔·法拉第在 1820 年至 1831 年之间研发出以磁场产生电流的方法，这使发明家们的思维超乎于机械重复，创造出新生的电力装置。",
+      "source_context": "爱迪生是其崇拜者（L402）。",
+      "gaps": "生卒年源文未给。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "nationality",
+          "value": "英国人",
+          "span": "L396",
+          "claim": "源文给出国籍。",
+          "scope": "basic_fact",
+          "quote": "英国人迈克尔·法拉第（Michael Faraday）在1820年至1831年之间研发出以磁场产生电流的方法"
+        },
+        {
+          "name": "major_contributions",
+          "value": "在1820年至1831年之间研发出以磁场产生电流的方法；使发明家们的思维超乎机械重复，创造出新生的电力装置",
+          "span": "L396",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "英国人迈克尔·法拉第（Michael Faraday）在1820年至1831年之间研发出以磁场产生电流的方法"
+        }
+      ]
+    },
+    {
+      "slug": "samuel-f-b-morse",
+      "candidate_id": "samuel-f-b-morse-person",
+      "type": "person",
+      "title": "萨缪尔·F.B.摩尔斯",
+      "name_en": "Samuel F. B. Morse",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L396",
+      "location": "第13章，`## · 电和声与光的传输`第一段",
+      "sentence_summary": "19 世纪 30 年代后期获电报专利（1791—1872）；设计点横空格系统（莫尔斯电码）。",
+      "description_zh": "萨缪尔·F.B.摩尔斯（1791—1872），19 世纪 30 年代后期获得他称之为电报的设备的专利权，可通过电缆传输不同音长的电脉冲。作为对英语语言的模拟，设计了点、横和空格组成的系统（莫尔斯电码）。为传输第一封电报等到 1844 年（华盛顿—巴尔的摩电报线由国会授权建成）。",
+      "source_context": "电报的发明昭示声音可通过电远距离传输，导致电话发明。",
+      "gaps": "华盛顿—巴尔的摩电报线不立卡，登记于本卡。",
+      "confidence": "high",
+      "relations_note": "morse-code 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1791—1872年",
+          "span": "L396",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "萨缪尔·F.B.摩尔斯（Samuel F. B. Morse, 1791—1872年）获得了他称之为电报的设备的专利权"
+        },
+        {
+          "name": "nationality",
+          "value": "美国人（源文未明写国籍，语境为美国发明家）",
+          "span": "L396",
+          "claim": "国籍由语境推断，源文未直书。",
+          "scope": "entity_identity_only",
+          "quote": "在19世纪30年代后期，萨缪尔·F.B.摩尔斯（Samuel F. B. Morse, 1791—1872年）获得了他称之为电报的设备的专利权"
+        },
+        {
+          "name": "major_contributions",
+          "value": "19世纪30年代后期获得电报设备专利权（通过电缆传输不同音长的电脉冲）；设计点、横和空格组成的莫尔斯电码系统",
+          "span": "L396",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "在19世纪30年代后期，萨缪尔·F.B.摩尔斯（Samuel F. B. Morse, 1791—1872年）获得了他称之为电报的设备的专利权，可以通过电缆传输不同音长的电脉冲"
+        }
+      ]
+    },
+    {
+      "slug": "morse-code",
+      "candidate_id": "morse-code-term",
+      "type": "term",
+      "title": "莫尔斯电码",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L396",
+      "location": "第13章，`## · 电和声与光的传输`第一段",
+      "sentence_summary": "点、横、空格组成的系统（对英语语言的模拟）；1851 年欧洲会议创建变体「国际莫尔斯电码」。",
+      "description_zh": "莫尔斯电码：作为对英语语言的模拟，莫尔斯设计的一个点、横和空格组成的系统。1851 年一个欧洲国家会议创建变体「国际莫尔斯电码」以适应英语之外的语言，现在人们仍认为它比莫尔斯原本的设计更简单、更精确。",
+      "source_context": "电报传输不同音长的电脉冲的编码方案。",
+      "gaps": "英文名源文只给「莫尔斯电码」中文与引号，无英文拼写。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "莫尔斯电码（国际变体：国际莫尔斯电码）",
+          "span": "L396",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "莫尔斯设计了一个点、横和空格组成的系统，人们称之为“莫尔斯电码”"
+        },
+        {
+          "name": "definition",
+          "value": "一个点、横和空格组成的系统，作为对英语语言的模拟",
+          "span": "L396",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "作为对于英语语言的模拟，莫尔斯设计了一个点、横和空格组成的系统"
+        },
+        {
+          "name": "proposed_by",
+          "value": "萨缪尔·F.B.摩尔斯",
+          "span": "L396",
+          "claim": "源文给出提出者。",
+          "scope": "basic_fact",
+          "quote": "莫尔斯设计了一个点、横和空格组成的系统"
+        },
+        {
+          "name": "distinctions",
+          "value": "1851年欧洲国家会议创建变体「国际莫尔斯电码」，被认为比莫尔斯原本设计更简单、更精确",
+          "span": "L396",
+          "claim": "源文给出变体。",
+          "scope": "source_claim",
+          "quote": "现在人们仍然认为它要比莫尔斯原本的设计更为简单，也更为精确"
+        }
+      ]
+    },
+    {
+      "slug": "bell-telephone-company",
+      "candidate_id": "bell-telephone-company-institution",
+      "type": "institution",
+      "title": "贝尔电话公司",
+      "name_en": "Bell Telephone Company",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L398",
+      "location": "第13章，`## · 电和声与光的传输`第二段",
+      "sentence_summary": "1877 年成立；其成长说明企业必须学会销售服务，要求空前的营销和计费策略（今天服务设计概念可理解）。",
+      "description_zh": "贝尔电话公司成立于 1877 年。它的成长说明一个企业必须学会销售服务，而这种服务也必须可以通过实存的设施得以获取；随着公司给越来越多的家庭提供电话服务，消费者须购买或租用电话机并为其使用付费——这要求一个空前的营销和计费策略，在今天的服务设计概念之下也可以理解。",
+      "source_context": "亚历山大·格拉汉姆·贝尔（ch11 复用卡）1876 年获美国发明专利、在费城百年博览会演示；其后续发明（光电话、探测装置、真空套）不回写旧卡。",
+      "gaps": "贝尔本卡复用 ch11：1876 专利、百年展演示、后续发明等本章信息登记于 gaps 不回写。",
+      "confidence": "high",
+      "relations_note": "创建语义与 alexander-graham-bell（ch11 复用卡）相关，不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "贝尔电话公司",
+          "span": "L398",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "贝尔电话公司（Bell Telephone Company）成立于1877年"
+        },
+        {
+          "name": "founding_year",
+          "value": "1877",
+          "span": "L398",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "贝尔电话公司（Bell Telephone Company）成立于1877年"
+        },
+        {
+          "name": "business_practice",
+          "value": "企业必须学会销售服务；消费者须购买或租用电话机并为使用付费；要求空前的营销和计费策略（今天服务设计概念可理解）",
+          "span": "L398",
+          "claim": "源文给出经营模式。",
+          "scope": "source_claim",
+          "quote": "这就要求一个空前的营销和计费策略，这种策略在今天的服务设计的概念之下也是可以理解的"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-alva-edison",
+      "candidate_id": "thomas-alva-edison-person",
+      "type": "person",
+      "title": "托马斯·阿尔瓦·爱迪生",
+      "name_en": "Thomas Alva Edison",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L400",
+      "location": "第13章，`## · 电和声与光的传输`第三—四段（另见 L499—L505）",
+      "sentence_summary": "独立发明家兼企业家（1847—1931）；创立第一家产业研究实验室，一生获 1,093 项专利。",
+      "description_zh": "托马斯·阿尔瓦·爱迪生（1847—1931），使发明成为一种职业：作为独立发明家兼企业家创立第一家产业研究实验室（职员包括机械师巴彻勒、建模师克罗西）；选择有市场的项目、生产发明、建立新公司营销；一生获 1,093 项专利。发明包括留声机、白炽灯、电话和麦克风的碳精按钮、实验性电气铁路、电影设备主要元件。1879 年首次展示碳丝玻璃灯泡。",
+      "source_context": "1893 年哥伦比亚博览会电器大楼存放其留声机、电灯泡、电影摄影机；凤凰玻璃公司建造爱迪生光之塔（H 批语境）。法拉第的崇拜者。",
+      "gaps": "职员 charles-batchelor（1845—1910）、john-kruesi（1843—1899）各一句不立卡；源文未给实验室创办年份。",
+      "confidence": "high",
+      "relations_note": "edison-lamp-1879 creation 边在关系层处理。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1847—1931年",
+          "span": "L400",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "但使发明成为一种职业的是托马斯·阿尔瓦·爱迪生（Thomas Alva Edison, 1847—1931年）"
+        },
+        {
+          "name": "occupation",
+          "value": "独立发明家兼企业家",
+          "span": "L400",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "作为一位独立发明家兼企业家，爱迪生创立了第一家产业研究实验室"
+        },
+        {
+          "name": "major_contributions",
+          "value": "创立第一家产业研究实验室；发明包括留声机、白炽灯、电话和麦克风的碳精按钮、实验性电气铁路以及电影设备的主要元件；1879年首次展示碳丝玻璃灯泡",
+          "span": "L402",
+          "claim": "源文给出主要发明。",
+          "scope": "source_claim",
+          "quote": "爱迪生和他的职员们的发明包括留声机、白炽灯、电话和麦克风的碳精按钮、实验性电气铁路以及电影设备的主要元件"
+        },
+        {
+          "name": "business_practice",
+          "value": "选择自己的项目（觉得有市场的东西），生产发明，并建立新的公司进行营销；爱迪生电灯公司衍生出其他公司生产整体照明系统配件；总结战略为「共同形成一个综合性的系统」",
+          "span": "L404",
+          "claim": "源文给出经营战略。",
+          "scope": "source_claim",
+          "quote": "我着手解决的问题一般说来，就是各式各样的装置、方法和设备的生产，一个适用于另一个，它们共同形成一个综合性的系统"
+        },
+        {
+          "name": "critiques",
+          "value": "一生获1,093项专利；没有过多注意产品的视觉形态（早期留声机的简易木盒子）——本可把产品形式纳入其宽广的产品研发观念",
+          "span": "L400",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "在他的有生之年，他一共获得了1,093项专利"
+        }
+      ]
+    },
+    {
+      "slug": "edison-lamp-1879",
+      "candidate_id": "edison-lamp-1879-work",
+      "type": "work",
+      "title": "爱迪生碳丝玻璃灯泡",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L404",
+      "location": "第13章，`## · 电和声与光的传输`第四段",
+      "sentence_summary": "1879 年首次展示的碳丝玻璃灯泡；爱迪生「也许最伟大的发明就是电灯」。",
+      "description_zh": "1879 年，爱迪生首次展示了一只碳丝玻璃灯泡，它在被电流激活后发出光亮。也许他最伟大的发明就是电灯。",
+      "source_context": "1893 年哥伦比亚博览会电器大楼众星捧月存放爱迪生灯泡（L499）。",
+      "gaps": "creator 属 CC-01 受监视字段：发明者 thomas-alva-edison 另卡，语义归关系层。",
+      "confidence": "high",
+      "relations_note": "creation 边在关系层注入器处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "碳丝玻璃灯泡",
+          "span": "L404",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "1879年，爱迪生首次展示了一只碳丝玻璃灯泡，它在被电流激活后发出光亮"
+        },
+        {
+          "name": "date",
+          "value": "1879 年（首次展示）",
+          "span": "L404",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1879年，爱迪生首次展示了一只碳丝玻璃灯泡"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "「也许他最伟大的发明就是电灯」；爱迪生电灯公司在实业家支持下衍生出其他公司生产整体照明系统各种配件",
+          "span": "L402",
+          "claim": "源文给出地位。",
+          "scope": "source_claim",
+          "quote": "也许他最伟大的发明就是电灯"
+        }
+      ]
+    },
+    {
+      "slug": "george-eastman",
+      "candidate_id": "george-eastman-person",
+      "type": "person",
+      "title": "乔治·伊士曼",
+      "name_en": "George Eastman",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L406",
+      "location": "第13章，`## · 电和声与光的传输`第五—六段",
+      "sentence_summary": "创造大众性相机（1854—1932）；采取不断革新的商业策略；创立实验部（后转型产业研究实验室）。",
+      "description_zh": "乔治·伊士曼（1854—1932），创造大众性相机（采用胶卷而非干片技术）；获威廉·H.沃克帮助创制胶卷盒与纸质胶卷；起名「柯达」；广告语「你按下快门，其他的交给我们」。作为商业战略采取不断革新，90 年代中期创立实验部（物理学家和化学家），1912 年转型为更系统的产业研究实验室。",
+      "source_context": "威廉·H.沃克（1869—1934）一句提及不立卡；不太注意相机的形式设计（满足于黑色盒子），直到 30 年代雇提格重设计。",
+      "gaps": "沃克不立卡；提格为 20 世纪人物仅一句提及不立卡。",
+      "confidence": "high",
+      "relations_note": "eastman-kodak-company 创建语义；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1854—1932年",
+          "span": "L406",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "乔治·伊士曼（George Eastman, 1854—1932年）创造了大众性相机"
+        },
+        {
+          "name": "occupation",
+          "value": "生产商（大众性相机创造者）",
+          "span": "L406",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "伊士曼是一位生产商，他获得了相机制造商威廉·H.沃克（William H. Walker, 1869—1934年）的帮助"
+        },
+        {
+          "name": "major_contributions",
+          "value": "创造采用胶卷的大众性相机；创制胶卷盒替代干片盒；开发特制纸质胶卷；起名「柯达」；广告语「你按下快门，其他的交给我们」",
+          "span": "L406",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "伊士曼想出了一个名字——柯达，作为他在1888年上市的相机的名称"
+        },
+        {
+          "name": "business_practice",
+          "value": "采取不断革新的商业策略；90年代中期创立实验部（职员包括研发新产品的物理学家和化学家）；1912年实验部转型为更具系统性的产业研究实验室",
+          "span": "L408",
+          "claim": "源文给出经营。",
+          "scope": "source_claim",
+          "quote": "作为一种商业战略，伊士曼采取了不断革新的政治，而到了90年代中期，他已经创立了一个实验部"
+        }
+      ]
+    },
+    {
+      "slug": "eastman-kodak-company",
+      "candidate_id": "eastman-kodak-company-institution",
+      "type": "institution",
+      "title": "伊士曼柯达公司",
+      "name_en": "Eastman Kodak Company",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L406",
+      "location": "第13章，`## · 电和声与光的传输`第五—六段",
+      "sentence_summary": "1892 年起以此命名；发展地方暗室网络（服务设计）；研发细卷赛璐珞胶片、电影胶片、彩色胶片等。",
+      "description_zh": "伊士曼柯达公司：自 1892 年起伊士曼的公司以此命名。发展地方暗室网络使顾客就地洗照片（典型的服务设计）；研发团队革新包括细卷赛璐珞胶片、电影胶片、醋酸盐安全胶片、实验性彩色胶片及业余相机改进；1900 年上市儿童相机布朗尼。",
+      "source_context": "其研发团队领导 c-e-kenneth-mess 另卡；效法该公司其他公司纷纷建立科研实验室（L418）。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "创建者 george-eastman；brownie-camera 产品；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "伊士曼柯达公司",
+          "span": "L406",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "自1892起，伊士曼的公司就以伊士曼柯达公司（Eastman Kodak Company）来命名了"
+        },
+        {
+          "name": "founding_year",
+          "value": "1892 年起以此命名",
+          "span": "L406",
+          "claim": "源文给出命名年。",
+          "scope": "basic_fact",
+          "quote": "自1892起，伊士曼的公司就以伊士曼柯达公司（Eastman Kodak Company）来命名了"
+        },
+        {
+          "name": "functions",
+          "value": "生产柯达相机与胶卷；发展地方暗室网络供顾客洗照片（典型服务设计）；研发细卷赛璐珞胶片、电影胶片、醋酸盐安全胶片、实验性彩色胶片及业余相机改进",
+          "span": "L408",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "公司还发展了地方暗室网络，这样顾客们就可以在那里洗照片，而不必把相机寄给工厂了"
+        },
+        {
+          "name": "business_practice",
+          "value": "最初消费者购买装100张底片的胶卷，拍完归还厂家处理再上新胶卷；伊士曼语录「如果我们能年年生产出改进的产品，也就没有谁能够像我们一样生产出原创性产品了」",
+          "span": "L406",
+          "claim": "源文给出商业模式。",
+          "scope": "source_claim",
+          "quote": "最初，消费者会购买装有100张底片的胶卷，拍完后再把相机归还给厂家"
+        }
+      ]
+    },
+    {
+      "slug": "kodak-camera-1888",
+      "candidate_id": "kodak-camera-1888-work",
+      "type": "work",
+      "title": "柯达相机",
+      "name_en": "Kodak",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L406",
+      "location": "第13章，`## · 电和声与光的传输`第五段",
+      "sentence_summary": "1888 年上市的大众性相机；采用胶卷；广告语「你按下快门，其他的交给我们」。",
+      "description_zh": "柯达相机：伊士曼 1888 年上市的大众性相机，采用胶卷而非干片技术。最初消费者购买装 100 张底片的胶卷，拍完归还厂家处理；广告语「你按下快门，其他的交给我们」使消费者相信拍照人人都会。",
+      "source_context": "造就新的业余摄影师大众市场。",
+      "gaps": "creator 属 CC-01 受监视字段：创造者 george-eastman 另卡，语义归关系层。",
+      "confidence": "high",
+      "relations_note": "creation 边在关系层处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "柯达（Kodak）",
+          "span": "L406",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "伊士曼想出了一个名字——柯达，作为他在1888年上市的相机的名称"
+        },
+        {
+          "name": "date",
+          "value": "1888 年上市",
+          "span": "L406",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "作为他在1888年上市的相机的名称"
+        },
+        {
+          "name": "visual_features",
+          "value": "采用胶卷而不是以前曾是产业标准的干片技术；早期的黑色盒子（伊士曼满足于各式黑色盒子，不太注意形式设计）",
+          "span": "L406",
+          "claim": "源文给出特征。",
+          "scope": "source_claim",
+          "quote": "创造了大众性相机，它采用了胶卷，而不是以前曾是产业标准的干片技术"
+        },
+        {
+          "name": "cultural_context",
+          "value": "广告语「你按下快门，其他的交给我们」造就新的业余摄影师大众市场",
+          "span": "L406",
+          "claim": "源文给出文化语境。",
+          "scope": "source_claim",
+          "quote": "这是为了使消费者相信，拍照是人人都会做的事情，而不单是专业摄影师们会做的事情"
+        }
+      ]
+    },
+    {
+      "slug": "brownie-camera",
+      "candidate_id": "brownie-camera-work",
+      "type": "work",
+      "title": "布朗尼相机",
+      "name_en": "Brownie",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L408",
+      "location": "第13章，`## · 电和声与光的传输`第六段（图13.12）",
+      "sentence_summary": "1900 年上市的儿童相机；取自画家帕尔默·考克斯的流行报纸漫画人物。",
+      "description_zh": "布朗尼（Brownie）：伊士曼柯达公司 1900 年上市的特殊儿童相机，名字取自画家帕尔默·考克斯的流行报纸漫画人物（图13.12）。",
+      "source_context": "配合地方暗室网络的服务设计。",
+      "gaps": "无图注版权行独立（图注在 L410 行内）。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "布朗尼（Brownie）",
+          "span": "L408",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "它名叫布朗尼（Brownie），取自画家帕尔默·考克斯的流行报纸漫画人物（图13.12）"
+        },
+        {
+          "name": "date",
+          "value": "1900 年上市",
+          "span": "L408",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "在1900年，伊士曼柯达公司已开始上市一种特殊的儿童相机了"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "特殊的儿童相机",
+          "span": "L408",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "在1900年，伊士曼柯达公司已开始上市一种特殊的儿童相机了"
+        },
+        {
+          "name": "image_assets",
+          "value": "图 13.12: 伊士曼柯达布朗尼相机，1900 年。（版权：SSPL via Getty Images）",
+          "span": "L410",
+          "claim": "图注。",
+          "scope": "entity_identity_only",
+          "quote": "图 13.12: 伊士曼柯达布朗尼相机，1900 年。"
+        }
+      ]
+    },
+    {
+      "slug": "c-e-kenneth-mess",
+      "candidate_id": "c-e-kenneth-mess-person",
+      "type": "person",
+      "title": "C.E.肯尼思·梅斯",
+      "name_en": "C.E. Kenneth Mess",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L410",
+      "location": "第13章，`## · 电和声与光的传输`第六段",
+      "sentence_summary": "伊士曼实验室领导（1882—1960）；英国彩色摄影专家，承诺十年管理不求回报。",
+      "description_zh": "C.E.肯尼思·梅斯（1882—1960），伊士曼雇用的实验室领导，英国彩色摄影专家，承诺管理实验室十年不求回报。他相信训练有素的科学家掌管的有条理研究项目也能产生好效果；其领导下实验室生产出使用安全胶片的家庭影院系统及首批彩色电影，并大幅改进胶片乳胶的范围和灵敏度。",
+      "source_context": "与发明家「天才姿态」相对照的科学家管理路线。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1882—1960年",
+          "span": "L410",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "伊士曼雇用了C.E.肯尼思·梅斯（C.E.Kenneth Mess, 1882—1960年）作为实验室的领导"
+        },
+        {
+          "name": "nationality",
+          "value": "英国彩色摄影专家",
+          "span": "L410",
+          "claim": "源文给出背景。",
+          "scope": "basic_fact",
+          "quote": "这是一位英国彩色摄影专家，他承诺管理实验室十年，不求回报"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "相信训练有素的科学家所掌管的有条理的研究项目也可以产生好的效果；领导实验室生产出使用安全胶片的家庭影院系统以及首批彩色电影；改进胶片乳胶的范围和灵敏度",
+          "span": "L416",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "在他的领导下，实验室生产出使用安全胶片的家庭影院系统以及首批彩色电影"
+        }
+      ]
+    },
+    {
+      "slug": "general-electric",
+      "candidate_id": "general-electric-institution",
+      "type": "institution",
+      "title": "通用电气公司",
+      "name_en": "General Electric Company",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L420",
+      "location": "第13章，`## · 电和声与光的传输`第七段",
+      "sentence_summary": "1892 年组建（爱迪生通用电气公司合并而成）；1900 年成立科研实验室；消费电子产品领头羊。",
+      "description_zh": "通用电气公司（General Electric Company）组建于 1892 年，由爱迪生通用电气公司与另一家公司合并而成；1900 年成立科研实验室，成为消费电子产品的领头羊，后来的产品由公司内部的科学家、工程师和设计师发明。",
+      "source_context": "效法伊士曼柯达建立科研机构的代表。",
+      "gaps": "「另一家公司」源文未给名。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "通用电气公司",
+          "span": "L420",
+          "claim": "源文名称与英文；版面切裂：「通用电气公司（General 」在 L418 行尾，「Electric Company）组建于1892年」在 L420 行首，引文取 L420 续行。",
+          "scope": "entity_identity_only",
+          "quote": "Electric Company）组建于1892年"
+        },
+        {
+          "name": "founding_year",
+          "value": "1892",
+          "span": "L420",
+          "claim": "源文给出组建年。",
+          "scope": "basic_fact",
+          "quote": "Electric Company）组建于1892年"
+        },
+        {
+          "name": "functions",
+          "value": "1900年成立科研实验室；消费电子产品的领头羊；后来的产品都由公司内部的科学家、工程师和设计师发明",
+          "span": "L420",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "该公司成为消费电子产品的领头羊"
+        }
+      ]
+    },
+    {
+      "slug": "charles-proteus-steinmetz",
+      "candidate_id": "charles-proteus-steinmetz-person",
+      "type": "person",
+      "title": "查尔斯·普罗托伊斯·施坦因梅茨",
+      "name_en": "Charles Proteus Steinmetz",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L420",
+      "location": "第13章，`## · 电和声与光的传输`第七段",
+      "sentence_summary": "通用电气第一位科研主任（1865—1923）；拥有近 200 个专利，多与高压交流电传输相关。",
+      "description_zh": "查尔斯·普罗托伊斯·施坦因梅茨（1865—1923），通用电气公司的第一位科研主任，拥有将近 200 个专利，其中许多都与高压交流电的传输相关。",
+      "source_context": "企业科研实验室体制下的科学家代表。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "general-electric 雇佣语义；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1865—1923年",
+          "span": "L420",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "该公司的第一位科研主任是查尔斯·普罗托伊斯·施坦因梅茨（Charles Proteus Steinmetz, 1865—1923年）"
+        },
+        {
+          "name": "occupation",
+          "value": "通用电气公司第一位科研主任",
+          "span": "L420",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "该公司的第一位科研主任是查尔斯·普罗托伊斯·施坦因梅茨（Charles Proteus Steinmetz, 1865—1923年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "拥有将近200个专利（各类装置），其中许多都与高压交流电的传输相关",
+          "span": "L420",
+          "claim": "源文给出专利。",
+          "scope": "source_claim",
+          "quote": "他拥有将近200个专利，都是关于各类装置的，其中许多都与高压交流电的传输相关"
+        }
+      ]
+    },
+    {
+      "slug": "george-westinghouse",
+      "candidate_id": "george-westinghouse-person",
+      "type": "person",
+      "title": "乔治·威斯汀豪斯",
+      "name_en": "George Westinghouse",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L420",
+      "location": "第13章，`## · 电和声与光的传输`第七段",
+      "sentence_summary": "1884 年建立威斯汀豪斯电气公司。",
+      "description_zh": "乔治·威斯汀豪斯，1884 年建立威斯汀豪斯电气公司；该公司成为电气产业的主要供应商。",
+      "source_context": "与通用电气竞争；特斯拉为其公司重要成就。",
+      "gaps": "生卒年源文未给。",
+      "confidence": "high",
+      "relations_note": "westinghouse-electric-company 创建语义；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "威斯汀豪斯电气公司建立者",
+          "span": "L420",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "它是由乔治·威斯汀豪斯（George Westinghouse）在1884建立的"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1884年建立威斯汀豪斯电气公司",
+          "span": "L420",
+          "claim": "源文给出贡献。",
+          "scope": "basic_fact",
+          "quote": "它是由乔治·威斯汀豪斯（George Westinghouse）在1884建立的"
+        }
+      ]
+    },
+    {
+      "slug": "westinghouse-electric-company",
+      "candidate_id": "westinghouse-electric-company-institution",
+      "type": "institution",
+      "title": "威斯汀豪斯电气公司",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L420",
+      "location": "第13章，`## · 电和声与光的传输`第七段（另见 L497—L499）",
+      "sentence_summary": "1884 年乔治·威斯汀豪斯建立；电气产业主要供应商；1893 年用特斯拉系统照亮哥伦比亚博览会。",
+      "description_zh": "威斯汀豪斯电气公司，1884 年由乔治·威斯汀豪斯建立，设有类似通用电气的实验室。成为电气产业的主要供应商（发电、输电和配电的机器及相关产品），后进入国内电气产品市场，但在与通用电气的竞争中败北。1893 年用特斯拉的交流系统照亮了芝加哥世界美洲博览会，并为其建立世界上最大的发电厂。",
+      "source_context": "特斯拉为其重要成就；1893 博览会电器时代开始的标志。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "george-westinghouse、nikolai-tesla 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "威斯汀豪斯电气公司",
+          "span": "L420",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "威斯汀豪斯电气公司也设立了类似的实验室"
+        },
+        {
+          "name": "founding_year",
+          "value": "1884",
+          "span": "L420",
+          "claim": "源文给出建立年。",
+          "scope": "basic_fact",
+          "quote": "它是由乔治·威斯汀豪斯（George Westinghouse）在1884建立的"
+        },
+        {
+          "name": "products",
+          "value": "发电、输电和配电的机器及相关产品；交流发电机、变压器和发动机系统（特斯拉发明）",
+          "span": "L420",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "主要生产用以发电、输电和配电的机器及相关产品"
+        },
+        {
+          "name": "business_practice",
+          "value": "成为电气产业的主要供应商；进入国内电气产品市场，但在与通用电气的竞争中败北",
+          "span": "L420",
+          "claim": "源文给出市场结果。",
+          "scope": "source_claim",
+          "quote": "该公司后来进入了国内电气产品市场，但后来在与通用电气的竞争中败北"
+        },
+        {
+          "name": "academic_significance",
+          "value": "1893年用特斯拉系统照亮芝加哥世界美洲博览会；为博览会建立世界上最大的发电厂（产能据称相当于芝加哥商业区用电量的两到三倍）",
+          "span": "L497",
+          "claim": "源文给出博览会成就。",
+          "scope": "source_claim",
+          "quote": "为了完成这项伟业，西屋电气公司（Westinghouse Company）建立了世界上最大的发电厂"
+        }
+      ]
+    },
+    {
+      "slug": "nikolai-tesla",
+      "candidate_id": "nikolai-tesla-person",
+      "type": "person",
+      "title": "尼古拉·特斯拉",
+      "name_en": "Nikolai Tesla",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L420",
+      "location": "第13章，`## · 电和声与光的传输`第七段（另见 L473）",
+      "sentence_summary": "克罗地亚工程师（1856—1943）；发明交流发电机、变压器和发动机系统；设计基于交流电的小型电动机。",
+      "description_zh": "克罗地亚工程师尼古拉·特斯拉（1856—1943），发明了交流发电机、变压器和发动机系统（威斯汀豪斯公司的重要成就）；其基于交流电系统的小型电动机对洗衣机等家务发明起到关键作用（L473，源文彼处作 Nicola Tesla 异写）。",
+      "source_context": "同章异写 Nikolai/Nicola Tesla 照录。",
+      "gaps": "同章异写照录。",
+      "confidence": "high",
+      "relations_note": "westinghouse-electric-company 雇佣/成果语义；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1856—1943年",
+          "span": "L420",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "克罗地亚工程师尼古拉·特斯拉（Nikolai Tesla, 1856—1943年）发明的交流发电机、变压器和发动机系统"
+        },
+        {
+          "name": "nationality",
+          "value": "克罗地亚工程师",
+          "span": "L420",
+          "claim": "源文给出国籍。",
+          "scope": "basic_fact",
+          "quote": "克罗地亚工程师尼古拉·特斯拉（Nikolai Tesla, 1856—1943年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发明交流发电机、变压器和发动机系统；设计基于交流电系统的小型电动机（对家务发明起关键作用）",
+          "span": "L420",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "它的一个重要成就是克罗地亚工程师尼古拉·特斯拉（Nikolai Tesla, 1856—1943年）发明的交流发电机、变压器和发动机系统"
+        }
+      ]
+    },
+    {
+      "slug": "international-harvester-company",
+      "candidate_id": "international-harvester-company-institution",
+      "type": "institution",
+      "title": "国际收割机公司",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L426",
+      "location": "第13章，`## · 农业的工业化`第二段",
+      "sentence_summary": "1902 年由小麦考密克与其他生产商结成利益共同体建立；50,000 名雇员、年均产能 350,000 台机器。",
+      "description_zh": "国际收割机公司，建于 1902 年：小赛勒斯·麦考密克与其他几个生产商结成利益共同体，建立了一家拥有 50,000 名雇员、年均产能为 350,000 台机器的企业。",
+      "source_context": "与迪尔公司为农用设备最大生产商竞争对手。",
+      "gaps": "迪尔公司（Deere）一句提及不立卡；赛勒斯·麦考密克复用 ch8 卡（本章称「小赛勒斯·麦考密克」）。",
+      "confidence": "high",
+      "relations_note": "cyrs-mccormick（ch8 复用卡）相关语义；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "国际收割机公司",
+          "span": "L426",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "最大的生产商是迪尔公司及其主要竞争对手国际收割机公司"
+        },
+        {
+          "name": "founding_year",
+          "value": "1902",
+          "span": "L426",
+          "claim": "源文给出建立年。",
+          "scope": "basic_fact",
+          "quote": "后者建于1902年，当时小赛勒斯·麦考密克与其他几个生产商结成利益共同体"
+        },
+        {
+          "name": "functions",
+          "value": "农用设备生产：拥有50,000名雇员，年均产能为350,000台机器",
+          "span": "L426",
+          "claim": "源文给出规模。",
+          "scope": "source_claim",
+          "quote": "建立了一家拥有50,000名雇员，年均产能为350,000台机器的企业"
+        }
+      ]
+    },
+    {
+      "slug": "alfred-thayer-mahan",
+      "candidate_id": "alfred-thayer-mahan-person",
+      "type": "person",
+      "title": "阿尔弗雷德·赛耶·马汉",
+      "name_en": "Alfred Thayer Mahan",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L434",
+      "location": "第13章，`## ·造船`第二段",
+      "sentence_summary": "海军战争学院上尉和教师（1840—1914）；鼓吹海上实力战略，美国海军造船业进步的战略来源。",
+      "description_zh": "阿尔弗雷德·赛耶·马汉（1840—1914），海军战争学院上尉和教师。相信优胜的海军战力不仅是军事力量，还是全球经济优势的手段；海军舰队的支柱是用来获得制海权的战舰。其著作鼓吹海上实力在世界政治中的重要作用，在其他国家传阅、成为其海军战略的蓝本；美国海军试图实施其战略以增强海上实力，强烈支持美国造船业的进步。",
+      "source_context": "与造船业工业化（钢铁取代木材、蒸汽取代船帆）语境相连。",
+      "gaps": "海军战争学院不立卡（一句提及）。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1840—1914年",
+          "span": "L434",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "因为他们正试图实施阿尔弗雷德·赛耶·马汉（Alfred Thayer Mahan, 1840—1914年）的战略，以增强美国海上实力"
+        },
+        {
+          "name": "occupation",
+          "value": "海军战争学院上尉和教师",
+          "span": "L434",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "马汉是海军战争学院上尉和教师"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "相信优胜的海军战力不仅是军事力量，还是全球经济优势的手段；海军舰队的支柱是战舰（用来获得制海权）",
+          "span": "L434",
+          "claim": "源文给出战略思想。",
+          "scope": "source_claim",
+          "quote": "他相信优胜的海军战力不仅仅是一种军事力量，还是全球经济优势的手段"
+        },
+        {
+          "name": "key_publications",
+          "value": "鼓吹海上实力在世界政治中所起重要作用的著作（在其他国家传阅、成为其海军战略的蓝本；具体书名源文未给）",
+          "span": "L434",
+          "claim": "源文给出著作影响。",
+          "scope": "source_claim",
+          "quote": "他的著作鼓吹海上实力在世界政治中所起的重要作用，这些书籍在其他国家传阅，成为其海军战略的蓝本"
+        }
+      ]
+    }
+  ]
+}

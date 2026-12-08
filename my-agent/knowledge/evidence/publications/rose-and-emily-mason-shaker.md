@@ -1,0 +1,12 @@
+# 证据表：and Emily Mason. Shaker Tradition and Design. New York
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-rose-and-emily-mason-shaker-001 | units/publications/rose-and-emily-mason-shaker | title_original | world-design-history-ch13 | L1348 | Rose, Milton C. and Emily Mason. Shaker Tradition and Design. New York: Bonanza Books, 1975. | bibliographic_fact | book_world-design-history | — |
+| evd-rose-and-emily-mason-shaker-002 | units/publications/rose-and-emily-mason-shaker | author | world-design-history-ch13 | L1348 | Rose, Milton C. and Emily Mason. Shaker Tradition and Design. New York: Bonanza Books, 1975. | bibliographic_fact | book_world-design-history | — |
+| evd-rose-and-emily-mason-shaker-003 | units/publications/rose-and-emily-mason-shaker | publication_year | world-design-history-ch13 | L1348 | Rose, Milton C. and Emily Mason. Shaker Tradition and Design. New York: Bonanza Books, 1975. | bibliographic_fact | book_world-design-history | — |
+| evd-rose-and-emily-mason-shaker-004 | units/publications/rose-and-emily-mason-shaker | publisher | world-design-history-ch13 | L1348 | Rose, Milton C. and Emily Mason. Shaker Tradition and Design. New York: Bonanza Books, 1975. | bibliographic_fact | book_world-design-history | — |
+| evd-rose-and-emily-mason-shaker-005 | units/publications/rose-and-emily-mason-shaker | publication_place | world-design-history-ch13 | L1348 | Rose, Milton C. and Emily Mason. Shaker Tradition and Design. New York: Bonanza Books, 1975. | bibliographic_fact | book_world-design-history | — |
+| evd-rose-and-emily-mason-shaker-006 | units/publications/rose-and-emily-mason-shaker | publication_type | world-design-history-ch13 | L1348 | Rose, Milton C. and Emily Mason. Shaker Tradition and Design. New York: Bonanza Books, 1975. | entity_identity_only | book_world-design-history | — |
+| evd-rose-and-emily-mason-shaker-007 | units/publications/rose-and-emily-mason-shaker | chicago_citation | world-design-history-ch13 | L1348 | Rose, Milton C. and Emily Mason. Shaker Tradition and Design. New York: Bonanza Books, 1975. | bibliographic_fact | book_world-design-history | — |
+| evd-rose-and-emily-mason-shaker-008 | units/publications/rose-and-emily-mason-shaker | bibliographic_boundary | world-design-history-ch13 | L1348 | Rose, Milton C. and Emily Mason. Shaker Tradition and Design. New York: Bonanza Books, 1975. | entity_identity_only | book_world-design-history | — |

@@ -1,0 +1,2467 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch6/full.md",
+  "source_sha256": "C7046FBE50DFDBB41586F065E578708AC40D1C7793C439C0C142CA92372E5649",
+  "source_line_count": 879,
+  "note": "本清单由 .tools/build_ch6_candidates.mjs 从 knowledge/batch/specs-ch6/*.json 派生；section 按最近的上位 ## 标题回算（1 级标题的书影排字不参与），anchor 取该卡首条 ≤120 字符引文（build_ch6 已逐字校验）。",
+  "candidates": [
+    {
+      "id": "francis-bacon-person",
+      "label": "弗朗西斯·培根",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 10) · 简介",
+          "line_start": 22,
+          "line_end": 24,
+          "anchor": "Francis Bacon, 1561—1626年"
+        }
+      ],
+      "decision_note": "英国哲学家培根（1561—1626）主张人应重视对自然的观察，而非把行为捆绑在神学理解上；其1620年《伟大的复兴》区分了失效的科学应用与不断完善的机械艺术。",
+      "drafted_card": "knowledge/units/persons/francis-bacon.md"
+    },
+    {
+      "id": "galileo-galilei-person",
+      "label": "伽利略·伽利莱",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 10) · 简介",
+          "line_start": 26,
+          "line_end": 30,
+          "anchor": "Galileo Galilei, 1564—1642年"
+        }
+      ],
+      "decision_note": "伽利略（1564—1642）因地球绕日观点与机械工程著作闻名；他通过对木梁的数学分析证明尺度放大后自重增长快于承重力，并把结论推广为适用于任何机械与结构形式的平衡理论。",
+      "drafted_card": "knowledge/units/persons/galileo-galilei.md"
+    },
+    {
+      "id": "ramelli-diverse-machines-publication",
+      "label": "《阿戈斯蒂诺·拉梅利上校的多样人工机械》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 10) · 简介",
+          "line_start": 28,
+          "line_end": 28,
+          "anchor": "1588年阿戈斯蒂诺·拉梅利"
+        }
+      ],
+      "decision_note": "拉梅利1588年的机械著作与荣卡1607年的《机械博览》基本是对现存设备的描述，也包含仅存于想象中的设备，如永动机。",
+      "drafted_card": "knowledge/units/publications/ramelli-diverse-machines.md"
+    },
+    {
+      "id": "zonca-theater-of-machines-publication",
+      "label": "《机械博览》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_year",
+        "title_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 10) · 简介",
+          "line_start": 28,
+          "line_end": 28,
+          "anchor": "1607年维托里奥·荣卡"
+        }
+      ],
+      "decision_note": "维托里奥·荣卡1607年的《机械博览》与拉梅利1588年的著作同属描述现存设备、兼及想象设备的机械书。",
+      "drafted_card": "knowledge/units/publications/zonca-theater-of-machines.md"
+    },
+    {
+      "id": "william-petty-person",
+      "label": "威廉·佩蒂",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 10) · 简介",
+          "line_start": 32,
+          "line_end": 32,
+          "anchor": "William Petty, 1623—1687年"
+        }
+      ],
+      "decision_note": "佩蒂（1623—1687）曾任克伦威尔军队随军医生，是劳动分工实践的先驱；他组织对爱尔兰的详细调查，按技术与专业分配工作，并把工坊生产工序拆给不同工匠专责。",
+      "drafted_card": "knowledge/units/persons/william-petty.md"
+    },
+    {
+      "id": "bottega-term",
+      "label": "工坊（bottega）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "historical_context",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 42,
+          "line_end": 48,
+          "anchor": "文艺复兴时期的工坊可以进行绘画、雕塑、建筑和其他小型装饰物品的生产"
+        }
+      ],
+      "decision_note": "工坊是意大利艺术生产的基础：艺术家仍留行会但可自选项目，工坊可生产绘画、雕塑、建筑与小件装饰品，承接委托并指导专家制造。",
+      "drafted_card": "knowledge/units/terms/bottega.md"
+    },
+    {
+      "id": "disegno-term",
+      "label": "素描（disegno）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 42,
+          "line_end": 44,
+          "anchor": "素描（意大利语，disegno）"
+        }
+      ],
+      "decision_note": "文艺复兴时期看待艺术天赋的核心在素描或绘画；瓦萨里认为素描是观察自然、人体与动植物的协调比例而获得的心智力，汉兰达更把它扩为一种判断力品质。",
+      "drafted_card": "knowledge/units/terms/disegno.md"
+    },
+    {
+      "id": "giorgio-vasari-person",
+      "label": "乔尔乔·瓦萨里",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 42,
+          "line_end": 42,
+          "anchor": "Giorgio Vasari, 1511—1574年"
+        }
+      ],
+      "decision_note": "瓦萨里（1511—1574）作为艺术理论学家参与界定了素描的含义，认为它远非绘画能力所能涵盖，而是观察自然与人体比例获得的心智力。",
+      "drafted_card": "knowledge/units/persons/giorgio-vasari.md"
+    },
+    {
+      "id": "leon-battista-alberti-person",
+      "label": "里昂·巴蒂斯塔·阿尔贝蒂",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 42,
+          "line_end": 42,
+          "anchor": "Leon Battista Alberti, 1404—1472年"
+        }
+      ],
+      "decision_note": "阿尔贝蒂（1404—1472）是建筑理论学家，认为素描的某些方面难以直接察觉却强烈影响建筑风格形式，并在《论建筑艺术》中提出建筑师应通过和谐的空间结构展现建筑形式。",
+      "drafted_card": "knowledge/units/persons/leon-battista-alberti.md"
+    },
+    {
+      "id": "alberti-on-the-art-of-building-publication",
+      "label": "《论建筑艺术》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 42,
+          "line_end": 42,
+          "anchor": "《论建筑艺术》（On the Art of Building"
+        }
+      ],
+      "decision_note": "阿尔贝蒂的《论建筑艺术》在其逝世后于1485年出版，书中提出建筑师的目的是通过和谐的空间结构展现建筑形式。",
+      "drafted_card": "knowledge/units/publications/alberti-on-the-art-of-building.md"
+    },
+    {
+      "id": "francesco-de-hollanda-person",
+      "label": "弗朗西斯科·德·汉兰达",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 44,
+          "line_end": 44,
+          "anchor": "Francesco de Hollanda，约1517—1585年"
+        }
+      ],
+      "decision_note": "汉兰达（约1517—1585）是来自葡萄牙的理论家、建筑师和艺术家，他认为素描表达一种判断力品质，从衣着选择到田间劳作都展现人类行为。",
+      "drafted_card": "knowledge/units/persons/francesco-de-hollanda.md"
+    },
+    {
+      "id": "andrea-del-verrocchio-person",
+      "label": "安德烈亚·韦罗基奥",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "education",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 54,
+          "line_end": 54,
+          "anchor": "Andrea del Verrocchio, 1435—1488年"
+        }
+      ],
+      "decision_note": "韦罗基奥（1435—1488）在佛罗伦萨开设最全能的工坊之一，金匠学徒出身后兼学绘画与雕塑，承接铜钟、陵墓、圣坛绘画、横幅与锦旗等多类委托。",
+      "drafted_card": "knowledge/units/persons/andrea-del-verrocchio.md"
+    },
+    {
+      "id": "verrocchio-lamp-work",
+      "label": "韦罗基奥铜质灯台",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "date",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 54,
+          "line_end": 56,
+          "anchor": "即1468年为领主宫的一个小教堂制造铜质灯台"
+        }
+      ],
+      "decision_note": "1468年梅蒂奇家族委托韦罗基奥为领主宫小教堂制造铜质灯台，以纪念科莱奥尼战争结束；工艺含图纸、陶土模具、上蜡浮雕、蜡质文字与浇铸组装。",
+      "drafted_card": "knowledge/units/works/verrocchio-lamp.md"
+    },
+    {
+      "id": "leonardo-da-vinci-person",
+      "label": "李奥纳多·达·芬奇",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "education",
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 66,
+          "line_end": 70,
+          "anchor": "李奥纳多·达·芬奇（1452—1519年）"
+        }
+      ],
+      "decision_note": "达·芬奇（1452—1519）15岁入韦罗基奥工坊，学绘画、雕塑与机械艺术；1482年赴米兰为公爵服务，注册为「公爵阁下的画师与工程师」，管理大型工坊并任工程顾问。",
+      "drafted_card": "knowledge/units/persons/leonardo-da-vinci.md"
+    },
+    {
+      "id": "cassone-term",
+      "label": "卡索奈长箱（cassone）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 76,
+          "line_end": 76,
+          "anchor": "卡索奈长箱一般成对出现，通常由上一辈流传给下一辈"
+        }
+      ],
+      "decision_note": "卡索奈长箱是文艺复兴家庭常见的木质婚礼匣子，一般成对出现、由上一辈传给下一辈，箱体由专业工匠雕刻装饰，并绘有新婚夫妻纹章与叙事画。",
+      "drafted_card": "knowledge/units/terms/cassone.md"
+    },
+    {
+      "id": "murano-glass-term",
+      "label": "慕拉诺玻璃",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "historical_context",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 78,
+          "line_end": 80,
+          "anchor": "慕拉诺（Murano）是现在威尼斯的一座小岛，曾是这个行业的中心"
+        }
+      ],
+      "decision_note": "慕拉诺是威尼斯的一座小岛、意大利玻璃业的中心；16世纪末岛上七千多人口中近半数参与玻璃制作，16世纪研发出形体轻盈、色彩生动、装饰丰富的自家式样。",
+      "drafted_card": "knowledge/units/terms/murano-glass.md"
+    },
+    {
+      "id": "venetian-arsenal-institution",
+      "label": "威尼斯军械厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "founding_year",
+        "functions",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利",
+          "line_start": 82,
+          "line_end": 84,
+          "anchor": "这里的军械厂（Arsenal）建成于1104年左右"
+        }
+      ],
+      "decision_note": "威尼斯军械厂约建于1104年，新军械厂1320年建成；它采用劳动力分配与标准件、并有水道生产线，16世纪早期雇工16000人，最高效时一天交付一艘船。",
+      "drafted_card": "knowledge/units/institutions/venetian-arsenal.md"
+    },
+    {
+      "id": "caravel-term",
+      "label": "卡拉维尔轻帆船",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## ·葡萄牙和西班牙",
+          "line_start": 98,
+          "line_end": 98,
+          "anchor": "轻型帆船“卡拉维尔”（caravel）"
+        }
+      ],
+      "decision_note": "卡拉维尔是葡萄牙王子与航海家亨利用于探索非洲海岸的轻型帆船：阔体、两到三根桅杆、三角形船帆，可高速航行。",
+      "drafted_card": "knowledge/units/terms/caravel.md"
+    },
+    {
+      "id": "carrack-term",
+      "label": "克拉克大帆船",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## ·葡萄牙和西班牙",
+          "line_start": 100,
+          "line_end": 100,
+          "anchor": "克拉克（carrack）大帆船"
+        }
+      ],
+      "decision_note": "克拉克大帆船是15世纪末取代卡拉维尔的更大吨位船型，三到四根桅杆、操作更复杂，用于印度航线与跨大西洋远途航行。",
+      "drafted_card": "knowledge/units/terms/carrack.md"
+    },
+    {
+      "id": "henry-the-navigator-person",
+      "label": "航海家亨利",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·葡萄牙和西班牙",
+          "line_start": 98,
+          "line_end": 98,
+          "anchor": "葡萄牙王子以及航海家亨利（Henry）"
+        }
+      ],
+      "decision_note": "航海家亨利是葡萄牙王子，卡拉维尔轻帆船是他用来探索非洲海岸的原创发明。",
+      "drafted_card": "knowledge/units/persons/henry-the-navigator.md"
+    },
+    {
+      "id": "christopher-columbus-person",
+      "label": "克里斯托弗·哥伦布",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "major_contributions",
+        "education_and_associations"
+      ],
+      "evidence": [
+        {
+          "section": "## ·葡萄牙和西班牙",
+          "line_start": 102,
+          "line_end": 102,
+          "anchor": "可是1492年他意外登陆了美洲大陆上的加勒比（Caribbean）群岛"
+        }
+      ],
+      "decision_note": "西班牙国王费迪南德与王后伊莎贝拉资助哥伦布寻找香料，1492年他意外登陆加勒比群岛。",
+      "drafted_card": "knowledge/units/persons/christopher-columbus.md"
+    },
+    {
+      "id": "vargueno-term",
+      "label": "雕花立橱（vargueño）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## ·葡萄牙和西班牙",
+          "line_start": 104,
+          "line_end": 104,
+          "anchor": "出现在16世纪的“雕花立橱”（vargueño）是一种放置在木架子上的橱柜"
+        }
+      ],
+      "decision_note": "雕花立橱是16世纪西班牙出现的一种放置在木架子上的橱柜，体现穆迪哈尔人设计风格，用骨、象牙、乌木或黄杨木做几何镶嵌。",
+      "drafted_card": "knowledge/units/terms/vargueno.md"
+    },
+    {
+      "id": "sillon-frailero-term",
+      "label": "修士椅（sillón frailero）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·葡萄牙和西班牙",
+          "line_start": 110,
+          "line_end": 110,
+          "anchor": "设计师采用了皮质靠背和坐垫"
+        }
+      ],
+      "decision_note": "修士椅是西班牙的一种折叠椅，设计师采用皮质靠背和坐垫。",
+      "drafted_card": "knowledge/units/terms/sillon-frailero.md"
+    },
+    {
+      "id": "dutch-east-india-company-institution",
+      "label": "荷兰东印度公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "founding_year",
+        "functions",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·荷兰",
+          "line_start": 114,
+          "line_end": 114,
+          "anchor": "1602年，荷兰东印度公司（East India Company）成立"
+        }
+      ],
+      "decision_note": "荷兰东印度公司1602年成立，由政府授权垄断亚洲殖民经营，是第一家发行股票的公司，也被认为拥有发动战争、缔约、铸币与建立殖民地等国家权力。",
+      "drafted_card": "knowledge/units/institutions/dutch-east-india-company.md"
+    },
+    {
+      "id": "fluitschip-term",
+      "label": "快速平底船",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## ·荷兰",
+          "line_start": 114,
+          "line_end": 114,
+          "anchor": "荷兰发明了快速平底船（fluitschip）"
+        }
+      ],
+      "decision_note": "快速平底船是荷兰为海外贸易发明的一种长窄、三桅、单层甲板下带大货仓的船只，专为装货设计，所需船员少、造价低。",
+      "drafted_card": "knowledge/units/terms/fluitschip.md"
+    },
+    {
+      "id": "francis-i-person",
+      "label": "弗朗西斯一世",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "period",
+        "major_contributions",
+        "education_and_associations"
+      ],
+      "evidence": [
+        {
+          "section": "## ·法国",
+          "line_start": 120,
+          "line_end": 120,
+          "anchor": "1515年到1547年的法国统治者弗朗西斯一世（Francis I）"
+        }
+      ],
+      "decision_note": "弗朗西斯一世是1515—1547年的法国统治者，更关心吸引意大利工匠来法为王室制造奢侈品，招募工匠与艺术家安置于皇家工厂，并在1516年邀请达·芬奇赴法。",
+      "drafted_card": "knowledge/units/persons/francis-i.md"
+    },
+    {
+      "id": "benvenuto-cellini-person",
+      "label": "本韦努托·塞里尼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "education",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## ·法国",
+          "line_start": 122,
+          "line_end": 122,
+          "anchor": "Benvenuto Cellini, 1500—1571年"
+        }
+      ],
+      "decision_note": "塞里尼（1500—1571）是意大利金匠，在佛罗伦萨学艺，曾任罗马教皇铸币厂设计师与铸模师，1540年抵法为国王制作黄金珐琅盐罐。",
+      "drafted_card": "knowledge/units/persons/benvenuto-cellini.md"
+    },
+    {
+      "id": "cellini-salt-cellar-work",
+      "label": "塞里尼黄金盐罐",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "material_medium",
+        "depicted_subject",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·法国",
+          "line_start": 122,
+          "line_end": 124,
+          "anchor": "这件黄金珐琅质地的作品"
+        }
+      ],
+      "decision_note": "盐罐以海神与化身为美妇的土地两个形象为核心，海神持三叉戟、下方为船形盛盐器，土地旁为装胡椒的微型爱奥尼亚神殿，四周点缀海陆生物与四季、四风形象。",
+      "drafted_card": "knowledge/units/works/cellini-salt-cellar.md"
+    },
+    {
+      "id": "jean-baptiste-colbert-person",
+      "label": "简·巴普蒂斯特·科博特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·法国",
+          "line_start": 126,
+          "line_end": 130,
+          "anchor": "Jean-Baptiste Colbert, 1619—1683年"
+        }
+      ],
+      "decision_note": "科博特（1619—1683）任法国财政部长，以国家经济主义政策强化本土经济：改造造船工艺、设三所造船学校、创办法国东印度公司、发布产品标准并把行会体系扩大为质量控制手段。",
+      "drafted_card": "knowledge/units/persons/jean-baptiste-colbert.md"
+    },
+    {
+      "id": "gobelins-institution",
+      "label": "哥白林厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "active_period"
+      ],
+      "evidence": [
+        {
+          "section": "## ·法国",
+          "line_start": 132,
+          "line_end": 132,
+          "anchor": "哥白林厂的地位被提升为“皇家家具 工厂之冠”"
+        }
+      ],
+      "decision_note": "哥白林厂原生产挂毯，1663年起由勒·布朗主事，1667年升格为「皇家家具工厂之冠」，生产家具、挂毯与艺术品供凡尔赛宫等皇家宫殿使用。",
+      "drafted_card": "knowledge/units/institutions/gobelins.md"
+    },
+    {
+      "id": "charles-le-brun-person",
+      "label": "查尔斯·勒·布朗",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "awards",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·法国",
+          "line_start": 132,
+          "line_end": 134,
+          "anchor": "Charles Le Brun, 1619—1690年"
+        }
+      ],
+      "decision_note": "勒·布朗（1619—1690）1660年成为「首席国王画师」，1663年主事哥白林厂，管理织工、细木工、金匠、银匠等工匠群体，并继续设计小圆桌、挂链、镜子和挂毯。",
+      "drafted_card": "knowledge/units/persons/charles-le-brun.md"
+    },
+    {
+      "id": "andre-charles-boulle-person",
+      "label": "安德烈·查尔斯·布勒",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "awards"
+      ],
+      "evidence": [
+        {
+          "section": "## ·法国",
+          "line_start": 139,
+          "line_end": 139,
+          "anchor": "André-Charles Boulle, 1642—1732年"
+        }
+      ],
+      "decision_note": "布勒（1642—1732）以黄铜与玳瑁镶嵌的表层装饰著称，1672年被路易十四选为凡尔赛宫细木工匠，其风格席卷欧洲并在18—19世纪被广泛模仿。",
+      "drafted_card": "knowledge/units/persons/andre-charles-boulle.md"
+    },
+    {
+      "id": "boulle-style-term",
+      "label": "布勒风格",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·法国",
+          "line_start": 139,
+          "line_end": 139,
+          "anchor": "被称作“布勒风格”（boulle，或buhl）"
+        }
+      ],
+      "decision_note": "布勒风格指以黄铜和玳瑁镶嵌的表层装饰技艺，源自16世纪意大利工匠，经布勒发扬后成为法国巴洛克家具的标志，后世凡黑红底板上带铜质镶嵌的家具都称此名。",
+      "drafted_card": "knowledge/units/terms/boulle-style.md"
+    },
+    {
+      "id": "english-east-india-company-institution",
+      "label": "英国东印度公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "founding_year",
+        "functions",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·英国",
+          "line_start": 153,
+          "line_end": 153,
+          "anchor": "它成立于1600年"
+        }
+      ],
+      "decision_note": "英国东印度公司1600年成立，起初为在东亚、东南亚与印度建立贸易关系，是16世纪中期一系列特许公司中最成功、延续最久的一家，并在中国海岸设立海关与贸易中心。",
+      "drafted_card": "knowledge/units/institutions/english-east-india-company.md"
+    },
+    {
+      "id": "nonesuch-chest-term",
+      "label": "无双柜",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·英国",
+          "line_start": 159,
+          "line_end": 159,
+          "anchor": "这些储物箱通常被称为“无双柜”（nonesuch chests）"
+        }
+      ],
+      "decision_note": "无双柜是英国模仿意大利原型的储物箱，或从德国进口、或由在英德国工人制造，因亨利八世1541年建成的「无双宫」得名，其镶嵌形式模仿建筑风格。",
+      "drafted_card": "knowledge/units/terms/nonesuch-chest.md"
+    },
+    {
+      "id": "tallboy-term",
+      "label": "高脚橱柜",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## ·英国",
+          "line_start": 163,
+          "line_end": 163,
+          "anchor": "这种双层衣柜在英国被称之为“高脚橱柜”（tallboys）"
+        }
+      ],
+      "decision_note": "高脚橱柜是17世纪英国把橱柜高度翻倍以增加储藏空间的衣柜，英国称 tallboys、美国称 highbys，柜体用轮子或其他平台支撑。",
+      "drafted_card": "knowledge/units/terms/tallboy.md"
+    },
+    {
+      "id": "gerrit-jensen-person",
+      "label": "加瑞特·简森",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·英国",
+          "line_start": 167,
+          "line_end": 167,
+          "anchor": "生于1680年之前，卒于1715年"
+        }
+      ],
+      "decision_note": "简森（1680年前生，1715年卒）为英国王室工作，为威廉三世与玛丽二世制作涂漆、金属镶嵌或细木镶嵌家具，被称为「英国的布勒」，可能是英国第一位获个人声誉的家具工匠。",
+      "drafted_card": "knowledge/units/persons/gerrit-jensen.md"
+    },
+    {
+      "id": "johann-gutenberg-person",
+      "label": "约翰·古腾堡",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 173,
+          "line_end": 181,
+          "anchor": "Johann Gutenberg, 1398—1468年"
+        }
+      ],
+      "decision_note": "古腾堡（1398—1468）是美因茨金匠出身，把活字印刷拆成耐用活字、压印机械与稠厚油墨三个问题分别解决，1450—1455年间印成第一本《圣经》。",
+      "drafted_card": "knowledge/units/persons/johann-gutenberg.md"
+    },
+    {
+      "id": "metal-movable-type-procedure",
+      "label": "金属活字印刷",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "process_steps",
+        "materials_used",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 181,
+          "line_end": 185,
+          "anchor": "这些凸模之后被按压进入较为柔软的铜或黄铜中，制作出字母的凹模"
+        }
+      ],
+      "decision_note": "欧洲金属活字印刷以钢凸模压入铜或黄铜制凹模、铸造可重复使用的活字，配螺杆压印机与油性墨水，字体多仿抄写员的 Textura 哥特体。",
+      "drafted_card": "knowledge/units/procedures/metal-movable-type.md"
+    },
+    {
+      "id": "peter-schoffer-person",
+      "label": "皮特·舍弗",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 181,
+          "line_end": 193,
+          "anchor": "皮特·舍弗（Peter Schöffer, 1425—"
+        }
+      ],
+      "decision_note": "舍弗（1425—1503）是有经验的图书彩饰员与抄写员，很可能参与字体设计；他在古腾堡债务诉讼中作证，后与福斯特合伙印出1455年《圣经》。",
+      "drafted_card": "knowledge/units/persons/peter-schoffer.md"
+    },
+    {
+      "id": "johann-fust-person",
+      "label": "约翰·福斯特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 189,
+          "line_end": 193,
+          "anchor": "一位富有的美因茨商人约翰·福斯特（Johann Fust）"
+        }
+      ],
+      "decision_note": "福斯特是美因茨富商，借款给古腾堡并以印刷设备为抵押，后在《圣经》将成时要求连本带息还清，与舍弗合伙印成1455年《圣经》。",
+      "drafted_card": "knowledge/units/persons/johann-fust.md"
+    },
+    {
+      "id": "gutenberg-bible-work",
+      "label": "古腾堡《圣经》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "date",
+        "format",
+        "encoding"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 193,
+          "line_end": 195,
+          "anchor": "并使其于1455年问世"
+        }
+      ],
+      "decision_note": "1455年问世的《圣经》每页两栏、每栏42行，每页排版2,500多字，共1,282页，一副字型含290种活字，姓名缩写等仍靠手工「红字印刷」。",
+      "drafted_card": "knowledge/units/works/gutenberg-bible.md"
+    },
+    {
+      "id": "intaglio-term",
+      "label": "凹雕术（intaglio）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 199,
+          "line_end": 199,
+          "anchor": "这项技术叫作“凹雕术”（intaglio）"
+        }
+      ],
+      "decision_note": "凹雕术是在铜版上研磨凹线、涂油烟墨水再以纸拓印的方法，与浮雕术用凸面印刷相反；它在德国莱茵兰与意大利北部独立出现，最初产品是纸牌。",
+      "drafted_card": "knowledge/units/terms/intaglio.md"
+    },
+    {
+      "id": "anton-koberger-person",
+      "label": "安东·克伯格",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 207,
+          "line_end": 207,
+          "anchor": "安东·克伯格（Anton Koberger，约1440/1445—1513年）"
+        }
+      ],
+      "decision_note": "克伯格（约1440/1445—1513）在纽伦堡经营15至16世纪最大的印刷商号，拥有24家出版社、雇工逾百人，1493年出版《纽伦堡纪事》。",
+      "drafted_card": "knowledge/units/persons/anton-koberger.md"
+    },
+    {
+      "id": "nuremberg-chronicle-work",
+      "label": "《纽伦堡纪事》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "image_assets",
+        "depicted_subject"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 207,
+          "line_end": 207,
+          "anchor": "《纽伦堡纪事》（Liber Chronicarium）"
+        }
+      ],
+      "decision_note": "《纽伦堡纪事》1493年由克伯格公司在纽伦堡出版，六百页，是斯科德从创世纪开始的世界史叙述，用645块原创雕版组成1,800多幅木刻插图。",
+      "drafted_card": "knowledge/units/works/nuremberg-chronicle.md"
+    },
+    {
+      "id": "hartmann-schedel-person",
+      "label": "哈特曼·斯科德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 207,
+          "line_end": 207,
+          "anchor": "《纽伦堡纪事》是哈特曼·斯科德（Hartmann Schedel）对从创世纪开始的世界历史的宏伟叙述"
+        }
+      ],
+      "decision_note": "斯科德是《纽伦堡纪事》的撰述者，该书是对从创世纪开始的世界历史的宏伟叙述。",
+      "drafted_card": "knowledge/units/persons/hartmann-schedel.md"
+    },
+    {
+      "id": "michael-wohlgemut-person",
+      "label": "麦克·乌戈穆特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 207,
+          "line_end": 209,
+          "anchor": "麦克·乌戈穆特（Micheal Wohlgemut, 1434—1519年）"
+        }
+      ],
+      "decision_note": "乌戈穆特（1434—1519）是纽伦堡祭坛用品印刷匠，受克伯格雇用来描绘插图、制作雕版并准备印刷木版；他与继子制作样本决定页面设计，角色如同今天的美术编辑。",
+      "drafted_card": "knowledge/units/persons/michael-wohlgemut.md"
+    },
+    {
+      "id": "martin-luther-person",
+      "label": "马丁·路德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 211,
+          "line_end": 215,
+          "anchor": "改革中一个主要人物是德国牧师和学者马丁·路德（Martin Luther）"
+        }
+      ],
+      "decision_note": "路德是德国牧师与学者，1517年在维滕堡城堡教堂门上钉出「九十五条论纲」，其复印件被大量印刷传播；他认为绘画与文字同为反对教堂教义的媒介，并邀克拉纳赫管理印刷社。",
+      "drafted_card": "knowledge/units/persons/martin-luther.md"
+    },
+    {
+      "id": "ninety-five-theses-publication",
+      "label": "《九十五条论纲》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 211,
+          "line_end": 211,
+          "anchor": "“九十五条论纲”（Ninety-five Theses）"
+        }
+      ],
+      "decision_note": "《九十五条论纲》是1517年路德在维滕堡城堡教堂门上钉出的鼓动性文本，经大量印刷传播，把地方事件扩大为影响深远的大争议。",
+      "drafted_card": "knowledge/units/publications/ninety-five-theses.md"
+    },
+    {
+      "id": "lucas-cranach-person",
+      "label": "老卢卡斯·克拉纳赫",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "contribution_scope",
+        "associated_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 213,
+          "line_end": 215,
+          "anchor": "Lucas Cranach the Elder, 1472—1553年"
+        }
+      ],
+      "decision_note": "克拉纳赫（1472—1553）任萨克森公爵宫廷画师，为路德及其家人绘肖像，1521年以路德肖像印刷品作信仰物证；在维滕堡设工坊，承接祭坛上色、木刻插图、彩色玻璃、武器与挂饰等委托。",
+      "drafted_card": "knowledge/units/persons/lucas-cranach.md"
+    },
+    {
+      "id": "albrecht-durer-person",
+      "label": "阿尔布雷特·丢勒",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "contribution_scope",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 316,
+          "line_end": 318,
+          "anchor": "Albrecht Dürer, 1471—1528年"
+        }
+      ],
+      "decision_note": "丢勒（1471—1528）承接绘画与图书插图木刻雕版委托，掌握木刻、雕版、蚀刻与铜版雕刻；他也为富贵家族设计盾形纹章与纽伦堡市徽，并在1515年《度量的艺术》中提出造字体系。",
+      "drafted_card": "knowledge/units/persons/albrecht-durer.md"
+    },
+    {
+      "id": "durer-underweysung-publication",
+      "label": "《度量的艺术，圆规和尺子》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_year",
+        "key_concepts_introduced"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 318,
+          "line_end": 318,
+          "anchor": "如1515年的《度量的艺术，圆规和尺子》"
+        }
+      ],
+      "decision_note": "丢勒1515年的《度量的艺术，圆规和尺子》讨论比例与对称，提出将罗马字母限制在方形框中的造字体系，以及在德国手抄本基础上构造 Textura 字体的模型体系。",
+      "drafted_card": "knowledge/units/publications/durer-underweysung.md"
+    },
+    {
+      "id": "hans-holbein-person",
+      "label": "汉斯·霍尔拜因",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "education_and_associations",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 316,
+          "line_end": 333,
+          "anchor": "汉斯·霍尔拜因（Hans Holbein the Younger，约1497—1543年）"
+        }
+      ],
+      "decision_note": "霍尔拜因（约1497—1543）在巴塞尔学肖像画，受弗罗本雇用做木刻插画与标题页设计，创造新的书籍装饰设计；其《死亡之舞》与《旧约全书》插图影响更大。",
+      "drafted_card": "knowledge/units/persons/hans-holbein.md"
+    },
+    {
+      "id": "dance-of-death-work",
+      "label": "《死亡之舞》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "material_medium",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 333,
+          "line_end": 333,
+          "anchor": "《死亡之舞》（Dance of Death）系列"
+        }
+      ],
+      "decision_note": "《死亡之舞》是霍尔拜因的木刻插图系列，与《旧约全书》插图同被视为其对公众影响最大的作品。",
+      "drafted_card": "knowledge/units/works/dance-of-death.md"
+    },
+    {
+      "id": "johann-froben-person",
+      "label": "约翰·弗罗本",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "education_and_associations"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 331,
+          "line_end": 331,
+          "anchor": "Johann Froben, 1460—1527年"
+        }
+      ],
+      "decision_note": "弗罗本（1460—1527）是推动巴塞尔成为重要出版中心的印刷匠与出版人，雇用霍尔拜因，并与伊拉兹马斯结下友谊、印行其书稿。",
+      "drafted_card": "knowledge/units/persons/johann-froben.md"
+    },
+    {
+      "id": "desiderius-erasmus-person",
+      "label": "伊拉兹马斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "education_and_associations"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 331,
+          "line_end": 331,
+          "anchor": "弗罗本还与人文学者伊拉兹马斯（Erasmus）结下了友谊"
+        }
+      ],
+      "decision_note": "伊拉兹马斯是人文学者，与弗罗本结交，指导其部分印刷工作并把书稿交给他出版。",
+      "drafted_card": "knowledge/units/persons/desiderius-erasmus.md"
+    },
+    {
+      "id": "johann-oporinus-person",
+      "label": "约翰·欧普瑞纳斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 331,
+          "line_end": 331,
+          "anchor": "Johann Oporinus, 1507—1568年"
+        }
+      ],
+      "decision_note": "欧普瑞纳斯（1507—1568）是巴塞尔印刷商，延续弗罗本的人文读物印刷传统，并出版了早期威尼斯印本《古兰经》的拉丁语版。",
+      "drafted_card": "knowledge/units/persons/johann-oporinus.md"
+    },
+    {
+      "id": "erhard-ratdolt-person",
+      "label": "艾哈德·拉特多特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 333,
+          "line_end": 454,
+          "anchor": "艾哈德·拉特多特（Erhard Ratdolt, 1442—1528年）"
+        }
+      ],
+      "decision_note": "拉特多特（1442—1528）是来自奥格斯堡、在威尼斯工作的印刷大师，1476年首次在书中加入标题页，为欧几里得《几何原理》设计科学图解，1486年发行第一份已知字体样表。",
+      "drafted_card": "knowledge/units/persons/erhard-ratdolt.md"
+    },
+    {
+      "id": "albert-pfister-person",
+      "label": "阿伯特·菲斯特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 205,
+          "line_end": 205,
+          "anchor": "Albert Pfister, 1416—1465 年"
+        }
+      ],
+      "decision_note": "菲斯特（1416—1465）是印刷匠，约1460年第一次尝试用木版印刷呈现其书，其他印刷匠随之模仿，刺激了对木刻图片的新需求。",
+      "drafted_card": "knowledge/units/persons/albert-pfister.md"
+    },
+    {
+      "id": "conrad-sweynheym-person",
+      "label": "康拉德·斯温海姆",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "education_and_associations",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 337,
+          "line_end": 337,
+          "anchor": "康拉德·斯温海姆（Conrad Sweynheym，出生年不详—1477年）"
+        }
+      ],
+      "decision_note": "斯温海姆（卒于1477）是曾为舍弗工作的德国印刷匠，与帕纳茨在苏比亚克本尼迪克特修道院设印刷所，后迁罗马，以罗马碑文大写与卡洛林小草书体合成罗马字体的第一个示例。",
+      "drafted_card": "knowledge/units/persons/conrad-sweynheym.md"
+    },
+    {
+      "id": "arnold-pannartz-person",
+      "label": "阿诺德·帕纳茨",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 337,
+          "line_end": 337,
+          "anchor": "阿诺德·帕纳茨（Arnold Pannartz，出生年不详—1476年）"
+        }
+      ],
+      "decision_note": "帕纳茨（卒于1476）是主要出版拉丁文经典读物的德国印刷匠，与斯温海姆在苏比亚克设所、后迁罗马，合印西塞罗《论雄辩家》与奥古斯丁《上帝之城》。",
+      "drafted_card": "knowledge/units/persons/arnold-pannartz.md"
+    },
+    {
+      "id": "subiaco-monastery-institution",
+      "label": "苏比亚克本尼迪克特修道院",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "location",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 337,
+          "line_end": 337,
+          "anchor": "即罗马附近苏比亚克（Subiaco）的本尼迪克特（Benedictine）修道院"
+        }
+      ],
+      "decision_note": "苏比亚克本尼迪克特修道院位于罗马附近，是意大利设立印刷所的动力来源；红衣主教托尔克马达管理院务并接待两位德国印刷匠，1465年起印书，迁罗马前仅印四份。",
+      "drafted_card": "knowledge/units/institutions/subiaco-monastery.md"
+    },
+    {
+      "id": "roman-type-term",
+      "label": "罗马字体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 337,
+          "line_end": 339,
+          "anchor": "将罗马碑文里的大写 字母和意大利作家发现的圆形小草书体结合起来"
+        }
+      ],
+      "decision_note": "罗马字体由罗马碑文大写与人文主义小草书体合成，斯温海姆与帕纳茨做出第一个示例；它与德国 Textura 传统并行，哥特体仍用于大学课本与法律书。",
+      "drafted_card": "knowledge/units/terms/roman-type.md"
+    },
+    {
+      "id": "antonio-sinibaldi-person",
+      "label": "安东尼奥·辛尼巴蒂",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 341,
+          "line_end": 341,
+          "anchor": "安东尼奥·辛尼巴蒂（Antonio Sinibaldi, 1443—1528年）"
+        }
+      ],
+      "decision_note": "辛尼巴蒂（1443—1528）是佛罗伦萨书法学校培养出的抄写员之一，该校因梅蒂奇家族轻视印刷而得以延续。",
+      "drafted_card": "knowledge/units/persons/antonio-sinibaldi.md"
+    },
+    {
+      "id": "gherardo-del-fora-person",
+      "label": "吉拉多·迪·吉尔瓦尼·弗拉",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 341,
+          "line_end": 341,
+          "anchor": "吉拉多·迪·吉尔瓦尼·弗拉（Gherardo di Giovanni del Fora, 1446—1497年）"
+        }
+      ],
+      "decision_note": "弗拉（1446—1497）是佛罗伦萨书法学校培养的艺术家，1480年前后为梅蒂奇家族创作《韵文圣诗》。",
+      "drafted_card": "knowledge/units/persons/gherardo-del-fora.md"
+    },
+    {
+      "id": "psalter-hymnal-work",
+      "label": "《韵文圣诗》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 341,
+          "line_end": 341,
+          "anchor": "《韵文圣诗》（Psalter-Hymnal，彩图15）"
+        }
+      ],
+      "decision_note": "《韵文圣诗》是1480年前后弗拉为梅蒂奇家族创作的手抄本，属佛罗伦萨书法学校传统下的精品。",
+      "drafted_card": "knowledge/units/works/psalter-hymnal.md"
+    },
+    {
+      "id": "nicolas-jenson-person",
+      "label": "尼古拉斯·简森",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "education",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 343,
+          "line_end": 385,
+          "anchor": "尼古拉斯·简森（Nicolas Jenson, 1420—1480年）"
+        }
+      ],
+      "decision_note": "简森（1420—1480）是法国图尔皇家造币厂前任大师，移居美因茨学印刷，在威尼斯以凸模做出影响深远的罗马字模；1470年为尤西比乌斯《福音护教论》制作的字体被一些学者视为史上最出众。",
+      "drafted_card": "knowledge/units/persons/nicolas-jenson.md"
+    },
+    {
+      "id": "aldus-manutius-person",
+      "label": "阿尔都斯·马努蒂乌斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 387,
+          "line_end": 394,
+          "anchor": "阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）"
+        }
+      ],
+      "decision_note": "阿尔都斯（1450—1515）是研究希腊的学者、威尼斯印刷大亨，1494年成立阿尔丁出版社，1502年起出版希腊罗马经典，推广罗马字体，可能是口袋书发明人。",
+      "drafted_card": "knowledge/units/persons/aldus-manutius.md"
+    },
+    {
+      "id": "aldine-press-institution",
+      "label": "阿尔丁出版社",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "founding_year",
+        "publishing_roles"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 387,
+          "line_end": 450,
+          "anchor": "他在1494年成立了阿尔丁（Aldine）出版社"
+        }
+      ],
+      "decision_note": "阿尔丁出版社由阿尔都斯1494年成立于威尼斯，出版希腊罗马经典与《寻爱绮梦》，以「海豚与锚缠绕」图形作社徽。",
+      "drafted_card": "knowledge/units/institutions/aldine-press.md"
+    },
+    {
+      "id": "francesco-griffo-person",
+      "label": "弗兰西斯科·格里夫",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 394,
+          "line_end": 396,
+          "anchor": "弗兰西斯科·格里夫（Francesco Griffo, 1450—1518年）"
+        }
+      ],
+      "decision_note": "格里夫（1450—1518）是博洛尼亚人，斜体字设计与制作的第一人，其斜体由宫廷草体发展而来；他还为阿尔都斯设计两款罗马字体，用于《寻爱绮梦》等书。",
+      "drafted_card": "knowledge/units/persons/francesco-griffo.md"
+    },
+    {
+      "id": "italic-type-term",
+      "label": "斜体字",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 394,
+          "line_end": 394,
+          "anchor": "这种字体由教皇官邸或档案馆手写的尚书院草体（cancelleresca corsiva）或宫廷草体（chancery cursive）发展而来"
+        }
+      ],
+      "decision_note": "斜体字由教皇官邸或档案馆的尚书院草体（宫廷草体）发展而来，格里夫为首创者；当代斜体多作罗马字体的辅助，不作主要字体。",
+      "drafted_card": "knowledge/units/terms/italic-type.md"
+    },
+    {
+      "id": "hypnerotomachia-poliphili-work",
+      "label": "《寻爱绮梦》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "depicted_subject",
+        "visual_features",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 396,
+          "line_end": 452,
+          "anchor": "《寻爱绮梦》（Hypnerotomachia Poliphili，图6.08）"
+        }
+      ],
+      "decision_note": "《寻爱绮梦》1499年由阿尔丁出版社印行，是阿尔都斯唯一插图丰富的书；其简洁排版为插图本设定新优雅标准，木刻轮廓薄、留白充足，与《纽伦堡纪事》的拥挤排版形成对比。",
+      "drafted_card": "knowledge/units/works/hypnerotomachia-poliphili.md"
+    },
+    {
+      "id": "henri-estienne-person",
+      "label": "亨利·艾斯提艾尼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 458,
+          "line_end": 458,
+          "anchor": "亨利·艾斯提艾尼（Henri Estienne，约1470—1520年）"
+        }
+      ],
+      "decision_note": "艾斯提艾尼（约1470—1520）可能是第一位重要的法国印刷匠，1503年在巴黎设印刷机构，字体从哥特体经德国字体转向罗马字体。",
+      "drafted_card": "knowledge/units/persons/henri-estienne.md"
+    },
+    {
+      "id": "geoffroy-tory-person",
+      "label": "杰弗里·托里",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "awards"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 460,
+          "line_end": 462,
+          "anchor": "杰弗里·托里（Geoffroy Tory, 1480—1533年）"
+        }
+      ],
+      "decision_note": "托里（1480—1533）是学者、印刷匠、字型设计师与雕工，曾留学意大利并为艾斯提艾尼校读；1529年《鲜花遍野》很可能促使弗朗西斯一世1530年任命他为「国王印刷匠」。",
+      "drafted_card": "knowledge/units/persons/geoffroy-tory.md"
+    },
+    {
+      "id": "champ-fleury-publication",
+      "label": "《鲜花遍野》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_year",
+        "core_arguments",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 462,
+          "line_end": 538,
+          "anchor": "1529年，托里完成了一件重要的字体创作——《鲜花遍野》（Champ Fleury）"
+        }
+      ],
+      "decision_note": "《鲜花遍野》1529年出版，是以字体为主题的第一份理论文本；它提出重音、撇号、变音符号等标点方案，比较字体与人体比例，并给出在10×10网格中构造23个罗马字母的方法。",
+      "drafted_card": "knowledge/units/publications/champ-fleury.md"
+    },
+    {
+      "id": "claude-garamond-person",
+      "label": "克劳德·加拉蒙蒂",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "education",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 542,
+          "line_end": 542,
+          "anchor": "Garamond，约1490—1561年）"
+        }
+      ],
+      "decision_note": "加拉蒙蒂（约1490—1561）师从托里的独立印刷匠，首份委托是「希腊皇家字体」，为19世纪前希腊字母设计奠定基调；其罗马体与斜体约1550年为罗伯特·艾斯提艾尼设计。",
+      "drafted_card": "knowledge/units/persons/claude-garamond.md"
+    },
+    {
+      "id": "romain-du-roi-term",
+      "label": "皇家罗马字体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "proposed_by",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 582,
+          "line_end": 582,
+          "anchor": "他们决定使用一种 $48\\times48$ 的网格栅来规范每个字母的设计"
+        }
+      ],
+      "decision_note": "皇家罗马字体是1692年路易十四召集学者、由加宗领导设计的字母表，用48×48网格规范每个字母以求数学和谐，字模由格朗让完成。",
+      "drafted_card": "knowledge/units/terms/romain-du-roi.md"
+    },
+    {
+      "id": "philippe-grandjean-person",
+      "label": "菲利普·格朗让",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 582,
+          "line_end": 582,
+          "anchor": "菲利普·格朗让（Philippe Grandjean, 1666—1714年）"
+        }
+      ],
+      "decision_note": "格朗让（1666—1714）是字型雕刻师，负责把学院派栅格约束下的铜版雕版转化为皇家罗马字体的最终字模。",
+      "drafted_card": "knowledge/units/persons/philippe-grandjean.md"
+    },
+    {
+      "id": "william-caxton-person",
+      "label": "威廉·卡克斯顿",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope",
+        "education_and_associations"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国",
+          "line_start": 586,
+          "line_end": 606,
+          "anchor": "威廉·卡克斯顿（William Caxton，约1422—1491年）"
+        }
+      ],
+      "decision_note": "卡克斯顿（约1422—1491）在布鲁日印出第一本英文书《特洛伊历史回溯》并设计标题，后回威斯敏斯特设出版社，出书近一百本，包括乔叟与马洛里作品。",
+      "drafted_card": "knowledge/units/persons/william-caxton.md"
+    },
+    {
+      "id": "canterbury-tales-publication",
+      "label": "《坎特伯雷故事集》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国",
+          "line_start": 606,
+          "line_end": 606,
+          "anchor": "乔叟的《坎特伯雷故事集》（Canterbury Tales）"
+        }
+      ],
+      "decision_note": "《坎特伯雷故事集》是乔叟的作品，被卡克斯顿列入其出版的近一百本图书，属英国中世纪文学最优秀的作品之一。",
+      "drafted_card": "knowledge/units/publications/canterbury-tales.md"
+    },
+    {
+      "id": "le-morte-darthur-publication",
+      "label": "《亚瑟之死》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国",
+          "line_start": 606,
+          "line_end": 606,
+          "anchor": "《亚瑟之死》（Le Mort d'Arthur）"
+        }
+      ],
+      "decision_note": "《亚瑟之死》是托马斯·马洛里爵士的作品，属卡克斯顿出版书目中英国中世纪文学最优秀之列。",
+      "drafted_card": "knowledge/units/publications/le-morte-darthur.md"
+    },
+    {
+      "id": "christophe-plantin-person",
+      "label": "克里斯托弗·普拉丁",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 低地国家",
+          "line_start": 610,
+          "line_end": 610,
+          "anchor": "克里斯托弗·普拉丁（Christophe Plutin, 1520—1589年）"
+        }
+      ],
+      "decision_note": "普拉丁（1520—1589）是法国装订商与书商，1555年在安特卫普设印刷社，印希伯来语、拉丁语、荷兰语《圣经》，1573年完成八卷多语种《圣经》。",
+      "drafted_card": "knowledge/units/persons/christophe-plantin.md"
+    },
+    {
+      "id": "house-of-elzevir-institution",
+      "label": "艾尔塞维尔家族出版社",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "founding_year",
+        "publishing_roles"
+      ],
+      "evidence": [
+        {
+          "section": "## 低地国家",
+          "line_start": 614,
+          "line_end": 614,
+          "anchor": "由路易斯·艾尔塞维尔（Louis Elzevir, 1540—1617年）成立于莱顿市并在1583年出版了第一本图书"
+        }
+      ],
+      "decision_note": "艾尔塞维尔家族是普拉丁在荷兰的竞争对手，由路易斯·艾尔塞维尔1583年在莱顿出第一本书，曾为受宗教压迫的伽利略出书，并与莱顿大学紧密合作。",
+      "drafted_card": "knowledge/units/institutions/house-of-elzevir.md"
+    },
+    {
+      "id": "jacob-cromberger-person",
+      "label": "雅各布·克罗姆博格",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 低地国家",
+          "line_start": 616,
+          "line_end": 616,
+          "anchor": "雅各布·克罗姆博格（Jacob Cromberger，出生年不详—1528年）"
+        }
+      ],
+      "decision_note": "克罗姆博格（卒于1528）是活跃于西班牙的德国印刷匠，1502年在塞维利亚设社，正文用罗马体、评论用德文哥特体，并从国王处取得在墨西哥印刷的特权。",
+      "drafted_card": "knowledge/units/persons/jacob-cromberger.md"
+    },
+    {
+      "id": "abraham-garton-person",
+      "label": "亚伯拉罕·嘉顿",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 希伯来排版与印刷行业",
+          "line_start": 620,
+          "line_end": 620,
+          "anchor": "他在1475年印刷了第一本标注日期的希伯来语书籍"
+        }
+      ],
+      "decision_note": "嘉顿（生卒年不详）据说迁居意大利卡拉布里亚雷吉，1475年印出第一本标注日期的希伯来语书籍，内容是拉什对摩西五经的评论，使用西班牙系行书字体。",
+      "drafted_card": "knowledge/units/persons/abraham-garton.md"
+    },
+    {
+      "id": "daniel-bomberg-person",
+      "label": "丹尼尔·鲍姆博格",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 希伯来排版与印刷行业",
+          "line_start": 622,
+          "line_end": 622,
+          "anchor": "丹尼尔·鲍姆博格（Daniel Bomberg，出生年不详—1549年）"
+        }
+      ],
+      "decision_note": "鲍姆博格（卒于1549）是来自安特卫普的天主教商人，约1517年在威尼斯设社，出书逾230种，含九卷希伯来语与阿拉姆语《犹太法典》，沿用松奇诺字体。",
+      "drafted_card": "knowledge/units/persons/daniel-bomberg.md"
+    },
+    {
+      "id": "soncino-press-institution",
+      "label": "松奇诺印刷厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "location",
+        "publishing_roles"
+      ],
+      "evidence": [
+        {
+          "section": "## 希伯来排版与印刷行业",
+          "line_start": 622,
+          "line_end": 622,
+          "anchor": "一位父亲和两个儿子迁到克雷蒙纳（Cremona）附近的松奇诺（Soncinos）"
+        }
+      ],
+      "decision_note": "松奇诺印刷厂由一位父亲与两个儿子在克雷蒙纳附近的松奇诺设立，出版130余本希伯来语书籍，另印拉丁语人文主义文学，其字体为鲍姆博格沿用。",
+      "drafted_card": "knowledge/units/institutions/soncino-press.md"
+    },
+    {
+      "id": "fell-types-term",
+      "label": "菲尔字体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "proposed_by"
+      ],
+      "evidence": [
+        {
+          "section": "## 后续进展",
+          "line_start": 634,
+          "line_end": 634,
+          "anchor": "并称之为“菲尔字体”（Fell types）"
+        }
+      ],
+      "decision_note": "菲尔字体是铸模雕刻师德克·沃斯肯斯设计的荷兰语字体，由约翰·菲尔从荷兰购入铸模后用于牛津大学出版社，提升了英国印刷标准。",
+      "drafted_card": "knowledge/units/terms/fell-types.md"
+    },
+    {
+      "id": "coranto-term",
+      "label": "库朗特（新闻传单）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 后续进展",
+          "line_start": 636,
+          "line_end": 636,
+          "anchor": "小幅新闻传单被称为“库朗特”（coranto）"
+        }
+      ],
+      "decision_note": "库朗特是英国的小幅新闻传单，用于登载有报道价值的事件；英国第一份正规新闻刊物为1622年的《新闻周报》，第一份真正意义上的报纸是1666年创刊的《伦敦宪报》。",
+      "drafted_card": "knowledge/units/terms/coranto.md"
+    },
+    {
+      "id": "london-gazette-publication",
+      "label": "《伦敦宪报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 后续进展",
+          "line_start": 636,
+          "line_end": 636,
+          "anchor": "英国第一份真正意义上的报纸是《伦敦宪报》（London Gazette），于1666年开始发行"
+        }
+      ],
+      "decision_note": "《伦敦宪报》1666年开始发行，被源文称为英国第一份真正意义上的报纸。",
+      "drafted_card": "knowledge/units/publications/london-gazette.md"
+    },
+    {
+      "id": "ottoman-empire-polity",
+      "label": "奥斯曼帝国",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "polity_type",
+        "territory",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼帝国",
+          "line_start": 642,
+          "line_end": 644,
+          "anchor": "在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一"
+        }
+      ],
+      "decision_note": "奥斯曼帝国是15—16世纪世界最强国家之一，巅峰时版图覆盖东南欧、安纳托利亚大部、乌克兰中东部与含埃及的部分北非；1453年占君士坦丁堡并定都，伊斯兰教成为其行政、宗教、教育与金融组织的基础。",
+      "drafted_card": "knowledge/units/polities/ottoman-empire.md"
+    },
+    {
+      "id": "mehmed-ii-person",
+      "label": "穆罕默德二世",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "period",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼帝国",
+          "line_start": 644,
+          "line_end": 650,
+          "anchor": "穆罕默德二世（1453—1481年）"
+        }
+      ],
+      "decision_note": "穆罕默德二世指挥1453年围攻君士坦丁堡，成为穆斯林世界最强大的君主；他减税招商、引进意大利工匠、招徕受迫害的犹太人，1465年建成托普卡皮宫殿。",
+      "drafted_card": "knowledge/units/persons/mehmed-ii.md"
+    },
+    {
+      "id": "topkapi-palace-work",
+      "label": "托普卡皮宫殿",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "date",
+        "instance_boundary",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼帝国",
+          "line_start": 648,
+          "line_end": 648,
+          "anchor": "仅有1465年建成的托普卡皮宫殿（Topkapi Palace）"
+        }
+      ],
+      "decision_note": "托普卡皮宫殿1465年建成，形似小型城池，有无数的房屋、庭院与花园，鼎盛时近四千人居住；其建造征用大量能工巧匠完成石工与木工，家具多委托法国工匠。",
+      "drafted_card": "knowledge/units/works/topkapi-palace.md"
+    },
+    {
+      "id": "suleiman-the-magnificent-person",
+      "label": "苏莱曼大帝",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "period",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼帝国",
+          "line_start": 652,
+          "line_end": 654,
+          "anchor": "苏莱曼（Suleiman, 1520—1566年，又称苏莱曼大帝）"
+        }
+      ],
+      "decision_note": "苏莱曼（1520—1566）统治时帝国规模达顶峰，建成强大陆海军，形成「奥斯曼式」宫廷礼仪；他是艺术赞助者、诗人与金匠，资助皇家艺人团体 Ehl-i-Hiref。",
+      "drafted_card": "knowledge/units/persons/suleiman-the-magnificent.md"
+    },
+    {
+      "id": "ehl-i-hiref-institution",
+      "label": "皇家艺人与工匠团体（Ehl-i-Hiref）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "active_period"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼帝国",
+          "line_start": 654,
+          "line_end": 654,
+          "anchor": "“才艺人协会”的许多皇家艺人和工匠团体（Ehl-i-Hiref）"
+        }
+      ],
+      "decision_note": "Ehl-i-Hiref 是奥斯曼宫廷中的皇家艺人与工匠团体，与行会相互独立但都直接对苏莱曼负责；1526年约40个团体、600余成员，17世纪达2000人，成员含画师、装订师、书法家、珠宝工与金匠。",
+      "drafted_card": "knowledge/units/institutions/ehl-i-hiref.md"
+    },
+    {
+      "id": "saz-style-term",
+      "label": "萨兹风格（saz）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼帝国",
+          "line_start": 658,
+          "line_end": 658,
+          "anchor": "一种被称为“saz”的16世纪早期精美的装饰风格"
+        }
+      ],
+      "decision_note": "萨兹风格是16世纪早期由巴格达画家沙阿·库鲁创造的装饰风格，受中国与亚洲内陆影响，表现神话鸟兽被大花长叶植物包裹，画法逼真；后出现在伊兹尼克瓷砖上。",
+      "drafted_card": "knowledge/units/terms/saz-style.md"
+    },
+    {
+      "id": "sah-kulu-person",
+      "label": "沙阿·库鲁",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼帝国",
+          "line_start": 658,
+          "line_end": 658,
+          "anchor": "巴格达一位名叫沙阿·库鲁（Sah Kulu，生卒年不详）的 画家创造"
+        }
+      ],
+      "decision_note": "沙阿·库鲁（生卒年不详）是巴格达画家，创造萨兹风格；约1520年入画室，1545年成为首席画师，工作至约1555年。",
+      "drafted_card": "knowledge/units/persons/sah-kulu.md"
+    },
+    {
+      "id": "kara-memi-person",
+      "label": "卡拉·梅米",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥斯曼帝国",
+          "line_start": 658,
+          "line_end": 658,
+          "anchor": "卡拉·梅米（Kara Memi, 1520—1566年）"
+        }
+      ],
+      "decision_note": "卡拉·梅米（1520—1566）是库鲁的徒弟，16世纪40年代创造以郁金香、玫瑰与风信子为主的花卉装饰风格，成为奥斯曼帝国装饰的主要主题。",
+      "drafted_card": "knowledge/units/persons/kara-memi.md"
+    },
+    {
+      "id": "iznik-tiles-term",
+      "label": "伊兹尼克瓷砖",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 伊兹尼克瓷砖与陶瓷",
+          "line_start": 662,
+          "line_end": 662,
+          "anchor": "一座位于安纳托利亚的小镇伊兹尼克（Iznik）因其陶瓷和搪瓷产品而闻名于世"
+        }
+      ],
+      "decision_note": "伊兹尼克瓷砖产自安纳托利亚小镇伊兹尼克，16世纪因陶瓷与搪瓷闻名；塞利姆一世派七百工匠开发本土陶瓷，色从松绿到绿、珊瑚红与硬蓝，图案含几何与宫廷花卉。",
+      "drafted_card": "knowledge/units/terms/iznik-tiles.md"
+    },
+    {
+      "id": "murassa-term",
+      "label": "穆拉萨（murassa，宝石镶嵌）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 金属工艺",
+          "line_start": 676,
+          "line_end": 676,
+          "anchor": "一种叫作“murassa”（珍贵宝石装饰）的物件"
+        }
+      ],
+      "decision_note": "穆拉萨是16世纪中期奥斯曼金工形成的宝石镶嵌风格，把贵重宝石嵌在宝剑、匕首、书籍以及陶器与水晶表面。",
+      "drafted_card": "knowledge/units/terms/murassa.md"
+    },
+    {
+      "id": "brazier-term",
+      "label": "火盆（苏雷曼尼亚火盆）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 金属工艺",
+          "line_start": 678,
+          "line_end": 678,
+          "anchor": "它是由铜、黄铜或其他金属材质制成的小型火炉"
+        }
+      ],
+      "decision_note": "火盆是以铜、黄铜等制成的小型火炉，用于取暖或做饭；土耳其人将其改进为重要加热工具，伊斯坦布尔苏雷曼尼亚清真寺周边为锻造工坊区，产品称「苏雷曼尼亚火盆」。",
+      "drafted_card": "knowledge/units/terms/brazier.md"
+    },
+    {
+      "id": "yatagan-work",
+      "label": "亚塔安弯刀",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "material_medium",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## 武器和船舶",
+          "line_start": 682,
+          "line_end": 688,
+          "anchor": "亚塔安湾刀（Yatagan）"
+        }
+      ],
+      "decision_note": "亚塔安弯刀是奥斯曼刀剑代表，具有轻弧线刀刃，刀柄用骨骼或象牙制造；经典外形在巴耶济德与苏莱曼一世时期形成，变得更短更直，刀刃常题字装饰。",
+      "drafted_card": "knowledge/units/works/yatagan.md"
+    },
+    {
+      "id": "orban-person",
+      "label": "奥班",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 武器和船舶",
+          "line_start": 692,
+          "line_end": 694,
+          "anchor": "奥班（Orban，出生年不详一"
+        }
+      ],
+      "decision_note": "奥班（卒于1453）是匈牙利加农炮工匠，铸造了「大土耳其射石炮」并效忠穆罕默德二世；他最初为康斯坦丁国王效力但被回绝。",
+      "drafted_card": "knowledge/units/persons/orban.md"
+    },
+    {
+      "id": "great-turkish-bombard-work",
+      "label": "大土耳其射石炮",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "dimensions",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 武器和船舶",
+          "line_start": 692,
+          "line_end": 692,
+          "anchor": "“大土耳其射石炮”（Great Turkish Bombard）"
+        }
+      ],
+      "decision_note": "大土耳其射石炮是长27英尺（约8.23米）的加农炮，可发射1,000磅（约454公斤）石弹，用于攻城，由奥班铸造并效忠穆罕默德二世。",
+      "drafted_card": "knowledge/units/works/great-turkish-bombard.md"
+    },
+    {
+      "id": "tophane-foundry-institution",
+      "label": "托普哈内铸造厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "location",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 武器和船舶",
+          "line_start": 694,
+          "line_end": 694,
+          "anchor": "其中最著名的是伊斯坦布尔的托普哈内（Tophane）铸造厂"
+        }
+      ],
+      "decision_note": "托普哈内铸造厂是伊斯坦布尔最著名的加农炮铸造厂，制造各种尺寸的大炮，1562年制造1,012支火枪。",
+      "drafted_card": "knowledge/units/institutions/tophane-foundry.md"
+    },
+    {
+      "id": "light-galley-term",
+      "label": "地中海轻帆船",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## 武器和船舶",
+          "line_start": 696,
+          "line_end": 696,
+          "anchor": "地中海轻帆船是一种在伊斯坦布尔最常见的船 只"
+        }
+      ],
+      "decision_note": "地中海轻帆船是伊斯坦布尔最常见的船只，载人穿越金角湾与博斯普鲁斯海峡；小型一双桨载数人，大型三至四双桨载50—60人，皇家用十六双桨并饰楼阁与镀金破浪神。",
+      "drafted_card": "knowledge/units/terms/light-galley.md"
+    },
+    {
+      "id": "naval-engineers-school-institution",
+      "label": "皇家海军工程学校",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 武器和船舶",
+          "line_start": 708,
+          "line_end": 708,
+          "anchor": "苏丹·穆斯塔法三世（Sultan Mustafa III）于1773年成立了皇家海军工程学校（Naval Engineers School）"
+        }
+      ],
+      "decision_note": "皇家海军工程学校由苏丹穆斯塔法三世1773年成立，培养造船师与制图师，促进奥斯曼船舶设计的改良。",
+      "drafted_card": "knowledge/units/institutions/naval-engineers-school.md"
+    },
+    {
+      "id": "diwani-script-term",
+      "label": "迪瓦尼体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "proposed_by",
+        "narrower_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 712,
+          "line_end": 712,
+          "anchor": "奥斯曼帝国的手稿被称为“迪瓦尼”（Diwani）"
+        }
+      ],
+      "decision_note": "迪瓦尼是15世纪晚期到17世纪早期发展起来的奥斯曼草体字，由胡萨姆·卢米发明，因用于苏丹内阁公文而得名，分 Riq'a Diwani 与 Jeli Diwani 两体。",
+      "drafted_card": "knowledge/units/terms/diwani-script.md"
+    },
+    {
+      "id": "husam-rumi-person",
+      "label": "胡萨姆·卢米",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 712,
+          "line_end": 712,
+          "anchor": "由胡萨姆·卢米（Husam Rumi，生卒年不详）发明"
+        }
+      ],
+      "decision_note": "胡萨姆·卢米（生卒年不详）是迪瓦尼体的发明者。",
+      "drafted_card": "knowledge/units/persons/husam-rumi.md"
+    },
+    {
+      "id": "tughra-term",
+      "label": "图格拉（tughra）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 714,
+          "line_end": 714,
+          "anchor": "图格拉（Tughra）等同于玉玺图章或皇家印章"
+        }
+      ],
+      "decision_note": "图格拉是等同于玉玺图章或皇家印章的书法形式，意为「封闭的花园」，发源于苏莱曼时期，由皇室抄写员 tughrakesh 为每份公文新设计，见于硬币、建筑与公文。",
+      "drafted_card": "knowledge/units/terms/tughra.md"
+    },
+    {
+      "id": "nakkas-osman-person",
+      "label": "那卡斯·奥斯曼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 731,
+          "line_end": 731,
+          "anchor": "那卡斯·奥斯曼（Nakkas Osman，生卒年不详）在任首席微型画画师期间"
+        }
+      ],
+      "decision_note": "那卡斯·奥斯曼（生卒年不详）任首席微型画画师，16世纪晚期发展出经典绘画形式；1560—1570年间完成最早的书籍插画，为波斯手稿的土耳其语译本作画。",
+      "drafted_card": "knowledge/units/persons/nakkas-osman.md"
+    },
+    {
+      "id": "ibrahim-muteferrika-person",
+      "label": "易卜拉欣·穆特菲卡",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "education_and_associations",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 735,
+          "line_end": 739,
+          "anchor": "易卜拉欣·穆特菲卡（Ibrahim Muteferrika, 1674—1745年）"
+        }
+      ],
+      "decision_note": "穆特菲卡（1674—1745）生于特兰西瓦尼亚，原为匈牙利一神论教徒后皈依伊斯兰教，1729年在伊斯坦布尔设出版社，获准只印非宗教书籍，到1743年出书17种并自制阿拉伯文字体。",
+      "drafted_card": "knowledge/units/persons/ibrahim-muteferrika.md"
+    },
+    {
+      "id": "muteferrika-press-institution",
+      "label": "穆特菲卡出版社",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "founding_year",
+        "publishing_roles",
+        "active_period"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 735,
+          "line_end": 739,
+          "anchor": "第一份印刷品于1729年由易卜拉欣·穆特菲卡"
+        }
+      ],
+      "decision_note": "穆特菲卡出版社1729年设于伊斯坦布尔，是伊斯兰政府资助下的第一家印刷机构；出书17种，含世界地图集、阿拉伯词典、海事史与伊斯兰第一本插画书。",
+      "drafted_card": "knowledge/units/institutions/muteferrika-press.md"
+    },
+    {
+      "id": "gregorio-de-gregori-person",
+      "label": "格雷戈里奥·德·格里高利",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 743,
+          "line_end": 743,
+          "anchor": "格雷戈里奥·德·格里高利（Gregorio de Gregori, 1480—1528 年）"
+        }
+      ],
+      "decision_note": "格里高利（1480—1528）是威尼斯印刷匠，受教皇尤利乌斯二世之命，1514年在意大利法诺印出第一本活字阿拉伯语书籍《Kitab salat al-sawa'i》。",
+      "drafted_card": "knowledge/units/persons/gregorio-de-gregori.md"
+    },
+    {
+      "id": "kitab-salat-al-sawai-publication",
+      "label": "《Kitab salat al-sawa'i》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 743,
+          "line_end": 743,
+          "anchor": "第一本使用活字印刷的阿拉伯语书籍 Kitab salat al-sawa'i"
+        }
+      ],
+      "decision_note": "该书1514年在法诺印出，是第一本活字印刷的阿拉伯语书籍，内容为基督教祈祷文，用花朵图形镶边，字体粗糙但是阿拉伯手抄书过渡到金属字体的最初尝试。",
+      "drafted_card": "knowledge/units/publications/kitab-salat-al-sawai.md"
+    },
+    {
+      "id": "medici-press-institution",
+      "label": "梅蒂奇出版社（罗马）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "location",
+        "publishing_roles"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 745,
+          "line_end": 767,
+          "anchor": "受罗马教廷资助，梅蒂奇出版社在罗马也进行了阿拉伯文字体的设计和出版"
+        }
+      ],
+      "decision_note": "梅蒂奇出版社受罗马教廷资助，在罗马设计并出版阿拉伯文字体；格兰荣据雷蒙迪的书法设计制作活字，用于阿维森纳《用药标准》；1592年发行《阿拉伯语字母表》说明。",
+      "drafted_card": "knowledge/units/institutions/medici-press.md"
+    },
+    {
+      "id": "giovan-battista-raimondi-person",
+      "label": "吉奥梵·巴蒂斯塔·雷蒙迪",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 745,
+          "line_end": 745,
+          "anchor": "吉奥梵·巴蒂斯塔·雷蒙迪（Giovan Battista Raimondi，约1536—1614年）"
+        }
+      ],
+      "decision_note": "雷蒙迪（约1536—1614）是懂阿拉伯语的梅蒂奇出版社主管，其书法设计成为格兰荣制作阿拉伯活字的基础。",
+      "drafted_card": "knowledge/units/persons/giovan-battista-raimondi.md"
+    },
+    {
+      "id": "alphabetum-arabicum-publication",
+      "label": "《阿拉伯语字母表》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 书法、图书装饰与印刷",
+          "line_start": 760,
+          "line_end": 767,
+          "anchor": "《阿拉伯语字母表》（Alphabetum Arabicum，图6.19）"
+        }
+      ],
+      "decision_note": "《阿拉伯语字母表》1591/1592年由梅蒂奇出版社发行，是阿拉伯字模的使用说明；出版社1594年出售，部分字模与铸模存于梵蒂冈传信善会。",
+      "drafted_card": "knowledge/units/publications/alphabetum-arabicum.md"
+    },
+    {
+      "id": "abd-allah-zakhir-person",
+      "label": "阿布德·阿拉·扎克希尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 775,
+          "line_end": 775,
+          "anchor": "（Abd Allah Zakhir，生卒年不详）制作，他是一位金匠学徒"
+        }
+      ],
+      "decision_note": "扎克希尔（生卒年不详）是希腊东正教僧侣、金匠学徒，未见印刷运作即完成母版雕刻与字模雕铸；其字模印出1706年基督教赞美诗，1706—1711年间该社印书约九种。",
+      "drafted_card": "knowledge/units/persons/abd-allah-zakhir.md"
+    }
+  ]
+}

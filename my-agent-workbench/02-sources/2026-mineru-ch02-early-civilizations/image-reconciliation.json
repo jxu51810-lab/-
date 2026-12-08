@@ -1,0 +1,421 @@
+{
+  "doc_id": "2026-mineru-ch02-early-civilizations",
+  "reconciliation_kind": "external_image_assets",
+  "verified_at": "2026-12-03",
+  "verified_by": "agent",
+  "source_pdf": "世界设计史/世界设计史I_章节切分/6第2章早期文明.pdf",
+  "method": {
+    "download": "逐张 curl 取回，记录 HTTP 状态、Content-Type、字节数与 sha256",
+    "identity_check": "与 PDF 内嵌图像做 64x64 灰度缩略图平均绝对差（MAD）比对，并取次优候选计算区分度",
+    "caption_check": "按 PDF 版面坐标取图片下方同栏图注块，与快照图注做标点归一化逐字比对",
+    "visual_confirm": "对存疑图注以 400–800 dpi 渲染原图目视核验"
+  },
+  "summary": {
+    "assets_total": 11,
+    "downloaded_ok": 11,
+    "caption_checked": 11,
+    "caption_identical": 7,
+    "caption_diff": 4,
+    "matched_to_pdf": 11,
+    "page_render": 0
+  },
+  "assets": [
+    {
+      "asset_id": "fig2-01",
+      "markdown_line": 17,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-01.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg",
+      "http": "200|image/jpeg|65607",
+      "sha256": "sha256:f7974932fea188e0502edbb5f0a0340c706ebc52f99e83fc8f14883b4b4148c2",
+      "width": 504,
+      "height": 509,
+      "bytes": 65607,
+      "pdf_match": {
+        "page": 2,
+        "xref": 13393,
+        "width": 755,
+        "height": 758,
+        "similarity_mad": 19.68,
+        "runner_up_mad": 57.76,
+        "runner_up_page": 15,
+        "aspect_ratio_cdn": 0.9902,
+        "aspect_ratio_pdf": 0.996
+      }
+    },
+    {
+      "asset_id": "fig2-02",
+      "markdown_line": 43,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-02.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg",
+      "http": "200|image/jpeg|154472",
+      "sha256": "sha256:87600899926dabfc024bb115e41183937d024a05d0e4f6e4437676de18279202",
+      "width": 637,
+      "height": 682,
+      "bytes": 154472,
+      "pdf_match": {
+        "page": 4,
+        "xref": 13406,
+        "width": 949,
+        "height": 1016,
+        "similarity_mad": 28.46,
+        "runner_up_mad": 70.72,
+        "runner_up_page": 8,
+        "aspect_ratio_cdn": 0.934,
+        "aspect_ratio_pdf": 0.9341
+      }
+    },
+    {
+      "asset_id": "fig2-03",
+      "markdown_line": 67,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-03.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/064bcc7ce1ef6c0896c1db627d798eb62de3a61088779b1a800a51c1db07e418.jpg",
+      "http": "200|image/jpeg|169052",
+      "sha256": "sha256:13b391b64c770a66ab5b0c47a8603ae6061d949231f9513ae17c5e895a2037fd",
+      "width": 1067,
+      "height": 532,
+      "bytes": 169052,
+      "pdf_match": {
+        "page": 5,
+        "xref": 13413,
+        "width": 1595,
+        "height": 787,
+        "similarity_mad": 10.9,
+        "runner_up_mad": 80.41,
+        "runner_up_page": 10,
+        "aspect_ratio_cdn": 2.0056,
+        "aspect_ratio_pdf": 2.0267
+      }
+    },
+    {
+      "asset_id": "fig2-04",
+      "markdown_line": 78,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-04.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg",
+      "http": "200|image/jpeg|115621",
+      "sha256": "sha256:91320f1fdf8765a5c2efdab849ddcf5e510eece694708670ff16d9605e1cd802",
+      "width": 634,
+      "height": 573,
+      "bytes": 115621,
+      "pdf_match": {
+        "page": 6,
+        "xref": 13420,
+        "width": 952,
+        "height": 861,
+        "similarity_mad": 8.24,
+        "runner_up_mad": 52.57,
+        "runner_up_page": 5,
+        "aspect_ratio_cdn": 1.1065,
+        "aspect_ratio_pdf": 1.1057
+      }
+    },
+    {
+      "asset_id": "fig2-05",
+      "markdown_line": 108,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-05.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/75d7e333a683384c3df611a335de12a1d45e96f297b0d07b5d1b8e62b6517af0.jpg",
+      "http": "200|image/jpeg|99999",
+      "sha256": "sha256:45f9c912d139fa3988d3910ec0e62fc88b082a3b31043a7137e63228e7d92031",
+      "width": 634,
+      "height": 445,
+      "bytes": 99999,
+      "pdf_match": {
+        "page": 7,
+        "xref": 13427,
+        "width": 955,
+        "height": 670,
+        "similarity_mad": 24.82,
+        "runner_up_mad": 63.1,
+        "runner_up_page": 6,
+        "aspect_ratio_cdn": 1.4247,
+        "aspect_ratio_pdf": 1.4254
+      }
+    },
+    {
+      "asset_id": "fig2-06",
+      "markdown_line": 115,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-06.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg",
+      "http": "200|image/jpeg|334178",
+      "sha256": "sha256:93d207565b22ca13bd7ed873ffdcdf2cc087ef9c14380642adad8ff4f236f4e7",
+      "width": 1182,
+      "height": 912,
+      "bytes": 334178,
+      "pdf_match": {
+        "page": 8,
+        "xref": 13434,
+        "width": 1772,
+        "height": 1371,
+        "similarity_mad": 11.54,
+        "runner_up_mad": 59.81,
+        "runner_up_page": 7,
+        "aspect_ratio_cdn": 1.2961,
+        "aspect_ratio_pdf": 1.2925
+      }
+    },
+    {
+      "asset_id": "fig2-07",
+      "markdown_line": 158,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-07.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/55df6bffd7cc75775d4e23c16457b88e37ab4d5fa5ddc01794a425c64d68ec1a.jpg",
+      "http": "200|image/jpeg|50715",
+      "sha256": "sha256:ae3a60a0fe2cecb6defa0cc7651f26d9915099a4754f57dd66c44a69dfbd4818",
+      "width": 501,
+      "height": 651,
+      "bytes": 50715,
+      "pdf_match": {
+        "page": 11,
+        "xref": 13453,
+        "width": 746,
+        "height": 926,
+        "similarity_mad": 33.07,
+        "runner_up_mad": 64.74,
+        "runner_up_page": 20,
+        "aspect_ratio_cdn": 0.7696,
+        "aspect_ratio_pdf": 0.8056
+      }
+    },
+    {
+      "asset_id": "fig2-08",
+      "markdown_line": 187,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-08.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/bae2467acdd19d42d63a8b1c11ae702a10b845ceb1c552d7f3a29b9af9183df4.jpg",
+      "http": "200|image/jpeg|59057",
+      "sha256": "sha256:5aab878b1a6e57e024afa3104616d50597c7b66478d62ab0f52d0b57443b2755",
+      "width": 501,
+      "height": 442,
+      "bytes": 59057,
+      "pdf_match": {
+        "page": 12,
+        "xref": 13460,
+        "width": 755,
+        "height": 668,
+        "similarity_mad": 29.44,
+        "runner_up_mad": 64.88,
+        "runner_up_page": 5,
+        "aspect_ratio_cdn": 1.1335,
+        "aspect_ratio_pdf": 1.1302
+      }
+    },
+    {
+      "asset_id": "fig2-09",
+      "markdown_line": 202,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-09.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/36dc6dc3e618f0638df13422197f3dc0de88de584a8e70f8c41e9d091ac15980.jpg",
+      "http": "200|image/jpeg|259423",
+      "sha256": "sha256:081b5a5fb39259e3a0c1b0de04d32735feecadd60d7325e83cdd1332294dccd7",
+      "width": 1181,
+      "height": 778,
+      "bytes": 259423,
+      "pdf_match": {
+        "page": 13,
+        "xref": 13467,
+        "width": 1770,
+        "height": 1169,
+        "similarity_mad": 6.78,
+        "runner_up_mad": 61.43,
+        "runner_up_page": 8,
+        "aspect_ratio_cdn": 1.518,
+        "aspect_ratio_pdf": 1.5141
+      }
+    },
+    {
+      "asset_id": "fig2-10",
+      "markdown_line": 234,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-10.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/2c7df8bf1b8268c176b7bb7d9718e5ed87eedda2b108cb57e3bf608cc234859e.jpg",
+      "http": "200|image/jpeg|61350",
+      "sha256": "sha256:2e8c8bf86605558d8ada992d60a761ac5e3229473c9f46000f78022fa329b5d8",
+      "width": 504,
+      "height": 617,
+      "bytes": 61350,
+      "pdf_match": {
+        "page": 15,
+        "xref": 13480,
+        "width": 755,
+        "height": 927,
+        "similarity_mad": 17.35,
+        "runner_up_mad": 47.29,
+        "runner_up_page": 5,
+        "aspect_ratio_cdn": 0.8169,
+        "aspect_ratio_pdf": 0.8145
+      }
+    },
+    {
+      "asset_id": "fig2-11",
+      "markdown_line": 256,
+      "local_path": "02-sources/2026-mineru-ch02-early-civilizations/external-assets/fig2-11.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/81fc4ae4-9bcc-496d-8dae-5b8c890cdd6d/3d83efa6ce9ff3d015cb2f8e499975cc6dc832b74d23c08878f9f6da0851bc1e.jpg",
+      "http": "200|image/jpeg|148598",
+      "sha256": "sha256:6065452812893c8bcaf7976c53fa6daa7667e62476333ddb737428a74bfaf6e8",
+      "width": 635,
+      "height": 942,
+      "bytes": 148598,
+      "pdf_match": {
+        "page": 17,
+        "xref": 13493,
+        "width": 956,
+        "height": 1422,
+        "similarity_mad": 9.12,
+        "runner_up_mad": 67.8,
+        "runner_up_page": 12,
+        "aspect_ratio_cdn": 0.6741,
+        "aspect_ratio_pdf": 0.6723
+      }
+    }
+  ],
+  "captions": [
+    {
+      "asset_id": "fig2-01",
+      "figure_line": 21,
+      "snapshot_caption": "图 2.01: 奥贝德碗, 出自《Tell Abr》, 叙利亚, 公元前 4500 年。",
+      "pdf_page": 2,
+      "pdf_caption": "图2.01：奥贝德碗，出自《Tell Abr》，叙利亚，公元前4500年。",
+      "verdict": "identical",
+      "discrepancy_note": "仅全角/半角与空格差异，归一化后一致。",
+      "book_image_reading": null
+    },
+    {
+      "asset_id": "fig2-02",
+      "figure_line": 46,
+      "snapshot_caption": "图2.02：苏美尔文（Sumerian）和阿卡德文（Akkadian）双语楔形铭文，美索不达米亚，巴比伦，公元前4世纪至公元前1世纪。",
+      "pdf_page": 4,
+      "pdf_caption": "图2.02：苏美尔文(Sumerian)和阿卡德文(Akkadian)双语楔形铭文，美索不达米亚，巴比伦，公元前4世纪至公元前1世纪。",
+      "verdict": "identical",
+      "discrepancy_note": "标点归一化后逐字一致。",
+      "book_image_reading": null
+    },
+    {
+      "asset_id": "fig2-03",
+      "figure_line": 71,
+      "snapshot_caption": "图2.03：苏美尔圆柱印章，公元前2350—公元前2150年及现代印记。",
+      "pdf_page": 5,
+      "pdf_caption": "图203:苏美尔圆柱印章，公元前235-公元前2150年及现代印记。",
+      "verdict": "pdf_textlayer_error",
+      "discrepancy_note": "PDF 文本层「图203」「公元前235」；快照「图2.03」「公元前2350」；400dpi 原图目视为「图 2.03：……公元前 2350—公元前 2150 年」，快照正确，文本层漏一个 0。",
+      "book_image_reading": {
+        "book_image": "图 2.03 / 公元前 2350"
+      }
+    },
+    {
+      "asset_id": "fig2-04",
+      "figure_line": 82,
+      "snapshot_caption": "图2.04：吕底亚金币，公元前560—公元前546年。",
+      "pdf_page": 6,
+      "pdf_caption": "图2.04:吕底亚金币，公元前560-公元前546年。",
+      "verdict": "identical",
+      "discrepancy_note": "标点归一化后逐字一致。",
+      "book_image_reading": null
+    },
+    {
+      "asset_id": "fig2-05",
+      "figure_line": 98,
+      "snapshot_caption": "图2.05：雅典三排桨座战船，浅浮雕，希腊，公元前400年。",
+      "pdf_page": 7,
+      "pdf_caption": "图2.05:雅典三排桨座战船，浅浮雕，希腊，公元前400年。",
+      "verdict": "identical_but_displaced",
+      "discrepancy_note": "图注文本与原件一致，但位置错位：快照 L98 位于图片 L108 之前 10 行，中间隔 L102/L104 两段正文。原件 p7 图注在图片正下方（y=579，图片 y 到 569）。",
+      "book_image_reading": null
+    },
+    {
+      "asset_id": "fig2-06",
+      "figure_line": 119,
+      "snapshot_caption": "图 2.06：比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文，公元前 10 世纪。",
+      "pdf_page": 8,
+      "pdf_caption": "图2.06:比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文，公元前10世纪n",
+      "verdict": "rights_merged",
+      "discrepancy_note": "图注文本一致；PDF 文本层尾部多一个噪声字符 n（「10世纪n」），快照无此字符，正确。快照该行把图注与「版权信息：The Art Archive/Alamy」并入同一行。",
+      "book_image_reading": {
+        "book_image": "图 2.06 / 公元前 10 世纪"
+      }
+    },
+    {
+      "asset_id": "fig2-07",
+      "figure_line": 162,
+      "snapshot_caption": "图 2.07：图坦卡蒙墓中出土的折叠椅，公元前 1333—公元前 1323 年。",
+      "pdf_page": 11,
+      "pdf_caption": "图2.07:图坦卡蒙墓中出土的折叠椅，公元前1333-公元前1323年。",
+      "verdict": "identical",
+      "discrepancy_note": "标点归一化后逐字一致。",
+      "book_image_reading": null
+    },
+    {
+      "asset_id": "fig2-08",
+      "figure_line": 191,
+      "snapshot_caption": "图 2.08：印度河流域印模，摩亨佐达罗，印度河流域文明，公元前 2500—公元前 1700 年。",
+      "pdf_page": 12,
+      "pdf_caption": "图208:印度河流城印模，摩亨佐达罗，印度河流域文明，公元前250-公元前1700年。",
+      "verdict": "pdf_textlayer_error",
+      "discrepancy_note": "PDF 文本层「印度河流城」「公元前250」；快照「印度河流域」「公元前2500」；400dpi 原图目视为「印度河流域印模」「公元前 2500—公元前 1700 年」，快照正确。",
+      "book_image_reading": {
+        "book_image": "流域 / 公元前 2500"
+      }
+    },
+    {
+      "asset_id": "fig2-09",
+      "figure_line": 206,
+      "snapshot_caption": "图2.09：黏土牛车模型，摩亨佐达罗，印度河流域文明，约公元前2400年。",
+      "pdf_page": 13,
+      "pdf_caption": "图2.09:黏土牛车模型，摩亨佐达罗，印度河流域文明，约公元前2400年。",
+      "verdict": "identical",
+      "discrepancy_note": "标点归一化后逐字一致。",
+      "book_image_reading": null
+    },
+    {
+      "asset_id": "fig2-10",
+      "figure_line": 238,
+      "snapshot_caption": "图 2.10：青铜方鼎，商朝，公元前 16 世纪。",
+      "pdf_page": 15,
+      "pdf_caption": "图2.10:青铜方鼎，商朝，公元前16世纪。",
+      "verdict": "identical",
+      "discrepancy_note": "标点归一化后逐字一致。",
+      "book_image_reading": null
+    },
+    {
+      "asset_id": "fig2-11",
+      "figure_line": 260,
+      "snapshot_caption": "图2.11：甲骨文，商朝，中国。",
+      "pdf_page": 17,
+      "pdf_caption": "图2.H:甲骨文，商朝，中国。",
+      "verdict": "pdf_textlayer_error",
+      "discrepancy_note": "PDF 文本层「图2.H」（11 识为 H）；快照「图2.11」正确，400dpi 原图目视为「图 2.11」。",
+      "book_image_reading": {
+        "book_image": "图 2.11"
+      }
+    }
+  ],
+  "layout_findings": [
+    {
+      "finding_id": "LF-01",
+      "kind": "caption_displaced",
+      "snapshot_line": 98,
+      "detail": "图2.05 图注与版权行（L98/L99）位于其图片（L108）之前 10 行，中间隔着 L102/L104 两段正文；原件 p7 该图注在图片正下方（图片下缘 y=569，图注 y=579）。",
+      "impact": "按视觉相邻顺序读会把 L98 的图注错配给前一图（图2.04）。",
+      "resolution": "已按 PDF 坐标确定归属：图2.05 图注→p7 图片（x13427）；图2.04 图注→p6 图片（x13420）。"
+    },
+    {
+      "finding_id": "LF-02",
+      "kind": "caption_rights_merged_line",
+      "snapshot_line": 119,
+      "detail": "L119 一行同时承载图2.06 图注与版权信息「The Art Archive/Alamy」；其余 10 条图注的版权行均独立成行。",
+      "impact": "图注与版权在同一行，按行切分会把版权误当图注正文。",
+      "resolution": "按原件 p8 拆分为图注与版权两段（图注 y=377，版权 y=389）。"
+    },
+    {
+      "finding_id": "LF-03",
+      "kind": "body_split_by_figure",
+      "snapshot_line": 113,
+      "detail": "正文「而不仅仅是创造单一」在 L113 结束、L122 续「的物体或物体类型。」，中间被 L115 图片与 L119 图注+版权切断。",
+      "impact": "该处与 QF-01 的 L113 断句同源，属排版切断而非丢字，已在 R1 中核为 layout_wrap_no_loss。",
+      "resolution": "不改快照；拼接顺序按 L113→L122 登记。"
+    }
+  ],
+  "gate_effect": {
+    "R2": {
+      "before": "blocked：QF-04 的 11 个图片本体为外链，未离线核验；QF-05/QF-06 图注与图片错位、图注与版权混排，不得升级为视觉证据",
+      "after": "已核验：11 张全部取回并入库（HTTP 200 / JPEG），与 PDF 内嵌插图一一对应（MAD 6.78–33.07，次优 ≥47.29，无一对撞）。11 条图注逐条比对，7 条逐字一致、4 条差异经原图目视裁定（快照均正确，PDF 文本层错或噪声）。QF-05/QF-06 的三处版面问题已按坐标定位并给出归属。",
+      "remaining_issue": "无阻断项。图注与版权的行跨度关联仍须在 Semantic Unit 阶段显式登记。",
+      "note": "同上：R2 关闭是「内容与归属已核实」，不是「已可作为视觉论证证据」。"
+    }
+  },
+  "boundary_note": "只做核对，不产出知识元、claim 或语义裁决。图片本体按 CDN 原样保存，未做增强、裁剪或重编码（除重命名）。图注以快照与 PDF 文本层逐字比对，差异处以原图目视结果为准并同时记录三方读法，不静默取一。原书拼写（如 Melka Kunnure）按原样登记，不以「应为 Kunture」为由改写。"
+}

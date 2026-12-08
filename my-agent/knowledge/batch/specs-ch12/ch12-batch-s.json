@@ -1,0 +1,1321 @@
+{
+  "batch": "ch12-s",
+  "cards": [
+    {
+      "slug": "stile-floreale",
+      "candidate_id": "stile-floreale-term",
+      "type": "term",
+      "title": "花风格",
+      "name_en": "Stile Floreale",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L617",
+      "location": "第12章，`## ·意大利`第一段",
+      "sentence_summary": "意大利新艺术风格的几个名称之一，与『自由风格』并列。",
+      "description_zh": "源文记「意大利的新艺术风格有几个名字，尤其是『花风格』（Stile Floreale）和『自由风格』（Stile Liberty）」。[S1，L617]",
+      "description_en": "Stile Floreale, one of the Italian names for Art Nouveau.",
+      "source_context": "意大利新艺术的本地命名；与 Stile Liberty 并列。",
+      "gaps": "源文未给该词首次出现时间与使用者。",
+      "confidence": "medium",
+      "relations_note": "与 `stile-liberty` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Stile Floreale",
+          "span": "L617",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "尤其是“花风格”（Stile Floreale）"
+        },
+        {
+          "name": "term_zh",
+          "value": "花风格",
+          "span": "L617",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "“花风格”（Stile Floreale）"
+        },
+        {
+          "name": "definition",
+          "value": "意大利新艺术风格的名称之一",
+          "span": "L617",
+          "claim": "源文给出定义语境。",
+          "scope": "source_claim",
+          "quote": "意大利的新艺术风格有几个名字，尤其是“花风格”（Stile Floreale）"
+        },
+        {
+          "name": "historical_context",
+          "value": "以经营 19 世纪晚期英格兰和国外新英国装饰风格的伦敦商店而命名",
+          "span": "L617",
+          "claim": "源文给出命名来源。",
+          "scope": "source_claim",
+          "quote": "以经营19世纪晚期英格兰和国外的新英国装饰风格的伦敦商店而命名"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给该词首次出现时间与使用者",
+          "span": "L617",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "意大利的新艺术风格有几个名字"
+        }
+      ]
+    },
+    {
+      "slug": "stile-liberty",
+      "candidate_id": "stile-liberty-term",
+      "type": "term",
+      "title": "自由风格",
+      "name_en": "Stile Liberty",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L617",
+      "location": "第12章，`## ·意大利`第一段",
+      "sentence_summary": "意大利新艺术风格的几个名称之一，以伦敦商店命名。",
+      "description_zh": "源文记「尤其是『花风格』（Stile Floreale）和『自由风格』（Stile Liberty），以经营19世纪晚期英格兰和国外的新英国装饰风格的伦敦商店而命名」。[S1，L617]",
+      "description_en": "Stile Liberty, the Italian Art Nouveau name derived from the London shop.",
+      "source_context": "与 Stile Floreale 并列的意大利名称。",
+      "gaps": "源文未给该词首次出现时间。",
+      "confidence": "medium",
+      "relations_note": "与 `stile-floreale` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Stile Liberty",
+          "span": "L617",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "“自由风格”（Stile Liberty）"
+        },
+        {
+          "name": "term_zh",
+          "value": "自由风格",
+          "span": "L617",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "“自由风格”（Stile Liberty）"
+        },
+        {
+          "name": "definition",
+          "value": "意大利新艺术风格的名称之一，以伦敦商店命名",
+          "span": "L617",
+          "claim": "源文给出定义与命名来源。",
+          "scope": "source_claim",
+          "quote": "“自由风格”（Stile Liberty），以经营19世纪晚期英格兰和国外的新英国装饰风格的伦敦商店而命名"
+        },
+        {
+          "name": "related_terms",
+          "value": "花风格（Stile Floreale）",
+          "span": "L617",
+          "claim": "源文并列两名称。",
+          "scope": "source_claim",
+          "quote": "尤其是“花风格”（Stile Floreale）和“自由风格”（Stile Liberty）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给该词首次出现时间",
+          "span": "L617",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "“自由风格”（Stile Liberty）"
+        }
+      ]
+    },
+    {
+      "slug": "enrico-tovez",
+      "candidate_id": "enrico-tovez-person",
+      "type": "person",
+      "title": "恩瑞克·特瓦兹",
+      "name_en": "Enrico Tovez",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L617",
+      "location": "第12章，`## ·意大利`第一段",
+      "sentence_summary": "1869—1925 年米兰诗人及艺术批评家，推广新艺术并创办《新装饰艺术》、组织 1902 年都灵展览。",
+      "description_zh": "源文记「米兰诗人及艺术批评家恩瑞克·特瓦兹（Enrico Tovez, 1869—1925年）开始热心于推广这一风格」，「他与一群志同道合的批评家成立了《新装饰艺术》」，「于1902年在都灵组织了一次重要展览」。[S1，L617]",
+      "description_en": "Enrico Tovez (1869–1925), Milanese poet and critic who promoted Art Nouveau through L'Arte Decorativa Moderna.",
+      "source_context": "意大利新艺术的批评与推广中枢。",
+      "gaps": "源文未给完整生平；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `larte-decorativa-moderna`、`turin-exhibition-1902` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Enrico Tovez",
+          "span": "L617",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "恩瑞克·特瓦兹（Enrico Tovez, 1869—1925年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1869—1925年",
+          "span": "L617",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1869—1925年"
+        },
+        {
+          "name": "occupation",
+          "value": "米兰诗人及艺术批评家",
+          "span": "L617",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "米兰诗人及艺术批评家恩瑞克·特瓦兹（Enrico Tovez, 1869—1925年）开始热心于推广这一风格"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与志同道合的批评家成立《新装饰艺术》",
+          "span": "L617",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "他与一群志同道合的批评家成立了《新装饰艺术》（l'Arte Decorativa Moderna）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1902 年在都灵组织了一次重要展览",
+          "span": "L617",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "还于1902年在都灵组织了一次重要展览"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整生平；创办语义归关系层",
+          "span": "L617",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "恩瑞克·特瓦兹"
+        }
+      ]
+    },
+    {
+      "slug": "larte-decorativa-moderna",
+      "candidate_id": "larte-decorativa-moderna-publication",
+      "type": "publication",
+      "title": "《新装饰艺术》",
+      "name_en": "l'Arte Decorativa Moderna",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L617",
+      "location": "第12章，`## ·意大利`第一段",
+      "sentence_summary": "特瓦兹与批评家成立的意大利杂志，地位如同英格兰《工作室》或德国《青年》。",
+      "description_zh": "源文记「他与一群志同道合的批评家成立了《新装饰艺术》（l'Arte Decorativa Moderna），这是一份在意大利有着如同英格兰的《工作室》或德国的《青年》杂志一样地位的杂志」。[S1，L617]",
+      "description_en": "l'Arte Decorativa Moderna, the Italian art magazine founded by Enrico Tovez and fellow critics.",
+      "source_context": "意大利推广新艺术的核心刊物。",
+      "gaps": "源文未给卷期、出版地与发行人。",
+      "confidence": "high",
+      "relations_note": "与 `enrico-tovez`、`the-studio-magazine`、`jugend-magazine` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "l'Arte Decorativa Moderna",
+          "span": "L617",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《新装饰艺术》（l'Arte Decorativa Moderna）"
+        },
+        {
+          "name": "publication_type",
+          "value": "杂志",
+          "span": "L617",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "这是一份在意大利有着如同英格兰的《工作室》或德国的《青年》杂志一样地位的杂志"
+        },
+        {
+          "name": "impact",
+          "value": "在意大利的地位如同英格兰《工作室》或德国《青年》",
+          "span": "L617",
+          "claim": "源文给出地位。",
+          "scope": "source_claim",
+          "quote": "这是一份在意大利有着如同英格兰的《工作室》或德国的《青年》杂志一样地位的杂志"
+        },
+        {
+          "name": "historical_context",
+          "value": "由特瓦兹与一群志同道合的批评家成立",
+          "span": "L617",
+          "claim": "源文给出成立语境；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "他与一群志同道合的批评家成立了《新装饰艺术》（l'Arte Decorativa Moderna）"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给卷期、出版地与发行人",
+          "span": "L617",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "《新装饰艺术》"
+        }
+      ]
+    },
+    {
+      "slug": "carlo-bugatti",
+      "candidate_id": "carlo-bugatti-person",
+      "type": "person",
+      "title": "卡罗·布加迪",
+      "name_en": "Carlo Bugatti",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L619、L621",
+      "location": "第12章，`## ·意大利`第二、三段",
+      "sentence_summary": "1855—1940 年设计师，华丽家具借鉴多来源；蜗牛屋室内设计获都灵博览会金牌。",
+      "description_zh": "源文记「卡罗·布加迪（Carlo Bugatti, 1855—1940年），他精心制作和装饰的华丽家具拥有借鉴了许多来源的原始品质」，又记其「蜗牛屋」获金牌。[S1，L619、L621]",
+      "description_en": "Carlo Bugatti (1855–1940), designer of eclectic furniture and the gold-medal Snail Room.",
+      "source_context": "意大利新艺术家具的代表；与都灵博览会相连。",
+      "gaps": "L619 行末截断「没有人能够在他之」，照录不代补。",
+      "confidence": "high",
+      "relations_note": "与 `snail-room`、`turin-exhibition-1902`、`eugenio-quarti` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Carlo Bugatti",
+          "span": "L619",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "卡罗·布加迪（Carlo Bugatti, 1855—1940年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1855—1940年",
+          "span": "L619",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1855—1940年"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师",
+          "span": "L619",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "几个设计师中的一个是卡罗·布加迪（Carlo Bugatti, 1855—1940年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "华丽家具借鉴日本装饰、伊斯兰装饰、罗马建筑重曲线与非洲雕花家具；材料与手法包括羊皮画、雕绘木材、磨光金属与悬挂流苏",
+          "span": "L619",
+          "claim": "源文给出设计来源与材料；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "他精心制作和装饰的华丽家具拥有借鉴了许多来源的原始品质，从日本装饰传统到伊斯兰装饰、罗马建筑的重曲线元素和非洲雕花家具。羊皮画、雕绘木材、磨光金属以及将布加迪的家具区别于其他家具的更为严格地遵循历史风格的悬挂流苏"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L619 行末截断「没有人能够在他之」，照录不代补",
+          "span": "L619",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "没有人能够在他之"
+        }
+      ]
+    },
+    {
+      "slug": "snail-room",
+      "candidate_id": "snail-room-work",
+      "type": "work",
+      "title": "蜗牛屋",
+      "name_en": "Snail Room",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L621、L626",
+      "location": "第12章，`## ·意大利`第三段及图 12.30 图注",
+      "sentence_summary": "布加迪为 1902 年都灵博览会设计的室内，结合弧形椅子、循环形状与悬挂流苏，获金牌。",
+      "description_zh": "源文记「布加迪因为他的被称作蜗牛屋（Snail Room）的室内设计赢得了一块金牌」，「它结合了弧形椅子、循环形状和散发着苏丹后宫特色的悬挂流苏」；图注作「卡罗·布加迪，蜗牛屋，都灵博览会，1902 年」。[S1，L621、L626]",
+      "description_en": "Snail Room, Carlo Bugatti's gold-medal interior at the 1902 Turin Exhibition.",
+      "source_context": "都灵博览会的意大利新艺术室内代表。",
+      "gaps": "源文未给现存状况与完整陈设清单。",
+      "confidence": "high",
+      "relations_note": "与 `carlo-bugatti`、`turin-exhibition-1902` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Snail Room",
+          "span": "L621",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "蜗牛屋（Snail Room）"
+        },
+        {
+          "name": "year",
+          "value": "1902年",
+          "span": "L626",
+          "claim": "图注给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "蜗牛屋，都灵博览会，1902 年。"
+        },
+        {
+          "name": "design_analysis",
+          "value": "弧形椅子、循环形状与散发苏丹后宫特色的悬挂流苏",
+          "span": "L621",
+          "claim": "源文给出设计分析。",
+          "scope": "source_claim",
+          "quote": "它结合了弧形椅子、循环形状和散发着苏丹后宫特色的悬挂流苏"
+        },
+        {
+          "name": "academic_significance",
+          "value": "为布加迪赢得一块金牌",
+          "span": "L621",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "布加迪因为他的被称作蜗牛屋（Snail Room）的室内设计赢得了一块金牌"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给现存状况与完整陈设清单",
+          "span": "L621",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "蜗牛屋（Snail Room）"
+        }
+      ]
+    },
+    {
+      "slug": "ettore-bracco",
+      "candidate_id": "ettore-bracco-person",
+      "type": "person",
+      "title": "艾拓·布拉克",
+      "name_en": "Ettore Bracco",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L621",
+      "location": "第12章，`## ·意大利`第三段",
+      "sentence_summary": "生卒年不详的意大利设计师，受德国实验启发转向『简单家具』风格。",
+      "description_zh": "源文记「精选的德国实验也同样启发一些意大利设计师转向一种被称作『简单家具』（mobile povero）的简单风格。在这些设计师之中有艾拓·布拉克（Ettore Bracco，生卒年不详）」。[S1，L621]",
+      "description_en": "Ettore Bracco, an Italian designer associated with the mobile povero turn.",
+      "source_context": "德国实验影响下的意大利简单风格代表。",
+      "gaps": "源文未给生卒年与作品清单。",
+      "confidence": "medium",
+      "relations_note": "与 `pietro-zen` 并列；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Ettore Bracco",
+          "span": "L621",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "艾拓·布拉克（Ettore Bracco，生卒年不详）"
+        },
+        {
+          "name": "period",
+          "value": "生卒年不详",
+          "span": "L621",
+          "claim": "源文明言生卒年不详。",
+          "scope": "source_claim",
+          "quote": "生卒年不详）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "受德国实验启发，转向被称为『简单家具』的简单风格",
+          "span": "L621",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "精选的德国实验也同样启发一些意大利设计师转向一种被称作“简单家 具”（mobile povero）的简单风格"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年与作品清单",
+          "span": "L621",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "艾拓·布拉克"
+        }
+      ]
+    },
+    {
+      "slug": "pietro-zen",
+      "candidate_id": "pietro-zen-person",
+      "type": "person",
+      "title": "皮耶托·赞",
+      "name_en": "Pietro Zen",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L621",
+      "location": "第12章，`## ·意大利`第三段",
+      "sentence_summary": "生卒年不详的意大利设计师，被列为受德国实验启发的简单风格设计者；米兰木匠卡罗·赞之子。",
+      "description_zh": "源文记「在这些设计师之中有艾拓·布拉克（Ettore Bracco，生卒年不详）和皮耶托·赞（Pietro Zen，生卒年不详）。皮耶托的父亲，米兰家具木匠卡罗·赞」。[S1，L621]",
+      "description_en": "Pietro Zen, an Italian designer of the mobile povero circle, son of Carlo Zen.",
+      "source_context": "意大利简单风格与米兰家具木匠家族的连结点。",
+      "gaps": "源文未给生卒年与作品清单。",
+      "confidence": "medium",
+      "relations_note": "与 `carlo-zen`、`ettore-bracco` 互指；亲属语义待关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Pietro Zen",
+          "span": "L621",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "皮耶托·赞（Pietro Zen，生卒年不详）"
+        },
+        {
+          "name": "period",
+          "value": "生卒年不详",
+          "span": "L621",
+          "claim": "源文明言生卒年不详。",
+          "scope": "source_claim",
+          "quote": "生卒年不详）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "被列为受德国实验启发的简单风格设计师之一",
+          "span": "L621",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "在这些设计师之中有艾拓·布拉克（Ettore Bracco，生卒年不详）"
+        },
+        {
+          "name": "family",
+          "value": "父亲为米兰家具木匠卡罗·赞",
+          "span": "L621",
+          "claim": "源文给出亲属关系；待关系层建边。",
+          "scope": "source_claim",
+          "quote": "皮耶托的父亲，米兰家具木匠卡罗·赞（Carlo Zen, 1851—1918 年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年与作品清单",
+          "span": "L621",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "皮耶托·赞"
+        }
+      ]
+    },
+    {
+      "slug": "carlo-zen",
+      "candidate_id": "carlo-zen-person",
+      "type": "person",
+      "title": "卡罗·赞",
+      "name_en": "Carlo Zen",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L621",
+      "location": "第12章，`## ·意大利`第三段",
+      "sentence_summary": "1851—1918 年米兰家具木匠，参加所有世纪之交主要国际展览，展现意大利对法国新艺术风格的商业化。",
+      "description_zh": "源文记「皮耶托的父亲，米兰家具木匠卡罗·赞（Carlo Zen, 1851—1918 年）参加了所有世纪之交的主要国际展览，展现了意大利对法国新艺术风格的商业化」。[S1，L621]",
+      "description_en": "Carlo Zen (1851–1918), Milanese cabinetmaker showing the commercialization of French Art Nouveau in Italy.",
+      "source_context": "意大利新艺术商业化的例证。",
+      "gaps": "源文未给具体参展清单。",
+      "confidence": "high",
+      "relations_note": "与 `pietro-zen` 互指；亲属语义待关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Carlo Zen",
+          "span": "L621",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "卡罗·赞（Carlo Zen, 1851—1918 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1851—1918 年",
+          "span": "L621",
+          "claim": "源文给出生卒年（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1851—1918 年"
+        },
+        {
+          "name": "occupation",
+          "value": "米兰家具木匠",
+          "span": "L621",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "米兰家具木匠卡罗·赞（Carlo Zen, 1851—1918 年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "参加所有世纪之交的主要国际展览，展现意大利对法国新艺术风格的商业化",
+          "span": "L621",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "参加了所有世纪之交的主要国际展览，展现了意大利对法国新艺术风格的商业化"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体参展清单",
+          "span": "L621",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "卡罗·赞"
+        }
+      ]
+    },
+    {
+      "slug": "eugenio-quarti",
+      "candidate_id": "eugenio-quarti-person",
+      "type": "person",
+      "title": "欧根涅·夸蒂",
+      "name_en": "Eugenio Quarti",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L621",
+      "location": "第12章，`## ·意大利`第三段",
+      "sentence_summary": "1867—1931 年家具设计师，曾为布加迪工作，呼应麦金托什与维也纳分离派，作克制且嵌珍珠母的家具。",
+      "description_zh": "源文记「曾一度为卡罗·布加迪工作的家具设计师欧根涅·夸蒂（Eugenio Quarti, 1867—1931 年），与查尔斯·雷尼·麦金托什和维也纳分离派相呼应，创作了更为克制的常常有着嵌珍珠母的家具」。[S1，L621]",
+      "description_en": "Eugenio Quarti (1867–1931), furniture designer restrained in style and influenced by Mackintosh and the Secession.",
+      "source_context": "意大利家具设计中克制路线的代表。",
+      "gaps": "源文未给完整作品表；任职语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `carlo-bugatti`、ch4 `charles-rennie-mackintosh`、`secession` 互指；任职语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Eugenio Quarti",
+          "span": "L621",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "欧根涅·夸蒂（Eugenio Quarti, 1867—1931 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1867—1931 年",
+          "span": "L621",
+          "claim": "源文给出生卒年（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1867—1931 年"
+        },
+        {
+          "name": "occupation",
+          "value": "家具设计师",
+          "span": "L621",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "家具设计师欧根涅·夸蒂（Eugenio Quarti, 1867—1931 年）"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "曾一度为卡罗·布加迪工作",
+          "span": "L621",
+          "claim": "源文给出任职线索；归关系层。",
+          "scope": "source_claim",
+          "quote": "曾一度为卡罗·布加迪工作的家具设计师"
+        },
+        {
+          "name": "influences",
+          "value": "与查尔斯·雷尼·麦金托什和维也纳分离派相呼应",
+          "span": "L621",
+          "claim": "源文给出呼应对象。",
+          "scope": "source_claim",
+          "quote": "与查尔斯·雷尼·麦金托什和维也纳分离派相呼应"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "创作更为克制的常常有着嵌珍珠母的家具",
+          "span": "L621",
+          "claim": "源文给出风格与贡献。",
+          "scope": "source_claim",
+          "quote": "创作了更为克制的常常有着嵌珍珠母的家具"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表；任职语义归关系层",
+          "span": "L621",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "欧根涅·夸蒂"
+        }
+      ]
+    },
+    {
+      "slug": "ernesto-basile",
+      "candidate_id": "ernesto-basile-person",
+      "type": "person",
+      "title": "埃奈斯托·巴希尔",
+      "name_en": "Ernesto Basile",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L621、L629",
+      "location": "第12章，`## ·意大利`第三段与跨行续段",
+      "sentence_summary": "1857—1932 年接受建筑训练的西西里设计师，设计巴勒莫售货亭并与维克特里亚·杜克托合作华丽家具。",
+      "description_zh": "源文记「在西西里，接受建筑训练的埃奈斯托·巴希尔（Ernesto Basile, 1857—1932 年）设计了很多建筑，包括巴勒莫」，下行续作「（Palermo）的城市小售货亭，与西西里制造商维克特里亚·杜克托……合作创作了非常华丽的家具」。[S1，L621、L629]",
+      "description_en": "Ernesto Basile (1857–1932), Sicilian architect-designer working with Vittorio Ducrot.",
+      "source_context": "西西里新艺术建筑与家具的连结点。",
+      "gaps": "L621 行末『包括巴勒莫』与 L629『（Palermo）』跨行切裂，照录不代补。",
+      "confidence": "high",
+      "relations_note": "与 `vittorio-ducrot` 互指；合作语义待关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Ernesto Basile",
+          "span": "L621",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "埃奈斯托·巴希尔（Ernesto Basile, 1857—1932 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1857—1932 年",
+          "span": "L621",
+          "claim": "源文给出生卒年（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1857—1932 年"
+        },
+        {
+          "name": "occupation",
+          "value": "接受建筑训练的设计师",
+          "span": "L621",
+          "claim": "源文给出训练背景。",
+          "scope": "basic_fact",
+          "quote": "接受建筑训练的埃奈斯托·巴希尔（Ernesto Basile, 1857—1932 年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "设计了很多建筑，包括巴勒莫",
+          "span": "L621",
+          "claim": "源文给出贡献；跨行续段另记。",
+          "scope": "source_claim",
+          "quote": "设计了很多建筑，包括巴勒莫"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "与西西里制造商维克特里亚·杜克托合作",
+          "span": "L629",
+          "claim": "源文给出合作对象；待关系层。",
+          "scope": "source_claim",
+          "quote": "与西西里制造商维克特里亚·杜克托（Vittorio Ducrot, 1867—1942）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L621『包括巴勒莫』与 L629『（Palermo）』跨行切裂，照录不代补",
+          "span": "L621",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "包括巴勒莫"
+        }
+      ]
+    },
+    {
+      "slug": "vittorio-ducrot",
+      "candidate_id": "vittorio-ducrot-person",
+      "type": "person",
+      "title": "维克特里亚·杜克托",
+      "name_en": "Vittorio Ducrot",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L629",
+      "location": "第12章，`## ·意大利`跨行续段",
+      "sentence_summary": "1867—1942 年西西里制造商，与埃奈斯托·巴希尔合作创作非常华丽的家具。",
+      "description_zh": "源文记「与西西里制造商维克特里亚·杜克托（Vittorio Ducrot, 1867—1942）合作创作了非常华丽的家具」。[S1，L629]",
+      "description_en": "Vittorio Ducrot (1867–1942), Sicilian manufacturer collaborating with Ernesto Basile.",
+      "source_context": "西西里家具制造与设计的连接点。",
+      "gaps": "源文生卒年无『年』字，照录。",
+      "confidence": "high",
+      "relations_note": "与 `ernesto-basile` 互指；合作语义待关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Vittorio Ducrot",
+          "span": "L629",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "维克特里亚·杜克托（Vittorio Ducrot, 1867—1942）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1867—1942",
+          "span": "L629",
+          "claim": "源文给出生卒年（无「年」字，照录）。",
+          "scope": "basic_fact",
+          "quote": "1867—1942"
+        },
+        {
+          "name": "occupation",
+          "value": "西西里制造商",
+          "span": "L629",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "西西里制造商维克特里亚·杜克托（Vittorio Ducrot, 1867—1942）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "合作创作非常华丽的家具",
+          "span": "L629",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "合作创作了非常华丽的家具"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文生卒年无「年」字，照录",
+          "span": "L629",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "1867—1942"
+        }
+      ]
+    },
+    {
+      "slug": "emporium-magazine",
+      "candidate_id": "emporium-magazine-publication",
+      "type": "publication",
+      "title": "《商店》",
+      "name_en": "Emporium",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L631",
+      "location": "第12章，`## ·意大利`第四段",
+      "sentence_summary": "1895 年起由贝尔格蒙平面艺术学院发行的意大利装饰艺术推广杂志。",
+      "description_zh": "源文记「另一份在推广装饰艺术上起作用的杂志是《商店》（Emporium），由贝尔格蒙（Bergamo）的平面艺术学院（Istituto Italiano d'Arti Grafiche）从1895年开始发行」。[S1，L631]",
+      "description_en": "Emporium, an Italian magazine promoting the decorative arts from 1895.",
+      "source_context": "与《新装饰艺术》并列的意大利推广刊物。",
+      "gaps": "源文未给卷期与发行人。",
+      "confidence": "high",
+      "relations_note": "与 `larte-decorativa-moderna`、`istituto-italiano-darti-grafiche` 互指；发行语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Emporium",
+          "span": "L631",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《商店》（Emporium）"
+        },
+        {
+          "name": "publication_type",
+          "value": "杂志",
+          "span": "L631",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "另一份在推广装饰艺术上起作用的杂志是《商店》（Emporium）"
+        },
+        {
+          "name": "impact",
+          "value": "在推广装饰艺术上起作用",
+          "span": "L631",
+          "claim": "源文给出作用。",
+          "scope": "source_claim",
+          "quote": "在推广装饰艺术上起作用"
+        },
+        {
+          "name": "historical_context",
+          "value": "由贝尔格蒙的平面艺术学院从 1895 年开始发行",
+          "span": "L631",
+          "claim": "源文给出发行背景；发行语义归关系层。",
+          "scope": "source_claim",
+          "quote": "由贝尔格蒙（Bergamo）的平面艺术学院（Istituto Italiano d'Arti Grafiche）从1895年开始发行"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给卷期与发行人",
+          "span": "L631",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "《商店》（Emporium）"
+        }
+      ]
+    },
+    {
+      "slug": "istituto-italiano-darti-grafiche",
+      "candidate_id": "istituto-italiano-darti-grafiche-institution",
+      "type": "institution",
+      "title": "平面艺术学院",
+      "name_en": "Istituto Italiano d'Arti Grafiche",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L631",
+      "location": "第12章，`## ·意大利`第四段",
+      "sentence_summary": "贝尔格蒙的平面艺术学院，1895 年起发行《商店》杂志。",
+      "description_zh": "源文记「由贝尔格蒙（Bergamo）的平面艺术学院（Istituto Italiano d'Arti Grafiche）从1895年开始发行」。[S1，L631]",
+      "description_en": "Istituto Italiano d'Arti Grafiche in Bergamo, publisher of Emporium from 1895.",
+      "source_context": "意大利装饰艺术出版机构。",
+      "gaps": "源文未给成立年与组织结构。",
+      "confidence": "medium",
+      "relations_note": "与 `emporium-magazine` 互指；发行语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Istituto Italiano d'Arti Grafiche",
+          "span": "L631",
+          "claim": "源文原名。",
+          "scope": "entity_identity_only",
+          "quote": "Istituto Italiano d'Arti Grafiche"
+        },
+        {
+          "name": "name_zh",
+          "value": "平面艺术学院",
+          "span": "L631",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "平面艺术学院（Istituto Italiano d'Arti Grafiche）"
+        },
+        {
+          "name": "location",
+          "value": "贝尔格蒙（Bergamo）",
+          "span": "L631",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "贝尔格蒙（Bergamo）"
+        },
+        {
+          "name": "active_period",
+          "value": "1895 年起发行《商店》",
+          "span": "L631",
+          "claim": "源文给出活动起点。",
+          "scope": "source_claim",
+          "quote": "从1895年开始发行"
+        },
+        {
+          "name": "functions",
+          "value": "推广装饰艺术的杂志出版",
+          "span": "L631",
+          "claim": "源文给出功能。",
+          "scope": "source_claim",
+          "quote": "在推广装饰艺术上起作用的杂志"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成立年与组织结构",
+          "span": "L631",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "平面艺术学院"
+        }
+      ]
+    },
+    {
+      "slug": "officine-grafiche-ricordi",
+      "candidate_id": "officine-grafiche-ricordi-institution",
+      "type": "institution",
+      "title": "李珂尔蒂绘图工作室",
+      "name_en": "Officine Grafiche Ricordi",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L631",
+      "location": "第12章，`## ·意大利`第四段",
+      "sentence_summary": "米兰主要平面印刷出版商，为许多杂志绘制插图，具良好声誉。",
+      "description_zh": "源文记「许多杂志的插图是由米兰的李珂尔蒂绘图工作室（Officine Grafiche Ricordi）绘制，作为该市主要平面印刷出版商，它有着良好声誉」。[S1，L631]",
+      "description_en": "Officine Grafiche Ricordi, a Milanese graphic printing publisher with a strong reputation.",
+      "source_context": "意大利海报、封面与插图生产的中心。",
+      "gaps": "源文另作『利卡迪印刷厂（Ricordi）』，异写并列保留。",
+      "confidence": "high",
+      "relations_note": "与 `adolfo-hohenstein`、`giovanni-mataloni`、`leopoldo-metlicovitz`、`marcello-dudovich` 互指。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Officine Grafiche Ricordi",
+          "span": "L631",
+          "claim": "源文原名。",
+          "scope": "entity_identity_only",
+          "quote": "Officine Grafiche Ricordi"
+        },
+        {
+          "name": "name_zh",
+          "value": "李珂尔蒂绘图工作室",
+          "span": "L631",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "李珂尔蒂绘图工作室（Officine Grafiche Ricordi）"
+        },
+        {
+          "name": "location",
+          "value": "米兰",
+          "span": "L631",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "米兰的李珂尔蒂绘图工作室（Officine Grafiche Ricordi）"
+        },
+        {
+          "name": "functions",
+          "value": "为许多杂志绘制插图",
+          "span": "L631",
+          "claim": "源文给出功能。",
+          "scope": "source_claim",
+          "quote": "许多杂志的插图是由米兰的李珂尔蒂绘图工作室（Officine Grafiche Ricordi）绘制"
+        },
+        {
+          "name": "academic_significance",
+          "value": "作为该市主要平面印刷出版商，有良好声誉",
+          "span": "L631",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "作为该市主要平面印刷出版商，它有着良好声誉"
+        },
+        {
+          "name": "aliases",
+          "value": "利卡迪印刷厂（Ricordi）",
+          "span": "L631",
+          "claim": "源文异写并列，不统一。",
+          "scope": "entity_identity_only",
+          "quote": "利卡迪印刷厂（Ricordi）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成立年与产权结构",
+          "span": "L631",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "李珂尔蒂绘图工作室"
+        }
+      ]
+    },
+    {
+      "slug": "adolfo-hohenstein",
+      "candidate_id": "adolfo-hohenstein-person",
+      "type": "person",
+      "title": "阿道夫·海恩斯坦",
+      "name_en": "Adolfo Hohenstein",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L631",
+      "location": "第12章，`## ·意大利`第四段",
+      "sentence_summary": "1854—1928 年利卡迪艺术指导，出生于圣彼得堡，设计歌剧海报与叙事场景。",
+      "description_zh": "源文记「该公司的艺术指导是阿道夫·海恩斯坦（Adolfo Hohenstein, 1854—1928年），其父母是德国人，出生于圣彼得堡，但年轻时就定居于米兰」，「1889年加入利卡迪印刷厂（Ricordi）指导海报、杂志封面、书籍插图、乐谱封面和明信片的生产」。[S1，L631]",
+      "description_en": "Adolfo Hohenstein (1854–1928), art director at Ricordi and poster designer.",
+      "source_context": "意大利歌剧海报与商业平面的关键人物。",
+      "gaps": "源文未给完整作品年表；任职语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `officine-grafiche-ricordi`、`la-scala`、歌剧作品互指；任职语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Adolfo Hohenstein",
+          "span": "L631",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "阿道夫·海恩斯坦（Adolfo Hohenstein, 1854—1928年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1854—1928年",
+          "span": "L631",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1854—1928年"
+        },
+        {
+          "name": "birthplace",
+          "value": "圣彼得堡",
+          "span": "L631",
+          "claim": "源文给出出生地。",
+          "scope": "basic_fact",
+          "quote": "出生于圣彼得堡"
+        },
+        {
+          "name": "occupation",
+          "value": "该公司的艺术指导",
+          "span": "L631",
+          "claim": "源文给出身份；任职语义归关系层。",
+          "scope": "source_claim",
+          "quote": "该公司的艺术指导是阿道夫·海恩斯坦（Adolfo Hohenstein, 1854—1928年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1889 年加入利卡迪，指导海报、杂志封面、书籍插图、乐谱封面和明信片生产",
+          "span": "L631",
+          "claim": "源文给出贡献；任职语义归关系层。",
+          "scope": "source_claim",
+          "quote": "1889年加入利卡迪印刷厂（Ricordi）指导海报、杂志封面、书籍插图、乐谱封面和明信片的生产"
+        },
+        {
+          "name": "representative_works",
+          "value": "《托斯卡》《福斯塔夫》《波西米亚人》《蝴蝶夫人》海报",
+          "span": "L631",
+          "claim": "源文列举歌剧海报。",
+          "scope": "bibliographic_fact",
+          "quote": "为歌剧作品如《托斯卡》（Tosca）、《福斯塔夫》（Falstaf）、《波西米亚人》（La Bohème）、《蝴蝶夫人》（Madam Butterfly）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "擅长叙事场景，无论现实主义、夸张或虚构",
+          "span": "L631",
+          "claim": "源文给出风格与贡献。",
+          "scope": "source_claim",
+          "quote": "他擅长于叙事场景，无论这些场景是现实主义的、夸张的，还是虚构的"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品年表；任职语义归关系层",
+          "span": "L631",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "阿道夫·海恩斯坦"
+        }
+      ]
+    },
+    {
+      "slug": "la-scala",
+      "candidate_id": "la-scala-institution",
+      "type": "institution",
+      "title": "拉斯卡拉歌剧院",
+      "name_en": "La Scala",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L631",
+      "location": "第12章，`## ·意大利`第四段",
+      "sentence_summary": "米兰歌剧院，海恩斯坦早期在此做服装和布景设计。",
+      "description_zh": "源文记「霍恩斯坦起初是在拉斯卡拉歌剧院（La Scala）和其他剧院做服装和布景设计师」。[S1，L631]",
+      "description_en": "La Scala, where Hohenstein first worked as a costume and set designer.",
+      "source_context": "意大利歌剧视觉生产的机构节点。",
+      "gaps": "源文未给成立年与建筑信息。",
+      "confidence": "medium",
+      "relations_note": "与 `adolfo-hohenstein` 互指；任职语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "La Scala",
+          "span": "L631",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "拉斯卡拉歌剧院（La Scala）"
+        },
+        {
+          "name": "name_zh",
+          "value": "拉斯卡拉歌剧院",
+          "span": "L631",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "拉斯卡拉歌剧院"
+        },
+        {
+          "name": "functions",
+          "value": "服装和布景设计场所",
+          "span": "L631",
+          "claim": "源文给出功能语境。",
+          "scope": "source_claim",
+          "quote": "霍恩斯坦起初是在拉斯卡拉歌剧院（La Scala）和其他剧院做服装和布景设计师"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成立年与建筑信息",
+          "span": "L631",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "拉斯卡拉歌剧院（La Scala）"
+        }
+      ]
+    },
+    {
+      "slug": "giovanni-mataloni",
+      "candidate_id": "giovanni-mataloni-person",
+      "type": "person",
+      "title": "歌万尼·马特洛尼",
+      "name_en": "Giovanni Mataloni",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L631",
+      "location": "第12章，`## ·意大利`第四段",
+      "sentence_summary": "1869—1944 年商业艺术家和印刷工，由海恩斯坦引进利卡迪。",
+      "description_zh": "源文记「海恩斯坦把其他设计师引进到利卡迪，如作为公司里的商业艺术家和印刷工的歌万尼·马特洛尼（Giovanni Mataloni, 1869—1944年）」。[S1，L631]",
+      "description_en": "Giovanni Mataloni (1869–1944), commercial artist and printer brought into Ricordi.",
+      "source_context": "利卡迪商业设计团队成员。",
+      "gaps": "源文未给完整作品表；任职语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `adolfo-hohenstein`、`officine-grafiche-ricordi` 互指；任职语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Giovanni Mataloni",
+          "span": "L631",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "歌万尼·马特洛尼（Giovanni Mataloni, 1869—1944年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1869—1944年",
+          "span": "L631",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1869—1944年"
+        },
+        {
+          "name": "occupation",
+          "value": "商业艺术家和印刷工",
+          "span": "L631",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "作为公司里的商业艺术家和印刷工的歌万尼·马特洛尼（Giovanni Mataloni, 1869—1944年）"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "由海恩斯坦引进到利卡迪",
+          "span": "L631",
+          "claim": "源文给出机构关联；待关系层。",
+          "scope": "source_claim",
+          "quote": "海恩斯坦把其他设计师引进到利卡迪"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表；任职语义归关系层",
+          "span": "L631",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "歌万尼·马特洛尼"
+        }
+      ]
+    },
+    {
+      "slug": "leopoldo-metlicovitz",
+      "candidate_id": "leopoldo-metlicovitz-person",
+      "type": "person",
+      "title": "利奥波德·麦特利卡维茨",
+      "name_en": "Leopoldo Metlicovitz",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L631",
+      "location": "第12章，`## ·意大利`第四段",
+      "sentence_summary": "1868—1944 年利卡迪海报设计师，也为印刷厂、杂志和商业公司工作。",
+      "description_zh": "源文记「利奥波德·麦特利卡维茨（Leopoldo Metlicovitz, 1868—1944年），为利卡迪设计海报并为印刷厂、杂志和商业公司工作」。[S1，L631]",
+      "description_en": "Leopoldo Metlicovitz (1868–1944), Ricordi poster designer working also for printers and magazines.",
+      "source_context": "意大利商业海报与印刷网络的设计师。",
+      "gaps": "源文未给完整作品表；任职语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `officine-grafiche-ricordi`、`marcello-dudovich` 互指；任职语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Leopoldo Metlicovitz",
+          "span": "L631",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "利奥波德·麦特利卡维茨（Leopoldo Metlicovitz, 1868—1944年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1868—1944年",
+          "span": "L631",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1868—1944年"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "为利卡迪设计海报并为印刷厂、杂志和商业公司工作",
+          "span": "L631",
+          "claim": "源文给出贡献；任职语义归关系层。",
+          "scope": "source_claim",
+          "quote": "为利卡迪设计海报并为印刷厂、杂志和商业公司工作"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表；任职语义归关系层",
+          "span": "L631",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "利奥波德·麦特利卡维茨"
+        }
+      ]
+    },
+    {
+      "slug": "marcello-dudovich",
+      "candidate_id": "marcello-dudovich-person",
+      "type": "person",
+      "title": "马瑟罗·度多维奇",
+      "name_en": "Marcello Dudovich",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L631、L633",
+      "location": "第12章，`## ·意大利`第四段跨行续段",
+      "sentence_summary": "1878—1962 年海报设计师，在麦特利卡维茨指导下工作，为米兰百货公司麦乐做系列海报。",
+      "description_zh": "源文记「马瑟罗·度多维奇（Marcello Dudovich,」下行续作「1878—1962年），他在麦特利卡维茨指导下工作，为米兰百货公司麦乐（Mele）做了一系列海报」。[S1，L631、L633]",
+      "description_en": "Marcello Dudovich (1878–1962), poster designer for the Milanese department store Mele.",
+      "source_context": "意大利商业海报的后续代表。",
+      "gaps": "L631／L633 跨行切裂，生卒年行末括号照录，不代拼。",
+      "confidence": "high",
+      "relations_note": "与 `leopoldo-metlicovitz`、`mele-department-store` 互指；任职语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Marcello Dudovich,",
+          "span": "L631",
+          "claim": "源文行末切裂（逗号照录）。",
+          "scope": "entity_identity_only",
+          "quote": "马瑟罗·度多维奇（Marcello Dudovich,"
+        },
+        {
+          "name": "birth_death",
+          "value": "1878—1962年）",
+          "span": "L633",
+          "claim": "源文下行续接，含前导右括号照录。",
+          "scope": "basic_fact",
+          "quote": "1878—1962年）"
+        },
+        {
+          "name": "occupation",
+          "value": "海报设计师",
+          "span": "L633",
+          "claim": "源文以工作描述给出身份。",
+          "scope": "source_claim",
+          "quote": "他在麦特利卡维茨指导下工作"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "为米兰百货公司麦乐做了一系列海报",
+          "span": "L633",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "为米兰百货公司麦乐（Mele）做了一系列海报"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L631／L633 跨行切裂，不代拼",
+          "span": "L631",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Marcello Dudovich,"
+        }
+      ]
+    },
+    {
+      "slug": "mele-department-store",
+      "candidate_id": "mele-department-store-institution",
+      "type": "institution",
+      "title": "麦乐百货公司",
+      "name_en": "Mele",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L633",
+      "location": "第12章，`## ·意大利`第四段跨行续段",
+      "sentence_summary": "米兰百货公司，度多维奇为其做了一系列海报。",
+      "description_zh": "源文记「为米兰百货公司麦乐（Mele）做了一系列海报」。[S1，L633]",
+      "description_en": "Mele, a Milanese department store for which Dudovich made a series of posters.",
+      "source_context": "意大利商业海报的委托方。",
+      "gaps": "源文未给成立年与店址；委托语义归关系层。",
+      "confidence": "medium",
+      "relations_note": "与 `marcello-dudovich` 互指；委托语义归关系层。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Mele",
+          "span": "L633",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "麦乐（Mele）"
+        },
+        {
+          "name": "name_zh",
+          "value": "米兰百货公司麦乐",
+          "span": "L633",
+          "claim": "源文中文全称。",
+          "scope": "entity_identity_only",
+          "quote": "米兰百货公司麦乐（Mele）"
+        },
+        {
+          "name": "location",
+          "value": "米兰",
+          "span": "L633",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "米兰百货公司"
+        },
+        {
+          "name": "associated_works",
+          "value": "度多维奇为其做了一系列海报",
+          "span": "L633",
+          "claim": "源文给出关联作品；委托语义归关系层。",
+          "scope": "source_claim",
+          "quote": "为米兰百货公司麦乐（Mele）做了一系列海报"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成立年与店址；委托语义归关系层",
+          "span": "L633",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "麦乐（Mele）"
+        }
+      ]
+    }
+  ]
+}

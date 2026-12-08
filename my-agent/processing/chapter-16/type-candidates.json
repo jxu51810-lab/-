@@ -1,0 +1,2426 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch16/full.md",
+  "source_sha256": "1551DBC3C61FF4AD10884F35A70A09DE07C4F498EF45F0AB7AE457194EF5AAA4",
+  "source_line_count": 451,
+  "note": "第 13 章：10 类共 111 张卡（publication 35 / person 26 / event 14 / work 13 / institution 11 / term 8 / culture 2 / procedure 1 / polity 1）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L4 # 第 16 章 亚非地区及前工业化国家 (1750—1900)",
+    "L47 # Railways of the Indian Empire."
+  ],
+  "candidates": [
+    {
+      "id": "western-economic-hegemony-19c-event",
+      "label": "19 世纪西方列强经济霸主地位",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "result",
+        "date_range"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 8,
+          "line_end": 8,
+          "anchor": "19世纪，西方列强通过制造业、运输业和商业贸易的持续发展，逐渐在世界范围内取得经济霸主地位"
+        }
+      ],
+      "decision_note": "19 世纪西方列强凭制造业、运输业和商业贸易取得世界范围经济霸权；1914 年美国制造业总产值超过英德法总和。（来源：L8—L8；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/western-economic-hegemony-19c.md"
+    },
+    {
+      "id": "colonial-native-display-term",
+      "label": "殖民展会中的原住民展示",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 14,
+          "line_end": 14,
+          "anchor": "这种在文明的西方人和蒙昧的原住民之间的拟制差异在19世纪世界各大展会中不断被强化"
+        }
+      ],
+      "decision_note": "19 世纪世界各大展会强化「文明的西方人」与「蒙昧的原住民」之间的拟制差异；伦敦水晶宫首届世博会拉开序幕。（来源：L14—L14；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/colonial-native-display.md"
+    },
+    {
+      "id": "craft-production-outside-industrial-system-term",
+      "label": "工业制造系统之外的生产行为",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 16,
+          "line_end": 16,
+          "anchor": "但是这些生产行为发生在工业制造系统之外，不能被西方社会定义的工业设计所认可"
+        }
+      ],
+      "decision_note": "殖民地与前工业化地区持续创造生活必需品，但生产行为发生在工业制造系统之外，不被西方定义的工业设计认可。（来源：L16—L16；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/craft-production-outside-industrial-system.md"
+    },
+    {
+      "id": "indian-court-1851-exhibition-event",
+      "label": "1851 年水晶宫博览会印度会场",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "process",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 20,
+          "line_end": 24,
+          "anchor": "计划把英属殖民地展示成英国自然资源的巨型贮藏库。英国自认为是一个幅员辽阔大帝国的先驱，这一理念通过约瑟夫·帕克斯顿（Jo"
+        }
+      ],
+      "decision_note": "1851 年博览会皇宫展区中心为印度会场，意图使印度商品风靡英国消费市场，但原材料展示暴露英国对印度的真正兴趣。（来源：L20—L24；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/indian-court-1851-exhibition.md"
+    },
+    {
+      "id": "john-forbes-royale-person",
+      "label": "约翰·福布斯·罗耶尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 24,
+          "line_end": 24,
+          "anchor": "约翰·福布斯·罗耶尔（John Forbes Royale, 1799—1858年）是一名东印度公司雇佣的植物学家"
+        }
+      ],
+      "decision_note": "东印度公司雇佣的植物学家（1799—1858），负责协调各国际展览中的印度展区并负责整个展览的组织工作。（来源：L24—L24；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-forbes-royale.md"
+    },
+    {
+      "id": "elephant-gift-queen-victoria-work",
+      "label": "印度当权者献给维多利亚女王的厚礼",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 24,
+          "line_end": 31,
+          "anchor": "印度一名当权者献给了维多利亚女王一份厚礼，包括一个象鞍、一个骑乘座位和一个堆满金银饰品的实心大象"
+        }
+      ],
+      "decision_note": "象鞍、骑乘座位和堆满金银饰品的实心大象，使英国的帝国形象得以提升。（来源：L24—L31；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/elephant-gift-queen-victoria.md"
+    },
+    {
+      "id": "british-annexation-bengal-event",
+      "label": "英国侵占孟加拉",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 26,
+          "line_end": 26,
+          "anchor": "1765年，英国通过东印度公司实现对孟加拉国的侵占"
+        }
+      ],
+      "decision_note": "1765 年英国通过东印度公司实现对孟加拉的侵占。（来源：L26—L26；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/british-annexation-bengal.md"
+    },
+    {
+      "id": "indian-rebellion-1857-event",
+      "label": "1857 年印度兵变与 1859 年完全统治",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "result",
+        "date_range"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 26,
+          "line_end": 33,
+          "anchor": "尽管印度在1857年发生的兵变给"
+        }
+      ],
+      "decision_note": "1857 年印度兵变挑战了英国侵占，但英国仍于 1859 年建立对印度次大陆的完全统治。（来源：L26—L33；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/indian-rebellion-1857.md"
+    },
+    {
+      "id": "lord-dalhousie-person",
+      "label": "达尔豪西勋爵",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 35,
+          "line_end": 35,
+          "anchor": "总督达尔豪西勋爵（Lord Dalhousie）的整个任期"
+        }
+      ],
+      "decision_note": "印度总督（1848—1856 在任），英国参与印度次大陆铁路建设几乎持续其整个任期。（来源：L35—L35；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/lord-dalhousie.md"
+    },
+    {
+      "id": "indian-railway-expansion-event",
+      "label": "印度铁路扩张",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "process",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 37,
+          "line_end": 37,
+          "anchor": "印度铁路业的发展非常快速"
+        }
+      ],
+      "decision_note": "1859 年铁轨不足 200 英里，1869 年增至 5,000 英里，19 世纪末超 25,000 英里；1865—1941 年印度自产 700 个火车头，英国同期出口约 12,000 个。（来源：L37—L37；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/indian-railway-expansion.md"
+    },
+    {
+      "id": "double-decker-carriage-work",
+      "label": "双层三等车厢",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 39,
+          "line_end": 57,
+          "anchor": "这一问题促成了印度本土双层火车的设计研发，并最终由孟买、巴罗达、印度中央铁路公司在1863年生产建成"
+        }
+      ],
+      "decision_note": "孟买、巴罗达、印度中央铁路公司 1863 年建成的本土双层火车，车厢两侧可开、促成深悬挂式顶檐发展。（来源：L39—L57；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/double-decker-carriage.md"
+    },
+    {
+      "id": "railway-coach-color-coding-term",
+      "label": "印度车厢等级色彩系统",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 41,
+          "line_end": 41,
+          "anchor": "车厢的外部被涂成了三种不同的颜色"
+        }
+      ],
+      "decision_note": "双层车厢主要为三等公民设计，外部涂三种不同颜色：白色一等、绿色二等、红棕色三等。（来源：L41—L41；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/railway-coach-color-coding.md"
+    },
+    {
+      "id": "indian-de-industrialization-term",
+      "label": "印度「去工业化」",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 43,
+          "line_end": 43,
+          "anchor": "这一现象带来了印度的“去工业化”（de-industrialization）"
+        }
+      ],
+      "decision_note": "铁路载英国廉价工业品深入内陆，手工业严重衰落，大量手工业者回归农业，农业人口比 100 年前上涨近 90%。（来源：L43—L43；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/indian-de-industrialization.md"
+    },
+    {
+      "id": "calcutta-mechanics-institution-institution",
+      "label": "加尔各答力学研究所和艺术学校",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 67,
+          "line_end": 67,
+          "anchor": "成立了加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School"
+        }
+      ],
+      "decision_note": "1839 年佛德瑞克·柯本成立，目的是培养学生对辛勤工作的感觉并授之以逻辑推理的好习惯。（来源：L67—L67；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/calcutta-mechanics-institution.md"
+    },
+    {
+      "id": "frederick-corbyn-person",
+      "label": "佛德瑞克·柯本",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 67,
+          "line_end": 67,
+          "anchor": "佛德瑞克·柯本（Frederick Corbyn，生卒年不详）成立了"
+        }
+      ],
+      "decision_note": "1839 年成立加尔各答力学研究所和艺术学校的创办人，生卒年不详。（来源：L67—L67；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/frederick-corbyn.md"
+    },
+    {
+      "id": "madras-hunter-schools-institution",
+      "label": "马德拉斯亨特博士艺术学校与工业学校",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 67,
+          "line_end": 67,
+          "anchor": "于1850年创办了一所艺术学校，次年，他新创立了一所工业学校"
+        }
+      ],
+      "decision_note": "亚历山大·亨特 1850 年创办艺术学校、次年创办工业学校；成为瓦片、砖块和赤陶土装饰物主要供应商。（来源：L67—L67；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/madras-hunter-schools.md"
+    },
+    {
+      "id": "alexander-hunter-person",
+      "label": "亚历山大·亨特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 67,
+          "line_end": 67,
+          "anchor": "亚历山大·亨特博士（Alexander Hunter, 1816-卒年不详）于1850年创办了一所艺术学校"
+        }
+      ],
+      "decision_note": "1816 年生、卒年不详；在马德拉斯创办艺术学校与工业学校并自费经营，1859 年出版《适合英国制造业需要的印度原材料》。（来源：L67—L67；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/alexander-hunter.md"
+    },
+    {
+      "id": "raw-products-of-india-publication",
+      "label": "《适合英国制造业需要的印度原材料》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 67,
+          "line_end": 67,
+          "anchor": "《适合英国制造业需要的印度原材料》（The Raw Products of India Suited to the Ma"
+        }
+      ],
+      "decision_note": "亚历山大·亨特 1859 年公开出版的书籍。（来源：L67—L67；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/raw-products-of-india.md"
+    },
+    {
+      "id": "sir-jj-school-of-art-institution",
+      "label": "吉吉先生艺术与工业学校",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 69,
+          "line_end": 69,
+          "anchor": "孟买的吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）"
+        }
+      ],
+      "decision_note": "贾舍吉·吉吉拜 1857 年资助创办于孟买，殖民时期最广为人知的艺术院校之一；1873 年名称去掉「工业」。（来源：L69—L69；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/sir-jj-school-of-art.md"
+    },
+    {
+      "id": "jamshedji-jijibhai-person",
+      "label": "贾舍吉·吉吉拜",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 69,
+          "line_end": 69,
+          "anchor": "印度实业家贾舍吉·吉吉拜（Jamshedji Jijibhai, 1798—1859年）资助创办于1857年"
+        }
+      ],
+      "decision_note": "印度实业家（1798—1859），1857 年资助创办吉吉学校；曾任水晶宫博览会印度会场筛选组成员。（来源：L69—L69；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/jamshedji-jijibhai.md"
+    },
+    {
+      "id": "john-lockwood-kipling-person",
+      "label": "约翰·洛克伍德·吉卜林",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 71,
+          "line_end": 71,
+          "anchor": "他的父亲约翰·洛克伍德·吉卜林（John Lockwood Kipling, 1837—1911年）加入了吉吉先生学校的"
+        }
+      ],
+      "decision_note": "英国作家吉卜林之父（1837—1911），1865 年加入吉吉学校、1880 年加入梅奥艺术学院；质疑南肯辛顿临摹教学法。（来源：L71—L71；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-lockwood-kipling.md"
+    },
+    {
+      "id": "mayo-school-of-arts-institution",
+      "label": "拉合尔梅奥艺术学院",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 71,
+          "line_end": 71,
+          "anchor": "拉合尔梅奥艺术学院（Mayo School of Arts in Lahore）"
+        }
+      ],
+      "decision_note": "吉卜林 1880 年加入后沿工艺学校路线发展，学生从本土传统和技能出发。（来源：L71—L71；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/mayo-school-of-arts.md"
+    },
+    {
+      "id": "bhai-ram-singh-person",
+      "label": "拜·朗姆·孙",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions",
+        "period"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 73,
+          "line_end": 73,
+          "anchor": "拜·朗姆·孙（Bhai Ram Singh, 1858—1916年）是吉卜林较为杰出的学生之一"
+        }
+      ],
+      "decision_note": "吉卜林杰出学生（1858—1916），英国指令下工作的第一代印度工艺匠人，后任梅奥艺术学院校长（1903—1913）。（来源：L73—L73；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/bhai-ram-singh.md"
+    },
+    {
+      "id": "osborne-house-durbar-room-work",
+      "label": "奥斯本庄园官方接待处装饰",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 73,
+          "line_end": 81,
+          "anchor": "受到奥斯本庄园官方接待处和维多利亚女王在怀特岛居住地的装饰工作邀约"
+        }
+      ],
+      "decision_note": "1890—1891 年，木工应用于密集印度传统图案的华丽天花板，可能涉及石膏制作工艺。（来源：L73—L81；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/osborne-house-durbar-room.md"
+    },
+    {
+      "id": "journal-of-indian-art-publication",
+      "label": "《印度艺术与工业周刊》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 75,
+          "line_end": 75,
+          "anchor": "《印度艺术与工业周刊》（Journal of Indian Art and Industry）"
+        }
+      ],
+      "decision_note": "1886 年伦敦出版发行的印度手工艺学术研究及讨论专刊，吉卜林创刊并任编辑。（来源：L75—L75；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/journal-of-indian-art.md"
+    },
+    {
+      "id": "george-birdwood-person",
+      "label": "乔治·伯德伍德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 84,
+          "line_end": 84,
+          "anchor": "乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化"
+        }
+      ],
+      "decision_note": "爵士（1832—1917），亨利·科尔圈子成员，孟买印度工业制造博物馆馆长；《印度的工业艺术》作者，谴责「混合形式」。（来源：L84—L84；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/george-birdwood.md"
+    },
+    {
+      "id": "industrial-arts-of-india-publication",
+      "label": "《印度的工业艺术》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 84,
+          "line_end": 84,
+          "anchor": "《印度的工业艺术》（The Industrial Arts of India）"
+        }
+      ],
+      "decision_note": "伯德伍德的权威著作，1880 年出版，设计制作采用大量木雕工艺。（来源：L84—L84；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/industrial-arts-of-india.md"
+    },
+    {
+      "id": "jaipur-school-of-art-institution",
+      "label": "斋浦尔艺术学校",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 90,
+          "line_end": 90,
+          "anchor": "并且在六年后创办了斋浦尔艺术学校"
+        }
+      ],
+      "decision_note": "斋浦尔王公治下六年后创办的艺术学校，发展地方工业，课程含柯夫塔加莉金工、库尔加蓝陶、刺绣与钟表制造。（来源：L90—L90；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/jaipur-school-of-art.md"
+    },
+    {
+      "id": "madho-singh-ii-person",
+      "label": "沙哇依·玛德侯·辛格王公二世",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 90,
+          "line_end": 90,
+          "anchor": "由当地统治者沙哇依·玛德侯·辛格王 公二世（Maharaja Sawai Madho Singh II，1880—192"
+        }
+      ],
+      "decision_note": "斋浦尔当地统治者（1880—1922 年在位），其治下政策不由英国行政人员强制。（来源：L90—L90；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/madho-singh-ii.md"
+    },
+    {
+      "id": "koftgari-procedure",
+      "label": "柯夫塔加莉（钢铁镶金）工艺",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "definition",
+        "outputs"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的设计教育",
+          "line_start": 90,
+          "line_end": 90,
+          "anchor": "其中较为特别的是柯夫塔加莉（koft gari）工艺，这是一种在钢铁上镶金的技术"
+        }
+      ],
+      "decision_note": "斋浦尔学校教授的钢铁镶金技术，用于装饰刀剑、盾牌和匕首；武器不用于战争，成旅游工艺品。（来源：L90—L90；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/procedures/koftgari.md"
+    },
+    {
+      "id": "jaipur-exhibition-1883-event",
+      "label": "斋浦尔展览（1883）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "participants",
+        "result",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 会展",
+          "line_start": 94,
+          "line_end": 94,
+          "anchor": "斋浦尔的王公出资筹划了斋浦尔展览，展览于1883年举办，持续了两个月的时间"
+        }
+      ],
+      "decision_note": "1883 年举办、持续两个月、约 7,000 件展品；亨得利负责；1887 年合办博物馆；提洛森指出其由当地人民主动发起。（来源：L94—L94；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/jaipur-exhibition-1883.md"
+    },
+    {
+      "id": "thomas-holbein-hendley-person",
+      "label": "托马斯·霍尔本·亨得利",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 会展",
+          "line_start": 94,
+          "line_end": 94,
+          "anchor": "托马斯·霍尔本·亨得利（Thomas Holbein Hendley, 1847—1917年），他是一名兴趣爱好远不止医"
+        }
+      ],
+      "decision_note": "英国医生（1847—1917），斋浦尔展览负责人；与吉卜林、伯德伍德类似，希望保护印度手工业免受欧洲影响。（来源：L94—L94；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/thomas-holbein-hendley.md"
+    },
+    {
+      "id": "colonial-exhibition-london-1886-event",
+      "label": "殖民文化与印度文明展会（1886 伦敦）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "result",
+        "cause"
+      ],
+      "evidence": [
+        {
+          "section": "## 会展",
+          "line_start": 96,
+          "line_end": 96,
+          "anchor": "相同的态度也比较容易适用于殖民文化与印度文明展会的宣传，这一展会于1886年在伦敦成功召开并且吸引了550万参观者"
+        }
+      ],
+      "decision_note": "1886 年伦敦召开、吸引 550 万参观者；印度展区居中心，描绘遍布奢华宫殿和乐观匠人的珍稀宝地。（来源：L96—L96；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/colonial-exhibition-london-1886.md"
+    },
+    {
+      "id": "gwalior-gateway-work",
+      "label": "瓜廖尔大门石刻",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 会展",
+          "line_start": 96,
+          "line_end": 105,
+          "anchor": "展会的标志是瓜廖尔大门石刻，人们把它从印度装船运到展会，并把它用作展览中宫殿分会场的入口"
+        }
+      ],
+      "decision_note": "1886 展会标志，从印度装船运到展会并用作宫殿分会场入口；想法来自 J.B. 基思。（来源：L96—L105；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/gwalior-gateway.md"
+    },
+    {
+      "id": "ranade-person",
+      "label": "拉内德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 对工业化的兴趣",
+          "line_start": 115,
+          "line_end": 115,
+          "anchor": "加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年），"
+        }
+      ],
+      "decision_note": "印度改革者、印度国会创立者（1842—1901），1872 年浦那经济演说提出「斯瓦黛西」观念。（来源：L115—L115；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ranade.md"
+    },
+    {
+      "id": "swadeshi-term",
+      "label": "斯瓦黛西",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 对工业化的兴趣",
+          "line_start": 115,
+          "line_end": 115,
+          "anchor": "他提出了“斯瓦黛西”（swadeshi）的观念"
+        }
+      ],
+      "decision_note": "拉内德 1872 年提出的观念：坚持购买本土产品，哪怕与外国商品相比更贵或质量更差。（来源：L115—L115；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/swadeshi.md"
+    },
+    {
+      "id": "pramathanath-bose-person",
+      "label": "帕拉马森纳·博斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 对工业化的兴趣",
+          "line_start": 117,
+          "line_end": 117,
+          "anchor": "孟加拉地质学家帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）出版了一本小册子"
+        }
+      ],
+      "decision_note": "孟加拉地质学家（1855—1935），1886 年出版小册子提出「科学工业」术语，倡议引发 1891 年工业会议与印度工业协会成立。（来源：L117—L117；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/pramathanath-bose.md"
+    },
+    {
+      "id": "science-industries-term",
+      "label": "科学工业",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 对工业化的兴趣",
+          "line_start": 117,
+          "line_end": 117,
+          "anchor": "他提出了“科学工业”（science-industries）这一术语"
+        }
+      ],
+      "decision_note": "博斯 1886 年提出的术语，涵盖纺织、制革、玻璃制造和冶金。（来源：L117—L117；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/science-industries.md"
+    },
+    {
+      "id": "indian-industrial-association-institution",
+      "label": "印度工业协会",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 对工业化的兴趣",
+          "line_start": 117,
+          "line_end": 117,
+          "anchor": "印度工业协会就此成立"
+        }
+      ],
+      "decision_note": "1891 年工业会议后成立；举办公益讲座、尝试新工业流程、通过会展促进工业化；1905 年重要性减弱。（来源：L117—L117；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/indian-industrial-association.md"
+    },
+    {
+      "id": "indian-national-congress-institution",
+      "label": "印度国民大会党",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 对工业化的兴趣",
+          "line_start": 119,
+          "line_end": 119,
+          "anchor": "1885年成立的印度国民大会党（INC）"
+        }
+      ],
+      "decision_note": "1885 年成立，促成可通过改革创新为抵抗政策提供支持的组织。（来源：L119—L119；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/indian-national-congress.md"
+    },
+    {
+      "id": "dadabhai-naoroji-person",
+      "label": "达达拜·那鲁吉",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 对工业化的兴趣",
+          "line_start": 119,
+          "line_end": 119,
+          "anchor": "达达拜·那鲁吉（Dadabhai Naroji, 1825—1917年）经济理论影响较大"
+        }
+      ],
+      "decision_note": "国会创始人（1825—1917），19 世纪 60 年代第一个提出印度贫困问题的学者。（来源：L119—L119；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/dadabhai-naoroji.md"
+    },
+    {
+      "id": "bengal-gazette-publication",
+      "label": "《孟加拉公报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "impact",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 125,
+          "line_end": 125,
+          "anchor": "《孟加拉公报》（Bengal Gazette）"
+        }
+      ],
+      "decision_note": "被一些人认为是印度第一份报刊；同期还有《加尔各答公报》《马德拉斯快递》《孟买报道》等英文报刊。（来源：L125—L125；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/bengal-gazette.md"
+    },
+    {
+      "id": "charles-wilkins-person",
+      "label": "查理斯·威尔肯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 127,
+          "line_end": 129,
+          "anchor": "查理斯·威尔肯（Charles Wilkins, 1749—1836年）去监督"
+        }
+      ],
+      "decision_note": "英国印刷商兼作家（1749—1836），监督第一个孟加拉语铅字模版的排版和铸刻；1786 年回国完成《梵语语法》。（来源：L127—L129；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/charles-wilkins.md"
+    },
+    {
+      "id": "panchanan-karmakar-person",
+      "label": "潘产南·卡玛卡",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 127,
+          "line_end": 129,
+          "anchor": "潘产南·卡玛卡（Panchanan Karmakar, 约1730—1804年）的印度锻造工"
+        }
+      ],
+      "decision_note": "印度锻造工（约 1730—1804），协助威尔肯铸孟加拉语活字；1800 年加入赛兰普米申出版社，1804 年去世后由女婿马纳哈继承。（来源：L127—L129；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/panchanan-karmakar.md"
+    },
+    {
+      "id": "bengali-grammar-work",
+      "label": "《孟加拉语语法》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 127,
+          "line_end": 127,
+          "anchor": "《孟加拉语语法》（A Grammar of the Bengali Language）"
+        }
+      ],
+      "decision_note": "第一部用孟加拉语印刷的书籍，哈尔海德著，1778 年面世，主体英文并含孟加拉活字手写文本。（来源：L127—L127；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/bengali-grammar.md"
+    },
+    {
+      "id": "serampore-mission-press-institution",
+      "label": "赛兰普·米申出版社",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 129,
+          "line_end": 131,
+          "anchor": "赛兰普·米申出版社（Serampore MissionPress）"
+        }
+      ],
+      "decision_note": "威廉·克里创立的浸礼会出版社；数年内可用各种语言出版并建立铸刻厂，在印度凸版印刷史上发挥核心作用。（来源：L129—L131；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/serampore-mission-press.md"
+    },
+    {
+      "id": "william-carey-person",
+      "label": "威廉·克里",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 129,
+          "line_end": 129,
+          "anchor": "威廉·克里（William Carey, 1761—1834年）创立"
+        }
+      ],
+      "decision_note": "来自英国的浸礼会传教士（1761—1834），创立赛兰普·米申出版社并翻译《马太福音》。（来源：L129—L129；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/william-carey.md"
+    },
+    {
+      "id": "annada-prasad-bagchi-person",
+      "label": "安纳达·普拉萨·巴各吉",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 144,
+          "line_end": 162,
+          "anchor": "艺术家安纳达·普拉萨·巴各吉（Annada Prasad Bagchi, 1849—1905年）是加尔各答艺术学院的毕业"
+        }
+      ],
+      "decision_note": "加尔各答艺术学院毕业生、教授（1849—1905），1878 年与学生成立加尔各答艺术工作室。（来源：L144—L162；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/annada-prasad-bagchi.md"
+    },
+    {
+      "id": "calcutta-art-studio-institution",
+      "label": "加尔各答艺术工作室",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 162,
+          "line_end": 162,
+          "anchor": "吉同他的几名学生一起成立了加尔各答艺术工作室"
+        }
+      ],
+      "decision_note": "巴各吉 1878 年与学生成立，专注廉价的广泛受欢迎的神话主题绘画；平版印刷成流行图像主要媒介。（来源：L162—L162；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/calcutta-art-studio.md"
+    },
+    {
+      "id": "raja-ravi-varma-person",
+      "label": "拉亚·拉维·瓦尔玛",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 164,
+          "line_end": 164,
+          "anchor": "神话绘画最著名的艺术家是拉亚·拉维·瓦尔玛（Raja Ravi Varma, 1848—1906年）"
+        }
+      ],
+      "decision_note": "神话绘画最著名艺术家（1848—1906），1894 年在孟买成立 Ravi Varma 出版社，油画式石版画复制作品销售。（来源：L164—L164；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/raja-ravi-varma.md"
+    },
+    {
+      "id": "ravi-varma-press-institution",
+      "label": "Ravi Varma 出版社",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 164,
+          "line_end": 164,
+          "anchor": "打印工作室即 Ravi Varma 出版社"
+        }
+      ],
+      "decision_note": "瓦尔玛 1894 年在孟买成立的打印工作室，以油画式石版画复制其绘画并作为大众消费品销售。（来源：L164—L164；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/ravi-varma-press.md"
+    },
+    {
+      "id": "birth-of-shakuntala-work",
+      "label": "《沙坤塔拉的诞生》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "depicted_subject",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 164,
+          "line_end": 185,
+          "anchor": "《沙坤塔拉的诞生》（Birth of Shakuntala）"
+        }
+      ],
+      "decision_note": "瓦尔玛约 1900 年绘画，人物来自《摩诃婆罗多》；海报版增加梅林牌婴儿食品箱、奶瓶、奶牛与门帘框架。（来源：L164—L185；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/birth-of-shakuntala.md"
+    },
+    {
+      "id": "delhi-sketchbook-publication",
+      "label": "《德里速写集》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 139,
+          "line_end": 149,
+          "anchor": "《德里速写集》（Delhi Sketchbook）（图16.05）"
+        }
+      ],
+      "decision_note": "模仿英国木偶戏的幽默杂志之一，封面和插图视觉风格参照伦敦模式，强化英国殖民政策。（来源：L139—L149；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/delhi-sketchbook.md"
+    },
+    {
+      "id": "basantak-publication",
+      "label": "Basantak",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "impact",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 出版和广告",
+          "line_start": 139,
+          "line_end": 157,
+          "anchor": "印地木偶、奥德木偶和Basantak"
+        }
+      ],
+      "decision_note": "印度版本的木偶戏出版物之一（与印地木偶、奥德木偶并列），以幽默反击英国侮辱性殖民论调。（来源：L139—L157；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/basantak.md"
+    },
+    {
+      "id": "scramble-for-africa-event",
+      "label": "列强瓜分非洲",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 189,
+          "line_end": 189,
+          "anchor": "在1870至1900年间，这些国家将非洲次大陆瓜分成20多个殖民地"
+        }
+      ],
+      "decision_note": "1870—1900 年英法比德等国把非洲瓜分成 20 多个殖民地，埃塞俄比亚和利比里亚例外；兴趣转向原材料进口。（来源：L189—L189；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/scramble-for-africa.md"
+    },
+    {
+      "id": "richard-jordan-gatling-person",
+      "label": "理查德·乔丹·加特林",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 191,
+          "line_end": 191,
+          "anchor": "美国人理查德·乔丹·加特林（Richard Jordan Gatling, 1818—1903年）在1862年获得其专利"
+        }
+      ],
+      "decision_note": "美国发明家（1818—1903），1862 年获得加特林机枪专利权。（来源：L191—L191；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/richard-jordan-gatling.md"
+    },
+    {
+      "id": "gatling-gun-work",
+      "label": "加特林机枪",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 191,
+          "line_end": 191,
+          "anchor": "他们使用的主要武器包括加特林机枪，美国人理查德·乔丹·加特林（Richard Jordan Gatling, 1818—"
+        }
+      ],
+      "decision_note": "1862 年获专利的转膛机枪：初期 6 支枪管，后期 10 支，枪手 1 分钟可发射 320 发子弹。（来源：L191—L191；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/gatling-gun.md"
+    },
+    {
+      "id": "hiram-maxim-person",
+      "label": "海勒姆·马克沁",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 191,
+          "line_end": 191,
+          "anchor": "美国发明家海勒姆·马克沁（Hiram Maxim, 1840—1916年）向英国军队示范了其发明的自动便携式机枪"
+        }
+      ],
+      "decision_note": "美国发明家（1840—1916），1885 年向英国军队示范其发明的自动便携式机枪。（来源：L191—L191；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/hiram-maxim.md"
+    },
+    {
+      "id": "maxim-gun-work",
+      "label": "马克沁机枪",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "design_analysis",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 191,
+          "line_end": 191,
+          "anchor": "马克沁机枪依靠每一发子弹的反冲力来弹出弹壳并填充下一发子弹"
+        }
+      ],
+      "decision_note": "自动便携式机枪：靠子弹反冲力弹壳填充，每分钟 500 发，相当于 100 支来复枪火力；欧洲各国军队使用。（来源：L191—L191；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/maxim-gun.md"
+    },
+    {
+      "id": "sudan-campaign-1898-event",
+      "label": "1898 年英军占领苏丹战役",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "participants",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 193,
+          "line_end": 193,
+          "anchor": "马克沁机枪在1898年英国军队占领苏丹的战役中扮演了重要的角色"
+        }
+      ],
+      "decision_note": "英军 44 门大炮和 20 支马克沁机枪打败 50,000 人的托钵僧军，几千名托钵僧士兵丧生。（来源：L193—L193；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/sudan-campaign-1898.md"
+    },
+    {
+      "id": "african-household-crafts-culture",
+      "label": "非洲家庭用品工艺传统",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 206,
+          "line_end": 206,
+          "anchor": "非洲人对家庭用品的设计并未因为殖民而出现显著变化，在这段时期，传统形式、材料和技术仍被使用"
+        }
+      ],
+      "decision_note": "殖民时期非洲家庭用品设计未显著变化；技艺由父传子或叔传侄，性别划分明确。（来源：L206—L206；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/cultures/african-household-crafts.md"
+    },
+    {
+      "id": "dan-gun-term",
+      "label": "戴恩枪",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 210,
+          "line_end": 210,
+          "anchor": "被当地人称作戴恩枪的武器"
+        }
+      ],
+      "decision_note": "尼日利亚对一种起源于欧洲的长枪管燧石火枪的称呼；用于国内、农业、战场及打猎和战争。（来源：L210—L210；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/dan-gun.md"
+    },
+    {
+      "id": "cape-colony-history-event",
+      "label": "南非开普敦殖民史（1657—1806）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "process",
+        "date_range"
+      ],
+      "evidence": [
+        {
+          "section": "## 南非",
+          "line_start": 214,
+          "line_end": 214,
+          "anchor": "荷兰殖民者早在1657年就居住在南非"
+        }
+      ],
+      "decision_note": "荷兰殖民者 1657 年定居南非并向内陆迁移；1806 年英国占领开普敦殖民地，刺激 1834 年左右新一轮荷兰移民。（来源：L214—L214；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/cape-colony-history.md"
+    },
+    {
+      "id": "south-africa-union-1910-event",
+      "label": "南非联邦成立（1910）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date_range",
+        "cause"
+      ],
+      "evidence": [
+        {
+          "section": "## 南非",
+          "line_start": 216,
+          "line_end": 216,
+          "anchor": "直到1910年英国国会建立作为独立州的南非联邦"
+        }
+      ],
+      "decision_note": "1870 年后钻石黄金开采浪潮推动铁路建设与金融机构诞生；1910 年英国国会建立作为独立州的南非联邦。（来源：L216—L216；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/south-africa-union-1910.md"
+    },
+    {
+      "id": "cecil-rhodes-person",
+      "label": "塞西尔·罗兹",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 南非",
+          "line_start": 218,
+          "line_end": 218,
+          "anchor": "英国人塞西尔·罗兹（Cecil Rhodes, 1853—1902年），他是戴比尔斯联合矿业有限公司"
+        }
+      ],
+      "decision_note": "英国企业家（1853—1902），戴比尔斯联合矿业有限公司联合创始人。（来源：L218—L218；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/cecil-rhodes.md"
+    },
+    {
+      "id": "de-beers-institution",
+      "label": "戴比尔斯联合矿业有限公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 南非",
+          "line_start": 218,
+          "line_end": 218,
+          "anchor": "戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）"
+        }
+      ],
+      "decision_note": "塞西尔·罗兹联合创办的矿业公司，1891 年钻石产量占世界总产量的 90%。（来源：L218—L218；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/de-beers.md"
+    },
+    {
+      "id": "pears-sudan-ad-work",
+      "label": "皮尔斯肥皂苏丹广告",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## 殖民地图形",
+          "line_start": 222,
+          "line_end": 222,
+          "anchor": "1887年，皮尔斯肥皂在《伦敦新闻画报》上刊登了一则广告"
+        }
+      ],
+      "decision_note": "1887 年《伦敦新闻画报》广告：苏丹居民拜倒在漆着「皮尔斯肥皂是最好的」的岩石前。（来源：L222—L222；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/pears-sudan-ad.md"
+    },
+    {
+      "id": "bamba-shoe-polish-work",
+      "label": "邦布拉鞋油海报",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 殖民地图形",
+          "line_start": 235,
+          "line_end": 235,
+          "anchor": "邦布拉鞋油海报展现了一个黑人仆人正在为靴子上油"
+        }
+      ],
+      "decision_note": "法国殖民图形广告：黑人仆人正在为靴子上油，配合描述当地人服务欧洲人的文字。（来源：L235—L235；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/bamba-shoe-polish.md"
+    },
+    {
+      "id": "folies-bergere-zulu-poster-work",
+      "label": "女神游乐厅祖鲁战士海报",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "depicted_subject",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 殖民地图形",
+          "line_start": 235,
+          "line_end": 235,
+          "anchor": "朱尔斯·谢雷特（Jules Chéret）在1878年为女神游乐厅设计的海报"
+        }
+      ],
+      "decision_note": "朱尔斯·谢雷特 1878 年为女神游乐厅设计的海报，描绘祖鲁战士剧团演出。（来源：L235—L235；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/folies-bergere-zulu-poster.md"
+    },
+    {
+      "id": "french-invasion-vietnam-event",
+      "label": "法国入侵越南",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "cause",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## 越南",
+          "line_start": 241,
+          "line_end": 241,
+          "anchor": "这导致法国海军在1847年对越南岘港开火"
+        }
+      ],
+      "decision_note": "1847 年法舰炮击岘港；其后拿破仑三世大举入侵；1883 年越南签约让渡控制权；四年后柬埔寨老挝并入印度支那联邦。（来源：L241—L241；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/french-invasion-vietnam.md"
+    },
+    {
+      "id": "paul-doumer-person",
+      "label": "保罗·杜梅",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 越南",
+          "line_start": 243,
+          "line_end": 243,
+          "anchor": "保罗·杜梅（Paul Doumer, 1837—1932年）于1897至1902年间任印度支那总督"
+        }
+      ],
+      "decision_note": "印度支那总督（1897—1902 在任），治下征取重税、引入法国工程师修建基础设施。（来源：L243—L243；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/paul-doumer.md"
+    },
+    {
+      "id": "hanoi-expo-1902-event",
+      "label": "河内博览会（1902）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "cause",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## 越南",
+          "line_start": 245,
+          "line_end": 245,
+          "anchor": "1902年11月，法国人举办了一场世界博览 会，这可能是首次在非工业化国家举办的博览会"
+        }
+      ],
+      "decision_note": "1902 年 11 月举办，可能是首次在非工业化国家举办的博览会；海报由杜芙制作。（来源：L245—L245；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/hanoi-expo-1902.md"
+    },
+    {
+      "id": "clementine-helene-dufau-person",
+      "label": "克莱芒蒂娜·埃莱娜·杜芙",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 越南",
+          "line_start": 245,
+          "line_end": 245,
+          "anchor": "克莱芒蒂娜·埃莱娜·杜芙（Clémentine-Helène Dufau, 1869—1937年）制作"
+        }
+      ],
+      "decision_note": "画家及海报艺术家（1869—1937），制作河内博览会海报。（来源：L245—L245；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/clementine-helene-dufau.md"
+    },
+    {
+      "id": "cultivation-system-term",
+      "label": "耕作制度",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 荷属东印度群岛",
+          "line_start": 251,
+          "line_end": 251,
+          "anchor": "是一种被称作“耕作制度”（Cultivation System）的机制"
+        }
+      ],
+      "decision_note": "荷兰在爪哇开采资源的机制：村庄划地种出口作物抵税；未引入技术也未刺激当地经济。（来源：L251—L251；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/cultivation-system.md"
+    },
+    {
+      "id": "javanese-court-crafts-culture",
+      "label": "爪哇宫廷手工艺传统",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## 荷属东印度群岛",
+          "line_start": 253,
+          "line_end": 253,
+          "anchor": "这项传统可从那些精美的手工艺品中，如蜡染棉布、克里斯匕首、木制或黄铜甘美兰中窥见一二"
+        }
+      ],
+      "decision_note": "蜡染棉布、克里斯匕首、甘美兰、哇扬皮影等；手艺人联系爪哇宫廷，为文化社区服务并受苏丹王补贴。（来源：L253—L253；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/cultures/javanese-court-crafts.md"
+    },
+    {
+      "id": "colonial-expo-semarang-1914-event",
+      "label": "三宝垄殖民地博览会（1914）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "participants",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## 荷属东印度群岛",
+          "line_start": 255,
+          "line_end": 255,
+          "anchor": "这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要目的之一"
+        }
+      ],
+      "decision_note": "1914 年爪哇三宝垄举办的殖民地博览会，科特称之为「殖民地主题公园」；海报由哈恩设计。（来源：L255—L255；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/colonial-expo-semarang-1914.md"
+    },
+    {
+      "id": "albert-pieter-hahn-person",
+      "label": "艾伯特·彼特·哈恩",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 荷属东印度群岛",
+          "line_start": 255,
+          "line_end": 255,
+          "anchor": "艾伯特·彼特·哈恩（Albert Pieter HahnSr.，1877—1918年）公爵设计"
+        }
+      ],
+      "decision_note": "海报设计者（1877—1918），三宝垄殖民地博览会海报描绘蜡染拱门下的当地女人。（来源：L255—L255；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/albert-pieter-hahn.md"
+    },
+    {
+      "id": "siam-polity",
+      "label": "暹罗",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "active_period",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·暹罗",
+          "line_start": 266,
+          "line_end": 266,
+          "anchor": "直至 1939 年，暹罗才成为泰国"
+        }
+      ],
+      "decision_note": "1939 年才成为泰国；东南亚唯一没有被欧洲人殖民统治的国家。（来源：L266—L266；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/polities/siam.md"
+    },
+    {
+      "id": "thai-grammar-printing-work",
+      "label": "《泰式语法》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·暹罗",
+          "line_start": 270,
+          "line_end": 270,
+          "anchor": "《泰式语法》（A Grammar of the Thai）"
+        }
+      ],
+      "decision_note": "第一本以暹罗字母表出版的书，1828 年由詹姆士·娄发行；实际在加尔各答浸会出版社出品。（来源：L270—L270；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/thai-grammar-printing.md"
+    },
+    {
+      "id": "dan-beach-bradley-person",
+      "label": "丹·比奇·布莱德利",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·暹罗",
+          "line_start": 270,
+          "line_end": 270,
+          "anchor": "丹·比奇·布莱德利（Dr. Dan Beach Bradley, 1804—1873年）的传教士代表公理会于1835年带"
+        }
+      ],
+      "decision_note": "传教士（1804—1873），1835 年带回暹罗字体建立出版企业，出版暹罗第一份周报。（来源：L270—L270；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/dan-beach-bradley.md"
+    },
+    {
+      "id": "bangkok-recorder-publication",
+      "label": "《曼谷记录者》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## ·暹罗",
+          "line_start": 270,
+          "line_end": 270,
+          "anchor": "《曼谷记录者》（Bangkok Recorder）"
+        }
+      ],
+      "decision_note": "替代布莱德利周报的双周刊，1844 年创办，1845 年开始刊登广告。（来源：L270—L270；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/bangkok-recorder.md"
+    },
+    {
+      "id": "king-mongkut-person",
+      "label": "蒙固王（拉玛四世）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·暹罗",
+          "line_start": 272,
+          "line_end": 272,
+          "anchor": "国王拉玛四世，也被称为蒙固王（King Mongkut），自1851年至1868年间统治暹罗"
+        }
+      ],
+      "decision_note": "1851—1868 年统治暹罗，登基前组织修道院平版印刷出版社，登基后建皇室出版社并出版《皇家公报》。（来源：L272—L272；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/king-mongkut.md"
+    },
+    {
+      "id": "royal-gazette-publication",
+      "label": "《皇家公报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## ·暹罗",
+          "line_start": 272,
+          "line_end": 272,
+          "anchor": "《皇家公报》（Royal Gazette）"
+        }
+      ],
+      "decision_note": "蒙固王 1858 年开始出版、向大众发布官方新闻的刊物。（来源：L272—L272；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/royal-gazette.md"
+    },
+    {
+      "id": "poulain-chocolate-card-work",
+      "label": "普兰巧克力暹罗主题广告卡",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "depicted_subject",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·暹罗",
+          "line_start": 274,
+          "line_end": 284,
+          "anchor": "法国的普兰巧克力公司（Chocolat Poulain），采用了一种更尊重暹罗文化的方式，它将公司产品与朱拉隆功国王及他"
+        }
+      ],
+      "decision_note": "法国普兰巧克力公司彩色平版印刷交易卡，将产品与朱拉隆功国王及家人联系，以更尊重暹罗文化的方式推销。（来源：L274—L284；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/poulain-chocolate-card.md"
+    },
+    {
+      "id": "auerbach-great-exhibition-1851-publication",
+      "label": "The Great Exhibition of 1851: A Nation on Display",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 303,
+          "line_end": 303,
+          "anchor": "Auerbach, Jeffrey A. The Great Exhibition of 1851: A Nation "
+        }
+      ],
+      "decision_note": "undefined（来源：L303—L303；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/auerbach-great-exhibition-1851.md"
+    },
+    {
+      "id": "bachollet-negri-pub-publication",
+      "label": "Négri Pub: L'Image des Noirs dans la Publicité",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 309,
+          "line_end": 309,
+          "anchor": "Bachollet, Raymond, Jean-Barthélmi Debost, Anne-Claude Lelie"
+        }
+      ],
+      "decision_note": "undefined（来源：L309—L309；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/bachollet-negri-pub.md"
+    },
+    {
+      "id": "greenhalgh-ephemeral-vistas-publication",
+      "label": "Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and World's Fairs, 1851—1939",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 315,
+          "line_end": 315,
+          "anchor": "Greenhalgh, Paul. Ephemeral Vistas: The Expositions Universe"
+        }
+      ],
+      "decision_note": "undefined（来源：L315—L315；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/greenhalgh-ephemeral-vistas.md"
+    },
+    {
+      "id": "hobsbawm-industry-and-empire-publication",
+      "label": "Industry and Empire: From 1750 to the Present Day",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 321,
+          "line_end": 321,
+          "anchor": "Hobsbawm, E. J. Industry and Empire: From 1750 to the Presen"
+        }
+      ],
+      "decision_note": "undefined（来源：L321—L321；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/hobsbawm-industry-and-empire.md"
+    },
+    {
+      "id": "hoffenberg-empire-on-display-publication",
+      "label": "An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 327,
+          "line_end": 327,
+          "anchor": "Hoffenberg, Peter H. An Empire on Display: English, Indian, "
+        }
+      ],
+      "decision_note": "undefined（来源：L327—L327；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/hoffenberg-empire-on-display.md"
+    },
+    {
+      "id": "obrien-railways-western-europe-publication",
+      "label": "Railways and the Economic Development of Western Europe, 1830—1914",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 333,
+          "line_end": 333,
+          "anchor": "O'Brien, Patrick, ed. Railways and the Economic Development "
+        }
+      ],
+      "decision_note": "undefined（来源：L333—L333；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/obrien-railways-western-europe.md"
+    },
+    {
+      "id": "purbrick-great-exhibition-1851-essays-publication",
+      "label": "The Great Exhibition of 1851: New Interdisciplinary Essays",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 339,
+          "line_end": 339,
+          "anchor": "Purbrick, Louise, ed. The Great Exhibition of"
+        }
+      ],
+      "decision_note": "undefined（来源：L339—L339；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/purbrick-great-exhibition-1851-essays.md"
+    },
+    {
+      "id": "richards-commodity-culture-publication",
+      "label": "The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 351,
+          "line_end": 351,
+          "anchor": "Richards, Thomas. The Commodity Culture of Victorian England"
+        }
+      ],
+      "decision_note": "undefined（来源：L351—L351；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/richards-commodity-culture.md"
+    },
+    {
+      "id": "chandra-economic-nationalism-india-publication",
+      "label": "The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度",
+          "line_start": 359,
+          "line_end": 359,
+          "anchor": "Chandra, Bipan. The Rise and Growth of Economic Nationalism "
+        }
+      ],
+      "decision_note": "undefined（来源：L359—L359；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/chandra-economic-nationalism-india.md"
+    },
+    {
+      "id": "deschweinitz-rise-fall-british-india-publication",
+      "label": "The Rise & Fall of British India: Imperialism as Inequality",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度",
+          "line_start": 365,
+          "line_end": 365,
+          "anchor": "de Schweinitz Jr., Karl. The Rise & Fall of British India: I"
+        }
+      ],
+      "decision_note": "undefined（来源：L365—L365；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/deschweinitz-rise-fall-british-india.md"
+    },
+    {
+      "id": "ghosh-power-in-print-publication",
+      "label": "Power in Print: Popular Publishing and the Politics of Language and Culture in a Colonial Society",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度",
+          "line_start": 371,
+          "line_end": 371,
+          "anchor": "Ghosh, Anindita. Power in Print: Popular Publishing and the "
+        }
+      ],
+      "decision_note": "undefined（来源：L371—L371；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/ghosh-power-in-print.md"
+    },
+    {
+      "id": "guha-thakurta-new-indian-art-publication",
+      "label": "The Making of a New \"Indian\" Art: Artists, Aesthetics, and Nationalism in Bengal, c. 1850—1920",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度",
+          "line_start": 377,
+          "line_end": 377,
+          "anchor": "Guha-Thakurta, Tapati. The Making of a New \"Indian\" Art: Art"
+        }
+      ],
+      "decision_note": "undefined（来源：L377—L377；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/guha-thakurta-new-indian-art.md"
+    },
+    {
+      "id": "mathur-india-by-design-publication",
+      "label": "India by Design: Colonial History and Cultural Display",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度",
+          "line_start": 383,
+          "line_end": 383,
+          "anchor": "Mathur, Saloni. India by Design: Colonial History and Cultur"
+        }
+      ],
+      "decision_note": "undefined（来源：L383—L383；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/mathur-india-by-design.md"
+    },
+    {
+      "id": "mitter-art-nationalism-colonial-india-publication",
+      "label": "Art and Nationalism in Colonial India, 1850—1922: Occidental Orientations",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度",
+          "line_start": 389,
+          "line_end": 389,
+          "anchor": "Mitter, Partha. Art and Nationalism in Colonial India, 1850—"
+        }
+      ],
+      "decision_note": "undefined（来源：L389—L389；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/mitter-art-nationalism-colonial-india.md"
+    },
+    {
+      "id": "mitter-much-maligned-monsters-publication",
+      "label": "Much Maligned Monsters: History of European Reactions to Indian Art",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度",
+          "line_start": 393,
+          "line_end": 393,
+          "anchor": "—Much Maligned Monsters: History of"
+        }
+      ],
+      "decision_note": "undefined（来源：L393—L393；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/mitter-much-maligned-monsters.md"
+    },
+    {
+      "id": "pinney-photos-of-the-gods-publication",
+      "label": "\"Photos of the Gods\": The Printed Image and Political Struggle in India",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度",
+          "line_start": 403,
+          "line_end": 403,
+          "anchor": "Pinney, Christopher. \"Photos of the Gods\": The Printed Image"
+        }
+      ],
+      "decision_note": "undefined（来源：L403—L403；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/pinney-photos-of-the-gods.md"
+    },
+    {
+      "id": "sarkar-swadeshi-movement-bengal-publication",
+      "label": "The Swadeshi Movement in Bengal, 1903—1908",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度",
+          "line_start": 409,
+          "line_end": 409,
+          "anchor": "Sarkar, Sumit. The Swadeshi Movement in Bengal, 1903—1908. N"
+        }
+      ],
+      "decision_note": "undefined（来源：L409—L409；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/sarkar-swadeshi-movement-bengal.md"
+    },
+    {
+      "id": "sen-economic-policy-development-india-publication",
+      "label": "Economic Policy and Development of India, 1848—1939",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度",
+          "line_start": 415,
+          "line_end": 415,
+          "anchor": "Sen, Sunil Kumar. Economic Policy and Development of India, "
+        }
+      ],
+      "decision_note": "undefined（来源：L415—L415；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/sen-economic-policy-development-india.md"
+    },
+    {
+      "id": "austen-african-economic-history-publication",
+      "label": "African Economic History: Internal Development and External Dependency",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 非洲",
+          "line_start": 423,
+          "line_end": 423,
+          "anchor": "Austen, Ralph. African Economic History: Internal Developmen"
+        }
+      ],
+      "decision_note": "undefined（来源：L423—L423；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/austen-african-economic-history.md"
+    },
+    {
+      "id": "munro-africa-international-economy-publication",
+      "label": "Africa and the International Economy, 1800—1960: An Introduction to the Modern Economic History of Africa South of the Sahara",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 非洲",
+          "line_start": 427,
+          "line_end": 427,
+          "anchor": "Munro, J. Forbes. Africa and the International Economy, 1800"
+        }
+      ],
+      "decision_note": "undefined（来源：L427—L427；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/munro-africa-international-economy.md"
+    },
+    {
+      "id": "sieber-african-furniture-household-publication",
+      "label": "African Furniture and Household Objects",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 非洲",
+          "line_start": 431,
+          "line_end": 431,
+          "anchor": "Sieber, Roy. African Furniture and Household Objects. New Yo"
+        }
+      ],
+      "decision_note": "undefined（来源：L431—L431；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/sieber-african-furniture-household.md"
+    },
+    {
+      "id": "bloembergen-colonial-spectacles-publication",
+      "label": "Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 荷属东印度群岛",
+          "line_start": 437,
+          "line_end": 437,
+          "anchor": "Bloembergen, Marieke. Colonial Spectacles: The Netherlands a"
+        }
+      ],
+      "decision_note": "undefined（来源：L437—L437；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/bloembergen-colonial-spectacles.md"
+    },
+    {
+      "id": "nawigamune-century-thai-graphic-design-publication",
+      "label": "A Century of Thai Graphic Design",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 暹罗",
+          "line_start": 441,
+          "line_end": 441,
+          "anchor": "Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok"
+        }
+      ],
+      "decision_note": "undefined（来源：L441—L441；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/nawigamune-century-thai-graphic-design.md"
+    },
+    {
+      "id": "levell-reproducing-india-publication",
+      "label": "“Reproducing India; International Exhibitions and Victorian Tourism",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 445,
+          "line_end": 445,
+          "anchor": "Levell, Nicky, “Reproducing India; International Exhibitions"
+        }
+      ],
+      "decision_note": "undefined（来源：L445—L445；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/levell-reproducing-india.md"
+    },
+    {
+      "id": "spear-south-kensington-gateway-gwalior-publication",
+      "label": "“A South Kensington Gateway from Gwalior to Nowhere",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 447,
+          "line_end": 447,
+          "anchor": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior "
+        }
+      ],
+      "decision_note": "undefined（来源：L447—L447；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/spear-south-kensington-gateway-gwalior.md"
+    },
+    {
+      "id": "tillotson-jaipur-exhibition-1883-publication",
+      "label": "“The Jaipur Exhibition of 1883",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 447,
+          "line_end": 447,
+          "anchor": "Spear, Jeffrey L., “A South Kensington Gateway from Gwalior "
+        }
+      ],
+      "decision_note": "undefined（来源：L447—L447；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/tillotson-jaipur-exhibition-1883.md"
+    },
+    {
+      "id": "roy-typography-in-bengal-publication",
+      "label": "“Typography in Bengal: Part I",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "chicago_citation",
+        "bibliographic_boundary",
+        "publisher",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 网络资料",
+          "line_start": 451,
+          "line_end": 451,
+          "anchor": "Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Mag"
+        }
+      ],
+      "decision_note": "undefined（来源：L451—L451；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/roy-typography-in-bengal.md"
+    }
+  ]
+}

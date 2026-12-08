@@ -1,0 +1,35 @@
+# ─────────────────────────────────────────────────────────────
+# 知识蒸馏系统仓库忽略规则
+# 原则：系统产出（代码 / 卡片 / 证据 / 结构 / 工具链 / 图谱）全部入库；
+#       受版权保护的第三方作品（原书 PDF、书的 OCR 正文转写）与
+#       运行时垃圾（浏览器 profile、可重下的工具链、日志、缓存）不入库。
+# ─────────────────────────────────────────────────────────────
+
+# ① 原书 PDF（受版权保护，且非本系统产出；293MB）
+世界设计史/
+
+# ② 原书正文的 OCR 转写（受版权保护）。
+#    系统只保留可追溯元数据：sources/registry.yml 与各章 source-record.json
+#    （含 sha256 / 行数 / 字符数 / 标题层 / 图注编号），以及 page-map.json。
+#    恢复方式见 my-agent/sources/README.md
+my-agent/sources/world-design-history-ch*/full.md
+
+# ③ 浏览器自动化 profile（8MB 运行时垃圾）
+my-agent/reports/_cdp-profile/
+
+# ④ 可重新下载 / 解压复原的工具链产物（嵌入式 Python 运行时与 wheel）
+my-agent/.tools/downloads/
+my-agent/.tools/python-libs/
+my-agent/.tools/python-3.12.10-embed/
+
+# ⑤ 运行时缓存与日志
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# ⑥ 本地智能体工作区记忆（不属于系统本体）
+.workbuddy/

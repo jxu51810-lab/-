@@ -1,0 +1,1637 @@
+{
+  "batch": "ch12-d",
+  "cards": [
+    {
+      "slug": "ecole-de-nancy",
+      "candidate_id": "ecole-de-nancy-institution",
+      "type": "institution",
+      "title": "「南锡学派」",
+      "name_en": "École de Nancy",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L204、L213",
+      "location": "第12章，`## 南锡`第一、二段",
+      "sentence_summary": "葛莱到 1901 年把南锡设计师组织命名为「南锡学派」；1904 年葛莱去世后由普欧沃接掌领导权。",
+      "description_zh": "源文 L204 写「葛莱是南锡设计师的引领者，到1901年时他已经把他们自己组织命名为『南锡学派』（1'École de Nancy）」——括注首字符为数字「1」，系源文字形，照录不改。L213 写「在葛莱去世的1904年，普欧沃接过了他工厂的管理职位以及他在『南锡学派』的领导权」。本章未给该组织的章程、成员全名单与存续终点。[S1，L204、L213]",
+      "description_en": "The École de Nancy was the name Émile Gallé gave by 1901 to the organised group of Nancy designers; after his death in 1904 Victor Prouvé took over its leadership.",
+      "source_context": "南锡段的组织框架，与巴黎的「新艺术之家」「现代之家」并列的第三个法国中心。",
+      "gaps": "源文未给成立年份之外的章程、成员全名单、会址、展览与解散年；括注写法 1'École de Nancy 不代改为 L'École。",
+      "confidence": "medium",
+      "relations_note": "与 `emile-galle`、`victor-prouve`、`louis-majorelle` 在文字中互指。「组织命名／接掌领导」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "1'École de Nancy（源文字形，首字符为数字 1）",
+          "span": "L204",
+          "claim": "源文括注原文名，照录不改字。",
+          "scope": "entity_identity_only",
+          "quote": "1'École de Nancy"
+        },
+        {
+          "name": "name_zh",
+          "value": "「南锡学派」",
+          "span": "L204",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "“南锡学派”（1'École de Nancy）"
+        },
+        {
+          "name": "founding_year",
+          "value": "到 1901 年时已由葛莱组织命名",
+          "span": "L204",
+          "claim": "源文给出命名时间（非严格成立年）。",
+          "scope": "basic_fact",
+          "quote": "到1901年时他已经把他们自己组织命名为“南锡学派”"
+        },
+        {
+          "name": "institution_type",
+          "value": "南锡设计师的组织",
+          "span": "L204",
+          "claim": "源文给出性质。",
+          "scope": "basic_fact",
+          "quote": "葛莱是南锡设计师的引领者"
+        },
+        {
+          "name": "associated_persons",
+          "value": "艾米勒·葛莱（引领者、命名者）；维克多·普欧沃（1904 年接掌领导权）",
+          "span": "L213",
+          "claim": "源文点名两位。",
+          "scope": "source_claim",
+          "quote": "在葛莱去世的1904年，普欧沃接过了他工厂的管理职位以及他在“南锡学派”的领导权"
+        }
+      ]
+    },
+    {
+      "slug": "emile-galle",
+      "candidate_id": "emile-galle-person",
+      "type": "person",
+      "title": "艾米勒·葛莱",
+      "name_en": "Emile Galle",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L204、L206、L211、L213、L229",
+      "location": "第12章，`## 南锡`第一至三段；`## 平面艺术`（法国）第四段",
+      "sentence_summary": "南锡设计师的引领者；学过植物学，创夹层玻璃技法，兼做家具，1901 年命名「南锡学派」。",
+      "description_zh": "源文 L204 作「艾米勒·葛莱（Emile Galle, 1846—1904 年）」，说他「偏好于将自然中更为直 接的形象吸收到他们的家具、玻璃器和铁工艺品中」，年轻时「曾学过植物学，并在他父亲的玻璃与彩瓷工厂学习了陶瓷和玻璃工艺」，最初以玻璃设计成名，钻研出夹层玻璃（verre doublé）技法。L206 记 1889 年巴黎国际博览会的家具展示与两种生产方法（镶嵌木／机器工厂约 300 名工人）。L211 记其「并不像宾和吉玛德那样谋求一种现代风格」，关注表现自然的技术，并提历史学者黛博拉·西沃曼（Deborah Silverman）。L213 记马若雷勒等受其影响、1904 年去世后普欧沃接掌。L229 记格拉谢特「对自然形式的直接参照类似于葛莱的做法」。[S1，L204、L206、L211、L213、L229]",
+      "description_en": "Émile Gallé (1846–1904), leader of the Nancy designers, trained in botany and in his father's glass and faience works, developed layered glass (verre doublé), turned to furniture and named the École de Nancy by 1901.",
+      "source_context": "南锡段的中心人物，也是本章「自然作为装饰源泉」与吉玛德「抽象自然主义」的对照端。",
+      "gaps": "源文未给出生地、教育细节、工厂名与完整作品表；L204「更为直 接」为行内空格，照录不校改。",
+      "confidence": "high",
+      "relations_note": "与 `ecole-de-nancy`、`verre-double`、`louis-majorelle`、`victor-prouve`、`eugene-grasset` 在文字中互指。现代学者黛博拉·西沃曼按史料层纪律不立卡。创作关系由关系层处理。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Emile Galle",
+          "span": "L204",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Emile Galle"
+        },
+        {
+          "name": "birth_death",
+          "value": "1846—1904 年",
+          "span": "L204",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1846—1904 年"
+        },
+        {
+          "name": "occupation",
+          "value": "南锡设计师的引领者；玻璃设计师、家具设计师",
+          "span": "L204",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "葛莱是南锡设计师的引领者"
+        },
+        {
+          "name": "education",
+          "value": "年轻时曾学过植物学，并在他父亲的玻璃与彩瓷工厂学习了陶瓷和玻璃工艺",
+          "span": "L204",
+          "claim": "源文给出学习经历。",
+          "scope": "basic_fact",
+          "quote": "除艺术之外，葛莱年轻时曾学过植物学，并在他父亲的玻璃与彩瓷工厂学习了陶瓷和玻璃工艺"
+        },
+        {
+          "name": "major_contributions",
+          "value": "钻研出夹层玻璃（verre doublé）技法；1889 年巴黎国际博览会展示家具；发展镶嵌木与机器工厂两种生产方法",
+          "span": "L204",
+          "claim": "源文给出技术与生产（其余行见 claim 与 zh）。",
+          "scope": "source_claim",
+          "quote": "他钻研出几种在玻璃上画出形象的新奇技术"
+        },
+        {
+          "name": "critiques",
+          "value": "并不像宾和吉玛德那样谋求一种现代风格；不太关心抽象结构方面的创新，而关注于创造表现自然的技术",
+          "span": "L211",
+          "claim": "源文给出定位。",
+          "scope": "interpretive_claim",
+          "quote": "葛莱并不像宾和吉玛德那样谋求一种现代风格"
+        },
+        {
+          "name": "business_practice",
+          "value": "建起一家装备有机器的工厂，一度雇用大约 300 名工人；1904 年去世后工厂管理职位由普欧沃接过",
+          "span": "L206",
+          "claim": "源文给出经营规模。",
+          "scope": "source_claim",
+          "quote": "并建起了一家装备有机器的工厂，这家工厂曾经一度雇用了大约300名工人"
+        },
+        {
+          "name": "representative_works",
+          "value": "花瓶与玻璃灯罩（夹层玻璃技法的应用）；镶嵌木家具（床架、盘子、椅背、衣帽架）",
+          "span": "L204",
+          "claim": "源文列举产品。",
+          "scope": "source_claim",
+          "quote": "他将这项技术应用于花瓶产品以及玻璃灯罩，他把这看作是将自然带入家庭的媒介"
+        }
+      ]
+    },
+    {
+      "slug": "verre-double",
+      "candidate_id": "verre-double-procedure",
+      "type": "procedure",
+      "title": "夹层玻璃（分层玻璃）技法",
+      "name_en": "verre doublé",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L204",
+      "location": "第12章，`## 南锡`第一段",
+      "sentence_summary": "葛莱的玻璃技法：把不同颜色的玻璃片层叠堆积后切割成层次化样式，获得丰富的多彩效果。",
+      "description_zh": "源文写「其中最吸引人的是他的夹层玻璃（verre doublé）或分层玻璃技法。这种技法是将不同颜色的玻璃片一层叠一层地堆积起来，然后切割成层次化样式以形成他的设计，由此，葛莱获得了丰富的多彩效果（图12.11）。他将这项技术应用于花瓶产品以及玻璃灯罩」。本章仅此一处，未给温度、工具与窑炉细节。[S1，L204]",
+      "description_en": "Verre doublé (layered glass), Gallé's technique of stacking differently coloured glass sheets and cutting through the layers to form the design, yielding rich polychrome effects.",
+      "source_context": "作为「表现自然的技术」的具体工艺，服务于葛莱与格拉谢特的自然观对照。",
+      "gaps": "源文未给工序温度、切割工具、层数与烧制条件；图 12.11 只有图片与图注位置，无图像描述。",
+      "confidence": "medium",
+      "relations_note": "与 `emile-galle` 在文字中互指。「钻研出／应用于」谓词表无对应项，不硬凑边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "夹层玻璃／分层玻璃技法",
+          "span": "L204",
+          "claim": "源文给出中文名与别称。",
+          "scope": "entity_identity_only",
+          "quote": "夹层玻璃（verre doublé）或分层玻璃技法"
+        },
+        {
+          "name": "name_en",
+          "value": "verre doublé",
+          "span": "L204",
+          "claim": "源文括注原文名。",
+          "scope": "entity_identity_only",
+          "quote": "verre doublé"
+        },
+        {
+          "name": "materials_used",
+          "value": "不同颜色的玻璃片",
+          "span": "L204",
+          "claim": "源文给出材料。",
+          "scope": "basic_fact",
+          "quote": "将不同颜色的玻璃片一层叠一层地堆积起来"
+        },
+        {
+          "name": "process_steps",
+          "value": "一层叠一层地堆积起来，然后切割成层次化样式以形成设计",
+          "span": "L204",
+          "claim": "源文给出工序。",
+          "scope": "basic_fact",
+          "quote": "然后切割成层次化样式以形成他的设计"
+        },
+        {
+          "name": "outputs",
+          "value": "丰富的多彩效果；应用于花瓶产品以及玻璃灯罩",
+          "span": "L204",
+          "claim": "源文给出效果与用途。",
+          "scope": "source_claim",
+          "quote": "由此，葛莱获得了丰富的多彩效果"
+        },
+        {
+          "name": "developed_by",
+          "value": "葛莱（源文称「他的夹层玻璃」）",
+          "span": "L204",
+          "claim": "源文以所属代词点明开发者。",
+          "scope": "basic_fact",
+          "quote": "其中最吸引人的是他的夹层玻璃"
+        }
+      ]
+    },
+    {
+      "slug": "louis-majorelle",
+      "candidate_id": "louis-majorelle-person",
+      "type": "person",
+      "title": "路易斯·马若雷勒",
+      "name_en": "Louis Majorelle",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L213",
+      "location": "第12章，`## 南锡`第二段",
+      "sentence_summary": "葛莱影响下南锡最重要的家具设计师；坚持更传统的形式，抵制把家具部件变成自然形式。",
+      "description_zh": "源文写「在南锡的其他家具设计师中，在葛莱影响下后来所出现的最重要的家具设计师是路易斯·马若雷勒（Louis Majorelle, 1859—1926年），他像葛莱一样，也是从他家庭的家具和陶瓷生产业务起步。……他对家具的理解比葛莱要深入，坚持一种更为传统的形式，抵制了葛莱将椅子腿转变为树枝或将其他家具部件变成自然形式的尝试」。[S1，L213]",
+      "description_en": "Louis Majorelle (1859–1926), the most important Nancy furniture designer to emerge under Gallé's influence, kept more traditional forms and resisted turning chair legs into branches.",
+      "source_context": "南锡段中「传统形式」的一端，与葛莱的自然仿形构成对照。",
+      "gaps": "源文未给出生地、教育、工厂名与作品图录；「19世纪90年代尝试更为现代的物品」未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `emile-galle`、`ecole-de-nancy` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Louis Majorelle",
+          "span": "L213",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Louis Majorelle"
+        },
+        {
+          "name": "birth_death",
+          "value": "1859—1926年",
+          "span": "L213",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1859—1926年"
+        },
+        {
+          "name": "occupation",
+          "value": "南锡最重要的家具设计师",
+          "span": "L213",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "最重要的家具设计师是路易斯·马若雷勒"
+        },
+        {
+          "name": "business_practice",
+          "value": "从家庭的家具和陶瓷生产业务起步；19 世纪 90 年代前一直用更早时代的风格做了很多年",
+          "span": "L213",
+          "claim": "源文给出事业起点。",
+          "scope": "source_claim",
+          "quote": "他像葛莱一样，也是从他家庭的家具和陶瓷生产业务起步"
+        },
+        {
+          "name": "critiques",
+          "value": "坚持一种更为传统的形式，抵制了葛莱将椅子腿转变为树枝或将其他家具部件变成自然形式的尝试",
+          "span": "L213",
+          "claim": "源文给出形式立场。",
+          "scope": "interpretive_claim",
+          "quote": "坚持一种更为传统的形式，抵制了葛莱将椅子腿转变为树枝或将其他家具部件变成自然形式的尝试"
+        }
+      ]
+    },
+    {
+      "slug": "jacques-guber",
+      "candidate_id": "jacques-guber-person",
+      "type": "person",
+      "title": "贾奎斯·古柏",
+      "name_en": "Jacques Guber",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L213",
+      "location": "第12章，`## 南锡`第二段",
+      "sentence_summary": "南锡设计师之一（1870—1936），除家具外设计壁纸和彩绘玻璃。",
+      "description_zh": "源文在 L213 列举「其他南锡设计师包括贾奎斯·古柏（Jacques Guber, 1870—1936年），除家具之外还设计了壁纸和彩绘玻璃」。本章仅此一处。[S1，L213]",
+      "description_en": "Jacques Guber (1870–1936), one of the Nancy designers, also designed wallpaper and stained glass besides furniture.",
+      "source_context": "南锡设计师名单中的一员。",
+      "gaps": "源文未给出生地、教育与作品图录。",
+      "confidence": "low",
+      "relations_note": "与 `ecole-de-nancy` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Jacques Guber",
+          "span": "L213",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Jacques Guber"
+        },
+        {
+          "name": "birth_death",
+          "value": "1870—1936年",
+          "span": "L213",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1870—1936年"
+        },
+        {
+          "name": "occupation",
+          "value": "南锡设计师",
+          "span": "L213",
+          "claim": "源文以列举方式给出身份。",
+          "scope": "basic_fact",
+          "quote": "其他南锡设计师包括贾奎斯·古柏"
+        },
+        {
+          "name": "domain",
+          "value": "家具、壁纸、彩绘玻璃",
+          "span": "L213",
+          "claim": "源文给出设计门类。",
+          "scope": "source_claim",
+          "quote": "除家具之外还设计了壁纸和彩绘玻璃"
+        }
+      ]
+    },
+    {
+      "slug": "eugene-vallin",
+      "candidate_id": "eugene-vallin-person",
+      "type": "person",
+      "title": "尤金·瓦林",
+      "name_en": "Eugène Vallin",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L213",
+      "location": "第12章，`## 南锡`第二段",
+      "sentence_summary": "南锡设计师之一（1856—1922）；其床、箱子、大衣橱是南锡学派中形式最简洁、装饰最少的。",
+      "description_zh": "源文在 L213 列举「尤金·瓦林（Eugène Vallin, 1856—1922年），他设计的床、箱子、大衣橱是南锡学派中形式最简洁，装饰最少的」。本章仅此一处。[S1，L213]",
+      "description_en": "Eugène Vallin (1856–1922), a Nancy designer whose beds, chests and wardrobes were the plainest and least decorated within the École de Nancy.",
+      "source_context": "南锡设计师名单中「简洁」的一端。",
+      "gaps": "源文未给出生地、教育与作品图录。",
+      "confidence": "low",
+      "relations_note": "与 `ecole-de-nancy` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Eugène Vallin",
+          "span": "L213",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Eugène Vallin"
+        },
+        {
+          "name": "birth_death",
+          "value": "1856—1922年",
+          "span": "L213",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1856—1922年"
+        },
+        {
+          "name": "occupation",
+          "value": "南锡设计师",
+          "span": "L213",
+          "claim": "源文以列举方式给出身份。",
+          "scope": "basic_fact",
+          "quote": "其他南锡设计师包括"
+        },
+        {
+          "name": "critiques",
+          "value": "他设计的床、箱子、大衣橱是南锡学派中形式最简洁，装饰最少的",
+          "span": "L213",
+          "claim": "源文给出风格评价。",
+          "scope": "interpretive_claim",
+          "quote": "他设计的床、箱子、大衣橱是南锡学派中形式最简洁，装饰最少的"
+        }
+      ]
+    },
+    {
+      "slug": "victor-prouve",
+      "candidate_id": "victor-prouve-person",
+      "type": "person",
+      "title": "维克多·普欧沃",
+      "name_en": "Victor Prouvé",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L213",
+      "location": "第12章，`## 南锡`第二段",
+      "sentence_summary": "多才多艺的南锡设计师（1858—1943）；1904 年葛莱去世后接管其工厂与「南锡学派」领导权。",
+      "description_zh": "源文写「维克多·普欧沃（Victor Prouvé, 1858—1943年），曾与葛莱和马若雷勒共事过， 是一位多才多艺的设计师。在葛莱去世的1904年，普欧沃接过了他工厂的管理职位以及他在『南锡学派』的领导权」（行内「共事过， 是」为版面空格，引文避开该段）。[S1，L213]",
+      "description_en": "Victor Prouvé (1858–1943), a versatile Nancy designer who had worked with Gallé and Majorelle, took over Gallé's factory and the leadership of the École de Nancy in 1904.",
+      "source_context": "南锡学派的领导权交接点。",
+      "gaps": "源文未给出生地、教育与作品图录；「共事」的年份与性质未给。",
+      "confidence": "medium",
+      "relations_note": "与 `emile-galle`、`louis-majorelle`、`ecole-de-nancy` 在文字中互指。「接管工厂／接掌领导」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Victor Prouvé",
+          "span": "L213",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Victor Prouvé"
+        },
+        {
+          "name": "birth_death",
+          "value": "1858—1943年",
+          "span": "L213",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1858—1943年"
+        },
+        {
+          "name": "occupation",
+          "value": "多才多艺的设计师；曾与葛莱和马若雷勒共事",
+          "span": "L213",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "曾与葛莱和马若雷勒共事过"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1904 年葛莱去世后接过其工厂的管理职位以及「南锡学派」的领导权",
+          "span": "L213",
+          "claim": "源文给出其唯一被点名的组织行为。",
+          "scope": "source_claim",
+          "quote": "在葛莱去世的1904年，普欧沃接过了他工厂的管理职位以及他在“南锡学派”的领导权"
+        }
+      ]
+    },
+    {
+      "slug": "emmanuel-orazi",
+      "candidate_id": "emmanuel-orazi-person",
+      "type": "person",
+      "title": "哀默努尔·奥拉茨",
+      "name_en": "Emmanuel Orazi",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L219",
+      "location": "第12章，`## 平面艺术`（法国）第二段",
+      "sentence_summary": "意大利艺术家；为麦耶·格拉非的「现代之家」创作海报，画面是商店物品前的侧面神秘女人。",
+      "description_zh": "源文写「意大利艺术家哀默努尔·奥拉茨（Emmanuel Orazi, 1860—1934年）给麦耶·格拉非的『现代之家』(La Maison Moderne）创作了一幅海报，海报呈现的是一个在一些商店所出售的物品前面有侧面的神秘女人。在她衣服的装饰、物品的外观和程式化的字体上，新艺术特色很明显」。本章仅此一处。[S1，L219]",
+      "description_en": "Emmanuel Orazi (1860–1934), Italian artist, made a poster for La Maison Moderne showing a mysterious woman in profile before goods sold in the shop.",
+      "source_context": "法国平面艺术段中与莱曼并列的海报作者。",
+      "gaps": "源文未给出生地、教育与其它作品；海报年份与印刷方式未给。",
+      "confidence": "low",
+      "relations_note": "与 `la-maison-moderne`（C 批）、`julius-meier-graefe`（C 批）在文字中互指。创作关系由关系层处理。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Emmanuel Orazi",
+          "span": "L219",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Emmanuel Orazi"
+        },
+        {
+          "name": "birth_death",
+          "value": "1860—1934年",
+          "span": "L219",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1860—1934年"
+        },
+        {
+          "name": "nationality",
+          "value": "意大利艺术家",
+          "span": "L219",
+          "claim": "源文给出国别与身份。",
+          "scope": "basic_fact",
+          "quote": "意大利艺术家哀默努尔·奥拉茨"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为「现代之家」创作海报：商店所售物品前有一个侧面的神秘女人，衣服装饰、物品外观与程式化字体上体现新艺术特色",
+          "span": "L219",
+          "claim": "源文给出其唯一被点名的作品。",
+          "scope": "source_claim",
+          "quote": "给麦耶·格拉非的“现代之家”(La Maison Moderne）创作了一幅海报"
+        }
+      ]
+    },
+    {
+      "slug": "eugene-grasset",
+      "candidate_id": "eugene-grasset-person",
+      "type": "person",
+      "title": "尤金·格拉谢特",
+      "name_en": "Eugène Grasset",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L221、L223、L225、L227、L229、L250",
+      "location": "第12章，`## 平面艺术`（法国）第三至六段（本批一次写全）",
+      "sentence_summary": "瑞士建筑师和艺术家，定居巴黎；19 世纪 90 年代新艺术平面艺术的重要先驱，兼做壁纸、挂毯、家具、陶瓷与珠宝，著有《植物及其装饰化应用》。",
+      "description_zh": "源文 L221 作「格拉谢特（Grasset, 1841—1917年）是一位瑞士建筑师和艺术家，定居于巴黎，是19世纪90年代新艺术风格平面艺术的重要先驱」，说其以海报、书籍插图和字体设计知名，兼做壁纸、挂毯、家具、陶瓷和珠宝，对日本艺术和中世纪艺术有广泛了解，开创性书籍《埃蒙四子之史》把每章开篇看作一个单元、把书页设想为完整作品，「该书出版于1883年，有许多威廉·莫里斯后期在凯尔姆斯特印刷厂所设计的书的优点，为法国书籍设计建立起新的标准」。L223 记其 1885 年第一份海报、常以中世纪为主题，笔下女人「身体纤弱，穿着早期的一种缓缓垂下的长裙」，与谢雷特的「可人儿」（chérettes）不同。L225 记其为《滑稽画报》设计题头、为拉鲁斯设计版权页或印刷者标志。L227 记培诺特公司以他命名「格拉谢特」字体。L229 记其在设计师范学校授课、1897 年《植物及其装饰化应用》、1894 年《字体装饰》，并说「他对自然形式的直接参照类似于葛莱的做法，但与吉玛德的『抽象自然主义』不同」。L250 记奥理奥勒在黑猫餐馆认识他、经他对字体排印产生兴趣。[S1，L221、L223、L225、L227、L229、L250]",
+      "description_en": "Eugène Grasset (1841–1917), Swiss architect and artist settled in Paris, was a key precursor of 1890s Art Nouveau graphics; his Histoire de Quatre Fils Aymon (1883) set a new standard for French book design, and he taught at a private design school.",
+      "source_context": "法国平面艺术段的中心人物，连接书籍设计、字体命名与自然装饰理论。",
+      "gaps": "源文未给出生地、教育、故居、完整作品表；《埃蒙四子之史》的出版社与卷数未给。",
+      "confidence": "high",
+      "relations_note": "与 `histoire-de-quatre-fils-aymon`、`grasset-type`、`peignot-et-cie`、`la-plante-et-ses-applications-ornamentales`、`ornaments-typographiques`、`normal-school-for-design-instruction`、`georges-auriol`、`jules-cheret`（ch9）、`emile-galle` 在文字中互指。著述关系由关系层处理。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Grasset",
+          "span": "L221",
+          "claim": "源文括注原文姓氏。",
+          "scope": "entity_identity_only",
+          "quote": "Grasset"
+        },
+        {
+          "name": "birth_death",
+          "value": "1841—1917年",
+          "span": "L221",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1841—1917年"
+        },
+        {
+          "name": "nationality",
+          "value": "瑞士建筑师和艺术家，定居于巴黎",
+          "span": "L221",
+          "claim": "源文给出出身与居所。",
+          "scope": "basic_fact",
+          "quote": "是一位瑞士建筑师和艺术家，定居于巴黎"
+        },
+        {
+          "name": "occupation",
+          "value": "新艺术风格平面艺术的重要先驱；海报、书籍插图与字体设计师；兼做壁纸、挂毯、家具、陶瓷和珠宝",
+          "span": "L221",
+          "claim": "源文给出多重身份。",
+          "scope": "basic_fact",
+          "quote": "是19世纪90年代新艺术风格平面艺术的重要先驱"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《埃蒙四子之史》（1883 年）把每章开篇看作一个单元、把书页设想为完整作品，为法国书籍设计建立新标准",
+          "span": "L221",
+          "claim": "源文给出其书籍设计贡献。",
+          "scope": "source_claim",
+          "quote": "该书出版于1883年，有许多威廉·莫里斯后期在凯尔姆斯特印刷厂所设计的书的优点，为法国书籍设计建立起新的标准"
+        },
+        {
+          "name": "key_publications",
+          "value": "《埃蒙四子之史》（1883）；《植物及其装饰化应用》（1897）；《字体装饰》（1894）",
+          "span": "L229",
+          "claim": "源文点名后两部著作（第一部见 claim）。",
+          "scope": "basic_fact",
+          "quote": "并将他的理论发表于1897年面世的《植物及其装饰化应用》（La Plante et ses Applications Ornamentales）一本书中"
+        },
+        {
+          "name": "critiques",
+          "value": "海报常以中世纪主题为特征，笔下女人身体纤弱、穿缓缓垂下的长裙，与谢雷特更现代的「可人儿」不同",
+          "span": "L223",
+          "claim": "源文给出风格对照。",
+          "scope": "interpretive_claim",
+          "quote": "他笔下的女人，与朱尔斯·谢雷特更为现代的“可人儿”（chérettes）不一样，身体纤弱，穿着早期的一种缓缓垂下的长裙"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "在设计师范学校授课，主题是「所有平面作品以及家具、壁纸都被看作是装饰艺术」；奥理奥勒经其引导对字体排印产生兴趣",
+          "span": "L229",
+          "claim": "源文给出教学与影响（后者见 L250）。",
+          "scope": "source_claim",
+          "quote": "该理念是格拉谢特在设计师范学校（Normal School for Design Instruction）授课时的一个主题"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "将自然的植物看作装饰的源泉；对自然形式的直接参照类似于葛莱，而与吉玛德的「抽象自然主义」不同",
+          "span": "L229",
+          "claim": "源文给出其理论定位。",
+          "scope": "interpretive_claim",
+          "quote": "他对自然形式的直接参照类似于葛莱的做法，但与吉玛德的“抽象自然主义”不同"
+        }
+      ]
+    },
+    {
+      "slug": "histoire-de-quatre-fils-aymon",
+      "candidate_id": "histoire-de-quatre-fils-aymon-publication",
+      "type": "publication",
+      "title": "《埃蒙四子之史》",
+      "name_en": "Histoire de Quatre Fils Aymon",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L221",
+      "location": "第12章，`## 平面艺术`（法国）第三段",
+      "sentence_summary": "格拉谢特插图的开创性书籍（1883 年），一部中世纪行吟故事集；把每章开篇与整页作为完整作品处理。",
+      "description_zh": "源文写「他对日本艺术和中世纪艺术有着广泛的了解，这两者在他的设计和他开创性的书籍《埃蒙四子之史》（Histoire de Quatre Fils Aymon）的插图中很明显，这是一部中世纪行吟故事集（彩图38）。格拉谢特将每一章的开篇看作是一个单元。他还把书纸页设想为一个完整的作品，将文本、插图和装饰性书边在其中进行整合。该书出版于1883年」。本章未给出版社、页数与版本。[S1，L221]",
+      "description_en": "Histoire de Quatre Fils Aymon (1883), a collection of medieval minstrel tales illustrated by Grasset, treated each chapter opening as a unit and the page as an integrated whole.",
+      "source_context": "作为法国书籍设计新标准的实例，对照莫里斯后期凯尔姆斯哥特印刷厂的书籍。",
+      "gaps": "源文未给出版社、页数、卷数与版本；「彩图38」只有编号无图像描述。",
+      "confidence": "medium",
+      "relations_note": "与 `eugene-grasset` 在文字中互指；`author`／`creator` 属 CC-01 受监视字段，内容层不写。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Histoire de Quatre Fils Aymon",
+          "span": "L221",
+          "claim": "源文括注原文题名。",
+          "scope": "entity_identity_only",
+          "quote": "Histoire de Quatre Fils Aymon"
+        },
+        {
+          "name": "year",
+          "value": "1883年",
+          "span": "L221",
+          "claim": "源文给出出版年。",
+          "scope": "basic_fact",
+          "quote": "该书出版于1883年"
+        },
+        {
+          "name": "publication_type",
+          "value": "中世纪行吟故事集（插图版书籍）",
+          "span": "L221",
+          "claim": "源文给出性质。",
+          "scope": "basic_fact",
+          "quote": "这是一部中世纪行吟故事集"
+        },
+        {
+          "name": "contents",
+          "value": "将每一章的开篇看作是一个单元；把书纸页设想为完整作品，将文本、插图和装饰性书边整合",
+          "span": "L221",
+          "claim": "源文给出版面方法。",
+          "scope": "source_claim",
+          "quote": "格拉谢特将每一章的开篇看作是一个单元"
+        },
+        {
+          "name": "impact",
+          "value": "为法国书籍设计建立起新的标准",
+          "span": "L221",
+          "claim": "源文给出影响评价。",
+          "scope": "interpretive_claim",
+          "quote": "为法国书籍设计建立起新的标准"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "本章仅 L221 一处，无出版社、页数、卷数与版本信息",
+          "span": "L221",
+          "claim": "源文信息边界。",
+          "scope": "bibliographic_fact",
+          "quote": "《埃蒙四子之史》（Histoire de Quatre Fils Aymon）"
+        }
+      ]
+    },
+    {
+      "slug": "peignot-et-cie",
+      "candidate_id": "peignot-et-cie-institution",
+      "type": "institution",
+      "title": "培诺特公司",
+      "name_en": "Peignot et Cie",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L225、L227、L254、L280",
+      "location": "第12章，跨法国平面艺术／尼德兰书籍设计两段（本批一次写全）",
+      "sentence_summary": "乔治·培诺特领导的巴黎铸造厂；1898 年铸造以设计师命名的「格拉谢特」字体，1901 年铸造「奥理奥勒体」。",
+      "description_zh": "源文 L225 末尾「1898年，培诺特公司 」与 L227 开头「（Peignot et Cie），由乔治·培诺特（Georges Peignot, 1872—1915 年）领导的一家巴黎铸造厂」被切断，拼合后为完整句——引文按各自行内逐字取。L227 记其「铸造了一种由艺术家设计的装饰字体以及装饰。他们将这种字体称作『格拉谢特』，这或许是第一个以设计师命名的字体，在法国出版界引起了相当大的轰动」。L254 作「乔治·佩格诺（Georges Peignot）要求奥理奥勒为他的铸造厂创造一种新式字体以及装饰」，记 1901 年铸造销售奥理奥勒体。L280 荷兰段记「莫里斯书籍的出版商选择了佩格诺公司的法国格罗塞体」。[S1，L227、L254、L280]",
+      "description_en": "Peignot et Cie, the Paris foundry led by Georges Peignot, cast the artist-designed 'Grasset' type in 1898 (perhaps the first typeface named after a designer) and the Auriol type in 1901.",
+      "source_context": "法国字体商业化的机构端点，并连到荷兰书籍设计（格罗塞体）。",
+      "gaps": "源文未给创办年、厂址、资本与其它字种；L225/L227 句子被版面切断；「培诺特」与「佩格诺」两译并存。",
+      "confidence": "high",
+      "relations_note": "与 `georges-peignot`、`grasset-type`、`auriol-type`、`eugene-grasset`、`georges-auriol` 在文字中互指。「铸造／要求设计」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Peignot et Cie",
+          "span": "L227",
+          "claim": "源文括注原文名（行首承接 L225 被切断的公司名）。",
+          "scope": "entity_identity_only",
+          "quote": "Peignot et Cie"
+        },
+        {
+          "name": "aliases",
+          "value": "培诺特公司（L225、L227）／佩格诺公司（L280）",
+          "span": "L227",
+          "claim": "源文两处译名不同，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "（Peignot et Cie）"
+        },
+        {
+          "name": "institution_type",
+          "value": "巴黎铸造厂",
+          "span": "L227",
+          "claim": "源文给出性质与地点。",
+          "scope": "basic_fact",
+          "quote": "领导的一家巴黎铸造厂"
+        },
+        {
+          "name": "products",
+          "value": "「格拉谢特」装饰字体及装饰（1898）；「奥理奥勒体」（1901）；法国格罗塞体",
+          "span": "L227",
+          "claim": "源文给出字种（其余行见 claim 与 zh）。",
+          "scope": "source_claim",
+          "quote": "铸造了一种由艺术家设计的装饰字体以及装饰"
+        },
+        {
+          "name": "associated_persons",
+          "value": "乔治·培诺特（领导者）；格拉谢特、乔治·奥理奥勒（字体设计者）",
+          "span": "L227",
+          "claim": "源文点名领导者。",
+          "scope": "basic_fact",
+          "quote": "由乔治·培诺特（Georges Peignot, 1872—1915 年）领导"
+        },
+        {
+          "name": "academic_significance",
+          "value": "「格拉谢特」这或许是第一个以设计师命名的字体，在法国出版界引起了相当大的轰动",
+          "span": "L227",
+          "claim": "源文给出意义判断，保留「或许」。",
+          "scope": "interpretive_claim",
+          "quote": "这或许是第一个以设计师命名的字体，在法国出版界引起了相当大的轰动"
+        },
+        {
+          "name": "business_practice",
+          "value": "1901 年铸造并销售奥理奥勒体；荷兰出版商曾选其法国格罗塞体印莫里斯书籍的荷兰语版",
+          "span": "L254",
+          "claim": "源文给出后续经营（荷兰段见 L280）。",
+          "scope": "source_claim",
+          "quote": "但最成功的还是他1901年铸造并销售的奥理奥勒体（Auriol）"
+        }
+      ]
+    },
+    {
+      "slug": "georges-peignot",
+      "candidate_id": "georges-peignot-person",
+      "type": "person",
+      "title": "乔治·培诺特",
+      "name_en": "Georges Peignot",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L227、L254",
+      "location": "第12章，`## 平面艺术`（法国）第三、五段",
+      "sentence_summary": "巴黎铸造厂培诺特公司的领导者（1872—1915）；推动「格拉谢特」与「奥理奥勒体」两款以设计师命名的字体。",
+      "description_zh": "源文 L227 作「乔治·培诺特（Georges Peignot, 1872—1915 年）领导的一家巴黎铸造厂」，L254 作「受格拉谢特字体的成功所鼓舞，乔治·佩格诺（Georges Peignot）要求奥理奥勒为他的铸造厂创造一种新式字体以及装饰」——同章两译（培诺特／佩格诺）并列保留。L254 又记「这位艺术家为佩格诺设计过几种字体，但最成功的还是他1901年铸造并销售的奥理奥勒体（Auriol）」。[S1，L227、L254]",
+      "description_en": "Georges Peignot (1872–1915) led the Paris foundry Peignot et Cie and commissioned the Auriol type after the success of the Grasset type.",
+      "source_context": "字体命名惯例（格拉谢特→奥理奥勒）的推动者。",
+      "gaps": "源文未给出生地、教育与家族关系；两处中文译名差异未作说明。",
+      "confidence": "medium",
+      "relations_note": "与 `peignot-et-cie`、`grasset-type`、`auriol-type`、`georges-auriol` 在文字中互指。「要求设计／铸造销售」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Georges Peignot",
+          "span": "L227",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Georges Peignot"
+        },
+        {
+          "name": "aliases",
+          "value": "乔治·培诺特（L227）／乔治·佩格诺（L254），同章两译并存",
+          "span": "L227",
+          "claim": "源文两处译名不同，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "乔治·培诺特"
+        },
+        {
+          "name": "birth_death",
+          "value": "1872—1915 年",
+          "span": "L227",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1872—1915 年"
+        },
+        {
+          "name": "occupation",
+          "value": "一家巴黎铸造厂（培诺特公司）的领导者",
+          "span": "L227",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "由乔治·培诺特（Georges Peignot, 1872—1915 年）领导的一家巴黎铸造厂"
+        },
+        {
+          "name": "business_practice",
+          "value": "受格拉谢特字体成功鼓舞，要求奥理奥勒为铸造厂创造新式字体及装饰；1901 年铸造销售奥理奥勒体",
+          "span": "L254",
+          "claim": "源文给出其委托行为。",
+          "scope": "source_claim",
+          "quote": "乔治·佩格诺（Georges Peignot）要求奥理奥勒为他的铸造厂创造一种新式字体以及装饰"
+        }
+      ]
+    },
+    {
+      "slug": "grasset-type",
+      "candidate_id": "grasset-type-term",
+      "type": "term",
+      "title": "「格拉谢特」字体",
+      "name_en": "Grasset Type",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L227、L254",
+      "location": "第12章，`## 平面艺术`（法国）第三、五段",
+      "sentence_summary": "培诺特公司 1898 年铸造的装饰字体，以设计师格拉谢特命名；或许是第一个以设计师命名的字体。",
+      "description_zh": "源文 L227 写「1898年，培诺特公司（Peignot et Cie）……铸造了一种由艺术家设计的装饰字体以及装饰。他们将这种字体称作『格拉谢特』，这或许是第一个以设计师命名的字体，在法国出版界引起了相当大的轰动」；并记麦耶－格拉非把它用在《现代之家》出版物中、在 1900 年巴黎世界博览会上广泛展出。L254 记「受格拉谢特字体的成功所鼓舞」引出奥理奥勒体，并称奥理奥勒体「是在格拉谢特之后遵循了对他的字体命名的先例」。[S1，L227、L254]",
+      "description_en": "The 'Grasset' decorative type, cast by Peignot et Cie in 1898, was perhaps the first typeface named after its designer and caused a stir in French publishing.",
+      "source_context": "本章「字体以设计师命名」惯例的起点，连到奥理奥勒体。",
+      "gaps": "源文未给字符集、字号、字重与设计者署名细节；「或许」为源文不确定表述，不代改为确定。",
+      "confidence": "medium",
+      "relations_note": "与 `eugene-grasset`、`peignot-et-cie`、`georges-peignot`、`auriol-type`、`julius-meier-graefe`（C 批）在文字中互指。铸造／发布谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "「格拉谢特」字体",
+          "span": "L227",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "他们将这种字体称作“格拉谢特”"
+        },
+        {
+          "name": "definition",
+          "value": "一种由艺术家设计的装饰字体以及装饰",
+          "span": "L227",
+          "claim": "源文给出字体性质。",
+          "scope": "basic_fact",
+          "quote": "铸造了一种由艺术家设计的装饰字体以及装饰"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1898年",
+          "span": "L225",
+          "claim": "源文 L225 行末给出年份（L227 行首承接公司名）。",
+          "scope": "basic_fact",
+          "quote": "1898年，培诺特公司"
+        },
+        {
+          "name": "academic_translation_status",
+          "value": "或许是第一个以设计师命名的字体",
+          "span": "L227",
+          "claim": "源文给出意义判断，保留「或许」。",
+          "scope": "interpretive_claim",
+          "quote": "这或许是第一个以设计师命名的字体"
+        },
+        {
+          "name": "applications",
+          "value": "麦耶－格拉非把它用在《现代之家》的出版物中，并在 1900 年巴黎世界博览会上广泛展出",
+          "span": "L227",
+          "claim": "源文给出使用场合。",
+          "scope": "source_claim",
+          "quote": "并在 1900 年的巴黎世界博览会上进行了广泛的展出"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "其成功鼓舞了奥理奥勒体；后者「遵循了对他的字体命名的先例」",
+          "span": "L254",
+          "claim": "源文给出命名惯例的延续。",
+          "scope": "interpretive_claim",
+          "quote": "这一做法是在格拉谢特之后遵循了对他的字体命名的先例"
+        }
+      ]
+    },
+    {
+      "slug": "la-plante-et-ses-applications-ornamentales",
+      "candidate_id": "la-plante-et-ses-applications-ornamentales-publication",
+      "type": "publication",
+      "title": "《植物及其装饰化应用》",
+      "name_en": "La Plante et ses Applications Ornamentales",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L229",
+      "location": "第12章，`## 平面艺术`（法国）第四段",
+      "sentence_summary": "格拉谢特 1897 年发表其装饰理论的著作：把自然的植物看作装饰的源泉。",
+      "description_zh": "源文写「作为教师，就像吉玛德和葛莱一样，格拉谢特将自然的植物看作是装饰的一个源泉，并将他的理论发表于1897年面世的《植物及其装饰化应用》（La Plante et ses Applications Ornamentales）一本书中」。本章仅此一处，未给出版社、页数与图版数。[S1，L229]",
+      "description_en": "La Plante et ses Applications Ornamentales (1897) set out Grasset's theory that natural plants are a source of ornament.",
+      "source_context": "作为「自然作为装饰源泉」的理论文本，与吉玛德「抽象自然主义」、葛莱的直接参照并置。",
+      "gaps": "源文未给出版社、页数、图版数与版本信息。",
+      "confidence": "medium",
+      "relations_note": "与 `eugene-grasset`、`emile-galle`、`hector-guimard`（C 批）在文字中互指；`author` 属 CC-01 受监视字段，内容层不写。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "La Plante et ses Applications Ornamentales",
+          "span": "L229",
+          "claim": "源文括注原文题名。",
+          "scope": "entity_identity_only",
+          "quote": "La Plante et ses Applications Ornamentales"
+        },
+        {
+          "name": "year",
+          "value": "1897年面世",
+          "span": "L229",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "发表于1897年面世的"
+        },
+        {
+          "name": "publication_type",
+          "value": "一本书（理论著作）",
+          "span": "L229",
+          "claim": "源文称其为一本书。",
+          "scope": "basic_fact",
+          "quote": "一本书中"
+        },
+        {
+          "name": "core_arguments",
+          "value": "将自然的植物看作是装饰的一个源泉",
+          "span": "L229",
+          "claim": "源文给出核心理论。",
+          "scope": "source_claim",
+          "quote": "格拉谢特将自然的植物看作是装饰的一个源泉"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "本章仅 L229 一处，无出版社、页数、图版数与版本",
+          "span": "L229",
+          "claim": "源文信息边界。",
+          "scope": "bibliographic_fact",
+          "quote": "《植物及其装饰化应用》（La Plante et ses Applications Ornamentales）"
+        }
+      ]
+    },
+    {
+      "slug": "ornaments-typographiques",
+      "candidate_id": "ornaments-typographiques-publication",
+      "type": "publication",
+      "title": "《字体装饰》",
+      "name_en": "Ornaments Typographiques",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L229",
+      "location": "第12章，`## 平面艺术`（法国）第四段",
+      "sentence_summary": "格拉谢特 1894 年为印刷行业出版的三打套装书，含题头、尾花与源自自然装饰的图样。",
+      "description_zh": "源文写「三年前，他已经为印刷行业出版了来自于他标本书中关于细节繁杂的题头、尾花和源自于自然装饰的三打套装书《字体装饰》（Ornaments Typographiques, 1894年）」。「三年前」承接 1897 年，源文同时括注 1894 年，两者并列保留。[S1，L229]",
+      "description_en": "Ornaments Typographiques (1894), a three-dozen-set publication for the printing trade, contained elaborate head- and tail-pieces and ornament derived from nature.",
+      "source_context": "作为格拉谢特自然装饰理论之前的图样集，与 1897 年理论著作构成序列。",
+      "gaps": "源文未给出版社、图版数与「三打套装书」的具体形制；「三年前」与括注 1894 年并存，不取舍。",
+      "confidence": "low",
+      "relations_note": "与 `eugene-grasset` 在文字中互指；`author` 属 CC-01 受监视字段，内容层不写。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Ornaments Typographiques",
+          "span": "L229",
+          "claim": "源文括注原文题名。",
+          "scope": "entity_identity_only",
+          "quote": "Ornaments Typographiques"
+        },
+        {
+          "name": "year",
+          "value": "1894年（源文亦作「三年前」）",
+          "span": "L229",
+          "claim": "源文括注年份并给相对时间，两说并存。",
+          "scope": "basic_fact",
+          "quote": "Ornaments Typographiques, 1894年"
+        },
+        {
+          "name": "publication_type",
+          "value": "为印刷行业出版的三打套装书",
+          "span": "L229",
+          "claim": "源文给出形制。",
+          "scope": "basic_fact",
+          "quote": "为印刷行业出版了"
+        },
+        {
+          "name": "contents",
+          "value": "来自于他标本书中关于细节繁杂的题头、尾花和源自于自然装饰的图样",
+          "span": "L229",
+          "claim": "源文给出内容。",
+          "scope": "source_claim",
+          "quote": "来自于他标本书中关于细节繁杂的题头、尾花和源自于自然装饰的三打套装书"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "本章仅 L229 一处，无出版社、图版数与套装细目",
+          "span": "L229",
+          "claim": "源文信息边界。",
+          "scope": "bibliographic_fact",
+          "quote": "《字体装饰》（Ornaments Typographiques, 1894年）"
+        }
+      ]
+    },
+    {
+      "slug": "normal-school-for-design-instruction",
+      "candidate_id": "normal-school-for-design-instruction-institution",
+      "type": "institution",
+      "title": "设计师范学校",
+      "name_en": "Normal School for Design Instruction",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L229",
+      "location": "第12章，`## 平面艺术`（法国）第四段",
+      "sentence_summary": "1881 年成立的私立艺术学校；格拉谢特在此授课，主题是平面作品与家具、壁纸皆属装饰艺术。",
+      "description_zh": "源文写「格拉谢特所有的平面作品以及他设计的家具、壁纸，等等，都被看作是装饰艺术，该理念是格拉谢特在设计师范学校（Normal School for Design Instruction）授课时的一个主题，该校成立于1881年，是一所私立艺术学校」。本章仅此一处，未给校址、学制与学生。[S1，L229]",
+      "description_en": "The Normal School for Design Instruction, a private art school founded in 1881, was where Grasset taught the idea that all graphic work, furniture and wallpaper belong to the decorative arts.",
+      "source_context": "作为格拉谢特「装饰艺术」理念的教学场域。",
+      "gaps": "源文未给校址、学制、创办人、学生与课程表。",
+      "confidence": "low",
+      "relations_note": "与 `eugene-grasset` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Normal School for Design Instruction",
+          "span": "L229",
+          "claim": "源文括注原文名。",
+          "scope": "entity_identity_only",
+          "quote": "Normal School for Design Instruction"
+        },
+        {
+          "name": "name_zh",
+          "value": "设计师范学校",
+          "span": "L229",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "设计师范学校（Normal School for Design Instruction）"
+        },
+        {
+          "name": "founding_year",
+          "value": "成立于1881年",
+          "span": "L229",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "该校成立于1881年"
+        },
+        {
+          "name": "institution_type",
+          "value": "一所私立艺术学校",
+          "span": "L229",
+          "claim": "源文给出性质。",
+          "scope": "basic_fact",
+          "quote": "是一所私立艺术学校"
+        },
+        {
+          "name": "academic_significance",
+          "value": "格拉谢特在此授课，主题是「所有平面作品以及家具、壁纸等都被看作是装饰艺术」",
+          "span": "L229",
+          "claim": "源文给出其教学主题。",
+          "scope": "interpretive_claim",
+          "quote": "该理念是格拉谢特在设计师范学校（Normal School for Design Instruction）授课时的一个主题"
+        }
+      ]
+    },
+    {
+      "slug": "larousse",
+      "candidate_id": "larousse-institution",
+      "type": "institution",
+      "title": "拉鲁斯",
+      "name_en": "Larousse",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L225、L252",
+      "location": "第12章，`## 平面艺术`（法国）第三、六段",
+      "sentence_summary": "卓有名望的法国出版人／出版公司；请格拉谢特设计版权页或印刷者标志，后与奥理奥勒长期合作月刊封面字体。",
+      "description_zh": "源文 L225 写「卓有名望的出版人拉鲁斯（Larousse）要求他创作一个版权页或者说是印刷者的标志」；L252 写「奥理奥勒与出版公司拉鲁斯（Larousse）发展出了长期的关系，他为该公司的月刊亲手绘制了封面字体」。同一名称在两处分别被称为「出版人」与「出版公司」，按要求并列保留、不代判其法律形态。[S1，L225、L252]",
+      "description_en": "Larousse, described both as a distinguished publisher and as a publishing company, commissioned a printer's device from Grasset and later had Auriol draw cover lettering for its monthly.",
+      "source_context": "法国平面艺术段中连接格拉谢特与奥理奥勒两代设计者的出版机构。",
+      "gaps": "源文未给创办年、所在地、全称与月刊刊名；「出版人／出版公司」两称未说明。",
+      "confidence": "medium",
+      "relations_note": "与 `eugene-grasset`、`georges-auriol` 在文字中互指。「委托设计／长期合作」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Larousse",
+          "span": "L225",
+          "claim": "源文括注原文名。",
+          "scope": "entity_identity_only",
+          "quote": "Larousse"
+        },
+        {
+          "name": "institution_type",
+          "value": "卓有名望的出版人（L225）／出版公司（L252），源文两称并存",
+          "span": "L225",
+          "claim": "源文两处称谓不同，并列保留。",
+          "scope": "basic_fact",
+          "quote": "卓有名望的出版人拉鲁斯（Larousse）"
+        },
+        {
+          "name": "publishing_roles",
+          "value": "要求格拉谢特创作版权页或印刷者标志；其月刊封面字体由奥理奥勒亲手绘制",
+          "span": "L225",
+          "claim": "源文给出其出版委托（后者见 L252）。",
+          "scope": "source_claim",
+          "quote": "要求他创作一个版权页或者说是印刷者的标志"
+        },
+        {
+          "name": "associated_persons",
+          "value": "格拉谢特、乔治·奥理奥勒",
+          "span": "L252",
+          "claim": "源文点名合作设计者。",
+          "scope": "source_claim",
+          "quote": "奥理奥勒与出版公司拉鲁斯（Larousse）发展出了长期的关系"
+        }
+      ]
+    },
+    {
+      "slug": "sarah-bernhardt",
+      "candidate_id": "sarah-bernhardt-person",
+      "type": "person",
+      "title": "贝恩哈特（源文姓名脱漏）",
+      "name_en": "Bernhardt (name incomplete in source)",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L231、L233",
+      "location": "第12章，`## 平面艺术`（法国）第七、八段",
+      "sentence_summary": "美国女演员、穆夏的主顾；源文 L231 行末「美国女演员莎」与 L233 行首「有贝恩哈特做主顾」之间句子脱漏，全名不在源文内。",
+      "description_zh": "源文 L231 结尾为「1894 年，他迎来了他设计人生的第一个重大突破，美国女演员莎 」，L233 开头为「有贝恩哈特做主顾，穆夏得以进行海报的构图、色彩以及版式方面的试验」——两句之间的句子在源文中脱漏，女演员全名、委托动词与年份归属均不可考。L233 又记「每一幅都以被广告的歌剧中身着主角服装的贝恩哈特为特色」及《茶花女》海报中「扮演妓女角色的贝恩哈特身着白色服装站在繁星点点的蓝色背景前面」。按硬纪律不代补「莎拉·伯恩哈特」等源文未出现的字样，卡题只用源文实有的「贝恩哈特」。[S1，L231、L233]",
+      "description_en": "An American actress, Mucha's patron, is named only as 'Bernhardt' in the surviving text; the sentence between L231 and L233 is missing from the source, so her full name is not supplied.",
+      "source_context": "穆夏海报生涯起点的主顾，也是《茶花女》等多幅海报的主角。",
+      "gaps": "源文 L231/L233 之间句子脱漏：全名、国籍细节、委托年份与合同均不可考；不代补任何源文未出现之名。",
+      "confidence": "low",
+      "relations_note": "与 `la-dame-aux-camelias`、`alfonse-mucha`（ch11 规格 B）在文字中互指。委托关系属 commission，但因源文委托动词脱漏，按 fail-closed 不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "贝恩哈特（源文仅此残名，全名脱漏）",
+          "span": "L233",
+          "claim": "源文行首给出残名，不代补全名。",
+          "scope": "entity_identity_only",
+          "quote": "有贝恩哈特做主顾"
+        },
+        {
+          "name": "occupation",
+          "value": "美国女演员",
+          "span": "L231",
+          "claim": "源文 L231 行末给出身份（该行止于「莎」）。",
+          "scope": "basic_fact",
+          "quote": "美国女演员莎"
+        },
+        {
+          "name": "major_contributions",
+          "value": "作为穆夏的主顾，使其得以进行海报的构图、色彩以及版式方面的试验",
+          "span": "L233",
+          "claim": "源文给出其作用。",
+          "scope": "source_claim",
+          "quote": "有贝恩哈特做主顾，穆夏得以进行海报的构图、色彩以及版式方面的试验"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L231 与 L233 之间句子脱漏（非图注插入），全名与委托动词不可考；卡题不代补",
+          "span": "L231",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "1894 年，他迎来了他设计人生的第一个重大突破，美国女演员莎"
+        }
+      ]
+    },
+    {
+      "slug": "la-dame-aux-camelias",
+      "candidate_id": "la-dame-aux-camelias-work",
+      "type": "work",
+      "title": "《茶花女》海报",
+      "name_en": "La Dame aux Camélias Poster",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L233、L237",
+      "location": "第12章，`## 平面艺术`（法国）第八段",
+      "sentence_summary": "穆夏 1896 年为贝恩哈特主演的《茶花女》所作海报：白色服装的贝恩哈特站在繁星点点的蓝色背景前。",
+      "description_zh": "源文 L233 写「在《茶花女》（La Dame aux Camélias）的海报中，这是亚历山大·大仲马关于一个在劫难逃的妓女的歌剧，其特征是扮演妓女角色的贝恩哈特身着白色服装站在繁星点点的蓝色背景前面（图12.12）。其字体从无衬线体标准罗马体的变体变化到展现法国新艺术风格的更风格化的曲线形字体。穆夏借用了鞭形线，这或许来自于吉玛德，将它作为文本和贝恩哈特自己的边框」。L237 行末图注作「阿方斯·穆夏，茶花女，海报，1896 年」。[S1，L233、L237]",
+      "description_en": "Mucha's 1896 poster for La Dame aux Camélias shows Bernhardt in white against a starry blue ground, with lettering ranging from a sans-serif Roman variant to stylised curvilinear forms.",
+      "source_context": "穆夏海报的范式实例，也是鞭形线从吉玛德转入平面艺术的例证。",
+      "gaps": "源文未给尺寸、印刷方式、委托合同与演出剧院；「或许来自于吉玛德」为不确定表述，不代改。",
+      "confidence": "medium",
+      "relations_note": "与 `sarah-bernhardt`、`alfonse-mucha`（ch11 规格 B）、`hector-guimard`（C 批）在文字中互指。`creator` 属 CC-01 受监视字段，内容层不写；创作关系由关系层处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "La Dame aux Camélias",
+          "span": "L233",
+          "claim": "源文括注原文题名。",
+          "scope": "entity_identity_only",
+          "quote": "La Dame aux Camélias"
+        },
+        {
+          "name": "year",
+          "value": "1896 年",
+          "span": "L237",
+          "claim": "图 12.12 图注嵌在 L237 行末。",
+          "scope": "basic_fact",
+          "quote": "阿方斯·穆夏，茶花女，海报，1896 年"
+        },
+        {
+          "name": "visual_features",
+          "value": "扮演妓女角色的贝恩哈特身着白色服装站在繁星点点的蓝色背景前面；字体从无衬线罗马体变体到风格化曲线形字体",
+          "span": "L233",
+          "claim": "源文描述画面与字体。",
+          "scope": "source_claim",
+          "quote": "其特征是扮演妓女角色的贝恩哈特身着白色服装站在繁星点点的蓝色背景前面"
+        },
+        {
+          "name": "design_analysis",
+          "value": "穆夏借用鞭形线作为文本和贝恩哈特自己的边框",
+          "span": "L233",
+          "claim": "源文给出构图手法。",
+          "scope": "source_claim",
+          "quote": "穆夏借用了鞭形线，这或许来自于吉玛德，将它作为文本和贝恩哈特自己的边框"
+        },
+        {
+          "name": "cultural_context",
+          "value": "所据为亚历山大·大仲马关于一个在劫难逃的妓女的歌剧",
+          "span": "L233",
+          "claim": "源文给出题材来源。",
+          "scope": "basic_fact",
+          "quote": "这是亚历山大·大仲马关于一个在劫难逃的妓女的歌剧"
+        }
+      ]
+    },
+    {
+      "slug": "ferdinand-champenois",
+      "candidate_id": "ferdinand-champenois-person",
+      "type": "person",
+      "title": "费迪南·香槟",
+      "name_en": "Ferdinand Champenois",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L235",
+      "location": "第12章，`## 平面艺术`（法国）第九段",
+      "sentence_summary": "销售穆夏设计的平版印刷商；把其插图再用于丝绸、天鹅绒、昂贵纸张，并改编为日历、菜单与明信片。",
+      "description_zh": "源文写「伴随着他作为一名海报设计师的最初成功，穆夏开始了与销售他的设计的平版印刷商费迪南·香槟（Ferdinand Champenois）的业务合作。除了印刷穆夏的海报外，他还建议出版了穆夏的一些可以用作无文字装饰嵌板的插图。他将这些图画再次运用于丝绸、天鹅绒或昂贵的纸上，作为用于家庭和商店的图画框出售。香槟还将穆夏的设计改编为日历、菜单和明信片」。本章仅此一处，未给生卒年与厂名。[S1，L235]",
+      "description_en": "Ferdinand Champenois, the lithographer who sold Mucha's designs, republished his illustrations as textless decorative panels on silk, velvet and fine paper and adapted them into calendars, menus and postcards.",
+      "source_context": "穆夏装饰商业化链条中的印刷／发行端点。",
+      "gaps": "源文未给生卒年、厂名、地址与合作起止年。",
+      "confidence": "low",
+      "relations_note": "与 `alfonse-mucha`（ch11 规格 B）、`combinaisons-ornamentales` 在文字中互指。「印刷／出版／改编」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Ferdinand Champenois",
+          "span": "L235",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Ferdinand Champenois"
+        },
+        {
+          "name": "occupation",
+          "value": "销售穆夏设计的平版印刷商",
+          "span": "L235",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "与销售他的设计的平版印刷商费迪南·香槟"
+        },
+        {
+          "name": "business_practice",
+          "value": "印刷穆夏海报；建议出版无文字装饰嵌板插图，把图画再用于丝绸、天鹅绒或昂贵纸张作出售的图画框；改编为日历、菜单和明信片",
+          "span": "L235",
+          "claim": "源文给出经营方式。",
+          "scope": "source_claim",
+          "quote": "香槟还将穆夏的设计改编为日历、菜单和明信片"
+        },
+        {
+          "name": "research_boundary",
+          "value": "本章仅 L235 一处，无生卒年、厂名与合作起止年",
+          "span": "L235",
+          "claim": "源文信息边界。",
+          "scope": "source_claim",
+          "quote": "费迪南·香槟（Ferdinand Champenois）"
+        }
+      ]
+    },
+    {
+      "slug": "job-poster",
+      "candidate_id": "job-poster-work",
+      "type": "work",
+      "title": "Job 公司海报",
+      "name_en": "Job Poster",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L237、L246",
+      "location": "第12章，`## 平面艺术`（法国）第十段",
+      "sentence_summary": "穆夏为烟纸制造公司 Job 所作海报：标志性女性的长发硬化为鞭形曲线，如香烟飘出的青烟。",
+      "description_zh": "源文 L237 写「他的一张 Job 公司海报是以这样一个穆夏的标志性女性为特色，女性的长头发硬化为鞭形曲线，就像从她的香烟上 图 12.12……」；L246 开头接「飘出的缕缕青烟那样。然而，字体和边饰中的小方块令人联想起拜占庭（Byzantium）或拉文纳（Ravenna）的马赛克镶嵌画」——句子被图注切断，引文按各自行内逐字取。源文另记穆夏为「Meuse 啤酒」与「Job」等商业客户推销其标志性女性形象。[S1，L237、L246]",
+      "description_en": "Mucha's Job cigarette-paper poster shows his signature woman whose long hair hardens into whiplash curves like smoke rising from her cigarette; small squares in the lettering and border recall Byzantine or Ravennate mosaics.",
+      "source_context": "穆夏标志性女性商业化的实例，也是本章另一处图注切裂。",
+      "gaps": "源文未给年份、尺寸、印刷方式与图号（图 12.12 属《茶花女》）；L237/L246 之间句子被图注切断。",
+      "confidence": "medium",
+      "relations_note": "与 `alfonse-mucha`（ch11 规格 B）在文字中互指。`creator` 属 CC-01 受监视字段，内容层不写。",
+      "fields": [
+        {
+          "name": "visual_features",
+          "value": "标志性女性，长头发硬化为鞭形曲线，就像从香烟上飘出的缕缕青烟；字体和边饰中的小方块",
+          "span": "L237",
+          "claim": "源文描述画面（「飘出的缕缕青烟」在 L246 行首，跨行拼合写进 claim）。",
+          "scope": "source_claim",
+          "quote": "女性的长头发硬化为鞭形曲线，就像从她的香烟上"
+        },
+        {
+          "name": "design_analysis",
+          "value": "字体和边饰中的小方块令人联想起拜占庭或拉文纳的马赛克镶嵌画",
+          "span": "L246",
+          "claim": "源文给出风格来源判断。",
+          "scope": "interpretive_claim",
+          "quote": "然而，字体和边饰中的小方块令人联想起拜占庭（Byzantium）或拉文纳（Ravenna）的马赛克镶嵌画"
+        },
+        {
+          "name": "intended_audience",
+          "value": "烟纸制造公司「Job」；同段另记啤酒制造商「Meuse 啤酒」",
+          "span": "L237",
+          "claim": "源文给出商业客户。",
+          "scope": "basic_fact",
+          "quote": "如啤酒制造商“Meuse 啤酒”和烟纸制造公司“Job”"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L237 行末「就像从她的香烟上」与 L246 行首「飘出的缕缕青烟那样」被图注切断；图 12.12 图注属《茶花女》海报，不归本卡",
+          "span": "L237",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "他的一张 Job 公司海报是以这样一个穆夏的标志性女性为特色"
+        }
+      ]
+    },
+    {
+      "slug": "combinaisons-ornamentales",
+      "candidate_id": "combinaisons-ornamentales-publication",
+      "type": "publication",
+      "title": "《装饰组合》",
+      "name_en": "Combinaisons Ornamentales",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L248",
+      "location": "第12章，`## 平面艺术`（法国）第十一段",
+      "sentence_summary": "穆夏与奥理奥勒、沃讷维尔合著、1900 年出版的图案书，汇集鞭形线、装饰字体与衍生装饰图案。",
+      "description_zh": "源文写「他将鞭形线和装饰字体以及从中衍生出来的装饰图案商业化地汇集于一些图案书籍中，如与乔治·奥理奥勒（Georges Auriol, 1863—1938年）和毛里斯·沃讷维尔（Maurice Verneuil, 1869—1942年）合著，出版于1900年的《装饰组合》（Combinaisons Ornamentales）以及1902年的《装饰文档》（Documents Décoratifs）」。本章未给出版社、页数与图版数。[S1，L248]",
+      "description_en": "Combinaisons Ornamentales (1900), a pattern book co-authored by Mucha, Georges Auriol and Maurice Verneuil, commercialised whiplash lines and decorative lettering.",
+      "source_context": "新艺术装饰商业化、并「逐步瓦解其原则性基础」的例证之一。",
+      "gaps": "源文未给出版社、页数、图版数与三人分工；合著者沃讷维尔本章仅此一处点名。",
+      "confidence": "medium",
+      "relations_note": "与 `georges-auriol`、`documents-decoratifs`、`alfonse-mucha`（ch11 规格 B）在文字中互指；`author` 属 CC-01 受监视字段，内容层不写。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Combinaisons Ornamentales",
+          "span": "L248",
+          "claim": "源文括注原文题名。",
+          "scope": "entity_identity_only",
+          "quote": "Combinaisons Ornamentales"
+        },
+        {
+          "name": "year",
+          "value": "出版于1900年",
+          "span": "L248",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "出版于1900年的《装饰组合》"
+        },
+        {
+          "name": "publication_type",
+          "value": "图案书籍",
+          "span": "L248",
+          "claim": "源文称其为图案书籍。",
+          "scope": "basic_fact",
+          "quote": "汇集于一些图案书籍中"
+        },
+        {
+          "name": "contents",
+          "value": "把鞭形线、装饰字体以及从中衍生出来的装饰图案商业化地汇集",
+          "span": "L248",
+          "claim": "源文给出内容。",
+          "scope": "source_claim",
+          "quote": "他将鞭形线和装饰字体以及从中衍生出来的装饰图案商业化地汇集"
+        },
+        {
+          "name": "impact",
+          "value": "新艺术风格装饰的商业化使其对即使是最普通的艺术家而言也是可能的，逐步瓦解了它所发展出来的更为原则性的基础",
+          "span": "L248",
+          "claim": "源文给出评价。",
+          "scope": "interpretive_claim",
+          "quote": "新艺术风格装饰的商业化使其对于即使是最普通的艺术家而言也是可能的"
+        },
+        {
+          "name": "chapter_contributor",
+          "value": "与乔治·奥理奥勒、毛里斯·沃讷维尔合著",
+          "span": "L248",
+          "claim": "源文点名合著者。",
+          "scope": "basic_fact",
+          "quote": "如与乔治·奥理奥勒（Georges Auriol, 1863—1938年）和毛里斯·沃讷维尔（Maurice Verneuil, 1869—1942年）合著"
+        }
+      ]
+    },
+    {
+      "slug": "documents-decoratifs",
+      "candidate_id": "documents-decoratifs-publication",
+      "type": "publication",
+      "title": "《装饰文档》",
+      "name_en": "Documents Décoratifs",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L248",
+      "location": "第12章，`## 平面艺术`（法国）第十一段",
+      "sentence_summary": "1902 年的图案书籍，与《装饰组合》同属穆夏把新艺术装饰商业化的出版物。",
+      "description_zh": "源文在列举穆夏的图案书籍时写「以及1902年的《装饰文档》（Documents Décoratifs）」。本章仅此一处，未给出版社、页数、合著者与内容细目。[S1，L248]",
+      "description_en": "Documents Décoratifs (1902) is named alongside Combinaisons Ornamentales as one of the pattern books through which Mucha commercialised Art Nouveau ornament.",
+      "source_context": "新艺术装饰商业化序列中的第二部图案书。",
+      "gaps": "源文未给出版社、页数、合著者、图版数与内容细目。",
+      "confidence": "low",
+      "relations_note": "与 `combinaisons-ornamentales`、`alfonse-mucha`（ch11 规格 B）在文字中互指；`author` 属 CC-01 受监视字段，内容层不写。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Documents Décoratifs",
+          "span": "L248",
+          "claim": "源文括注原文题名。",
+          "scope": "entity_identity_only",
+          "quote": "Documents Décoratifs"
+        },
+        {
+          "name": "year",
+          "value": "1902年",
+          "span": "L248",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "以及1902年的《装饰文档》"
+        },
+        {
+          "name": "publication_type",
+          "value": "图案书籍",
+          "span": "L248",
+          "claim": "与《装饰组合》并列为图案书籍。",
+          "scope": "basic_fact",
+          "quote": "汇集于一些图案书籍中"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "本章仅 L248 一处，无出版社、页数、合著者与内容细目",
+          "span": "L248",
+          "claim": "源文信息边界。",
+          "scope": "bibliographic_fact",
+          "quote": "《装饰文档》（Documents Décoratifs）"
+        }
+      ]
+    },
+    {
+      "slug": "georges-auriol",
+      "candidate_id": "georges-auriol-person",
+      "type": "person",
+      "title": "乔治·奥理奥勒",
+      "name_en": "Georges Auriol",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L248、L250、L252、L254、L259",
+      "location": "第12章，`## 平面艺术`（法国）第十一至十三段（本批一次写全）",
+      "sentence_summary": "艺术家和插图师；在黑猫餐馆认识格拉谢特后转向字体，用毛笔绘字，1901 年为佩格诺铸造厂设计「奥理奥勒体」。",
+      "description_zh": "源文 L248 作「乔治·奥理奥勒（Georges Auriol, 1863—1938年）」，列为《装饰组合》合著者。L250 记其「在黑猫（Chat Noir）卡巴莱餐馆认识了格拉谢特」，「通过格拉谢特，奥理奥勒对字体和字体排印产生了兴趣」，并因对「日本主义」（Japonisme）的兴趣「在绘制字体时用的是毛笔而不是钢笔」。L252 记其与拉鲁斯长期合作、为月刊手绘封面字体、为以诺公司完成超过 200 个封面设计、熟练掌握石印技术，并从 1901 年《印章、标志和图案式组合字母第一书》起出版两本组合字母书。L254 记「乔治·佩格诺（Georges Peignot）要求奥理奥勒为他的铸造厂创造一种新式字体以及装饰」，1901 年铸造销售奥理奥勒体，且「尽管许多批评家把乔治·奥理奥勒看作是新艺术风格艺术家，但他不承认他们的看法。实际上，他一旦有就会批评这种风格」。L259 图注作「乔治·奥理奥勒，奥理奥勒字体，1901 年」。[S1，L248、L250、L252、L254、L259]",
+      "description_en": "Georges Auriol (1863–1938), artist and illustrator, turned to lettering after meeting Grasset at the Chat Noir, drew letters with a brush, and designed the Auriol type cast by Peignot in 1901 while rejecting the Art Nouveau label.",
+      "source_context": "法国字体设计脉络中承格拉谢特、启奥理奥勒体的一环，也是本章「日本主义」的例证。",
+      "gaps": "源文未给出生地、教育与完整作品表；L254「他一旦有就会批评这种风格」为源文病句，照录不校改。",
+      "confidence": "high",
+      "relations_note": "与 `eugene-grasset`、`peignot-et-cie`、`georges-peignot`、`auriol-type`、`larousse`、`le-premier-livre-des-cachets`、`combinaisons-ornamentales`、`chat-noir`（未建卡）在文字中互指。创作关系由关系层处理。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Georges Auriol",
+          "span": "L248",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Georges Auriol"
+        },
+        {
+          "name": "birth_death",
+          "value": "1863—1938年",
+          "span": "L248",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1863—1938年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家和插图师；字体与字体排印设计者",
+          "span": "L250",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "奥理奥勒是一位艺术家和插图师"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为拉鲁斯月刊手绘封面字体、为以诺公司完成超过 200 个封面设计；1901 年设计奥理奥勒体",
+          "span": "L252",
+          "claim": "源文给出产出规模与代表作。",
+          "scope": "source_claim",
+          "quote": "他为一家流行歌曲出版商以诺（Enoch）公司完成了超过200个封面设计"
+        },
+        {
+          "name": "critiques",
+          "value": "许多批评家把他看作新艺术风格艺术家，但他不承认、且一有机会就批评这种风格",
+          "span": "L254",
+          "claim": "源文给出其自我定位，照录不取舍。",
+          "scope": "interpretive_claim",
+          "quote": "尽管许多批评家把乔治·奥理奥勒看作是新艺术风格艺术家，但他不承认他们的看法"
+        },
+        {
+          "name": "influenced_by",
+          "value": "在黑猫卡巴莱餐馆认识格拉谢特，经其对字体和字体排印产生兴趣；因「日本主义」而用毛笔而非钢笔绘字",
+          "span": "L250",
+          "claim": "源文给出影响来源。",
+          "scope": "interpretive_claim",
+          "quote": "通过格拉谢特，奥理奥勒对字体和字体排印产生了兴趣"
+        },
+        {
+          "name": "key_publications",
+          "value": "《印章、标志和图案式组合字母第一书》（1901 年起共两本）；《装饰组合》（1900，合著）",
+          "span": "L252",
+          "claim": "源文点名其著作。",
+          "scope": "basic_fact",
+          "quote": "从1901年的《印章、标志和图案式组合字母第一书》（Le Premier Livre des Cachets, Marques et Monogrammes）开始，他出版了两本这方面内容的书"
+        },
+        {
+          "name": "business_practice",
+          "value": "熟练掌握石印技术，并以此为凭借逐渐为商业插图获得认可",
+          "span": "L252",
+          "claim": "源文给出技术依托。",
+          "scope": "source_claim",
+          "quote": "他熟练掌握了石印技术，并以此为凭借逐渐为他的商业插图获得了认可"
+        }
+      ]
+    },
+    {
+      "slug": "auriol-type",
+      "candidate_id": "auriol-type-term",
+      "type": "term",
+      "title": "奥理奥勒体",
+      "name_en": "Auriol",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L254、L259",
+      "location": "第12章，`## 平面艺术`（法国）第十三段",
+      "sentence_summary": "1901 年铸造销售的字体，由奥理奥勒用毛笔和墨水画出，遵循「格拉谢特」以设计师命名的先例。",
+      "description_zh": "源文 L254 写「这位艺术家为佩格诺设计过几种字体，但最成功的还是他1901年铸造并销售的奥理奥勒体（Auriol），这一做法是在格拉谢特之后遵循了对他的字体命名的先例（图12.13）。首先，奥理奥勒用毛笔和墨水画出字体和相关的装饰。然后，他与印刷工人紧密合作，以保证铸出来的字体符合他的要求。由于泪滴效果和大多数字母的线条中微小差距的原因，这项工作特别困难」，并评「以他的名字命名的字体仍然被认为是新艺术风格的，这或许是因为它是在世纪之交的法国所铸造的最具表现性的字体」。L259 图注作「乔治·奥理奥勒，奥理奥勒字体，1901 年」。[S1，L254、L259]",
+      "description_en": "Auriol, cast and sold in 1901, was drawn with brush and ink and followed the precedent of naming a typeface after its designer set by 'Grasset'; it is considered the most expressive French face of the turn of the century.",
+      "source_context": "本章字体命名惯例的第二例，也是毛笔书写转化为铸造字体的技术案例。",
+      "gaps": "源文未给字符集、字号、字重与铸字厂工艺细节；「最具表现性的字体」为源文带「或许」的评价。",
+      "confidence": "medium",
+      "relations_note": "与 `georges-auriol`、`peignot-et-cie`、`georges-peignot`、`grasset-type` 在文字中互指。铸造／发布谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "奥理奥勒体（图注作「奥理奥勒字体」）",
+          "span": "L254",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "奥理奥勒体（Auriol）"
+        },
+        {
+          "name": "term_original",
+          "value": "Auriol",
+          "span": "L254",
+          "claim": "源文括注原文名。",
+          "scope": "entity_identity_only",
+          "quote": "Auriol"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1901年铸造并销售",
+          "span": "L254",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "他1901年铸造并销售的奥理奥勒体"
+        },
+        {
+          "name": "characteristics",
+          "value": "用毛笔和墨水画出，含泪滴效果与大多数字母线条中的微小差距；因这些缘故铸造特别困难",
+          "span": "L254",
+          "claim": "源文给出字形特征。",
+          "scope": "source_claim",
+          "quote": "由于泪滴效果和大多数字母的线条中微小差距的原因，这项工作特别困难"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "遵循「格拉谢特」以设计师命名的先例",
+          "span": "L254",
+          "claim": "源文给出命名惯例。",
+          "scope": "interpretive_claim",
+          "quote": "这一做法是在格拉谢特之后遵循了对他的字体命名的先例"
+        },
+        {
+          "name": "critiques",
+          "value": "尽管设计者不承认，该字体仍被认为是新艺术风格的，或许因为它是世纪之交法国最具表现性的字体",
+          "span": "L254",
+          "claim": "源文给出评价，保留「或许」。",
+          "scope": "interpretive_claim",
+          "quote": "这或许是因为它是在世纪之交的法国所铸造的最具表现性的字体"
+        },
+        {
+          "name": "examples",
+          "value": "图 12.13 图注「乔治·奥理奥勒，奥理奥勒字体，1901 年」",
+          "span": "L259",
+          "claim": "图注给出图版信息。",
+          "scope": "bibliographic_fact",
+          "quote": "乔治·奥理奥勒，奥理奥勒字体，1901 年"
+        }
+      ]
+    },
+    {
+      "slug": "le-premier-livre-des-cachets",
+      "candidate_id": "le-premier-livre-des-cachets-publication",
+      "type": "publication",
+      "title": "《印章、标志和图案式组合字母第一书》",
+      "name_en": "Le Premier Livre des Cachets, Marques et Monogrammes",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L252",
+      "location": "第12章，`## 平面艺术`（法国）第十二段",
+      "sentence_summary": "奥理奥勒自 1901 年起出版的组合字母书第一本；源文说起源于对日本版画家个人签名的兴趣。",
+      "description_zh": "源文写「大概是通过他对日本版画艺术家创造出来以标记他们作品的个人签名的兴趣，奥理奥勒开始为他的艺术家朋友和其他客户设计图案式组合字母。从1901年的《印章、标志和图案式组合字母第一书》（Le Premier Livre des Cachets, Marques et Monogrammes）开始，他出版了两本这方面内容的书」。本章未给出版社、页数与第二本的书名。[S1，L252]",
+      "description_en": "Le Premier Livre des Cachets, Marques et Monogrammes (1901) was the first of two books of monograms Auriol published, prompted by his interest in Japanese printmakers' personal seals.",
+      "source_context": "奥理奥勒「日本主义」与组合字母设计的产品化。",
+      "gaps": "源文未给出版社、页数、图版数与第二本书名；「大概是通过」为不确定表述，不代改为确定。",
+      "confidence": "low",
+      "relations_note": "与 `georges-auriol` 在文字中互指；`author` 属 CC-01 受监视字段，内容层不写。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Le Premier Livre des Cachets, Marques et Monogrammes",
+          "span": "L252",
+          "claim": "源文括注原文题名。",
+          "scope": "entity_identity_only",
+          "quote": "Le Premier Livre des Cachets, Marques et Monogrammes"
+        },
+        {
+          "name": "year",
+          "value": "1901年",
+          "span": "L252",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "从1901年的《印章、标志和图案式组合字母第一书》"
+        },
+        {
+          "name": "contents",
+          "value": "为艺术家朋友和其他客户设计的图案式组合字母；源文说起源于对日本版画家个人签名的兴趣",
+          "span": "L252",
+          "claim": "源文给出内容与缘起。",
+          "scope": "source_claim",
+          "quote": "奥理奥勒开始为他的艺术家朋友和其他客户设计图案式组合字母"
+        },
+        {
+          "name": "impact",
+          "value": "此后他共出版了两本这方面内容的书",
+          "span": "L252",
+          "claim": "源文给出出版序列。",
+          "scope": "basic_fact",
+          "quote": "他出版了两本这方面内容的书"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "本章仅 L252 一处，无出版社、页数与第二本书名",
+          "span": "L252",
+          "claim": "源文信息边界。",
+          "scope": "bibliographic_fact",
+          "quote": "Le Premier Livre des Cachets, Marques et Monogrammes"
+        }
+      ]
+    }
+  ]
+}

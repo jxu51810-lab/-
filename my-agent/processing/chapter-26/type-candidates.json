@@ -1,0 +1,447 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch26/full.md",
+  "source_sha256": "93E367C9406081AEC0BDC397F61F1393870270B45845B219DA84740CFFF24FBC",
+  "source_line_count": 507,
+  "note": "第 13 章：10 类共 22 张卡（term 22）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [],
+  "candidates": [
+    {
+      "id": "ch26-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 5,
+          "line_end": 7,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 26 章「简介」小节（源文 L5）。（来源：L5—L7；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-01.md"
+    },
+    {
+      "id": "ch26-section-02-term",
+      "label": "丹麦",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·丹麦",
+          "line_start": 114,
+          "line_end": 114,
+          "anchor": "## ·丹麦"
+        }
+      ],
+      "decision_note": "第 26 章「丹麦」小节（源文 L114）。（来源：L114—L114；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-02.md"
+    },
+    {
+      "id": "ch26-section-03-term",
+      "label": "家居用品及家具",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 家居用品及家具",
+          "line_start": 116,
+          "line_end": 118,
+          "anchor": "## 家居用品及家具"
+        }
+      ],
+      "decision_note": "第 26 章「家居用品及家具」小节（源文 L116）。（来源：L116—L118；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-03.md"
+    },
+    {
+      "id": "ch26-section-04-term",
+      "label": "工业化产品",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化产品",
+          "line_start": 156,
+          "line_end": 158,
+          "anchor": "## 工业化产品"
+        }
+      ],
+      "decision_note": "第 26 章「工业化产品」小节（源文 L156）。（来源：L156—L158；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-04.md"
+    },
+    {
+      "id": "ch26-section-05-term",
+      "label": "商店与展厅",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 商店与展厅",
+          "line_start": 176,
+          "line_end": 178,
+          "anchor": "## 商店与展厅"
+        }
+      ],
+      "decision_note": "第 26 章「商店与展厅」小节（源文 L176）。（来源：L176—L178；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-05.md"
+    },
+    {
+      "id": "ch26-section-06-term",
+      "label": "挪威",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·挪威",
+          "line_start": 184,
+          "line_end": 186,
+          "anchor": "## ·挪威"
+        }
+      ],
+      "decision_note": "第 26 章「挪威」小节（源文 L184）。（来源：L184—L186；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-06.md"
+    },
+    {
+      "id": "ch26-section-07-term",
+      "label": "芬兰",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·芬兰",
+          "line_start": 205,
+          "line_end": 205,
+          "anchor": "## ·芬兰"
+        }
+      ],
+      "decision_note": "第 26 章「芬兰」小节（源文 L205）。（来源：L205—L205；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-07.md"
+    },
+    {
+      "id": "ch26-section-08-term",
+      "label": "芬兰工艺意识形态的起源",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 芬兰工艺意识形态的起源",
+          "line_start": 207,
+          "line_end": 209,
+          "anchor": "## 芬兰工艺意识形态的起源"
+        }
+      ],
+      "decision_note": "第 26 章「芬兰工艺意识形态的起源」小节（源文 L207）。（来源：L207—L209；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-08.md"
+    },
+    {
+      "id": "ch26-section-09-term",
+      "label": "从工艺品到大批量生产",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 从工艺品到大批量生产",
+          "line_start": 221,
+          "line_end": 223,
+          "anchor": "## 从工艺品到大批量生产"
+        }
+      ],
+      "decision_note": "第 26 章「从工艺品到大批量生产」小节（源文 L221）。（来源：L221—L223；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-09.md"
+    },
+    {
+      "id": "ch26-section-10-term",
+      "label": "奥托（Aaltos）和阿尔泰克（Artek）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥托（Aaltos）和阿尔泰克（Artek）",
+          "line_start": 266,
+          "line_end": 268,
+          "anchor": "## 奥托（Aaltos）和阿尔泰克（Artek）"
+        }
+      ],
+      "decision_note": "第 26 章「奥托（Aaltos）和阿尔泰克（Artek）」小节（源文 L266）。（来源：L266—L268；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-10.md"
+    },
+    {
+      "id": "ch26-section-11-term",
+      "label": "斯堪的纳维亚平面设计：广告和书籍艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚平面设计：广告和书籍艺术",
+          "line_start": 321,
+          "line_end": 323,
+          "anchor": "## · 斯堪的纳维亚平面设计：广告和书籍艺术"
+        }
+      ],
+      "decision_note": "第 26 章「斯堪的纳维亚平面设计：广告和书籍艺术」小节（源文 L321）。（来源：L321—L323；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-11.md"
+    },
+    {
+      "id": "ch26-section-12-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 387,
+          "line_end": 387,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 26 章「参考文献」小节（源文 L387）。（来源：L387—L387；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-12.md"
+    },
+    {
+      "id": "ch26-section-13-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 389,
+          "line_end": 391,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 26 章「文献综述」小节（源文 L389）。（来源：L389—L391；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-13.md"
+    },
+    {
+      "id": "ch26-section-14-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 399,
+          "line_end": 399,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 26 章「著作」小节（源文 L399）。（来源：L399—L399；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-14.md"
+    },
+    {
+      "id": "ch26-section-15-term",
+      "label": "综合",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 401,
+          "line_end": 405,
+          "anchor": "## 综合"
+        }
+      ],
+      "decision_note": "第 26 章「综合」小节（源文 L401）。（来源：L401—L405；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-15.md"
+    },
+    {
+      "id": "ch26-section-16-term",
+      "label": "瑞典",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 瑞典",
+          "line_start": 429,
+          "line_end": 431,
+          "anchor": "## 瑞典"
+        }
+      ],
+      "decision_note": "第 26 章「瑞典」小节（源文 L429）。（来源：L429—L431；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-16.md"
+    },
+    {
+      "id": "ch26-section-17-term",
+      "label": "丹麦",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 丹麦",
+          "line_start": 440,
+          "line_end": 442,
+          "anchor": "## 丹麦"
+        }
+      ],
+      "decision_note": "第 26 章「丹麦」小节（源文 L440）。（来源：L440—L442；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-17.md"
+    },
+    {
+      "id": "ch26-section-18-term",
+      "label": "挪威",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 挪威",
+          "line_start": 447,
+          "line_end": 449,
+          "anchor": "## 挪威"
+        }
+      ],
+      "decision_note": "第 26 章「挪威」小节（源文 L447）。（来源：L447—L449；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-18.md"
+    },
+    {
+      "id": "ch26-section-19-term",
+      "label": "芬兰",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 芬兰",
+          "line_start": 451,
+          "line_end": 455,
+          "anchor": "## 芬兰"
+        }
+      ],
+      "decision_note": "第 26 章「芬兰」小节（源文 L451）。（来源：L451—L455；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-19.md"
+    },
+    {
+      "id": "ch26-section-20-term",
+      "label": "书目章节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 书目章节",
+          "line_start": 471,
+          "line_end": 473,
+          "anchor": "## 书目章节"
+        }
+      ],
+      "decision_note": "第 26 章「书目章节」小节（源文 L471）。（来源：L471—L473；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-20.md"
+    },
+    {
+      "id": "ch26-section-21-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 481,
+          "line_end": 483,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 26 章「论文」小节（源文 L481）。（来源：L481—L483；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-21.md"
+    },
+    {
+      "id": "ch26-section-22-term",
+      "label": "学位论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 学位论文",
+          "line_start": 503,
+          "line_end": 505,
+          "anchor": "## 学位论文"
+        }
+      ],
+      "decision_note": "第 26 章「学位论文」小节（源文 L503）。（来源：L503—L505；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch26-section-22.md"
+    }
+  ]
+}

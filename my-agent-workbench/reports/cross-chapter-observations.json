@@ -1,0 +1,570 @@
+{
+  "generated_by": "scripts/analyze_cross_chapter.py (read-only)",
+  "generated_at": "2026-12-01T20:44:00+08:00",
+  "scope": [
+    "2026-mineru-ch01-prehistoric",
+    "2026-mineru-ch02-early-civilizations"
+  ],
+  "not_a_duplicate_decision": true,
+  "knowledge_match": "undetermined",
+  "semantic_acceptance": null,
+  "no_writeback": true,
+  "ku_types_changed": false,
+  "ku_instances_written": 0,
+  "relations_written": 0,
+  "claims_written": 0,
+  "boundary_note": "本文件是『跨章共指线索登记』，不是去重裁决、不是 relation、不是 KU。按 distillation-system-contract v2.1 §五，弱共现不得升格为正式关系；所有 knowledge_match 保持 undetermined，待 Agent 语义裁决后才可讨论合并/新建。",
+  "counts": {
+    "chapters": 2,
+    "verbatim_shared_quotes": 4,
+    "substring_overlaps": 13,
+    "substring_overlaps_cross_chapter": 2,
+    "substring_overlaps_intra_chapter": 11,
+    "explicit_back_references": 1,
+    "agent_flagged_pairs": 6
+  },
+  "chapters": [
+    {
+      "doc_id": "2026-mineru-ch01-prehistoric",
+      "chapter": "第1章 史前时代",
+      "source_lines": 145,
+      "mentions": 73,
+      "semantic_units": 15,
+      "quality_findings": 7,
+      "origin_sha256": "8256b655bfaeacc66f72b4c054f89b8c3e2efdd7dc990745335432585ab54eb9"
+    },
+    {
+      "doc_id": "2026-mineru-ch02-early-civilizations",
+      "chapter": "第2章 早期文明",
+      "source_lines": 368,
+      "mentions": 332,
+      "semantic_units": 28,
+      "quality_findings": 8,
+      "origin_sha256": "74f0d1a9b1307207751c8116a0ee5ec8e86ec09990cf4691c0293525c66d8496"
+    }
+  ],
+  "verbatim_shared_quotes": [
+    {
+      "quote": "Chatto & Windus, 2000",
+      "occurrences": {
+        "2026-mineru-ch01-prehistoric": [
+          {
+            "mid": "M071",
+            "line": 139
+          }
+        ],
+        "2026-mineru-ch02-early-civilizations": [
+          {
+            "mid": "M317",
+            "line": 328
+          }
+        ]
+      },
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "quote": "Harry N. Abrams, 1995",
+      "occurrences": {
+        "2026-mineru-ch01-prehistoric": [
+          {
+            "mid": "M073",
+            "line": 145
+          }
+        ],
+        "2026-mineru-ch02-early-civilizations": [
+          {
+            "mid": "M319",
+            "line": 334
+          }
+        ]
+      },
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "quote": "Prentice-Hall, 1995",
+      "occurrences": {
+        "2026-mineru-ch01-prehistoric": [
+          {
+            "mid": "M070",
+            "line": 135
+          }
+        ],
+        "2026-mineru-ch02-early-civilizations": [
+          {
+            "mid": "M308",
+            "line": 304
+          }
+        ]
+      },
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "quote": "World History: A New Perspective",
+      "occurrences": {
+        "2026-mineru-ch01-prehistoric": [
+          {
+            "mid": "M066",
+            "line": 130
+          }
+        ],
+        "2026-mineru-ch02-early-civilizations": [
+          {
+            "mid": "M289",
+            "line": 290
+          }
+        ]
+      },
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    }
+  ],
+  "substring_overlaps": [
+    {
+      "shorter": "美索不达米亚",
+      "longer": "公元前3200年左右出现在美索不达米亚",
+      "scope": "cross_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch01-prehistoric"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "Lou",
+      "longer": "Louis Leakey",
+      "scope": "cross_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch01-prehistoric"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "Journal of Asian Studies",
+      "longer": "Journal of Asian Studies 66",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "History in Africa",
+      "longer": "History in Africa 32",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "170万年前",
+      "longer": "260万年到170万年前的旧石器时代早期",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch01-prehistoric"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch01-prehistoric"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "三排桨座战船",
+      "longer": "雅典三排桨座战船",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "图坦卡蒙",
+      "longer": "图坦卡蒙墓",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "阿希雷姆",
+      "longer": "阿希雷姆石棺",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "Lou",
+      "longer": "Stig-Sørensen, Marie Louise",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "苏美尔",
+      "longer": "苏美尔圆柱印章",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "苏美尔",
+      "longer": "苏美尔文",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "迦太基",
+      "longer": "迦太基人",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    },
+    {
+      "shorter": "金字塔",
+      "longer": "吉萨大金字塔",
+      "scope": "intra_chapter",
+      "shorter_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "longer_chapters": [
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "mechanical_only": true,
+      "note": "纯字符串包含关系，不含语义判断；intra_chapter 项不构成跨章证据",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    }
+  ],
+  "explicit_back_references": [
+    {
+      "doc_id": "2026-mineru-ch02-early-civilizations",
+      "line": 270,
+      "observed_quote": "正如第一章所提到的那样",
+      "target_chapter": "pending_semantic_adjudication",
+      "note": "原文显式回指『第一章』；本登记只记录该回指句存在，不推断所指具体段落、不建立 relation、不做跨章去重裁决",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true
+    }
+  ],
+  "agent_flagged_pairs": [
+    {
+      "id": "XCP-01",
+      "topic": "绳文 / Jomon 与显式跨章回指",
+      "left": {
+        "doc": "2026-mineru-ch01-prehistoric",
+        "line": 106,
+        "quote": "绳文文化"
+      },
+      "right": {
+        "doc": "2026-mineru-ch02-early-civilizations",
+        "line": 270,
+        "quote": "绳文人"
+      },
+      "supporting": [
+        {
+          "doc": "2026-mineru-ch01-prehistoric",
+          "line": 110,
+          "quote": "Jomon"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 270,
+          "quote": "正如第一章所提到的那样"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 270,
+          "quote": "细绳按压到黏土坯上"
+        }
+      ],
+      "note": "L270 原文显式回指第一章；『绳文文化 / 绳文人 / Jomon』是否同一现实对象，以及回指所指具体段落，均未裁决。",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true,
+      "not_a_relation": true,
+      "verified_verbatim": true
+    },
+    {
+      "id": "XCP-02",
+      "topic": "材料分期词汇（石/青铜/铁）",
+      "left": {
+        "doc": "2026-mineru-ch01-prehistoric",
+        "line": 16,
+        "quote": "石头、青铜、铁"
+      },
+      "right": {
+        "doc": "2026-mineru-ch02-early-civilizations",
+        "line": 7,
+        "quote": "青铜和铁"
+      },
+      "supporting": [
+        {
+          "doc": "2026-mineru-ch01-prehistoric",
+          "line": 81,
+          "quote": "三时代系统"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 89,
+          "quote": "铁器时代"
+        }
+      ],
+      "note": "两章共享技术分期词汇族；是否应建同一 term KU、或分属不同对象，待语义裁决。",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true,
+      "not_a_relation": true,
+      "verified_verbatim": true
+    },
+    {
+      "id": "XCP-03",
+      "topic": "文字系统主题群",
+      "left": {
+        "doc": "2026-mineru-ch01-prehistoric",
+        "line": 24,
+        "quote": "书写系统"
+      },
+      "right": {
+        "doc": "2026-mineru-ch02-early-civilizations",
+        "line": 39,
+        "quote": "楔形文字"
+      },
+      "supporting": [
+        {
+          "doc": "2026-mineru-ch01-prehistoric",
+          "line": 128,
+          "quote": "第一个文字系统"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 124,
+          "quote": "音标字母系统"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 134,
+          "quote": "象形文字系统"
+        }
+      ],
+      "note": "同主题但对象不同；按『弱共现不得升格』，不得据此合并或建立 relation。",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true,
+      "not_a_relation": true,
+      "verified_verbatim": true
+    },
+    {
+      "id": "XCP-04",
+      "topic": "陶器 / 陶轮工艺",
+      "left": {
+        "doc": "2026-mineru-ch01-prehistoric",
+        "line": 110,
+        "quote": "陶罐"
+      },
+      "right": {
+        "doc": "2026-mineru-ch02-early-civilizations",
+        "line": 27,
+        "quote": "陶轮"
+      },
+      "supporting": [
+        {
+          "doc": "2026-mineru-ch01-prehistoric",
+          "line": 110,
+          "quote": "装盛器皿"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 140,
+          "quote": "陶轮"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 15,
+          "quote": "彩陶"
+        }
+      ],
+      "note": "器物与工序形态相邻，是否同一 work / procedure 对象待裁决。",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true,
+      "not_a_relation": true,
+      "verified_verbatim": true
+    },
+    {
+      "id": "XCP-05",
+      "topic": "同一书目：Clive Ponting, World History: A New Perspective",
+      "left": {
+        "doc": "2026-mineru-ch01-prehistoric",
+        "line": 130,
+        "quote": "Clive Ponting"
+      },
+      "right": {
+        "doc": "2026-mineru-ch02-early-civilizations",
+        "line": 290,
+        "quote": "克莱夫·庞廷"
+      },
+      "supporting": [
+        {
+          "doc": "2026-mineru-ch01-prehistoric",
+          "line": 130,
+          "quote": "World History: A New Perspective"
+        },
+        {
+          "doc": "2026-mineru-ch01-prehistoric",
+          "line": 139,
+          "quote": "Chatto & Windus, 2000"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 290,
+          "quote": "World History: A New Perspective"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 328,
+          "quote": "Ponting, Clive"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 328,
+          "quote": "Chatto & Windus, 2000"
+        }
+      ],
+      "note": "同一著作在两章出现且 S2 含较完整出版项；但它是本书作者引用的他人著作，不是本书出版信息，不得据此填 citation。",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true,
+      "not_a_relation": true,
+      "verified_verbatim": true
+    },
+    {
+      "id": "XCP-06",
+      "topic": "同一批西文书目：Honour / Stokstad 等",
+      "left": {
+        "doc": "2026-mineru-ch01-prehistoric",
+        "line": 130,
+        "quote": "Hugh Honour"
+      },
+      "right": {
+        "doc": "2026-mineru-ch02-early-civilizations",
+        "line": 304,
+        "quote": "Honour, Hugh and John Fleming"
+      },
+      "supporting": [
+        {
+          "doc": "2026-mineru-ch01-prehistoric",
+          "line": 130,
+          "quote": "Marilyn Stokstad"
+        },
+        {
+          "doc": "2026-mineru-ch01-prehistoric",
+          "line": 135,
+          "quote": "Prentice-Hall, 1995"
+        },
+        {
+          "doc": "2026-mineru-ch01-prehistoric",
+          "line": 145,
+          "quote": "Harry N. Abrams, 1995"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 304,
+          "quote": "Prentice-Hall, 1995"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 334,
+          "quote": "Stokstad, Marilyn"
+        },
+        {
+          "doc": "2026-mineru-ch02-early-civilizations",
+          "line": 334,
+          "quote": "Harry N. Abrams, 1995"
+        }
+      ],
+      "note": "同一批书目在两章重复出现；是否建立 publication KU、如何去重，待语义裁决。",
+      "adjudication_status": "undetermined",
+      "not_a_duplicate_decision": true,
+      "not_a_relation": true,
+      "verified_verbatim": true
+    }
+  ]
+}

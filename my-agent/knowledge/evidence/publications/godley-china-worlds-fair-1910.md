@@ -1,0 +1,10 @@
+# 证据表：China’s World’s Fair of 1910: Lessons from a Forgotten Past
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-godley-china-worlds-fair-1910-001 | units/publications/godley-china-worlds-fair-1910 | title_original | world-design-history-ch15 | L680 | Godley, Michael R. “China’s World’s Fair of 1910: Lessons from a Forgotten Past,” Modern Asian Studies 12, no. 3 (1978). | bibliographic_fact | book_world-design-history | — |
+| evd-godley-china-worlds-fair-1910-002 | units/publications/godley-china-worlds-fair-1910 | publication_type | world-design-history-ch15 | L680 | Godley, Michael R. “China’s World’s Fair of 1910: Lessons from a Forgotten Past,” Modern Asian Studies 12, no. 3 (1978). | entity_identity_only | book_world-design-history | — |
+| evd-godley-china-worlds-fair-1910-003 | units/publications/godley-china-worlds-fair-1910 | chicago_citation | world-design-history-ch15 | L680 | Godley, Michael R. “China’s World’s Fair of 1910: Lessons from a Forgotten Past,” Modern Asian Studies 12, no. 3 (1978). | bibliographic_fact | book_world-design-history | — |
+| evd-godley-china-worlds-fair-1910-004 | units/publications/godley-china-worlds-fair-1910 | bibliographic_boundary | world-design-history-ch15 | L680 | Godley, Michael R. “China’s World’s Fair of 1910: Lessons from a Forgotten Past,” Modern Asian Studies 12, no. 3 (1978). | entity_identity_only | book_world-design-history | — |
+| evd-godley-china-worlds-fair-1910-005 | units/publications/godley-china-worlds-fair-1910 | publisher | world-design-history-ch15 | L680 | Godley, Michael R. “China’s World’s Fair of 1910: Lessons from a Forgotten Past,” Modern Asian Studies 12, no. 3 (1978). | bibliographic_fact | book_world-design-history | — |
+| evd-godley-china-worlds-fair-1910-006 | units/publications/godley-china-worlds-fair-1910 | publication_year | world-design-history-ch15 | L680 | Godley, Michael R. “China’s World’s Fair of 1910: Lessons from a Forgotten Past,” Modern Asian Studies 12, no. 3 (1978). | bibliographic_fact | book_world-design-history | — |

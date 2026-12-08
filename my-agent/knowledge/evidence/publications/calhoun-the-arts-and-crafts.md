@@ -1,0 +1,9 @@
+# 证据表：The Arts and Crafts Movement in New Zealand, 1870—1940: Women Make Their Mark
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-calhoun-the-arts-and-crafts-001 | units/publications/calhoun-the-arts-and-crafts | title_original | world-design-history-ch14 | L688 | Calhoun, Ann. The Arts and Crafts Movement in New Zealand, 1870—1940: Women Make Their Mark. Auckland: Auckland University Press, 2000. | bibliographic_fact | book_world-design-history | — |
+| evd-calhoun-the-arts-and-crafts-002 | units/publications/calhoun-the-arts-and-crafts | publication_type | world-design-history-ch14 | L688 | Calhoun, Ann. The Arts and Crafts Movement in New Zealand, 1870—1940: Women Make Their Mark. Auckland: Auckland University Press, 2000. | entity_identity_only | book_world-design-history | — |
+| evd-calhoun-the-arts-and-crafts-003 | units/publications/calhoun-the-arts-and-crafts | chicago_citation | world-design-history-ch14 | L688 | Calhoun, Ann. The Arts and Crafts Movement in New Zealand, 1870—1940: Women Make Their Mark. Auckland: Auckland University Press, 2000. | bibliographic_fact | book_world-design-history | — |
+| evd-calhoun-the-arts-and-crafts-004 | units/publications/calhoun-the-arts-and-crafts | bibliographic_boundary | world-design-history-ch14 | L688 | Calhoun, Ann. The Arts and Crafts Movement in New Zealand, 1870—1940: Women Make Their Mark. Auckland: Auckland University Press, 2000. | entity_identity_only | book_world-design-history | — |
+| evd-calhoun-the-arts-and-crafts-005 | units/publications/calhoun-the-arts-and-crafts | publisher | world-design-history-ch14 | L688 | Calhoun, Ann. The Arts and Crafts Movement in New Zealand, 1870—1940: Women Make Their Mark. Auckland: Auckland University Press, 2000. | bibliographic_fact | book_world-design-history | — |

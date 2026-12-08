@@ -1,0 +1,325 @@
+{
+  "cards": [
+    {
+      "slug": "phoenicians",
+      "candidate_id": "phoenicians-term",
+      "type": "culture",
+      "title": "腓尼基人（Phoenicians）",
+      "name_en": "Phoenicians",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L95、L102、L124",
+      "location": "第2章，腓尼基，族群与航海段落",
+      "sentence_summary": "腓尼基人是活动于黎巴嫩、叙利亚、以色列部分地区的族群/文化，以航海、贸易、殖民和字母传播著称。",
+      "description_zh": "腓尼基人（Phoenicians）是源文所述活动于黎巴嫩、叙利亚和以色列部分地区的族群/文化，以船员、贸易商和殖民者著称，约公元前1550年起活跃，文化高峰在公元前1200—800年。其主要城市包括比布鲁斯、西顿、泰尔与迦太基，腓尼基字母经商人传播至地中海。[S1，L95、L102、L124]",
+      "description_en": "The Phoenicians are a people/culture described by the source as active in parts of present-day Lebanon, Syria, and Israel, known as sailors, traders, and colonizers. They were active from around 1550 BCE, with a cultural peak in 1200–800 BCE. Their main cities included Byblos, Sidon, Tyre, and Carthage, and the Phoenician alphabet spread across the Mediterranean through their merchants. [S1, L95, L102, L124]",
+      "source_context": "源文在“腓尼基”一节介绍其地理、航海、贸易、殖民、工艺与字母传播；该卡按新增 culture 类型承载。",
+      "gaps": "人口规模、语言、宗教、政治组织与族群边界未载；与腓尼基字母、腓尼基城市等端点须分开。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与腓尼基字母、比布鲁斯/西顿/泰尔等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Phoenicians",
+          "span": "L95",
+          "claim": "该族群的原文名为 Phoenicians。",
+          "scope": "basic_fact",
+          "quote": "腓尼基人（Phoenicians）"
+        },
+        {
+          "name": "term_zh",
+          "value": "腓尼基人",
+          "span": "L95",
+          "claim": "该族群中文名为腓尼基人。",
+          "scope": "basic_fact",
+          "quote": "腓尼基人（Phoenicians）"
+        },
+        {
+          "name": "definition",
+          "value": "源文所述的族群/文化，活动于黎巴嫩、叙利亚和以色列部分地区，以航海、贸易和殖民著称。",
+          "span": "L95",
+          "claim": "腓尼基人活动于黎巴嫩、叙利亚和以色列部分地区，以航海、贸易和殖民著称。",
+          "scope": "source_claim",
+          "quote": "他们占领了西部地区，即如今的黎巴嫩以及叙利亚和以色列部分地区。腓尼基人作为船员、贸易商和殖民者而为人熟知"
+        },
+        {
+          "name": "temporal_scope",
+          "value": "文化高峰约公元前1200—公元前800年；约公元前1550年起活跃。",
+          "span": "L95",
+          "claim": "腓尼基文化高峰在公元前1200—800年。",
+          "scope": "source_claim",
+          "quote": "腓尼基文化的高峰出现于公元前1200年到公元前800年间"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "黎巴嫩、叙利亚和以色列部分地区；北非殖民地。",
+          "span": "L95",
+          "claim": "腓尼基人占领黎巴嫩、叙利亚和以色列部分地区，并有北非殖民地。",
+          "scope": "source_claim",
+          "quote": "即如今的黎巴嫩以及叙利亚和以色列部分地区"
+        },
+        {
+          "name": "characteristics",
+          "value": "船员、贸易商、殖民者；出口雪松、松木、紫色印染布；工艺含金属加工、象牙/木雕、黄金加工。",
+          "span": "L95",
+          "claim": "腓尼基人以航海、贸易和殖民著称，并出口雪松、松木与紫色印染布。",
+          "scope": "source_claim",
+          "quote": "腓尼基人作为船员、贸易商和殖民者而为人熟知"
+        },
+        {
+          "name": "examples",
+          "value": "比布鲁斯、西顿、泰尔、迦太基；叙利亚紫。",
+          "span": "L95",
+          "claim": "主要腓尼基城市包括比布鲁斯、西顿、泰尔与迦太基。",
+          "scope": "basic_fact",
+          "quote": "主要的腓尼基城市有比布鲁斯（Byblos）、西顿（Sidon）、泰尔（Tyre）以及北非部分的殖民地等，其中迦太基人（Carthage）成为主要的商业力量"
+        },
+        {
+          "name": "historical_context",
+          "value": "腓尼基字母经商人传播至整个地中海，促进后续字母系统形成。",
+          "span": "L124",
+          "claim": "腓尼基商人把腓尼基字母传播至整个地中海。",
+          "scope": "source_claim",
+          "quote": "由于腓尼基商人将腓尼基字母传播至整个地中海地区"
+        },
+        {
+          "name": "distinctions",
+          "value": "族群/文化，不是 institution；与腓尼基字母、腓尼基城市分开。",
+          "span": "L95",
+          "claim": "源文把腓尼基人列为民族/人群，不是组织或机构。",
+          "scope": "source_claim",
+          "quote": "定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）"
+        }
+      ]
+    },
+    {
+      "slug": "xia-dynasty",
+      "candidate_id": "xia-dynasty-institution",
+      "type": "polity",
+      "title": "夏朝",
+      "name_en": "Xia dynasty",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L220",
+      "location": "第2章，中国，夏商周与二里头段落",
+      "sentence_summary": "夏朝是传统年表中的中国第一个朝代（公元前2070—1600年），但其存在性有争议。",
+      "description_zh": "夏朝是源文所述传统年表中的中国第一个朝代，年代为公元前2070—1600年，与龙山文化年代重叠。源文同时记载诸多学者对其存在有很大争议，因此该卡把传统年表与争议并列，不把夏朝当作既定事实。[S1，L220]",
+      "description_en": "The Xia is the first dynasty in the traditional chronology given by the source, dated 2070–1600 BCE and overlapping with the Longshan culture. The source also records substantial scholarly dispute over its existence, so the card keeps the traditional chronology and the dispute side by side rather than treating the Xia as settled fact. [S1, L220]",
+      "source_context": "源文在讨论中国第一个朝代与龙山文化年代重叠时提到夏朝，并引述莎拉·艾兰的争议观点。",
+      "gaps": "世系、疆域、行政制度、考古对应关系未载；存在性争议未解决。",
+      "confidence": "low",
+      "conflicts": "传统年表称夏朝为中国第一个朝代；源文同时记载学者对其存在有很大争议。",
+      "relations_note": "暂无正式关系；与二里头文化、龙山文化、莎拉·艾兰等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "夏朝",
+          "span": "L220",
+          "claim": "该政治实体为夏朝。",
+          "scope": "basic_fact",
+          "quote": "中国第一个朝代是公元前2070至公元前1600年的夏朝"
+        },
+        {
+          "name": "name_zh",
+          "value": "夏",
+          "span": "L220",
+          "claim": "该朝代中文名为夏。",
+          "scope": "basic_fact",
+          "quote": "夏朝"
+        },
+        {
+          "name": "polity_type",
+          "value": "传统王朝/政治实体",
+          "span": "L220",
+          "claim": "源文把夏朝称为中国第一个朝代。",
+          "scope": "source_claim",
+          "quote": "中国第一个朝代是公元前2070至公元前1600年的夏朝"
+        },
+        {
+          "name": "active_period",
+          "value": "公元前2070—公元前1600年（传统年表）",
+          "span": "L220",
+          "claim": "传统年表将夏朝定在公元前2070—1600年。",
+          "scope": "source_claim",
+          "quote": "公元前2070至公元前1600年的夏朝"
+        },
+        {
+          "name": "historical_context",
+          "value": "与龙山文化年代重叠；存在性有争议。",
+          "span": "L220",
+          "claim": "夏朝年代与龙山文化重叠，且其存在有争议。",
+          "scope": "source_claim",
+          "quote": "与龙山文化的年代有所重叠。然而，诸多学者如莎拉·艾兰（Sarah Allan）对夏朝的存在还有很大争议"
+        },
+        {
+          "name": "disputed_status",
+          "value": "传统年表与考古证据之间存在争议；不能当作既定事实。",
+          "span": "L220",
+          "claim": "源文明确记载夏朝存在性有很大争议。",
+          "scope": "source_claim",
+          "quote": "诸多学者如莎拉·艾兰（Sarah Allan）对夏朝的存在还有很大争议"
+        },
+        {
+          "name": "research_boundary",
+          "value": "世系、疆域、行政制度与考古对应关系未载。",
+          "span": "L220",
+          "claim": "源文只给传统年代与争议，未给世系、疆域或制度。",
+          "scope": "source_claim",
+          "quote": "中国第一个朝代是公元前2070至公元前1600年的夏朝"
+        }
+      ]
+    },
+    {
+      "slug": "shang-dynasty",
+      "candidate_id": "shang-dynasty-institution",
+      "type": "polity",
+      "title": "商朝",
+      "name_en": "Shang dynasty",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L220、L228、L230",
+      "location": "第2章，中国，商朝与青铜器段落",
+      "sentence_summary": "商朝是公元前1600—1046年的王朝，有宫殿、皇家陵墓、青铜礼器与甲骨文；源文引艾兰观点称其为考古能证实的第一个朝代。",
+      "description_zh": "商朝是源文所述公元前1600—1046年的王朝，城市中有宫殿和皇家陵墓，青铜器制造是核心活动，并出现甲骨文。源文引述莎拉·艾兰的观点，称商朝是考古发现能证实存在的第一个朝代；该归属保留为学者判断。[S1，L220、L228、L230]",
+      "description_en": "The Shang is a dynasty dated 1600–1046 BCE in the source, with palace and royal tomb architecture, bronze casting as a core activity, and oracle-bone writing. The source cites Sarah Allan's view that the Shang is the first dynasty archaeologically attested; this is retained as a scholarly judgment. [S1, L220, L228, L230]",
+      "source_context": "源文在讨论夏商周年代、商朝城市与青铜器时介绍商朝；王朝存在性判断来自艾兰的引述。",
+      "gaps": "世系、疆域、行政制度与具体都城清单未载；甲骨文与青铜器的年代细节需另证。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与二里头文化、二里岗文化、甲骨文、鼎等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "商朝",
+          "span": "L220",
+          "claim": "该政治实体为商朝。",
+          "scope": "basic_fact",
+          "quote": "商朝即夏商周年表工程中推断年代为公元前1600到公元前1046年的时期"
+        },
+        {
+          "name": "name_zh",
+          "value": "商",
+          "span": "L220",
+          "claim": "该朝代中文名为商。",
+          "scope": "basic_fact",
+          "quote": "商朝"
+        },
+        {
+          "name": "polity_type",
+          "value": "王朝/政治实体",
+          "span": "L220",
+          "claim": "源文引艾兰观点称商朝是考古发现能证实存在的第一个朝代。",
+          "scope": "source_claim",
+          "quote": "是考古发现能证实存在的第一个朝代"
+        },
+        {
+          "name": "active_period",
+          "value": "公元前1600—公元前1046年（夏商周年表工程）",
+          "span": "L220",
+          "claim": "夏商周年表工程将商朝定在公元前1600—1046年。",
+          "scope": "source_claim",
+          "quote": "公元前1600到公元前1046年的时期"
+        },
+        {
+          "name": "governing_institutions",
+          "value": "宫殿、皇家陵墓；青铜工坊与礼器生产。",
+          "span": "L228",
+          "claim": "商朝城市中有宫殿和皇家陵墓。",
+          "scope": "source_claim",
+          "quote": "商朝城市中坐落有宫殿和宏伟的皇家陵墓"
+        },
+        {
+          "name": "historical_context",
+          "value": "青铜器制造是商朝文化的核心活动；甲骨文用于占卜与记录。",
+          "span": "L228",
+          "claim": "青铜器制造是商朝文化的核心活动。",
+          "scope": "source_claim",
+          "quote": "制造各式青铜器是商朝文化的核心活动"
+        },
+        {
+          "name": "research_boundary",
+          "value": "世系、疆域、行政制度与具体都城清单未载。",
+          "span": "L228",
+          "claim": "源文只给年代、宫殿/陵墓与青铜器，未给世系、疆域或制度。",
+          "scope": "source_claim",
+          "quote": "与埃及的情况相同，商朝城市中坐落有宫殿和宏伟的皇家陵墓"
+        }
+      ]
+    },
+    {
+      "slug": "zhou-dynasty",
+      "candidate_id": "zhou-dynasty-institution",
+      "type": "polity",
+      "title": "周朝",
+      "name_en": "Zhou dynasty",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L232、L248、L250",
+      "location": "第2章，中国，周朝与手工业段落",
+      "sentence_summary": "周朝（公元前1046—256年）统治中国800余年，是中国历史上最长的朝代；地方政府组织工坊生产。",
+      "description_zh": "周朝是源文所述公元前1046—256年统治中国800余年的王朝，被称为中国历史上最长的朝代。周代地方政府提供原材料和工坊空间，统一调度生产；末期战国时代科技与知识文化生活繁荣。[S1，L232、L248、L250]",
+      "description_en": "The Zhou is a dynasty dated 1046–256 BCE that ruled China for over 800 years, described by the source as the longest dynasty in Chinese history. Local government provided raw materials and workshop space and coordinated production; in the late Zhou/Warring States period, technical and intellectual life flourished. [S1, L232, L248, L250]",
+      "source_context": "源文在讨论周代青铜器、手工业与诸子思想时介绍周朝；《考工记》与官府工坊语境同段出现。",
+      "gaps": "世系、疆域、行政制度与具体都城清单未载；周代分期需另证。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与《考工记》、鼎、范铸法等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "周朝",
+          "span": "L232",
+          "claim": "该政治实体为周朝。",
+          "scope": "basic_fact",
+          "quote": "周朝（公元前1046—公元前256年）统治中国800余年"
+        },
+        {
+          "name": "name_zh",
+          "value": "周",
+          "span": "L232",
+          "claim": "该朝代中文名为周。",
+          "scope": "basic_fact",
+          "quote": "周朝"
+        },
+        {
+          "name": "polity_type",
+          "value": "王朝/政治实体",
+          "span": "L232",
+          "claim": "源文称周朝是中国历史上最长的朝代。",
+          "scope": "source_claim",
+          "quote": "是中国历史上最长的朝代"
+        },
+        {
+          "name": "active_period",
+          "value": "公元前1046—公元前256年",
+          "span": "L232",
+          "claim": "周朝存在于公元前1046—256年。",
+          "scope": "source_claim",
+          "quote": "周朝（公元前1046—公元前256年）统治中国800余年"
+        },
+        {
+          "name": "governing_institutions",
+          "value": "地方政府提供原材料和工坊空间，统一调度生产；战车等项目需多工种合作。",
+          "span": "L248",
+          "claim": "周代地方政府提供原材料和工坊空间，统一调度生产。",
+          "scope": "source_claim",
+          "quote": "地方政府提供了原材料和工坊空间，对生产管理进行了统一调度"
+        },
+        {
+          "name": "historical_context",
+          "value": "中国历史上最长的朝代；末期战国时代科技与知识文化生活繁荣。",
+          "span": "L250",
+          "claim": "周代末期战国时代科技与知识文化生活繁荣。",
+          "scope": "source_claim",
+          "quote": "周代末期，即战国时代，科技和知识文化生活繁荣兴盛"
+        },
+        {
+          "name": "research_boundary",
+          "value": "世系、疆域、行政制度与具体都城清单未载。",
+          "span": "L232",
+          "claim": "源文只给年代、统治时长与工坊管理，未给世系、疆域或制度。",
+          "scope": "source_claim",
+          "quote": "周朝（公元前1046—公元前256年）统治中国800余年"
+        }
+      ]
+    }
+  ]
+}

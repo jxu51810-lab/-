@@ -1,0 +1,638 @@
+{
+  "schema_version": 1,
+  "source": "../知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+  "field_policy": "类型专有字段是内容提示而非统一必填项。只填写有来源支持且适用的内容；不得生成事实。未列入本表不构成删除既有字段或证据的理由。",
+  "required_metadata": [
+    "title",
+    "name_en",
+    "type",
+    "sources",
+    "created",
+    "updated",
+    "confidence",
+    "consensus",
+    "source_count",
+    "last_verified",
+    "review_due",
+    "version"
+  ],
+  "metadata_enums": {
+    "type": [
+      "person",
+      "institution",
+      "place",
+      "work",
+      "publication",
+      "term",
+      "procedure",
+      "event",
+      "culture",
+      "polity"
+    ],
+    "confidence": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "consensus": [
+      "tentative",
+      "confirmed",
+      "disputed"
+    ],
+    "evidence_status": [
+      "unverified",
+      "source_backed",
+      "partially_verified",
+      "externally_verified",
+      "model_supported"
+    ],
+    "verification_level": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7"
+    ]
+  },
+  "optional_metadata": [
+    "sub_type",
+    "tags",
+    "disambiguation",
+    "doc_id",
+    "name_original",
+    "language_original",
+    "script_original",
+    "name_latinized",
+    "name_ascii",
+    "name_zh",
+    "aliases",
+    "authority_sources",
+    "translation_status",
+    "translation_note",
+    "evidence_status",
+    "verification_level",
+    "verification_methods",
+    "primary_domain",
+    "secondary_domains",
+    "primary_dimension",
+    "secondary_dimensions",
+    "primary_theme",
+    "secondary_themes",
+    "role_in_theme",
+    "topic_memberships",
+    "hierarchy_scope_note",
+    "relations",
+    "weak_associations",
+    "related",
+    "conflicts"
+  ],
+  "source_record_fields": [
+    "sources[].citation",
+    "sources[].location",
+    "sources[].url",
+    "sources[].sentence_summary",
+    "sources[].original_quotes",
+    "sources[].original_quotes[].source_span",
+    "sources[].original_quotes[].text",
+    "sources[].evidence_ref.doc_id",
+    "sources[].evidence_ref.source_file",
+    "sources[].evidence_ref.chapter_id",
+    "sources[].evidence_ref.chunk_id",
+    "sources[].evidence_ref.line_start",
+    "sources[].evidence_ref.line_end",
+    "sources[].evidence_ref.source_span",
+    "sources[].evidence_ref.source_file_status"
+  ],
+  "domain_extensions": [
+    {
+      "type": "culture",
+      "status": "provisional",
+      "approved": "2026-12-03",
+      "reason": "八类无法承载族群/文化；腓尼基人等对象需要独立类型。"
+    },
+    {
+      "type": "polity",
+      "status": "provisional",
+      "approved": "2026-12-03",
+      "reason": "八类无法承载王朝/政治实体；夏、商、周等对象需要独立类型。"
+    }
+  ],
+  "types": {
+    "person": {
+      "label_zh": "人物",
+      "content_focus": "生平、职责、贡献与接收史",
+      "fields": [
+        "name_original",
+        "aliases",
+        "birth_death",
+        "birthplace",
+        "deathplace",
+        "nationality",
+        "occupation",
+        "period",
+        "domain",
+        "education",
+        "associated_institutions",
+        "contribution_scope",
+        "major_contributions",
+        "representative_works",
+        "key_publications",
+        "education_and_associations",
+        "awards",
+        "influenced_by",
+        "influences",
+        "family",
+        "research_boundary"
+      ],
+      "conditional_or_legacy_fields": [
+        "key_works",
+        "business_practice",
+        "critiques",
+        "death_date",
+        "birth_date"
+      ]
+    },
+    "institution": {
+      "label_zh": "机构",
+      "content_focus": "组织身份、存续、职能、收藏或生产活动",
+      "fields": [
+        "official_name",
+        "name_zh",
+        "institution_type",
+        "parent_institution",
+        "location",
+        "active_period",
+        "founding_year",
+        "functions",
+        "collections",
+        "representative_holdings",
+        "catalogue_identifiers",
+        "publishing_roles",
+        "access_conditions",
+        "digital_access",
+        "associated_persons",
+        "associated_works",
+        "preservation_role",
+        "geographic_boundary",
+        "academic_significance"
+      ],
+      "conditional_or_legacy_fields": [
+        "associated_publications",
+        "business_practice",
+        "location_coords",
+        "period_active",
+        "products",
+        "aliases",
+        "historical_context",
+        "research_boundary",
+        "result",
+        "critiques"
+      ]
+    },
+    "place": {
+      "label_zh": "地点",
+      "content_focus": "空间身份、不同年代的范围、行政背景及地域联系",
+      "fields": [
+        "modern_name",
+        "historical_names",
+        "place_type",
+        "country",
+        "coordinates",
+        "spatial_scope",
+        "administrative_context",
+        "subregions",
+        "historical_context",
+        "period_active",
+        "related_events",
+        "associated_persons",
+        "associated_works",
+        "data_context",
+        "map_boundary",
+        "academic_significance"
+      ],
+      "conditional_or_legacy_fields": [
+        "location_coords",
+        "associated_cases",
+        "research_boundary"
+      ]
+    },
+    "work": {
+      "label_zh": "作品",
+      "content_focus": "特定作品的创作者、日期、材料、形制、视觉编码、表现内容及理解方式",
+      "fields": [
+        "title_original",
+        "aliases",
+        "creator",
+        "commissioner",
+        "date",
+        "year",
+        "material_medium",
+        "dimensions",
+        "mass",
+        "format",
+        "collection",
+        "current_location",
+        "image_assets",
+        "visual_features",
+        "encoding",
+        "depicted_subject",
+        "intended_audience",
+        "cultural_context",
+        "design_analysis",
+        "academic_significance",
+        "critiques",
+        "instance_boundary"
+      ],
+      "conditional_or_legacy_fields": [
+        "medium",
+        "technical_specification",
+        "core_arguments",
+        "key_dates"
+      ]
+    },
+    "publication": {
+      "label_zh": "出版物",
+      "content_focus": "书目身份与内容，包括出版责任、版本、论述或图版、方法与接收",
+      "fields": [
+        "publication_type",
+        "title_original",
+        "author",
+        "editor",
+        "publisher",
+        "publication_place",
+        "publication_year",
+        "edition",
+        "language",
+        "volume_issue",
+        "pages",
+        "doi",
+        "isbn",
+        "worldcat",
+        "archive_url",
+        "contents",
+        "core_arguments",
+        "methodology",
+        "key_concepts_introduced",
+        "impact",
+        "citation_count",
+        "related_ku",
+        "chicago_citation",
+        "apa_citation",
+        "bibliographic_boundary",
+        "chapter_contributor"
+      ],
+      "conditional_or_legacy_fields": [
+        "journal",
+        "year",
+        "aliases",
+        "historical_context",
+        "technical_specification",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "field_extensions": [
+        {
+          "name": "technical_specification",
+          "types_applied": [
+            "term",
+            "work",
+            "publication"
+          ],
+          "added": "2026-12-07",
+          "chapter": "ch13",
+          "reason": "第13章三张出版物卡（golden-hills-news、kawkab-amrika、harpers-illuminated-bible）需承载印制工艺信息（毛笔书写后平版复制、阿拉伯字体因苏丹禁运只能来自奥斯曼、1,600幅历史版画与54次印数），现有 publication 字段（contents/impact/bibliographic_boundary）均装不下；沿用 term/work 同名扩展的语义，按类型限定放行，跨类型误用照样报错。"
+        }
+      ]
+    },
+    "term": {
+      "label_zh": "术语",
+      "content_focus": "概念定义、必要特征、使用范围、沿革、近邻概念和实例",
+      "fields": [
+        "term_original",
+        "term_original_language",
+        "term_zh",
+        "academic_translation_status",
+        "definition",
+        "scope_note",
+        "domain",
+        "characteristics",
+        "proposed_by",
+        "proposed_period",
+        "broader_terms",
+        "narrower_terms",
+        "related_terms",
+        "distinctions",
+        "examples",
+        "applications",
+        "theoretical_lineage",
+        "critiques",
+        "historical_context",
+        "reading_method",
+        "source_interpretation"
+      ],
+      "conditional_or_legacy_fields": [
+        "term_zh_variants",
+        "avoid_translations",
+        "preferred_translation_note",
+        "technical_specification",
+        "research_boundary"
+      ]
+    },
+    "procedure": {
+      "label_zh": "规程",
+      "content_focus": "怎样做、为何有效、得到什么、有什么条件和限制",
+      "fields": [
+        "action_name",
+        "name_en",
+        "term_zh",
+        "period_developed",
+        "developed_by",
+        "inputs",
+        "materials_used",
+        "process_steps",
+        "step_attribution",
+        "outputs",
+        "operating_mechanism",
+        "constraints",
+        "quality_checks",
+        "roles",
+        "example_works",
+        "predecessor_procedures",
+        "successor_procedures",
+        "historical_context",
+        "significance"
+      ],
+      "conditional_or_legacy_fields": [
+        "steps",
+        "predecessor_techniques",
+        "successor_techniques",
+        "definition",
+        "key_dates",
+        "visual_features"
+      ]
+    },
+    "event": {
+      "label_zh": "事件",
+      "content_focus": "时间、地点、参与者、原因、过程与结果",
+      "fields": [
+        "event_original",
+        "date_range",
+        "location",
+        "participants",
+        "participant_roles",
+        "cause",
+        "process",
+        "key_dates",
+        "inputs",
+        "associated_works",
+        "associated_publications",
+        "outputs",
+        "result",
+        "outcome_boundary",
+        "source_basis",
+        "causation_boundary",
+        "academic_significance"
+      ],
+      "conditional_or_legacy_fields": [
+        "date",
+        "key_participants",
+        "outcome",
+        "aliases",
+        "historical_context"
+      ]
+    },
+    "culture": {
+      "label_zh": "文化/族群",
+      "content_focus": "共享实践、语言、地域、迁徙与身份边界",
+      "fields": [
+        "name_original",
+        "term_zh",
+        "definition",
+        "scope_note",
+        "temporal_scope",
+        "geographic_scope",
+        "characteristics",
+        "examples",
+        "historical_context",
+        "distinctions",
+        "research_boundary"
+      ],
+      "conditional_or_legacy_fields": [
+        "aliases",
+        "period"
+      ]
+    },
+    "polity": {
+      "label_zh": "政治实体/王朝",
+      "content_focus": "统治实体、存续、领土、制度、统治者与争议",
+      "fields": [
+        "official_name",
+        "name_zh",
+        "polity_type",
+        "active_period",
+        "territory",
+        "governing_institutions",
+        "rulers",
+        "functions",
+        "historical_context",
+        "disputed_status",
+        "research_boundary"
+      ],
+      "conditional_or_legacy_fields": [
+        "period_active",
+        "location"
+      ]
+    }
+  },
+  "field_extensions": [
+    {
+      "field": "technical_specification",
+      "types": [
+        "term",
+        "work"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-05",
+      "reason": "第 8 章以机器与印刷设备为词条（蒸汽滚筒机、轧棉机、斯坦霍普机、木刻活字、克莱蒙特号），性能与动力参数在 term/work 已有字段里无处安放：characteristics/design_analysis 已承载结构原理，historical_context 已承载社会影响。塞进 critiques（批评）会把「每小时一千份」标成「批评」，属失真。",
+      "used_in": [
+        "ch8"
+      ]
+    },
+    {
+      "field": "business_practice",
+      "types": [
+        "person",
+        "institution"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-05",
+      "reason": "第 8 章出现「生产组织与销售方式」这一类事实（韦奇伍德与麦克尔米克的陈列室、产品目录、保单、信用拓展；丹豪瑟工厂只做厂主自己设计的家具），既非 major_contributions（做成了什么），也非 influences（影响了谁）。",
+      "used_in": [
+        "ch8"
+      ]
+    },
+    {
+      "field": "products",
+      "types": [
+        "institution"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-05",
+      "reason": "机构的产品/产出清单（塞佛尔的小雕像与西餐具、帝国瓷器厂的餐具与鼻烟壶、史蒂芬孙公司为铁路公司制的八台机车）既不是 functions（职能），更不能落进 collections——collections 是 CC-01 监视的「收藏」，把工厂产品登记成收藏是失真。",
+      "used_in": [
+        "ch8"
+      ]
+    },
+    {
+      "field": "critiques",
+      "types": [
+        "person"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-05",
+      "reason": "第 9 章对人物有「当时/市场如何评价其作品」这一类事实（源文称朱尔斯·谢雷的设计为「蹩脚设计」，但在伦敦更为流行）。person 的 influences（影响了谁）、contribution_scope（贡献范围）都装不下「被评价」；塞进 influences 会把「设计蹩脚却更畅销」写成「影响了某人」，属失真。",
+      "used_in": [
+        "ch9"
+      ]
+    },
+    {
+      "field": "aliases",
+      "types": [
+        "institution"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-05",
+      "reason": "机构同样存在「曾用名—现名」事实（南肯辛顿博物馆初名产品博物馆，1857 年改称，后又改称维多利亚和阿尔伯特博物馆）。schema 原本只给 person 配了 aliases，institution 只能塞进 official_name，会把三个不同时期的名称压成一个「正式名」。",
+      "used_in": [
+        "ch9"
+      ]
+    },
+    {
+      "field": "historical_context",
+      "types": [
+        "institution"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-06",
+      "reason": "机构的「成立契机」这一类事实（艺术协会因 1891 年布鲁塞尔展激发而成立）在 institution 的注册字段里无处安放。第 8 章遇到同类名字时是往 academic_significance / functions 归，那是因为那些机构另有可写的职能；本章这条的全部内容就是成立契机，归进 academic_significance 会把源文从未声称的「学术意义」写进卡片，归进 active_period 又会把「契机」写成「存续期」。旁证：schema 本已给 event / polity 配 historical_context，语义一致，不新造词。",
+      "used_in": [
+        "ch10"
+      ]
+    },
+    {
+      "field": "aliases",
+      "types": [
+        "event"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-06",
+      "reason": "事件同样存在同章异名事实（第 12 章 L37 作「艺术品」、L292 作「应用艺术展」，同指 L'Oeuvre Artistique）。event 的注册字段只有 event_original 承载原文名，中文异名无处安放；归进 source_basis 或 outcome_boundary 会把「名称差异」写成「依据／结果」。旁证：schema 已给 person / work / institution / culture 配 aliases，语义一致，不新造词。",
+      "used_in": [
+        "ch12"
+      ]
+    },
+    {
+      "field": "aliases",
+      "types": [
+        "publication"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-06",
+      "reason": "出版物同样存在同章异译事实（第 12 章《今天和明天》Van Nu en Straks 在 L92 与 L334 分别译作两个不同中文名）。publication 注册字段只有 title_original 承载原文题名，中文异名无处安放；塞进 bibliographic_boundary 会把「名称差异」写成「著录缺口」。旁证：schema 已给 person / work / institution / culture / event 配 aliases，语义一致，不新造词。",
+      "used_in": [
+        "ch12"
+      ]
+    },
+    {
+      "field": "historical_context",
+      "types": [
+        "publication"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-06",
+      "reason": "出版物的「跨国并置定位」这一类事实（第 12 章德国段把《凡·努·恩·斯塔克斯》与《潘》《沃·萨克鲁》并列为其他国家的小型文学杂志）在 publication 的注册字段里无处安放：impact 会写成该刊自身的影响，related_ku 是知识元引用而非叙述。旁证：schema 本已给 event / polity / institution 配 historical_context，语义一致，不新造词。",
+      "used_in": [
+        "ch12"
+      ]
+    },
+    {
+      "field": "research_boundary",
+      "types": [
+        "institution",
+        "place",
+        "term"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-06",
+      "reason": "机构、地点与术语的「源文缺口／编辑处置说明」需要带逐字引文锚点落在证据层（第 12 章：凡·韦斯林公司 L276 另作「艺术商店」、工业艺术学院未给创建年份、V.A.N.K. 缩写未展开、荷属东印度与爪哇未给行政范围、代尔夫特色拉油未给生产商与年代）。这些类型的注册字段里无处安放：塞进 academic_significance 会把源文从未声称的「学术意义」写进卡片，塞进 data_context 会把「缺口」写成「数据语境」，只写卡级 gaps 又会丢掉证据行锚点。旁证：schema 已给 person / culture / polity 配 research_boundary，语义一致，不新造词。",
+      "used_in": [
+        "ch12"
+      ]
+    },
+    {
+      "field": "historical_context",
+      "types": [
+        "event"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-07",
+      "reason": "第 14 章三张博览会类事件卡（悉尼国际博览会、墨尔本百年博览会、新西兰南海岸博览会——event 类型现有 date/key_participants/outcome 之外，还有「本章在展览史序列中的位置」这一类背景事实，无处安放；institution/publication 已有同名字段先例。"
+    },
+    {
+      "field": "result",
+      "types": [
+        "institution"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-07",
+      "reason": "第 14 章殖民工业委员会等机构卡有「结果如何」（活动成效、是否达成目标）这一类事实，outcome 是 event 专属字段，institution 无处安放。"
+    },
+    {
+      "field": "critiques",
+      "types": [
+        "institution"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-07",
+      "reason": "第 14 章斯库拉与奇泽姆等商行卡有「当时如何评价其产品/经营」这一类事实；critiques 原只批给 person（第 9 章），机构侧同语义无处安放。"
+    },
+    {
+      "field": "definition",
+      "types": [
+        "procedure"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-07",
+      "reason": "第 14 章毛利印刷、冻肉出口等 procedure 卡需先「定义该流程是什么」（现有 steps 只给操作步骤，无定义位）。"
+    },
+    {
+      "field": "key_dates",
+      "types": [
+        "procedure"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-07",
+      "reason": "第 14 章冻肉出口等 procedure 卡有里程碑年份序列（首航 1882 等），key_dates 是 person/event 已有字段名，procedure 侧无处安放。"
+    },
+    {
+      "field": "core_arguments",
+      "types": [
+        "work"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-07",
+      "reason": "第 14 章吕西安·亨利的《澳大利亚艺术》文稿（work）有核心论点归纳，现有 work 字段（medium/technical_specification 等）无处安放论证性内容。"
+    },
+    {
+      "field": "visual_features",
+      "types": [
+        "publication"
+      ],
+      "status": "provisional",
+      "approved": "2026-12-07",
+      "reason": "第 14 章《新西兰图示女性期刊》等 publication 卡有版面/插图特征描述，publication 无 visual 字段。"
+    }
+  ]
+}

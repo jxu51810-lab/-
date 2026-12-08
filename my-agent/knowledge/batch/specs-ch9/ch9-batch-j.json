@@ -1,0 +1,1157 @@
+{
+  "batch": "ch9-J",
+  "cards": [
+    {
+      "slug": "from-gothic-revival-to-functional-form",
+      "candidate_id": "from-gothic-revival-to-functional-form-publication",
+      "type": "publication",
+      "title": "《从哥特式复兴到功能形式》",
+      "name_en": "From Gothic Revival to Functional Form: A Study in Victorian Theories of Design",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L286、L310",
+      "location": "第9章，`## 文献综述`首段；`## 著作`书目",
+      "sentence_summary": "波耶 1957 年的专著，被视为研究维多利亚时期设计理论的经典与开创之作。",
+      "description_zh": "《从哥特式复兴到功能形式：维多利亚时期设计理论研究》（From Gothic Revival to Functional Form: A Study in Victorian Theories of Design）是奥尔夫·波耶（Alf Bøe）的著作，1957 年由奥斯陆大学出版社与牛津 Basil Blackwell 出版。源文说「奥尔夫·波耶是第一位研究这段历史的专家」，此书「已经成为经典著作」，其后的修正研究多发端于此。[S1，L286、L310]",
+      "description_en": "Alf Bøe's 1957 study, published by Oslo University Press and Basil Blackwell, is described as the first work by a specialist in this field and now a classic from which later revisionist research started.",
+      "source_context": "该书是文献综述的第一部，源文用它标定研究史的起点。",
+      "gaps": "源文未给篇幅、章节结构与具体论点；「经典著作」是源文的评价，未给学界引用数据。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "学术专著",
+          "span": "L286",
+          "claim": "源文称其为「经典著作」。",
+          "scope": "interpretive_claim",
+          "quote": "已经成为经典著作"
+        },
+        {
+          "name": "title_original",
+          "value": "《从哥特式复兴到功能形式：维多利亚时期设计理论研究》（From Gothic Revival to Functional Form: A Study in Victorian Theories of Design）",
+          "span": "L286",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《从哥特式复兴到功能形式：维多利亚时期设计理论研究》（From Gothic Revival to Functional Form: A Study in Victorian Theories of Design）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1957 年",
+          "span": "L310",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Oslo University Press, and Oxford: Basil Blackwell, 1957."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Bøe, Alf. From Gothic Revival to Functional Form: A Study in Victorian Theories of Design. Oslo: Oslo University Press, and Oxford: Basil Blackwell, 1957.",
+          "span": "L310",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Bøe, Alf. From Gothic Revival to Functional Form: A Study in Victorian Theories of Design."
+        },
+        {
+          "name": "core_arguments",
+          "value": "以维多利亚时期设计理论为对象，从哥特复兴讲到功能形式",
+          "span": "L286",
+          "claim": "源文以书名与「经典著作」概括其内容。",
+          "scope": "interpretive_claim",
+          "quote": "奥尔夫·波耶（Alf Bøe）是第一位研究这段历史的专家"
+        }
+      ]
+    },
+    {
+      "slug": "pioneers-of-modern-design",
+      "candidate_id": "pioneers-of-modern-design-publication",
+      "type": "publication",
+      "title": "《现代设计的先驱们》",
+      "name_en": "Pioneers of Modern Design from William Morris to Walter Gropius",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L286、L438",
+      "location": "第9章，`## 文献综述`首段；`## 著作`书目",
+      "sentence_summary": "佩夫斯纳的叙述体文献，从首届世博会写到德国早期现代建筑，是研究维多利亚设计不可或缺之作，但在当代引起不少争议。",
+      "description_zh": "《现代设计的先驱们——从威廉·莫里斯到沃尔特·格罗皮乌斯》（Pioneers of Modern Design from William Morris to Walter Gropius）是佩夫斯纳的著作，1975 年由 Harmondsworth 的 Penguin 出版。源文说它是「一本叙述体文献，记叙了从首届世界博览会到德国早期现代建筑的历史，但是这本书在当代引起了不少争议」。[S1，L286、L438]",
+      "description_en": "Pevsner's Pioneers of Modern Design (Penguin, 1975) is a narrative account from the first world's fair to early German modern architecture; the source notes it is indispensable yet much disputed today.",
+      "source_context": "该书是文献综述中被同时标为「不可或缺」与「有争议」的一本。",
+      "gaps": "源文未给初版年份（1936/1949 两说源文不载）、篇幅与争议的具体内容。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "叙述体设计史专著",
+          "span": "L286",
+          "claim": "源文自述其体裁。",
+          "scope": "source_claim",
+          "quote": "是一本叙述体文献"
+        },
+        {
+          "name": "title_original",
+          "value": "《现代设计的先驱们——从威廉·莫里斯到沃尔特·格罗皮乌斯》（Pioneers of Modern Design from William Morris to Walter Gropius）",
+          "span": "L286",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《现代设计的先驱们——从威廉·莫里斯到沃尔特·格罗皮乌斯》（Pioneers of Modern Design from William Morris to Walter Gropius）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1975 年",
+          "span": "L438",
+          "claim": "书目条目给出该版年份。",
+          "scope": "bibliographic_fact",
+          "quote": "Harmondsworth: Penguin, 1975."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Pevsner, Nikolaus. Pioneers of Modern Design from William Morris to Walter Gropius. Harmondsworth: Penguin, 1975.",
+          "span": "L438",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Pioneers of Modern Design from William Morris to Walter Gropius. Harmondsworth: Penguin, 1975."
+        },
+        {
+          "name": "core_arguments",
+          "value": "以首届世博会到德国早期现代建筑为叙述线索",
+          "span": "L286",
+          "claim": "源文给出叙述范围。",
+          "scope": "source_claim",
+          "quote": "记叙了从首届世界博览会到德国早期现代建筑的历史"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文同时称其「不可或缺」与「在当代引起了不少争议」",
+          "span": "L286",
+          "claim": "两种评价并存，不得只取一面。",
+          "scope": "interpretive_claim",
+          "quote": "但是这本书在当代引起了不少争议"
+        }
+      ]
+    },
+    {
+      "slug": "high-victorian-design",
+      "candidate_id": "high-victorian-design-publication",
+      "type": "publication",
+      "title": "《高质量的维多利亚时期设计》",
+      "name_en": "High Victorian Design: A Study of the Exhibits of 1851",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L286、L290、L420",
+      "location": "第9章，`## 文献综述`首段（书名跨行，L286 末至 L290 首）；`## 著作`书目",
+      "sentence_summary": "佩夫斯纳对 1851 年博览会参展作品的研究，1951 年由伦敦 Architectural Press 出版，是本书的重要参考之一。",
+      "description_zh": "《高质量的维多利亚时期设计：1851年博览会研究》（High Victorian Design: A Study of the Exhibits of 1851）是佩夫斯纳研究维多利亚时期的著作之一，1951 年由伦敦的 Architectural Press 出版。源文说「佩夫斯纳研究维多利亚时期的著作为本文提供了很多有用的参考」，并把它与《十九世纪建筑学作家介绍》并列。[S1，L286、L290、L420]",
+      "description_en": "Pevsner's study of the 1851 exhibits (Architectural Press, 1951) is one of the works the source says provided useful reference for this chapter.",
+      "source_context": "该书与《十九世纪建筑学作家介绍》同属佩夫斯纳的「有用参考」。",
+      "gaps": "源文未给篇幅与具体论点；书名在 L286 末被切断，后半在 L290 首，引用时须靠两行拼接。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "专题研究",
+          "span": "L290",
+          "claim": "源文以「研究」表明体裁。",
+          "scope": "interpretive_claim",
+          "quote": "A Study of the Exhibits of 1851"
+        },
+        {
+          "name": "title_original",
+          "value": "《高质量的维多利亚时期设计：1851年博览会研究》（High Victorian Design: A Study of the Exhibits of 1851）",
+          "span": "L286",
+          "claim": "源文给出中英文书名（英文跨行）。",
+          "scope": "bibliographic_fact",
+          "quote": "《高质量的维多利亚时期设计：1851年博览会研究》（High Victorian Design:"
+        },
+        {
+          "name": "publication_year",
+          "value": "1951 年",
+          "span": "L420",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "London: Architectural Press, 1951."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Pevsner, Nikolaus. High Victorian Design: A Study of the Exhibits of 1851. London: Architectural Press, 1951.",
+          "span": "L420",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Pevsner, Nikolaus. High Victorian Design: A Study of the Exhibits of 1851."
+        },
+        {
+          "name": "impact",
+          "value": "与《十九世纪建筑学作家介绍》同为本文的有用参考",
+          "span": "L286",
+          "claim": "源文自述其参考作用。",
+          "scope": "source_claim",
+          "quote": "佩夫斯纳研究维多利亚时期的著作为本文提供了很多有用的参考"
+        }
+      ]
+    },
+    {
+      "slug": "some-architectural-writers-of-the-nineteenth-century",
+      "candidate_id": "some-architectural-writers-of-the-nineteenth-century-publication",
+      "type": "publication",
+      "title": "《十九世纪建筑学作家介绍》",
+      "name_en": "Some Architectural Writers of the Nineteenth Century",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L426",
+      "location": "第9章，`## 文献综述`第二段；`## 著作`书目",
+      "sentence_summary": "佩夫斯纳 1972 年的著作，牛津 Clarendon Press 出版，与《高质量的维多利亚时期设计》同为本文参考。",
+      "description_zh": "《十九世纪建筑学作家介绍》（Some Architectural Writers of the Nineteenth Century）是佩夫斯纳的著作，1972 年由牛津的 Clarendon Press 出版。源文把它列入「佩夫斯纳研究维多利亚时期的著作」。[S1，L290、L426]",
+      "description_en": "Pevsner's Some Architectural Writers of the Nineteenth Century (Clarendon Press, 1972) is listed among his Victorian studies used by the source.",
+      "source_context": "该书补足了佩夫斯纳著作中「建筑写作」这一面。",
+      "gaps": "源文未给篇幅、所论作家名单与具体论点。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "建筑史专著",
+          "span": "L290",
+          "claim": "源文以书名表明对象。",
+          "scope": "interpretive_claim",
+          "quote": "《十九世纪建筑学作家介绍》"
+        },
+        {
+          "name": "title_original",
+          "value": "《十九世纪建筑学作家介绍》（Some Architectural Writers of the Nineteenth Century）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《十九世纪建筑学作家介绍》（Some Architectural Writers of the Nineteenth Century）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1972 年",
+          "span": "L426",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Oxford: Clarendon Press, 1972."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Pevsner, Nikolaus. Some Architectural Writers of the Nineteenth Century. Oxford: Clarendon Press, 1972.",
+          "span": "L426",
+          "claim": "书目条目即引文（作者名承上条）。",
+          "scope": "bibliographic_fact",
+          "quote": "Some Architectural Writers of the Nineteenth Century. Oxford: Clarendon Press, 1972."
+        }
+      ]
+    },
+    {
+      "slug": "academies-of-art-past-and-present",
+      "candidate_id": "academies-of-art-past-and-present-publication",
+      "type": "publication",
+      "title": "《前期和当代艺术学院》",
+      "name_en": "Academies of Art Past and Present",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L432",
+      "location": "第9章，`## 文献综述`第二段；`## 著作`书目",
+      "sentence_summary": "佩夫斯纳 1973 年的著作，纽约 Da Capo Press 出版；与贝尔《设计学校》并列为审视早期英国设计教育的开创性研究。",
+      "description_zh": "《前期和当代艺术学院》（Academies of Art Past and Present）是佩夫斯纳的著作，1973 年由纽约的 Da Capo Press 出版。源文把它与昆汀·贝尔的《设计学校》并称「这两本开创性的研究著作」，其中部分章节「审视了早期英国设计教育情况」。[S1，L290、L432]",
+      "description_en": "Pevsner's Academies of Art Past and Present (Da Capo, 1973) is paired with Bell's Schools of Design as pioneering studies whose chapters examine early British design education.",
+      "source_context": "该书是文献综述中唯一直接讨论「学院」制度的著作。",
+      "gaps": "源文未给初版年份（1940）、篇幅与具体章节；「部分章节」未指明是哪几章。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "艺术制度史专著",
+          "span": "L290",
+          "claim": "源文称其为「开创性的研究著作」。",
+          "scope": "interpretive_claim",
+          "quote": "这两本开创性的研究著作"
+        },
+        {
+          "name": "title_original",
+          "value": "《前期和当代艺术学院》（Academies of Art Past and Present）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "佩夫斯纳的《前期和当代艺术学院》（Academies of Art Past and Present）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1973 年",
+          "span": "L432",
+          "claim": "书目条目给出该版年份。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: Da Capo Press, 1973."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Pevsner, Nikolaus. Academies of Art Past and Present. New York: Da Capo Press, 1973.",
+          "span": "L432",
+          "claim": "书目条目即引文（作者名承上条）。",
+          "scope": "bibliographic_fact",
+          "quote": "Academies of Art Past and Present. New York: Da Capo Press, 1973."
+        },
+        {
+          "name": "core_arguments",
+          "value": "部分章节审视早期英国设计教育情况",
+          "span": "L290",
+          "claim": "源文给出其相关章节的作用。",
+          "scope": "source_claim",
+          "quote": "审视了早期英国设计教育情况"
+        }
+      ]
+    },
+    {
+      "slug": "great-exhibition-a-nation-on-display",
+      "candidate_id": "great-exhibition-a-nation-on-display-publication",
+      "type": "publication",
+      "title": "《1851 年万国博览会：一个国家的展示》",
+      "name_en": "The Great Exhibition of 1851: A Nation on Display",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L298",
+      "location": "第9章，`## 文献综述`第二段；`## 著作`书目",
+      "sentence_summary": "奥尔巴赫 1999 年的研究，耶鲁大学出版社出版，对世博会与维多利亚设计界持更深入的批评态度。",
+      "description_zh": "《1851年万国博览会：一个国家的展示》（The Great Exhibition of 1851: A Nation on Display）是杰弗里·A. 奥尔巴赫（Jeffrey A. Auerbach）的著作，1999 年由 New Haven 与 London 的 Yale University Press 出版。源文把它与佩伯里克的文集并列为「对于世界博览会和维多利亚时期总体的设计界持有更为深入的批评态度」的研究。[S1，L290、L298]",
+      "description_en": "Auerbach's 1999 book (Yale University Press) is grouped with Purbrick's essays as research taking a more critical view of the exhibition and Victorian design.",
+      "source_context": "该书代表世博会研究从「赞美成就」转向「批判检视」的一代。",
+      "gaps": "源文未给篇幅、章节与具体批评论点。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "学术专著",
+          "span": "L290",
+          "claim": "源文以其书名与「学者」归类。",
+          "scope": "interpretive_claim",
+          "quote": "后来的学者，如杰弗里·A.奥尔巴赫"
+        },
+        {
+          "name": "title_original",
+          "value": "《1851年万国博览会：一个国家的展示》（The Great Exhibition of 1851: A Nation on Display）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《1851年万国博览会：一个国家的展示》（The Great Exhibition of 1851: A Nation on Display）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1999 年",
+          "span": "L298",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "New Haven and London: Yale University Press, 1999."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Auerbach, Jeffrey A. The Great Exhibition of 1851: A Nation on Display. New Haven and London: Yale University Press, 1999.",
+          "span": "L298",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Auerbach, Jeffrey A. The Great Exhibition of 1851: A Nation on Display."
+        },
+        {
+          "name": "core_arguments",
+          "value": "对世博会与维多利亚设计界持更深入的批评态度",
+          "span": "L290",
+          "claim": "源文给出其立场。",
+          "scope": "source_claim",
+          "quote": "对于世界博览会和维多利亚时期总体的设计界持有更为深入的批评态度"
+        }
+      ]
+    },
+    {
+      "slug": "great-exhibition-new-interdisciplinary-essays",
+      "candidate_id": "great-exhibition-new-interdisciplinary-essays-publication",
+      "type": "publication",
+      "title": "《1851 年世界博览会：跨学科新研究》",
+      "name_en": "The Great Exhibition of 1851: New Interdisciplinary Essays",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L450",
+      "location": "第9章，`## 文献综述`第二段；`## 著作`书目",
+      "sentence_summary": "佩伯里克编的跨学科论文集，2001 年由曼彻斯特大学出版社出版，与奥尔巴赫同属批评性研究。",
+      "description_zh": "《1851年世界博览会：跨学科新研究》（The Great Exhibition of 1851: New Interdisciplinary Essays）由路易丝·佩伯里克（Louise Purbrick）编辑，2001 年由 Manchester 与 New York 的 Manchester University Press 出版。源文把它与奥尔巴赫的专著并列为对世博会持更深入批评态度的研究。[S1，L290、L450]",
+      "description_en": "Purbrick's edited interdisciplinary volume (Manchester University Press, 2001) is paired with Auerbach as more critical research on the exhibition.",
+      "source_context": "该文集代表世博会研究的多学科转向。",
+      "gaps": "源文未给篇目、撰稿人与各篇论点。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "跨学科论文集（编著）",
+          "span": "L450",
+          "claim": "书目条目标「ed.」。",
+          "scope": "bibliographic_fact",
+          "quote": "Purbrick, Louise, ed."
+        },
+        {
+          "name": "title_original",
+          "value": "《1851年世界博览会：跨学科新研究》（The Great Exhibition of 1851: New Interdisciplinary Essays）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《1851年世界博览会：跨学科新研究》（The Great Exhibition of 1851: New Interdisciplinary Essays）"
+        },
+        {
+          "name": "publication_year",
+          "value": "2001 年",
+          "span": "L450",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Manchester University Press, 2001."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Purbrick, Louise, ed. The Great Exhibition of 1851: New Interdisciplinary Essays. Manchester and New York: Manchester University Press, 2001.",
+          "span": "L450",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Purbrick, Louise, ed. The Great Exhibition of 1851: New Interdisciplinary Essays."
+        },
+        {
+          "name": "core_arguments",
+          "value": "以跨学科方法重审世博会，持批评态度",
+          "span": "L290",
+          "claim": "源文给出其立场。",
+          "scope": "source_claim",
+          "quote": "等，对于世界博览会和维多利亚时期总体的设计界持有更为深入的批评态度"
+        }
+      ]
+    },
+    {
+      "slug": "art-apart",
+      "candidate_id": "art-apart-publication",
+      "type": "publication",
+      "title": "《艺术分化》",
+      "name_en": "Art Apart: Art Institutions and Ideology Across England and North America",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L468",
+      "location": "第9章，`## 文献综述`第二段；`## 著作章节`书目",
+      "sentence_summary": "波因顿编的文集，收录佩伯里克研究南肯辛顿博物馆的论文，主题是英美的艺术机构与意识形态。",
+      "description_zh": "《艺术分化：英国和北美的艺术机构与意识形态》（Art Apart: Art Institutions and Ideology Across England and North America）由玛西亚·波因顿（Marcia Pointon）编辑。源文提到佩伯里克研究南肯辛顿博物馆的文章即「发表在」这本文集里。书目把它列在「著作章节」下，1994 年由 Manchester University Press 出版。[S1，L290、L468]",
+      "description_en": "Art Apart, edited by Marcia Pointon (Manchester University Press, 1994), is the volume in which Purbrick's essay on the South Kensington Museum appeared.",
+      "source_context": "该文集是佩伯里克单篇论文的载体，本身未被源文单独评价。",
+      "gaps": "源文未给文集的其他篇目与编者导言；出版年只见于书目条目。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "论文汇编（编著）",
+          "span": "L468",
+          "claim": "书目条目以「ed.」表明编著。",
+          "scope": "bibliographic_fact",
+          "quote": "in Marcia Pointon, ed. Art Apart"
+        },
+        {
+          "name": "title_original",
+          "value": "《艺术分化：英国和北美的艺术机构与意识形态》（Art Apart: Art Institutions and Ideology Across England and North America）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《艺术分化：英国和北美的艺术机构与意识形态》（Art Apart: Art Institutions and Ideology Across England and North America）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1994 年",
+          "span": "L468",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Manchester University Press, 1994."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Pointon, Marcia, ed. Art Apart: Art Institutions and Ideology Across England and North America. Manchester and New York: Manchester University Press, 1994.",
+          "span": "L468",
+          "claim": "书目条目即引文（源文以「in Marcia Pointon, ed.」形式给出）。",
+          "scope": "bibliographic_fact",
+          "quote": "in Marcia Pointon, ed. Art Apart: Art Institutions and Ideology Across England and North America."
+        },
+        {
+          "name": "contents",
+          "value": "收录佩伯里克《南肯辛顿博物馆：亨利·科尔家族的建筑》一文",
+          "span": "L290",
+          "claim": "源文点明该文的载体。",
+          "scope": "source_claim",
+          "quote": "文章发表在玛西亚·波因顿（Marcia Pointon）编辑的《艺术分化：英国和北美的艺术机构与意识形态》"
+        }
+      ]
+    },
+    {
+      "slug": "schools-of-design-bell",
+      "candidate_id": "schools-of-design-bell-publication",
+      "type": "publication",
+      "title": "《设计学校》",
+      "name_en": "The Schools of Design",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L304",
+      "location": "第9章，`## 文献综述`第二段；`## 著作`书目",
+      "sentence_summary": "贝尔 1963 年的开创性研究，伦敦 Routledge & Kegan Paul 出版，部分章节审视早期英国设计教育。",
+      "description_zh": "《设计学校》（The Schools of Design）是昆汀·贝尔（Quentin Bell）的著作，1963 年由伦敦的 Routledge & Kegan Paul 出版。源文把它与佩夫斯纳的《前期和当代艺术学院》并称「开创性的研究著作」，其中部分章节「审视了早期英国设计教育情况」。[S1，L290、L304]",
+      "description_en": "Quentin Bell's The Schools of Design (Routledge & Kegan Paul, 1963) is a pioneering study whose chapters examine early British design education.",
+      "source_context": "该书是设计学校制度史的基础文献，与本章前两节直接相关。",
+      "gaps": "源文未给篇幅与具体章节；「部分章节」未指明。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "教育制度史专著",
+          "span": "L290",
+          "claim": "源文称其为「开创性的研究著作」。",
+          "scope": "interpretive_claim",
+          "quote": "这两本开创性的研究著作"
+        },
+        {
+          "name": "title_original",
+          "value": "《设计学校》（The Schools of Design）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "在昆汀·贝尔（Quentin Bell）的《设计学校》（The Schools of Design）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1963 年",
+          "span": "L304",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "London: Routledge & Kegan Paul, 1963."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Bell, Quentin. The Schools of Design. London: Routledge & Kegan Paul, 1963.",
+          "span": "L304",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Bell, Quentin. The Schools of Design. London: Routledge & Kegan Paul, 1963."
+        },
+        {
+          "name": "core_arguments",
+          "value": "部分章节审视早期英国设计教育情况",
+          "span": "L290",
+          "claim": "源文给出其相关章节的作用。",
+          "scope": "source_claim",
+          "quote": "审视了早期英国设计教育情况"
+        }
+      ]
+    },
+    {
+      "slug": "christopher-dresser-halen",
+      "candidate_id": "christopher-dresser-halen-publication",
+      "type": "publication",
+      "title": "《克里斯托弗·德雷瑟》（哈伦）",
+      "name_en": "Christopher Dresser (Hålen)",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L346",
+      "location": "第9章，`## 文献综述`第二段；`## 著作`书目",
+      "sentence_summary": "哈伦 1990 年的专题论文，牛津 Phaidon/Christie's 出版，是德雷瑟研究的三部经典之一。",
+      "description_zh": "《克里斯托弗·德雷瑟》（Christopher Dresser）是王尔德·哈伦（Wider Hålen）的「深入的专题论文」，1990 年由牛津的 Phaidon/Christie's 出版。源文把它与帕斯编的文集、斯坦顿的《普金》并列为「对于独立设计师和建筑师的经典研究著作」。[S1，L290、L346]",
+      "description_en": "Hålen's monograph on Dresser (Phaidon/Christie's, 1990) is listed among the classic studies of independent designers and architects.",
+      "source_context": "该书是德雷瑟研究的三部著作之首。",
+      "gaps": "源文未给篇幅、图版数与具体论点；作者名在正文作「王尔德·哈伦」、书目作「Hålen, Wider」，译名与原名次序不一致。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "专题论文（专著）",
+          "span": "L290",
+          "claim": "源文称其为「深入的专题论文」。",
+          "scope": "source_claim",
+          "quote": "深入的专题论文"
+        },
+        {
+          "name": "title_original",
+          "value": "《克里斯托弗·德雷瑟》（Christopher Dresser）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "王尔德·哈伦（Wider Hålen）深入的专题论文《克里斯托弗·德雷瑟》（Christopher Dresser）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1990 年",
+          "span": "L346",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Oxford: Phaidon/Christie's, 1990."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Hålen, Wider. Christopher Dresser. Oxford: Phaidon/Christie's, 1990.",
+          "span": "L346",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Hålen, Wider. Christopher Dresser. Oxford: Phaidon/Christie's, 1990."
+        }
+      ]
+    },
+    {
+      "slug": "christopher-dresser-primo-industrial-designer",
+      "candidate_id": "christopher-dresser-primo-industrial-designer-publication",
+      "type": "publication",
+      "title": "《克里斯托弗·德雷瑟：第一位工业设计师》",
+      "name_en": "Christopher Dresser, 1834—1904: Il Primo Industrial Designer",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L408、L414",
+      "location": "第9章，`## 文献综述`第二段；`## 著作`书目（条目跨 L408 与 L414）",
+      "sentence_summary": "帕斯与皮耶特罗尼合编的文集，2001 年米兰 Editori di Communicazione 出版，把德雷瑟定位为「第一位工业设计师」。",
+      "description_zh": "《克里斯托弗·德雷瑟，1834—1904：第一位工业设计师》（Christopher Dresser, 1834—1904: Il Primo Industrial Designer）由范尼·帕斯（Vanni Pasca）与 Lucia Pietroni 合编，2001 年由米兰的 Editori di Communicazione 出版。书目条目被拆成三段（L408 作者与书名、L414 出版项），引用时须拼接。[S1，L290、L408、L414]",
+      "description_en": "Edited by Pasca and Pietroni (Milan: Editori di Communicazione, 2001), the volume casts Dresser as 'the first industrial designer'. Its bibliography entry is split across two lines.",
+      "source_context": "该文集代表德雷瑟研究中的「工业设计师」定位，与哈伦的专题论文互补。",
+      "gaps": "源文未给篇目与各篇作者；书名中的意大利语副题「Il Primo Industrial Designer」未附英译。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究文集（编著）",
+          "span": "L408",
+          "claim": "书目条目标「eds.」。",
+          "scope": "bibliographic_fact",
+          "quote": "Pasca, Vanni and Lucia Pietroni, eds."
+        },
+        {
+          "name": "title_original",
+          "value": "《克里斯托弗·德雷瑟，1834—1904：第一位工业设计师》（Christopher Dresser, 1834—1904: Il Primo Industrial Designer）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "范尼·帕斯（Vanni Pasca）编辑的书籍《克里斯托弗·德雷瑟，1834—1904：第一位工业设计师》（Christopher Dresser, 1834—1904: Il Primo Industrial Designer）"
+        },
+        {
+          "name": "publication_year",
+          "value": "2001 年",
+          "span": "L414",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Milano: Editori di Communicazione, 2001."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Pasca, Vanni, and Lucia Pietroni, eds. Christopher Dresser, 1834—1904: Il Primo Industrial Designer. Milano: Editori di Communicazione, 2001.",
+          "span": "L408",
+          "claim": "书目条目即引文（出版项在 L414）。",
+          "scope": "bibliographic_fact",
+          "quote": "Pasca, Vanni and Lucia Pietroni, eds. Christopher Dresser, 1834—1904: Il Primo Industrial Designer."
+        }
+      ]
+    },
+    {
+      "slug": "pugin-stanton",
+      "candidate_id": "pugin-stanton-publication",
+      "type": "publication",
+      "title": "《普金》（斯坦顿）",
+      "name_en": "Pugin",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L462",
+      "location": "第9章，`## 文献综述`第二段；`## 著作`书目（与 Weill 条目同行）",
+      "sentence_summary": "斯坦顿 1972 年的普金研究，纽约 Viking Press 出版，是普金研究的三部经典之一。",
+      "description_zh": "《普金》（Pugin）是菲比·斯坦顿（Phoebe Stanton）的著作，1972 年由纽约的 Viking Press 出版。源文把它与哈伦的德雷瑟专题论文、帕斯编的文集并列为「对于独立设计师和建筑师的经典研究著作」。书目条目与 Weill 的 The Poster 挤在同一行（L462），引用时须分开。[S1，L290、L462]",
+      "description_en": "Phoebe Stanton's Pugin (Viking Press, 1972) is among the classic studies of independent designers and architects; its bibliography entry shares a line with Weill's The Poster.",
+      "source_context": "该书是本章普金一节的二手研究支撑，源文未展开其论点。",
+      "gaps": "源文未给篇幅与具体论点；书目同行并列两条，须防误引。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "建筑师研究专著",
+          "span": "L290",
+          "claim": "源文将其列入「经典研究著作」。",
+          "scope": "interpretive_claim",
+          "quote": "对于独立设计师和建筑师的经典研究著作"
+        },
+        {
+          "name": "title_original",
+          "value": "《普金》（Pugin）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "菲比·斯坦顿（Phoebe Stanton）的《普金》（Pugin）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1972 年",
+          "span": "L462",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Stanton, Phoebe. Pugin. New York: Viking Press, 1972."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Stanton, Phoebe. Pugin. New York: Viking Press, 1972.",
+          "span": "L462",
+          "claim": "书目条目即引文（同行另有 Weill 条目，不属本卡）。",
+          "scope": "bibliographic_fact",
+          "quote": "Stanton, Phoebe. Pugin. New York: Viking Press, 1972."
+        }
+      ]
+    },
+    {
+      "slug": "ornament-industrial-revolution-to-today",
+      "candidate_id": "ornament-industrial-revolution-to-today-publication",
+      "type": "publication",
+      "title": "《装饰：从工业革命到当代》",
+      "name_en": "Ornament: From the Industrial Revolution to Today",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L328",
+      "location": "第9章，`## 文献综述`第二段；`## 著作`书目",
+      "sentence_summary": "杜兰特 1986 年的装饰研究，Woodstock 的 Overlook Press 出版，与琼斯《装饰法则》并列。",
+      "description_zh": "《装饰：从工业革命到当代》（Ornament: From the Industrial Revolution to Today）是斯图亚特·杜兰特（Stuart Durant）的著作，1986 年由 Woodstock, NY 的 Overlook Press 出版。源文把它与欧文·琼斯的《装饰法则》并列为「装饰研究文献」。[S1，L290、L328]",
+      "description_en": "Stuart Durant's Ornament (Overlook Press, 1986) is listed alongside Jones's Grammar of Ornament as ornament research.",
+      "source_context": "该书代表装饰研究在 20 世纪后期的通史写法。",
+      "gaps": "源文未给篇幅、图版与断代方案。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "装饰通史",
+          "span": "L290",
+          "claim": "源文将其列入「装饰研究文献」。",
+          "scope": "interpretive_claim",
+          "quote": "装饰研究文献包括斯图亚特·杜兰特"
+        },
+        {
+          "name": "title_original",
+          "value": "《装饰：从工业革命到当代》（Ornament: From the Industrial Revolution to Today）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《装饰：从工业革命到当代》（Ornament: From the Industrial Revolution to Today）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1986 年",
+          "span": "L328",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Woodstock, NY: Overlook Press, 1986."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Durant, Stuart. Ornament: From the Industrial Revolution to Today. Woodstock, NY: Overlook Press, 1986.",
+          "span": "L328",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Durant, Stuart. Ornament: From the Industrial Revolution to Today."
+        }
+      ]
+    },
+    {
+      "slug": "commodity-culture-of-victorian-england",
+      "candidate_id": "commodity-culture-of-victorian-england-publication",
+      "type": "publication",
+      "title": "《维多利亚时期英国的商品文化》",
+      "name_en": "The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L456",
+      "location": "第9章，`## 文献综述`第二段末；`## 著作`书目",
+      "sentence_summary": "理查兹 1990 年的研究，斯坦福大学出版社出版；源文说它只涉及产品质量提升，不涉及生产与分销。",
+      "description_zh": "《维多利亚时期英国的商品文化：广告与奇迹，1851—1914年》（The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914）是托马斯·理查德（源文如此，书目作 Richards, Thomas）的著作，1990 年由 Stanford, CA 的 Stanford University Press 出版。源文对它的限定很明确：与《消费社会的诞生》一样，「它们提供了产品质量提升方面的研究内容，并不涉及生产和分销的问题」。[S1，L290、L456]",
+      "description_en": "Richards's 1990 study (Stanford University Press) is cited for product-quality improvement only; the source notes it does not address production and distribution.",
+      "source_context": "该书是「消费文化」一支的文献，源文用它说明研究边界。",
+      "gaps": "源文未给篇幅与章节；正文作「托马斯·理查德」而书目作「Richards, Thomas」，姓氏译写不一致，并列照录。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "文化史专著",
+          "span": "L290",
+          "claim": "源文以其书名与「研究内容」表明体裁。",
+          "scope": "interpretive_claim",
+          "quote": "本文的文献来源还包括了"
+        },
+        {
+          "name": "title_original",
+          "value": "《维多利亚时期英国的商品文化：广告与奇迹，1851—1914年》（The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914）",
+          "span": "L290",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《维多利亚时期英国的商品文化：广告与奇迹，1851—1914年》（The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1990 年",
+          "span": "L456",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Stanford, CA: Stanford University Press, 1990."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Richards, Thomas. The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914. Stanford, CA: Stanford University Press, 1990.",
+          "span": "L456",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Richards, Thomas. The Commodity Culture of Victorian England: Advertising and Spectacle, 1851—1914."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "只涉及产品质量提升，不涉及生产与分销",
+          "span": "L290",
+          "claim": "源文明确划出研究边界。",
+          "scope": "interpretive_claim",
+          "quote": "并不涉及生产和分销的问题"
+        }
+      ]
+    },
+    {
+      "slug": "nineteenth-century-ornamented-typefaces",
+      "candidate_id": "nineteenth-century-ornamented-typefaces-publication",
+      "type": "publication",
+      "title": "《十九世纪装饰型字型》",
+      "name_en": "Nineteenth Century Ornamented Typefaces",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L292、L340",
+      "location": "第9章，`## 文献综述`末段；`## 著作`书目",
+      "sentence_summary": "格雷 1976 年的字型研究，加州大学出版社出版，是源文所称该领域「核心书籍」，含纳什所写美国装饰字型一章。",
+      "description_zh": "《十九世纪装饰型字型》（Nineteenth Century Ornamented Typefaces）是尼科莱特·格雷（正文作 Nicolette Grey，书目作 Gray, Nicolette）的著作，1976 年由 Berkeley 与 Los Angeles 的 University of California Press 出版，另有 Ray Nash 所写「美国装饰字型」一章。源文称它是该研究方向的「核心书籍」。[S1，L292、L340]",
+      "description_en": "Gray's Nineteenth Century Ornamented Typefaces (University of California Press, 1976), with a chapter on American ornamented types by Ray Nash, is called the core book in this field.",
+      "source_context": "该书是排版与商业艺术文献的核心，直接支撑本章「新奇字体」一节。",
+      "gaps": "源文未给篇幅与图版数；正文作「Grey」、书目作「Gray」，拼写不一致，并列照录。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "字体史专著",
+          "span": "L292",
+          "claim": "源文称其为「核心书籍」。",
+          "scope": "interpretive_claim",
+          "quote": "其中的核心书籍"
+        },
+        {
+          "name": "title_original",
+          "value": "《十九世纪装饰型字型》（Nineteenth Century Ornamented Typefaces）",
+          "span": "L292",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《十九世纪装饰型字型》（Nineteenth Century Ornamented Typefaces）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1976 年",
+          "span": "L340",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "University of California Press, 1976."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Gray, Nicolette. Nineteenth Century Ornamented Typefaces. With a chapter on Ornamented Types in America by Ray Nash. Berkeley and Los Angeles: University of California Press, 1976.",
+          "span": "L340",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Gray, Nicolette. Nineteenth Century Ornamented Typefaces."
+        },
+        {
+          "name": "contents",
+          "value": "含 Ray Nash 所写美国装饰字型一章",
+          "span": "L340",
+          "claim": "书目条目给出章节。",
+          "scope": "bibliographic_fact",
+          "quote": "With a chapter on Ornamented Types in America by Ray Nash"
+        }
+      ]
+    },
+    {
+      "slug": "printed-ephemera",
+      "candidate_id": "printed-ephemera-publication",
+      "type": "publication",
+      "title": "《快速印刷》",
+      "name_en": "Printed Ephemera",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L292、L371",
+      "location": "第9章，`## 文献综述`末段；`## 著作`书目",
+      "sentence_summary": "里维斯 1969 年的印刷品研究，伦敦 Faber and Faber 出版，属 19 世纪英国印刷文化文献。",
+      "description_zh": "《快速印刷》（Printed Ephemera）是约翰·里维斯（John Lewis）的著作，1969 年由伦敦的 Faber and Faber 出版（书目注初版约 1962 年）。源文把它列入「涵盖19世纪英国印刷文化方面内容的书籍」。[S1，L292、L371]",
+      "description_en": "John Lewis's Printed Ephemera (Faber and Faber, 1969; c. 1962) is listed among books on nineteenth-century British print culture.",
+      "source_context": "该书处理的是「临时印刷品」，与本章的海报、传单、票据主题直接相关。",
+      "gaps": "源文未给篇幅与图版；「快速印刷」这一译名与 ephemera 的原义（临时印刷品）有偏差，本库照录。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "印刷文化研究专著",
+          "span": "L292",
+          "claim": "源文将其列入印刷文化书籍。",
+          "scope": "interpretive_claim",
+          "quote": "其他涵盖19世纪英国印刷文化方 面内容的书籍包括约翰·里维斯"
+        },
+        {
+          "name": "title_original",
+          "value": "《快速印刷》（Printed Ephemera）",
+          "span": "L292",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《快速印刷》（Printed Ephemera）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1969 年（初版约 1962 年）",
+          "span": "L371",
+          "claim": "书目条目给出两说。",
+          "scope": "bibliographic_fact",
+          "quote": "London: Faber and Faber, 1969 (c. 1962)."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Lewis, John. Printed Ephemera. London: Faber and Faber, 1969 (c. 1962).",
+          "span": "L371",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Lewis, John. Printed Ephemera. London: Faber and Faber, 1969 (c. 1962)."
+        }
+      ]
+    },
+    {
+      "slug": "playbill-typographic-style",
+      "candidate_id": "playbill-typographic-style-publication",
+      "type": "publication",
+      "title": "《节目单：排版风格变迁》",
+      "name_en": "The Playbill: The Development of Its Typographic Style",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L292、L377",
+      "location": "第9章，`## 文献综述`末段；`## 著作`书目",
+      "sentence_summary": "马丁 1963 年的节目单研究，芝加哥 Institute of Design 出版；源文称其为「世界博览会产品册」。",
+      "description_zh": "《节目单：排版风格变迁》（The Playbill: The Development of Its Typographic Style）是戈登·马丁（Gordon Martin）的著作，1963 年由芝加哥的 Institute of Design 出版。源文称它为「世界博览会产品册」，与里维斯、梅格斯、米尔的著作并列。[S1，L292、L377]",
+      "description_en": "Gordon Martin's study of the playbill (Institute of Design, Chicago, 1963) is described by the source as an exhibition publication.",
+      "source_context": "该书是剧场海报与节目单排版的专门研究，支撑本章海报一节。",
+      "gaps": "源文未给篇幅与图版；「世界博览会产品册」的归类与书名（节目单）不尽相符，照录不裁断。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "排版史专著",
+          "span": "L292",
+          "claim": "源文以书名表明对象。",
+          "scope": "interpretive_claim",
+          "quote": "世界博览会产品册《节目单：排版风格变迁》"
+        },
+        {
+          "name": "title_original",
+          "value": "《节目单：排版风格变迁》（The Playbill: The Development of Its Typographic Style）",
+          "span": "L292",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《节目单：排版风格变迁》（The Playbill: The Development of Its Typographic Style）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1963 年",
+          "span": "L377",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Chicago: Institute of Design, 1963."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Martin, Gordon. The Playbill: The Development of Its Typographic Style. Chicago: Institute of Design, 1963.",
+          "span": "L377",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Martin, Gordon. The Playbill: The Development of Its Typographic Style. Chicago: Institute of Design, 1963."
+        }
+      ]
+    },
+    {
+      "slug": "victorian-illustrated-books",
+      "candidate_id": "victorian-illustrated-books-publication",
+      "type": "publication",
+      "title": "《维多利亚插画书》",
+      "name_en": "Victorian Illustrated Books",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L292、L395",
+      "location": "第9章，`## 文献综述`末段；`## 著作`书目",
+      "sentence_summary": "米尔 1971 年的插画书研究，纽约与华盛顿的 Praeger 出版，属 19 世纪英国印刷文化文献。",
+      "description_zh": "《维多利亚插画书》（Victorian Illustrated Books）是佩西·米尔（Percy Muir）的著作，1971 年由 New York 与 Washington 的 Praeger 出版。源文把它列入「涵盖19世纪英国印刷文化方面内容的书籍」。[S1，L292、L395]",
+      "description_en": "Percy Muir's Victorian Illustrated Books (Praeger, 1971) is listed among books on nineteenth-century British print culture.",
+      "source_context": "该书补足了本章「插图报刊与图书」一支的文献。",
+      "gaps": "源文未给篇幅与图版数。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "书籍史专著",
+          "span": "L292",
+          "claim": "源文以书名表明对象。",
+          "scope": "interpretive_claim",
+          "quote": "以及佩西·米尔（Percy Muir）的《维多利亚插画书》"
+        },
+        {
+          "name": "title_original",
+          "value": "《维多利亚插画书》（Victorian Illustrated Books）",
+          "span": "L292",
+          "claim": "源文给出中英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《维多利亚插画书》（Victorian Illustrated Books）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1971 年",
+          "span": "L395",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "New York and Washington: Praeger, 1971."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Muir, Percy. Victorian Illustrated Books. New York and Washington: Praeger, 1971.",
+          "span": "L395",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Muir, Percy. Victorian Illustrated Books. New York and Washington: Praeger, 1971."
+        }
+      ]
+    },
+    {
+      "slug": "archeology-of-the-art-director",
+      "candidate_id": "archeology-of-the-art-director-publication",
+      "type": "publication",
+      "title": "《对艺术总监的考察》",
+      "name_en": "The Archeology of the Art Director / Some Examples of Art Direction in Mid-Nineteenth-Century British Publishing",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L292、L477",
+      "location": "第9章，`## 文献综述`末段末句；`## 论文`书目",
+      "sentence_summary": "莱瑟恩 1993 年发表于《设计史学报》的论文，考察 19 世纪中期英国出版业艺术总监的实例，是该研究方向的有价值介绍。",
+      "description_zh": "《对艺术总监的考察——十九世纪中期英国出版业的艺术总监实例》（The Archeology of the Art Director/Some Examples of Art Direction in Mid-Nineteenth-Century British Publishing）是霍华德·莱瑟恩（Howard Leathlean）的论文，登载于《设计史学报》第 6 卷第 4 期（1993 年）。源文称它是「该研究方向的一份有价值的介绍」。[S1，L292、L477]",
+      "description_en": "Leathlean's article in the Journal of Design History 6, no. 4 (1993) examines examples of art direction in mid-nineteenth-century British publishing; the source calls it a valuable introduction to the subject.",
+      "source_context": "该文是本章「艺术总监」一节的直接二手研究，也是文献综述中唯一被标为「开创性」的论文。",
+      "gaps": "源文未给页码与摘要；「Archeology」一词是源文书目的拼写（通行作 Archaeology），照录不改。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "期刊论文",
+          "span": "L292",
+          "claim": "源文称其为「文章」，书目列在「论文」下。",
+          "scope": "source_claim",
+          "quote": "登载于《设计史学报6，第四期》（1993年）的开创性文章"
+        },
+        {
+          "name": "title_original",
+          "value": "《对艺术总监的考察——十九世纪中期英国出版业的艺术总监实例》（The Archeology of the Art Director/Some Examples of Art Direction in Mid-Nineteenth-Century British Publishing）",
+          "span": "L292",
+          "claim": "源文给出中英文标题。",
+          "scope": "bibliographic_fact",
+          "quote": "《对艺术总监的考察——十九世纪中期英国出版业的艺术总监实例》（The Archeology of the Art Director/Some Examples of Art Direction in Mid-Nineteenth-Century British Publishing）"
+        },
+        {
+          "name": "volume_issue",
+          "value": "《设计史学报》第 6 卷第 4 期",
+          "span": "L292",
+          "claim": "源文给出卷期。",
+          "scope": "bibliographic_fact",
+          "quote": "《设计史学报6，第四期》（1993年）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1993 年",
+          "span": "L477",
+          "claim": "书目条目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "Journal of Design History 6, no. 4 (1993)."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Leathlean, Howard. “The Archeology of the Art Director/Some Examples of Art Direction in Mid-Nineteenth-Century British Publishing.” Journal of Design History 6, no. 4 (1993).",
+          "span": "L477",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Leathlean, Howard, “The Archeology of the Art Director/Some Examples of Art Direction in Mid-Nineteenth-Century British Publishing,” Journal of Design History 6, no. 4 (1993)."
+        },
+        {
+          "name": "impact",
+          "value": "被视为该研究方向的有价值介绍",
+          "span": "L292",
+          "claim": "源文给出评价。",
+          "scope": "interpretive_claim",
+          "quote": "是该研究方向的一份有价值的介绍"
+        }
+      ]
+    },
+    {
+      "slug": "south-kensington-museum-house-of-henry-cole",
+      "candidate_id": "south-kensington-museum-house-of-henry-cole-publication",
+      "type": "publication",
+      "title": "《南肯辛顿博物馆：亨利·科尔家族的建筑》",
+      "name_en": "The South Kensington Museum: The Building of the House of Henry Cole",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L290、L468",
+      "location": "第9章，`## 文献综述`第二段；`## 著作章节`书目",
+      "sentence_summary": "佩伯里克研究南肯辛顿博物馆的论文，收入波因顿编《艺术分化》，1994 年曼彻斯特大学出版社出版。",
+      "description_zh": "《南肯辛顿博物馆：亨利·科尔家族的建筑》（The South Kensington Museum: The Building of the House of Henry Cole）是路易丝·佩伯里克的论文，「文章发表在玛西亚·波因顿编辑的《艺术分化》」一书里。书目把它列在「著作章节」下：Manchester and New York, Manchester University Press, 1994。[S1，L290、L468]",
+      "description_en": "Purbrick's essay on the South Kensington Museum appeared in Pointon's Art Apart (Manchester University Press, 1994).",
+      "source_context": "该文是本章「展后博物馆」一节的二手研究支撑。",
+      "gaps": "源文未给起止页码与该文的具体论点；题名中的「House of Henry Cole」指博物馆建筑，非家族宅邸。",
+      "confidence": "high",
+      "relations_note": "史料层，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "论文（著作章节）",
+          "span": "L468",
+          "claim": "书目列在「著作章节」下。",
+          "scope": "bibliographic_fact",
+          "quote": "Purbrick, Louise, “The South Kensington Museum: The Building of the House of Henry Cole,”"
+        },
+        {
+          "name": "title_original",
+          "value": "《南肯辛顿博物馆：亨利·科尔家族的建筑》（The South Kensington Museum: The Building of the House of Henry Cole）",
+          "span": "L290",
+          "claim": "源文给出中英文标题。",
+          "scope": "bibliographic_fact",
+          "quote": "《南肯辛顿博物馆：亨利·科尔家族的建筑》（The South Kensington Museum: The Building of the House of Henry Cole）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1994 年",
+          "span": "L468",
+          "claim": "书目条目给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Manchester University Press, 1994."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Purbrick, Louise. “The South Kensington Museum: The Building of the House of Henry Cole.” In Art Apart: Art Institutions and Ideology Across England and North America, edited by Marcia Pointon. Manchester and New York: Manchester University Press, 1994.",
+          "span": "L468",
+          "claim": "书目条目即引文。",
+          "scope": "bibliographic_fact",
+          "quote": "Purbrick, Louise, “The South Kensington Museum: The Building of the House of Henry Cole,” in Marcia Pointon, ed. Art Apart"
+        },
+        {
+          "name": "core_arguments",
+          "value": "以南肯辛顿博物馆为对象，考察其建筑与科尔的关系",
+          "span": "L290",
+          "claim": "源文以「研究了南肯辛顿博物馆」概括。",
+          "scope": "source_claim",
+          "quote": "中研究了南肯辛顿博物馆"
+        }
+      ]
+    }
+  ]
+}

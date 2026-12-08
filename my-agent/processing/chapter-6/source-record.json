@@ -1,0 +1,35 @@
+{
+  "source_id": "world-design-history-ch6",
+  "kind": "text",
+  "path": "sources/world-design-history-ch6/full.md",
+  "original_pdf": null,
+  "original_filename": "6.md（微信接收，无 MinerU 前缀；正文结构与前五章 MinerU 输出一致）",
+  "work_id": "world-design-history",
+  "independence_group": "book_world-design-history",
+  "sha256": "C7046FBE50DFDBB41586F065E578708AC40D1C7793C439C0C142CA92372E5649",
+  "line_count": 879,
+  "char_count": 65278,
+  "byte_count": 131946,
+  "pages": null,
+  "empty_text_pages": null,
+  "extraction": {
+    "tool": "MinerU",
+    "version": "user-provided 2026-12-05",
+    "status": "provided_transcription_unreviewed"
+  },
+  "page_map": "sources/world-design-history-ch6/page-map.json",
+  "previous_transcription": null,
+  "previous_page_map": null,
+  "notes": [
+    "用户提供的 Markdown（微信接收文件名 6.md）；按字节原样入库，未做任何字符替换，保留原文。",
+    "未提供对应 PDF，故 pages/empty_text_pages 为空、无页级映射；行号仅对应本 Markdown。",
+    "本章 OCR 噪声远多于前五章：L217–L312、L344–L381、L389–L392、L398–L415、L425–L445、L467–L532、L548–L580 大段为书影拉丁文的乱码识别（《纽伦堡纪事》书页、《OPPIANI DE VENATIONE》、《ALPHABETVM ARABICVM》等），不构成可引用正文；建卡一律避开这些行。",
+    "L604 混入一大段英文书影 OCR（《国际象棋游戏》正文），与中文续文接在同一行；该行只能引用其中文部分，且中文起点在整段英文之后。",
+    "四个一级标题 `# Secunda eras mundi`（L217）、`# Folium XII`（L269）、`# OPPIANI DE VENATIONE`（L546）、`# ALPHABETVM ARABICVM`（L754）是书影上的排字标题，不是章内小节；`section` 按最近的 `##` 标题回算，故它们不参与 section 判定。",
+    "小节名重复：`## ·意大利`（L40）/`## 意大利`（L335）、`## ·法国`（L118）/`## 法国`（L456）、`## ·英国`（L143）/`## 英国`（L584）分别是「工艺与设计」段与「印刷」段的两套小节，引用时须靠行号区分，不能只写小节名。",
+    "版面切裂（残句/断行）：L46「期的艺术家们如何成功完成了诸多作品。」缺前半；L58 末尾被图 6.01 图注切入，续文在 L64；L104 末尾被图 6.03 图注切入，续文在 L110；L181 末尾「皮特·舍弗（Peter Schöffer, 1425—」与 L183「1503年）」跨行断开；L343 末尾直接接拉丁文；L396 末尾「semper」与 L450「festina lente」之间隔着图 6.08 书影；L462 与 L538 之间隔着图 6.10 图注；L540「克劳德·加拉蒙蒂（Claude」与 L542「Garamond，约1490—1561年）」断行；L586 与 L604 之间隔着图 6.13 图注与英文 OCR；L769「阿布德·阿拉·扎克希尔」与 L775「（Abd Allah Zakhir，生卒年不详）」断行。",
+    "L775–L877 为文献综述与参考书目（著作 / 著作章节 / 论文 / 网络资料），是史料层而非章内叙述；其中书目条目多为英文且被拆成多行。",
+    "文件末尾带换行，按 split 计 879 行（wc -l 计 878 条换行）；行号引用一律按 split 计。",
+    "引用前仍须对照纸本原页；不得据未逐页校对的行号写 original_quote。"
+  ]
+}

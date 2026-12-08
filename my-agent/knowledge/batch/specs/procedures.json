@@ -1,0 +1,80 @@
+{
+  "cards": [
+    {
+      "slug": "papyrus-making",
+      "candidate_id": "papyrus-procedure",
+      "type": "procedure",
+      "title": "纸莎草纸制作",
+      "name_en": "Papyrus making",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L136",
+      "location": "第2章，埃及，纸莎草纸与书写材料段落",
+      "sentence_summary": "纸莎草纸由纸莎草植物编成薄条带，浸湿后晒干，由植物汁液黏合；进一步制成卷轴与书。",
+      "description_zh": "纸莎草纸的制作方法是将纸莎草植物编成薄条带，浸湿后在阳光下晒干，让胶状植物汁液把条带黏合在一起；这种材料随后用于埃及卷轴与书。[S1，L136]",
+      "description_en": "Papyrus was made by arranging papyrus strips into thin sheets, wetting them, and drying them in the sun so that the plant's gummy sap bonded the strips. The material was then used for Egyptian scrolls and books. [S1, L136]",
+      "source_context": "源文在说明埃及人以轻便材料替代苏美尔泥板时描述纸莎草纸的制作。",
+      "gaps": "工具、压制方式、条带尺寸、干燥时间与质量控制未载；不得补写。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与埃及、象形文字、书/卷轴等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "纸莎草纸制作",
+          "span": "L136",
+          "claim": "该工艺为纸莎草纸制作。",
+          "scope": "basic_fact",
+          "quote": "“纸莎草纸”（papyrus）得名于同名植物"
+        },
+        {
+          "name": "inputs",
+          "value": "纸莎草植物",
+          "span": "L136",
+          "claim": "原料为纸莎草植物。",
+          "scope": "basic_fact",
+          "quote": "将纸莎草植物编制成薄条带"
+        },
+        {
+          "name": "materials_used",
+          "value": "纸莎草条带、植物汁液",
+          "span": "L136",
+          "claim": "材料包括纸莎草条带与胶状植物汁液。",
+          "scope": "basic_fact",
+          "quote": "以便胶状的植物汁液将纸莎草条带黏合在一起"
+        },
+        {
+          "name": "process_steps",
+          "value": "编制薄条带 → 浸湿 → 阳光下晒干 → 汁液黏合",
+          "span": "L136",
+          "claim": "制作步骤为编制薄条带、浸湿、晒干并由汁液黏合。",
+          "scope": "basic_fact",
+          "quote": "将纸莎草植物编制成薄条带，浸湿后在阳光下晒干"
+        },
+        {
+          "name": "outputs",
+          "value": "纸莎草纸；进一步制成卷轴/书。",
+          "span": "L136",
+          "claim": "产物为纸莎草纸，并发展出书与卷轴。",
+          "scope": "source_claim",
+          "quote": "这种材料发展出一种保存信息的新事物：书。其过渡形式是埃及卷轴"
+        },
+        {
+          "name": "operating_mechanism",
+          "value": "植物汁液在干燥过程中黏合条带。",
+          "span": "L136",
+          "claim": "黏合机制是胶状植物汁液在干燥时把条带黏在一起。",
+          "scope": "basic_fact",
+          "quote": "以便胶状的植物汁液将纸莎草条带黏合在一起"
+        },
+        {
+          "name": "constraints",
+          "value": "源文未给工具、压制方式、尺寸、干燥时间与质量控制；不得补写。",
+          "span": "L136",
+          "claim": "源文只给材料与基本步骤，没有工具、尺寸或质量控制细节。",
+          "scope": "source_claim",
+          "quote": "这种材料是将纸莎草植物编制成薄条带，浸湿后在阳光下晒干"
+        }
+      ]
+    }
+  ]
+}

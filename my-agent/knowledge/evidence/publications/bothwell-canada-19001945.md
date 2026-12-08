@@ -1,0 +1,10 @@
+# 证据表：Canada, 1900—1945
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bothwell-canada-19001945-001 | units/publications/bothwell-canada-19001945 | title_original | world-design-history-ch14 | L443 | Bothwell, Robert, Ian Drummond, and John English. Canada, 1900—1945. Toronto, Buffalo, London: University of Toronto Press, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-bothwell-canada-19001945-002 | units/publications/bothwell-canada-19001945 | publication_type | world-design-history-ch14 | L443 | Bothwell, Robert, Ian Drummond, and John English. Canada, 1900—1945. Toronto, Buffalo, London: University of Toronto Press, 1987. | entity_identity_only | book_world-design-history | — |
+| evd-bothwell-canada-19001945-003 | units/publications/bothwell-canada-19001945 | chicago_citation | world-design-history-ch14 | L443 | Bothwell, Robert, Ian Drummond, and John English. Canada, 1900—1945. Toronto, Buffalo, London: University of Toronto Press, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-bothwell-canada-19001945-004 | units/publications/bothwell-canada-19001945 | bibliographic_boundary | world-design-history-ch14 | L443 | Bothwell, Robert, Ian Drummond, and John English. Canada, 1900—1945. Toronto, Buffalo, London: University of Toronto Press, 1987. | entity_identity_only | book_world-design-history | — |
+| evd-bothwell-canada-19001945-005 | units/publications/bothwell-canada-19001945 | publisher | world-design-history-ch14 | L443 | Bothwell, Robert, Ian Drummond, and John English. Canada, 1900—1945. Toronto, Buffalo, London: University of Toronto Press, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-bothwell-canada-19001945-006 | units/publications/bothwell-canada-19001945 | publication_year | world-design-history-ch14 | L443 | Bothwell, Robert, Ian Drummond, and John English. Canada, 1900—1945. Toronto, Buffalo, London: University of Toronto Press, 1987. | bibliographic_fact | book_world-design-history | — |

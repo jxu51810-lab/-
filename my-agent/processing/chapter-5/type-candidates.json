@@ -1,0 +1,1634 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch5/full.md",
+  "source_sha256": "8E7E9F8BF6707259DB121696D2273B1A32623A89E726A1FF241EB41D2E0BD151",
+  "source_line_count": 322,
+  "note": "本清单由 .tools/build_ch5_candidates.mjs 从 knowledge/batch/specs-ch5/*.json 派生；section 按最近的上位 ## 标题回算，anchor 取该卡首条引文（build_ch5 已逐字校验）。",
+  "candidates": [
+    {
+      "id": "terracotta-army-work",
+      "label": "秦始皇兵马俑",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "instance_boundary",
+        "material_medium",
+        "design_analysis",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 19,
+          "line_end": 29,
+          "anchor": "士兵与马匹所组成的兵马俑军队"
+        }
+      ],
+      "decision_note": "西安帝陵内有几千个等大尺寸的士兵与马匹陶俑组成兵马俑军队，每个陶俑由七大部分分别塑造后以湿黏土粘接，工人以有限部件组合出不同姿态。",
+      "drafted_card": "knowledge/units/works/terracotta-army.md"
+    },
+    {
+      "id": "qin-shi-huang-person",
+      "label": "秦始皇",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "period",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 19,
+          "line_end": 19,
+          "anchor": "中国第一个皇帝秦始皇于公元前221年统一中国"
+        }
+      ],
+      "decision_note": "秦始皇于公元前221年统一中国，此时中国已能熟练运用大规模技术生产陶俑，其西安帝陵出土兵马俑。",
+      "drafted_card": "knowledge/units/persons/qin-shi-huang.md"
+    },
+    {
+      "id": "imperial-kiln-term",
+      "label": "官窑（秦代陶俑作坊）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 19,
+          "line_end": 31,
+          "anchor": "负责生产这些陶俑的是具有高度严密组织的官窑"
+        }
+      ],
+      "decision_note": "负责生产兵马俑的是具有高度严密组织的官窑；汉代漆器亦主要由朝廷控制的工厂生产，工匠分工明确并由监工监管。",
+      "drafted_card": "knowledge/units/terms/imperial-kiln.md"
+    },
+    {
+      "id": "modular-assembly-procedure",
+      "label": "模块化组装生产",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "process_steps",
+        "operating_mechanism",
+        "constraints",
+        "period_developed"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 19,
+          "line_end": 29,
+          "anchor": "掌握了如何制造陶瓷模块并将其组合在一起制作陶俑的陶工"
+        }
+      ],
+      "decision_note": "陶工掌握制造陶瓷模块并组合成陶俑的方法：小队工人在监工管理下用相同的有限基本部件制作，不使用装配线，姿态差异来自组合方式。",
+      "drafted_card": "knowledge/units/procedures/modular-assembly.md"
+    },
+    {
+      "id": "porcelain-term",
+      "label": "瓷器（白瓷与青花）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 33,
+          "line_end": 33,
+          "anchor": "在陶瓷行业已经能够生产出一种称之为白瓷的瓷器"
+        }
+      ],
+      "decision_note": "商朝已能生产白陶，7世纪唐朝能生产白瓷，10世纪可制极薄瓷器，14世纪景德镇出现青花。",
+      "drafted_card": "knowledge/units/terms/porcelain.md"
+    },
+    {
+      "id": "junk-ship-term",
+      "label": "舢板（中式帆船）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "characteristics",
+        "source_interpretation",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 37,
+          "line_end": 37,
+          "anchor": "被称为“舢板”（junk）的中国船舶设计"
+        }
+      ],
+      "decision_note": "舢板是中国船舶设计，方形船尾与平底船体，帆可向内转向以适应顶风航行，明代舰队多达400艘。",
+      "drafted_card": "knowledge/units/terms/junk-ship.md"
+    },
+    {
+      "id": "breast-strap-harness-term",
+      "label": "胸带马具",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 39,
+          "line_end": 39,
+          "anchor": "中国还发明了防止马匹窒息的胸带马具"
+        }
+      ],
+      "decision_note": "中国发明了防止马匹窒息的胸带马具，汉代广泛应用，同类装置在欧洲到8世纪才出现。",
+      "drafted_card": "knowledge/units/terms/breast-strap-harness.md"
+    },
+    {
+      "id": "waterwheel-hammer-term",
+      "label": "水轮杵锤",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context",
+        "source_interpretation"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 39,
+          "line_end": 39,
+          "anchor": "中国就开始利用垂直水轮机驱动杵锤进行稻谷去壳"
+        }
+      ],
+      "decision_note": "早在公元前1世纪，中国已用垂直水轮机驱动杵锤进行稻谷去壳并为铁熔炉风箱提供动力；亚当·卢卡斯认为水车的工业应用晚至3世纪末至5世纪初，故系进口。",
+      "drafted_card": "knowledge/units/terms/waterwheel-hammer.md"
+    },
+    {
+      "id": "song-dynasty-polity",
+      "label": "宋朝",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "active_period",
+        "territory",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 46,
+          "line_end": 46,
+          "anchor": "宋的年表通常分为两个部分：北宋（960—1127年）和南宋（1127—1279年）"
+        }
+      ],
+      "decision_note": "宋朝存续300多年，分北宋（960—1127）与南宋（1127—1279），初都汴梁后迁临安，1279年为忽必烈所灭。",
+      "drafted_card": "knowledge/units/politys/song-dynasty.md"
+    },
+    {
+      "id": "paper-money-term",
+      "label": "纸币",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 60,
+          "line_end": 60,
+          "anchor": "宋朝廷推出了世界上最早的纸币"
+        }
+      ],
+      "decision_note": "宋朝廷为促进国内贸易、弥补铸币铜缺口而推出世界上最早的纸币，先在特定区域有限使用，后在金银储备支撑下全国通行。",
+      "drafted_card": "knowledge/units/terms/paper-money.md"
+    },
+    {
+      "id": "ding-kiln-term",
+      "label": "定窑",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 62,
+          "line_end": 64,
+          "anchor": "定窑则以生产纯净的白瓷闻名"
+        }
+      ],
+      "decision_note": "定窑以纯净白瓷闻名，代表作是浅刻莲花与缠枝纹的牙白釉瓷盘；其瓷被认为是最薄的宋瓷，属宋代五种经典陶瓷之一，并发明阶梯式叠置筒形窑具。",
+      "drafted_card": "knowledge/units/terms/ding-kiln.md"
+    },
+    {
+      "id": "curved-shaft-plow-term",
+      "label": "曲辕犁与铁犁",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "characteristics",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 68,
+          "line_end": 68,
+          "anchor": "如改良了唐朝的曲辕犁"
+        }
+      ],
+      "decision_note": "宋代改良唐朝的曲辕犁；铁犁专用于开垦荒地，附短厚刀片切断芦苇与根茎；另有秧马与木制翻水车。",
+      "drafted_card": "knowledge/units/terms/curved-shaft-plow.md"
+    },
+    {
+      "id": "song-iron-term",
+      "label": "宋代钢铁生产",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "historical_context",
+        "distinctions",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 70,
+          "line_end": 70,
+          "anchor": "中国生产了大量的钢铁"
+        }
+      ],
+      "decision_note": "宋代生产大量钢铁，一些历史学家视作早期工业革命，但它未像欧洲工业革命那样激发经济发展与帝国野心；钢铁用于锤子、针、船钉、悬索桥链条等量产物品。",
+      "drafted_card": "knowledge/units/terms/song-iron.md"
+    },
+    {
+      "id": "wujing-zongyao-publication",
+      "label": "《武经总要》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "publication_year",
+        "contents",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 72,
+          "line_end": 72,
+          "anchor": "《武经总要》（最重要军事技术的集合）"
+        }
+      ],
+      "decision_note": "《武经总要》1044年出版，是最重要军事技术的集合，最早记录火药配方，涵盖战舰、火攻船、喷火器、发射机等，也是雕版印刷代表作。",
+      "drafted_card": "knowledge/units/publications/wujing-zongyao.md"
+    },
+    {
+      "id": "gunpowder-term",
+      "label": "火药与火器",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "applications",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 72,
+          "line_end": 74,
+          "anchor": "而各种武器的发明则建立于火药的发明之上"
+        }
+      ],
+      "decision_note": "火药配方最早记录于1044年《武经总要》，早于培根1250年的记载；宋代有生产火器的大型制造厂，产品含火长矛、火箭、火焰喷射器、炸弹、信号弹、手榴弹与青铜大炮。",
+      "drafted_card": "knowledge/units/terms/gunpowder.md"
+    },
+    {
+      "id": "song-navy-institution",
+      "label": "宋朝海军",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "representative_holdings",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## 早期系列生产和发明",
+          "line_start": 76,
+          "line_end": 76,
+          "anchor": "海上活动的兴起是建立常设海军的一个原因"
+        }
+      ],
+      "decision_note": "常设海军的建立源于海上活动兴起，既保护商船也保卫宋朝；1161年对金战役中建造明轮快船，装备发射火药炸弹的弹射器。",
+      "drafted_card": "knowledge/units/institutions/song-navy.md"
+    },
+    {
+      "id": "paper-term",
+      "label": "纸",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "historical_context",
+        "characteristics",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 80,
+          "line_end": 80,
+          "anchor": "中国在汉朝的一项主要创新发明是纸"
+        }
+      ],
+      "decision_note": "纸是汉朝的主要创新发明，归功于蔡伦105年的发明；以天然纤维浸泡捣浆、筛取淋干制成，卷轴由纸张黏合而成。",
+      "drafted_card": "knowledge/units/terms/paper.md"
+    },
+    {
+      "id": "cai-lun-person",
+      "label": "蔡伦",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 80,
+          "line_end": 80,
+          "anchor": "一位官员蔡伦（50-121年）"
+        }
+      ],
+      "decision_note": "蔡伦（50—121年）是汉和帝时期的官员，105年发明纸。",
+      "drafted_card": "knowledge/units/persons/cai-lun.md"
+    },
+    {
+      "id": "woodblock-printing-procedure",
+      "label": "雕版印刷",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "process_steps",
+        "outputs",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 82,
+          "line_end": 89,
+          "anchor": "据说大约在公元770年，凸版印刷已经非常发达"
+        }
+      ],
+      "decision_note": "约公元770年凸版印刷已很发达：书画或工匠在宣纸上用毛笔作书画，雕镌于木板，上墨印刷；用于印《金刚经》与日历。",
+      "drafted_card": "knowledge/units/procedures/woodblock-printing.md"
+    },
+    {
+      "id": "diamond-sutra-publication",
+      "label": "《金刚经》（Diamond Sutra）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 82,
+          "line_end": 82,
+          "anchor": "中国版的《金刚经》（Diamond Sutra）"
+        }
+      ],
+      "decision_note": "中国版《金刚经》是868年唐朝出版的最古老的书籍，为早期手卷形式的佛教文本，以雕版印刷制成。",
+      "drafted_card": "knowledge/units/publications/diamond-sutra.md"
+    },
+    {
+      "id": "shen-kuo-person",
+      "label": "沈括",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 93,
+          "line_end": 93,
+          "anchor": "宋代的科学家和官员沈括（1031—1095年）"
+        }
+      ],
+      "decision_note": "沈括（1031—1095年）是宋代科学家和官员，在1088年出版的《梦溪笔谈》手稿中记载毕昇约1045年发明的活字印刷术。",
+      "drafted_card": "knowledge/units/persons/shen-kuo.md"
+    },
+    {
+      "id": "mengxi-bitan-publication",
+      "label": "《梦溪笔谈》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "publication_year",
+        "contents",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 93,
+          "line_end": 93,
+          "anchor": "在其1088年出版的《梦溪笔谈》手稿中"
+        }
+      ],
+      "decision_note": "《梦溪笔谈》是沈括1088年出版的手稿，记载毕昇约1045年的活字印刷术，早于欧洲古腾堡。",
+      "drafted_card": "knowledge/units/publications/mengxi-bitan.md"
+    },
+    {
+      "id": "bi-sheng-person",
+      "label": "毕昇",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 93,
+          "line_end": 95,
+          "anchor": "毕昇（990—1051年）"
+        }
+      ],
+      "decision_note": "毕昇（990—1051年）原为雕版工，约1045年发明活字印刷：胶泥刻字烧成陶，一字一印，按需编排，字模可重复使用。",
+      "drafted_card": "knowledge/units/persons/bi-sheng.md"
+    },
+    {
+      "id": "movable-type-procedure",
+      "label": "活字印刷",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "process_steps",
+        "operating_mechanism",
+        "constraints"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 95,
+          "line_end": 95,
+          "anchor": "发明了活字版印刷的方法"
+        }
+      ],
+      "decision_note": "活字印刷以胶泥刻字烧成陶、一字一印、按需编排、字模重复使用，毕昇约1045年发明。",
+      "drafted_card": "knowledge/units/procedures/movable-type.md"
+    },
+    {
+      "id": "wang-zhen-person",
+      "label": "王祯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 97,
+          "line_end": 97,
+          "anchor": "元代的一位官员王祯（1290—1333年）"
+        }
+      ],
+      "decision_note": "王祯（1290—1333年）是元代官员，1298年左右以木块刻字并设计固定排列的框架，创造旋转台字盘，按韵表与常用字表编号检字，锡字试验失败。",
+      "drafted_card": "knowledge/units/persons/wang-zhen.md"
+    },
+    {
+      "id": "zhang-xu-person",
+      "label": "张旭",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 91,
+          "line_end": 91,
+          "anchor": "唐代著名的书法家有张旭（生卒年不详）和怀素（725—785年）"
+        }
+      ],
+      "decision_note": "张旭是唐玄宗时期官员、饮中八仙之一，楷书大师而以草书最著名，风格据说受舞者启发。",
+      "drafted_card": "knowledge/units/persons/zhang-xu.md"
+    },
+    {
+      "id": "gushi-sitie-work",
+      "label": "《古诗四帖》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "format",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 91,
+          "line_end": 91,
+          "anchor": "这在其据传是他的书法作品《古诗四帖》中表现得十分明显"
+        }
+      ],
+      "decision_note": "《古诗四帖》是据传为张旭的书法作品，可见其笔法之韵律。",
+      "drafted_card": "knowledge/units/works/gushi-sitie.md"
+    },
+    {
+      "id": "huang-tingjian-person",
+      "label": "黄庭坚",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 100,
+          "line_end": 100,
+          "anchor": "黄庭坚（1045—1105年）是宋代杰出的书法家"
+        }
+      ],
+      "decision_note": "黄庭坚（1045—1105年）是宋代书法家、画家、诗人，主张书法是自我表达的媒介，主要作品为1095年的《廉颇蔺相如列传》。",
+      "drafted_card": "knowledge/units/persons/huang-tingjian.md"
+    },
+    {
+      "id": "lianpo-linxiangru-work",
+      "label": "《廉颇蔺相如列传》",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "format",
+        "depicted_subject",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷和书法",
+          "line_start": 100,
+          "line_end": 100,
+          "anchor": "他的主要作品是《廉颇蔺相如列传》（1095年）"
+        }
+      ],
+      "decision_note": "《廉颇蔺相如列传》是黄庭坚1095年的主要作品，卷轴近60英尺长、近1,200字，述公元前3世纪赵国两名官员的竞争，被解读为北宋党派相争。",
+      "drafted_card": "knowledge/units/works/lianpo-linxiangru.md"
+    },
+    {
+      "id": "shotoku-tenno-person",
+      "label": "孝谦天皇",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本",
+          "line_start": 113,
+          "line_end": 113,
+          "anchor": "孝谦（Shotuku）天皇"
+        }
+      ],
+      "decision_note": "孝谦（Shotuku）天皇于764年命令把佛教经文微型卷轴置于木塔，分发全日本寺庙供奉，以感念当年平息叛乱。",
+      "drafted_card": "knowledge/units/persons/shotoku-tenno.md"
+    },
+    {
+      "id": "printed-dharani-work",
+      "label": "日本佛教经文微型卷轴",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "format",
+        "cultural_context",
+        "intended_audience"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本",
+          "line_start": 113,
+          "line_end": 113,
+          "anchor": "日本最早雕版印刷的范本是佛教经文的微型卷轴"
+        }
+      ],
+      "decision_note": "日本最早雕版印刷的范本是佛教经文的微型卷轴，8世纪随雕版印刷书籍从中国寺庙传入，764年被置于木塔分发全国。",
+      "drafted_card": "knowledge/units/works/printed-dharani.md"
+    },
+    {
+      "id": "nihonto-term",
+      "label": "日本刀",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本",
+          "line_start": 115,
+          "line_end": 115,
+          "anchor": "这些技术影响了日本刀的设计"
+        }
+      ],
+      "decision_note": "日本刀是双手握住、用于削切而非刺的刀，刀锋微微弯曲，对抗骑兵更有效，其技术来自与唐朝、西伯利亚和阿伊努人的贸易。",
+      "drafted_card": "knowledge/units/terms/nihonto.md"
+    },
+    {
+      "id": "minamoto-yoritomo-person",
+      "label": "源赖朝",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本",
+          "line_start": 117,
+          "line_end": 117,
+          "anchor": "源赖朝（Minamoto Yoritomo）"
+        }
+      ],
+      "decision_note": "源赖朝在长期部落战争中胜利后在镰仓建立军事政府，开始持续到1868年明治维新的军事割据，被视为日本幕府时代的开始。",
+      "drafted_card": "knowledge/units/persons/minamoto-yoritomo.md"
+    },
+    {
+      "id": "kamakura-shogunate-institution",
+      "label": "镰仓幕府",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "functions",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本",
+          "line_start": 117,
+          "line_end": 117,
+          "anchor": "镰仓幕府尽管没有真正废除朝廷"
+        }
+      ],
+      "decision_note": "镰仓幕府是源赖朝在镰仓建立的军事政府，未真正废除朝廷但成功对抗其权威，被认为是日本幕府时代的开始。",
+      "drafted_card": "knowledge/units/institutions/kamakura-shogunate.md"
+    },
+    {
+      "id": "kana-term",
+      "label": "假名（平假名与片假名）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 写作和书法",
+          "line_start": 129,
+          "line_end": 131,
+          "anchor": "这两者都是假名"
+        }
+      ],
+      "decision_note": "9世纪日本在简化汉字基础上创建平假名与片假名两个音节表以代表语音；平假名源于草书，最初在女性间流行，被称为女性书写。",
+      "drafted_card": "knowledge/units/terms/kana.md"
+    },
+    {
+      "id": "tale-of-genji-publication",
+      "label": "《源氏物语》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 写作和书法",
+          "line_start": 133,
+          "line_end": 133,
+          "anchor": "《源氏物语》（The Tale of Genji）"
+        }
+      ],
+      "decision_note": "《源氏物语》是藤原紫式部的长篇小说，最初为手绘插图的画卷，流通副本由手工完成，17世纪才用雕版批量印刷。",
+      "drafted_card": "knowledge/units/publications/tale-of-genji.md"
+    },
+    {
+      "id": "murasaki-shikibu-person",
+      "label": "藤原紫式部",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 写作和书法",
+          "line_start": 133,
+          "line_end": 133,
+          "anchor": "藤原紫式部的长篇小说"
+        }
+      ],
+      "decision_note": "藤原紫式部是《源氏物语》的作者，属平安时代创作经久不衰文学的女性。",
+      "drafted_card": "knowledge/units/persons/murasaki-shikibu.md"
+    },
+    {
+      "id": "pillow-book-publication",
+      "label": "《枕草子》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 写作和书法",
+          "line_start": 133,
+          "line_end": 133,
+          "anchor": "《枕草子》（The Pillow Book）"
+        }
+      ],
+      "decision_note": "《枕草子》是清少纳言的宫廷生活回忆录，最初为手绘插图的画卷，17世纪才雕版批量印刷。",
+      "drafted_card": "knowledge/units/publications/pillow-book.md"
+    },
+    {
+      "id": "sei-shonagon-person",
+      "label": "清少纳言",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 写作和书法",
+          "line_start": 133,
+          "line_end": 133,
+          "anchor": "清少纳言（Sei Shonagon）"
+        }
+      ],
+      "decision_note": "清少纳言（Sei Shonagon）是《枕草子》的作者，该书记述宫廷生活。",
+      "drafted_card": "knowledge/units/persons/sei-shonagon.md"
+    },
+    {
+      "id": "ono-no-michikaze-person",
+      "label": "小野道风",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "influenced_by"
+      ],
+      "evidence": [
+        {
+          "section": "## 写作和书法",
+          "line_start": 135,
+          "line_end": 135,
+          "anchor": "小野道风（Ono Michikaze, 894—966年）"
+        }
+      ],
+      "decision_note": "小野道风（894—966年）是政府官员、诗人、书法家，日本新书法风格的创始人，受王羲之影响，与藤原佐理、藤原行成并称“三迹”。",
+      "drafted_card": "knowledge/units/persons/ono-no-michikaze.md"
+    },
+    {
+      "id": "caste-system-term",
+      "label": "种姓制度",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 139,
+          "line_end": 139,
+          "anchor": "原因之一是种姓制度"
+        }
+      ],
+      "decision_note": "种姓制度严格限制个人只能做特定工作，是印度生产与印刷文化发展缓慢的原因之一；工匠的社会等级远在战士、艺术家和管理员之下。",
+      "drafted_card": "knowledge/units/terms/caste-system.md"
+    },
+    {
+      "id": "cotton-muslin-term",
+      "label": "印度棉布与薄纱",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "characteristics",
+        "applications",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 139,
+          "line_end": 147,
+          "anchor": "最引人注目的印度早期产品是棉花"
+        }
+      ],
+      "decision_note": "棉花是印度最引人注目的早期产品，轻飘飘的薄纱被罗马人称为“编织的风”；棉布大规模生产使其成为重要贸易商品，白色棉布出口波斯、土耳其、阿拉伯和埃及。",
+      "drafted_card": "knowledge/units/terms/cotton-muslin.md"
+    },
+    {
+      "id": "chola-dynasty-polity",
+      "label": "朱罗王朝",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "active_period",
+        "territory",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 143,
+          "line_end": 143,
+          "anchor": "南方的主导力量是朱罗（Chola）王朝"
+        }
+      ],
+      "decision_note": "朱罗王朝是中世纪早期南亚南方的主导力量，影响扩及斯里兰卡，源自泰米尔族，以精心雕刻人像的寺庙闻名。",
+      "drafted_card": "knowledge/units/politys/chola-dynasty.md"
+    },
+    {
+      "id": "delhi-sultanate-polity",
+      "label": "德里苏丹国",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "active_period",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 143,
+          "line_end": 143,
+          "anchor": "德里苏丹国（Delhi Sultanate）成立"
+        }
+      ],
+      "decision_note": "约1206年德里苏丹国成立，开创印度与穆斯林文化相融合的时期。",
+      "drafted_card": "knowledge/units/politys/delhi-sultanate.md"
+    },
+    {
+      "id": "khajuraho-place",
+      "label": "克久拉霍",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 141,
+          "line_end": 141,
+          "anchor": "在克久拉霍（Khajuraho）建立了首都"
+        }
+      ],
+      "decision_note": "克久拉霍是昌德拉王朝在印度中部建立的首都，以80多个印度教和耆那教寺庙闻名，特点是精心雕刻的情色雕塑。",
+      "drafted_card": "knowledge/units/places/khajuraho.md"
+    },
+    {
+      "id": "vishwakarma-term",
+      "label": "维什瓦卡玛（工匠群体）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "proposed_period",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 151,
+          "line_end": 153,
+          "anchor": "建筑师和工匠们自称维什瓦卡玛（Vishwakarma）"
+        }
+      ],
+      "decision_note": "维什瓦卡玛是印度南部朱罗王朝建筑师与工匠的自称，含金匠、铜匠、铁匠、木匠、石匠五个工艺群体，12世纪起见于铭文，随城镇商业化而凝聚力下降。",
+      "drafted_card": "knowledge/units/terms/vishwakarma.md"
+    },
+    {
+      "id": "damascus-steel-term",
+      "label": "大马士革钢",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "applications",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 149,
+          "line_end": 149,
+          "anchor": "这种钢被称作大马士革钢（Damascus steel）"
+        }
+      ],
+      "decision_note": "印度早在公元200年已发展出生产优质钢的技术，这种钢被称为大马士革钢，与欧洲、中国和阿拉伯世界广泛贸易，剑远销国外。",
+      "drafted_card": "knowledge/units/terms/damascus-steel.md"
+    },
+    {
+      "id": "brahmi-term",
+      "label": "婆罗米文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context",
+        "source_interpretation"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 155,
+          "line_end": 155,
+          "anchor": "印度的第一个文字系统婆罗米文（Brahmi）"
+        }
+      ],
+      "decision_note": "婆罗米文是印度第一个文字系统，由阿拉姆语派生，可追溯到公元前7或8世纪，由闪米特商人传授给印度商人。",
+      "drafted_card": "knowledge/units/terms/brahmi.md"
+    },
+    {
+      "id": "ashoka-person",
+      "label": "阿育王",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "period",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 155,
+          "line_end": 155,
+          "anchor": "阿育（Ashoka）王"
+        }
+      ],
+      "decision_note": "阿育王是公元前269至前232年间统治印度次大陆大部分地区的摩揭陀王朝皇帝，用婆罗米文发布法令，刻于印度北部的许多大柱上。",
+      "drafted_card": "knowledge/units/persons/ashoka.md"
+    },
+    {
+      "id": "devanagari-term",
+      "label": "梵文字母（天城文）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "proposed_period",
+        "characteristics",
+        "theoretical_lineage"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 157,
+          "line_end": 157,
+          "anchor": "包括用来书写梵文（Devanagari）字母"
+        }
+      ],
+      "decision_note": "梵文字母7世纪开始使用并逐渐成熟，图形一致，特征是顶部有长长的水平笔画，独立单词上有一条连贯水平线。",
+      "drafted_card": "knowledge/units/terms/devanagari.md"
+    },
+    {
+      "id": "nok-culture-culture",
+      "label": "诺克文化",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "geographic_scope",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 168,
+          "line_end": 168,
+          "anchor": "最早铁制工艺品的证明来自于非洲西部的诺克文化（公元前1000—公元500年）"
+        }
+      ],
+      "decision_note": "诺克文化（公元前1000—公元500年）在非洲西部，提供最早铁制工艺品的证明，其雕塑家也是陶瓦专家，被认为是撒哈拉以南第一批陶俑生产者。",
+      "drafted_card": "knowledge/units/cultures/nok-culture.md"
+    },
+    {
+      "id": "igbo-ukwu-place",
+      "label": "伊博乌科渥",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "historical_context",
+        "related_events"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 170,
+          "line_end": 170,
+          "anchor": "尼日利亚东南部的一个小镇伊博乌科渥（Igbo-Ukwu）"
+        }
+      ],
+      "decision_note": "伊博乌科渥是尼日利亚东南部小镇，9世纪青铜铸造兴盛，铁匠率先在西非使用铜及其合金，生产盆、碗、刀、剑与随葬品。",
+      "drafted_card": "knowledge/units/places/igbo-ukwu.md"
+    },
+    {
+      "id": "berber-term",
+      "label": "柏柏尔语（本土准文字）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "theoretical_lineage"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 180,
+          "line_end": 180,
+          "anchor": "古老的本土准文字柏柏尔语（Berber）"
+        }
+      ],
+      "decision_note": "柏柏尔语是非洲古老的本土准文字，发现于刻或画在石头上的史前艺术，具体年代不能确定，被认为是提非纳文的起源。",
+      "drafted_card": "knowledge/units/terms/berber.md"
+    },
+    {
+      "id": "tifinagh-term",
+      "label": "提非纳文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "proposed_period",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 180,
+          "line_end": 180,
+          "anchor": "提非纳文（Tifinagh）"
+        }
+      ],
+      "decision_note": "提非纳文被发现于公元前3世纪，现在以改良形式在北非图瓦雷克人中继续使用。",
+      "drafted_card": "knowledge/units/terms/tifinagh.md"
+    },
+    {
+      "id": "umayyad-caliphate-polity",
+      "label": "倭马亚王朝",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "active_period",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 182,
+          "line_end": 186,
+          "anchor": "成立于661年的倭马亚（Umayyad）王朝"
+        }
+      ],
+      "decision_note": "倭马亚王朝成立于661年，是世界上最大的帝国之一；641年穆斯林征服埃及后由其军队把伊斯兰教引进北非。",
+      "drafted_card": "knowledge/units/politys/umayyad-caliphate.md"
+    },
+    {
+      "id": "great-mosque-kairouan-institution",
+      "label": "凯鲁万大清真寺",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "location",
+        "founding_year",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 186,
+          "line_end": 186,
+          "anchor": "凯鲁万（Kairouan）的大清真寺（Great Mosque）"
+        }
+      ],
+      "decision_note": "凯鲁万大清真寺是阿拉伯建筑技术与设计的代表，约670年建于倭马亚王朝，位于今突尼斯，汇集无数工匠，同规模欧洲大教堂晚6个多世纪。",
+      "drafted_card": "knowledge/units/institutions/great-mosque-kairouan.md"
+    },
+    {
+      "id": "berbers-culture",
+      "label": "柏柏尔人",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "definition",
+        "temporal_scope",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 188,
+          "line_end": 188,
+          "anchor": "大量柏柏尔人还是皈依了伊斯兰教"
+        }
+      ],
+      "decision_note": "柏柏尔人是游牧民族兼活跃商人，依赖驯养骆驼运输的传统至少从3世纪开始，从事制陶、编织品、皮革品等手艺，大量皈依伊斯兰教。",
+      "drafted_card": "knowledge/units/cultures/berbers.md"
+    },
+    {
+      "id": "ghana-empire-polity",
+      "label": "加纳帝国",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "polity_type",
+        "territory",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 192,
+          "line_end": 194,
+          "anchor": "加纳由索宁克（Soninke）人的先民建立"
+        }
+      ],
+      "decision_note": "加纳帝国由索宁克人先民建立，首都昆比撒勒城，靠贸易与农业积累财富，黄金为主要来源，11世纪中衰落，1230年被台克鲁尔占领首都而亡。",
+      "drafted_card": "knowledge/units/politys/ghana-empire.md"
+    },
+    {
+      "id": "kumbi-saleh-place",
+      "label": "昆比撒勒城",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "spatial_scope",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 192,
+          "line_end": 194,
+          "anchor": "帝国的首都是昆比撒勒城（Kumbi Saleh）"
+        }
+      ],
+      "decision_note": "昆比撒勒城是加纳帝国首都与撒哈拉贸易之路南端终点的贸易中心，因地理位置对贸易课税；都城分两城区，穆斯林城区有不少于12个清真寺。",
+      "drafted_card": "knowledge/units/places/kumbi-saleh.md"
+    },
+    {
+      "id": "bantu-culture",
+      "label": "班图人",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "geographic_scope",
+        "characteristics",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·非洲",
+          "line_start": 198,
+          "line_end": 198,
+          "anchor": "在非洲南部，班图部落继承铁器时代的技术"
+        }
+      ],
+      "decision_note": "班图部落继承铁器时代技术，自大陆中心缓慢南迁，公元500年在夸祖鲁-纳塔尔引入铁器时代文化，1050年左右建立早期钢铁厂，部分部落仍继续狩猎采集。",
+      "drafted_card": "knowledge/units/cultures/bantu.md"
+    },
+    {
+      "id": "zapotec-culture",
+      "label": "萨巴特克文化",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "geographic_scope",
+        "temporal_scope",
+        "characteristics",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 202,
+          "line_end": 202,
+          "anchor": "早期萨巴特克（Zapotec）文化"
+        }
+      ],
+      "decision_note": "萨巴特克文化起源于瓦哈卡山谷，中心在阿尔班山，以动物与拟人形瓮棺闻名，属农耕定居文明，其文字是中美洲最早的文字系统之一且未能破译。",
+      "drafted_card": "knowledge/units/cultures/zapotec.md"
+    },
+    {
+      "id": "monte-alban-place",
+      "label": "阿尔班山",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "period_active",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 202,
+          "line_end": 202,
+          "anchor": "其中心是阿尔班（Albán）山举行仪式的地区"
+        }
+      ],
+      "decision_note": "阿尔班山是萨巴特克文化的仪式中心，公元前500至前200年为最早繁荣期，其石碑上有雕刻的文字和图形，年代不确定。",
+      "drafted_card": "knowledge/units/places/monte-alban.md"
+    },
+    {
+      "id": "teotihuacan-culture",
+      "label": "特奥蒂瓦坎",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "geographic_scope",
+        "temporal_scope",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 204,
+          "line_end": 214,
+          "anchor": "特奥蒂瓦坎（Teotihuacán）是一个可能有多达20万居民的大都市"
+        }
+      ],
+      "decision_note": "特奥蒂瓦坎是可能多达20万居民的大都市，公元600年左右达顶峰，陶器作坊超过150个，一个作坊出土15,000多个陶土模具，其陶瓷在中美洲广泛交易。",
+      "drafted_card": "knowledge/units/cultures/teotihuacan.md"
+    },
+    {
+      "id": "moche-culture",
+      "label": "莫希文化",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "temporal_scope",
+        "geographic_scope",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 216,
+          "line_end": 216,
+          "anchor": "莫希（Moche）文化主导着秘鲁北海岸"
+        }
+      ],
+      "decision_note": "莫希文化约公元200至700年主导秘鲁北海岸，使用陶瓷模具批量生产，改善马镫壶嘴并制作人形、动物形与建筑形容器及头部形器皿。",
+      "drafted_card": "knowledge/units/cultures/moche.md"
+    },
+    {
+      "id": "maya-culture",
+      "label": "玛雅文化",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "temporal_scope",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 218,
+          "line_end": 218,
+          "anchor": "玛雅文化获得了极大的发展"
+        }
+      ],
+      "decision_note": "玛雅文化在特奥蒂瓦坎与奥尔梅克影响下发展，中心公元前600年已形成、前250至公元900年鼎盛，有复杂日历与中美洲最先进文字系统，记录员多为统治阶层。",
+      "drafted_card": "knowledge/units/cultures/maya.md"
+    },
+    {
+      "id": "maya-script-term",
+      "label": "玛雅文字",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "examples",
+        "source_interpretation"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 218,
+          "line_end": 218,
+          "anchor": "中美洲最先进的文字系统"
+        }
+      ],
+      "decision_note": "玛雅文字是由代表玛雅语言符号组成的象形文字书写系统，见于彩绘花瓶、插图书籍、石碑与壁画。",
+      "drafted_card": "knowledge/units/terms/maya-script.md"
+    },
+    {
+      "id": "woodland-period-term",
+      "label": "林地时期",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "historical_context",
+        "characteristics",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美洲",
+          "line_start": 244,
+          "line_end": 244,
+          "anchor": "“林地”（Woodland）一词指的是北美在公元前1000年到公元1000年的时期"
+        }
+      ],
+      "decision_note": "“林地”指北美公元前1000年到公元1000年的时期，出现农业定居点与广泛贸易网络，工具生产发展缓慢，制陶并继续用长矛打猎，后期才以弓箭替代。",
+      "drafted_card": "knowledge/units/terms/woodland-period.md"
+    },
+    {
+      "id": "thule-culture-culture",
+      "label": "图勒文化",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "temporal_scope",
+        "characteristics",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·北美洲",
+          "line_start": 246,
+          "line_end": 254,
+          "anchor": "他们最终被图勒（Thule）的原始因纽特人"
+        }
+      ],
+      "decision_note": "图勒的原始因纽特人约公元1000年在阿拉斯加沿海发展、13世纪到达格陵兰，以雪块圆屋冰屋为象征，用小型鱼叉刃捕海豹，制造木质雪橇。",
+      "drafted_card": "knowledge/units/cultures/thule-culture.md"
+    },
+    {
+      "id": "igloo-term",
+      "label": "冰屋",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 254,
+          "line_end": 254,
+          "anchor": "圆形房子——冰屋（igloo）"
+        }
+      ],
+      "decision_note": "冰屋是用雪块建造的圆形房子，与整个因纽特文化密切相关，已被当作图勒的象征。",
+      "drafted_card": "knowledge/units/terms/igloo.md"
+    },
+    {
+      "id": "ten-thousand-things-publication",
+      "label": "《一万件中国艺术品：模具与大批量生产》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publisher",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 252,
+          "line_end": 270,
+          "anchor": "Ten Thousand Things: Modules and Mass Production in Chinese Art (The A. W. Mellon Lectures in the Fine Arts 1998)"
+        }
+      ],
+      "decision_note": "该书是雷德侯关于中国模块化生产的著作，源文自述本章相关阐述来源于此；2000年由普林斯顿大学出版社出版，原为1998年A. W. Mellon讲座。",
+      "drafted_card": "knowledge/units/publications/ten-thousand-things.md"
+    },
+    {
+      "id": "chinese-arts-crafts-publication",
+      "label": "《中国工艺：历史、技艺与形式》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publisher",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 252,
+          "line_end": 268,
+          "anchor": "Jian, Hang and Guo Qiuhui. Chinese Arts & Crafts: History, Techniques and Forms."
+        }
+      ],
+      "decision_note": "该书由杭间与郭秋惠著，提供中国手工艺品的其他信息；2006年由北京五洲传播出版社出版，朱友优与宋培明英译。",
+      "drafted_card": "knowledge/units/publications/chinese-arts-crafts.md"
+    },
+    {
+      "id": "lothar-ledderose-person",
+      "label": "雷德侯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 252,
+          "line_end": 252,
+          "anchor": "雷德侯教授（Lothar Ledderose）"
+        }
+      ],
+      "decision_note": "雷德侯（Lothar Ledderose）是教授，著有《一万件中国艺术品：模具与大批量生产》，源文关于中国模块化生产的阐述来源于他。",
+      "drafted_card": "knowledge/units/persons/lothar-ledderose.md"
+    },
+    {
+      "id": "technology-medieval-india-publication",
+      "label": "《中世纪印度科技650—1750》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publisher",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 256,
+          "line_end": 282,
+          "anchor": "Habib, Irfan. Technology in Medieval India c. 650—1750."
+        }
+      ],
+      "decision_note": "该书由伊尔凡·哈比布著，是早期印度科技信息的有用文献来源；2008年由新德里Tulika Books出版，属《印度人民史》第20种。",
+      "drafted_card": "knowledge/units/publications/technology-medieval-india.md"
+    },
+    {
+      "id": "art-of-mesoamerica-publication",
+      "label": "《中美洲艺术——从奥尔梅克文明到阿兹特克文明》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publisher",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 258,
+          "line_end": 310,
+          "anchor": "Miller, Mary Ellen. The Art of Mesoamerica from Olmec to Aztec. Rev. ed. (World of Art)."
+        }
+      ],
+      "decision_note": "该书由玛丽·艾伦·米勒著，是拉丁美洲手工艺领域的有用文献来源；1996年由伦敦Thames and Hudson出版修订版，属World of Art丛书。",
+      "drafted_card": "knowledge/units/publications/art-of-mesoamerica.md"
+    }
+  ]
+}

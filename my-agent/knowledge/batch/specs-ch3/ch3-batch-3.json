@@ -1,0 +1,148 @@
+{
+  "batch": "2026-12-03-ch3-3",
+  "cards": [
+    {
+      "slug": "phidias",
+      "candidate_id": "phidias-person",
+      "type": "person",
+      "title": "菲狄亚斯（Phidias）",
+      "name_en": "Phidias",
+      "doc_id": "world-design-history-ch3",
+      "chapter_id": "ch3",
+      "citation": "《世界设计史》第3章“古典时期和早期拜占庭”，L18",
+      "location": "第3章，简介，希腊雕塑家段落",
+      "sentence_summary": "菲狄亚斯是源文所述的雕塑家，与奥林匹亚的波留克列特斯并列为例。",
+      "description_zh": "菲狄亚斯（Phidias）是源文所述的雕塑家；源文在讨论罗马人也不重视艺术家时，把他与奥林匹亚的波留克列特斯并列为例子。[S1，L18]",
+      "description_en": "Phidias is the sculptor named by the source; the source places him alongside Polykleitos of Olympia when discussing the Roman disregard for artists. [S1, L18]",
+      "source_context": "源文在说明罗马人不重视艺术家时举菲狄亚斯为例。",
+      "gaps": "生卒、活动年代、具体作品与作坊均未载；源文只给雕塑家身份。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与帕特农神庙等候选的关系待端点建卡后判读。",
+      "fields": [
+        {"name": "name_original", "value": "Phidias", "span": "L18", "claim": "菲狄亚斯的原文名为 Phidias。", "scope": "basic_fact", "quote": "菲狄亚斯（Phidias）"},
+        {"name": "occupation", "value": "雕塑家", "span": "L18", "claim": "源文称菲狄亚斯为雕塑家。", "scope": "source_claim", "quote": "雕塑家菲狄亚斯（Phidias）"},
+        {"name": "research_boundary", "value": "生卒、作品与作坊未载；源文只作例证提及。", "span": "L18", "claim": "源文只把菲狄亚斯作为雕塑家例子提及。", "scope": "source_claim", "quote": "雕塑家菲狄亚斯（Phidias）或奥林匹亚的波留克列特斯（Polykleitos）"}
+      ]
+    },
+    {
+      "slug": "plutarch",
+      "candidate_id": "plutarch-person",
+      "type": "person",
+      "title": "普鲁塔克（Plutarch）",
+      "name_en": "Plutarch",
+      "doc_id": "world-design-history-ch3",
+      "chapter_id": "ch3",
+      "citation": "《世界设计史》第3章“古典时期和早期拜占庭”，L18",
+      "location": "第3章，简介，罗马艺术态度段落",
+      "sentence_summary": "普鲁塔克是源文所述的罗马年代史编撰者，曾评论有天分的年轻人不渴望成为伟大艺术家。",
+      "description_zh": "普鲁塔克（Plutarch）是源文所述的罗马年代史编撰者；他写道，一个有天分的年轻人不会渴望成为一个伟大的艺术家，因为他们认为艺术家不应仅因作品带来愉悦就获得尊重。[S1，L18]",
+      "description_en": "Plutarch is the Roman chronicler named by the source; he wrote that a talented young man would not aspire to become a great artist, because artists should not be respected merely for giving pleasure through their works. [S1, L18]",
+      "source_context": "源文引用普鲁塔克说明罗马人对艺术家的态度。",
+      "gaps": "生卒、著作版本与史学方法未载；源文只给一句转述。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与罗马艺术态度等候选的关系待端点建卡后判读。",
+      "fields": [
+        {"name": "name_original", "value": "Plutarch", "span": "L18", "claim": "普鲁塔克的原文名为 Plutarch。", "scope": "basic_fact", "quote": "普鲁塔克（Plutarch）"},
+        {"name": "occupation", "value": "罗马年代史编撰者", "span": "L18", "claim": "源文称普鲁塔克为罗马年代史编撰者。", "scope": "source_claim", "quote": "罗马年代史编撰者普鲁塔克（Plutarch）"},
+        {"name": "major_contributions", "value": "评论有天分的年轻人不渴望成为伟大艺术家。", "span": "L18", "claim": "普鲁塔克写道，一个有天分的年轻人不会渴望成为伟大的艺术家。", "scope": "source_claim", "quote": "一个有天分的年轻人不会渴望成为一个伟大的艺术家"},
+        {"name": "research_boundary", "value": "生卒、著作与史学方法未载；源文只给一句转述。", "span": "L18", "claim": "源文只转述普鲁塔克的一句评论。", "scope": "source_claim", "quote": "罗马年代史编撰者普鲁塔克（Plutarch）"}
+      ]
+    },
+    {
+      "slug": "romulus-augustus",
+      "candidate_id": "romulus-augustus-person",
+      "type": "person",
+      "title": "罗慕路斯·奥古斯都（Romulus Augustus）",
+      "name_en": "Romulus Augustus",
+      "doc_id": "world-design-history-ch3",
+      "chapter_id": "ch3",
+      "citation": "《世界设计史》第3章“古典时期和早期拜占庭”，L20",
+      "location": "第3章，简介，罗马陷落段落",
+      "sentence_summary": "罗慕路斯·奥古斯都是源文所述的罗马大帝，476年被德国侵略者废黜，源文以此标志罗马陷落。",
+      "description_zh": "罗慕路斯·奥古斯都（Romulus Augustus）是源文所述的罗马大帝；源文说直到公元476年罗马陷落，德国侵略者废黜罗慕路斯·奥古斯都大帝。[S1，L20]",
+      "description_en": "Romulus Augustus is the Roman emperor named by the source; the source says that in 476 CE, when Rome fell, German invaders deposed Romulus Augustus. [S1, L20]",
+      "source_context": "源文用罗慕路斯·奥古斯都被废黜标志西罗马帝国的结束。",
+      "gaps": "生卒、在位起止、被废过程与后续命运未载；源文只给一句。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与罗马帝国、476年事件等候选的关系待端点建卡后判读。",
+      "fields": [
+        {"name": "name_original", "value": "Romulus Augustus", "span": "L20", "claim": "罗慕路斯·奥古斯都的原文名为 Romulus Augustus。", "scope": "basic_fact", "quote": "罗慕路斯·奥古斯都（Romulus Augustus）"},
+        {"name": "occupation", "value": "罗马大帝", "span": "L20", "claim": "源文称罗慕路斯·奥古斯都为罗马大帝。", "scope": "source_claim", "quote": "罗慕路斯·奥古斯都（Romulus Augustus）大帝"},
+        {"name": "major_contributions", "value": "476年被德国侵略者废黜，源文以此标志罗马陷落。", "span": "L20", "claim": "德国侵略者废黜罗慕路斯·奥古斯都，源文以此标志罗马陷落。", "scope": "source_claim", "quote": "德国侵略者废黜罗慕路斯·奥古斯都（Romulus Augustus）大帝"},
+        {"name": "research_boundary", "value": "生卒、在位起止与被废过程未载。", "span": "L20", "claim": "源文只给出一句被废黜的记载。", "scope": "source_claim", "quote": "直至公元476年罗马陷落，德国侵略者废黜罗慕路斯·奥古斯都（Romulus Augustus）大帝"}
+      ]
+    },
+    {
+      "slug": "herculaneum",
+      "candidate_id": "herculaneum-place",
+      "type": "place",
+      "title": "赫库兰尼姆（Herculaneum）",
+      "name_en": "Herculaneum",
+      "doc_id": "world-design-history-ch3",
+      "chapter_id": "ch3",
+      "citation": "《世界设计史》第3章“古典时期和早期拜占庭”，L116",
+      "location": "第3章，罗马标识、海报及字体，庞贝与赫库兰尼姆段落",
+      "sentence_summary": "赫库兰尼姆是源文所述的罗马古城，与庞贝一起出土标识，城中发现手绘鞋匠标识。",
+      "description_zh": "赫库兰尼姆（Herculaneum）是源文所述的罗马古城；源文说赫库兰尼姆古城和庞贝古城的废墟中发现了一些标识，其中在赫库兰尼姆古城废墟中发现一个手绘标识，描绘带着一双鞋的丘比特，可能是鞋匠的标志。[S1，L116]",
+      "description_en": "Herculaneum is the Roman city described by the source; the source says signs were found in the ruins of Herculaneum and Pompeii, including a painted sign in Herculaneum showing Cupid carrying a pair of shoes, possibly a shoemaker's sign. [S1, L116]",
+      "source_context": "源文用赫库兰尼姆与庞贝的遗址说明罗马标识与早期广告。",
+      "gaps": "城市范围、人口、建筑与火山爆发具体影响未载；源文只给标识发现。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与庞贝、罗马标识等候选的关系待端点建卡后判读。",
+      "fields": [
+        {"name": "modern_name", "value": "Herculaneum", "span": "L116", "claim": "该古城的原文名为 Herculaneum。", "scope": "basic_fact", "quote": "赫库兰尼姆（Herculaneum）"},
+        {"name": "place_type", "value": "罗马古城", "span": "L116", "claim": "赫库兰尼姆是罗马古城。", "scope": "source_claim", "quote": "赫库兰尼姆（Herculaneum）古城"},
+        {"name": "historical_context", "value": "与庞贝一起出土罗马标识；城中发现手绘鞋匠标识。", "span": "L116", "claim": "赫库兰尼姆古城废墟中发现一个手绘标识，可能是鞋匠标志。", "scope": "source_claim", "quote": "在赫库兰尼姆古城的废墟中，考古学家发现一个手绘标识"}
+      ]
+    },
+    {
+      "slug": "pompeii",
+      "candidate_id": "pompeii-place",
+      "type": "place",
+      "title": "庞贝（Pompeii）",
+      "name_en": "Pompeii",
+      "doc_id": "world-design-history-ch3",
+      "chapter_id": "ch3",
+      "citation": "《世界设计史》第3章“古典时期和早期拜占庭”，L116、L120",
+      "location": "第3章，罗马标识、海报及字体，庞贝与赫库兰尼姆段落",
+      "sentence_summary": "庞贝是源文所述的罗马古城，公元79年维苏威火山爆发后留下房屋与商店墙壁上的公告。",
+      "description_zh": "庞贝（Pompeii）是源文所述的罗马古城；源文说赫库兰尼姆和庞贝古城废墟中发现了一些标识，公元79年维苏威火山爆发后庞贝一片狼藉，在庞贝废墟中的房屋和商店墙壁上也发现了类似公告，例如公共浴室开业、选举、商品广告及斗剑表演。[S1，L116、L120]",
+      "description_en": "Pompeii is the Roman city described by the source; signs were found in the ruins of Herculaneum and Pompeii, and after the eruption of Vesuvius in 79 CE notices were found on the walls of houses and shops in Pompeii, including announcements of baths, elections, goods, and gladiatorial shows. [S1, L116, L120]",
+      "source_context": "源文用庞贝遗址说明罗马公告与早期广告的保存情况。",
+      "gaps": "城市范围、人口、建筑清单与火山爆发具体过程未展开。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与赫库兰尼姆、维苏威火山、罗马公告等候选的关系待端点建卡后判读。",
+      "fields": [
+        {"name": "modern_name", "value": "Pompeii", "span": "L116", "claim": "该古城的原文名为 Pompeii。", "scope": "basic_fact", "quote": "庞贝（Pompeii）"},
+        {"name": "place_type", "value": "罗马古城", "span": "L116", "claim": "庞贝是罗马古城。", "scope": "source_claim", "quote": "庞贝（Pompeii）古城"},
+        {"name": "historical_context", "value": "公元79年维苏威火山爆发，庞贝一片狼藉；墙壁发现公告。", "span": "L120", "claim": "公元79年维苏威火山爆发，庞贝一片狼藉，房屋和商店墙壁上发现类似公告。", "scope": "source_claim", "quote": "公元 79 年维苏威火山（Mt. Vesuvius）爆发，庞贝一片狼藉"},
+        {"name": "related_events", "value": "公元79年维苏威火山爆发。", "span": "L120", "claim": "庞贝与公元79年维苏威火山爆发相关。", "scope": "source_claim", "quote": "在庞贝废墟中的房屋和商店墙壁上也发现了类似公告"}
+      ]
+    },
+    {
+      "slug": "hegeso-stele",
+      "candidate_id": "hegeso-stele-work",
+      "type": "work",
+      "title": "赫格索石碑（Hegeso stele）",
+      "name_en": "Hegeso stele",
+      "doc_id": "world-design-history-ch3",
+      "chapter_id": "ch3",
+      "citation": "《世界设计史》第3章“古典时期和早期拜占庭”，L53",
+      "location": "第3章，图3.02 图注",
+      "sentence_summary": "赫格索石碑是源文图3.02 所示的石碑，上有克里斯莫斯椅浮雕，约公元前420年。",
+      "description_zh": "赫格索石碑（Hegeso stele）是源文图3.02 所示的石碑，石碑上有克里斯莫斯椅浮雕，约公元前420年；图注另给图源 DerHexer/Wikimedia Commons。[S1，L53]",
+      "description_en": "The Hegeso stele is the grave stele shown in figure 3.02, bearing a relief of a klismos chair and dated about 420 BCE; the caption credits DerHexer/Wikimedia Commons. [S1, L53]",
+      "source_context": "源文用赫格索石碑上的克里斯莫斯椅浮雕说明该椅的形制。",
+      "gaps": "尺寸、材质、出土情境、馆藏与碑文内容未载；图注是唯一来源。",
+      "confidence": "low",
+      "relations_note": "与克里斯莫斯椅的描绘关系待正式关系层判读；本卡只记录图注直陈。",
+      "fields": [
+        {"name": "title_original", "value": "Hegeso stele", "span": "L53", "claim": "该石碑的原文名为 Hegeso stele。", "scope": "basic_fact", "quote": "赫格索（Hegeso）石碑"},
+        {"name": "format", "value": "石碑浮雕", "span": "L53", "claim": "该石碑上有克里斯莫斯椅浮雕。", "scope": "source_claim", "quote": "赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕"},
+        {"name": "date", "value": "约公元前420年", "span": "L53", "claim": "该石碑约公元前420年。", "scope": "source_claim", "quote": "约公元前420年"},
+        {"name": "visual_features", "value": "克里斯莫斯椅浮雕。", "span": "L53", "claim": "石碑上雕刻克里斯莫斯椅。", "scope": "source_claim", "quote": "克里斯莫斯椅浮雕"},
+        {"name": "instance_boundary", "value": "图3.02 图注为唯一来源；尺寸、材质、出土情境与馆藏未载。", "span": "L53", "claim": "源文只通过图注给出石碑与年代，未给物质细节。", "scope": "source_claim", "quote": "图3.02：赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕，约公元前420年。"}
+      ]
+    }
+  ]
+}

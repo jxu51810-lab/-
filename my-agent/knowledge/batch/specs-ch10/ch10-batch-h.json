@@ -1,0 +1,1141 @@
+{
+  "batch": "ch10-h",
+  "cards": [
+    {
+      "slug": "arts-and-crafts-movement-naylor",
+      "candidate_id": "arts-and-crafts-movement-naylor-publication",
+      "type": "publication",
+      "title": "《艺术与手工艺运动：关于它的起源、理想和对于设计理论的影响的研究》",
+      "name_en": "The Arts and Crafts Movement: A Study of Its Sources, Ideals, and Influence on Design Theory",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L399、L525",
+      "location": "第10章，`## 文献综述`首段；`## 著作`",
+      "sentence_summary": "内勒 1971 年的研究，是 1970—80 年代大量专著中源文列为「最重要」的四部之一。",
+      "description_zh": "该书是基里安·内勒的研究著作，1971 年由麻省理工学院出版社出版。源文在文献综述中把它列为 1970 至 80 年代早期大量专著中「最为重要的书」之一，与前后的安斯康—格里、兰伯恩、卡伦三部并列。[S1，L399、L525]",
+      "description_en": "Gillian Naylor's study (MIT Press, 1971) is one of the four books the source singles out as most important among the monographs that appeared from the 1970s to the early 1980s.",
+      "source_context": "该书是本章文献综述的起点，代表「运动」被写成研究对象的第一波学术化。",
+      "gaps": "源文未给页数、版次与具体论点；只给作者、书名、出版社与年份。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建关系边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L399",
+          "claim": "源文称其为「书」「研究」。",
+          "scope": "bibliographic_fact",
+          "quote": "最为重要的书有"
+        },
+        {
+          "name": "title_original",
+          "value": "The Arts and Crafts Movement: A Study of Its Sources, Ideals, and Influence on Design Theory",
+          "span": "L525",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "The Arts and Crafts Movement: A Study of Its Sources, Ideals, and Influence on Design Theory"
+        },
+        {
+          "name": "publication_year",
+          "value": "1971",
+          "span": "L525",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1971"
+        },
+        {
+          "name": "publication_place",
+          "value": "Cambridge, MA",
+          "span": "L525",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "Cambridge, MA: MIT Press"
+        },
+        {
+          "name": "publisher",
+          "value": "MIT Press",
+          "span": "L525",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "MIT Press"
+        },
+        {
+          "name": "contents",
+          "value": "研究运动的起源、理想及其对设计理论的影响",
+          "span": "L399",
+          "claim": "源文给出副题所示内容。",
+          "scope": "bibliographic_fact",
+          "quote": "关于它的起源、理想和对于设计理论的影响的研究"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Naylor, Gillian. The Arts and Crafts Movement: A Study of Its Sources, Ideals, and Influence on Design Theory. Cambridge, MA: MIT Press, 1971.",
+          "span": "L525",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Naylor, Gillian. The Arts and Crafts Movement: A Study of Its Sources, Ideals, and Influence on Design Theory. Cambridge, MA: MIT Press, 1971."
+        }
+      ]
+    },
+    {
+      "slug": "arts-and-crafts-in-britain-and-america",
+      "candidate_id": "arts-and-crafts-in-britain-and-america-publication",
+      "type": "publication",
+      "title": "《英国和美国的艺术与手工艺》",
+      "name_en": "Arts and Crafts in Britain and America",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L399、L409",
+      "location": "第10章，`## 文献综述`首段；`## 著作`",
+      "sentence_summary": "安斯康与格里 1978 年的合著，把英国与美国放在同一框架下考察。",
+      "description_zh": "该书由伊莎贝拉·安斯康与柴洛特·格里合著，1978 年由纽约 Rizzoli 出版。源文把它列为 1970 至 80 年代早期最重要的专著之一。[S1，L399、L409]",
+      "description_en": "Isabelle Anscombe and Charlotte Gere's joint study (Rizzoli, 1978) treats Britain and America in one frame; the source lists it among the most important monographs of the period.",
+      "source_context": "该书是本章文献综述中唯一明确跨国的合著，为后文「美国」部分预留接口。",
+      "gaps": "源文未给页数、版次与具体论点。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L399",
+          "claim": "源文称其为「书」。",
+          "scope": "bibliographic_fact",
+          "quote": "最为重要的书有"
+        },
+        {
+          "name": "title_original",
+          "value": "Arts and Crafts in Britain and America",
+          "span": "L409",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "Arts and Crafts in Britain and America"
+        },
+        {
+          "name": "publication_year",
+          "value": "1978",
+          "span": "L409",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1978"
+        },
+        {
+          "name": "publication_place",
+          "value": "New York",
+          "span": "L409",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: Rizzoli"
+        },
+        {
+          "name": "publisher",
+          "value": "Rizzoli",
+          "span": "L409",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Rizzoli"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Anscombe, Isabelle and Charlotte Gere. Arts and Crafts in Britain and America. New York: Rizzoli, 1978.",
+          "span": "L409",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Anscombe, Isabelle and Charlotte Gere. Arts and Crafts in Britain and America. New York: Rizzoli, 1978."
+        }
+      ]
+    },
+    {
+      "slug": "utopian-craftsmen",
+      "candidate_id": "utopian-craftsmen-publication",
+      "type": "publication",
+      "title": "《乌托邦手工艺：从科茨沃尔德到芝加哥的艺术与手工艺运动》",
+      "name_en": "Utopian Craftsmen: The Arts and Crafts Movement from the Cotswolds to Chicago",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L399、L482、L488",
+      "location": "第10章，`## 文献综述`首段；`## 著作`（书名跨行）",
+      "sentence_summary": "兰伯恩 1980 年的著作，以「从科茨沃尔德到芝加哥」的地理跨度写运动，是源文所列四部重要专著之一。",
+      "description_zh": "该书由莱昂内尔·兰伯恩著，1980 年由盐湖城 Peregrine Smith 出版。源文把它列为 1970 至 80 年代早期最重要的专著之一；书名中的地理跨度「从科茨沃尔德到芝加哥」标出了运动传播的两端。[S1，L399、L488]",
+      "description_en": "Lionel Lambourne's book (Peregrine Smith, 1980) is one of the four monographs the source singles out; its subtitle marks the movement's span 'from the Cotswolds to Chicago'.",
+      "source_context": "该书的地理框架与本章「英国—美国」的叙述路线一致。",
+      "gaps": "源文未给页数、版次与具体论点；书目条目在 L482/L488 被拆成两行。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L399",
+          "claim": "源文称其为「书」。",
+          "scope": "bibliographic_fact",
+          "quote": "最为重要的书有"
+        },
+        {
+          "name": "title_original",
+          "value": "Utopian Craftsmen: The Arts and Crafts Movement from the Cotswolds to Chicago",
+          "span": "L482",
+          "claim": "书目给出英文书名，跨两行拼合。",
+          "scope": "entity_identity_only",
+          "quote": "Utopian Craftsmen: The"
+        },
+        {
+          "name": "publication_year",
+          "value": "1980",
+          "span": "L488",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1980"
+        },
+        {
+          "name": "publication_place",
+          "value": "Salt Lake City",
+          "span": "L488",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "Salt Lake City: Peregrine Smith"
+        },
+        {
+          "name": "publisher",
+          "value": "Peregrine Smith",
+          "span": "L488",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Peregrine Smith"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Lambourne, Lionel. Utopian Craftsmen: The Arts and Crafts Movement from the Cotswolds to Chicago. Salt Lake City: Peregrine Smith, 1980.",
+          "span": "L488",
+          "claim": "书目条目照录（书名跨行已拼合）。",
+          "scope": "bibliographic_fact",
+          "quote": "Arts and Crafts Movement from the Cotswolds to Chicago. Salt Lake City: Peregrine Smith, 1980."
+        }
+      ]
+    },
+    {
+      "slug": "women-artists-arts-and-crafts",
+      "candidate_id": "women-artists-arts-and-crafts-publication",
+      "type": "publication",
+      "title": "《艺术与手工艺运动中的女艺术家：1870—1914》",
+      "name_en": "Women Artists of the Arts & Crafts Movement: 1870—1914",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L399、L427",
+      "location": "第10章，`## 文献综述`首段；`## 著作`",
+      "sentence_summary": "卡伦 1979 年的研究，专论运动中的女性艺术家，是源文所列四部重要专著之一。",
+      "description_zh": "该书由安瑟·卡伦著，1979 年由纽约 Pantheon Books 出版，专论 1870 至 1914 年间艺术与手工艺运动中的女艺术家。源文把它列为 1970 至 80 年代早期最重要的专著之一。[S1，L399、L427]",
+      "description_en": "Anthea Callen's study (Pantheon Books, 1979) addresses women artists in the movement from 1870 to 1914 and is one of the four monographs the source singles out.",
+      "source_context": "该书为本章「女性在商行与行会中的位置」提供了史学支撑。",
+      "gaps": "源文未给页数、版次与具体论点。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L399",
+          "claim": "源文称其为「书」。",
+          "scope": "bibliographic_fact",
+          "quote": "最为重要的书有"
+        },
+        {
+          "name": "title_original",
+          "value": "Women Artists of the Arts & Crafts Movement: 1870—1914",
+          "span": "L427",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "Women Artists of the Arts & Crafts Movement: 1870—1914"
+        },
+        {
+          "name": "publication_year",
+          "value": "1979",
+          "span": "L427",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1979"
+        },
+        {
+          "name": "publication_place",
+          "value": "New York",
+          "span": "L427",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: Pantheon Books"
+        },
+        {
+          "name": "publisher",
+          "value": "Pantheon Books",
+          "span": "L427",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Pantheon Books"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Callen, Anthea. Women Artists of the Arts & Crafts Movement: 1870—1914. New York: Pantheon Books, 1979.",
+          "span": "L427",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Callen, Anthea. Women Artists of the Arts & Crafts Movement: 1870—1914. New York: Pantheon Books, 1979."
+        }
+      ]
+    },
+    {
+      "slug": "redesigning-the-world",
+      "candidate_id": "redesigning-the-world-publication",
+      "type": "publication",
+      "title": "《世界再设计：威廉·莫里斯，19世纪80年代，以及艺术与手工艺》",
+      "name_en": "Redesigning the World: William Morris, the 1880s, and the Arts and Crafts",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L399、L573",
+      "location": "第10章，`## 文献综述`首段；`## 著作`",
+      "sentence_summary": "斯坦斯基 1985 年的著作，把论述集中在莫里斯 1880 年代这一有限时期。",
+      "description_zh": "该书由彼得·斯坦斯基著，1985 年由普林斯顿大学出版社出版。源文说它「着重于呈现莫里斯在一个有限时期里的作品」，即 1880 年代。[S1，L399、L573]",
+      "description_en": "Peter Stansky's book (Princeton University Press, 1985) concentrates, the source says, on Morris's work in one limited period — the 1880s.",
+      "source_context": "该书是文献综述中唯一以「断代」方法处理莫里斯的著作。",
+      "gaps": "源文未给页数、版次与具体论点。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L399",
+          "claim": "源文称其为「书」。",
+          "scope": "bibliographic_fact",
+          "quote": "彼得·斯坦斯基（Peter Stansky）的"
+        },
+        {
+          "name": "title_original",
+          "value": "Redesigning the World: William Morris, the 1880s, and the Arts and Crafts",
+          "span": "L573",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "Redesigning the World: William Morris, the 1880s, and the Arts and Crafts"
+        },
+        {
+          "name": "publication_year",
+          "value": "1985",
+          "span": "L573",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1985"
+        },
+        {
+          "name": "publication_place",
+          "value": "Princeton, NJ",
+          "span": "L573",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "Princeton, NJ: Princeton University Press"
+        },
+        {
+          "name": "publisher",
+          "value": "Princeton University Press",
+          "span": "L573",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Princeton University Press"
+        },
+        {
+          "name": "contents",
+          "value": "以 1880 年代为限，呈现莫里斯这一时期的作品",
+          "span": "L399",
+          "claim": "源文给出断代范围。",
+          "scope": "source_claim",
+          "quote": "着重于呈现莫里斯在一个有限时期里的作品"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Stansky, Peter. Redesigning the World: William Morris, the 1880s, and the Arts and Crafts. Princeton, NJ: Princeton University Press, 1985.",
+          "span": "L573",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Stansky, Peter. Redesigning the World: William Morris, the 1880s, and the Arts and Crafts. Princeton, NJ: Princeton University Press, 1985."
+        }
+      ]
+    },
+    {
+      "slug": "arts-and-crafts-movement-cumming-kaplan",
+      "candidate_id": "arts-and-crafts-movement-cumming-kaplan-publication",
+      "type": "publication",
+      "title": "《艺术与手工艺运动》",
+      "name_en": "The Arts and Crafts Movement",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L399、L445",
+      "location": "第10章，`## 文献综述`首段；`## 著作`（与《私人印刷厂》同处一行）",
+      "sentence_summary": "卡明斯与卡普兰 1991 年的简要回顾，在更新更早材料的基础上写成。",
+      "description_zh": "该书由伊丽莎白·卡明斯与温迪·卡普兰合著，1991 年由伦敦 Ames and Hudson 出版。源文说它「是在更新了更早材料基础上的简要回顾」。[S1，L399、L445]",
+      "description_en": "Elizabeth Cumming and Wendy Kaplan's book (Ames and Hudson, 1991) is, the source says, a brief survey that updates earlier material.",
+      "source_context": "该书是文献综述中定位为「简要回顾」的一部，与专题研究形成层次。",
+      "gaps": "源文未给页数、版次与具体论点；书目条目与《私人印刷厂》共用一行。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著（综述）",
+          "span": "L399",
+          "claim": "源文称其为「简要回顾」。",
+          "scope": "bibliographic_fact",
+          "quote": "简要回顾"
+        },
+        {
+          "name": "title_original",
+          "value": "The Arts and Crafts Movement",
+          "span": "L445",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "The Arts and Crafts Movement"
+        },
+        {
+          "name": "publication_year",
+          "value": "1991",
+          "span": "L445",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1991"
+        },
+        {
+          "name": "publication_place",
+          "value": "London",
+          "span": "L445",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "London: Ames and Hudson"
+        },
+        {
+          "name": "publisher",
+          "value": "Ames and Hudson",
+          "span": "L445",
+          "claim": "书目给出出版社（源文拼作 Ames，通行为 Thames & Hudson）。",
+          "scope": "bibliographic_fact",
+          "quote": "Ames and Hudson"
+        },
+        {
+          "name": "contents",
+          "value": "在更新更早材料基础上的简要回顾",
+          "span": "L399",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "是在更新了更早材料基础上的简要回顾"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Cumming, Elizabeth and Wendy Kaplan. The Arts and Crafts Movement. London: Ames and Hudson, 1991.",
+          "span": "L445",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Cumming, Elizabeth and Wendy Kaplan. The Arts and Crafts Movement. London: Ames and Hudson, 1991."
+        }
+      ]
+    },
+    {
+      "slug": "arts-and-crafts-movement-in-europe-and-america",
+      "candidate_id": "arts-and-crafts-movement-in-europe-and-america-publication",
+      "type": "publication",
+      "title": "《欧洲和美国的艺术与手工艺运动》",
+      "name_en": "The Arts & Crafts Movement in Europe and America: Design for the Modern World",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L399、L470",
+      "location": "第10章，`## 文献综述`首段；`## 著作`",
+      "sentence_summary": "卡普兰编、2004 年伦敦 Thames and Hudson 出版，伴随洛杉矶艺术博物馆展览的文集。",
+      "description_zh": "该书由温迪·卡普兰编辑，2004 年由伦敦 Thames and Hudson 出版，是洛杉矶艺术博物馆展览相伴随的文集。源文把它放在卡普兰策划的展览之后叙述，说明它既是展览的产物，也是跨国研究的集合。[S1，L399、L470]",
+      "description_en": "Edited by Wendy Kaplan (Thames and Hudson, 2004), this volume accompanied the exhibition Kaplan curated at the Los Angeles County Museum of Art and gathers transnational studies.",
+      "source_context": "该书是文献综述中「展览—文集」模式的代表，与 V&A 的莫里斯展文集并列。",
+      "gaps": "源文未给页数、篇目与各章作者；「洛杉矶艺术博物馆」的中文名未给。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "展览文集",
+          "span": "L399",
+          "claim": "源文称其为「文集」。",
+          "scope": "bibliographic_fact",
+          "quote": "相伴随的文集"
+        },
+        {
+          "name": "title_original",
+          "value": "The Arts & Crafts Movement in Europe and America: Design for the Modern World",
+          "span": "L470",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "The Arts & Crafts Movement in Europe and America: Design for the Modern World"
+        },
+        {
+          "name": "publication_year",
+          "value": "2004",
+          "span": "L470",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "2004"
+        },
+        {
+          "name": "publication_place",
+          "value": "London",
+          "span": "L470",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "London: Thames and Hudson"
+        },
+        {
+          "name": "publisher",
+          "value": "Thames and Hudson",
+          "span": "L470",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Thames and Hudson"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Kaplan, Wendy, ed. The Arts & Crafts Movement in Europe and America: Design for the Modern World. London: Thames and Hudson, 2004.",
+          "span": "L470",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Kaplan, Wendy, ed. The Arts & Crafts Movement in Europe and America: Design for the Modern World. London: Thames and Hudson, 2004."
+        }
+      ]
+    },
+    {
+      "slug": "the-aesthetic-movement-aslin",
+      "candidate_id": "the-aesthetic-movement-aslin-publication",
+      "type": "publication",
+      "title": "《唯美主义运动：新艺术风格的序曲》",
+      "name_en": "The Aesthetic Movement: Prelude to Art Nouveau",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L399、L415",
+      "location": "第10章，`## 文献综述`首段；`## 著作`",
+      "sentence_summary": "阿斯林 1969 年的著作，源文称其仍是关于「艺术运动」很有价值的资料。",
+      "description_zh": "该书由伊丽莎白·阿斯林著，1969 年由纽约 Excalibur Books 出版。源文说它「仍然是有关于『艺术运动』的很有价值的资料」。[S1，L399、L415]",
+      "description_en": "Elizabeth Aslin's book (Excalibur Books, 1969) remains, the source says, valuable material on the Art Movement.",
+      "source_context": "该书是文献综述中唯一专论「艺术运动/唯美主义」的著作，与本批 C 组的术语卡对应。",
+      "gaps": "源文未给页数、版次与具体论点；书目条目中作者名后缺句点。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L399",
+          "claim": "源文称其为「资料」。",
+          "scope": "bibliographic_fact",
+          "quote": "很有价值的资料"
+        },
+        {
+          "name": "title_original",
+          "value": "The Aesthetic Movement: Prelude to Art Nouveau",
+          "span": "L415",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "The Aesthetic Movement: Prelude to Art Nouveau"
+        },
+        {
+          "name": "publication_year",
+          "value": "1969",
+          "span": "L415",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1969"
+        },
+        {
+          "name": "publication_place",
+          "value": "New York",
+          "span": "L415",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: Excalibur Books"
+        },
+        {
+          "name": "publisher",
+          "value": "Excalibur Books",
+          "span": "L415",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Excalibur Books"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Aslin, Elizabeth. The Aesthetic Movement: Prelude to Art Nouveau. New York: Excalibur Books, 1969.",
+          "span": "L415",
+          "claim": "书目条目照录（原条目作者名后缺句点，引用时补）。",
+          "scope": "bibliographic_fact",
+          "quote": "Aslin, Elizabeth The Aesthetic Movement: Prelude to Art Nouveau. New York: Excalibur Books, 1969."
+        }
+      ]
+    },
+    {
+      "slug": "liberty-style-levy",
+      "candidate_id": "liberty-style-levy-publication",
+      "type": "publication",
+      "title": "《自由风格：典范年代——1898—1910》",
+      "name_en": "Liberty Style: The Classic Years, 1898—1910",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L399、L494",
+      "location": "第10章，`## 文献综述`首段；`## 著作`",
+      "sentence_summary": "利维 1986 年的著作，源文称其对利伯提百货公司的运行方式给出了可靠解释。",
+      "description_zh": "该书由莫文·利维著，1986 年由纽约 Rizzoli 出版。源文说它「对于那个百货公司运行的方式给出了可靠解释」——「那个百货公司」即利伯提。[S1，L399、L494]",
+      "description_en": "Mervyn Levy's book (Rizzoli, 1986) gives, the source says, a reliable account of how that department store operated — Liberty.",
+      "source_context": "该书是本章利伯提一节的史学依据。",
+      "gaps": "源文未给页数、版次与具体论点。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L399",
+          "claim": "源文称其为「书」。",
+          "scope": "bibliographic_fact",
+          "quote": "莫文·利维的"
+        },
+        {
+          "name": "title_original",
+          "value": "Liberty Style: The Classic Years, 1898—1910",
+          "span": "L494",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "Liberty Style: The Classic Years, 1898—1910"
+        },
+        {
+          "name": "publication_year",
+          "value": "1986",
+          "span": "L494",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1986"
+        },
+        {
+          "name": "publication_place",
+          "value": "New York",
+          "span": "L494",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: Rizzoli"
+        },
+        {
+          "name": "publisher",
+          "value": "Rizzoli",
+          "span": "L494",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Rizzoli"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Levy, Mervyn. Liberty Style: The Classic Years, 1898—1910. New York: Rizzoli, 1986.",
+          "span": "L494",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Levy, Mervyn. Liberty Style: The Classic Years, 1898—1910. New York: Rizzoli, 1986."
+        }
+      ]
+    },
+    {
+      "slug": "the-desire-of-my-eyes",
+      "candidate_id": "the-desire-of-my-eyes-publication",
+      "type": "publication",
+      "title": "《眼睛的渴望：约翰·拉斯金的生活和工作》",
+      "name_en": "The Desire of My Eyes: The Life and Work of John Ruskin",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L401、L476",
+      "location": "第10章，`## 文献综述`第二段；`## 著作`",
+      "sentence_summary": "坎普 1990 年的拉斯金传记，由德文译出。",
+      "description_zh": "该书由沃尔夫冈·坎普著，由 Jan van Heurk 从德文译出，1990 年由纽约 Farrar, Straus, and Giroux 出版。源文把它列在「很多关于个人的专著」之首。[S1，L401、L476]",
+      "description_en": "Wolfgang Kemp's life of Ruskin, translated from the German by Jan van Heurk (Farrar, Straus, and Giroux, 1990), heads the source's list of individual monographs.",
+      "source_context": "该书是本章拉斯金一线的传记依据。",
+      "gaps": "源文未给页数、版次与德文原书名。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "传记",
+          "span": "L401",
+          "claim": "源文称其为「关于个人的专著」。",
+          "scope": "bibliographic_fact",
+          "quote": "有很多关于个人的专著"
+        },
+        {
+          "name": "title_original",
+          "value": "The Desire of My Eyes: The Life and Work of John Ruskin",
+          "span": "L476",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "The Desire of My Eyes: The Life and Work of John Ruskin"
+        },
+        {
+          "name": "publication_year",
+          "value": "1990",
+          "span": "L476",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1990"
+        },
+        {
+          "name": "publication_place",
+          "value": "New York",
+          "span": "L476",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: Farrar, Straus, and Giroux"
+        },
+        {
+          "name": "publisher",
+          "value": "Farrar, Straus, and Giroux",
+          "span": "L476",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Farrar, Straus, and Giroux"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Kemp, Wolfgang. The Desire of My Eyes: The Life and Work of John Ruskin. Translated from the German by Jan van Heurk. New York: Farrar, Straus, and Giroux, 1990.",
+          "span": "L476",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Kemp, Wolfgang. The Desire of My Eyes: The Life and Work of John Ruskin. Translated from the German by Jan van Heurk. New York: Farrar, Straus, and Giroux, 1990."
+        }
+      ]
+    },
+    {
+      "slug": "william-morris-a-biography",
+      "candidate_id": "william-morris-a-biography-publication",
+      "type": "publication",
+      "title": "《威廉·莫里斯传记》",
+      "name_en": "William Morris: A Biography",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L401、L500、L501",
+      "location": "第10章，`## 文献综述`第二段；`## 著作`（跨行）",
+      "sentence_summary": "林赛 1979 年的莫里斯传记，纽约 Taplinger 出版。",
+      "description_zh": "该书由杰克·林德斯著，1979 年由纽约 Taplinger 出版。源文把它列在「很多关于个人的专著」之中，未给具体论点。[S1，L401、L500]",
+      "description_en": "Jack Lindsay's biography (Taplinger, 1979) is listed among the individual monographs the source mentions without further comment.",
+      "source_context": "该书与沃特金森的《作为设计师的威廉·莫里斯》构成传记与专题两种写法。",
+      "gaps": "源文未给页数、版次与具体论点；书目条目在 L500/L501 分两行。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "传记",
+          "span": "L401",
+          "claim": "源文称其为「关于个人的专著」。",
+          "scope": "bibliographic_fact",
+          "quote": "有很多关于个人的专著"
+        },
+        {
+          "name": "title_original",
+          "value": "William Morris: A Biography",
+          "span": "L500",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "William Morris: A Biography"
+        },
+        {
+          "name": "publication_year",
+          "value": "1979",
+          "span": "L501",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1979"
+        },
+        {
+          "name": "publication_place",
+          "value": "New York",
+          "span": "L501",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: Taplinger"
+        },
+        {
+          "name": "publisher",
+          "value": "Taplinger",
+          "span": "L501",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Taplinger"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Lindsay, Jack. William Morris: A Biography. New York: Taplinger, 1979.",
+          "span": "L500",
+          "claim": "书目条目照录（跨行拼合：L500 作者与书名、L501 出版项）。",
+          "scope": "bibliographic_fact",
+          "quote": "Lindsay, Jack. William Morris: A Biography."
+        }
+      ]
+    },
+    {
+      "slug": "walter-crane-spencer",
+      "candidate_id": "walter-crane-spencer-publication",
+      "type": "publication",
+      "title": "《瓦尔特·克兰》",
+      "name_en": "Walter Crane",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L401、L567",
+      "location": "第10章，`## 文献综述`第二段；`## 著作`",
+      "sentence_summary": "斯宾塞 1975 年的克兰研究专著，纽约 Macmillan 出版。",
+      "description_zh": "该书由伊莎贝尔·斯宾塞著，1975 年由纽约 Macmillan 出版。源文把它列在「很多关于个人的专著」之中。[S1，L401、L567]",
+      "description_en": "Isabel Spencer's study of Crane (Macmillan, 1975) is listed among the individual monographs.",
+      "source_context": "该书是本章克兰一线的唯一专著依据。",
+      "gaps": "源文未给页数、版次与具体论点。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L401",
+          "claim": "源文称其为「关于个人的专著」。",
+          "scope": "bibliographic_fact",
+          "quote": "有很多关于个人的专著"
+        },
+        {
+          "name": "title_original",
+          "value": "Walter Crane",
+          "span": "L567",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "Walter Crane"
+        },
+        {
+          "name": "publication_year",
+          "value": "1975",
+          "span": "L567",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1975"
+        },
+        {
+          "name": "publication_place",
+          "value": "New York",
+          "span": "L567",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: Macmillan"
+        },
+        {
+          "name": "publisher",
+          "value": "Macmillan",
+          "span": "L567",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Macmillan"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Spencer, Isabel. Walter Crane. New York: Macmillan, 1975.",
+          "span": "L567",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Spencer, Isabel. Walter Crane. New York: Macmillan, 1975."
+        }
+      ]
+    },
+    {
+      "slug": "the-simple-life-ashbee",
+      "candidate_id": "the-simple-life-ashbee-publication",
+      "type": "publication",
+      "title": "《简单生活：阿什比在科茨沃尔德》",
+      "name_en": "The Simple Life: C. R. Ashbee in the Cotswolds",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L401、L507",
+      "location": "第10章，`## 文献综述`第二段；`## 著作`",
+      "sentence_summary": "麦卡锡 1981 年的著作，专写阿什比在科茨沃尔德的时期。",
+      "description_zh": "该书由菲奥娜·麦克凯西著，1981 年由伦敦 Lund Humphries 出版。源文把它列在「很多关于个人的专著」之中；书名限定在阿什比迁往科茨沃尔德之后。[S1，L401、L507]",
+      "description_en": "Fiona McCarthy's book (Lund Humphries, 1981) is confined to Ashbee's Cotswold years and is listed among the individual monographs.",
+      "source_context": "该书与本章阿什比「只维持六年」的试验直接对应。",
+      "gaps": "源文未给页数、版次与具体论点。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L401",
+          "claim": "源文称其为「关于个人的专著」。",
+          "scope": "bibliographic_fact",
+          "quote": "有很多关于个人的专著"
+        },
+        {
+          "name": "title_original",
+          "value": "The Simple Life: C.R. Ashbee in the Cotswolds",
+          "span": "L507",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "The Simple Life: C.R. Ashbee in the Cotswolds"
+        },
+        {
+          "name": "publication_year",
+          "value": "1981",
+          "span": "L507",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1981"
+        },
+        {
+          "name": "publication_place",
+          "value": "London",
+          "span": "L507",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "London: Lund Humphries"
+        },
+        {
+          "name": "publisher",
+          "value": "Lund Humphries",
+          "span": "L507",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Lund Humphries"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "McCarthy, Fiona. The Simple Life: C.R. Ashbee in the Cotswolds. London: Lund Humphries, 1981.",
+          "span": "L507",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "McCarthy, Fiona. The Simple Life: C.R. Ashbee in the Cotswolds. London: Lund Humphries, 1981."
+        }
+      ]
+    },
+    {
+      "slug": "c-r-ashbee-crawford",
+      "candidate_id": "c-r-ashbee-crawford-publication",
+      "type": "publication",
+      "title": "《阿什比：一位建筑师、设计师和浪漫主义者》",
+      "name_en": "C.R. Ashbee: Architect, Designer & Romantic Socialist",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L401、L439",
+      "location": "第10章，`## 文献综述`第二段；`## 著作`",
+      "sentence_summary": "克罗弗德 1985 年的阿什比研究，耶鲁大学出版社出版。",
+      "description_zh": "该书由艾伦·克罗弗德著，1985 年由纽黑文耶鲁大学出版社出版。源文把它列在「很多关于个人的专著」之中，未给具体论点。[S1，L401、L439]",
+      "description_en": "Alan Crawford's study (Yale University Press, 1985) is listed among the individual monographs without further comment.",
+      "source_context": "该书作者另有 2002 年论本森与机器的论文，源文在文献综述中特别提到。",
+      "gaps": "源文未给页数、版次与具体论点。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L401",
+          "claim": "源文称其为「关于个人的专著」。",
+          "scope": "bibliographic_fact",
+          "quote": "有很多关于个人的专著"
+        },
+        {
+          "name": "title_original",
+          "value": "C.R. Ashbee: Architect, Designer & Romantic Socialist",
+          "span": "L439",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "C.R. Ashbee: Architect, Designer & Romantic Socialist"
+        },
+        {
+          "name": "publication_year",
+          "value": "1985",
+          "span": "L439",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1985"
+        },
+        {
+          "name": "publication_place",
+          "value": "New Haven",
+          "span": "L439",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "New Haven: Yale University Press"
+        },
+        {
+          "name": "publisher",
+          "value": "Yale University Press",
+          "span": "L439",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Yale University Press"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Crawford, Alan. C.R. Ashbee: Architect, Designer & Romantic Socialist. New Haven: Yale University Press, 1985.",
+          "span": "L439",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Crawford, Alan. C.R. Ashbee: Architect, Designer & Romantic Socialist. New Haven: Yale University Press, 1985."
+        }
+      ]
+    },
+    {
+      "slug": "the-private-presses",
+      "candidate_id": "the-private-presses-publication",
+      "type": "publication",
+      "title": "《私人印刷厂》",
+      "name_en": "The Private Presses",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L403、L445",
+      "location": "第10章，`## 文献综述`第三段；`## 著作`（与《艺术与手工艺运动》同处一行）",
+      "sentence_summary": "富兰克林与特纳 1991 年的第二版，源文称其为 1890 年代英国私人印刷运动的最好介绍。",
+      "description_zh": "该书由科林·富兰克林与约翰·特纳合著，1991 年由奥尔德肖特 Scolar Press 出版第二版。源文说它是「对于19世纪90年代英国私人印刷运动的最好介绍」。[S1，L403、L445]",
+      "description_en": "Colin Franklin with John Turner's The Private Presses, 2nd ed. (Scolar Press, 1991), is called by the source the best introduction to the British private press movement of the 1890s.",
+      "source_context": "该书是本章私人印刷一节的史学依据，与凯尔姆斯哥特专题研究并列。",
+      "gaps": "源文未给页数、初版年份与具体论点；书目条目与《艺术与手工艺运动》共用一行。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "研究专著",
+          "span": "L403",
+          "claim": "源文称其为「最好的介绍」。",
+          "scope": "bibliographic_fact",
+          "quote": "最好介绍"
+        },
+        {
+          "name": "title_original",
+          "value": "The Private Presses",
+          "span": "L445",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "The Private Presses"
+        },
+        {
+          "name": "publication_year",
+          "value": "1991（第二版）",
+          "span": "L445",
+          "claim": "书目给出年份与版次。",
+          "scope": "bibliographic_fact",
+          "quote": "2nd ed. Aldershot: Scolar Press, 1991"
+        },
+        {
+          "name": "publication_place",
+          "value": "Aldershot",
+          "span": "L445",
+          "claim": "书目给出出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "Aldershot: Scolar Press"
+        },
+        {
+          "name": "publisher",
+          "value": "Scolar Press",
+          "span": "L445",
+          "claim": "书目给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Scolar Press"
+        },
+        {
+          "name": "edition",
+          "value": "2nd ed.",
+          "span": "L445",
+          "claim": "书目给出第二版。",
+          "scope": "bibliographic_fact",
+          "quote": "2nd ed."
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Franklin, Colin with John Turner. The Private Presses, 2nd ed. Aldershot: Scolar Press, 1991.",
+          "span": "L445",
+          "claim": "书目条目照录。",
+          "scope": "bibliographic_fact",
+          "quote": "Franklin, Colin with John Turner. The Private Presses, 2nd ed. Aldershot: Scolar Press, 1991."
+        }
+      ]
+    },
+    {
+      "slug": "william-morris-and-the-art-of-the-book",
+      "candidate_id": "william-morris-and-the-art-of-the-book-publication",
+      "type": "publication",
+      "title": "《威廉·莫里斯与书籍艺术》",
+      "name_en": "William Morris and the Art of the Book",
+      "doc_id": "world-design-history-ch10",
+      "chapter_id": "ch10",
+      "citation": "《世界设计史》第10章，L403、L598",
+      "location": "第10章，`## 文献综述`第三段；`## 著作`",
+      "sentence_summary": "1976 年摩根图书馆与牛津大学出版社联合出版的三篇专论合集：莫里斯作为藏书家、书法家与字体排印家。",
+      "description_zh": "该书 1976 年由纽约皮尔庞特·摩根图书馆与牛津大学出版社联合出版，收三篇专论：保罗·尼德汉姆写莫里斯作为书籍收藏家，约瑟夫·邓拉普写作为书法家，约翰·德雷福斯写作为字体排印家。源文把它与《威廉·莫里斯和凯尔姆斯哥特》并列为凯尔姆斯哥特研究的主要作品。[S1，L403、L598]",
+      "description_en": "Published in 1976 by the Pierpont Morgan Library and Oxford University Press, this volume gathers three essays: Paul Needham on Morris as book collector, Joseph Dunlap as calligrapher, John Dreyfuss as typographer. The source pairs it with William Morris & Kelmscott as the main literature on the press.",
+      "source_context": "该书是本章「莫里斯三种身份」的史学分工，与正文里「藏书—书法—排印」三线呼应。",
+      "gaps": "源文未给页数、编者与篇目页码；书目条目中「The Pierpont Morgan Library」被印作「e Pierpont Morgan Library」，照录并注明。",
+      "confidence": "high",
+      "relations_note": "史料层卡，不建边。",
+      "fields": [
+        {
+          "name": "publication_type",
+          "value": "论文集",
+          "span": "L403",
+          "claim": "源文称其为「大量作品」之一。",
+          "scope": "bibliographic_fact",
+          "quote": "关于凯尔姆斯哥特印刷厂的大量作品包括"
+        },
+        {
+          "name": "title_original",
+          "value": "William Morris and the Art of the Book",
+          "span": "L598",
+          "claim": "书目给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "William Morris and the Art of the Book"
+        },
+        {
+          "name": "publication_year",
+          "value": "1976",
+          "span": "L598",
+          "claim": "书目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1976"
+        },
+        {
+          "name": "publication_place",
+          "value": "New York / Oxford",
+          "span": "L598",
+          "claim": "书目给出两处出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: e Pierpont Morgan Library, and New York and Oxford: Oxford University Press"
+        },
+        {
+          "name": "publisher",
+          "value": "Pierpont Morgan Library; Oxford University Press",
+          "span": "L598",
+          "claim": "书目给出两家出版方。",
+          "scope": "bibliographic_fact",
+          "quote": "Pierpont Morgan Library"
+        },
+        {
+          "name": "contents",
+          "value": "莫里斯作为书籍收藏家（尼德汉姆）、书法家（邓拉普）、字体排印家（德雷福斯）三篇专论",
+          "span": "L403",
+          "claim": "源文给出三篇分工。",
+          "scope": "source_claim",
+          "quote": "作为书籍收藏家的部分由保罗·尼德汉姆（Paul Needham）负责，作为书法家的是约瑟夫·邓拉普（Joseph Dunlap）负责，作为字体排印家的是约翰·德雷福斯（John Dreyfuss）"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "William Morris and the Art of the Book: With Essays on William Morris as Book Collector by Paul Needham, as Calligrapher by Joseph Dunlap, and as Typographer by John Dreyfuss. New York: The Pierpont Morgan Library, and New York and Oxford: Oxford University Press, 1976.",
+          "span": "L598",
+          "claim": "书目条目照录（源文将 The 印作 e，引用时补全并在边界字段注明）。",
+          "scope": "bibliographic_fact",
+          "quote": "William Morris and the Art of the Book: With Essays on William Morris as Book Collector by Paul Needham, as Calligrapher by Joseph Dunlap, and as Typographer by John Dreyfuss."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文书目将「The Pierpont Morgan Library」印作「e Pierpont Morgan Library」，缺首字母；引用时补全，原文照录于本字段",
+          "span": "L598",
+          "claim": "源文自身排印缺失，照录不改。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: e Pierpont Morgan Library"
+        }
+      ]
+    }
+  ]
+}

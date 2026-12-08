@@ -1,0 +1,375 @@
+{
+  "doc_id": "2026-mineru-ch02-early-civilizations",
+  "reconciliation_kind": "pdf_original_cross_check",
+  "reconciled_at": "2026-12-03",
+  "reconciled_by": "agent",
+  "purpose": "回 PDF 原件核对门禁 R1 所依据的全部文本类缺陷：QF-01 的 5 处断句（L11/41/113/171/272）与 QF-02 的 2 处书目断行（L290/354），逐处给出 PDF 页码/栏位/块坐标证据。",
+  "scope_note": "本文件覆盖 QF-01（5 处）与 QF-02（2 处）共 7 处，这是 R1 门禁的全部文本类依据。其中 L11 为真实丢段（已补文 67 字符）；其余 6 处经 PDF 原件核对为排版断行/图文混排切断，文字完整、MinerU 阅读顺序正确，已重分类为 layout_wrap_no_loss，不计为来源缺陷。QF-03 标题层级、QF-04 外链图、QF-05 图注错位、QF-06 版权行交错、QF-07 重复行、QF-08 异文不属于 R1 的文本完整性范围，本文件未涉及，状态不变。",
+  "detector": {
+    "script": "scripts/reconcile_pdf_columns.py",
+    "method": "按『页→栏』合并 + 12 字 k-gram 集合查找 + 连续未覆盖 ≥25 字",
+    "report": "reports/pdf-column-reconciliation-ch02.json",
+    "summary": {
+      "columns_checked": 38,
+      "gaps_found": 1,
+      "pdf_norm_chars": 17847,
+      "missing_norm_chars": 64,
+      "coverage_ratio": 0.9964
+    },
+    "summary_note": "missing_norm_chars=64 是 k-gram（12 字窗口）未覆盖区间的长度，与 findings 中人工核定后的精确补文（63 个纯汉字）相差 1 字，属窗口边界效应，不是矛盾。以 findings 的 missing_text 为准。"
+  },
+  "source_pdf": {
+    "path": "E:/本地知识库/世界设计史/世界设计史I_章节切分/6第2章早期文明.pdf",
+    "page_count": 20,
+    "page_rect": "515.05 x 689.05",
+    "text_layer_present": true,
+    "extractor": "PyMuPDF (pymupdf 1.28.2), block mode + 300dpi 区域渲染目视核验",
+    "layout_finding": "双栏排版，分栏中线约 257.5pt。本页（p2）为分块换栏：左栏为『·美索不达米亚』小节正文（y=436-599），右栏顶部（y=39-93）承接左栏末句，右栏中部起为后续段落。MinerU 读完左栏末句即跳到右栏 y=110 的段落，丢弃了右栏 y=39-93 的整段。"
+  },
+  "findings": [
+    {
+      "qf_id": "QF-01",
+      "qf_item": "该 QF 共登记 5 处断句，本条为第 1 处：L11（真实丢段）",
+      "kind": "cross_column_text_loss",
+      "original_diagnosis": "L11 以『这一时期工』结束、L13 另起『归于「文明」概念下的生活方式……』",
+      "corrected_diagnosis": "同页跨栏丢段。p2 左栏末『这一时期工』应接同页右栏首『匠成为一种独特的劳动者类型……』。MinerU 丢弃了右栏 y=39-93 整段（约 67 字符），直接跳到右栏 y=110 的新段落。",
+      "mineru_break": {
+        "line_before": 11,
+        "tail": "在定居社会出现了非正式的劳动力划分，但是直到首个文明出现才正式明确了社会分工，这一时期工",
+        "line_after": 13,
+        "head": "归于“文明”概念下的生活方式首次出现于底格里斯河和幼发拉底河附近的美索不达米亚"
+      },
+      "pdf_evidence": [
+        {
+          "page": 2,
+          "column": "left",
+          "y": 599,
+          "x": 92,
+          "text": "个文明出现才正式明确了社会分工，这一时期工"
+        },
+        {
+          "page": 2,
+          "column": "right",
+          "y": 39,
+          "x": 287,
+          "text": "匠成为一种独特的劳动者类型，并且能够将手工"
+        },
+        {
+          "page": 2,
+          "column": "right",
+          "y": 55,
+          "x": 287,
+          "text": "艺制造作为全职工作c职业工匠的出现也带来了"
+        },
+        {
+          "page": 2,
+          "column": "right",
+          "y": 74,
+          "x": 287,
+          "text": "新的培训和生产方式，从而使工艺融入更大的经"
+        },
+        {
+          "page": 2,
+          "column": "right",
+          "y": 93,
+          "x": 287,
+          "text": "济体中。"
+        }
+      ],
+      "ocr_noise_resolved": {
+        "issue": "PDF 文本层把『全职工作』后的句号识别为拉丁字母 c（『艺制造作为全职工作c职业工匠』）",
+        "resolution": "渲染 p2 右栏 y=30-105 区域（300dpi）目视核验，该字符为句号『。』，非字母 c",
+        "evidence_image": "ch02_p2_right_top.png（临时核验图，未入包）"
+      },
+      "missing_text": "匠成为一种独特的劳动者类型，并且能够将手工艺制造作为全职工作。职业工匠的出现也带来了新的培训和生产方式，从而使工艺融入更大的经济体中。",
+      "missing_text_meta": {
+        "chars_with_punctuation": 67,
+        "chars_cjk_only": 63,
+        "note": "以 PDF 原件逐字为准，未增删任何字；两处标点（全职工作后、经济体中后）均经图像核验为句号。字数经脚本复核：含标点 67、纯汉字 63。"
+      },
+      "joined_paragraph": "“文明”这个术语大体上是指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工。这样的城市社会既不同于之前的小型定居社会，也不同于从中脱胎的早期游牧部落。有据可查的设计理念出现在首个游牧民族，换言之，一些简单工具和主要用于狩猎的复合工具的发明在定居社会中得到发展，包括农耕、房屋建造、炊具和贮藏盈余食品所用的工具。在定居社会出现了非正式的劳动力划分，但是直到首个文明出现才正式明确了社会分工，这一时期工匠成为一种独特的劳动者类型，并且能够将手工艺制造作为全职工作。职业工匠的出现也带来了新的培训和生产方式，从而使工艺融入更大的经济体中。",
+      "joined_paragraph_meta": {
+        "construction": "MinerU 快照 L11 全文 + 本文件 missing_text，逐字拼接，未改动 L11 任何字符",
+        "ends_before": "L13『归于“文明”概念下的生活方式首次出现于……』为原书另起段落"
+      },
+      "next_paragraph_note": {
+        "issue": "L13 以『归于「文明」概念下的生活方式』开头，无显式主语，读来突兀",
+        "verification": "渲染 p2 右栏 y=85-145 区域核验，PDF 原件确为空行后另起一段（首行缩进），起始字即『归于』，前无省略内容",
+        "conclusion": "此为原书表述，不是 MinerU 缺陷。不得为其补写主语或增字。",
+        "evidence_image": "ch02_p2_right_mid.png（临时核验图，未入包）"
+      },
+      "status": "reconciled",
+      "confidence": "high",
+      "basis": "左栏末块（y=599）与右栏首块（y=39）同页，字符首尾严格衔接（『这一时期工』+『匠成为』）；补文四块（y=39/55/74/93）在 PDF 中连续且以句号收尾；grep 确认『全职工作』『劳动者类型』在 MinerU 全文其余位置均无出现，排除错位可能。"
+    },
+    {
+      "qf_id": "QF-01",
+      "qf_item": "该 QF 共登记 5 处断句，本条为第 2 处：L41（被图 2.02 切断）",
+      "kind": "layout_wrap_no_loss",
+      "original_diagnosis": "L41 以『由于要负责文字的记』结束，L43 为图 2.02 外链，L46 图注、L47 版权，L49 才接『录，抄写员们承担了……』",
+      "corrected_diagnosis": "原书图文混排导致的物理断句，不是文本缺陷。p4 左栏正文写到 y=301『由于要负责文字的记』，其下 y≈305-590 为图 2.02 图版，y=595 为图注与版权行；句子在右栏 y=40 以『录，抄写员们承担了……』继续。MinerU 的 L41→L43(图)→L46(图注)→L49(正文续) 顺序与原书版面一致，未丢字、未错位。",
+      "mineru_break": {
+        "line_before": 41,
+        "tail": "……记录员都是用芦苇笔在湿黏土上刻写楔形文字，然后将其放在太阳下晒干或放进窑里烤干。由于要负责文字的记",
+        "line_after": 49,
+        "head": "录，抄写员们承担了日后复印机的职能，而不同之处在于复印机是提前输入好后才开始工作的。"
+      },
+      "pdf_evidence": [
+        {
+          "page": 4,
+          "column": "left",
+          "y": 293,
+          "text": "……放进窑里烤干。由于要负责文字的记"
+        },
+        {
+          "page": 4,
+          "column": "left",
+          "y": 595,
+          "text": "图2.02 图注 + 版权信息：The Metropolitan Museum of Art, Purchase, 1886 (86.11.286a)"
+        },
+        {
+          "page": 4,
+          "column": "right",
+          "y": 40,
+          "text": "录，抄写员们承担了日后复印机的职能，而不同之处在于复印机是提前输入好后才开始工作的。"
+        }
+      ],
+      "missing_text": null,
+      "missing_text_meta": {
+        "chars_with_punctuation": 0,
+        "chars_cjk_only": 0,
+        "note": "无丢字。断点两侧在 PDF 中原件逐字连续。"
+      },
+      "joined_sentence": "在该地区莎草纸和纸张发明之前的很长一段时间，记录员都是用芦苇笔在湿黏土上刻写楔形文字，然后将其放在太阳下晒干或放进窑里烤干。由于要负责文字的记录，抄写员们承担了日后复印机的职能，而不同之处在于复印机是提前输入好后才开始工作的。",
+      "interruption_cause": "figure_block（图 2.02 图版 + 图注 + 版权行占用左栏下半，正文在右栏续写）",
+      "status": "reclassified_no_defect",
+      "confidence": "high",
+      "basis": "PDF 块坐标：左栏正文末块 y=293-301，左栏末块 y=595 为图注版权行（非正文），右栏首块 y=40 为正文续。两侧字符首尾严格衔接（『的记』+『录，』），拼接后语义完整，且『录，抄写员们』在 MinerU 全文仅此一处出现，排除错位。"
+    },
+    {
+      "qf_id": "QF-01",
+      "qf_item": "该 QF 共登记 5 处断句，本条为第 3 处：L113（被图 2.06 切断）",
+      "kind": "layout_wrap_no_loss",
+      "original_diagnosis": "L113 以『而不仅仅是创造单一』结束，L115 为图 2.06 外链，L119 图注，L122 才接『的物体或物体类型。』",
+      "corrected_diagnosis": "原书图文混排导致的物理断句，不是文本缺陷。p7 右栏正文写到 y=603『而不仅仅是创造单一』，p8 左栏 y≈40-370 为图 2.06 图版，y=377 为图注，y=418 为正文续『的物体或物体类型。』。MinerU 顺序与原书一致，未丢字。",
+      "mineru_break": {
+        "line_before": 113,
+        "tail": "……很多世纪以后，人们才认识到设计师可以参与到各种不同的项目中，而不仅仅是创造单一",
+        "line_after": 122,
+        "head": "的物体或物体类型。"
+      },
+      "pdf_evidence": [
+        {
+          "page": 7,
+          "column": "right",
+          "y": 595,
+          "text": "……参与到各种不同的项目中，而不仅仅是创造单一"
+        },
+        {
+          "page": 8,
+          "column": "left",
+          "y": 377,
+          "text": "图2.06：比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文，公元前 10 世纪。版权信息：The Art Archive/Alamy"
+        },
+        {
+          "page": 8,
+          "column": "left",
+          "y": 418,
+          "text": "的物体或物体类型。"
+        }
+      ],
+      "missing_text": null,
+      "missing_text_meta": {
+        "chars_with_punctuation": 0,
+        "chars_cjk_only": 0,
+        "note": "无丢字。断点两侧在 PDF 中原件逐字连续。"
+      },
+      "joined_sentence": "很多世纪以后，人们才认识到设计师可以参与到各种不同的项目中，而不仅仅是创造单一的物体或物体类型。",
+      "interruption_cause": "figure_block（图 2.06 图版 + 图注占用 p8 左栏上部，正文在图版下方续写）",
+      "status": "reclassified_no_defect",
+      "confidence": "high",
+      "basis": "PDF 块坐标：p7 右栏末正文块 y=595-603，p8 左栏首块为图注 y=377（非正文），正文续块 y=418。两侧严格衔接（『创造单一』+『的物体』），拼接后语法完整。"
+    },
+    {
+      "qf_id": "QF-01",
+      "qf_item": "该 QF 共登记 5 处断句，本条为第 4 处：L171（跨页）",
+      "kind": "layout_wrap_no_loss",
+      "original_diagnosis": "L171 以『为原型创造』结束，L173 另起『的精细神兽图像。』",
+      "corrected_diagnosis": "跨页断句，非缺陷。p11 右栏正文写到 y=605『……为原型创造』，y=647 为页脚『051世界设计史1』；p12 左栏 y=37 以『的精细神兽图像。』继续。文字完整，MinerU 顺序正确。",
+      "mineru_break": {
+        "line_before": 171,
+        "tail": "……他们采用碧玉和水晶等硬石来制作印章，上面刻有抽象图案以及关于人类、动物和以埃及人或黎凡特人（Levantine）为原型创造",
+        "line_after": 173,
+        "head": "的精细神兽图像。"
+      },
+      "pdf_evidence": [
+        {
+          "page": 11,
+          "column": "right",
+          "y": 592,
+          "text": "……以埃及人或黎凡特人（Levantine）为原型创造"
+        },
+        {
+          "page": 11,
+          "column": "right",
+          "y": 647,
+          "text": "页脚：051世界设计史1"
+        },
+        {
+          "page": 12,
+          "column": "left",
+          "y": 37,
+          "text": "的精细神兽图像。"
+        }
+      ],
+      "missing_text": null,
+      "missing_text_meta": {
+        "chars_with_punctuation": 0,
+        "chars_cjk_only": 0,
+        "note": "无丢字。"
+      },
+      "joined_sentence": "他们采用碧玉和水晶等硬石来制作印章，上面刻有抽象图案以及关于人类、动物和以埃及人或黎凡特人（Levantine）为原型创造的精细神兽图像。",
+      "interruption_cause": "page_footer（页脚占用页底，正文跨页续写）",
+      "status": "reclassified_no_defect",
+      "confidence": "high",
+      "basis": "PDF 块坐标：p11 右栏末正文块 y=592-605，其后 y=647 为页脚；p12 左栏首块 y=37 即正文续。两侧严格衔接，拼接后语义完整。"
+    },
+    {
+      "qf_id": "QF-01",
+      "qf_item": "该 QF 共登记 5 处断句，本条为第 5 处：L272（跨页）",
+      "kind": "layout_wrap_no_loss",
+      "original_diagnosis": "L272 以『可追溯至公元前』结束，L274 另起『4000 到公元前 1000 年，其中包括工具、武器和其他用具。』",
+      "corrected_diagnosis": "跨页断句，非缺陷。p17 右栏正文写到 y=602『……可追溯至公元前』，y=646 为页脚『057世界设计史1』；p18 左栏 y=38 以『4000到公元前1000年，其中包括工具、武器和其他用具。』继续。文字完整。",
+      "mineru_break": {
+        "line_before": 272,
+        "tail": "……在北美洲地区还曾发现铜及铜合金制成的手工艺品，可追溯至公元前",
+        "line_after": 274,
+        "head": "4000 到公元前 1000 年，其中包括工具、武器和其他用具。"
+      },
+      "pdf_evidence": [
+        {
+          "page": 17,
+          "column": "right",
+          "y": 594,
+          "text": "……铜及铜合金制成的手工艺品，可追溯至公元前"
+        },
+        {
+          "page": 17,
+          "column": "right",
+          "y": 646,
+          "text": "页脚：057世界设计史1"
+        },
+        {
+          "page": 18,
+          "column": "left",
+          "y": 38,
+          "text": "4000到公元前1000年，其中包括工具、武器和其他用具。"
+        }
+      ],
+      "missing_text": null,
+      "missing_text_meta": {
+        "chars_with_punctuation": 0,
+        "chars_cjk_only": 0,
+        "note": "无丢字。PDF『4000』与『公元前』之间无空格，MinerU 快照 L274 加了空格，属排版差异而非文字差异。"
+      },
+      "joined_sentence": "在北美洲地区还曾发现铜及铜合金制成的手工艺品，可追溯至公元前4000到公元前1000年，其中包括工具、武器和其他用具。",
+      "interruption_cause": "page_footer（页脚占用页底，正文跨页续写）",
+      "status": "reclassified_no_defect",
+      "confidence": "high",
+      "basis": "PDF 块坐标：p17 右栏末正文块 y=594-602，y=646 为页脚；p18 左栏首块 y=38 即正文续。两侧严格衔接。"
+    },
+    {
+      "qf_id": "QF-02",
+      "qf_item": "该 QF 共登记 2 处书目断行，本条为第 1 处：L290（同页跨栏）",
+      "kind": "layout_wrap_no_loss",
+      "original_diagnosis": "L290 文献综述末『……Development of』与 L292『Bronze Use\"）』断开",
+      "corrected_diagnosis": "同页跨栏断行，非缺陷。p19 左栏末 y=596『……（\"Scandinavia in the Bronze Age: Development of』，右栏首 y=35『Bronze Use\"）为研究早期北欧青铜时代提供了有用的信息。』。引号内外文字完整。",
+      "mineru_break": {
+        "line_before": 290,
+        "tail": "……玛丽·路易斯·斯蒂格-索伦森（Marie Louise Stig-Sørensen）的网络文章《青铜时代的斯堪的纳维亚：青铜使用的发展》（\"Scandinavia in the Bronze Age: Development of",
+        "line_after": 292,
+        "head": "Bronze Use\"）为研究早期北欧青铜时代提供了有用的信息。"
+      },
+      "pdf_evidence": [
+        {
+          "page": 19,
+          "column": "left",
+          "y": 596,
+          "text": "……（\"Scandinavia in the Bronze Age: Development of"
+        },
+        {
+          "page": 19,
+          "column": "right",
+          "y": 35,
+          "text": "Bronze Use\"）为研究早期北欧青铜时代提供了有用的信息。"
+        }
+      ],
+      "missing_text": null,
+      "missing_text_meta": {
+        "chars_with_punctuation": 0,
+        "chars_cjk_only": 0,
+        "note": "无丢字。英文书名被栏线切开，属西文跨行常规。"
+      },
+      "joined_sentence": "玛丽·路易斯·斯蒂格-索伦森（Marie Louise Stig-Sørensen）的网络文章《青铜时代的斯堪的纳维亚：青铜使用的发展》（\"Scandinavia in the Bronze Age: Development of Bronze Use\"）为研究早期北欧青铜时代提供了有用的信息。",
+      "interruption_cause": "column_break（西文书名跨栏断开）",
+      "status": "reclassified_no_defect",
+      "confidence": "high",
+      "basis": "PDF 块坐标：p19 左栏末块 y=596，右栏首块 y=35，同页相邻栏。『Development of』+『Bronze Use\"）』拼接后为完整英文书名。"
+    },
+    {
+      "qf_id": "QF-02",
+      "qf_item": "该 QF 共登记 2 处书目断行，本条为第 2 处：L354（跨页）",
+      "kind": "layout_wrap_no_loss",
+      "original_diagnosis": "L354『Beale, Thomas Wight, \"Bevelled Rim Bowls』与 L358『and Their Implications……』断开",
+      "corrected_diagnosis": "跨页断行，非缺陷。p19 右栏末 y≈600『……\"Bevelled Rim Bowls』，y=649 为页脚『059世界设计史1』；p20 左栏首 y=39『and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.,\" Journal of Near Eastern Studies 37, no. 4 (October 1978).』。条目完整。",
+      "mineru_break": {
+        "line_before": 354,
+        "tail": "Beale, Thomas Wight, \"Bevelled Rim Bowls",
+        "line_after": 358,
+        "head": "and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.,\" Journal of Near Eastern Studies 37, no. 4 (October 1978)."
+      },
+      "pdf_evidence": [
+        {
+          "page": 19,
+          "column": "right",
+          "y": 600,
+          "text": "……Beale, Thomas Wight, \"Bevelled Rim Bowls"
+        },
+        {
+          "page": 19,
+          "column": "right",
+          "y": 649,
+          "text": "页脚：059世界设计史1"
+        },
+        {
+          "page": 20,
+          "column": "left",
+          "y": 39,
+          "text": "and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.,\" Journal of Near Eastern Studies 37, no. 4 (October 1978)."
+        }
+      ],
+      "missing_text": null,
+      "missing_text_meta": {
+        "chars_with_punctuation": 0,
+        "chars_cjk_only": 0,
+        "note": "无丢字。条目跨页，MinerU 以空行分隔，属渲染差异。"
+      },
+      "joined_sentence": "Beale, Thomas Wight, \"Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.,\" Journal of Near Eastern Studies 37, no. 4 (October 1978).",
+      "interruption_cause": "page_footer（页脚占用页底，书目条目跨页续写）",
+      "status": "reclassified_no_defect",
+      "confidence": "high",
+      "basis": "PDF 块坐标：p19 右栏末块为条目前半，y=649 为页脚；p20 左栏首块 y=39 即条目后半，以句号收尾。拼接后为完整书目条目。"
+    }
+  ],
+  "gate_effect": {
+    "R1": {
+      "before": "blocked：QF-01 登记 5 处断句（L11/L41/L113/L171/L272）+ QF-02 登记 2 处书目断行（L290/L354）",
+      "after": "已闭合：7 处全部回 PDF 原件核对。1 处（L11）为真实丢段，已给出逐字补文 67 字符；6 处（L41/L113/L171/L272/L290/L354）为排版断行或图文混排切断，文字完整、阅读顺序正确，重分类为 layout_wrap_no_loss，不计为缺陷。",
+      "remaining_issue": "无未决项。L11 补文已随 2026-12-03 的包重建一并生效（v2）。",
+      "note": "已完成：两包重建为 v2，manifest.block_reason 已移除 R1，R1 转入 closed_gate_items；三个数据工件字节未变；v1 哈希保留在 revision_history[v1]。"
+    },
+    "R2": "未触及（11 个外链图仍未离线核验）",
+    "R3_R4_R5_R6": "未触及（候选仍全部 undetermined，semantic_acceptance 仍为 null）"
+  },
+  "boundary_note": "只追加证据工件。original.md 未改写；补文随 2026-12-03 的包重建进入 v2 描述层，不写入只读快照。补文为 PDF 原件逐字提取，两处标点经图像目视核验；未做改写、未做润色、未补造原文字。『归于』一段缺主语属原书表述，未予改动。"
+}

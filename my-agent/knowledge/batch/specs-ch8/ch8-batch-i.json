@@ -1,0 +1,541 @@
+{
+  "batch": "ch8-I",
+  "cards": [
+    {
+      "slug": "history-of-industrial-design-vol1",
+      "candidate_id": "history-of-industrial-design-vol1-publication",
+      "type": "publication",
+      "title": "工业设计史·卷一（Electa 设计史三部曲）",
+      "name_en": "History of Industrial Design, Vol. 1",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L810",
+      "location": "第8章，`## · 参考文献`（L806）→ `## 文献综述`（L808）",
+      "sentence_summary": "Electa 设计史三部曲第一卷是本 chapter 对工业革命叙述的主要依据，源文明确写「主要参考了」该书。",
+      "description_zh": "《工业设计史·卷一：1750—1850年，工业革命时期》（History of Industrial Design, Vol. 1: 1750—1850, The Age of the Industrial Revolution）是「伊莱克塔（Electa）设计史三部曲的第一卷」。源文在文献综述开头即声明：对工业革命的详尽描述借鉴了不同作者的多篇文章，「其中主要参考了」这一卷。它属史料层，不是本章叙述的历史对象。[S1，L810]",
+      "description_en": "The first volume of Electa's three-volume design history is named as the principal source for the chapter's account of the Industrial Revolution. It belongs to the source apparatus, not to the historical narrative itself.",
+      "source_context": "文献综述的第一条，也是全章依赖度最高的现代著作。",
+      "gaps": "源文未给出版地、出版社、年份与该卷主编；三部曲的另两卷未提。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不与历史对象建边；其作者按 CC-01 只进关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "History of Industrial Design, Vol. 1: 1750—1850, The Age of the Industrial Revolution",
+          "span": "L810",
+          "claim": "源文给出英文书名与副题。",
+          "scope": "bibliographic_fact",
+          "quote": "《工业设计史·卷一：1750—1850年，工业革命时期》（History of Industrial Design, Vol. 1: 1750—1850, The Age of the Industrial Revolution）"
+        },
+        {
+          "name": "publication_type",
+          "value": "设计史三部曲的第一卷",
+          "span": "L810",
+          "claim": "源文给出丛书位置。",
+          "scope": "source_claim",
+          "quote": "伊莱克塔（Electa）设计史三部曲的第一卷"
+        },
+        {
+          "name": "impact",
+          "value": "本章对工业革命的详尽描述主要参考该书",
+          "span": "L810",
+          "claim": "源文明确其依赖度。",
+          "scope": "source_claim",
+          "quote": "其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷"
+        }
+      ]
+    },
+    {
+      "slug": "armytage-social-history-of-engineering",
+      "candidate_id": "armytage-social-history-of-engineering-publication",
+      "type": "publication",
+      "title": "工程社会史",
+      "name_en": "A Social History of Engineering",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L810、L822",
+      "location": "第8章，`## 文献综述`；书目 `## 综合`（L818）",
+      "sentence_summary": "阿米蒂奇的《工程社会史》是本章科技史与工程史部分的主要资料来源，1961 年 MIT 出版社版。",
+      "description_zh": "《工程社会史》（A Social History of Engineering）是 W.H.G. 阿米蒂奇（W. H. G. Armytage）的著作，源文称其「简洁却信息量极丰富」，本章「此时期科技进步的大量资料」参阅了其中的科技史与工程史部分。书目条目给出：Cambridge, MA: MIT Press, 1961。[S1，L810、L822]",
+      "description_en": "Armytage's A Social History of Engineering, called concise yet richly informative, supplied much of the chapter's material on scientific and engineering progress; the bibliography gives Cambridge, MA: MIT Press, 1961.",
+      "source_context": "文献综述所列五部工程史著作中的第一部。",
+      "gaps": "源文未给作者生卒年与该书的章节结构。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "A Social History of Engineering",
+          "span": "L810",
+          "claim": "源文给出英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《工程社会史》（A Social History of Engineering）"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Armytage, W. H. G. A Social History of Engineering. Cambridge, MA: MIT Press, 1961.",
+          "span": "L822",
+          "claim": "书目条目给出完整著录。",
+          "scope": "bibliographic_fact",
+          "quote": "Armytage, W. H. G. A Social History of Engineering. Cambridge, MA: MIT Press, 1961."
+        },
+        {
+          "name": "publication_year",
+          "value": "1961 年",
+          "span": "L822",
+          "claim": "书目条目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "MIT Press, 1961"
+        },
+        {
+          "name": "contents",
+          "value": "科技史与工程史部分",
+          "span": "L810",
+          "claim": "源文指出引用范围。",
+          "scope": "source_claim",
+          "quote": "一书中科技史和工程史部分"
+        }
+      ]
+    },
+    {
+      "slug": "forty-objects-of-desire",
+      "candidate_id": "forty-objects-of-desire-publication",
+      "type": "publication",
+      "title": "欲望之物：从威治伍德到 IBM 的设计与社会",
+      "name_en": "Objects of Desire: Design & Society from Wedgwood to IBM",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L810、L812、L865",
+      "location": "第8章，`## 文献综述`；书目 `## 综合`",
+      "sentence_summary": "佛蒂的《欲望之物》被源文称为威治伍德研究方面「一篇优秀的文章」，1986 年 Pantheon 版。",
+      "description_zh": "《欲望之物：从威治伍德到 IBM 的设计与社会》（Objects of Desire: Design & Society from Wedgwood to IBM）是埃德里安·佛蒂（Adrian Forty）的著作。源文在威治伍德研究方面称其为「一篇优秀的文章」。书名在源文中跨行断开：L810 止于「Objects of Desire:」，L812 以「Design & Society from Wedgwood to IBM）」续。书目条目给出：New York: Pantheon Books, 1986。[S1，L810、L812、L865]",
+      "description_en": "Adrian Forty's Objects of Desire is called an excellent piece of Wedgwood scholarship. The title is split across lines in the source; the bibliography gives New York: Pantheon Books, 1986.",
+      "source_context": "文献综述中唯一被单独评价为「优秀」的著作。",
+      "gaps": "源文未给作者生卒年与著作结构；「文章」与「书」两种称法并存（源文作「文章」，书目为专著）。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Objects of Desire: Design & Society from Wedgwood to IBM",
+          "span": "L812",
+          "claim": "书名跨 L810/L812，后半在 L812 行首。",
+          "scope": "bibliographic_fact",
+          "quote": "Design & Society from Wedgwood to IBM）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1986 年",
+          "span": "L865",
+          "claim": "书目条目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "Forty, Adrian. Objects of Desire: Design & Society from Wedgwood to IBM. New York: Pantheon Books, 1986."
+        },
+        {
+          "name": "impact",
+          "value": "被源文评为威治伍德研究方面的优秀著作",
+          "span": "L810",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "在威治伍德研究方面发表了一篇优秀的文章"
+        }
+      ]
+    },
+    {
+      "slug": "birth-of-a-consumer-society",
+      "candidate_id": "birth-of-a-consumer-society-publication",
+      "type": "publication",
+      "title": "消费者市场的诞生：十八世纪英国的商业化",
+      "name_en": "The Birth of a Consumer Society",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L812、L935",
+      "location": "第8章，`## 文献综述`；书目 `## 英国`（L923）",
+      "sentence_summary": "麦肯德里克、布鲁尔与普拉姆合著的《消费者市场的诞生》是英国消费文化起源研究的开创性著作，1982 年印第安纳大学出版社版。",
+      "description_zh": "《消费者市场的诞生：十八世纪英国的商业化》（The Birth of a Consumer Society: The Commercialization of Eighteenth-Century England）由尼尔·麦肯德里克、约翰·布鲁尔与 J.H. 普拉姆共同编著。源文称其为「一部针对英国消费文化起源的开创性研究著作」。书目条目给出：Bloomington: Indiana University Press, 1982。[S1，L812、L935]",
+      "description_en": "The Birth of a Consumer Society, by McKendrick, Brewer and Plumb, is called a pioneering study of the origins of British consumer culture; the bibliography gives Bloomington: Indiana University Press, 1982.",
+      "source_context": "文献综述中唯一以「开创性」评价的著作，对应本章「消费者市场崛起」的论点。",
+      "gaps": "源文未给三位作者的分工与该书使用的史料类型。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Birth of a Consumer Society: The Commercialization of Eighteenth-Century England",
+          "span": "L812",
+          "claim": "源文给出英文书名与副题。",
+          "scope": "bibliographic_fact",
+          "quote": "《消费者市场的诞生：十八世纪英国的商业化》（The Birth of a Consumer Society: The Commercialization of Eighteenth-Century England）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1982 年",
+          "span": "L935",
+          "claim": "书目条目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "The Birth of a Consumer Society: The Commercialization of Eighteenth-Century England. Bloomington: Indiana University Press, 1982."
+        },
+        {
+          "name": "impact",
+          "value": "被源文称为英国消费文化起源的开创性研究",
+          "span": "L812",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "是一部针对英国消费文化起源的开创性研究著作"
+        }
+      ]
+    },
+    {
+      "slug": "edwards-eighteenth-century-furniture",
+      "candidate_id": "edwards-eighteenth-century-furniture-publication",
+      "type": "publication",
+      "title": "十八世纪家具",
+      "name_en": "Eighteenth-Century Furniture",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L812、L840",
+      "location": "第8章，`## 文献综述`；书目 `## 综合`",
+      "sentence_summary": "爱德华兹的《十八世纪家具》是本章家具制造部分的简要参考，1996 年曼彻斯特大学出版社版。",
+      "description_zh": "《十八世纪家具》（Eighteenth-Century Furniture）是克莱夫·D. 爱德华兹（Clive D. Edwards）的著作。源文说「关于家具制造的简要内容可以参见」该书。书目中该书条目出现两次（L840 与 L846 内容相同），为本库所见源文重复著录，本卡照录其一并注明。[S1，L812、L840]",
+      "description_en": "Clive D. Edwards's Eighteenth-Century Furniture is recommended for brief coverage of furniture making. The entry is duplicated in the bibliography (L840 and L846), and the duplication is recorded here rather than silently merged.",
+      "source_context": "家具段的参考文献，与卢西·史密斯的《家具简史》并列。",
+      "gaps": "源文未给作者身份与书中章节；书目重复著录一次（L846），未说明原因。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Eighteenth-Century Furniture",
+          "span": "L812",
+          "claim": "源文给出英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《十八世纪家具》（Eighteenth-Century Furniture）"
+        },
+        {
+          "name": "chicago_citation",
+          "value": "Edwards, Clive D. Eighteenth-Century Furniture. Manchester and New York: Manchester University Press, 1996.",
+          "span": "L840",
+          "claim": "书目条目给出完整著录。",
+          "scope": "bibliographic_fact",
+          "quote": "Edwards, Clive D. Eighteenth-Century Furniture. Manchester and New York: Manchester University Press, 1996."
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "书目中同一条目重复出现于 L840 与 L846",
+          "span": "L846",
+          "claim": "源文重复著录，本库照录不合并。",
+          "scope": "bibliographic_fact",
+          "quote": "Edwards, Clive D. Eighteenth-Century Furniture. Manchester and New York: Manchester University Press, 1996."
+        }
+      ]
+    },
+    {
+      "slug": "kirichenko-russian-design",
+      "candidate_id": "kirichenko-russian-design-publication",
+      "type": "publication",
+      "title": "俄罗斯设计与艺术：1750—1917",
+      "name_en": "Russian Design and the Fine Arts: 1750—1917",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L812、L956",
+      "location": "第8章，`## 文献综述`；书目 `## 俄国`（L948）",
+      "sentence_summary": "基里琴科的《俄罗斯设计与艺术》为本章皇家陶瓷工厂部分提供资料，1991 年 Abrams 版。",
+      "description_zh": "《俄罗斯设计与艺术：1750—1917年》（Russian Design and the Fine Arts: 1750—1917）由伊芙吉尼娅·基里琴科（Evgenia Kirichenko）著，米哈伊尔·阿尼克斯（Mikhail Anikst）编。源文说该书「对于皇家陶瓷工厂部分提供了有价值的资料」。书目条目给出：New York: Harry N. Abrams, 1991。[S1，L812、L956]",
+      "description_en": "Kirichenko's Russian Design and the Fine Arts, compiled by Mikhail Anikst, is cited as valuable for the imperial porcelain factory; the bibliography gives New York: Harry N. Abrams, 1991.",
+      "source_context": "俄罗斯段唯一被点明用途的参考书。",
+      "gaps": "源文未给作者身份与该书所用图版来源。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Russian Design and the Fine Arts: 1750—1917",
+          "span": "L812",
+          "claim": "源文给出英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《俄罗斯设计与艺术：1750—1917年》（Russian Design and the Fine Arts: 1750—1917）"
+        },
+        {
+          "name": "editor",
+          "value": "米哈伊尔·阿尼克斯（Mikhail Anikst）编",
+          "span": "L956",
+          "claim": "书目条目给出编者。",
+          "scope": "bibliographic_fact",
+          "quote": "Compiled by Mikhail Anikst. New York: Harry N. Abrams, 1991."
+        },
+        {
+          "name": "impact",
+          "value": "为皇家陶瓷工厂部分提供有价值的资料",
+          "span": "L812",
+          "claim": "源文给出用途。",
+          "scope": "source_claim",
+          "quote": "对于皇家陶瓷工厂部分提供了有价值的资料"
+        }
+      ]
+    },
+    {
+      "slug": "pulos-american-design-ethic",
+      "candidate_id": "pulos-american-design-ethic-publication",
+      "type": "publication",
+      "title": "美国设计伦理：工业设计史",
+      "name_en": "American Design Ethic: A History of Industrial Design",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L812、L972",
+      "location": "第8章，`## 文献综述`；书目 `## 美国`（L964）",
+      "sentence_summary": "普罗斯的《美国设计伦理》被源文称为目前对美国工艺与发明最权威的解读，1983 年 MIT 出版社版。",
+      "description_zh": "《美国设计伦理：工业设计史》（American Design Ethic: A History of Industrial Design）由亚瑟·普罗斯（源文拼作 Authur Pulos）著。源文称它是「目前对美国工艺和发明最为权威的解读」。书目条目给出：Cambridge, MA, and London: MIT Press, 1983。[S1，L812、L972]",
+      "description_en": "Arthur Pulos's American Design Ethic is called the most authoritative account of American craft and invention; the bibliography gives Cambridge, MA, and London: MIT Press, 1983.",
+      "source_context": "美国段的主要依据，与《殖民地手工艺人》并列。",
+      "gaps": "源文未给作者身份与该书的分期框架；作者名拼作 Authur（通行 Arthur），本库照录。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "American Design Ethic: A History of Industrial Design",
+          "span": "L812",
+          "claim": "源文给出英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《美国设计伦理：工业设计史》（American Design Ethic: A History of Industrial Design）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1983 年",
+          "span": "L972",
+          "claim": "书目条目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "Cambridge, MA, and London: MIT Press, 1983."
+        },
+        {
+          "name": "impact",
+          "value": "被源文称为对美国工艺与发明最权威的解读",
+          "span": "L812",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "是目前对美国工艺和发明最为权威的解读"
+        }
+      ]
+    },
+    {
+      "slug": "chappell-short-history-of-the-printed-word",
+      "candidate_id": "chappell-short-history-of-the-printed-word-publication",
+      "type": "publication",
+      "title": "文字印刷简史",
+      "name_en": "A Short History of the Printed Word",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L812、L834",
+      "location": "第8章，`## 文献综述`；书目 `## 综合`",
+      "sentence_summary": "查普尔的《文字印刷简史》是本章排版、印刷与平面设计资料的主要来源之一，1970 年 Knopf 版。",
+      "description_zh": "《文字印刷简史》（A Short History of the Printed Word）是沃伦·查普尔（Warren Chappell）的著作。源文说「对于本章中排版、印刷和平面设计方面的资料主要来源于」该书，与路易斯的《短期印刷品》、梅格斯的《平面设计史》并列。书目条目给出：New York: Knopf, 1970。[S1，L812、L834]",
+      "description_en": "Warren Chappell's A Short History of the Printed Word is named as a principal source for the chapter's material on typography, printing and graphic design, alongside Lewis and Meggs. The bibliography gives New York: Knopf, 1970.",
+      "source_context": "排版印刷史这条线的三本主要参考之一。",
+      "gaps": "源文未给作者身份与该书年代跨度。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "A Short History of the Printed Word",
+          "span": "L812",
+          "claim": "源文给出英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《文字印刷简史》（A Short History of the Printed Word）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1970 年",
+          "span": "L834",
+          "claim": "书目条目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "Chappell, Warren. A Short History of the Printed Word. New York: Knopf, 1970."
+        },
+        {
+          "name": "impact",
+          "value": "本章排版、印刷与平面设计资料的主要来源",
+          "span": "L812",
+          "claim": "源文给出用途。",
+          "scope": "source_claim",
+          "quote": "对于本章中排版、印刷和平面设计方面的资料主要来源于沃伦·查普尔"
+        }
+      ]
+    },
+    {
+      "slug": "meggs-history-of-graphic-design",
+      "candidate_id": "meggs-history-of-graphic-design-publication",
+      "type": "publication",
+      "title": "平面设计史",
+      "name_en": "A History of Graphic Design",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L812、L814、L907",
+      "location": "第8章，`## 文献综述`；书目 `## 综合`",
+      "sentence_summary": "梅格斯的《平面设计史》是本章平面设计资料的主要来源之一，源文只写作者姓氏，1998 年第 3 版。",
+      "description_zh": "《平面设计史》（A History of Graphic Design）在源文的文献综述里只以「菲利普·梅格斯的《平面设计史》」出现，书名与作者姓氏跨行：L812 止于「菲利普·梅格斯的《平面设计史》」，L814 以「（A History of Graphic Design）」续。书目条目给出全名与版次：Meggs, Philip. A History of Graphic Design, 3rd ed. New York: John Wiley, 1998 (c. 1983)。[S1，L812、L814、L907]",
+      "description_en": "Meggs's A History of Graphic Design appears with title and surname split across two lines. The bibliography gives the full name, edition and imprint: 3rd ed., New York: John Wiley, 1998 (c. 1983).",
+      "source_context": "平面设计史这条线的主要参考，与查普尔、普雷斯布雷并列。",
+      "gaps": "源文正文未给作者名（只给姓氏「梅格斯」），全名取自书目条目；未给该书章节结构。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "A History of Graphic Design",
+          "span": "L814",
+          "claim": "书名跨行，英文名在 L814 行首（源文用半角括号）。",
+          "scope": "bibliographic_fact",
+          "quote": "(A History of Graphic Design)"
+        },
+        {
+          "name": "edition",
+          "value": "第 3 版（1998；初版 1983）",
+          "span": "L907",
+          "claim": "书目条目给出版次与两个年份。",
+          "scope": "bibliographic_fact",
+          "quote": "Meggs, Philip. A History of Graphic Design, 3rd ed. New York: John Wiley, 1998 (c. 1983)."
+        },
+        {
+          "name": "impact",
+          "value": "本章平面设计资料的主要来源之一",
+          "span": "L812",
+          "claim": "源文把它列入「主要来源于」的名单。",
+          "scope": "source_claim",
+          "quote": "菲利普·梅格斯的《平面设计史》"
+        }
+      ]
+    },
+    {
+      "slug": "kelly-american-wood-types",
+      "candidate_id": "kelly-american-wood-types-publication",
+      "type": "publication",
+      "title": "1828—1900 年美国木刻活字",
+      "name_en": "American Wood Types, 1828—1900",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L814、L968",
+      "location": "第8章，`## 文献综述`；书目 `## 美国`",
+      "sentence_summary": "凯利的《1828—1900 年美国木刻活字》被源文称为权威资料，1977 年 Da Capo 版。",
+      "description_zh": "《1828—1900年美国木刻活字：花体字与大号字体装饰研究札记》（American Wood Types, 1828—1900: Notes on the Decoration of Decorated and Large Types）是罗伯·罗伊·凯利（Rob Roy Kelly）的著作，源文称其为「一份权威资料」。书目条目给出：New York: Da Capo, 1977。[S1，L814、L968]",
+      "description_en": "Rob Roy Kelly's American Wood Types is called an authoritative source. The bibliography gives New York: Da Capo, 1977.",
+      "source_context": "木活字段的唯一权威参考，直接支撑本节叙述。",
+      "gaps": "源文未给作者身份与书中图版数量。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "American Wood Types, 1828—1900: Notes on the Decoration of Decorated and Large Types",
+          "span": "L814",
+          "claim": "源文给出英文书名与副题。",
+          "scope": "bibliographic_fact",
+          "quote": "《1828—1900年美国木刻活字：花体字与大号字体装饰研究札记》（American Wood Types, 1828—1900: Notes on the Decoration of Decorated and Large Types）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1977 年",
+          "span": "L968",
+          "claim": "书目条目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "New York: Da Capo, 1977."
+        },
+        {
+          "name": "impact",
+          "value": "被源文称为权威资料",
+          "span": "L814",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "是一份权威资料"
+        }
+      ]
+    },
+    {
+      "slug": "barrow-cosmic-imagery",
+      "candidate_id": "barrow-cosmic-imagery-publication",
+      "type": "publication",
+      "title": "宇宙意象：科学史中的关键图像",
+      "name_en": "Cosmic Imagery: Key Images in the History of Science",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L541、L814、L828",
+      "location": "第8章，`## 威廉·普莱费尔的统计图表`；`## 文献综述`；书目 `## 综合`",
+      "sentence_summary": "巴罗的《宇宙意象》被源文用作普莱费尔版本考的证据，2008 年 Norton 版。",
+      "description_zh": "《宇宙意象：科学史中的关键图像》（Cosmic Imagery: Key Images in the History of Science）是约翰·D. 巴罗（John D. Barrow）的著作。源文在统计图表段引其记载：普莱费尔在早期图解版本中保留了柱形统计图的原始数据，到 1801 年第三版已省略；文献综述则称该书「亦是研究普莱费尔很好的资料」。书目条目给出：New York: W. W. Norton, 2008。[S1，L541、L814、L828]",
+      "description_en": "Barrow's Cosmic Imagery is cited for the detail that Playfair kept the raw data behind his bar charts in early editions and dropped it by the third edition of 1801; the review calls it good material on Playfair. The bibliography gives New York: W. W. Norton, 2008.",
+      "source_context": "本章少数在正文与文献综述两处都被引用的现代著作。",
+      "gaps": "源文未给作者身份与该书章节结构；「史学家」这一称呼与巴罗的天体物理学家身份在源文中未作区分。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Cosmic Imagery: Key Images in the History of Science",
+          "span": "L814",
+          "claim": "源文给出英文书名与副题。",
+          "scope": "bibliographic_fact",
+          "quote": "《宇宙意象：科学史中的关键图像》（Cosmic Imagery: Key Images in the History of Science）"
+        },
+        {
+          "name": "publication_year",
+          "value": "2008 年",
+          "span": "L828",
+          "claim": "书目条目给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "Barrow, John D. Cosmic Imagery: Key Images in the History of Science. New York: W. W. Norton, 2008."
+        },
+        {
+          "name": "impact",
+          "value": "被源文称为研究普莱费尔的好资料",
+          "span": "L814",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "亦是研究普莱费尔很好的资料"
+        }
+      ]
+    },
+    {
+      "slug": "beniger-robyn-quantitative-graphics",
+      "candidate_id": "beniger-robyn-quantitative-graphics-publication",
+      "type": "publication",
+      "title": "统计学量化图形简史",
+      "name_en": "Quantitative Graphics in Statistics: A Brief History",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L532、L814、L976",
+      "location": "第8章，`## 威廉·普莱费尔的统计图表`；`## 文献综述`；书目 `## 论文`（L974）",
+      "sentence_summary": "贝尼格与罗宾的论文是源文论「时间线方法影响普莱费尔」的依据，刊于《美国统计学家》1978 年第 32 卷第 1 期。",
+      "description_zh": "《统计学量化图形简史》（Quantitative Graphics in Statistics: A Brief History）是詹姆斯·R. 贝尼格与多罗西·L. 罗宾的论文。源文在统计图表段开头即以「如历史学家詹姆斯·R.贝尼格和多罗西·L.罗宾所指出的那样」引出其观点：时间线方法深刻影响了普莱费尔。书目条目给出：The American Statistician 32, no.1 (February 1978)。[S1，L532、L814、L976]",
+      "description_en": "The article by Beniger and Robyn is the basis for the claim that the timeline method deeply influenced Playfair. The bibliography gives The American Statistician 32, no. 1 (February 1978).",
+      "source_context": "统计图表段的唯一学术引证，也是本章唯一的期刊论文。",
+      "gaps": "源文未给两位作者的身份与论文页码；书目条目在 L976–L978 跨三行断开。",
+      "confidence": "high",
+      "relations_note": "史料层著作，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Quantitative Graphics in Statistics: A Brief History",
+          "span": "L976",
+          "claim": "书目条目给出英文标题（跨行）。",
+          "scope": "bibliographic_fact",
+          "quote": "Beringer, James R. and Dorothy L. Robyn, \"Quantitative Graphics in Statistics: A Brief"
+        },
+        {
+          "name": "volume_issue",
+          "value": "The American Statistician 32, no.1（1978 年 2 月）",
+          "span": "L978",
+          "claim": "书目条目给出刊名、卷期与月份。",
+          "scope": "bibliographic_fact",
+          "quote": "History,\" The American Statistician 32, no.1 (February 1978)."
+        },
+        {
+          "name": "core_arguments",
+          "value": "时间线方法深刻影响普莱费尔，使其成为统计图表发展的重要人物",
+          "span": "L532",
+          "claim": "源文转述其观点。",
+          "scope": "source_claim",
+          "quote": "时间线方法深刻地影响了威廉·普莱费尔（William Playfair, 1759—1823年）"
+        }
+      ]
+    }
+  ]
+}

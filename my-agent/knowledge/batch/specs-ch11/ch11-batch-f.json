@@ -1,0 +1,1065 @@
+{
+  "batch": "ch11-f",
+  "cards": [
+    {
+      "slug": "ansaldo",
+      "candidate_id": "ansaldo-institution",
+      "type": "institution",
+      "title": "安萨尔多厂",
+      "name_en": "Ansaldo",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L250",
+      "location": "第11章，`## 工业化的开始`第三段",
+      "sentence_summary": "桑佩多纳的安萨尔多厂；意大利机车两大供货商之一，生产了大部分机车（图 11.11）。",
+      "description_zh": "在 1861 至 1884 年间，意大利铁路公司购 买了 1,296 节机车，其中只有 231 节是在意大利制造的。两个主要供货商制造了意大利的机车：桑佩多纳（Sampierdarena）的安萨尔多（Ansaldo）厂生产了大部分（图 11.11），还有南部的在那不勒斯的皮塔萨（Pietarsa）厂。[S1，L250]",
+      "description_en": "Ansaldo at Sampierdarena, one of Italy's two main locomotive suppliers, producing most of the home-built engines (fig. 11.11).",
+      "source_context": "意大利铁路工业化的主供货商。",
+      "gaps": "源文未给其创办年份；皮塔萨厂不立卡（仅一句提及）。",
+      "confidence": "medium",
+      "relations_note": "「为铁路公司生产机车」为供应行为不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "安萨尔多（Ansaldo）厂",
+          "span": "L250",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "安萨尔多（Ansaldo）厂生产了大部分"
+        },
+        {
+          "name": "location",
+          "value": "桑佩多纳（Sampierdarena）",
+          "span": "L250",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "桑佩多纳（Sampierdarena）的安萨尔多（Ansaldo）厂"
+        },
+        {
+          "name": "products",
+          "value": "铁路机车（1861—1884 年意大利本土制造的 231 节机车中的大部分）",
+          "span": "L250",
+          "claim": "源文给出产出份额。",
+          "scope": "source_claim",
+          "quote": "两个主要供货商制造了意大利的机车，桑佩多纳（Sampierdarena）的安萨尔多（Ansaldo）厂生产了大部分"
+        },
+        {
+          "name": "research_boundary",
+          "value": "1861—1884 年意大利共购 1,296 节机车、本土造 231 节为源文数字；安萨尔多创办年份未给",
+          "span": "L250",
+          "claim": "编辑对统计口径的登记（版面空格照录）。",
+          "scope": "source_claim",
+          "quote": "意大利铁路公司购 买了1,296节机车"
+        }
+      ]
+    },
+    {
+      "slug": "franco-tosi-company",
+      "candidate_id": "franco-tosi-company-institution",
+      "type": "institution",
+      "title": "佛朗哥·托西公司",
+      "name_en": "Franco Tosi & Co.",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L250",
+      "location": "第11章，`## 工业化的开始`第三段",
+      "sentence_summary": "1881 年成立的新机车厂家之一；发展出生产蒸汽机车、锅炉和铁路设备的新技术。",
+      "description_zh": "在偏爱意大利产品的 1885 年内铁路法的激励下，市场不确定性因素减少，一些新的机车厂家，如成立于 1881 年的佛朗哥·托西公司（Franco Tosi & Co.）和成立于 1886 年的恩斯托·布雷达公司，发展出生产蒸汽机车、锅炉和铁路设备的新技术。到 1900 年，意大利的机车产品已经自给自足。[S1，L250]",
+      "description_en": "Franco Tosi & Co., founded 1881, one of the new locomotive makers that developed new technologies for steam engines, boilers and railway equipment.",
+      "source_context": "意大利机车工业成长期的企业。",
+      "gaps": "源文未给其所在地与后续。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "佛朗哥·托西公司（Franco Tosi & Co.）",
+          "span": "L250",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "成立于1881年的佛朗哥·托西公司（Franco Tosi & Co.）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1881 年",
+          "span": "L250",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "成立于1881年的佛朗哥·托西公司"
+        },
+        {
+          "name": "functions",
+          "value": "生产蒸汽机车、锅炉和铁路设备的新技术",
+          "span": "L250",
+          "claim": "源文给出其技术方向。",
+          "scope": "source_claim",
+          "quote": "发展出生产蒸汽机车、锅炉和铁路设备的新技术"
+        }
+      ]
+    },
+    {
+      "slug": "ernesto-breda-company",
+      "candidate_id": "ernesto-breda-company-institution",
+      "type": "institution",
+      "title": "恩斯托·布雷达公司",
+      "name_en": "Ernesto Breda & Co.",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L250",
+      "location": "第11章，`## 工业化的开始`第三段",
+      "sentence_summary": "1886 年成立的新机车厂家之一；发展出生产蒸汽机车、锅炉和铁路设备的新技术。",
+      "description_zh": "1886 年成立的恩斯托·布雷达公司（Ernesto Breda & Co.）与佛朗哥·托西公司同为新的机车厂家，发展出生产蒸汽机车、锅炉和铁路设备的新技术；到 1900 年意大利机车产品自给自足。[S1，L250]",
+      "description_en": "Ernesto Breda & Co., founded 1886, developed new technologies for steam locomotives, boilers and railway equipment.",
+      "source_context": "与佛朗哥·托西并列。",
+      "gaps": "源文未给其所在地与后续。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "恩斯托·布雷达公司（Ernesto Breda & Co.）",
+          "span": "L250",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "成立于1886年的恩斯托·布雷达公司（Ernesto Breda & Co.）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1886 年",
+          "span": "L250",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "成立于1886年的恩斯托·布雷达公司"
+        },
+        {
+          "name": "functions",
+          "value": "生产蒸汽机车、锅炉和铁路设备的新技术",
+          "span": "L250",
+          "claim": "源文给出其技术方向。",
+          "scope": "source_claim",
+          "quote": "一些新的机车厂家，如成立于1881年的佛朗哥·托西公司（Franco Tosi & Co.）和成立于1886年的恩斯托·布雷达公司（Ernesto Breda & Co.），发展出生产蒸汽机车、锅炉和铁路设备的新技术"
+        }
+      ]
+    },
+    {
+      "slug": "ansaldo-locomotive-1880",
+      "candidate_id": "ansaldo-locomotive-1880-work",
+      "type": "work",
+      "title": "安萨尔多火车头",
+      "name_en": "Ansaldo locomotive, 1880",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L256",
+      "location": "第11章，图 11.11 图注",
+      "sentence_summary": "安萨尔多 1880 年火车头（图 11.11）。",
+      "description_zh": "图 11.11 图注：「安萨尔多火车头，1880 年。」版权信息：Alinari via Getty Images。[S1，L256]",
+      "description_en": "An Ansaldo locomotive of 1880, illustrated as figure 11.11.",
+      "source_context": "正文 L250「安萨尔多厂生产了大部分（图 11.11）」的图证。",
+      "gaps": "信息仅来自图注：无正文描述、无型号与参数。",
+      "confidence": "low",
+      "relations_note": "生产者 ansaldo 在文字中互指；生产语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "安萨尔多火车头",
+          "span": "L256",
+          "claim": "图注给出器名。",
+          "scope": "entity_identity_only",
+          "quote": "安萨尔多火车头，1880 年"
+        },
+        {
+          "name": "year",
+          "value": "1880 年",
+          "span": "L256",
+          "claim": "图注给出年代。",
+          "scope": "basic_fact",
+          "quote": "安萨尔多火车头，1880 年"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "信息仅来自图注；型号、参数与所属铁路公司未给",
+          "span": "L256",
+          "claim": "编辑对图注信息边界的登记。",
+          "scope": "source_claim",
+          "quote": "图 11.11：安萨尔多火车头，1880 年"
+        }
+      ]
+    },
+    {
+      "slug": "societa-incorragiamento-milano",
+      "candidate_id": "societa-incorragiamento-milano-institution",
+      "type": "institution",
+      "title": "米兰艺术与手工艺激励协会",
+      "name_en": "Società d'Incorragiamento per le Arti e Mestieri di Milano",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L262",
+      "location": "第11章，`## 工业化的开始`第六段",
+      "sentence_summary": "1851 年由一群米兰制造商成立；提供高级技术培训，推动高等技术研究院（后来的米兰理工大学）成立。",
+      "description_zh": "对于高产的工业文化的发展来说，一个障碍是缺乏对于能够与工业家合作的工程师或设计师的培养。对于这种状况的补救，一群米兰制造商在 1851 年成立了「米兰艺术与手工艺激励协会」（Società d'Incorragiamento per le Arti e Mestieri di Milano）。该协会最初目的是提供在化学、工业物理、应用力学以及丝绸机械化生产方面的高级技术培训，这推动了「高等技术研究院」（Advanced Technical Institute）的成立，它最终成为米兰理工大学（Politecnico di Milano）。[S1，L262]",
+      "description_en": "The Milan Society for the Encouragement of Arts and Trades, founded 1851 by Milanese manufacturers, provided advanced technical training that led to the Politecnico di Milano.",
+      "source_context": "意大利「工程师/设计师培养缺口」的补救机构。",
+      "gaps": "源文未给其存续与课程细节。",
+      "confidence": "medium",
+      "relations_note": "与 politecnico-di-milano 的「推动成立」关系不建边（促成语义谓词缺口）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "米兰艺术与手工艺激励协会（Società d'Incorragiamento per le Arti e Mestieri di Milano）",
+          "span": "L262",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "“米兰艺术与手工艺激励协会”（Società d’Incorragiamento per le Arti e Mestieri di Milano）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1851 年",
+          "span": "L262",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "一群米兰制造商在1851年成立了"
+        },
+        {
+          "name": "functions",
+          "value": "提供化学、工业物理、应用力学以及丝绸机械化生产方面的高级技术培训",
+          "span": "L262",
+          "claim": "源文给出其职能。",
+          "scope": "source_claim",
+          "quote": "提供在化学、工业物理、应用力学以及丝绸机械化生产方面的高级技术培训"
+        },
+        {
+          "name": "historical_context",
+          "value": "为补救「缺乏能与工业家合作的工程师或设计师的培养」而成立；其培训推动了高等技术研究院（后为米兰理工大学）的成立",
+          "span": "L262",
+          "claim": "源文给出成立契机与后续。",
+          "scope": "source_claim",
+          "quote": "这推动了“高等技术研究院”（Advanced Technical Institute）的成立"
+        }
+      ]
+    },
+    {
+      "slug": "politecnico-di-milano",
+      "candidate_id": "politecnico-di-milano-institution",
+      "type": "institution",
+      "title": "米兰理工大学",
+      "name_en": "Politecnico di Milano",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L262",
+      "location": "第11章，`## 工业化的开始`第六段",
+      "sentence_summary": "由「高等技术研究院」最终发展而来的大学；布雷拉宫工业展览（1830 年起永久化）为其早期创始活动。",
+      "description_zh": "「高等技术研究院」（Advanced Technical Institute）最终成为米兰理工大学（Politecnico di Milano）。米兰的早期创始活动包括在布雷拉宫（Brera Palace）的工业展览的举行，在这里给许多发明 获得了奖章；1830 年，这一展览成为关于机器样品方面的永久展览，供工匠和那些擅长于机械艺术的人参观。[S1，L262]",
+      "description_en": "The Politecnico di Milano, evolved from the Advanced Technical Institute; its early activities included the Brera Palace industrial exhibition, permanent from 1830.",
+      "source_context": "意大利工程教育制度化的节点。",
+      "gaps": "「高等技术研究院→米兰理工大学」的演变时间未给。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "米兰理工大学（Politecnico di Milano）",
+          "span": "L262",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "它最终成为米兰理工大学（Politecnico di Milano）"
+        },
+        {
+          "name": "historical_context",
+          "value": "由激励协会推动成立的高等技术研究院最终演变而来；布雷拉宫工业展览自 1830 年成为机器样品永久展览",
+          "span": "L262",
+          "claim": "源文给出其前史（版面空格照录）。",
+          "scope": "source_claim",
+          "quote": "1830年，这一展览成为关于机器样品方面的永久展览"
+        }
+      ]
+    },
+    {
+      "slug": "royal-industrial-museum-turin",
+      "candidate_id": "royal-industrial-museum-turin-institution",
+      "type": "institution",
+      "title": "皇家工业博物馆（都灵）",
+      "name_en": "Royal Industrial Museum (Turin)",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L264",
+      "location": "第11章，`## 工业化的开始`第七段",
+      "sentence_summary": "1862 年在都灵建立；展各国工业产品并办工程与艺术主题讲座（工业装饰为艺术侧主题）。",
+      "description_zh": "1862 年，皇家工业博物馆（Royal Industrial Museum）在都灵建立，不同国家工业界的产品在那里展览出来。作为博物馆活动的组成部分，推出了一系列同时与工程和艺术相关的主题讲座，工业装饰是后者的主题之一。随着 1874 年在罗马的类似博物馆的开放，一个重要的工业博物馆于 1879 年在那不勒斯成立，一所教授关于构图和造型方面课程的学校被兼并过来；一系列承接陶瓷、铜、银和木材方面委托的工作室也在学校里成立起来，另外的工作室擅长于平版印刷和金属及木版雕刻。[S1，L264]",
+      "description_en": "The Royal Industrial Museum in Turin (1862) exhibited international industrial products and ran lectures bridging engineering and art, with industrial decoration as the art-side theme.",
+      "source_context": "意大利工业博物馆网络的第一环（罗马 1874、那不勒斯 1879 随后）。",
+      "gaps": "罗马与那不勒斯博物馆未立卡（源文仅过渡提及）；工作室细节未展开。",
+      "confidence": "medium",
+      "relations_note": "与南肯辛顿博物馆（ch9）为「水晶宫影响」脉络；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "皇家工业博物馆（Royal Industrial Museum）",
+          "span": "L264",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "1862年，皇家工业博物馆（Royal Industrial Museum）在都灵建立"
+        },
+        {
+          "name": "founding_year",
+          "value": "1862 年",
+          "span": "L264",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "1862年，皇家工业博物馆（Royal Industrial Museum）在都灵建立"
+        },
+        {
+          "name": "location",
+          "value": "都灵",
+          "span": "L264",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "皇家工业博物馆（Royal Industrial Museum）在都灵建立"
+        },
+        {
+          "name": "functions",
+          "value": "展览不同国家工业界的产品；推出同时与工程和艺术相关的主题讲座，工业装饰是艺术侧主题",
+          "span": "L264",
+          "claim": "源文给出其职能。",
+          "scope": "source_claim",
+          "quote": "推出了一系列同时与工程和艺术相关的主题讲座，工业装饰是后者的主题之一"
+        },
+        {
+          "name": "historical_context",
+          "value": "水晶宫展览及设计学院、南肯辛顿博物馆等活动对意大利应用艺术行动有强大影响；罗马（1874）与那不勒斯（1879）博物馆随后建立",
+          "span": "L264",
+          "claim": "源文给出其制度脉络。",
+          "scope": "source_claim",
+          "quote": "随着1874年在罗马的类似博物馆的开放，一个重要的工业博物馆于1879年在那不勒斯成立"
+        }
+      ]
+    },
+    {
+      "slug": "pirelli-company",
+      "candidate_id": "pirelli-company-institution",
+      "type": "institution",
+      "title": "倍特力公司",
+      "name_en": "Pirelli Company",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L266",
+      "location": "第11章，`## 工业化的开始`第八段",
+      "sentence_summary": "1872 年成立；与美国固特异公司相似，生产橡胶产品。",
+      "description_zh": "在 19 世纪 70 年代和 80 年代的成功企业中有倍特力公司（Pirelli Company），成立于 1872 年，它与美国的固特异公司（Goodyear）相似，生产橡胶产品。[S1，L266]",
+      "description_en": "The Pirelli Company, founded 1872, produced rubber products in a manner comparable to America's Goodyear.",
+      "source_context": "意大利工业化成功企业例之一。",
+      "gaps": "源文未给其产品线细节与所在地。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "倍特力公司（Pirelli Company）",
+          "span": "L266",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "倍特力公司（Pirelli Company），成立于1872年"
+        },
+        {
+          "name": "founding_year",
+          "value": "1872 年",
+          "span": "L266",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "成立于1872年"
+        },
+        {
+          "name": "products",
+          "value": "橡胶产品",
+          "span": "L266",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "它与美国的固特异公司（Goodyear）相似，生产橡胶产品"
+        }
+      ]
+    },
+    {
+      "slug": "ignacio-porro",
+      "candidate_id": "ignacio-porro-person",
+      "type": "person",
+      "title": "伊格纳西奥·保罗",
+      "name_en": "Ignacio Porro",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L266",
+      "location": "第11章，`## 工业化的开始`第八段",
+      "sentence_summary": "发明棱镜双筒望远镜的前军官；约 1865 年创建拉·奥菲那·菲乐特柯尼卡公司。",
+      "description_zh": "拉·奥菲那·菲乐特柯尼卡公司以半工业化方式生产光学器具，它是由一位发明棱镜双筒望远镜的前军官伊格纳西奥·保罗（Ignacio Porro, 1801—1875年）约于 1865 年创建。[S1，L266]（源文「生产光学器具它是由」缺标点，照录。）",
+      "description_en": "Ignacio Porro, a former officer and inventor of the prism binocular, founded the optical firm around 1865.",
+      "source_context": "意大利光学工业的起点人物。",
+      "gaps": "「棱镜双筒望远镜」未给年代；公司创办年「约于 1865」为约数。",
+      "confidence": "medium",
+      "relations_note": "创建公司语义归关系层。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "前军官；光学器具公司创建者",
+          "span": "L266",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "它是由一位发明棱镜双筒望远镜的前军官伊格纳西奥·保罗（Ignacio Porro, 1801—1875年）约于1865年创建"
+        },
+        {
+          "name": "birth_death",
+          "value": "1801—1875 年",
+          "span": "L266",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "伊格纳西奥·保罗（Ignacio Porro, 1801—1875年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发明棱镜双筒望远镜；约 1865 年创建拉·奥菲那·菲乐特柯尼卡公司（以半工业化方式生产光学器具）",
+          "span": "L266",
+          "claim": "源文给出其发明与创业。",
+          "scope": "source_claim",
+          "quote": "一位发明棱镜双筒望远镜的前军官伊格纳西奥·保罗（Ignacio Porro, 1801—1875年）约于1865年创建"
+        }
+      ]
+    },
+    {
+      "slug": "angelo-salmoiraghi",
+      "candidate_id": "angelo-salmoiraghi-person",
+      "type": "person",
+      "title": "安吉拉·萨马拉奇",
+      "name_en": "Angelo Salmoiraghi",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L266",
+      "location": "第11章，`## 工业化的开始`第八段",
+      "sentence_summary": "保罗的学生；1870 年接管公司并改名为奥菲那·萨马拉奇，发展为光学与精密仪器行业主要生产商。",
+      "description_zh": "1870 年，公司被保罗的一个学生安吉拉·萨马拉奇（Angelo Salmoiraghi, 1848—1939年）接管，他将公司的名字改为奥菲那·萨马拉奇（Ofcina Salmoiraghi），并将公司发展为光学与精密仪器行业的主要生产商。[S1，L266]",
+      "description_en": "Angelo Salmoiraghi, Porro's student, took over the firm in 1870, renamed it Ofcina Salmoiraghi and grew it into a major optical and precision-instrument maker.",
+      "source_context": "意大利光学工业的第二代主事者。",
+      "gaps": "源文未给其接管细节。",
+      "confidence": "medium",
+      "relations_note": "接管与改名语义归关系层。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "光学公司主事者；保罗的学生",
+          "span": "L266",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "公司被他的一个学生安吉拉·萨马拉奇（Angelo Salmoiraghi, 1848—1939年）接管"
+        },
+        {
+          "name": "birth_death",
+          "value": "1848—1939 年",
+          "span": "L266",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "安吉拉·萨马拉奇（Angelo Salmoiraghi, 1848—1939年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1870 年接管公司并改名为奥菲那·萨马拉奇；将公司发展为光学与精密仪器行业的主要生产商",
+          "span": "L266",
+          "claim": "源文给出其业绩。",
+          "scope": "source_claim",
+          "quote": "并将公司发展为光学与精密仪器行业的主要生产商"
+        }
+      ]
+    },
+    {
+      "slug": "ofcina-salmoiraghi",
+      "candidate_id": "ofcina-salmoiraghi-institution",
+      "type": "institution",
+      "title": "奥菲那·萨马拉奇",
+      "name_en": "Ofcina Salmoiraghi",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L266",
+      "location": "第11章，`## 工业化的开始`第八段",
+      "sentence_summary": "拉·奥菲那·菲乐特柯尼卡公司 1870 年被接管后的新名；光学与精密仪器行业主要生产商。",
+      "description_zh": "1870 年公司被安吉拉·萨马拉奇接管，名字改为奥菲那·萨马拉奇（Ofcina Salmoiraghi），并将公司发展为光学与精密仪器行业的主要生产商。[S1，L266]",
+      "description_en": "Ofcina Salmoiraghi, the renamed optical firm, grew into a major producer of optical and precision instruments.",
+      "source_context": "意大利光学工业的企业载体。",
+      "gaps": "源文未给其产品线细节。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "奥菲那·萨马拉奇（Ofcina Salmoiraghi）",
+          "span": "L266",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "他将公司的名字改为奥菲那·萨马拉奇（Ofcina Salmoiraghi）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1870 年改名（前身约 1865 年创建）",
+          "span": "L266",
+          "claim": "源文给出时间线。",
+          "scope": "basic_fact",
+          "quote": "1870年，公司被他的一个学生安吉拉·萨马拉奇（Angelo Salmoiraghi, 1848—1939年）接管"
+        },
+        {
+          "name": "functions",
+          "value": "光学与精密仪器生产（行业主要生产商）；前身以半工业化方式生产光学器具",
+          "span": "L266",
+          "claim": "源文给出其职能。",
+          "scope": "source_claim",
+          "quote": "并将公司发展为光学与精密仪器行业的主要生产商"
+        }
+      ]
+    },
+    {
+      "slug": "eugenio-cassina",
+      "candidate_id": "eugenio-cassina-person",
+      "type": "person",
+      "title": "尤金诺·卡西诺",
+      "name_en": "Eugenio Cassina",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L268",
+      "location": "第11章，`## 工业化的开始`第九段",
+      "sentence_summary": "先建有轨车厢家具设计业务，后把公司转变为意大利主要的家庭和办公室家具生产企业。",
+      "description_zh": "家具生产早在 19 世纪 50 年代就开始发展成重要组成 部分，主要由小规模企业中的工匠完成，他们大多来自于自己家的作坊。在将公司转变为意大利主要的家庭和办公室家具生产企业之前，尤金诺·卡西诺（Eugenio Cassina，生卒年不详）建立起了针对有轨车厢家具设计的业务。[S1，L268]",
+      "description_en": "Eugenio Cassina built a rail-car furniture design business before turning his firm into one of Italy's principal home and office furniture makers.",
+      "source_context": "意大利车厢设计优势在家具业的延伸案例。",
+      "gaps": "生卒年不详（源文明示）；公司名未给。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "家具制造商",
+          "span": "L268",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "尤金诺·卡西诺（Eugenio Cassina，生卒年不详）建立起了针对有轨车厢家具设计的业务"
+        },
+        {
+          "name": "major_contributions",
+          "value": "建立有轨车厢家具设计业务；后将公司转变为意大利主要的家庭和办公室家具生产企业",
+          "span": "L268",
+          "claim": "源文给出其事业轨迹（版面空格照录）。",
+          "scope": "source_claim",
+          "quote": "在将公司转变为意大利主要的家庭和办公室家具生产企业之前，尤金诺·卡西诺（Eugenio Cassina，生卒年不详）建立起了针对有轨车厢家具设计的业务"
+        }
+      ]
+    },
+    {
+      "slug": "milan-national-exhibition-1881",
+      "candidate_id": "milan-national-exhibition-1881-event",
+      "type": "event",
+      "title": "米兰国家展（1881）",
+      "name_en": "Milan National Exhibition (1881)",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L270",
+      "location": "第11章，`## 工业化的开始`第十段",
+      "sentence_summary": "1881 年米兰国家展；为提升手工艺水平纳入工业产品系统的努力之一，展品仍以高度装饰与矫揉造作物为主。",
+      "description_zh": "各种努力——比如技术课程的开设、工业博物馆的成立，以及展览如 1881 年的米兰国家展的推动——都是提升手工艺水平并将其吸收到一个改善了的工业产品系统中的尝试的一部分。但意大利依然没有关于应用艺术实践的理论基础；在 1881 年米兰国家展的展品中，人们看到的依然是数量占优势的高度装饰和矫揉造作的物品。[S1，L270]",
+      "description_en": "The 1881 Milan National Exhibition, part of Italy's effort to upgrade craft into an improved industrial product system, still showed predominantly highly decorated, mannered objects.",
+      "source_context": "意大利段与「水晶宫」脉络平行的国内展览节点。",
+      "gaps": "源文未给展期、场馆与展品清单。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "米兰国家展",
+          "span": "L270",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "以及展览如1881年的米兰国家展的推动"
+        },
+        {
+          "name": "date",
+          "value": "1881 年",
+          "span": "L270",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "在1881年米兰国家展的展品中"
+        },
+        {
+          "name": "location",
+          "value": "米兰",
+          "span": "L270",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "1881年的米兰国家展"
+        },
+        {
+          "name": "result",
+          "value": "展品中依然是数量占优势的高度装饰和矫揉造作的物品",
+          "span": "L270",
+          "claim": "源文给出观感。",
+          "scope": "source_claim",
+          "quote": "在1881年米兰国家展的展品中，人们看到的依然是数量占优势的高度装饰和矫揉造作的物品"
+        },
+        {
+          "name": "academic_significance",
+          "value": "源文以该展为证说明「意大利依然没有关于应用艺术实践的理论基础」",
+          "span": "L270",
+          "claim": "源文的诊断性判断。",
+          "scope": "interpretive_claim",
+          "quote": "但意大利依然没有关于应用艺术实践的理论基础"
+        }
+      ]
+    },
+    {
+      "slug": "lillustrazione-italiana",
+      "candidate_id": "lillustrazione-italiana-publication",
+      "type": "publication",
+      "title": "《意大利图画》",
+      "name_en": "L'Illustrazione Italiana",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L276、L278",
+      "location": "第11章，`## 杂志设计`第二至三段",
+      "sentence_summary": "特乌斯 1873 年在米兰创办的画报周刊；初名《新世界图画》，发行两年后改名；以中产阶级为读者。",
+      "description_zh": "这些杂志中的第一份是《意大利图画》（L'Illustrazione Italiana），由艾米利·特乌斯（Emilio Treves, 1834—1916年）1873 年在米兰创办。杂志最初被称作《新世界图画》（Nuova / L278 续）Illustrazione Universale），但特乌斯在发行两年后改了名字。作为严肃的出版人，他将意大利资产阶级（borghesia）或者说中产阶级视为他杂志的读者，因此培养优秀的作家和艺术家作为杂志的撰稿人。[S1，L276、L278]（初名跨行切裂照录；L280 又作《意大利画报》（L'Ilustrazione Italiana）异写照录。）",
+      "description_en": "L'Illustrazione Italiana, founded by Emilio Treves in Milan in 1873 (first titled Nuova Illustrazione Universale), aimed at the bourgeoisie with fine writers and artists.",
+      "source_context": "意大利三大画报周刊之首。",
+      "gaps": "初名《新世界图画》跨 L276/L278 切裂；「意大利图画／意大利画报」同段异写。",
+      "confidence": "medium",
+      "relations_note": "撰稿艺术家三人在文字中互指；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "L'Illustrazione Italiana",
+          "span": "L276",
+          "claim": "源文给出原题。",
+          "scope": "entity_identity_only",
+          "quote": "《意大利图画》（L'Illustrazione Italiana）"
+        },
+        {
+          "name": "aliases",
+          "value": "初名《新世界图画》（Nuova Illustrazione Universale，跨 L276/L278 切裂）；L280 又作《意大利画报》（L'Ilustrazione Italiana）",
+          "span": "L278",
+          "claim": "源文异名照录。",
+          "scope": "entity_identity_only",
+          "quote": "Illustrazione Universale），但特乌斯在发行两年后改了名字"
+        },
+        {
+          "name": "publication_year",
+          "value": "1873 年创办（米兰）",
+          "span": "L276",
+          "claim": "源文给出创办时间地点。",
+          "scope": "basic_fact",
+          "quote": "1873年在米兰创办"
+        },
+        {
+          "name": "contents",
+          "value": "以意大利资产阶级（borghesia）或中产阶级为读者；培养优秀的作家和艺术家作为撰稿人",
+          "span": "L278",
+          "claim": "源文给出其读者与作者策略。",
+          "scope": "source_claim",
+          "quote": "他将意大利资产阶级（borghesia）或者说中产阶级视为他杂志的读者"
+        },
+        {
+          "name": "historical_context",
+          "value": "「图画新闻」之后在欧洲和美国流行的主要画报周刊之一；摄影几年后在出版物中异军突起但意大利杂志仍获巨大读者群",
+          "span": "L274",
+          "claim": "源文给出其媒介环境。",
+          "scope": "source_claim",
+          "quote": "与中产阶级在意大利相伴随而一起出现的是几份发展迅速的主要画报周刊"
+        }
+      ]
+    },
+    {
+      "slug": "emilio-treves",
+      "candidate_id": "emilio-treves-person",
+      "type": "person",
+      "title": "艾米利·特乌斯",
+      "name_en": "Emilio Treves",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L276、L278",
+      "location": "第11章，`## 杂志设计`第二至三段",
+      "sentence_summary": "出版商、编辑、记者；1863 年成立出版公司，1873 年创办《意大利图画》并任首席编辑。",
+      "description_zh": "艾米利·特乌斯（Emilio Treves, 1834—1916年）是一个出版商、编辑以及记者，1863 年成立了一家出版公司，成为《意大利图画》的首席编辑。作为一名严肃的出版人，他将意大利资产阶级或者说中产阶级视为他杂志的读者，因此培养优秀的作家和艺术家作为杂志的撰稿人。[S1，L276、L278]",
+      "description_en": "Emilio Treves, publisher-editor-journalist who founded a publishing house in 1863 and edited L'Illustrazione Italiana from 1873.",
+      "source_context": "意大利画报周刊的创办者。",
+      "gaps": "源文未给其出版公司的名称。",
+      "confidence": "medium",
+      "relations_note": "创办公司/杂志语义归关系层。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "出版商、编辑以及记者；《意大利图画》首席编辑",
+          "span": "L278",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "特乌斯是一个出版商、编辑以及记者"
+        },
+        {
+          "name": "birth_death",
+          "value": "1834—1916 年",
+          "span": "L276",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "艾米利·特乌斯（Emilio Treves, 1834—1916年）"
+        },
+        {
+          "name": "business_practice",
+          "value": "1863 年成立一家出版公司；作为严肃的出版人以中产阶级为读者定位并培养优秀作家与艺术家撰稿",
+          "span": "L278",
+          "claim": "源文给出其经营方式。",
+          "scope": "source_claim",
+          "quote": "因此培养优秀的作家和艺术家作为杂志的撰稿人"
+        }
+      ]
+    },
+    {
+      "slug": "luigi-bompard",
+      "candidate_id": "luigi-bompard-person",
+      "type": "person",
+      "title": "伦基·伯庞德",
+      "name_en": "Luigi Bompard",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L278",
+      "location": "第11章，`## 杂志设计`第三段",
+      "sentence_summary": "绘画和海报艺术家；受英国《工作室》、德国《青年》杂志影响发展出讽刺风格绘画，在《意大利图画》发表作品。",
+      "description_zh": "在杂志上发表作品的艺术家中有伦基·伯庞德（Luigi Bompard, 1879—1953年），一位绘画和海报艺术家，他受 19 世纪晚期杂志如英国的《工作室》杂志和德国的《青年》杂志影响，发展出一种讽刺风格的绘画。[S1，L278]",
+      "description_en": "Luigi Bompard, painter and poster artist whose satirical style drew on The Studio and Jugend, published in L'Illustrazione Italiana.",
+      "source_context": "《意大利图画》撰稿艺术家之一。",
+      "gaps": "源文未给其更多作品。",
+      "confidence": "medium",
+      "relations_note": "发表/影响语义不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "绘画和海报艺术家",
+          "span": "L278",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "一位绘画和海报艺术家"
+        },
+        {
+          "name": "birth_death",
+          "value": "1879—1953 年",
+          "span": "L278",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "伦基·伯庞德（Luigi Bompard, 1879—1953年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "受英国《工作室》杂志和德国《青年》杂志影响，发展出一种讽刺风格的绘画；在《意大利图画》发表作品",
+          "span": "L278",
+          "claim": "源文给出其风格来源与发表。",
+          "scope": "source_claim",
+          "quote": "他受19世纪晚期杂志如英国的《工作室》杂志和德国的《青年》杂志影响，发展出一种讽刺风格的绘画"
+        }
+      ]
+    },
+    {
+      "slug": "pietro-scoppetta",
+      "candidate_id": "pietro-scoppetta-person",
+      "type": "person",
+      "title": "彼得罗·科佩特",
+      "name_en": "Pietro Scoppetta",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L278",
+      "location": "第11章，`## 杂志设计`第三段",
+      "sentence_summary": "印象派画家；在《意大利图画》发表作品。",
+      "description_zh": "在杂志上发表作品的艺术家中有印象派画家彼得罗·科佩特（Pietro Scoppetta, 1863—1920年）。[S1，L278]",
+      "description_en": "Pietro Scoppetta, an Impressionist painter who contributed to L'Illustrazione Italiana.",
+      "source_context": "《意大利图画》撰稿艺术家之一。",
+      "gaps": "源文未给其作品细节。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "印象派画家",
+          "span": "L278",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "印象派画家彼得罗·科佩特（Pietro Scoppetta, 1863—1920年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1863—1920 年",
+          "span": "L278",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "彼得罗·科佩特（Pietro Scoppetta, 1863—1920年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "在《意大利图画》上发表作品",
+          "span": "L278",
+          "claim": "源文给出其唯一关联。",
+          "scope": "source_claim",
+          "quote": "在杂志上发表作品的艺术家中有"
+        }
+      ]
+    },
+    {
+      "slug": "ettore-ximenes",
+      "candidate_id": "ettore-ximenes-person",
+      "type": "person",
+      "title": "埃托雷·希梅内斯",
+      "name_en": "Ettore Ximenes",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L278",
+      "location": "第11章，`## 杂志设计`第三段",
+      "sentence_summary": "雕塑家；作为雕塑家比插画家更广为人知，在《意大利图画》发表作品。",
+      "description_zh": "在杂志上发表作品的艺术家中有埃托雷·希梅内斯（Ettore Ximenes, 1855—1926年），作为一位雕塑家而不是插画家更加广为人知。[S1，L278]",
+      "description_en": "Ettore Ximenes, better known as a sculptor than an illustrator, contributed to L'Illustrazione Italiana.",
+      "source_context": "《意大利图画》撰稿艺术家之一。",
+      "gaps": "源文未给其雕塑作品。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "雕塑家（比插画家更广为人知）",
+          "span": "L278",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "作为一位雕塑家而不是插画家更加广为人知"
+        },
+        {
+          "name": "birth_death",
+          "value": "1855—1926 年",
+          "span": "L278",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "埃托雷·希梅内斯（Ettore Ximenes, 1855—1926年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "在《意大利图画》上发表作品",
+          "span": "L278",
+          "claim": "源文给出其唯一关联。",
+          "scope": "source_claim",
+          "quote": "在杂志上发表作品的艺术家中有"
+        }
+      ]
+    },
+    {
+      "slug": "la-tribuna-illustrata",
+      "candidate_id": "la-tribuna-illustrata-publication",
+      "type": "publication",
+      "title": "《论坛画报》",
+      "name_en": "La Tribuna Illustrata",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L280",
+      "location": "第11章，`## 杂志设计`第四段",
+      "sentence_summary": "1890 年作为《论坛》报副刊在罗马出版的周刊；封面彩色平版印刷与插图众多为特色。",
+      "description_zh": "《论坛画报》（La Tribuna Illustrata）是一份于 1890 年作为《论坛》报的副刊在罗马出版的周刊。像《意大利画报》（L'Ilustrazione Italiana）一样，《论坛画报》以其封面上引人注目的彩色平版印刷和杂志里面无数的插图为特色；它的许多图画供稿人是在插图方面很有天分的画家。[S1，L280]",
+      "description_en": "La Tribuna Illustrata, a Roman weekly supplement to La Tribuna from 1890, noted for striking colour lithography on its covers and abundant illustrations.",
+      "source_context": "意大利三大画报周刊之二。",
+      "gaps": "源文未给其停刊时间。",
+      "confidence": "medium",
+      "relations_note": "供稿人特兹、卡斯切拉在文字中互指；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "La Tribuna Illustrata",
+          "span": "L280",
+          "claim": "源文给出原题。",
+          "scope": "entity_identity_only",
+          "quote": "《论坛画报》（La Tribuna Illustrata）"
+        },
+        {
+          "name": "publication_type",
+          "value": "周刊（《论坛》报的副刊）；封面上引人注目的彩色平版印刷、杂志里无数插图",
+          "span": "L280",
+          "claim": "源文给出类型与形式特征。",
+          "scope": "source_claim",
+          "quote": "以其封面上引人注目的彩色平版印刷和杂志里面无数的插图为特色"
+        },
+        {
+          "name": "publication_year",
+          "value": "1890 年出版（罗马）",
+          "span": "L280",
+          "claim": "源文给出出版时间地点。",
+          "scope": "basic_fact",
+          "quote": "于1890年作为《论坛》报的副刊在罗马出版"
+        }
+      ]
+    },
+    {
+      "slug": "aleardo-terzi",
+      "candidate_id": "aleardo-terzi-person",
+      "type": "person",
+      "title": "阿雷多·特兹",
+      "name_en": "Aleardo Terzi",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L280、L282",
+      "location": "第11章，`## 杂志设计`第四至五段",
+      "sentence_summary": "最初是米兰海报公司「办公室图画记录」的海报设计师；《论坛画报》供稿人，后同贝尔特拉姆一样出身该公司。",
+      "description_zh": "在这些（《论坛画报》供稿）人中，有阿雷多·特兹（Aleardo Terzi, 1870—1943年），他最初是著名的米兰海报公司「办公室图画记录」（Officine Graphiche Ricordi）的海报设计师。[S1，L280]",
+      "description_en": "Aleardo Terzi, who began as a poster designer at Milan's Officine Graphiche Ricordi and illustrated La Tribuna Illustrata.",
+      "source_context": "「办公室图画记录」出身的杂志插图画家案例（该公司 ch12 已建卡，跨章复用）。",
+      "gaps": "源文未给其海报作品。",
+      "confidence": "medium",
+      "relations_note": "「办公室图画记录」为 ch12 已建卡（officine-grafiche-ricordi），雇佣语义归关系层。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "海报设计师；杂志插图供稿人",
+          "span": "L280",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "他最初是著名的米兰海报公司“办公室图画记录”（Officine Graphiche Ricordi）的海报设计师"
+        },
+        {
+          "name": "birth_death",
+          "value": "1870—1943 年",
+          "span": "L280",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "阿雷多·特兹（Aleardo Terzi, 1870—1943年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "最初在「办公室图画记录」做海报设计；为《论坛画报》供稿",
+          "span": "L280",
+          "claim": "源文给出其职业轨迹。",
+          "scope": "source_claim",
+          "quote": "他最初是著名的米兰海报公司“办公室图画记录”（Officine Graphiche Ricordi）的海报设计师"
+        }
+      ]
+    },
+    {
+      "slug": "basilio-cascella",
+      "candidate_id": "basilio-cascella-person",
+      "type": "person",
+      "title": "毕沙罗·卡斯切拉",
+      "name_en": "Basilio Cascella",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L280",
+      "location": "第11章，`## 杂志设计`第四段",
+      "sentence_summary": "19 世纪现实主义画家；成立插图出版公司「阿布鲁奇图画」和「南意大利图画」。",
+      "description_zh": "其他人包括毕沙罗·卡斯切拉（Basilio Cascella, 1860—1950年），一位 19 世纪现实主义画家，也成立了自己的插图出版公司「阿布鲁奇图画」（L'Ilustrazione Arbuzzese）和「南意大利图画」（L'Ilustrazione Meridionale）。[S1，L280]",
+      "description_en": "Basilio Cascella, realist painter who founded his own illustration publishing firms L'Ilustrazione Arbuzzese and L'Ilustrazione Meridionale.",
+      "source_context": "《论坛画报》供稿人兼出版创业者。",
+      "gaps": "两家公司未立卡（源文仅点名）；拼写 Arbuzzese 照录。",
+      "confidence": "medium",
+      "relations_note": "创办公司语义归关系层。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "19 世纪现实主义画家；插图出版公司创办者",
+          "span": "L280",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "一位19世纪现实主义画家"
+        },
+        {
+          "name": "birth_death",
+          "value": "1860—1950 年",
+          "span": "L280",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "毕沙罗·卡斯切拉（Basilio Cascella, 1860—1950年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "成立自己的插图出版公司「阿布鲁奇图画」（L'Ilustrazione Arbuzzese）和「南意大利图画」（L'Ilustrazione Meridionale）；为《论坛画报》供稿",
+          "span": "L280",
+          "claim": "源文给出其创业与供稿。",
+          "scope": "source_claim",
+          "quote": "也成立了自己的插图出版公司“阿布鲁奇图画”（L'Ilustrazione Arbuzzese）和“南意大利图画”（L'Ilustrazione Meridionale）"
+        }
+      ]
+    },
+    {
+      "slug": "la-domenica-del-corriere",
+      "candidate_id": "la-domenica-del-corriere-publication",
+      "type": "publication",
+      "title": "《星期天邮报》",
+      "name_en": "La Domenica del Corriere",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L282",
+      "location": "第11章，`## 杂志设计`第五段",
+      "sentence_summary": "1899 年创刊、发行 90 年的《夜晚邮报》周日副刊；以戏剧性封面插图著称，40 多年主要由贝尔特拉姆绘制。",
+      "description_zh": "始于 19 世纪后期的第三份主要画报杂志是《星期天邮报》（La Domenica del Corriere），米兰的《夜晚邮报》（Corriere della Sera）的周日副刊，创刊于 1899 年，发行了 90 年。该副刊以其戏剧性的封面插图而尤其为人注意，这些插图在 40 多年里主要是由画家阿奇·贝尔特拉姆绘制。[S1，L282]（「）， 米兰的」版面空格照录。）",
+      "description_en": "La Domenica del Corriere, Sunday supplement of Milan's Corriere della Sera founded in 1899 and running 90 years, famed for dramatic cover art largely by Achille Beltrame for over 40 years.",
+      "source_context": "意大利三大画报周刊之三。",
+      "gaps": "「彩图 37」为本章彩图，未单独登记为证据。",
+      "confidence": "medium",
+      "relations_note": "封面插画师贝尔特拉姆另卡；插画语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "La Domenica del Corriere",
+          "span": "L282",
+          "claim": "源文给出原题。",
+          "scope": "entity_identity_only",
+          "quote": "《星期天邮报》（La Domenica del Corriere）"
+        },
+        {
+          "name": "publication_type",
+          "value": "《夜晚邮报》（Corriere della Sera）的周日副刊；以戏剧性的封面插图为人注意",
+          "span": "L282",
+          "claim": "源文给出类型、母报与形式特征。",
+          "scope": "source_claim",
+          "quote": "该副刊以其戏剧性的封面插图而尤其为人注意"
+        },
+        {
+          "name": "publication_year",
+          "value": "创刊于 1899 年，发行了 90 年",
+          "span": "L282",
+          "claim": "源文给出存续。",
+          "scope": "basic_fact",
+          "quote": "创刊于1899年，发行了90年"
+        }
+      ]
+    },
+    {
+      "slug": "achille-beltrame",
+      "candidate_id": "achille-beltrame-person",
+      "type": "person",
+      "title": "阿奇·贝尔特拉姆",
+      "name_en": "Achille Beltrame",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L282",
+      "location": "第11章，`## 杂志设计`第五段",
+      "sentence_summary": "画家；《星期天邮报》戏剧性封面插图 40 多年的主要绘制者，与特兹同样出身「办公室图画记录」。",
+      "description_zh": "《星期天邮报》以其戏剧性的封面插图而尤其为人注意，这些插图在 40 多年里主要是由画家阿奇·贝尔特拉姆（Achille Beltrame, 1871—1945年）绘制；他同阿雷多·特兹一样，也曾在「办公室图画记录」公司做一名海报艺术家（彩图 37）。[S1，L282]",
+      "description_en": "Achille Beltrame, painter of La Domenica del Corriere's dramatic covers for over 40 years, also a Ricordi-trained poster artist.",
+      "source_context": "意大利杂志封面插画的核心人物。",
+      "gaps": "「彩图 37」未单独登记；其海报作品未给。",
+      "confidence": "medium",
+      "relations_note": "「为副刊绘制封面」「曾在公司任职」语义归关系层。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "画家；海报艺术家出身",
+          "span": "L282",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "这些插图在40多年里主要是由画家阿奇·贝尔特拉姆（Achille Beltrame, 1871—1945年）绘制"
+        },
+        {
+          "name": "birth_death",
+          "value": "1871—1945 年",
+          "span": "L282",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "阿奇·贝尔特拉姆（Achille Beltrame, 1871—1945年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "《星期天邮报》封面插图 40 多年的主要绘制者；同特兹一样曾在「办公室图画记录」公司做海报艺术家",
+          "span": "L282",
+          "claim": "源文给出其职业轨迹。",
+          "scope": "source_claim",
+          "quote": "他同阿雷多·特兹一样，也曾在“办公室图画记录”公司做一名海报艺术家"
+        }
+      ]
+    }
+  ]
+}

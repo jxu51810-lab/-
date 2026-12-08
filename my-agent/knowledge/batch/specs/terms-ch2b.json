@@ -1,0 +1,808 @@
+{
+  "cards": [
+    {
+      "slug": "jomon",
+      "candidate_id": "jomon-term",
+      "type": "term",
+      "title": "绳文（Jomon）",
+      "name_en": "Jomon",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L270",
+      "location": "第2章，其他早期文化，绳文段落",
+      "sentence_summary": "绳文人是约公元前14000—300年定居日本的人群，制作绳纹陶器用于贮存与烹饪。",
+      "description_zh": "绳文（Jomon）是源文所述约公元前14000—300年定居于现在日本的人群与文化/时期。其陶器用于贮存和烹饪，常以细绳按压黏土坯形成装饰。[S1，L270]",
+      "description_en": "Jomon refers to the people and culture/period in present-day Japan dated by the source to c. 14,000–300 BCE. Their pottery was used for storage and cooking and was often decorated by pressing cords into the clay. [S1, L270]",
+      "source_context": "源文在“其他早期文化”中介绍绳文，并把它与第一章的绳文陶器说明相连。拉丁名 Jomon 见第1章 L110；本卡以第2章 L270 的“绳文人”为据。",
+      "gaps": "绳文文化的分期、地域差异、陶器类型学与人群来源未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与绳文陶器、日本等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Jomon（源文作“绳文人”）",
+          "span": "L270",
+          "claim": "源文以“绳文人”指称该人群/文化。",
+          "scope": "basic_fact",
+          "quote": "绳文人"
+        },
+        {
+          "name": "term_zh",
+          "value": "绳文",
+          "span": "L270",
+          "claim": "该文化/时期中译为绳文。",
+          "scope": "basic_fact",
+          "quote": "绳文人"
+        },
+        {
+          "name": "definition",
+          "value": "约公元前14000—300年定居日本的文化/时期。",
+          "span": "L270",
+          "claim": "绳文人约公元前14000—300年定居于现在的日本。",
+          "scope": "source_claim",
+          "quote": "绳文人从约公元前14000到公元前300年间定居在现在的日本"
+        },
+        {
+          "name": "scope_note",
+          "value": "以绳纹陶器、贮存与烹饪为特征。",
+          "span": "L270",
+          "claim": "绳文时期制作陶器用于贮存与烹饪，并以绳压纹装饰。",
+          "scope": "source_claim",
+          "quote": "他们开始制作陶器用来贮存和烹饪。陶器上通常饰有图案"
+        },
+        {
+          "name": "distinctions",
+          "value": "文化/时期名称，与“绳文陶器”器类区分。",
+          "span": "L270",
+          "claim": "绳文是文化/时期名称，不是单件陶器。",
+          "scope": "source_claim",
+          "quote": "在亚洲，绳文人从约公元前14000到公元前300年间定居在现在的日本"
+        }
+      ]
+    },
+    {
+      "slug": "olmec",
+      "candidate_id": "olmec-term",
+      "type": "term",
+      "title": "奥尔梅克（Olmec）",
+      "name_en": "Olmec",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L272",
+      "location": "第2章，其他早期文化，中美洲段落",
+      "sentence_summary": "奥尔梅克文化约公元前1400年起于中美洲，以玉、黑曜石和磁铁矿奢侈品工艺闻名，可能最早发明文字与长历法。",
+      "description_zh": "奥尔梅克（Olmec）文化约公元前1400年起源于中美洲，以玉、黑曜石和磁铁矿制成的奢侈手工艺品闻名。源文推测奥尔梅克人可能是西半球首个发明文字系统的人群，也可能是长历法的创造者；这些是推测，未作断定。[S1，L272]",
+      "description_en": "The Olmec culture arose in Mesoamerica around 1400 BCE and is known for luxury crafts in jade, obsidian, and magnetite. The source suggests the Olmec may have been the first in the Western Hemisphere to invent writing and may have created the Long Count calendar; these are presented as possibilities, not settled facts. [S1, L272]",
+      "source_context": "源文在“其他早期文化”中介绍中美洲奥尔梅克，并讨论其文字与历法。",
+      "gaps": "奥尔梅克的政治组织、遗址清单、文字证据与历法细节未载；“最早”判断需外部核实。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与萨巴特克文字、长历法等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Olmec",
+          "span": "L272",
+          "claim": "该文化为 Olmec。",
+          "scope": "basic_fact",
+          "quote": "奥尔梅克（Olmec）文化"
+        },
+        {
+          "name": "term_zh",
+          "value": "奥尔梅克文化",
+          "span": "L272",
+          "claim": "该文化中译为奥尔梅克文化。",
+          "scope": "basic_fact",
+          "quote": "奥尔梅克（Olmec）文化"
+        },
+        {
+          "name": "definition",
+          "value": "约公元前1400年起的中美洲文化。",
+          "span": "L272",
+          "claim": "奥尔梅克文化约公元前1400年起源于中美洲。",
+          "scope": "source_claim",
+          "quote": "起源于约公元前1400年的奥尔梅克（Olmec）文化"
+        },
+        {
+          "name": "scope_note",
+          "value": "以玉、黑曜石、磁铁矿奢侈品工艺闻名；可能最早发明文字与长历法（源文推测）。",
+          "span": "L272",
+          "claim": "奥尔梅克以奢侈品工艺闻名，并可能最早发明文字与长历法。",
+          "scope": "source_claim",
+          "quote": "奥尔梅克人可能是西半球首个发明文字系统的人种，比公元前500年的萨巴特克（Zapotec）文字要早。他们也可能是长历法的创造者"
+        },
+        {
+          "name": "historical_context",
+          "value": "早于萨巴特克文字；属于中美洲早期文化。",
+          "span": "L272",
+          "claim": "奥尔梅克可能早于萨巴特克文字，属于中美洲早期文化。",
+          "scope": "source_claim",
+          "quote": "比公元前500年的萨巴特克（Zapotec）文字要早"
+        }
+      ]
+    },
+    {
+      "slug": "urnfield-culture",
+      "candidate_id": "urnfield-culture-term",
+      "type": "term",
+      "title": "瓮棺文化（Urnfield）",
+      "name_en": "Urnfield culture",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L284",
+      "location": "第2章，其他早期文化，欧洲青铜时代段落",
+      "sentence_summary": "瓮棺文化（约公元前1300—750年）分布于中欧，金属器具分布广，含战车与丧葬马车。",
+      "description_zh": "瓮棺文化（源文拼作 Umfield，常见作 Urnfield）是约公元前1300—750年分布于中欧的文化。其金属器具比陶器分布更广，文化还包含战车和带有轮辐或碟形轮的丧葬马车；其装饰倾向影响了斯堪的纳维亚。[S1，L284]",
+      "description_en": "The Urnfield culture (spelled “Umfield” in the source) dates c. 1300–750 BCE in central Europe. Its metal objects were more widely distributed than pottery, and the culture includes chariots and burial wagons with spoked or disc wheels; its decorative tendencies influenced Scandinavia. [S1, L284]",
+      "source_context": "源文在讨论欧洲青铜时代与斯堪的纳维亚装饰来源时提到瓮棺文化。",
+      "gaps": "瓮棺文化的分布边界、分期、葬俗细节与“Umfield/Urnfield”拼写差异未核。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与斯堪的纳维亚、欧洲青铜时代等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Urnfield（源文拼作 Umfield）",
+          "span": "L284",
+          "claim": "该文化原文在源文中拼作 Umfield。",
+          "scope": "basic_fact",
+          "quote": "瓮棺（Umfield）文化"
+        },
+        {
+          "name": "term_zh",
+          "value": "瓮棺文化",
+          "span": "L284",
+          "claim": "该文化中译为瓮棺文化。",
+          "scope": "basic_fact",
+          "quote": "瓮棺（Umfield）文化"
+        },
+        {
+          "name": "definition",
+          "value": "约公元前1300—750年的中欧文化。",
+          "span": "L284",
+          "claim": "瓮棺文化约公元前1300—750年。",
+          "scope": "source_claim",
+          "quote": "瓮棺（Umfield）文化（约公元前1300—公元前750年）"
+        },
+        {
+          "name": "scope_note",
+          "value": "金属器具分布广；含战车与带轮辐或碟形轮的丧葬马车。",
+          "span": "L284",
+          "claim": "瓮棺文化金属器具分布广，并含战车与丧葬马车。",
+          "scope": "source_claim",
+          "quote": "瓮棺文化时期的金属器具比陶器分布更为广泛。该文化还包含战车和带有轮辐或碟形轮的丧葬马车"
+        },
+        {
+          "name": "historical_context",
+          "value": "其装饰倾向影响斯堪的纳维亚。",
+          "span": "L284",
+          "claim": "瓮棺文化的装饰倾向影响了斯堪的纳维亚。",
+          "scope": "source_claim",
+          "quote": "其装饰倾向受到从匈牙利西部延伸到法国东部的瓮棺（Umfield）文化（约公元前1300—公元前750年）的影响"
+        }
+      ]
+    },
+    {
+      "slug": "xiaozhuan",
+      "candidate_id": "xiaozhuan-term",
+      "type": "term",
+      "title": "小篆",
+      "name_en": "xiaozhuan (Small Seal script)",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L266",
+      "location": "第2章，中国汉字",
+      "sentence_summary": "小篆是秦始皇统一文字后的字体阶段，比之前的字体更抽象。",
+      "description_zh": "小篆是源文所述秦始皇统一文字后的字体阶段，比之前的字体更为抽象。源文把它放在中国字体演变序列中，与金文、大篆、楷书等区分。[S1，L266]",
+      "description_en": "Xiaozhuan (Small Seal script) is the script stage after Qin Shi Huang unified writing, described by the source as more abstract than earlier scripts. It is placed within a sequence including bronze inscriptions, large seal script, and regular script. [S1, L266]",
+      "source_context": "源文在“中国汉字”一节概述字体演变时提到小篆。",
+      "gaps": "小篆的创制年代、字形特征、通行范围与代表性碑刻未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与秦始皇、大篆、楷书等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "xiaozhuan",
+          "span": "L266",
+          "claim": "该字体为小篆。",
+          "scope": "basic_fact",
+          "quote": "这一阶段的文字叫作“小篆”"
+        },
+        {
+          "name": "term_zh",
+          "value": "小篆",
+          "span": "L266",
+          "claim": "该字体中文为小篆。",
+          "scope": "basic_fact",
+          "quote": "这一阶段的文字叫作“小篆”"
+        },
+        {
+          "name": "definition",
+          "value": "秦始皇统一文字后的字体阶段，比之前字体更抽象。",
+          "span": "L266",
+          "claim": "小篆是秦始皇统一文字后的阶段，比之前字体更抽象。",
+          "scope": "source_claim",
+          "quote": "这一阶段的文字叫作“小篆”，比之前的字体更为抽象"
+        },
+        {
+          "name": "historical_context",
+          "value": "公元前2世纪秦始皇统一文字后的字体阶段。",
+          "span": "L266",
+          "claim": "小篆出现在公元前2世纪秦始皇统一文字之后。",
+          "scope": "source_claim",
+          "quote": "直到公元前2世纪秦始皇统一文字。这一阶段的文字叫作“小篆”"
+        },
+        {
+          "name": "distinctions",
+          "value": "与金文、大篆、楷书区分。",
+          "span": "L266",
+          "claim": "小篆是字体演变中的一个阶段，与前后字体相区分。",
+          "scope": "source_claim",
+          "quote": "最后一阶段字体被称为“真书”或“楷书”"
+        }
+      ]
+    },
+    {
+      "slug": "kaishu",
+      "candidate_id": "kaishu-term",
+      "type": "term",
+      "title": "楷书（真书）",
+      "name_en": "kaishu (Regular script)",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L266",
+      "location": "第2章，中国汉字",
+      "sentence_summary": "楷书（真书）是最后一阶段字体，意为规范体，使用近两千年，比先前字体更流畅。",
+      "description_zh": "楷书（又称真书）是源文所述最后一阶段字体，意为“规范”体。它使用了近两千年，比先前字体更流畅，并在限定范围内赋予书法家更大的灵活性来发展个人风格。[S1，L266]",
+      "description_en": "Kaishu (also called zhenshu) is the final script stage in the source, meaning “regular” script. It was used for nearly two thousand years, is more fluent than earlier scripts, and gives calligraphers greater flexibility to develop personal styles within limits. [S1, L266]",
+      "source_context": "源文在“中国汉字”一节概述字体演变时把楷书列为最后阶段。",
+      "gaps": "楷书的起源、命名、代表书家与分期未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与小篆、书法等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "kaishu",
+          "span": "L266",
+          "claim": "该字体为楷书。",
+          "scope": "basic_fact",
+          "quote": "最后一阶段字体被称为“真书”或“楷书”"
+        },
+        {
+          "name": "term_zh",
+          "value": "楷书/真书",
+          "span": "L266",
+          "claim": "该字体中文为楷书或真书。",
+          "scope": "basic_fact",
+          "quote": "最后一阶段字体被称为“真书”或“楷书”"
+        },
+        {
+          "name": "definition",
+          "value": "最后一阶段字体，意为“规范”体。",
+          "span": "L266",
+          "claim": "楷书是最后一阶段字体，意为规范体。",
+          "scope": "source_claim",
+          "quote": "即翻译为“规范”体"
+        },
+        {
+          "name": "historical_context",
+          "value": "使用近两千年；比先前字体更流畅。",
+          "span": "L266",
+          "claim": "楷书使用了近两千年，比先前字体更流畅。",
+          "scope": "source_claim",
+          "quote": "这种字体使用了近2,000年，比先前的字体更流畅一些"
+        },
+        {
+          "name": "characteristics",
+          "value": "在限定范围内赋予书法家更大灵活性发展个人风格。",
+          "span": "L266",
+          "claim": "楷书赋予书法家更大的个人风格空间。",
+          "scope": "source_claim",
+          "quote": "并在限定范围内赋予书法家更大的灵活性来发展个人风格"
+        }
+      ]
+    },
+    {
+      "slug": "uruk-culture",
+      "candidate_id": "uruk-culture-term",
+      "type": "term",
+      "title": "乌鲁克文化（Uruk）",
+      "name_en": "Uruk",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L31",
+      "location": "第2章，美索不达米亚，乌鲁克与城邦段落",
+      "sentence_summary": "乌鲁克文化约公元前4000—3100年，与早期苏美尔文明重叠；社会阶层分明的城市出现，确立苏美尔城市与政治模式。",
+      "description_zh": "乌鲁克文化（Uruk）是源文所述约公元前4000—3100年的美索不达米亚文化，与早期苏美尔文明有重叠。此期间因南部贸易增长，社会阶层分明的城市出现，确立了苏美尔的城市与政治模式；苏美尔文明由约12个城邦组成。[S1，L31]",
+      "description_en": "The Uruk culture dates c. 4000–3100 BCE in Mesopotamia and overlaps with early Sumerian civilization. Growing southern trade produced socially stratified cities that established Sumerian urban and political patterns; Sumerian civilization consisted of about twelve city-states. [S1, L31]",
+      "source_context": "源文在美索不达米亚段落中介绍乌鲁克文化及其与苏美尔城邦形成的关系。",
+      "gaps": "乌鲁克文化的分期、分布、城市遗址与“城邦”制度细节未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与苏美尔、奥贝德文化、陶轮等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Uruk",
+          "span": "L31",
+          "claim": "该文化为乌鲁克文化。",
+          "scope": "basic_fact",
+          "quote": "乌鲁克文化（Uruk）"
+        },
+        {
+          "name": "term_zh",
+          "value": "乌鲁克文化",
+          "span": "L31",
+          "claim": "该文化中译为乌鲁克文化。",
+          "scope": "basic_fact",
+          "quote": "乌鲁克文化（Uruk）"
+        },
+        {
+          "name": "definition",
+          "value": "约公元前4000—3100年的美索不达米亚文化，与早期苏美尔文明重叠。",
+          "span": "L31",
+          "claim": "乌鲁克文化约公元前4000—3100年，与早期苏美尔文明重叠。",
+          "scope": "source_claim",
+          "quote": "约从公元前4000年延续至公元前3100年的乌鲁克文化（Uruk）与早期苏美尔文明有重叠之处"
+        },
+        {
+          "name": "scope_note",
+          "value": "社会阶层分明的城市出现，确立苏美尔城市与政治模式。",
+          "span": "L31",
+          "claim": "乌鲁克时期出现社会阶层分明的城市，并确立苏美尔城市与政治模式。",
+          "scope": "source_claim",
+          "quote": "大量社会阶层分明的城市开始出现。它们的发展确立了苏美尔的城市和政治模式"
+        },
+        {
+          "name": "historical_context",
+          "value": "苏美尔文明由约12个城邦组成。",
+          "span": "L31",
+          "claim": "苏美尔文明由约12个城邦组成。",
+          "scope": "basic_fact",
+          "quote": "苏美尔文明由大约12个城邦组成"
+        }
+      ]
+    },
+    {
+      "slug": "potters-wheel",
+      "candidate_id": "potters-wheel-term",
+      "type": "term",
+      "title": "陶轮（potter's wheel）",
+      "name_en": "potter's wheel",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L27、L35",
+      "location": "第2章，美索不达米亚，陶轮与快轮段落",
+      "sentence_summary": "陶轮是制陶时转动的轮盘，奥贝德人可能最早使用；一些学者视为第一个机械装置，起源地可能有中国/东南欧。",
+      "description_zh": "陶轮是制陶时用于转动的轮盘；源文称奥贝德人可能是最早使用陶轮的人，一些学者将其视为第一个机械装置。陶轮起源地可能还包括中国和欧洲东南部；乌鲁克时期又引入了应用变速轮原理的制陶快轮。[S1，L27、L35]",
+      "description_en": "The potter's wheel is a rotating disc used in pottery-making. The source says the Ubaid people may have been the earliest users and that some scholars regard it as the first mechanical device; China and southeastern Europe are also possible origins. The Uruk period introduced a fast wheel using the principle of variable-speed rotation. [S1, L27, L35]",
+      "source_context": "源文在讨论奥贝德与乌鲁克物质文化差异时介绍陶轮与快轮。",
+      "gaps": "陶轮的具体结构、转速、起源证据与“第一个机械装置”的判断未外部核实。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与奥贝德文化、乌鲁克文化、彩陶等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "potter's wheel",
+          "span": "L27",
+          "claim": "该装置为陶轮。",
+          "scope": "basic_fact",
+          "quote": "陶轮"
+        },
+        {
+          "name": "term_zh",
+          "value": "陶轮",
+          "span": "L27",
+          "claim": "该装置中文为陶轮。",
+          "scope": "basic_fact",
+          "quote": "陶轮"
+        },
+        {
+          "name": "definition",
+          "value": "制陶时转动的轮盘；奥贝德人可能最早使用。",
+          "span": "L27",
+          "claim": "奥贝德人可能是最早使用陶轮的人。",
+          "scope": "source_claim",
+          "quote": "奥贝德人可能是最早使用陶轮的人"
+        },
+        {
+          "name": "historical_context",
+          "value": "一些学者视为第一个机械装置；起源地可能包括中国/东南欧。",
+          "span": "L27",
+          "claim": "一些学者把陶轮视为第一个机械装置，起源地可能包括中国和欧洲东南部。",
+          "scope": "source_claim",
+          "quote": "中国和欧洲东南部也被认为可能是陶轮的起源地"
+        },
+        {
+          "name": "distinctions",
+          "value": "陶轮与乌鲁克时期的快轮（变速轮原理）区分。",
+          "span": "L35",
+          "claim": "乌鲁克时期引入了应用变速轮原理的制陶快轮，与早期陶轮相区分。",
+          "scope": "source_claim",
+          "quote": "奥贝德和乌鲁克物质文化的主要区别在于是否引入了应用变速轮原理的制陶快轮"
+        }
+      ]
+    },
+    {
+      "slug": "plow",
+      "candidate_id": "plow-term",
+      "type": "term",
+      "title": "犁（plow）",
+      "name_en": "plow",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L29",
+      "location": "第2章，美索不达米亚，犁与农业段落",
+      "sentence_summary": "犁可能由奥贝德人发明，是牲畜牵引的木质框架农具，公元前3000年苏美尔人加青铜刀片。",
+      "description_zh": "犁是源文所述可能由奥贝德人或更早居民发明的农具，可能追溯至6000年前，建立在驯化牛的基础上。它由套在牲口上的木质框架与竖直木桩组成，可能是第一个由动物而非人类驱动的复合工具；公元前3000年苏美尔人引入青铜刀片，提高了效率。[S1，L29]",
+      "description_en": "The plow was possibly invented by the Ubaid people or earlier inhabitants, perhaps around 6,000 years ago, and was based on domesticated cattle. It consisted of a wooden frame harnessed to animals with an upright stake; it may have been the first composite tool driven by animals rather than humans. By 3000 BCE, Sumerians added a bronze blade, improving efficiency. [S1, L29]",
+      "source_context": "源文在讨论奥贝德农业与工具时介绍犁的发明、结构与改进。",
+      "gaps": "发明者与年代均带“可能”；具体形制、材料与地区差异未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与奥贝德文化、农业、青铜刀片等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "plow",
+          "span": "L29",
+          "claim": "该农具为犁。",
+          "scope": "basic_fact",
+          "quote": "犁"
+        },
+        {
+          "name": "term_zh",
+          "value": "犁",
+          "span": "L29",
+          "claim": "该农具中文为犁。",
+          "scope": "basic_fact",
+          "quote": "犁"
+        },
+        {
+          "name": "definition",
+          "value": "由牲畜牵引、木质框架与竖直木桩组成的农具。",
+          "span": "L29",
+          "claim": "犁由套在牲口上的木质框架与竖直木桩组成。",
+          "scope": "source_claim",
+          "quote": "犁由套在牲口上的木质框架结构组成，在拉动过程中，框架所固定的竖直木桩即可耕翻表层土壤"
+        },
+        {
+          "name": "historical_context",
+          "value": "可能追溯至6000年前，建立在驯化牛基础上；公元前3000年苏美尔人加青铜刀片。",
+          "span": "L29",
+          "claim": "最早的犁可能追溯至6000年前；公元前3000年苏美尔人引入青铜刀片。",
+          "scope": "source_claim",
+          "quote": "最早的犁可能追溯至6,000年前，其发明建立在驯化牛的基础上"
+        },
+        {
+          "name": "scope_note",
+          "value": "可能是第一个由动物而非人类驱动的复合工具。",
+          "span": "L29",
+          "claim": "犁可能是第一个由动物驱动的复合工具。",
+          "scope": "source_claim",
+          "quote": "犁还可能是第一个由动物而非人类驱动的复合工具"
+        }
+      ]
+    },
+    {
+      "slug": "erligang-culture",
+      "candidate_id": "erligang-culture-term",
+      "type": "term",
+      "title": "二里岗文化",
+      "name_en": "Erligang culture",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L226",
+      "location": "第2章，中国，二里岗与青铜铸造段落",
+      "sentence_summary": "二里岗文化（公元前1600—1400年）继二里头之后，青铜铸件广泛使用，器型更统一、使用更广。",
+      "description_zh": "二里岗文化是源文所述公元前1600—1400年、继二里头文化之后的青铜文化。青铜铸件得到广泛使用，并受二里头青铜器风格与铸造技艺影响；二里岗青铜器器型比二里头更统一，使用也更广泛。[S1，L226]",
+      "description_en": "The Erligang culture dates 1600–1400 BCE and follows Erlitou in the source. Bronze castings were widely used and influenced by Erlitou styles and casting techniques; Erligang vessel forms were more uniform and more widely used than those of Erlitou. [S1, L226]",
+      "source_context": "源文在讨论二里头之后的青铜器制造延续时介绍二里岗文化。",
+      "gaps": "二里岗文化的分布、分期、遗址与青铜器类型学未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与二里头文化、商朝、范铸法等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Erligang",
+          "span": "L226",
+          "claim": "该文化为二里岗文化。",
+          "scope": "basic_fact",
+          "quote": "二里岗文化"
+        },
+        {
+          "name": "term_zh",
+          "value": "二里岗文化",
+          "span": "L226",
+          "claim": "该文化中译为二里岗文化。",
+          "scope": "basic_fact",
+          "quote": "二里岗文化"
+        },
+        {
+          "name": "definition",
+          "value": "公元前1600—1400年，继二里头之后的青铜文化。",
+          "span": "L226",
+          "claim": "二里岗文化存在于公元前1600—1400年，继二里头文化之后。",
+          "scope": "source_claim",
+          "quote": "青铜器制造在二里头文化之后的二里岗文化（公元前1600—公元前1400年）时期依然延续存在"
+        },
+        {
+          "name": "scope_note",
+          "value": "青铜铸件广泛使用；器型更统一、使用更广。",
+          "span": "L226",
+          "claim": "二里岗青铜铸件广泛使用，器型比二里头更统一、使用更广。",
+          "scope": "source_claim",
+          "quote": "青铜铸件得到了广泛使用，并受到二里头文化青铜器风格和铸造技艺上的影响。二里岗文化青铜器的器型与二里头文化相比更为统一，并且使用更为广泛"
+        },
+        {
+          "name": "historical_context",
+          "value": "受二里头风格与铸造技艺影响。",
+          "span": "L226",
+          "claim": "二里岗青铜器受二里头风格与铸造技艺影响。",
+          "scope": "source_claim",
+          "quote": "受到二里头文化青铜器风格和铸造技艺上的影响"
+        }
+      ]
+    },
+    {
+      "slug": "harappan-culture",
+      "candidate_id": "harappan-culture-term",
+      "type": "term",
+      "title": "哈拉帕文化（Harappan）",
+      "name_en": "Harappan culture",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L183",
+      "location": "第2章，印度河流域文明，哈拉帕文化段落",
+      "sentence_summary": "哈拉帕文化是印度河流域早期文化，随后发展出哈拉帕、摩亨佐达罗、昌胡达罗等更发达城市。",
+      "description_zh": "哈拉帕文化（Harappan）是源文所述印度河流域的早期文化；许多工具和陶器来源于该文化，它随后沿印度河下游发展出更发达的城市，即哈拉帕、摩亨佐达罗和昌胡达罗。哈拉帕文化早于印度河流域文明的城市鼎盛期。[S1，L183]",
+      "description_en": "The Harappan culture is an early culture of the Indus valley in the source. Many tools and pottery come from it, and it later developed more advanced cities downstream along the Indus—Harappa, Mohenjo-Daro, and Chanhu-Daro. It precedes the urban peak of the Indus Valley Civilization. [S1, L183]",
+      "source_context": "源文在介绍印度河流域城市起源时把哈拉帕文化作为更早的阶段。",
+      "gaps": "哈拉帕文化的年代、分布、陶器与工具类型学未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与印度河流域文明、摩亨佐达罗、印度河流域印模等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Harappan",
+          "span": "L183",
+          "claim": "该文化为哈拉帕文化。",
+          "scope": "basic_fact",
+          "quote": "哈拉帕（Harappan）文化"
+        },
+        {
+          "name": "term_zh",
+          "value": "哈拉帕文化",
+          "span": "L183",
+          "claim": "该文化中译为哈拉帕文化。",
+          "scope": "basic_fact",
+          "quote": "哈拉帕（Harappan）文化"
+        },
+        {
+          "name": "definition",
+          "value": "印度河流域早期文化，随后发展出哈拉帕、摩亨佐达罗、昌胡达罗等城市。",
+          "span": "L183",
+          "claim": "哈拉帕文化后续发展出哈拉帕、摩亨佐达罗与昌胡达罗等城市。",
+          "scope": "source_claim",
+          "quote": "该文化随后沿印度河下游发展出更为发达的城市，即哈拉帕（Harappa）、摩亨佐达罗（Mohenjo-Daro）和昌胡达罗（Chanhu-Daro）"
+        },
+        {
+          "name": "scope_note",
+          "value": "许多工具和陶器来源于该文化；与印度河流域文明的城市化相关。",
+          "span": "L183",
+          "claim": "许多工具与陶器来源于哈拉帕文化。",
+          "scope": "source_claim",
+          "quote": "许多工具和陶器来源于早期的哈拉帕（Harappan）文化"
+        },
+        {
+          "name": "historical_context",
+          "value": "早于印度河流域文明的城市鼎盛期。",
+          "span": "L183",
+          "claim": "哈拉帕文化是印度河流域城市发展较早的阶段。",
+          "scope": "source_claim",
+          "quote": "该文化随后沿印度河下游发展出更为发达的城市"
+        }
+      ]
+    },
+    {
+      "slug": "ubaid-bowl",
+      "candidate_id": "ubaid-bowl-work",
+      "type": "term",
+      "title": "奥贝德彩陶碗（器类，图2.01为例）",
+      "name_en": "Ubaid painted bowl",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L21、L25",
+      "location": "第2章，美索不达米亚，彩陶与图2.01",
+      "sentence_summary": "奥贝德彩陶碗是奥贝德文化的彩陶碗器类；图2.01为Tell Abr出土、约公元前4500年的实例，彩陶需制陶与上釉两道工序。",
+      "description_zh": "奥贝德彩陶碗是源文所述奥贝德文化的彩陶碗器类，碗的深度各异；彩陶制作需要制陶和上釉两道工序，由精于不同工序的工匠合作完成。图2.01为Tell Abr出土、叙利亚、约公元前4500年的实例。[S1，L21、L25]",
+      "description_en": "The Ubaid painted bowl is a vessel class from the Ubaid culture in the source, with bowls of varying depth. Painted pottery required two processes—forming and glazing—carried out by artisans specializing in different steps. Fig. 2.01 shows an example from Tell Abr, Syria, dated to about 4500 BCE. [S1, L21, L25]",
+      "source_context": "源文在讨论奥贝德彩陶与劳动分工时描述该器类，并用图2.01举例。",
+      "gaps": "器类的类型学、尺寸、陶土与釉料配方未载；图2.01单件的馆藏号未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与奥贝德文化、彩陶制作、图2.01等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Ubaid painted bowl",
+          "span": "L21",
+          "claim": "该器类为奥贝德彩陶碗。",
+          "scope": "basic_fact",
+          "quote": "图 2.01: 奥贝德碗"
+        },
+        {
+          "name": "term_zh",
+          "value": "奥贝德彩陶碗",
+          "span": "L21",
+          "claim": "该器类中文为奥贝德彩陶碗。",
+          "scope": "basic_fact",
+          "quote": "图 2.01: 奥贝德碗"
+        },
+        {
+          "name": "definition",
+          "value": "奥贝德文化彩陶碗器类；图2.01为Tell Abr出土、约公元前4500年的实例。",
+          "span": "L21",
+          "claim": "图2.01为Tell Abr出土的奥贝德碗，年代约公元前4500年。",
+          "scope": "source_claim",
+          "quote": "图 2.01: 奥贝德碗, 出自《Tell Abr》, 叙利亚, 公元前 4500 年"
+        },
+        {
+          "name": "scope_note",
+          "value": "彩陶需制陶与上釉两道工序；碗的深度各异。",
+          "span": "L25",
+          "claim": "彩陶需要制陶和上釉两道工序。",
+          "scope": "source_claim",
+          "quote": "制陶和上釉"
+        },
+        {
+          "name": "examples",
+          "value": "图2.01 奥贝德碗，Tell Abr，叙利亚，约公元前4500年。",
+          "span": "L21",
+          "claim": "图2.01为奥贝德碗的实例。",
+          "scope": "basic_fact",
+          "quote": "图 2.01: 奥贝德碗"
+        },
+        {
+          "name": "distinctions",
+          "value": "器类，不是单件作品；图2.01实例身份待核。",
+          "span": "L21",
+          "claim": "图注只给器类、出土地与年代，未给单件馆藏号。",
+          "scope": "source_claim",
+          "quote": "图 2.01: 奥贝德碗, 出自《Tell Abr》, 叙利亚, 公元前 4500 年"
+        }
+      ]
+    },
+    {
+      "slug": "indus-seal",
+      "candidate_id": "indus-seal-work",
+      "type": "term",
+      "title": "印度河流域印模（器类，图2.08为例）",
+      "name_en": "Indus seal",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L185、L198",
+      "location": "第2章，印度河流域文明，印章与图2.08",
+      "sentence_summary": "印度河流域印模是用块滑石/皂石雕刻的小型印章，图案以动物为主，标记多为未破译文字。",
+      "description_zh": "印度河流域印模是源文所述印度河流域城市的代表性工艺品，通常用块滑石或皂石雕刻，图案以动物为主，最常见的是公牛站在可能是祭坛的物体前。印章上的标记多为未破译文字，已确定400—600个字符；其功能有宗教护身符与商品标识等不同说法。[S1，L185、L198]",
+      "description_en": "Indus seals are a characteristic craft of the Indus cities in the source, usually carved from steatite or soapstone, with animal motifs—most commonly a bull before a possible altar. The marks are largely undeciphered writing, with 400–600 characters identified; their function is debated, including religious amulets and commodity markers. [S1, L185, L198]",
+      "source_context": "源文在讨论印度河流域工艺品与文字时介绍印模，并用图2.08举例。",
+      "gaps": "印模类型学、尺寸、出土地清单与文字释读未载；功能仍有争议。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与哈拉帕文化、摩亨佐达罗、印度河流域文字等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Indus seal",
+          "span": "L185",
+          "claim": "该器类为印度河流域印模。",
+          "scope": "basic_fact",
+          "quote": "首个独一无二的工艺品是小型印模"
+        },
+        {
+          "name": "term_zh",
+          "value": "印度河流域印模",
+          "span": "L185",
+          "claim": "该器类中文为印度河流域印模。",
+          "scope": "basic_fact",
+          "quote": "小型印模"
+        },
+        {
+          "name": "definition",
+          "value": "用块滑石或皂石雕刻的小型印模，图案以动物为主。",
+          "span": "L185",
+          "claim": "印模通常用块滑石或皂石雕刻，图案以动物为主。",
+          "scope": "source_claim",
+          "quote": "它通常用一种被称为块滑石的硬质岩石或更常见的皂石雕刻而成。刻在印模上的图案主要是动物"
+        },
+        {
+          "name": "scope_note",
+          "value": "常见公牛站在可能是祭坛的物体前；标记为未破译文字，已确定400—600字符。",
+          "span": "L198",
+          "claim": "印章标记多为未破译文字，已确定400—600个字符。",
+          "scope": "source_claim",
+          "quote": "许多印章上的标记似乎是尚未破译的文字，迄今为止，仅确定了400到600个字符"
+        },
+        {
+          "name": "examples",
+          "value": "图2.08 印度河流域印模，摩亨佐达罗，公元前2500—1700年。",
+          "span": "L191",
+          "claim": "图2.08为印度河流域印模，出自摩亨佐达罗。",
+          "scope": "basic_fact",
+          "quote": "图 2.08：印度河流域印模"
+        },
+        {
+          "name": "distinctions",
+          "value": "器类，不是单件；功能有宗教护身符/商品标识等争议。",
+          "span": "L185",
+          "claim": "印章功能有宗教护身符与商品标识等不同说法。",
+          "scope": "source_claim",
+          "quote": "一些学者猜测它们可能是被用作宗教护身符，而另一些人认为和苏美尔地区情况类似，它们有更实际的用途，如用来辨别商品"
+        }
+      ]
+    },
+    {
+      "slug": "bullock-cart-model",
+      "candidate_id": "bullock-cart-model-work",
+      "type": "term",
+      "title": "黏土牛车模型（器类，图2.09为例）",
+      "name_en": "clay bullock-cart model",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L198、L206",
+      "location": "第2章，印度河流域文明，木轮车与图2.09",
+      "sentence_summary": "黏土牛车模型是印度河流域的赤褐色陶土模型，有座椅/载货等类型，含纵横交错木梁挽具。",
+      "description_zh": "黏土牛车模型是源文所述印度河流域的赤褐色陶土模型，证明当地已使用木轮和公牛拉动的木轮车。模型有不同种类：有的只有乘客座椅形车厢，有的有额外载货空间；所有类型都含纵横交错木梁制作的挽具。图2.09为摩亨佐达罗出土、约公元前2400年的实例。[S1，L198、L206]",
+      "description_en": "Clay bullock-cart models are reddish-brown terracotta models from the Indus valley in the source, evidence for wooden wheels and bullock-drawn carts. They vary: some have only a passenger seat, others additional cargo space; all have harnesses made of interlaced wooden beams. Fig. 2.09 shows an example from Mohenjo-Daro dated to about 2400 BCE. [S1, L198, L206]",
+      "source_context": "源文在讨论印度河流域的木轮车与模型时介绍该器类，并用图2.09举例。",
+      "gaps": "模型类型学、尺寸、制作工艺与真实车辆的对应关系未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与印度河流域文明、摩亨佐达罗、木轮车等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "clay bullock-cart model",
+          "span": "L206",
+          "claim": "该器类为黏土牛车模型。",
+          "scope": "basic_fact",
+          "quote": "图2.09：黏土牛车模型"
+        },
+        {
+          "name": "term_zh",
+          "value": "黏土牛车模型",
+          "span": "L206",
+          "claim": "该器类中文为黏土牛车模型。",
+          "scope": "basic_fact",
+          "quote": "图2.09：黏土牛车模型"
+        },
+        {
+          "name": "definition",
+          "value": "印度河流域的赤褐色陶土牛车模型，有座椅/载货等类型。",
+          "span": "L198",
+          "claim": "牛车模型有座椅形车厢与载货空间等不同类型。",
+          "scope": "source_claim",
+          "quote": "木轮车模型有不同的种类，一些只有一个为乘客提供的座椅形车箱，而其他类型的则有额外的空间来运输物品"
+        },
+        {
+          "name": "scope_note",
+          "value": "含纵横交错木梁挽具；证明木轮与公牛拉车。",
+          "span": "L198",
+          "claim": "所有木轮车类型都含纵横交错木梁制作的挽具。",
+          "scope": "source_claim",
+          "quote": "所有木轮车类型都含有用纵横交错木梁制作的挽具"
+        },
+        {
+          "name": "examples",
+          "value": "图2.09 摩亨佐达罗，约公元前2400年。",
+          "span": "L206",
+          "claim": "图2.09为摩亨佐达罗出土的黏土牛车模型，约公元前2400年。",
+          "scope": "basic_fact",
+          "quote": "图2.09：黏土牛车模型，摩亨佐达罗，印度河流域文明，约公元前2400年"
+        },
+        {
+          "name": "distinctions",
+          "value": "模型，不是真实车辆；不能由模型推定实际使用细节。",
+          "span": "L198",
+          "claim": "模型与真实车辆、车辆类别须分开。",
+          "scope": "source_claim",
+          "quote": "还有小型赤褐色雕像证明印度河流域人民发明了木轮和由公牛拉动的木轮车（图2.09）"
+        }
+      ]
+    }
+  ]
+}

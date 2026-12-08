@@ -1,0 +1,37 @@
+{
+  "source_id": "world-design-history-ch9",
+  "kind": "text",
+  "path": "sources/world-design-history-ch9/full.md",
+  "original_pdf": null,
+  "original_filename": "9.md（微信接收，无 MinerU 前缀；正文结构与前八章 MinerU 输出一致）",
+  "work_id": "world-design-history",
+  "independence_group": "book_world-design-history",
+  "sha256": "51413B38C16BE56702A4221C58613632DA9B37A9AA2734977972BAA17B066CB2",
+  "line_count": 477,
+  "char_count": 36899,
+  "byte_count": 71348,
+  "pages": null,
+  "empty_text_pages": null,
+  "extraction": {
+    "tool": "MinerU",
+    "version": "user-provided 2026-12-05",
+    "status": "provided_transcription_unreviewed"
+  },
+  "page_map": "sources/world-design-history-ch9/page-map.json",
+  "previous_transcription": null,
+  "previous_page_map": null,
+  "notes": [
+    "用户提供的 Markdown（微信接收文件名 9.md）；按字节原样入库，未做任何字符替换，保留原文。",
+    "未提供对应 PDF，故 pages/empty_text_pages 为空、无页级映射；行号仅对应本 Markdown。",
+    "**章题不在标题层**：L1 是时段行 `(1830—1900)`，L3 才是 `第9章 博览会时代：英国`，两者都是无 `#` 的纯文本行；文件内没有任何 `# 第9章…` 标题。第一个 `##` 是 L5 `## · 简介`。",
+    "**`##` 共 18 条，其中 16 条是真小节，2 条是书影排字**：假标题为 L214 `## OUR ADDRESS.` 与 L236 `## DESTRICTION OF THE CITY OF HAMBURCH BY FIRE.`（均在《伦敦新闻画报》第一期头版书影之内）；另有一个一级标题 L201 `# THE ILLUSTRATED` 同样来自该书影。建卡时一律排除（见 processing/chapter-9/type-candidates.json 的 non_section_headings）。",
+    "**书影乱码段不得当正文引用**：L152–L159 是斯塔里与萨顿公司（Starley & Sutton）1885 年广告的英文排字；L201–L244 是《伦敦新闻画报》第一期（1842 年 5 月 14 日）头版书影，含 `# THE ILLUSTRATED`、`## OUR ADDRESS.` 长段英文 OCR（错拼严重，如 Illustratran / commerces / 大量词语不可复原）与 `## DESTRICTION OF THE CITY OF HAMBURCH BY FIRE.` 汉堡大火报道；L206–L210 是期号、日期与售价（No. 1. / MAY 11, 1842 / [SIXPENCE.），与图注 L247 所记「1842 年 5 月 14 日」不一致。建卡只引其行号作「图版所在位置」，不引其文字作事实来源。",
+    "**版面切裂（残句/断行）**：L9 以「法国和」断在行末，续文被 L11 的图注段切断，本文件无后续；L146 以「的标准，」开头，前半句在上一页缺失；L173「受英国军队委托改」→ L176「进从中世纪一直沿用至今的火炮武器」（图 9.06 图注插入）；L199 以「在英国新闻报纸继续抵制图片合成广告」结尾 → L249 以「的背景下」接续（中间 L201–L248 全是《伦敦新闻画报》书影）；L251「弗雷德里」→ L267「克·沃克（Frederick Walker, 1840—1875年）是一个例外」；L273「映射了三」→ L288「个人对于可可的价值取向」；L286「High Victorian Design: 」→ L290「A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》」；L292 行内「文化方 面」之间夹一空格（分栏断行残留）。",
+    "**书目条目本身也有断行**：L364–L365 欧文·琼斯条目被拆成两行（书名与出版项分置）；L408–L414 帕斯编《克里斯托弗·德雷瑟》条目被拆成三段；L462 一行并列两条书目（Stanton 的 Pugin 与 Weill 的 The Poster）；L470「论文」是无 `#` 的纯文本行，不是标题。",
+    "**同章异写（并列照录，不改字）**：① 女子设计学校校长在正文作「范尼·麦克兰（Fanny Mclan, 1814—1897 年）」（L21），章末论文条目作「Fanny McIan」（L471）；② 自行车段作「理查德·特维辛克思（Richard Trevithiks）」（L147），通行拼写为 Trevithick，源文不作此形；③ 德雷瑟 1862 年那本书，正文作《装饰艺术》（The Art of Decoration，L129），书目作 The Art of Decorative Design（L322），同一年的同一本书两名并存；④ 世博会展品中的美国收割机在 L89 作「赛勒斯·麦克尔米克」，第 8 章同人作「赛勒斯·麦考密克」，跨章异写。",
+    "**跨章重复实体**：普金（`pugin`，第 4 章已建）、威廉·莫里斯（`william-morris`）、约翰·拉斯金（`john-ruskin`）、沃尔特·格罗皮乌斯（`walter-gropius`）、威廉·卡斯隆（`william-caslon`）与卡斯隆体（`caslon-type`）、斯坦霍普印刷机（`stanhope-press`）、柯尼希（`friedrich-koenig`）、木刻活字（`wood-type`）、无衬线体/埃及体/粗黑体（`sans-serif-type`/`egyptian-type`/`fat-face`）、《泰晤士报》（`london-times`）、广告（`advertising`）、特里维西克（`richard-trevithick`）、麦考密克（`cyrus-mccormick`）、柯尔特（`samuel-colt`）、《平面设计史》（`meggs-history-of-graphic-design`）、《消费社会的诞生》（`birth-of-a-consumer-society`）——本章一律不重复建卡，只在关系层与文字中复用。",
+    "**参考文献层可建卡的材料**：L284–L292 是中文撰写的文献综述（波耶、佩夫斯纳、奥尔巴赫、佩伯里克、贝尔、哈伦、帕斯、斯坦顿、杜兰特、琼斯、麦肯德里克等、理查兹、格雷、里维斯、马丁、梅格斯、米尔、莱瑟恩）；L294–L464 是英文著作条目；L466–L468 是著作章节；L470–L477 是论文。英文条目可逐条核对作者、书名、出版地与年份，但仍属未逐页校对的书目转录。",
+    "章节末无 PDF，故 `pages: null`；文件末尾无换行，按 split 计 477 行（`wc -l` 计 476）。",
+    "引用前仍须对照纸本原页；不得据未逐页校对的行号写 original_quote。"
+  ]
+}

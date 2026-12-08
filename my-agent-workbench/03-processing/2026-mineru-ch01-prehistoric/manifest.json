@@ -1,0 +1,74 @@
+{
+  "doc_id": "2026-mineru-ch01-prehistoric",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-mineru-ch01-prehistoric/original.md",
+      "sha256": "sha256:8256b655bfaeacc66f72b4c054f89b8c3e2efdd7dc990745335432585ab54eb9"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-mineru-ch01-prehistoric/original.md"
+    ]
+  },
+  "input_fingerprint": "sha256:f7afcc2c3b2023916c3395043cfeb3b7275bab5f6b68d2c6761775022cd2350e",
+  "coverage": {
+    "source_blocks_total": 43,
+    "source_blocks_reviewed": 43,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 145,
+    "scope_lines_reviewed": 145
+  },
+  "status": "blocked",
+  "block_reason": [
+    "R3 全部候选 knowledge_match=undetermined、state=candidate、decision=pending；Agent 未完成名称/翻译/类型/合并/重复/矛盾裁决，undetermined 不得写回。",
+    "R4 semantic_acceptance 未产生（无 Agent 复读状态、来源版本、遗漏数与验收边界），status 不得为 completed。",
+    "R5 Domain / Dimension / Theme / Topic 仍为 pending_source（Step 1 README §七），层级字段不可填。",
+    "R6 本包只完成 Register + Read-and-map + 机械候选召回；Semantic Unit 初稿与候选均待语义验收。"
+  ],
+  "closed_gate_items": [
+    "R1 【2026-12-03 已闭合】来源质检：QF-01/02/03/04 已回 PDF 原件逐处核对。QF-01/02/03 为同页跨栏丢段（原判跨页），已给出逐字补文；QF-04 为 p9 四区块换栏导致的错序，已重建阅读顺序，原 open_question（『•参考文献』归属）已裁决为章末参考文献节总标题（含『文献综述』『著作』两个子节）。证据：02-sources/2026-mineru-ch01-prehistoric/pdf-reconciliation.json",
+    "R2 【2026-12-03 已闭合】图片与图注核验：QF-05 的 6 个外链图片全部取回（HTTP 200 / image/jpeg）并入库 02-sources/2026-mineru-ch01-prehistoric/external-assets/；5 张与 PDF 内嵌插图逐一对应（灰度 MAD 6.76–18.58，次优候选 ≥44.18），第 1 张为章首页整版渲染块（与 p1 深色内容区裁剪 MAD=1.55，非独立插图）。QF-06 的 5 条图注与 5 条版权行按 PDF p5–p8 坐标逐条配对，L49 孤立版权行按坐标归属图1.02；图注文本 2 条逐字一致、3 条差异经原图目视裁定（1 条快照转写错『Kunrure』，书原文为『Kunnure』；2 条 PDF 文本层错、快照正确）。证据：02-sources/2026-mineru-ch01-prehistoric/image-reconciliation.json。遗留约束：图注—版权—图片的行跨度关联仍须在 Semantic Unit 阶段显式登记。"
+  ],
+  "semantic_acceptance": null,
+  "output_hashes": {
+    "source-map.jsonl": "sha256:589ef4580f0c25e0c14fb18313b8079327e206a25f614541e0ac859cb67a930b",
+    "semantic-units.jsonl": "sha256:27cb727c7e28929255a0c704dbddfaf1013e1a8894b3a237431fe852e88f225b",
+    "candidate-ledger.jsonl": "sha256:e44f7b862844f23bc9b90ada412c49f2e72f142f5eb164a35836bd557a270d90",
+    "summary.md": "sha256:abb4ada944b2adae4b78f5285ee9a97a4cb3ea8871fd79b618503831155f5411"
+  },
+  "counts": {
+    "source_blocks": 43,
+    "semantic_units_draft": 15,
+    "candidates": 73,
+    "applied": 0,
+    "ku_instances": 0
+  },
+  "quality_finding_ids": [
+    "QF-01",
+    "QF-02",
+    "QF-03",
+    "QF-04",
+    "QF-05",
+    "QF-06",
+    "QF-07"
+  ],
+  "contract_refs": [
+    ".agents/skills/01-intake/ingest/SKILL.md (v4.3)",
+    ".agents/skills/01-intake/ingest/references/distillation-system-contract.md (v2.1)",
+    ".agents/skills/00-coordination/system-upgrade/references/work-package-contract.md (v1.0)",
+    ".agents/guards/state-honesty.md (v1.1)",
+    ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md (v2.0)",
+    "scripts/validate_processing_package.py (gate shape)",
+    "scripts/_source_fingerprint.py (fingerprint shape)"
+  ],
+  "generated_by": "scripts/build_processing_package.py",
+  "generated_at": "2026-12-01T20:27:10+08:00",
+  "boundary_note": "status=blocked 是本工作流的诚实状态，不是失败；不得据此推断知识已成立。"
+}

@@ -1,0 +1,811 @@
+# 证据行级判读（由 build_reviews.py 依 review-decisions.yml 生成，勿手改）
+# 判读人：agent / 日期：2026-12-03
+
+evd-acheulean-001:
+  claim_ids: [claim-e16c6f411d0046ab]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-acheulean-002:
+  claim_ids: [claim-23f54e5f175e2763]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-acheulean-003:
+  claim_ids: [claim-aa1424a3a44ae950]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-acheulean-004:
+  claim_ids: [claim-f3f7b1f5ea9be6ea]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-acheulean-005:
+  claim_ids: [claim-bc31626f4d2967b3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-acheulean-006:
+  claim_ids: [claim-66a6692f8855a1b1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-acheulean-007:
+  claim_ids: [claim-570b8807cbc891ff]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-acheulean-008:
+  claim_ids: [claim-8cbd33cc449b7f8d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-aurignacian-001:
+  claim_ids: [claim-e1d8302456b5884f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-aurignacian-002:
+  claim_ids: [claim-6ccf22409928169f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-aurignacian-003:
+  claim_ids: [claim-21d7579dc39fb3c9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-aurignacian-004:
+  claim_ids: [claim-da724b71f1ac8876]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-aurignacian-005:
+  claim_ids: [claim-5d3f3a554ce2280c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-aurignacian-006:
+  claim_ids: [claim-b681992912a00efb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-aurignacian-007:
+  claim_ids: [claim-c80d9ebeff16c6d7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-jomon-001:
+  claim_ids: [claim-d22f9238d5e36434]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-jomon-002:
+  claim_ids: [claim-32511338d3107db2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-jomon-003:
+  claim_ids: [claim-cf897ccee1b8017c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-jomon-004:
+  claim_ids: [claim-aec6f498d1bf93db]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-jomon-005:
+  claim_ids: [claim-d83095163f702998]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-jomon-006:
+  claim_ids: [claim-f320811102913362]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-mousterian-001:
+  claim_ids: [claim-07af2766be78b4e5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-mousterian-002:
+  claim_ids: [claim-3a4fead0d9c6df90]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-mousterian-003:
+  claim_ids: [claim-04e68d28298ab8eb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-mousterian-004:
+  claim_ids: [claim-af4a7e916779b1ed]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-oldowan-001:
+  claim_ids: [claim-197e22d26fca21c0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-oldowan-002:
+  claim_ids: [claim-c7b92712d54b06b5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-oldowan-003:
+  claim_ids: [claim-3f1b75feb658df68]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-oldowan-004:
+  claim_ids: [claim-68792cf56fb2f7cf]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-oldowan-005:
+  claim_ids: [claim-981f135ffb87944b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-oldowan-006:
+  claim_ids: [claim-17f3db587bedd5c4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-oldowan-007:
+  claim_ids: [claim-70616b1f25a9fcb0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-stringer-001:
+  claim_ids: [claim-2c8632d3711fbe2c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-stringer-002:
+  claim_ids: [claim-ed009063b9777744]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-stringer-003:
+  claim_ids: [claim-9b14844027df77ff]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-stringer-004:
+  claim_ids: [claim-86949b9dd52f7396]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-wilson-001:
+  claim_ids: [claim-d29b98ae446382d8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-wilson-002:
+  claim_ids: [claim-6b62b22fed5b6975]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-wilson-003:
+  claim_ids: [claim-cc301a583524aef3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-wilson-004:
+  claim_ids: [claim-cebe357c603b5937]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-wilson-005:
+  claim_ids: [claim-4d48552ab15a76b3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-wilson-006:
+  claim_ids: [claim-92e2b930f2c6fdd1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-leakey-001:
+  claim_ids: [claim-df828cbd89c784d8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-leakey-002:
+  claim_ids: [claim-7336606b541213d6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-kohn-001:
+  claim_ids: [claim-90d051f881cc2fdc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-kohn-002:
+  claim_ids: [claim-1fb3fba633692538]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-kohn-003:
+  claim_ids: [claim-8d8e2a29e1e79259]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-kohn-004:
+  claim_ids: [claim-8d50ebbc56ba751e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-kohn-005:
+  claim_ids: [claim-44e843583cfaf3b0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-wolpoff-001:
+  claim_ids: [claim-d1ed9a92a81a1e9a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-wolpoff-002:
+  claim_ids: [claim-74308cf9896450fe]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-mithen-001:
+  claim_ids: [claim-f7135366d87dd1d6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-mithen-002:
+  claim_ids: [claim-77061c4d395a9b8f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-mithen-003:
+  claim_ids: [claim-7ff80df5854e45a8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-mithen-004:
+  claim_ids: [claim-01a20caec6b25389]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-mithen-005:
+  claim_ids: [claim-a5bb06da6ff99c68]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-thomsen-001:
+  claim_ids: [claim-23aabb09f706ff79]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-thomsen-002:
+  claim_ids: [claim-b16f1fcc555a4e87]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-thomsen-003:
+  claim_ids: [claim-5e9dbd4e75d22375]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-thomsen-004:
+  claim_ids: [claim-597c1880ce35106b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-thomsen-005:
+  claim_ids: [claim-db08c46283bd543e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-thomsen-006:
+  claim_ids: [claim-3607600e0d877c94]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-altamira-001:
+  claim_ids: [claim-50f43f166a434f77]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-altamira-002:
+  claim_ids: [claim-3c9f8fe56c283060]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-altamira-003:
+  claim_ids: [claim-30f90b4aa38f9348]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-altamira-004:
+  claim_ids: [claim-e5de6225165d6d72]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-langdale-pike-001:
+  claim_ids: [claim-d089057af46884de]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-langdale-pike-002:
+  claim_ids: [claim-3af417e3288f1d0b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-langdale-pike-003:
+  claim_ids: [claim-a6fbe05549a2a1e1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-langdale-pike-004:
+  claim_ids: [claim-a926cfb2817c4a0e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-langdale-pike-005:
+  claim_ids: [claim-d92d685a65360750]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-lascaux-001:
+  claim_ids: [claim-55b9a545552bf125]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-lascaux-002:
+  claim_ids: [claim-3fbd66b6cc7f3b6b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-lascaux-003:
+  claim_ids: [claim-5aa049f45f3ac936]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-lascaux-004:
+  claim_ids: [claim-48bf8733389a7310]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-tassili-001:
+  claim_ids: [claim-1b71164ac61f5fbe]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-tassili-002:
+  claim_ids: [claim-df789099f62eee45]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-tassili-003:
+  claim_ids: [claim-72b82738ee72bad7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-tassili-004:
+  claim_ids: [claim-e92f663438f6ad0e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-tassili-005:
+  claim_ids: [claim-5cae2584e8e62ac6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-levallois-001:
+  claim_ids: [claim-722505b33e1691e1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-levallois-002:
+  claim_ids: [claim-f69ba1fc4195e0c7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-levallois-003:
+  claim_ids: [claim-0d60c7aad98ae8a5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-three-age-001:
+  claim_ids: [claim-b9e0989c0794284f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-three-age-002:
+  claim_ids: [claim-0920d14482794059]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-three-age-003:
+  claim_ids: [claim-01e56dad86c2acd0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-three-age-004:
+  claim_ids: [claim-ea8c7b44801b876e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-three-age-005:
+  claim_ids: [claim-01c7fbe343124e6b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-three-age-006:
+  claim_ids: [claim-cab053b431a555ac]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-holmgaard-001:
+  claim_ids: [claim-883c621fa9403ed1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-holmgaard-002:
+  claim_ids: [claim-af1565040a9e675c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-holmgaard-003:
+  claim_ids: [claim-a085ad9f64b7d423]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-holmgaard-004:
+  claim_ids: [claim-bd806717af8e0105]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-holmgaard-005:
+  claim_ids: [claim-dbb62e0f09c24656]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-holmgaard-007:
+  claim_ids: [claim-9f839102e984f286]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-holmgaard-006:
+  claim_ids: [claim-5198bc85eae58d24]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-langdale-axe-001:
+  claim_ids: [claim-837dbf0e4fe7288f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-langdale-axe-002:
+  claim_ids: [claim-eb04661fc38f8ef4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-langdale-axe-003:
+  claim_ids: [claim-c9fad64d4aa3a3a9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-langdale-axe-004:
+  claim_ids: [claim-e4b7cb1ebf3b97ed]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+
+evd-langdale-axe-005:
+  claim_ids: [claim-898dc1bea60e3151]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文逐字覆盖该陈述全部要素
+

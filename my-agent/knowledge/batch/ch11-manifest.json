@@ -1,0 +1,1782 @@
+{
+  "batch": "2026-12-06-ch11",
+  "count": 222,
+  "cards": [
+    {
+      "candidate_id": "napoleon-iii-person",
+      "slug": "napoleon-iii",
+      "type": "person",
+      "ku_id": "units/persons/napoleon-iii",
+      "card": "knowledge/units/persons/napoleon-iii.md",
+      "evidence": "knowledge/evidence/persons/napoleon-iii.md"
+    },
+    {
+      "candidate_id": "leon-de-laborde-person",
+      "slug": "leon-de-laborde",
+      "type": "person",
+      "ku_id": "units/persons/leon-de-laborde",
+      "card": "knowledge/units/persons/leon-de-laborde.md",
+      "evidence": "knowledge/evidence/persons/leon-de-laborde.md"
+    },
+    {
+      "candidate_id": "de-lunion-des-arts-et-de-lindustrie-publication",
+      "slug": "de-lunion-des-arts-et-de-lindustrie",
+      "type": "publication",
+      "ku_id": "units/publications/de-lunion-des-arts-et-de-lindustrie",
+      "card": "knowledge/units/publications/de-lunion-des-arts-et-de-lindustrie.md",
+      "evidence": "knowledge/evidence/publications/de-lunion-des-arts-et-de-lindustrie.md"
+    },
+    {
+      "candidate_id": "exposition-universelle-1855-event",
+      "slug": "exposition-universelle-1855",
+      "type": "event",
+      "ku_id": "units/events/exposition-universelle-1855",
+      "card": "knowledge/units/events/exposition-universelle-1855.md",
+      "evidence": "knowledge/evidence/events/exposition-universelle-1855.md"
+    },
+    {
+      "candidate_id": "haussmann-person",
+      "slug": "haussmann",
+      "type": "person",
+      "ku_id": "units/persons/haussmann",
+      "card": "knowledge/units/persons/haussmann.md",
+      "evidence": "knowledge/evidence/persons/haussmann.md"
+    },
+    {
+      "candidate_id": "palais-garnier-work",
+      "slug": "palais-garnier",
+      "type": "work",
+      "ku_id": "units/works/palais-garnier",
+      "card": "knowledge/units/works/palais-garnier.md",
+      "evidence": "knowledge/evidence/works/palais-garnier.md"
+    },
+    {
+      "candidate_id": "bon-marche-institution",
+      "slug": "bon-marche",
+      "type": "institution",
+      "ku_id": "units/institutions/bon-marche",
+      "card": "knowledge/units/institutions/bon-marche.md",
+      "evidence": "knowledge/evidence/institutions/bon-marche.md"
+    },
+    {
+      "candidate_id": "printemps-institution",
+      "slug": "printemps",
+      "type": "institution",
+      "ku_id": "units/institutions/printemps",
+      "card": "knowledge/units/institutions/printemps.md",
+      "evidence": "knowledge/evidence/institutions/printemps.md"
+    },
+    {
+      "candidate_id": "louvre-department-store-institution",
+      "slug": "louvre-department-store",
+      "type": "institution",
+      "ku_id": "units/institutions/louvre-department-store",
+      "card": "knowledge/units/institutions/louvre-department-store.md",
+      "evidence": "knowledge/evidence/institutions/louvre-department-store.md"
+    },
+    {
+      "candidate_id": "louis-charles-boileau-person",
+      "slug": "louis-charles-boileau",
+      "type": "person",
+      "ku_id": "units/persons/louis-charles-boileau",
+      "card": "knowledge/units/persons/louis-charles-boileau.md",
+      "evidence": "knowledge/evidence/persons/louis-charles-boileau.md"
+    },
+    {
+      "candidate_id": "gustave-eiffel-person",
+      "slug": "gustave-eiffel",
+      "type": "person",
+      "ku_id": "units/persons/gustave-eiffel",
+      "card": "knowledge/units/persons/gustave-eiffel.md",
+      "evidence": "knowledge/evidence/persons/gustave-eiffel.md"
+    },
+    {
+      "candidate_id": "eiffel-tower-work",
+      "slug": "eiffel-tower",
+      "type": "work",
+      "ku_id": "units/works/eiffel-tower",
+      "card": "knowledge/units/works/eiffel-tower.md",
+      "evidence": "knowledge/evidence/works/eiffel-tower.md"
+    },
+    {
+      "candidate_id": "exposition-universelle-1867-event",
+      "slug": "exposition-universelle-1867",
+      "type": "event",
+      "ku_id": "units/events/exposition-universelle-1867",
+      "card": "knowledge/units/events/exposition-universelle-1867.md",
+      "evidence": "knowledge/evidence/events/exposition-universelle-1867.md"
+    },
+    {
+      "candidate_id": "edwin-chadwick-person",
+      "slug": "edwin-chadwick",
+      "type": "person",
+      "ku_id": "units/persons/edwin-chadwick",
+      "card": "knowledge/units/persons/edwin-chadwick.md",
+      "evidence": "knowledge/evidence/persons/edwin-chadwick.md"
+    },
+    {
+      "candidate_id": "exposition-universelle-1878-event",
+      "slug": "exposition-universelle-1878",
+      "type": "event",
+      "ku_id": "units/events/exposition-universelle-1878",
+      "card": "knowledge/units/events/exposition-universelle-1878.md",
+      "evidence": "knowledge/evidence/events/exposition-universelle-1878.md"
+    },
+    {
+      "candidate_id": "galerie-des-machines-1878-work",
+      "slug": "galerie-des-machines-1878",
+      "type": "work",
+      "ku_id": "units/works/galerie-des-machines-1878",
+      "card": "knowledge/units/works/galerie-des-machines-1878.md",
+      "evidence": "knowledge/evidence/works/galerie-des-machines-1878.md"
+    },
+    {
+      "candidate_id": "exposition-universelle-1889-event",
+      "slug": "exposition-universelle-1889",
+      "type": "event",
+      "ku_id": "units/events/exposition-universelle-1889",
+      "card": "knowledge/units/events/exposition-universelle-1889.md",
+      "evidence": "knowledge/evidence/events/exposition-universelle-1889.md"
+    },
+    {
+      "candidate_id": "galerie-des-machines-1889-work",
+      "slug": "galerie-des-machines-1889",
+      "type": "work",
+      "ku_id": "units/works/galerie-des-machines-1889",
+      "card": "knowledge/units/works/galerie-des-machines-1889.md",
+      "evidence": "knowledge/evidence/works/galerie-des-machines-1889.md"
+    },
+    {
+      "candidate_id": "ferdinand-dutert-person",
+      "slug": "ferdinand-dutert",
+      "type": "person",
+      "ku_id": "units/persons/ferdinand-dutert",
+      "card": "knowledge/units/persons/ferdinand-dutert.md",
+      "evidence": "knowledge/evidence/persons/ferdinand-dutert.md"
+    },
+    {
+      "candidate_id": "victor-contamin-person",
+      "slug": "victor-contamin",
+      "type": "person",
+      "ku_id": "units/persons/victor-contamin",
+      "card": "knowledge/units/persons/victor-contamin.md",
+      "evidence": "knowledge/evidence/persons/victor-contamin.md"
+    },
+    {
+      "candidate_id": "schneider-et-cie-institution",
+      "slug": "schneider-et-cie",
+      "type": "institution",
+      "ku_id": "units/institutions/schneider-et-cie",
+      "card": "knowledge/units/institutions/schneider-et-cie.md",
+      "evidence": "knowledge/evidence/institutions/schneider-et-cie.md"
+    },
+    {
+      "candidate_id": "adolphe-schneider-person",
+      "slug": "adolphe-schneider",
+      "type": "person",
+      "ku_id": "units/persons/adolphe-schneider",
+      "card": "knowledge/units/persons/adolphe-schneider.md",
+      "evidence": "knowledge/evidence/persons/adolphe-schneider.md"
+    },
+    {
+      "candidate_id": "eugene-schneider-person",
+      "slug": "eugene-schneider",
+      "type": "person",
+      "ku_id": "units/persons/eugene-schneider",
+      "card": "knowledge/units/persons/eugene-schneider.md",
+      "evidence": "knowledge/evidence/persons/eugene-schneider.md"
+    },
+    {
+      "candidate_id": "le-creusot-place",
+      "slug": "le-creusot",
+      "type": "place",
+      "ku_id": "units/places/le-creusot",
+      "card": "knowledge/units/places/le-creusot.md",
+      "evidence": "knowledge/evidence/places/le-creusot.md"
+    },
+    {
+      "candidate_id": "corliss-steam-engine-work",
+      "slug": "corliss-steam-engine",
+      "type": "work",
+      "ku_id": "units/works/corliss-steam-engine",
+      "card": "knowledge/units/works/corliss-steam-engine.md",
+      "evidence": "knowledge/evidence/works/corliss-steam-engine.md"
+    },
+    {
+      "candidate_id": "colbert-person",
+      "slug": "colbert",
+      "type": "person",
+      "ku_id": "units/persons/colbert",
+      "card": "knowledge/units/persons/colbert.md",
+      "evidence": "knowledge/evidence/persons/colbert.md"
+    },
+    {
+      "candidate_id": "jean-leon-gerome-person",
+      "slug": "jean-leon-gerome",
+      "type": "person",
+      "ku_id": "units/persons/jean-leon-gerome",
+      "card": "knowledge/units/persons/jean-leon-gerome.md",
+      "evidence": "knowledge/evidence/persons/jean-leon-gerome.md"
+    },
+    {
+      "candidate_id": "eugenie-empress-person",
+      "slug": "eugenie-empress",
+      "type": "person",
+      "ku_id": "units/persons/eugenie-empress",
+      "card": "knowledge/units/persons/eugenie-empress.md",
+      "evidence": "knowledge/evidence/persons/eugenie-empress.md"
+    },
+    {
+      "candidate_id": "magasin-pittoresque-publication",
+      "slug": "magasin-pittoresque",
+      "type": "publication",
+      "ku_id": "units/publications/magasin-pittoresque",
+      "card": "knowledge/units/publications/magasin-pittoresque.md",
+      "evidence": "knowledge/evidence/publications/magasin-pittoresque.md"
+    },
+    {
+      "candidate_id": "edouard-charton-person",
+      "slug": "edouard-charton",
+      "type": "person",
+      "ku_id": "units/persons/edouard-charton",
+      "card": "knowledge/units/persons/edouard-charton.md",
+      "evidence": "knowledge/evidence/persons/edouard-charton.md"
+    },
+    {
+      "candidate_id": "le-magazin-universel-publication",
+      "slug": "le-magazin-universel",
+      "type": "publication",
+      "ku_id": "units/publications/le-magazin-universel",
+      "card": "knowledge/units/publications/le-magazin-universel.md",
+      "evidence": "knowledge/evidence/publications/le-magazin-universel.md"
+    },
+    {
+      "candidate_id": "musee-des-familles-publication",
+      "slug": "musee-des-familles",
+      "type": "publication",
+      "ku_id": "units/publications/musee-des-familles",
+      "card": "knowledge/units/publications/musee-des-familles.md",
+      "evidence": "knowledge/evidence/publications/musee-des-familles.md"
+    },
+    {
+      "candidate_id": "lillustration-publication",
+      "slug": "lillustration",
+      "type": "publication",
+      "ku_id": "units/publications/lillustration",
+      "card": "knowledge/units/publications/lillustration.md",
+      "evidence": "knowledge/evidence/publications/lillustration.md"
+    },
+    {
+      "candidate_id": "tour-du-monde-publication",
+      "slug": "tour-du-monde",
+      "type": "publication",
+      "ku_id": "units/publications/tour-du-monde",
+      "card": "knowledge/units/publications/tour-du-monde.md",
+      "evidence": "knowledge/evidence/publications/tour-du-monde.md"
+    },
+    {
+      "candidate_id": "gil-blas-publication",
+      "slug": "gil-blas",
+      "type": "publication",
+      "ku_id": "units/publications/gil-blas",
+      "card": "knowledge/units/publications/gil-blas.md",
+      "evidence": "knowledge/evidence/publications/gil-blas.md"
+    },
+    {
+      "candidate_id": "jean-gigoux-person",
+      "slug": "jean-gigoux",
+      "type": "person",
+      "ku_id": "units/persons/jean-gigoux",
+      "card": "knowledge/units/persons/jean-gigoux.md",
+      "evidence": "knowledge/evidence/persons/jean-gigoux.md"
+    },
+    {
+      "candidate_id": "don-quichotte-1836-publication",
+      "slug": "don-quichotte-1836",
+      "type": "publication",
+      "ku_id": "units/publications/don-quichotte-1836",
+      "card": "knowledge/units/publications/don-quichotte-1836.md",
+      "evidence": "knowledge/evidence/publications/don-quichotte-1836.md"
+    },
+    {
+      "candidate_id": "tony-johannot-person",
+      "slug": "tony-johannot",
+      "type": "person",
+      "ku_id": "units/persons/tony-johannot",
+      "card": "knowledge/units/persons/tony-johannot.md",
+      "evidence": "knowledge/evidence/persons/tony-johannot.md"
+    },
+    {
+      "candidate_id": "jj-grandville-person",
+      "slug": "jj-grandville",
+      "type": "person",
+      "ku_id": "units/persons/jj-grandville",
+      "card": "knowledge/units/persons/jj-grandville.md",
+      "evidence": "knowledge/evidence/persons/jj-grandville.md"
+    },
+    {
+      "candidate_id": "paul-gavarni-person",
+      "slug": "paul-gavarni",
+      "type": "person",
+      "ku_id": "units/persons/paul-gavarni",
+      "card": "knowledge/units/persons/paul-gavarni.md",
+      "evidence": "knowledge/evidence/persons/paul-gavarni.md"
+    },
+    {
+      "candidate_id": "imprimerie-chaix-institution",
+      "slug": "imprimerie-chaix",
+      "type": "institution",
+      "ku_id": "units/institutions/imprimerie-chaix",
+      "card": "knowledge/units/institutions/imprimerie-chaix.md",
+      "evidence": "knowledge/evidence/institutions/imprimerie-chaix.md"
+    },
+    {
+      "candidate_id": "eugene-rimmel-person",
+      "slug": "eugene-rimmel",
+      "type": "person",
+      "ku_id": "units/persons/eugene-rimmel",
+      "card": "knowledge/units/persons/eugene-rimmel.md",
+      "evidence": "knowledge/evidence/persons/eugene-rimmel.md"
+    },
+    {
+      "candidate_id": "henri-gray-person",
+      "slug": "henri-gray",
+      "type": "person",
+      "ku_id": "units/persons/henri-gray",
+      "card": "knowledge/units/persons/henri-gray.md",
+      "evidence": "knowledge/evidence/persons/henri-gray.md"
+    },
+    {
+      "candidate_id": "les-affiches-illustres-publication",
+      "slug": "les-affiches-illustres",
+      "type": "publication",
+      "ku_id": "units/publications/les-affiches-illustres",
+      "card": "knowledge/units/publications/les-affiches-illustres.md",
+      "evidence": "knowledge/evidence/publications/les-affiches-illustres.md"
+    },
+    {
+      "candidate_id": "ernest-maindron-person",
+      "slug": "ernest-maindron",
+      "type": "person",
+      "ku_id": "units/persons/ernest-maindron",
+      "card": "knowledge/units/persons/ernest-maindron.md",
+      "evidence": "knowledge/evidence/persons/ernest-maindron.md"
+    },
+    {
+      "candidate_id": "cherettes-term",
+      "slug": "cherettes",
+      "type": "term",
+      "ku_id": "units/terms/cherettes",
+      "card": "knowledge/units/terms/cherettes.md",
+      "evidence": "knowledge/evidence/terms/cherettes.md"
+    },
+    {
+      "candidate_id": "toulouse-lautrec-person",
+      "slug": "toulouse-lautrec",
+      "type": "person",
+      "ku_id": "units/persons/toulouse-lautrec",
+      "card": "knowledge/units/persons/toulouse-lautrec.md",
+      "evidence": "knowledge/evidence/persons/toulouse-lautrec.md"
+    },
+    {
+      "candidate_id": "moulin-rouge-poster-work",
+      "slug": "moulin-rouge-poster",
+      "type": "work",
+      "ku_id": "units/works/moulin-rouge-poster",
+      "card": "knowledge/units/works/moulin-rouge-poster.md",
+      "evidence": "knowledge/evidence/works/moulin-rouge-poster.md"
+    },
+    {
+      "candidate_id": "theophile-alexandre-steinlen-person",
+      "slug": "theophile-alexandre-steinlen",
+      "type": "person",
+      "ku_id": "units/persons/theophile-alexandre-steinlen",
+      "card": "knowledge/units/persons/theophile-alexandre-steinlen.md",
+      "evidence": "knowledge/evidence/persons/theophile-alexandre-steinlen.md"
+    },
+    {
+      "candidate_id": "guillot-brothers-milk-poster-work",
+      "slug": "guillot-brothers-milk-poster",
+      "type": "work",
+      "ku_id": "units/works/guillot-brothers-milk-poster",
+      "card": "knowledge/units/works/guillot-brothers-milk-poster.md",
+      "evidence": "knowledge/evidence/works/guillot-brothers-milk-poster.md"
+    },
+    {
+      "candidate_id": "charles-verneau-person",
+      "slug": "charles-verneau",
+      "type": "person",
+      "ku_id": "units/persons/charles-verneau",
+      "card": "knowledge/units/persons/charles-verneau.md",
+      "evidence": "knowledge/evidence/persons/charles-verneau.md"
+    },
+    {
+      "candidate_id": "alfonse-mucha-person",
+      "slug": "alfonse-mucha",
+      "type": "person",
+      "ku_id": "units/persons/alfonse-mucha",
+      "card": "knowledge/units/persons/alfonse-mucha.md",
+      "evidence": "knowledge/evidence/persons/alfonse-mucha.md"
+    },
+    {
+      "candidate_id": "deutscher-zollverein-institution",
+      "slug": "deutscher-zollverein",
+      "type": "institution",
+      "ku_id": "units/institutions/deutscher-zollverein",
+      "card": "knowledge/units/institutions/deutscher-zollverein.md",
+      "evidence": "knowledge/evidence/institutions/deutscher-zollverein.md"
+    },
+    {
+      "candidate_id": "august-borsig-person",
+      "slug": "august-borsig",
+      "type": "person",
+      "ku_id": "units/persons/august-borsig",
+      "card": "knowledge/units/persons/august-borsig.md",
+      "evidence": "knowledge/evidence/persons/august-borsig.md"
+    },
+    {
+      "candidate_id": "borsig-locomotive-works-institution",
+      "slug": "borsig-locomotive-works",
+      "type": "institution",
+      "ku_id": "units/institutions/borsig-locomotive-works",
+      "card": "knowledge/units/institutions/borsig-locomotive-works.md",
+      "evidence": "knowledge/evidence/institutions/borsig-locomotive-works.md"
+    },
+    {
+      "candidate_id": "kunstgewerbe-term",
+      "slug": "kunstgewerbe",
+      "type": "term",
+      "ku_id": "units/terms/kunstgewerbe",
+      "card": "knowledge/units/terms/kunstgewerbe.md",
+      "evidence": "knowledge/evidence/terms/kunstgewerbe.md"
+    },
+    {
+      "candidate_id": "grunderzeit-term",
+      "slug": "grunderzeit",
+      "type": "term",
+      "ku_id": "units/terms/grunderzeit",
+      "card": "knowledge/units/terms/grunderzeit.md",
+      "evidence": "knowledge/evidence/terms/grunderzeit.md"
+    },
+    {
+      "candidate_id": "bayerischer-kunstgewerbeverein-institution",
+      "slug": "bayerischer-kunstgewerbeverein",
+      "type": "institution",
+      "ku_id": "units/institutions/bayerischer-kunstgewerbeverein",
+      "card": "knowledge/units/institutions/bayerischer-kunstgewerbeverein.md",
+      "evidence": "knowledge/evidence/institutions/bayerischer-kunstgewerbeverein.md"
+    },
+    {
+      "candidate_id": "deutsche-kunst-kunstindustrie-ausstellung-1876-event",
+      "slug": "die-deutsche-kunst-und-kunstindustrie-ausstellung-1876",
+      "type": "event",
+      "ku_id": "units/events/die-deutsche-kunst-und-kunstindustrie-ausstellung-1876",
+      "card": "knowledge/units/events/die-deutsche-kunst-und-kunstindustrie-ausstellung-1876.md",
+      "evidence": "knowledge/evidence/events/die-deutsche-kunst-und-kunstindustrie-ausstellung-1876.md"
+    },
+    {
+      "candidate_id": "philadelphia-centennial-1876-event",
+      "slug": "philadelphia-centennial-exhibition-1876",
+      "type": "event",
+      "ku_id": "units/events/philadelphia-centennial-exhibition-1876",
+      "card": "knowledge/units/events/philadelphia-centennial-exhibition-1876.md",
+      "evidence": "knowledge/evidence/events/philadelphia-centennial-exhibition-1876.md"
+    },
+    {
+      "candidate_id": "deutsche-kunstgewerbeverein-1886-institution",
+      "slug": "deutsche-kunstgewerbeverein-1886",
+      "type": "institution",
+      "ku_id": "units/institutions/deutsche-kunstgewerbeverein-1886",
+      "card": "knowledge/units/institutions/deutsche-kunstgewerbeverein-1886.md",
+      "evidence": "knowledge/evidence/institutions/deutsche-kunstgewerbeverein-1886.md"
+    },
+    {
+      "candidate_id": "julius-lessing-person",
+      "slug": "julius-lessing",
+      "type": "person",
+      "ku_id": "units/persons/julius-lessing",
+      "card": "knowledge/units/persons/julius-lessing.md",
+      "evidence": "knowledge/evidence/persons/julius-lessing.md"
+    },
+    {
+      "candidate_id": "justus-brinckmann-person",
+      "slug": "justus-brinckmann",
+      "type": "person",
+      "ku_id": "units/persons/justus-brinckmann",
+      "card": "knowledge/units/persons/justus-brinckmann.md",
+      "evidence": "knowledge/evidence/persons/justus-brinckmann.md"
+    },
+    {
+      "candidate_id": "mitchell-schwarzer-person",
+      "slug": "mitchell-schwarzer",
+      "type": "person",
+      "ku_id": "units/persons/mitchell-schwarzer",
+      "card": "knowledge/units/persons/mitchell-schwarzer.md",
+      "evidence": "knowledge/evidence/persons/mitchell-schwarzer.md"
+    },
+    {
+      "candidate_id": "kunstgewerbeblatt-publication",
+      "slug": "kunstgewerbeblatt",
+      "type": "publication",
+      "ku_id": "units/publications/kunstgewerbeblatt",
+      "card": "knowledge/units/publications/kunstgewerbeblatt.md",
+      "evidence": "knowledge/evidence/publications/kunstgewerbeblatt.md"
+    },
+    {
+      "candidate_id": "kunst-und-gewerbe-publication",
+      "slug": "kunst-und-gewerbe",
+      "type": "publication",
+      "ku_id": "units/publications/kunst-und-gewerbe",
+      "card": "knowledge/units/publications/kunst-und-gewerbe.md",
+      "evidence": "knowledge/evidence/publications/kunst-und-gewerbe.md"
+    },
+    {
+      "candidate_id": "john-heskett-person",
+      "slug": "john-heskett",
+      "type": "person",
+      "ku_id": "units/persons/john-heskett",
+      "card": "knowledge/units/persons/john-heskett.md",
+      "evidence": "knowledge/evidence/persons/john-heskett.md"
+    },
+    {
+      "candidate_id": "siemens-halske-institution",
+      "slug": "siemens-halske",
+      "type": "institution",
+      "ku_id": "units/institutions/siemens-halske",
+      "card": "knowledge/units/institutions/siemens-halske.md",
+      "evidence": "knowledge/evidence/institutions/siemens-halske.md"
+    },
+    {
+      "candidate_id": "werner-siemens-person",
+      "slug": "werner-siemens",
+      "type": "person",
+      "ku_id": "units/persons/werner-siemens",
+      "card": "knowledge/units/persons/werner-siemens.md",
+      "evidence": "knowledge/evidence/persons/werner-siemens.md"
+    },
+    {
+      "candidate_id": "alexander-graham-bell-person",
+      "slug": "alexander-graham-bell",
+      "type": "person",
+      "ku_id": "units/persons/alexander-graham-bell",
+      "card": "knowledge/units/persons/alexander-graham-bell.md",
+      "evidence": "knowledge/evidence/persons/alexander-graham-bell.md"
+    },
+    {
+      "candidate_id": "friedrich-krupp-person",
+      "slug": "friedrich-krupp",
+      "type": "person",
+      "ku_id": "units/persons/friedrich-krupp",
+      "card": "knowledge/units/persons/friedrich-krupp.md",
+      "evidence": "knowledge/evidence/persons/friedrich-krupp.md"
+    },
+    {
+      "candidate_id": "alfred-krupp-person",
+      "slug": "alfred-krupp",
+      "type": "person",
+      "ku_id": "units/persons/alfred-krupp",
+      "card": "knowledge/units/persons/alfred-krupp.md",
+      "evidence": "knowledge/evidence/persons/alfred-krupp.md"
+    },
+    {
+      "candidate_id": "krupp-institution",
+      "slug": "krupp",
+      "type": "institution",
+      "ku_id": "units/institutions/krupp",
+      "card": "knowledge/units/institutions/krupp.md",
+      "evidence": "knowledge/evidence/institutions/krupp.md"
+    },
+    {
+      "candidate_id": "essen-place",
+      "slug": "essen",
+      "type": "place",
+      "ku_id": "units/places/essen",
+      "card": "knowledge/units/places/essen.md",
+      "evidence": "knowledge/evidence/places/essen.md"
+    },
+    {
+      "candidate_id": "vickers-institution",
+      "slug": "vickers",
+      "type": "institution",
+      "ku_id": "units/institutions/vickers",
+      "card": "knowledge/units/institutions/vickers.md",
+      "evidence": "knowledge/evidence/institutions/vickers.md"
+    },
+    {
+      "candidate_id": "armstrong-company-institution",
+      "slug": "armstrong-company",
+      "type": "institution",
+      "ku_id": "units/institutions/armstrong-company",
+      "card": "knowledge/units/institutions/armstrong-company.md",
+      "evidence": "knowledge/evidence/institutions/armstrong-company.md"
+    },
+    {
+      "candidate_id": "kiel-shipyard-institution",
+      "slug": "kiel-shipyard",
+      "type": "institution",
+      "ku_id": "units/institutions/kiel-shipyard",
+      "card": "knowledge/units/institutions/kiel-shipyard.md",
+      "evidence": "knowledge/evidence/institutions/kiel-shipyard.md"
+    },
+    {
+      "candidate_id": "wilhelm-i-person",
+      "slug": "wilhelm-i",
+      "type": "person",
+      "ku_id": "units/persons/wilhelm-i",
+      "card": "knowledge/units/persons/wilhelm-i.md",
+      "evidence": "knowledge/evidence/persons/wilhelm-i.md"
+    },
+    {
+      "candidate_id": "wilhelm-ii-person",
+      "slug": "wilhelm-ii",
+      "type": "person",
+      "ku_id": "units/persons/wilhelm-ii",
+      "card": "knowledge/units/persons/wilhelm-ii.md",
+      "evidence": "knowledge/evidence/persons/wilhelm-ii.md"
+    },
+    {
+      "candidate_id": "fritz-krupp-person",
+      "slug": "fritz-krupp",
+      "type": "person",
+      "ku_id": "units/persons/fritz-krupp",
+      "card": "knowledge/units/persons/fritz-krupp.md",
+      "evidence": "knowledge/evidence/persons/fritz-krupp.md"
+    },
+    {
+      "candidate_id": "hamburg-amerika-line-institution",
+      "slug": "hamburg-amerika-line",
+      "type": "institution",
+      "ku_id": "units/institutions/hamburg-amerika-line",
+      "card": "knowledge/units/institutions/hamburg-amerika-line.md",
+      "evidence": "knowledge/evidence/institutions/hamburg-amerika-line.md"
+    },
+    {
+      "candidate_id": "north-german-lloyd-institution",
+      "slug": "north-german-lloyd",
+      "type": "institution",
+      "ku_id": "units/institutions/north-german-lloyd",
+      "card": "knowledge/units/institutions/north-german-lloyd.md",
+      "evidence": "knowledge/evidence/institutions/north-german-lloyd.md"
+    },
+    {
+      "candidate_id": "vulcan-shipyards-institution",
+      "slug": "vulcan-shipyards",
+      "type": "institution",
+      "ku_id": "units/institutions/vulcan-shipyards",
+      "card": "knowledge/units/institutions/vulcan-shipyards.md",
+      "evidence": "knowledge/evidence/institutions/vulcan-shipyards.md"
+    },
+    {
+      "candidate_id": "kaiser-wilhelm-der-grosse-work",
+      "slug": "kaiser-wilhelm-der-grosse",
+      "type": "work",
+      "ku_id": "units/works/kaiser-wilhelm-der-grosse",
+      "card": "knowledge/units/works/kaiser-wilhelm-der-grosse.md",
+      "evidence": "knowledge/evidence/works/kaiser-wilhelm-der-grosse.md"
+    },
+    {
+      "candidate_id": "great-eastern-work",
+      "slug": "great-eastern",
+      "type": "work",
+      "ku_id": "units/works/great-eastern",
+      "card": "knowledge/units/works/great-eastern.md",
+      "evidence": "knowledge/evidence/works/great-eastern.md"
+    },
+    {
+      "candidate_id": "johann-poppe-person",
+      "slug": "johann-poppe",
+      "type": "person",
+      "ku_id": "units/persons/johann-poppe",
+      "card": "knowledge/units/persons/johann-poppe.md",
+      "evidence": "knowledge/evidence/persons/johann-poppe.md"
+    },
+    {
+      "candidate_id": "nwdeutsche-gewerbe-industrieausstellung-1890-event",
+      "slug": "nordwestdeutsche-gewerbe-und-industrieausstellung-1890",
+      "type": "event",
+      "ku_id": "units/events/nordwestdeutsche-gewerbe-und-industrieausstellung-1890",
+      "card": "knowledge/units/events/nordwestdeutsche-gewerbe-und-industrieausstellung-1890.md",
+      "evidence": "knowledge/evidence/events/nordwestdeutsche-gewerbe-und-industrieausstellung-1890.md"
+    },
+    {
+      "candidate_id": "bremen-baroque-term",
+      "slug": "bremen-baroque",
+      "type": "term",
+      "ku_id": "units/terms/bremen-baroque",
+      "card": "knowledge/units/terms/bremen-baroque.md",
+      "evidence": "knowledge/evidence/terms/bremen-baroque.md"
+    },
+    {
+      "candidate_id": "austro-hungarian-empire-polity",
+      "slug": "austro-hungarian-empire",
+      "type": "polity",
+      "ku_id": "units/polities/austro-hungarian-empire",
+      "card": "knowledge/units/polities/austro-hungarian-empire.md",
+      "evidence": "knowledge/evidence/polities/austro-hungarian-empire.md"
+    },
+    {
+      "candidate_id": "franz-josef-person",
+      "slug": "franz-josef",
+      "type": "person",
+      "ku_id": "units/persons/franz-josef",
+      "card": "knowledge/units/persons/franz-josef.md",
+      "evidence": "knowledge/evidence/persons/franz-josef.md"
+    },
+    {
+      "candidate_id": "michael-thonet-person",
+      "slug": "michael-thonet",
+      "type": "person",
+      "ku_id": "units/persons/michael-thonet",
+      "card": "knowledge/units/persons/michael-thonet.md",
+      "evidence": "knowledge/evidence/persons/michael-thonet.md"
+    },
+    {
+      "candidate_id": "gebruder-thonet-institution",
+      "slug": "gebruder-thonet",
+      "type": "institution",
+      "ku_id": "units/institutions/gebruder-thonet",
+      "card": "knowledge/units/institutions/gebruder-thonet.md",
+      "evidence": "knowledge/evidence/institutions/gebruder-thonet.md"
+    },
+    {
+      "candidate_id": "thonet-chair-no-14-work",
+      "slug": "thonet-chair-no-14",
+      "type": "work",
+      "ku_id": "units/works/thonet-chair-no-14",
+      "card": "knowledge/units/works/thonet-chair-no-14.md",
+      "evidence": "knowledge/evidence/works/thonet-chair-no-14.md"
+    },
+    {
+      "candidate_id": "metternich-person",
+      "slug": "metternich",
+      "type": "person",
+      "ku_id": "units/persons/metternich",
+      "card": "knowledge/units/persons/metternich.md",
+      "evidence": "knowledge/evidence/persons/metternich.md"
+    },
+    {
+      "candidate_id": "jacob-bentwood-company-institution",
+      "slug": "jacob-bentwood-company",
+      "type": "institution",
+      "ku_id": "units/institutions/jacob-bentwood-company",
+      "card": "knowledge/units/institutions/jacob-bentwood-company.md",
+      "evidence": "knowledge/evidence/institutions/jacob-bentwood-company.md"
+    },
+    {
+      "candidate_id": "joseph-kohn-company-institution",
+      "slug": "joseph-kohn-company",
+      "type": "institution",
+      "ku_id": "units/institutions/joseph-kohn-company",
+      "card": "knowledge/units/institutions/joseph-kohn-company.md",
+      "evidence": "knowledge/evidence/institutions/joseph-kohn-company.md"
+    },
+    {
+      "candidate_id": "original-austrian-bentwood-furniture-company-institution",
+      "slug": "original-austrian-bentwood-furniture-company",
+      "type": "institution",
+      "ku_id": "units/institutions/original-austrian-bentwood-furniture-company",
+      "card": "knowledge/units/institutions/original-austrian-bentwood-furniture-company.md",
+      "evidence": "knowledge/evidence/institutions/original-austrian-bentwood-furniture-company.md"
+    },
+    {
+      "candidate_id": "vienna-world-exposition-1873-event",
+      "slug": "vienna-world-exposition-1873",
+      "type": "event",
+      "ku_id": "units/events/vienna-world-exposition-1873",
+      "card": "knowledge/units/events/vienna-world-exposition-1873.md",
+      "evidence": "knowledge/evidence/events/vienna-world-exposition-1873.md"
+    },
+    {
+      "candidate_id": "austrian-museum-art-industry-institution",
+      "slug": "austrian-museum-of-art-and-industry",
+      "type": "institution",
+      "ku_id": "units/institutions/austrian-museum-of-art-and-industry",
+      "card": "knowledge/units/institutions/austrian-museum-of-art-and-industry.md",
+      "evidence": "knowledge/evidence/institutions/austrian-museum-of-art-and-industry.md"
+    },
+    {
+      "candidate_id": "rudolf-eitelberger-person",
+      "slug": "rudolf-eitelberger",
+      "type": "person",
+      "ku_id": "units/persons/rudolf-eitelberger",
+      "card": "knowledge/units/persons/rudolf-eitelberger.md",
+      "evidence": "knowledge/evidence/persons/rudolf-eitelberger.md"
+    },
+    {
+      "candidate_id": "kunstgewerbeschule-vienna-institution",
+      "slug": "kunstgewerbeschule-vienna",
+      "type": "institution",
+      "ku_id": "units/institutions/kunstgewerbeschule-vienna",
+      "card": "knowledge/units/institutions/kunstgewerbeschule-vienna.md",
+      "evidence": "knowledge/evidence/institutions/kunstgewerbeschule-vienna.md"
+    },
+    {
+      "candidate_id": "j-l-lobmeyr-institution",
+      "slug": "j-l-lobmeyr",
+      "type": "institution",
+      "ku_id": "units/institutions/j-l-lobmeyr",
+      "card": "knowledge/units/institutions/j-l-lobmeyr.md",
+      "evidence": "knowledge/evidence/institutions/j-l-lobmeyr.md"
+    },
+    {
+      "candidate_id": "josef-lobmeyr-elder-person",
+      "slug": "josef-lobmeyr-1792",
+      "type": "person",
+      "ku_id": "units/persons/josef-lobmeyr-1792",
+      "card": "knowledge/units/persons/josef-lobmeyr-1792.md",
+      "evidence": "knowledge/evidence/persons/josef-lobmeyr-1792.md"
+    },
+    {
+      "candidate_id": "ludwig-lobmeyr-person",
+      "slug": "ludwig-lobmeyr",
+      "type": "person",
+      "ku_id": "units/persons/ludwig-lobmeyr",
+      "card": "knowledge/units/persons/ludwig-lobmeyr.md",
+      "evidence": "knowledge/evidence/persons/ludwig-lobmeyr.md"
+    },
+    {
+      "candidate_id": "josef-lobmeyr-younger-person",
+      "slug": "josef-lobmeyr-1828",
+      "type": "person",
+      "ku_id": "units/persons/josef-lobmeyr-1828",
+      "card": "knowledge/units/persons/josef-lobmeyr-1828.md",
+      "evidence": "knowledge/evidence/persons/josef-lobmeyr-1828.md"
+    },
+    {
+      "candidate_id": "emperor-ferdinand-person",
+      "slug": "emperor-ferdinand",
+      "type": "person",
+      "ku_id": "units/persons/emperor-ferdinand",
+      "card": "knowledge/units/persons/emperor-ferdinand.md",
+      "evidence": "knowledge/evidence/persons/emperor-ferdinand.md"
+    },
+    {
+      "candidate_id": "teophilus-hansen-person",
+      "slug": "teophilus-hansen",
+      "type": "person",
+      "ku_id": "units/persons/teophilus-hansen",
+      "card": "knowledge/units/persons/teophilus-hansen.md",
+      "evidence": "knowledge/evidence/persons/teophilus-hansen.md"
+    },
+    {
+      "candidate_id": "friedrich-von-schmidt-person",
+      "slug": "friedrich-von-schmidt",
+      "type": "person",
+      "ku_id": "units/persons/friedrich-von-schmidt",
+      "card": "knowledge/units/persons/friedrich-von-schmidt.md",
+      "evidence": "knowledge/evidence/persons/friedrich-von-schmidt.md"
+    },
+    {
+      "candidate_id": "josef-von-storck-person",
+      "slug": "josef-von-storck",
+      "type": "person",
+      "ku_id": "units/persons/josef-von-storck",
+      "card": "knowledge/units/persons/josef-von-storck.md",
+      "evidence": "knowledge/evidence/persons/josef-von-storck.md"
+    },
+    {
+      "candidate_id": "vienna-style-term",
+      "slug": "vienna-style",
+      "type": "term",
+      "ku_id": "units/terms/vienna-style",
+      "card": "knowledge/units/terms/vienna-style.md",
+      "evidence": "knowledge/evidence/terms/vienna-style.md"
+    },
+    {
+      "candidate_id": "lobmeyr-cut-glass-decanter-1867-work",
+      "slug": "lobmeyr-cut-glass-decanter-1867",
+      "type": "work",
+      "ku_id": "units/works/lobmeyr-cut-glass-decanter-1867",
+      "card": "knowledge/units/works/lobmeyr-cut-glass-decanter-1867.md",
+      "evidence": "knowledge/evidence/works/lobmeyr-cut-glass-decanter-1867.md"
+    },
+    {
+      "candidate_id": "budapest-museum-applied-art-institution",
+      "slug": "budapest-museum-of-applied-art",
+      "type": "institution",
+      "ku_id": "units/institutions/budapest-museum-of-applied-art",
+      "card": "knowledge/units/institutions/budapest-museum-of-applied-art.md",
+      "evidence": "knowledge/evidence/institutions/budapest-museum-of-applied-art.md"
+    },
+    {
+      "candidate_id": "hungarian-school-arts-crafts-institution",
+      "slug": "hungarian-school-of-arts-and-crafts",
+      "type": "institution",
+      "ku_id": "units/institutions/hungarian-school-of-arts-and-crafts",
+      "card": "knowledge/units/institutions/hungarian-school-of-arts-and-crafts.md",
+      "evidence": "knowledge/evidence/institutions/hungarian-school-of-arts-and-crafts.md"
+    },
+    {
+      "candidate_id": "josef-baron-eotvos-person",
+      "slug": "josef-baron-eotvos",
+      "type": "person",
+      "ku_id": "units/persons/josef-baron-eotvos",
+      "card": "knowledge/units/persons/josef-baron-eotvos.md",
+      "evidence": "knowledge/evidence/persons/josef-baron-eotvos.md"
+    },
+    {
+      "candidate_id": "hungarian-applied-arts-society-institution",
+      "slug": "hungarian-applied-arts-society",
+      "type": "institution",
+      "ku_id": "units/institutions/hungarian-applied-arts-society",
+      "card": "knowledge/units/institutions/hungarian-applied-arts-society.md",
+      "evidence": "knowledge/evidence/institutions/hungarian-applied-arts-society.md"
+    },
+    {
+      "candidate_id": "muveszi-ipar-publication",
+      "slug": "muveszi-ipar",
+      "type": "publication",
+      "ku_id": "units/publications/muveszi-ipar",
+      "card": "knowledge/units/publications/muveszi-ipar.md",
+      "evidence": "knowledge/evidence/publications/muveszi-ipar.md"
+    },
+    {
+      "candidate_id": "magyar-iparmuveszet-publication",
+      "slug": "magyar-iparmuveszet",
+      "type": "publication",
+      "ku_id": "units/publications/magyar-iparmuveszet",
+      "card": "knowledge/units/publications/magyar-iparmuveszet.md",
+      "evidence": "knowledge/evidence/publications/magyar-iparmuveszet.md"
+    },
+    {
+      "candidate_id": "ganz-company-institution",
+      "slug": "ganz-company",
+      "type": "institution",
+      "ku_id": "units/institutions/ganz-company",
+      "card": "knowledge/units/institutions/ganz-company.md",
+      "evidence": "knowledge/evidence/institutions/ganz-company.md"
+    },
+    {
+      "candidate_id": "karoly-zipernowsky-person",
+      "slug": "karoly-zipernowsky",
+      "type": "person",
+      "ku_id": "units/persons/karoly-zipernowsky",
+      "card": "knowledge/units/persons/karoly-zipernowsky.md",
+      "evidence": "knowledge/evidence/persons/karoly-zipernowsky.md"
+    },
+    {
+      "candidate_id": "miksa-dery-person",
+      "slug": "miksa-dery",
+      "type": "person",
+      "ku_id": "units/persons/miksa-dery",
+      "card": "knowledge/units/persons/miksa-dery.md",
+      "evidence": "knowledge/evidence/persons/miksa-dery.md"
+    },
+    {
+      "candidate_id": "otto-blathy-person",
+      "slug": "otto-blathy",
+      "type": "person",
+      "ku_id": "units/persons/otto-blathy",
+      "card": "knowledge/units/persons/otto-blathy.md",
+      "evidence": "knowledge/evidence/persons/otto-blathy.md"
+    },
+    {
+      "candidate_id": "kalman-kando-person",
+      "slug": "kalman-kando",
+      "type": "person",
+      "ku_id": "units/persons/kalman-kando",
+      "card": "knowledge/units/persons/kalman-kando.md",
+      "evidence": "knowledge/evidence/persons/kalman-kando.md"
+    },
+    {
+      "candidate_id": "emil-ritter-von-skoda-person",
+      "slug": "emil-ritter-von-skoda",
+      "type": "person",
+      "ku_id": "units/persons/emil-ritter-von-skoda",
+      "card": "knowledge/units/persons/emil-ritter-von-skoda.md",
+      "evidence": "knowledge/evidence/persons/emil-ritter-von-skoda.md"
+    },
+    {
+      "candidate_id": "skoda-works-institution",
+      "slug": "skoda-works",
+      "type": "institution",
+      "ku_id": "units/institutions/skoda-works",
+      "card": "knowledge/units/institutions/skoda-works.md",
+      "evidence": "knowledge/evidence/institutions/skoda-works.md"
+    },
+    {
+      "candidate_id": "skoda-machine-gun-1893-work",
+      "slug": "skoda-machine-gun-1893",
+      "type": "work",
+      "ku_id": "units/works/skoda-machine-gun-1893",
+      "card": "knowledge/units/works/skoda-machine-gun-1893.md",
+      "evidence": "knowledge/evidence/works/skoda-machine-gun-1893.md"
+    },
+    {
+      "candidate_id": "ignac-sustala-person",
+      "slug": "ignac-sustala",
+      "type": "person",
+      "ku_id": "units/persons/ignac-sustala",
+      "card": "knowledge/units/persons/ignac-sustala.md",
+      "evidence": "knowledge/evidence/persons/ignac-sustala.md"
+    },
+    {
+      "candidate_id": "sustala-and-company-institution",
+      "slug": "sustala-and-company",
+      "type": "institution",
+      "ku_id": "units/institutions/sustala-and-company",
+      "card": "knowledge/units/institutions/sustala-and-company.md",
+      "evidence": "knowledge/evidence/institutions/sustala-and-company.md"
+    },
+    {
+      "candidate_id": "prasident-car-work",
+      "slug": "prasident-car",
+      "type": "work",
+      "ku_id": "units/works/prasident-car",
+      "card": "knowledge/units/works/prasident-car.md",
+      "evidence": "knowledge/evidence/works/prasident-car.md"
+    },
+    {
+      "candidate_id": "hans-ledwinka-person",
+      "slug": "hans-ledwinka",
+      "type": "person",
+      "ku_id": "units/persons/hans-ledwinka",
+      "card": "knowledge/units/persons/hans-ledwinka.md",
+      "evidence": "knowledge/evidence/persons/hans-ledwinka.md"
+    },
+    {
+      "candidate_id": "edmund-rumpler-person",
+      "slug": "edmund-rumpler",
+      "type": "person",
+      "ku_id": "units/persons/edmund-rumpler",
+      "card": "knowledge/units/persons/edmund-rumpler.md",
+      "evidence": "knowledge/evidence/persons/edmund-rumpler.md"
+    },
+    {
+      "candidate_id": "nesseldorfer-wagenbau-institution",
+      "slug": "nesseldorfer-wagenbau",
+      "type": "institution",
+      "ku_id": "units/institutions/nesseldorfer-wagenbau",
+      "card": "knowledge/units/institutions/nesseldorfer-wagenbau.md",
+      "evidence": "knowledge/evidence/institutions/nesseldorfer-wagenbau.md"
+    },
+    {
+      "candidate_id": "ansaldo-institution",
+      "slug": "ansaldo",
+      "type": "institution",
+      "ku_id": "units/institutions/ansaldo",
+      "card": "knowledge/units/institutions/ansaldo.md",
+      "evidence": "knowledge/evidence/institutions/ansaldo.md"
+    },
+    {
+      "candidate_id": "franco-tosi-company-institution",
+      "slug": "franco-tosi-company",
+      "type": "institution",
+      "ku_id": "units/institutions/franco-tosi-company",
+      "card": "knowledge/units/institutions/franco-tosi-company.md",
+      "evidence": "knowledge/evidence/institutions/franco-tosi-company.md"
+    },
+    {
+      "candidate_id": "ernesto-breda-company-institution",
+      "slug": "ernesto-breda-company",
+      "type": "institution",
+      "ku_id": "units/institutions/ernesto-breda-company",
+      "card": "knowledge/units/institutions/ernesto-breda-company.md",
+      "evidence": "knowledge/evidence/institutions/ernesto-breda-company.md"
+    },
+    {
+      "candidate_id": "ansaldo-locomotive-1880-work",
+      "slug": "ansaldo-locomotive-1880",
+      "type": "work",
+      "ku_id": "units/works/ansaldo-locomotive-1880",
+      "card": "knowledge/units/works/ansaldo-locomotive-1880.md",
+      "evidence": "knowledge/evidence/works/ansaldo-locomotive-1880.md"
+    },
+    {
+      "candidate_id": "societa-incorragiamento-milano-institution",
+      "slug": "societa-incorragiamento-milano",
+      "type": "institution",
+      "ku_id": "units/institutions/societa-incorragiamento-milano",
+      "card": "knowledge/units/institutions/societa-incorragiamento-milano.md",
+      "evidence": "knowledge/evidence/institutions/societa-incorragiamento-milano.md"
+    },
+    {
+      "candidate_id": "politecnico-di-milano-institution",
+      "slug": "politecnico-di-milano",
+      "type": "institution",
+      "ku_id": "units/institutions/politecnico-di-milano",
+      "card": "knowledge/units/institutions/politecnico-di-milano.md",
+      "evidence": "knowledge/evidence/institutions/politecnico-di-milano.md"
+    },
+    {
+      "candidate_id": "royal-industrial-museum-turin-institution",
+      "slug": "royal-industrial-museum-turin",
+      "type": "institution",
+      "ku_id": "units/institutions/royal-industrial-museum-turin",
+      "card": "knowledge/units/institutions/royal-industrial-museum-turin.md",
+      "evidence": "knowledge/evidence/institutions/royal-industrial-museum-turin.md"
+    },
+    {
+      "candidate_id": "pirelli-company-institution",
+      "slug": "pirelli-company",
+      "type": "institution",
+      "ku_id": "units/institutions/pirelli-company",
+      "card": "knowledge/units/institutions/pirelli-company.md",
+      "evidence": "knowledge/evidence/institutions/pirelli-company.md"
+    },
+    {
+      "candidate_id": "ignacio-porro-person",
+      "slug": "ignacio-porro",
+      "type": "person",
+      "ku_id": "units/persons/ignacio-porro",
+      "card": "knowledge/units/persons/ignacio-porro.md",
+      "evidence": "knowledge/evidence/persons/ignacio-porro.md"
+    },
+    {
+      "candidate_id": "angelo-salmoiraghi-person",
+      "slug": "angelo-salmoiraghi",
+      "type": "person",
+      "ku_id": "units/persons/angelo-salmoiraghi",
+      "card": "knowledge/units/persons/angelo-salmoiraghi.md",
+      "evidence": "knowledge/evidence/persons/angelo-salmoiraghi.md"
+    },
+    {
+      "candidate_id": "ofcina-salmoiraghi-institution",
+      "slug": "ofcina-salmoiraghi",
+      "type": "institution",
+      "ku_id": "units/institutions/ofcina-salmoiraghi",
+      "card": "knowledge/units/institutions/ofcina-salmoiraghi.md",
+      "evidence": "knowledge/evidence/institutions/ofcina-salmoiraghi.md"
+    },
+    {
+      "candidate_id": "eugenio-cassina-person",
+      "slug": "eugenio-cassina",
+      "type": "person",
+      "ku_id": "units/persons/eugenio-cassina",
+      "card": "knowledge/units/persons/eugenio-cassina.md",
+      "evidence": "knowledge/evidence/persons/eugenio-cassina.md"
+    },
+    {
+      "candidate_id": "milan-national-exhibition-1881-event",
+      "slug": "milan-national-exhibition-1881",
+      "type": "event",
+      "ku_id": "units/events/milan-national-exhibition-1881",
+      "card": "knowledge/units/events/milan-national-exhibition-1881.md",
+      "evidence": "knowledge/evidence/events/milan-national-exhibition-1881.md"
+    },
+    {
+      "candidate_id": "lillustrazione-italiana-publication",
+      "slug": "lillustrazione-italiana",
+      "type": "publication",
+      "ku_id": "units/publications/lillustrazione-italiana",
+      "card": "knowledge/units/publications/lillustrazione-italiana.md",
+      "evidence": "knowledge/evidence/publications/lillustrazione-italiana.md"
+    },
+    {
+      "candidate_id": "emilio-treves-person",
+      "slug": "emilio-treves",
+      "type": "person",
+      "ku_id": "units/persons/emilio-treves",
+      "card": "knowledge/units/persons/emilio-treves.md",
+      "evidence": "knowledge/evidence/persons/emilio-treves.md"
+    },
+    {
+      "candidate_id": "luigi-bompard-person",
+      "slug": "luigi-bompard",
+      "type": "person",
+      "ku_id": "units/persons/luigi-bompard",
+      "card": "knowledge/units/persons/luigi-bompard.md",
+      "evidence": "knowledge/evidence/persons/luigi-bompard.md"
+    },
+    {
+      "candidate_id": "pietro-scoppetta-person",
+      "slug": "pietro-scoppetta",
+      "type": "person",
+      "ku_id": "units/persons/pietro-scoppetta",
+      "card": "knowledge/units/persons/pietro-scoppetta.md",
+      "evidence": "knowledge/evidence/persons/pietro-scoppetta.md"
+    },
+    {
+      "candidate_id": "ettore-ximenes-person",
+      "slug": "ettore-ximenes",
+      "type": "person",
+      "ku_id": "units/persons/ettore-ximenes",
+      "card": "knowledge/units/persons/ettore-ximenes.md",
+      "evidence": "knowledge/evidence/persons/ettore-ximenes.md"
+    },
+    {
+      "candidate_id": "la-tribuna-illustrata-publication",
+      "slug": "la-tribuna-illustrata",
+      "type": "publication",
+      "ku_id": "units/publications/la-tribuna-illustrata",
+      "card": "knowledge/units/publications/la-tribuna-illustrata.md",
+      "evidence": "knowledge/evidence/publications/la-tribuna-illustrata.md"
+    },
+    {
+      "candidate_id": "aleardo-terzi-person",
+      "slug": "aleardo-terzi",
+      "type": "person",
+      "ku_id": "units/persons/aleardo-terzi",
+      "card": "knowledge/units/persons/aleardo-terzi.md",
+      "evidence": "knowledge/evidence/persons/aleardo-terzi.md"
+    },
+    {
+      "candidate_id": "basilio-cascella-person",
+      "slug": "basilio-cascella",
+      "type": "person",
+      "ku_id": "units/persons/basilio-cascella",
+      "card": "knowledge/units/persons/basilio-cascella.md",
+      "evidence": "knowledge/evidence/persons/basilio-cascella.md"
+    },
+    {
+      "candidate_id": "la-domenica-del-corriere-publication",
+      "slug": "la-domenica-del-corriere",
+      "type": "publication",
+      "ku_id": "units/publications/la-domenica-del-corriere",
+      "card": "knowledge/units/publications/la-domenica-del-corriere.md",
+      "evidence": "knowledge/evidence/publications/la-domenica-del-corriere.md"
+    },
+    {
+      "candidate_id": "achille-beltrame-person",
+      "slug": "achille-beltrame",
+      "type": "person",
+      "ku_id": "units/persons/achille-beltrame",
+      "card": "knowledge/units/persons/achille-beltrame.md",
+      "evidence": "knowledge/evidence/persons/achille-beltrame.md"
+    },
+    {
+      "candidate_id": "viking-revival-style-term",
+      "slug": "viking-revival-style",
+      "type": "term",
+      "ku_id": "units/terms/viking-revival-style",
+      "card": "knowledge/units/terms/viking-revival-style.md",
+      "evidence": "knowledge/evidence/terms/viking-revival-style.md"
+    },
+    {
+      "candidate_id": "karelia-style-term",
+      "slug": "karelia-style",
+      "type": "term",
+      "ku_id": "units/terms/karelia-style",
+      "card": "knowledge/units/terms/karelia-style.md",
+      "evidence": "knowledge/evidence/terms/karelia-style.md"
+    },
+    {
+      "candidate_id": "kensavik-pine-chair-1900-work",
+      "slug": "kensavik-carved-pine-chair-1900",
+      "type": "work",
+      "ku_id": "units/works/kensavik-carved-pine-chair-1900",
+      "card": "knowledge/units/works/kensavik-carved-pine-chair-1900.md",
+      "evidence": "knowledge/evidence/works/kensavik-carved-pine-chair-1900.md"
+    },
+    {
+      "candidate_id": "nordic-exhibition-1888-event",
+      "slug": "nordic-industrial-agricultural-art-exhibition-1888",
+      "type": "event",
+      "ku_id": "units/events/nordic-industrial-agricultural-art-exhibition-1888",
+      "card": "knowledge/units/events/nordic-industrial-agricultural-art-exhibition-1888.md",
+      "evidence": "knowledge/evidence/events/nordic-industrial-agricultural-art-exhibition-1888.md"
+    },
+    {
+      "candidate_id": "martin-nyrop-person",
+      "slug": "martin-nyrop",
+      "type": "person",
+      "ku_id": "units/persons/martin-nyrop",
+      "card": "knowledge/units/persons/martin-nyrop.md",
+      "evidence": "knowledge/evidence/persons/martin-nyrop.md"
+    },
+    {
+      "candidate_id": "malling-hansen-person",
+      "slug": "malling-hansen",
+      "type": "person",
+      "ku_id": "units/persons/malling-hansen",
+      "card": "knowledge/units/persons/malling-hansen.md",
+      "evidence": "knowledge/evidence/persons/malling-hansen.md"
+    },
+    {
+      "candidate_id": "skrivekugle-work",
+      "slug": "skrivekugle",
+      "type": "work",
+      "ku_id": "units/works/skrivekugle",
+      "card": "knowledge/units/works/skrivekugle.md",
+      "evidence": "knowledge/evidence/works/skrivekugle.md"
+    },
+    {
+      "candidate_id": "hagafors-chair-factory-institution",
+      "slug": "hagafors-chair-factory",
+      "type": "institution",
+      "ku_id": "units/institutions/hagafors-chair-factory",
+      "card": "knowledge/units/institutions/hagafors-chair-factory.md",
+      "evidence": "knowledge/evidence/institutions/hagafors-chair-factory.md"
+    },
+    {
+      "candidate_id": "nassjo-chair-factory-institution",
+      "slug": "nassjo-chair-factory",
+      "type": "institution",
+      "ku_id": "units/institutions/nassjo-chair-factory",
+      "card": "knowledge/units/institutions/nassjo-chair-factory.md",
+      "evidence": "knowledge/evidence/institutions/nassjo-chair-factory.md"
+    },
+    {
+      "candidate_id": "fritz-hansen-company-institution",
+      "slug": "fritz-hansen-company",
+      "type": "institution",
+      "ku_id": "units/institutions/fritz-hansen-company",
+      "card": "knowledge/units/institutions/fritz-hansen-company.md",
+      "evidence": "knowledge/evidence/institutions/fritz-hansen-company.md"
+    },
+    {
+      "candidate_id": "kosta-institution",
+      "slug": "kosta",
+      "type": "institution",
+      "ku_id": "units/institutions/kosta",
+      "card": "knowledge/units/institutions/kosta.md",
+      "evidence": "knowledge/evidence/institutions/kosta.md"
+    },
+    {
+      "candidate_id": "reijmyre-glassworks-institution",
+      "slug": "reijmyre-glassworks",
+      "type": "institution",
+      "ku_id": "units/institutions/reijmyre-glassworks",
+      "card": "knowledge/units/institutions/reijmyre-glassworks.md",
+      "evidence": "knowledge/evidence/institutions/reijmyre-glassworks.md"
+    },
+    {
+      "candidate_id": "hadeland-glassworks-institution",
+      "slug": "hadeland-glassworks",
+      "type": "institution",
+      "ku_id": "units/institutions/hadeland-glassworks",
+      "card": "knowledge/units/institutions/hadeland-glassworks.md",
+      "evidence": "knowledge/evidence/institutions/hadeland-glassworks.md"
+    },
+    {
+      "candidate_id": "iittala-institution",
+      "slug": "iittala",
+      "type": "institution",
+      "ku_id": "units/institutions/iittala",
+      "card": "knowledge/units/institutions/iittala.md",
+      "evidence": "knowledge/evidence/institutions/iittala.md"
+    },
+    {
+      "candidate_id": "orrefors-institution",
+      "slug": "orrefors",
+      "type": "institution",
+      "ku_id": "units/institutions/orrefors",
+      "card": "knowledge/units/institutions/orrefors.md",
+      "evidence": "knowledge/evidence/institutions/orrefors.md"
+    },
+    {
+      "candidate_id": "rorstrand-institution",
+      "slug": "rorstrand",
+      "type": "institution",
+      "ku_id": "units/institutions/rorstrand",
+      "card": "knowledge/units/institutions/rorstrand.md",
+      "evidence": "knowledge/evidence/institutions/rorstrand.md"
+    },
+    {
+      "candidate_id": "royal-porcelain-copenhagen-institution",
+      "slug": "royal-porcelain-factory-copenhagen",
+      "type": "institution",
+      "ku_id": "units/institutions/royal-porcelain-factory-copenhagen",
+      "card": "knowledge/units/institutions/royal-porcelain-factory-copenhagen.md",
+      "evidence": "knowledge/evidence/institutions/royal-porcelain-factory-copenhagen.md"
+    },
+    {
+      "candidate_id": "gustavsberg-porcelain-institution",
+      "slug": "gustavsberg-porcelain-factory",
+      "type": "institution",
+      "ku_id": "units/institutions/gustavsberg-porcelain-factory",
+      "card": "knowledge/units/institutions/gustavsberg-porcelain-factory.md",
+      "evidence": "knowledge/evidence/institutions/gustavsberg-porcelain-factory.md"
+    },
+    {
+      "candidate_id": "bing-grondahl-institution",
+      "slug": "bing-grondahl",
+      "type": "institution",
+      "ku_id": "units/institutions/bing-grondahl",
+      "card": "knowledge/units/institutions/bing-grondahl.md",
+      "evidence": "knowledge/evidence/institutions/bing-grondahl.md"
+    },
+    {
+      "candidate_id": "arabia-porcelain-institution",
+      "slug": "arabia-porcelain-factory",
+      "type": "institution",
+      "ku_id": "units/institutions/arabia-porcelain-factory",
+      "card": "knowledge/units/institutions/arabia-porcelain-factory.md",
+      "evidence": "knowledge/evidence/institutions/arabia-porcelain-factory.md"
+    },
+    {
+      "candidate_id": "arabia-vase-1902-work",
+      "slug": "arabia-decorative-vase-1902",
+      "type": "work",
+      "ku_id": "units/works/arabia-decorative-vase-1902",
+      "card": "knowledge/units/works/arabia-decorative-vase-1902.md",
+      "evidence": "knowledge/evidence/works/arabia-decorative-vase-1902.md"
+    },
+    {
+      "candidate_id": "fiskars-institution",
+      "slug": "fiskars",
+      "type": "institution",
+      "ku_id": "units/institutions/fiskars",
+      "card": "knowledge/units/institutions/fiskars.md",
+      "evidence": "knowledge/evidence/institutions/fiskars.md"
+    },
+    {
+      "candidate_id": "lars-magnus-ericsson-person",
+      "slug": "lars-magnus-ericsson",
+      "type": "person",
+      "ku_id": "units/persons/lars-magnus-ericsson",
+      "card": "knowledge/units/persons/lars-magnus-ericsson.md",
+      "evidence": "knowledge/evidence/persons/lars-magnus-ericsson.md"
+    },
+    {
+      "candidate_id": "lm-ericsson-company-institution",
+      "slug": "lm-ericsson-company",
+      "type": "institution",
+      "ku_id": "units/institutions/lm-ericsson-company",
+      "card": "knowledge/units/institutions/lm-ericsson-company.md",
+      "evidence": "knowledge/evidence/institutions/lm-ericsson-company.md"
+    },
+    {
+      "candidate_id": "ericsson-telephone-1893-work",
+      "slug": "ericsson-telephone-1893",
+      "type": "work",
+      "ku_id": "units/works/ericsson-telephone-1893",
+      "card": "knowledge/units/works/ericsson-telephone-1893.md",
+      "evidence": "knowledge/evidence/works/ericsson-telephone-1893.md"
+    },
+    {
+      "candidate_id": "philiki-etaireia-institution",
+      "slug": "philiki-etaireia",
+      "type": "institution",
+      "ku_id": "units/institutions/philiki-etaireia",
+      "card": "knowledge/units/institutions/philiki-etaireia.md",
+      "evidence": "knowledge/evidence/institutions/philiki-etaireia.md"
+    },
+    {
+      "candidate_id": "otto-von-wittelsbach-person",
+      "slug": "otto-von-wittelsbach",
+      "type": "person",
+      "ku_id": "units/persons/otto-von-wittelsbach",
+      "card": "knowledge/units/persons/otto-von-wittelsbach.md",
+      "evidence": "knowledge/evidence/persons/otto-von-wittelsbach.md"
+    },
+    {
+      "candidate_id": "ioannis-kolettis-person",
+      "slug": "ioannis-kolettis",
+      "type": "person",
+      "ku_id": "units/persons/ioannis-kolettis",
+      "card": "knowledge/units/persons/ioannis-kolettis.md",
+      "evidence": "knowledge/evidence/persons/ioannis-kolettis.md"
+    },
+    {
+      "candidate_id": "megali-idea-term",
+      "slug": "megali-idea",
+      "type": "term",
+      "ku_id": "units/terms/megali-idea",
+      "card": "knowledge/units/terms/megali-idea.md",
+      "evidence": "knowledge/evidence/terms/megali-idea.md"
+    },
+    {
+      "candidate_id": "kharilaos-trikoupis-person",
+      "slug": "kharilaos-trikoupis",
+      "type": "person",
+      "ku_id": "units/persons/kharilaos-trikoupis",
+      "card": "knowledge/units/persons/kharilaos-trikoupis.md",
+      "evidence": "knowledge/evidence/persons/kharilaos-trikoupis.md"
+    },
+    {
+      "candidate_id": "artemis-yagou-person",
+      "slug": "artemis-yagou",
+      "type": "person",
+      "ku_id": "units/persons/artemis-yagou",
+      "card": "knowledge/units/persons/artemis-yagou.md",
+      "evidence": "knowledge/evidence/persons/artemis-yagou.md"
+    },
+    {
+      "candidate_id": "athens-school-of-arts-institution",
+      "slug": "athens-school-of-arts",
+      "type": "institution",
+      "ku_id": "units/institutions/athens-school-of-arts",
+      "card": "knowledge/units/institutions/athens-school-of-arts.md",
+      "evidence": "knowledge/evidence/institutions/athens-school-of-arts.md"
+    },
+    {
+      "candidate_id": "greek-pavilion-1851-event",
+      "slug": "greek-pavilion-1851",
+      "type": "event",
+      "ku_id": "units/events/greek-pavilion-1851",
+      "card": "knowledge/units/events/greek-pavilion-1851.md",
+      "evidence": "knowledge/evidence/events/greek-pavilion-1851.md"
+    },
+    {
+      "candidate_id": "reverend-agathangelos-person",
+      "slug": "reverend-agathangelos",
+      "type": "person",
+      "ku_id": "units/persons/reverend-agathangelos",
+      "card": "knowledge/units/persons/reverend-agathangelos.md",
+      "evidence": "knowledge/evidence/persons/reverend-agathangelos.md"
+    },
+    {
+      "candidate_id": "olympia-national-exhibitions-event",
+      "slug": "olympia-national-exhibitions",
+      "type": "event",
+      "ku_id": "units/events/olympia-national-exhibitions",
+      "card": "knowledge/units/events/olympia-national-exhibitions.md",
+      "evidence": "knowledge/evidence/events/olympia-national-exhibitions.md"
+    },
+    {
+      "candidate_id": "ambroise-firmin-didot-person",
+      "slug": "ambroise-firmin-didot",
+      "type": "person",
+      "ku_id": "units/persons/ambroise-firmin-didot",
+      "card": "knowledge/units/persons/ambroise-firmin-didot.md",
+      "evidence": "knowledge/evidence/persons/ambroise-firmin-didot.md"
+    },
+    {
+      "candidate_id": "didot-greek-typeface-1805-work",
+      "slug": "didot-greek-typeface-1805",
+      "type": "work",
+      "ku_id": "units/works/didot-greek-typeface-1805",
+      "card": "knowledge/units/works/didot-greek-typeface-1805.md",
+      "evidence": "knowledge/evidence/works/didot-greek-typeface-1805.md"
+    },
+    {
+      "candidate_id": "gerry-leonidas-person",
+      "slug": "gerry-leonidas",
+      "type": "person",
+      "ku_id": "units/persons/gerry-leonidas",
+      "card": "knowledge/units/persons/gerry-leonidas.md",
+      "evidence": "knowledge/evidence/persons/gerry-leonidas.md"
+    },
+    {
+      "candidate_id": "ephemeris-publication",
+      "slug": "ephemeris",
+      "type": "publication",
+      "ku_id": "units/publications/ephemeris",
+      "card": "knowledge/units/publications/ephemeris.md",
+      "evidence": "knowledge/evidence/publications/ephemeris.md"
+    },
+    {
+      "candidate_id": "hermes-the-scholar-publication",
+      "slug": "hermes-the-scholar",
+      "type": "publication",
+      "ku_id": "units/publications/hermes-the-scholar",
+      "card": "knowledge/units/publications/hermes-the-scholar.md",
+      "evidence": "knowledge/evidence/publications/hermes-the-scholar.md"
+    },
+    {
+      "candidate_id": "salpinx-hellenike-publication",
+      "slug": "salpinx-hellenike",
+      "type": "publication",
+      "ku_id": "units/publications/salpinx-hellenike",
+      "card": "knowledge/units/publications/salpinx-hellenike.md",
+      "evidence": "knowledge/evidence/publications/salpinx-hellenike.md"
+    },
+    {
+      "candidate_id": "hellenikos-tachydromos-publication",
+      "slug": "hellenikos-tachydromos",
+      "type": "publication",
+      "ku_id": "units/publications/hellenikos-tachydromos",
+      "card": "knowledge/units/publications/hellenikos-tachydromos.md",
+      "evidence": "knowledge/evidence/publications/hellenikos-tachydromos.md"
+    },
+    {
+      "candidate_id": "maria-nicholas-person",
+      "slug": "maria-nicholas",
+      "type": "person",
+      "ku_id": "units/persons/maria-nicholas",
+      "card": "knowledge/units/persons/maria-nicholas.md",
+      "evidence": "knowledge/evidence/persons/maria-nicholas.md"
+    },
+    {
+      "candidate_id": "auge-newspaper-publication",
+      "slug": "auge-newspaper",
+      "type": "publication",
+      "ku_id": "units/publications/auge-newspaper",
+      "card": "knowledge/units/publications/auge-newspaper.md",
+      "evidence": "knowledge/evidence/publications/auge-newspaper.md"
+    },
+    {
+      "candidate_id": "klimis-mastoridis-person",
+      "slug": "klimis-mastoridis",
+      "type": "person",
+      "ku_id": "units/persons/klimis-mastoridis",
+      "card": "knowledge/units/persons/klimis-mastoridis.md",
+      "evidence": "knowledge/evidence/persons/klimis-mastoridis.md"
+    },
+    {
+      "candidate_id": "emergence-of-industrial-societies-cipolla-publication",
+      "slug": "emergence-of-industrial-societies-cipolla",
+      "type": "publication",
+      "ku_id": "units/publications/emergence-of-industrial-societies-cipolla",
+      "card": "knowledge/units/publications/emergence-of-industrial-societies-cipolla.md",
+      "evidence": "knowledge/evidence/publications/emergence-of-industrial-societies-cipolla.md"
+    },
+    {
+      "candidate_id": "book-typography-day-1966-publication",
+      "slug": "book-typography-day-1966",
+      "type": "publication",
+      "ku_id": "units/publications/book-typography-day-1966",
+      "card": "knowledge/units/publications/book-typography-day-1966.md",
+      "evidence": "knowledge/evidence/publications/book-typography-day-1966.md"
+    },
+    {
+      "candidate_id": "the-poster-in-history-gallo-publication",
+      "slug": "the-poster-in-history-gallo",
+      "type": "publication",
+      "ku_id": "units/publications/the-poster-in-history-gallo",
+      "card": "knowledge/units/publications/the-poster-in-history-gallo.md",
+      "evidence": "knowledge/evidence/publications/the-poster-in-history-gallo.md"
+    },
+    {
+      "candidate_id": "ephemeral-vistas-greenhalgh-publication",
+      "slug": "ephemeral-vistas-greenhalgh",
+      "type": "publication",
+      "ku_id": "units/publications/ephemeral-vistas-greenhalgh",
+      "card": "knowledge/units/publications/ephemeral-vistas-greenhalgh.md",
+      "evidence": "knowledge/evidence/publications/ephemeral-vistas-greenhalgh.md"
+    },
+    {
+      "candidate_id": "history-of-industrial-design-1851-1918-publication",
+      "slug": "history-of-industrial-design-1851-1918",
+      "type": "publication",
+      "ku_id": "units/publications/history-of-industrial-design-1851-1918",
+      "card": "knowledge/units/publications/history-of-industrial-design-1851-1918.md",
+      "evidence": "knowledge/evidence/publications/history-of-industrial-design-1851-1918.md"
+    },
+    {
+      "candidate_id": "a-history-of-graphic-design-meggs-publication",
+      "slug": "a-history-of-graphic-design-meggs",
+      "type": "publication",
+      "ku_id": "units/publications/a-history-of-graphic-design-meggs",
+      "card": "knowledge/units/publications/a-history-of-graphic-design-meggs.md",
+      "evidence": "knowledge/evidence/publications/a-history-of-graphic-design-meggs.md"
+    },
+    {
+      "candidate_id": "railways-economic-development-western-europe-publication",
+      "slug": "railways-economic-development-western-europe",
+      "type": "publication",
+      "ku_id": "units/publications/railways-economic-development-western-europe",
+      "card": "knowledge/units/publications/railways-economic-development-western-europe.md",
+      "evidence": "knowledge/evidence/publications/railways-economic-development-western-europe.md"
+    },
+    {
+      "candidate_id": "the-poster-weill-publication",
+      "slug": "the-poster-weill",
+      "type": "publication",
+      "ku_id": "units/publications/the-poster-weill",
+      "card": "knowledge/units/publications/the-poster-weill.md",
+      "evidence": "knowledge/evidence/publications/the-poster-weill.md"
+    },
+    {
+      "candidate_id": "schneider-et-cie-dangio-publication",
+      "slug": "schneider-et-cie-dangio",
+      "type": "publication",
+      "ku_id": "units/publications/schneider-et-cie-dangio",
+      "card": "knowledge/units/publications/schneider-et-cie-dangio.md",
+      "evidence": "knowledge/evidence/publications/schneider-et-cie-dangio.md"
+    },
+    {
+      "candidate_id": "the-house-of-krupp-batty-publication",
+      "slug": "the-house-of-krupp-batty",
+      "type": "publication",
+      "ku_id": "units/publications/the-house-of-krupp-batty",
+      "card": "knowledge/units/publications/the-house-of-krupp-batty.md",
+      "evidence": "knowledge/evidence/publications/the-house-of-krupp-batty.md"
+    },
+    {
+      "candidate_id": "design-in-germany-1870-1918-publication",
+      "slug": "design-in-germany-1870-1918",
+      "type": "publication",
+      "ku_id": "units/publications/design-in-germany-1870-1918",
+      "card": "knowledge/units/publications/design-in-germany-1870-1918.md",
+      "evidence": "knowledge/evidence/publications/design-in-germany-1870-1918.md"
+    },
+    {
+      "candidate_id": "rise-of-popular-antimodernism-germany-publication",
+      "slug": "rise-of-popular-antimodernism-germany",
+      "type": "publication",
+      "ku_id": "units/publications/rise-of-popular-antimodernism-germany",
+      "card": "knowledge/units/publications/rise-of-popular-antimodernism-germany.md",
+      "evidence": "knowledge/evidence/publications/rise-of-popular-antimodernism-germany.md"
+    },
+    {
+      "candidate_id": "thonet-150-years-of-furniture-publication",
+      "slug": "thonet-150-years-of-furniture",
+      "type": "publication",
+      "ku_id": "units/publications/thonet-150-years-of-furniture",
+      "card": "knowledge/units/publications/thonet-150-years-of-furniture.md",
+      "evidence": "knowledge/evidence/publications/thonet-150-years-of-furniture.md"
+    },
+    {
+      "candidate_id": "il-disegno-del-prodotto-industriale-publication",
+      "slug": "il-disegno-del-prodotto-industriale",
+      "type": "publication",
+      "ku_id": "units/publications/il-disegno-del-prodotto-industriale",
+      "card": "knowledge/units/publications/il-disegno-del-prodotto-industriale.md",
+      "evidence": "knowledge/evidence/publications/il-disegno-del-prodotto-industriale.md"
+    },
+    {
+      "candidate_id": "italian-design-1870-to-the-present-publication",
+      "slug": "italian-design-1870-to-the-present",
+      "type": "publication",
+      "ku_id": "units/publications/italian-design-1870-to-the-present",
+      "card": "knowledge/units/publications/italian-design-1870-to-the-present.md",
+      "evidence": "knowledge/evidence/publications/italian-design-1870-to-the-present.md"
+    },
+    {
+      "candidate_id": "a-concise-history-of-greece-clogg-publication",
+      "slug": "a-concise-history-of-greece-clogg",
+      "type": "publication",
+      "ku_id": "units/publications/a-concise-history-of-greece-clogg",
+      "card": "knowledge/units/publications/a-concise-history-of-greece-clogg.md",
+      "evidence": "knowledge/evidence/publications/a-concise-history-of-greece-clogg.md"
+    },
+    {
+      "candidate_id": "fragile-innovation-yagou-publication",
+      "slug": "fragile-innovation-yagou",
+      "type": "publication",
+      "ku_id": "units/publications/fragile-innovation-yagou",
+      "card": "knowledge/units/publications/fragile-innovation-yagou.md",
+      "evidence": "knowledge/evidence/publications/fragile-innovation-yagou.md"
+    },
+    {
+      "candidate_id": "innovation-in-an-industrial-late-comer-publication",
+      "slug": "innovation-in-an-industrial-late-comer",
+      "type": "publication",
+      "ku_id": "units/publications/innovation-in-an-industrial-late-comer",
+      "card": "knowledge/units/publications/innovation-in-an-industrial-late-comer.md",
+      "evidence": "knowledge/evidence/publications/innovation-in-an-industrial-late-comer.md"
+    },
+    {
+      "candidate_id": "a-primer-on-greek-type-design-publication",
+      "slug": "a-primer-on-greek-type-design",
+      "type": "publication",
+      "ku_id": "units/publications/a-primer-on-greek-type-design",
+      "card": "knowledge/units/publications/a-primer-on-greek-type-design.md",
+      "evidence": "knowledge/evidence/publications/a-primer-on-greek-type-design.md"
+    },
+    {
+      "candidate_id": "the-poster-as-art-collins-publication",
+      "slug": "the-poster-as-art-collins",
+      "type": "publication",
+      "ku_id": "units/publications/the-poster-as-art-collins",
+      "card": "knowledge/units/publications/the-poster-as-art-collins.md",
+      "evidence": "knowledge/evidence/publications/the-poster-as-art-collins.md"
+    },
+    {
+      "candidate_id": "the-design-prototype-as-artistic-boundary-publication",
+      "slug": "the-design-prototype-as-artistic-boundary",
+      "type": "publication",
+      "ku_id": "units/publications/the-design-prototype-as-artistic-boundary",
+      "card": "knowledge/units/publications/the-design-prototype-as-artistic-boundary.md",
+      "evidence": "knowledge/evidence/publications/the-design-prototype-as-artistic-boundary.md"
+    },
+    {
+      "candidate_id": "a-history-of-twentieth-century-greek-advertising-publication",
+      "slug": "a-history-of-twentieth-century-greek-advertising",
+      "type": "publication",
+      "ku_id": "units/publications/a-history-of-twentieth-century-greek-advertising",
+      "card": "knowledge/units/publications/a-history-of-twentieth-century-greek-advertising.md",
+      "evidence": "knowledge/evidence/publications/a-history-of-twentieth-century-greek-advertising.md"
+    },
+    {
+      "candidate_id": "greek-font-society-website-publication",
+      "slug": "greek-font-society-website",
+      "type": "publication",
+      "ku_id": "units/publications/greek-font-society-website",
+      "card": "knowledge/units/publications/greek-font-society-website.md",
+      "evidence": "knowledge/evidence/publications/greek-font-society-website.md"
+    }
+  ]
+}

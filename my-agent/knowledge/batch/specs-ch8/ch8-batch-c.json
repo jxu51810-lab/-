@@ -1,0 +1,1021 @@
+{
+  "batch": "ch8-C",
+  "cards": [
+    {
+      "slug": "cabinet-making",
+      "candidate_id": "cabinet-making-procedure",
+      "type": "procedure",
+      "title": "橱柜制造（家具工坊的生产与培训）",
+      "name_en": "Cabinet-making",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L56、L66、L68",
+      "location": "第8章，`## · 起源于英国`，家具业段",
+      "sentence_summary": "家具工坊以「师傅—熟练工人—学徒」模式培训，行会衰落使提拔权从专业组织转到公司老板手中；大型工坊能承接从窗帘到整幢房屋陈设的订单。",
+      "description_zh": "橱柜制造在源文中是家具业的核心工种，也是观察生产组织的窗口。18 世纪行会地位衰落，家具工坊开始推行自己的专业标准与培训项目，方式大体沿用早期行会的「师傅—熟练工人—学徒」模式，但职位提拔权从专业组织转移到公司老板手中。生产组织形态有三类：卖给批发商或零售商、直接面向大众市场直销、以及规模较大且招揽各类工匠（橱柜制造、室内装潢、雕刻、镀金、制镜）的工坊；后者可承接从窗帘到整幢房屋陈设的订单，塞登报告称某知名公司雇员达 400 人。乡村木匠则综合多种技能完成制作。[S1，L56、L66、L68]",
+      "description_en": "Cabinet-making is the core trade through which the source examines workshop organisation. With guilds declining in the eighteenth century, workshops set their own standards and training, keeping the master–journeyman–apprentice pattern but moving the power of promotion to the employer. Three arrangements appear: selling to wholesalers or retailers, direct sale to the public, and large workshops employing many trades that could fit out anything from curtains to a whole house; one firm was reported at 400 employees.",
+      "source_context": "在讲完发明家与工程师之后，转向「为消费市场生产物件的工匠」这一条线。",
+      "gaps": "源文未给工资、工时、学徒年限、工坊数量与设备；「塞登」只作为报告者出现，无身份说明。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "橱柜制造及相关的室内装潢、雕刻、镀金、制镜",
+          "span": "L66",
+          "claim": "源文列出大型工坊承接的工种。",
+          "scope": "source_claim",
+          "quote": "如橱柜制造、室内装潢、雕刻、镀金和制镜等"
+        },
+        {
+          "name": "roles",
+          "value": "师傅—熟练工人—学徒",
+          "span": "L56",
+          "claim": "源文给出培训的三级结构。",
+          "scope": "source_claim",
+          "quote": "“师傅—熟练工人—学徒”模式"
+        },
+        {
+          "name": "quality_checks",
+          "value": "行会衰落，工坊推行自己的专业标准与培训项目",
+          "span": "L56",
+          "claim": "源文给出标准来源的转移。",
+          "scope": "source_claim",
+          "quote": "家具工坊开始有能力推行自己的专业标准和培训项目"
+        },
+        {
+          "name": "historical_context",
+          "value": "某知名大型公司雇员 400 人（塞登报告）",
+          "span": "L66",
+          "claim": "源文给出具体规模与报告者。",
+          "scope": "source_claim",
+          "quote": "他在报告中称该公司雇员有400人之多"
+        },
+        {
+          "name": "step_attribution",
+          "value": "乡村木匠综合多种技能，兼木工、细木工、橱柜制作工、木雕工",
+          "span": "L66",
+          "claim": "源文引《国富论》描述乡村工匠。",
+          "scope": "source_claim",
+          "quote": "不仅仅是木工，还是细木工、橱柜制作工，甚至是木雕工"
+        }
+      ]
+    },
+    {
+      "slug": "william-kent",
+      "candidate_id": "william-kent-person",
+      "type": "person",
+      "title": "威廉·肯特",
+      "name_en": "William Kent",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L70",
+      "location": "第8章，`## · 起源于英国`，家具风格段",
+      "sentence_summary": "肯特（1685—1748）为伯灵顿伯爵服务的建筑师，引进早期新古典主义风格家具，但混入巴洛克装饰品味，未能广泛传播。",
+      "description_zh": "威廉·肯特（William Kent，1685—1748 年）是为伯灵顿伯爵（Earl of Burlington）服务的建筑师。他引进了一种早期新古典主义风格的家具，但把自己欣赏的巴洛克装饰风格品味融入其中，源文判定这种混搭风格「没能获得广泛传播和应用」。[S1，L70]",
+      "description_en": "William Kent (1685–1748), architect to the Earl of Burlington, introduced an early Neo-Classical furniture, but mixed in the Baroque ornament he admired; the source judges that this hybrid did not spread widely.",
+      "source_context": "作为新古典主义家具的第一个英国例子出现，用来反衬亚当兄弟的「更为清新且精致」。",
+      "gaps": "源文未给其具体作品名、服务年限与建筑项目。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "William Kent",
+          "span": "L70",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "威廉·肯特（William Kent, 1685—1748 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1685—1748 年",
+          "span": "L70",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "William Kent, 1685—1748 年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L70",
+          "claim": "源文给出职业。",
+          "scope": "source_claim",
+          "quote": "为伯灵顿伯爵（Earl of Burlington）服务的建筑师威廉·肯特"
+        },
+        {
+          "name": "major_contributions",
+          "value": "引进早期新古典主义风格家具，混入巴洛克装饰",
+          "span": "L70",
+          "claim": "源文给出风格特征。",
+          "scope": "source_claim",
+          "quote": "引进了一种早期新古典主义风格的家具"
+        },
+        {
+          "name": "influences",
+          "value": "混搭风格未获广泛传播和应用",
+          "span": "L70",
+          "claim": "源文的评价。",
+          "scope": "interpretive_claim",
+          "quote": "这种混搭的风格没能获得广泛传播和应用"
+        }
+      ]
+    },
+    {
+      "slug": "neo-classicism",
+      "candidate_id": "neo-classicism-term",
+      "type": "term",
+      "title": "新古典主义风格",
+      "name_en": "Neo-Classicism",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L70、L72、L76",
+      "location": "第8章，`## · 起源于英国`，家具风格段",
+      "sentence_summary": "新古典主义是 18 至 19 世纪早期最流行的家具风格，由亚当兄弟引入更清新精致的版本并被中产阶级市场接受。",
+      "description_zh": "新古典主义风格（Neo-Classicism）是源文所述 18 至 19 世纪早期「形式多样且不拘一格」的家具风格中最流行的一种。它的英国版本有两条线：肯特的早期新古典主义混入巴洛克装饰，未获广泛传播；罗伯特·亚当与詹姆斯·亚当引入「更为清新且精致」的版本，随后被中产阶级市场逐步接受并广泛应用。亚当在罗马寻求「真正古迹的坚实基础之上」培养品位，回英后融合罗马考古、法国饰品与意大利文艺复兴装饰而创建该风格。源文另指出，除亚当兄弟严格遵循古典形式外，历史对家居设计的主要影响是「风格混杂」产品的出现。[S1，L70、L72、L76]",
+      "description_en": "Neo-Classicism is the most popular of the varied furniture styles of the late eighteenth and early nineteenth centuries. Kent's early version mixed Baroque ornament and did not spread; Robert and James Adam introduced a fresher, more refined version that the middle-class market adopted. Adam formed his taste on 'the solid foundation of the true antique' in Rome and fused Roman archaeology, French ornament and Italian Renaissance decoration.",
+      "source_context": "家具段的中心概念，后面哥特式与中国风都相对它定位。",
+      "gaps": "源文未给该风格的构图法则、母题清单与断代细分；与法国路易十六风格的关系也未展开。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Neo-Classicism",
+          "span": "L70",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "新古典主义风格（Neo-Classicism）"
+        },
+        {
+          "name": "definition",
+          "value": "以古典形式为据、清新精致的家具与装饰风格",
+          "span": "L70",
+          "claim": "源文以「更为清新且精致」界定亚当版本。",
+          "scope": "source_claim",
+          "quote": "引入了一种更为清新且精致的新古典主义风格"
+        },
+        {
+          "name": "proposed_by",
+          "value": "罗伯特·亚当与詹姆斯·亚当",
+          "span": "L72",
+          "claim": "源文把创建归给亚当，并说明其素材来源。",
+          "scope": "source_claim",
+          "quote": "他融合了自己对罗马考古、法国饰品和意大利文艺复兴装饰的综合，创建了新古典主义风格"
+        },
+        {
+          "name": "historical_context",
+          "value": "被中产阶级市场逐步接受并广泛应用",
+          "span": "L70",
+          "claim": "源文给出接受过程。",
+          "scope": "source_claim",
+          "quote": "随后被中产阶级市场逐步接受并得到广泛应用"
+        },
+        {
+          "name": "distinctions",
+          "value": "与哥特式、洛可可式并列为 18 世纪主要风格；混搭产品同时存在",
+          "span": "L76",
+          "claim": "源文并列三种风格并指出混杂现象。",
+          "scope": "source_claim",
+          "quote": "18世纪其他欧洲家具设计和装饰风格主要是洛可可式和哥特式"
+        }
+      ]
+    },
+    {
+      "slug": "robert-adam",
+      "candidate_id": "robert-adam-person",
+      "type": "person",
+      "title": "罗伯特·亚当",
+      "name_en": "Robert Adam",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L70、L72、L74、L124",
+      "location": "第8章，`## · 起源于英国`，家具风格段",
+      "sentence_summary": "亚当（1728—1792）是建筑师兼室内与家具设计者，创建英国新古典主义风格，主持塞昂宫与奥斯特利庄园，其内饰特点是细节统一于整体框架。",
+      "description_zh": "罗伯特·亚当（Robert Adam，1728—1792 年）与兄弟詹姆斯（1732—1794 年）引入英国新古典主义风格的「更为清新且精致」版本。他同时设计家具和陶器，把人文知识带入工艺；游历欧洲后在罗马以「真正古迹的坚实基础之上」培养品位，18 世纪 60 年代返英后融合罗马考古、法国饰品与意大利文艺复兴装饰，创建新古典主义风格。作为新晋富人阶层的室内装饰设计师，他操刀塞昂宫（Syon House）与奥斯特利庄园（Osterley Park），空间开阔通风，陈设古典雕塑复制品与自己设计的家具；其内饰的标志性特点是「即便最细微的细节也都统一于整体设计框架之中」。他亦曾为威治伍德的装饰器皿制作模型。[S1，L70、L72、L74、L124]",
+      "description_en": "Robert Adam (1728–1792), with his brother James, introduced the fresher Neo-Classical manner in Britain. Designing furniture and pottery as well as interiors, he formed his taste in Rome on 'the solid foundation of the true antique', and after returning in the 1760s fused Roman archaeology, French ornament and Italian Renaissance decoration. He remodelled Syon House and Osterley Park, and his hallmark was that even the smallest detail was unified within the whole design.",
+      "source_context": "在英国家具段出现三次：风格创建者、室内项目主持者、威治伍德的模型提供者。",
+      "gaps": "源文未给其教育年表、游历年份、事务所规模与著作；「统一于整体设计框架」是评价性表述。",
+      "confidence": "medium",
+      "relations_note": "源文写有「他 另外雇用了一批艺术模具设计师」以及「为威治伍德的装饰器皿制作模型」，属委托／受雇语义；`commission` 的 domain 为 person、range 到 work/publication，此处对象是器类与模型，range 撑不住，登记为谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Robert Adam",
+          "span": "L70",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "罗伯特·亚当（Robert Adam, 1728—1792年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1728—1792 年",
+          "span": "L70",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Robert Adam, 1728—1792年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师、室内装饰设计师、家具与陶器设计者",
+          "span": "L72",
+          "claim": "源文并列其设计范围。",
+          "scope": "source_claim",
+          "quote": "亚当同时也设计家具和陶器"
+        },
+        {
+          "name": "major_contributions",
+          "value": "融合罗马考古、法国饰品与意大利文艺复兴装饰，创建新古典主义风格",
+          "span": "L72",
+          "claim": "源文给出风格来源与创建行为。",
+          "scope": "source_claim",
+          "quote": "创建了新古典主义风格"
+        },
+        {
+          "name": "representative_works",
+          "value": "塞昂宫（Syon House）、奥斯特利庄园（Osterley Park）",
+          "span": "L74",
+          "claim": "源文点名两处项目。",
+          "scope": "source_claim",
+          "quote": "亚当操刀了如塞昂宫（Syon House）和奥斯特利庄园（Osterley Park）的项目"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "最细微的细节也统一于整体设计框架",
+          "span": "L74",
+          "claim": "源文给出其标志性特点。",
+          "scope": "source_claim",
+          "quote": "即便是最细微的细节也都统一于整体设计框架之中"
+        }
+      ]
+    },
+    {
+      "slug": "syon-house",
+      "candidate_id": "syon-house-work",
+      "type": "work",
+      "title": "塞昂宫",
+      "name_en": "Syon House",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L74",
+      "location": "第8章，`## · 起源于英国`，亚当段",
+      "sentence_summary": "塞昂宫是亚当操刀的室内项目之一，与奥斯特利庄园并列，体现其开阔通风的布局与古典雕塑复制品的陈设。",
+      "description_zh": "塞昂宫（Syon House）是源文所列罗伯特·亚当操刀的两个室内项目之一（另一处为奥斯特利庄园）。源文对其描述是：空间布局开阔、通风良好，其中安置古典雕塑的复制品与亚当自己设计的新古典主义风格家具。源文未给建造年代、业主与房间清单。[S1，L74]",
+      "description_en": "Syon House is one of the two interiors the source names as Adam's projects. It is described as open and well ventilated, furnished with casts of classical sculpture and Adam's own Neo-Classical furniture. No dates, patron or room list is given.",
+      "source_context": "作为亚当室内设计的例证出现，与奥斯特利庄园并列。",
+      "gaps": "无建造/改造年代、业主、房间名与图版；彩图 19 未在 Markdown 中转录。",
+      "confidence": "low",
+      "relations_note": "源文写「亚当操刀了……项目」，属设计者—作品语义（`creation`，person → work）；建边时逐条判读，「操刀」是否为创作动词须谨慎，本卡不预判。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Syon House",
+          "span": "L74",
+          "claim": "源文给出英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "塞昂宫（Syon House）"
+        },
+        {
+          "name": "visual_features",
+          "value": "空间开阔通风，陈设古典雕塑复制品与亚当设计的新古典主义家具",
+          "span": "L74",
+          "claim": "源文给出室内特征。",
+          "scope": "source_claim",
+          "quote": "他的空间布局开阔，通风良好，并在其中安置好古典雕塑的复制品和自己设计的新古典主义风格家具"
+        }
+      ]
+    },
+    {
+      "slug": "osterley-park",
+      "candidate_id": "osterley-park-work",
+      "type": "work",
+      "title": "奥斯特利庄园",
+      "name_en": "Osterley Park",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L74",
+      "location": "第8章，`## · 起源于英国`，亚当段",
+      "sentence_summary": "奥斯特利庄园与塞昂宫并列，是亚当操刀的室内项目之一，同样以古典雕塑复制品与自design家具陈设。",
+      "description_zh": "奥斯特利庄园（Osterley Park）是源文所列罗伯特·亚当操刀的两个室内项目之一（另一处为塞昂宫）。源文只以它与塞昂宫并列的方式给出，未单独描述其空间、业主与年代。[S1，L74]",
+      "description_en": "Osterley Park is named alongside Syon House as one of Adam's two interiors. The source offers no separate description of its spaces, patron or dates.",
+      "source_context": "与塞昂宫并列，作为亚当室内实践的两个例证。",
+      "gaps": "除名称外无任何独立信息；不得据通史补写其伊丽莎白式核心或罗伯特·亚当的改造年代。",
+      "confidence": "low",
+      "relations_note": "同上，设计者—作品语义，建边时再判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Osterley Park",
+          "span": "L74",
+          "claim": "源文给出英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "奥斯特利庄园（Osterley Park）"
+        }
+      ]
+    },
+    {
+      "slug": "waverly",
+      "candidate_id": "waverly-work",
+      "type": "work",
+      "title": "威弗利",
+      "name_en": "Waverly",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L76",
+      "location": "第8章，`## · 起源于英国`，哥特式风格段",
+      "sentence_summary": "《威弗利》是沃特·斯科特爵士的历史小说，源文把它写作哥特式风格兴起的源头。",
+      "description_zh": "《威弗利》（Waverly）是沃特·斯科特爵士（Sir Walter Scott）的历史小说。源文把哥特式风格的兴起归源于此：哥特式家具大都借鉴高耸的哥特式教堂装饰，而这种风格被「不恰当地」应用到椅子、桌子和其他家具上。[S1，L76]",
+      "description_en": "Waverly is Sir Walter Scott's historical novel, which the source presents as the origin of the Gothic Revival: Gothic furniture borrowed from the tall Gothic church, and that vocabulary was, in the source's words, inappropriately applied to chairs, tables and other furniture.",
+      "source_context": "在讲家具风格的「历史素材」时出现，与「中国风」并列。",
+      "gaps": "源文未给出版年（1814）、作者生卒年与小说内容；书名拼作 Waverly（通行为 Waverley）。",
+      "confidence": "low",
+      "relations_note": "作者→小说，`creation` 可承接形状；建边时判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Waverly",
+          "span": "L76",
+          "claim": "源文给出英文名（拼作 Waverly）。",
+          "scope": "bibliographic_fact",
+          "quote": "历史小说《威弗利》（Waverly）"
+        },
+        {
+          "name": "cultural_context",
+          "value": "被源文写作哥特式风格兴起的源头",
+          "span": "L76",
+          "claim": "源文给出因果判断。",
+          "scope": "source_claim",
+          "quote": "哥特式风格的兴起源于沃特·斯科特爵士的历史小说《威弗利》（Waverly）"
+        }
+      ]
+    },
+    {
+      "slug": "chinoiserie",
+      "candidate_id": "chinoiserie-term",
+      "type": "term",
+      "title": "中国风",
+      "name_en": "Chinoiserie",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L78",
+      "location": "第8章，`## · 起源于英国`，家具风格段",
+      "sentence_summary": "「中国风」是把中国生活或建筑元素与龙图像简单套用在沉重英式家具上的装饰趣味，与真实中国关系不大。",
+      "description_zh": "「中国风」（Chinoiserie）是源文所述家具设计师采用的中国设计元素。源文对其性质的判定相当直接：与哥特式风格家具类似，在中国风格启发下设计的家具「和中国的关系并不大」；它只是把中国生活或建筑元素及龙图像简单而老套地呈现在颇为沉重的英式家具上（图 8.04）。源文另提出一个传播条件：销往英国的中国瓷器很可能进一步推动了此风格的发展。[S1，L78]",
+      "description_en": "Chinoiserie is the Chinese design element adopted by furniture makers. The source is blunt: like Gothic furniture, Chinoiserie pieces had little to do with China — Chinese life or architectural motifs and dragon imagery were applied in a simple, formulaic way to rather heavy English furniture. Chinese porcelain exported to Britain probably encouraged the style.",
+      "source_context": "与哥特式并列，说明「历史/异域素材」在英国家具上都被简化为符号。",
+      "gaps": "源文未给具体器例、年代区间与传播路径；图 8.04 为齐本德尔中国风橱柜，可作例证但不构成定义。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Chinoiserie",
+          "span": "L78",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "“中国风”（Chinoiserie）"
+        },
+        {
+          "name": "definition",
+          "value": "把中国生活/建筑元素与龙图像套用于英式家具的装饰风格",
+          "span": "L78",
+          "claim": "源文给出构成与载体。",
+          "scope": "source_claim",
+          "quote": "只是些中国生活或者建筑元素及龙图像简单而老套地呈现在颇为沉重的英式家具上"
+        },
+        {
+          "name": "distinctions",
+          "value": "与真实中国关系不大，性质与哥特式家具类似",
+          "span": "L78",
+          "claim": "源文作类比判断。",
+          "scope": "interpretive_claim",
+          "quote": "在中国风格启发下设计的家具和中国的关系并不大"
+        },
+        {
+          "name": "examples",
+          "value": "托马斯·齐本德尔，中国风橱柜，1768—1778 年（图 8.04）",
+          "span": "L84",
+          "claim": "图注给出器例、作者与年代。",
+          "scope": "bibliographic_fact",
+          "quote": "图 8.04：托马斯·齐本德尔（Thomas Chippendale），中国风橱柜，1768—1778 年。"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-chippendale",
+      "candidate_id": "thomas-chippendale-person",
+      "type": "person",
+      "title": "托马斯·齐本德尔",
+      "name_en": "Thomas Chippendale",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L84、L91",
+      "location": "第8章，`## · 起源于英国`，家具商段",
+      "sentence_summary": "齐本德尔（1718—1779）1754 年发表《绅士与木匠指导》，其角色更偏向经理人而非制造者，本人并不负责所有设计。",
+      "description_zh": "托马斯·齐本德尔（1718—1779 年）是源文所述大型家具制造商之一。他原先的风格与 18 世纪中期英国流行的法国洛可可式风格密切相关；1754 年发表《绅士与木匠指导》，向公众介绍数百件风格各异的本土家具；18 世纪 60 年代以来转向罗伯特·亚当的新古典风格。《指导》在法国出版后，欧洲大陆形成时尚潮流，其出口业务稳步成长。源文判定：与其他大型家具工坊主一样，他的角色「更偏向经理人而非制造者」，本人也并不负责所有设计工作。[S1，L91]",
+      "description_en": "Thomas Chippendale (1718–1779), originally close to the French Rococo, published the Gentleman and Cabinet-Maker's Director in 1754, presenting hundreds of native designs, and from the 1760s followed Adam's Neo-Classicism. The source judges his role to be that of a manager rather than a maker, and that he did not do all the designing himself.",
+      "source_context": "家具商段的第一例，与赫波怀特、谢拉顿并列。",
+      "gaps": "源文未给其出生地、学徒经历、工坊规模与存世作品清单。",
+      "confidence": "medium",
+      "relations_note": "源文明写「他发表了」《指导》，属 `creation`（person → publication）可承接形状；建边时逐条判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Thomas Chippendale",
+          "span": "L84",
+          "claim": "源文图注给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "托马斯·齐本德尔（Thomas Chippendale）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1718—1779 年",
+          "span": "L91",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "托马斯·齐本德尔（1718—1779年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1754 年发表《绅士与木匠指导》，介绍数百件本土家具",
+          "span": "L91",
+          "claim": "源文给出年份与内容。",
+          "scope": "source_claim",
+          "quote": "1754年，他发表了著名的宣传册《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "更偏向经理人而非制造者，不负责所有设计",
+          "span": "L91",
+          "claim": "源文给出角色判定。",
+          "scope": "interpretive_claim",
+          "quote": "齐本德尔的角色更偏向经理人而非制造者"
+        }
+      ]
+    },
+    {
+      "slug": "gentleman-and-cabinet-makers-director",
+      "candidate_id": "gentleman-and-cabinet-makers-director-publication",
+      "type": "publication",
+      "title": "绅士与木匠指导",
+      "name_en": "Gentleman and Cabinet-Maker's Director",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L91",
+      "location": "第8章，`## · 起源于英国`，家具商段",
+      "sentence_summary": "齐本德尔 1754 年发表的家具图录，向公众介绍数百件本土家具，法国版出版后在欧洲大陆形成时尚潮流。",
+      "description_zh": "《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director）是齐本德尔 1754 年发表的「著名宣传册」，向公众介绍数百件风格各异的本土家具。源文记其一期在法国出版后，欧洲大陆形成一股时尚潮流，并使齐本德尔的出口业务稳步成长。[S1，L91]",
+      "description_en": "The Gentleman and Cabinet-Maker's Director, issued by Chippendale in 1754, presented hundreds of native designs to the public. A French edition, the source notes, created a fashion on the continent and helped his export business grow.",
+      "source_context": "家具商以图录促销的三件出版物之一（另两件为赫波怀特与谢拉顿的图册）。",
+      "gaps": "源文未给出版地、版次、图版数与定价；「数百件」为概数。",
+      "confidence": "medium",
+      "relations_note": "作者→出版物，`creation` 可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Gentleman and Cabinet-Maker's Director",
+          "span": "L91",
+          "claim": "源文给出英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "《绅士与木匠指导》（Gentleman and Cabinet-Maker's Director）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1754 年",
+          "span": "L91",
+          "claim": "源文给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "1754年"
+        },
+        {
+          "name": "contents",
+          "value": "数百件风格各异的本土家具",
+          "span": "L91",
+          "claim": "源文给出内容规模。",
+          "scope": "source_claim",
+          "quote": "向公众介绍了数百件风格各异的本土家具"
+        },
+        {
+          "name": "impact",
+          "value": "法国版出版后欧洲大陆形成时尚潮流，出口业务成长",
+          "span": "L91",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "一期《指导》在法国出版后，欧洲大陆形成了一股时尚潮流"
+        }
+      ]
+    },
+    {
+      "slug": "george-hepplewhite",
+      "candidate_id": "george-hepplewhite-person",
+      "type": "person",
+      "title": "乔治·赫波怀特",
+      "name_en": "George Hepplewhite",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L91",
+      "location": "第8章，`## · 起源于英国`，家具商段",
+      "sentence_summary": "赫波怀特（约1727—1786）1788 年出版《木匠与家具商指南》，推广新古典主义风格。",
+      "description_zh": "乔治·赫波怀特（George Hepplewhite，约 1727—1786 年）与齐本德尔、谢拉顿并列为发行产品目录册的大型家具制造商。源文记其 1788 年出版《木匠与家具商指南》（The Cabinet-Maker and Upholsterer's Guide），该书与谢拉顿的四卷绘图册「都推广了新古典主义风格」。[S1，L91]",
+      "description_en": "George Hepplewhite (c. 1727–1786) is named with Chippendale and Sheraton among makers who issued catalogues. His Cabinet-Maker and Upholsterer's Guide appeared in 1788 and, like Sheraton's volumes, promoted the Neo-Classical style.",
+      "source_context": "与谢拉顿并列，说明「图录」是家具商的主要传播手段。",
+      "gaps": "源文未给其生年确切值（作「约」）、作坊地点与作品；1788 年为其身后出版，源文未点明这一点。",
+      "confidence": "medium",
+      "relations_note": "作者→出版物，`creation` 可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "George Hepplewhite",
+          "span": "L91",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "乔治·赫波怀特（George Hepplewhite）"
+        },
+        {
+          "name": "birth_death",
+          "value": "约 1727—1786 年",
+          "span": "L91",
+          "claim": "源文给出生卒年，生年带「约」。",
+          "scope": "basic_fact",
+          "quote": "赫波怀特（约1727—1786年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1788 年出版《木匠与家具商指南》，推广新古典主义",
+          "span": "L91",
+          "claim": "源文给出年份与作用。",
+          "scope": "source_claim",
+          "quote": "1788年出版的《木匠与家具商指南》（The Cabinet-Maker and Upholsterer's Guide）"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-sheraton",
+      "candidate_id": "thomas-sheraton-person",
+      "type": "person",
+      "title": "托马斯·谢拉顿",
+      "name_en": "Thomas Sheraton",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L91",
+      "location": "第8章，`## · 起源于英国`，家具商段",
+      "sentence_summary": "谢拉顿（1751—1806）1793—1794 年出版四卷《木匠与家具商绘图册》，推广新古典主义风格。",
+      "description_zh": "托马斯·谢拉顿（Thomas Sheraton，1751—1806 年）是源文所述以图册推广新古典主义风格的家具制造商之一。他于 1793 年至 1794 年间出版四卷《木匠与家具商绘图册》（Cabinet-Maker and Upholsterer's Drawing Book）。[S1，L91]",
+      "description_en": "Thomas Sheraton (1751–1806) published the four-volume Cabinet-Maker and Upholsterer's Drawing Book in 1793–1794, one of the catalogues that spread the Neo-Classical style.",
+      "source_context": "家具商段的第三例，与齐本德尔、赫波怀特并列。",
+      "gaps": "源文未给其出生地、职业训练与作坊信息；四卷的分卷内容未展开。",
+      "confidence": "medium",
+      "relations_note": "作者→出版物，`creation` 可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "aliases",
+          "value": "托马斯·谢拉顿（源文未给出英文原名，仅给中文名与生卒年）",
+          "span": "L91",
+          "claim": "源文只给中文名，不自行回填英文。",
+          "scope": "interpretive_claim",
+          "quote": "托马斯·谢拉顿（1751—1806年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1751—1806 年",
+          "span": "L91",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "托马斯·谢拉顿（1751—1806年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1793—1794 年出版四卷《木匠与家具商绘图册》",
+          "span": "L91",
+          "claim": "源文给出年份与卷数。",
+          "scope": "source_claim",
+          "quote": "1793年至1794年间出版的四卷《木匠与家具商绘图册》（Cabinet-Maker and Upholsterer's Drawing Book）"
+        }
+      ]
+    },
+    {
+      "slug": "josiah-wedgwood",
+      "candidate_id": "josiah-wedgwood-person",
+      "type": "person",
+      "title": "约书亚·威治伍德",
+      "name_en": "Josiah Wedgwood",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L93、L114、L118、L120、L122、L137",
+      "location": "第8章，`## · 起源于英国`，陶瓷段",
+      "sentence_summary": "威治伍德（1730—1795）以米色陶器（王后御用陶器）与伊特鲁里亚工厂闻名，以严格分工、公关与订货制营销改造了陶器生产。",
+      "description_zh": "约书亚·威治伍德（1730—1795 年）是源文所述与博尔顿并列的英国企业家，产品以陶器为主。1754—1759 年他与陶工托马斯·威尔登合伙，其间发明绿釉；此后改进「纯米色陶器」，沿袭斯塔福德陶器厂的普遍劳动分工并进一步细化，追求「制造不会犯错的机器工人」。其米色陶器受夏洛特王后资助，得名「王后御用陶器」（Queen's Ware）。1767 年他遇到博尔顿，称其为「英国第一制造商」；次年与商人托马斯·班特雷合伙生产「装饰用具」，并开发黑色玄武岩炻器与碧玉细炻器。他在斯塔福德郡建立伊特鲁里亚工厂（Etruria），雇用艺术模具设计师，后改雇自由职业艺术家（含亚当兄弟与约翰·弗拉克斯曼）。营销上他拥有伦敦陈列室与产品目录，令销售人员接单、在工厂装配后寄送；源文因此称他「既是设计的消费者，亦是消费的设计者」。[S1，L114、L118、L120、L122、L137]",
+      "description_en": "Josiah Wedgwood (1730–1795), the potter-entrepreneur who parallels Boulton, partnered Thomas Whieldon in 1754–59 and there invented a green glaze, then perfected creamware — renamed Queen's Ware after Queen Charlotte's patronage — with a minute division of labour aimed at 'machines of men that cannot err'. He met Boulton in 1767 and called him 'the first manufacturer of England', partnered Thomas Bentley the next year to make ornamental wares, developed black basalt and jasper, and built the Etruria works. Selling through a London showroom and catalogue, he was, in the source's phrase, both a consumer of design and a designer of consumption.",
+      "source_context": "陶瓷段的中心人物，与博尔顿构成「金属器／陶器」两条产品线。",
+      "gaps": "源文未给其出生地、学徒经历、伊特鲁里亚工厂的规模与产量、具体财务数据；「王后御用」的授予年份未给。",
+      "confidence": "medium",
+      "relations_note": "源文明写与威尔登「共同经营合伙企业」、与班特雷「成为合作伙伴」，属合伙语义；弗拉克斯曼「开始为威治伍德和班特雷工作」属受雇语义。KDS 16 条谓词无「合伙／受雇」项，登记为谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Josiah Wedgwood",
+          "span": "L93",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "约书亚·威治伍德（Josiah Wedgwood）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1730—1795 年",
+          "span": "L114",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "约书亚·威治伍德（1730—1795 年）"
+        },
+        {
+          "name": "occupation",
+          "value": "陶器制造商、企业家",
+          "span": "L114",
+          "claim": "源文给出行业与身份。",
+          "scope": "source_claim",
+          "quote": "另一位英国重要企业家是约书亚·威治伍德"
+        },
+        {
+          "name": "major_contributions",
+          "value": "改进米色陶器为「王后御用陶器」；建伊特鲁里亚工厂；开发玄武岩炻器与碧玉细炻器",
+          "span": "L118",
+          "claim": "源文列出产品与工厂。",
+          "scope": "source_claim",
+          "quote": "并因此称之为“王后御用陶器”（Queen's Ware）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "细化分工，追求「制造不会犯错的机器工人」",
+          "span": "L118",
+          "claim": "源文给出其管理理念原话。",
+          "scope": "source_claim",
+          "quote": "全力实现其理想中的“制造不会犯错的机器工人”（to make such Machines of the Men as cannot Err）"
+        },
+        {
+          "name": "business_practice",
+          "value": "伦敦陈列室＋产品目录＋接单后工厂装配寄送",
+          "span": "L137",
+          "claim": "源文给出销售模式。",
+          "scope": "source_claim",
+          "quote": "他令其销售人员在陈列室（彩图21）或者直接通过产品目录接受订单"
+        }
+      ]
+    },
+    {
+      "slug": "queens-ware",
+      "candidate_id": "queens-ware-term",
+      "type": "term",
+      "title": "王后御用陶器",
+      "name_en": "Queen's Ware",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L118",
+      "location": "第8章，`## · 起源于英国`，陶瓷段",
+      "sentence_summary": "「王后御用陶器」是威治伍德米色陶器受夏洛特王后资助后获得的名称，结实耐用，打开了英国与海外市场。",
+      "description_zh": "「王后御用陶器」（Queen's Ware）是威治伍德最成功产品之一「纯米色陶器」在获得乔治三世之妻夏洛特王后（Queen Charlotte）资助后的名称。源文对其市场表现的评价是：作为一种结实耐用的产品，它发掘出了巨大的英国和海外市场，并成为威治伍德「实用器皿」的首选推荐。[S1，L118]",
+      "description_en": "Queen's Ware is the name taken by Wedgwood's creamware after Queen Charlotte's patronage. The source calls it a durable product that opened large home and overseas markets and became the recommended choice among his useful wares.",
+      "source_context": "在威治伍德的「实用器皿」与随后的「装饰用具」之间，承担产品分层的分界。",
+      "gaps": "源文未给胎体配方、烧成温度、器型清单与售价；「资助」的具体形式未说明。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Queen's Ware",
+          "span": "L118",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "“王后御用陶器”（Queen's Ware）"
+        },
+        {
+          "name": "definition",
+          "value": "威治伍德的纯米色陶器，经夏洛特王后资助而得名",
+          "span": "L118",
+          "claim": "源文给出得名由来。",
+          "scope": "source_claim",
+          "quote": "其米色陶器受到了乔治三世（King George III）的妻子夏洛特王后（Queen Charlotte）的资助"
+        },
+        {
+          "name": "characteristics",
+          "value": "结实耐用，开拓英国与海外市场",
+          "span": "L118",
+          "claim": "源文给出产品特性与市场结果。",
+          "scope": "source_claim",
+          "quote": "作为一种结实耐用的产品，它发掘出了巨大的英国和海外市场"
+        }
+      ]
+    },
+    {
+      "slug": "etruria",
+      "candidate_id": "etruria-institution",
+      "type": "institution",
+      "title": "伊特鲁里亚工厂",
+      "name_en": "Etruria",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L122、L137",
+      "location": "第8章，`## · 起源于英国`，陶瓷段",
+      "sentence_summary": "伊特鲁里亚是威治伍德在斯塔福德郡建立的工厂，先产装饰器具后扩展到全部产品，订单在此装配后寄送顾客。",
+      "description_zh": "伊特鲁里亚工厂（Etruria）是威治伍德在斯塔福德郡建立的工厂，生产装饰器具并最终扩展到全部产品。厂名含新古典主义典故，指伊特拉斯坎人（Etruscans）曾定居的意大利古国。源文记其为制作装饰器皿的模型另外雇用了一批艺术模具设计师，后因这些人「过于散漫」而改雇自由职业艺术家；顾客订单也在此装配并寄送。[S1，L122、L137]",
+      "description_en": "Etruria was Wedgwood's Staffordshire works, at first producing ornamental wares and eventually the whole range. The name alludes to the Etruscans' Italian homeland. Models were made by hired modellers, later replaced by freelance artists; orders were assembled and dispatched there.",
+      "source_context": "陶瓷段的制度载体，把「设计—生产—配送」串在一起。",
+      "gaps": "源文未给建厂年份（1769）、厂址细节、雇员数与产能。",
+      "confidence": "medium",
+      "relations_note": "源文把工厂与威治伍德绑定为「建立」，属创建机构语义，KDS 16 条谓词无「创办」项（`creation` 的 range 只到 work/publication），不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "伊特鲁里亚工厂",
+          "span": "L122",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "伊特鲁里亚工厂（Etruria）"
+        },
+        {
+          "name": "location",
+          "value": "斯塔福德郡",
+          "span": "L122",
+          "claim": "源文给出所在地。",
+          "scope": "source_claim",
+          "quote": "威治伍德在斯塔福德郡建立伊特鲁里亚工厂"
+        },
+        {
+          "name": "functions",
+          "value": "生产装饰器具，后扩展至全部产品",
+          "span": "L122",
+          "claim": "源文给出产品范围的变化。",
+          "scope": "source_claim",
+          "quote": "生产装饰器具并最终扩展到了全部产品"
+        },
+        {
+          "name": "associated_persons",
+          "value": "雇用艺术模具设计师，后改雇自由职业艺术家",
+          "span": "L122",
+          "claim": "源文给出用工方式的变化。",
+          "scope": "source_claim",
+          "quote": "他 另外雇用了一批艺术模具设计师"
+        },
+        {
+          "name": "business_practice",
+          "value": "订单在厂内装配并寄送给顾客",
+          "span": "L137",
+          "claim": "源文给出履约流程。",
+          "scope": "source_claim",
+          "quote": "这些订单在伊特鲁里亚工厂中进行装配并寄送给顾客"
+        }
+      ]
+    },
+    {
+      "slug": "john-flaxman",
+      "candidate_id": "john-flaxman-person",
+      "type": "person",
+      "title": "约翰·弗拉克斯曼",
+      "name_en": "John Flaxman",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L124",
+      "location": "第8章，`## · 起源于英国`，陶瓷段",
+      "sentence_summary": "弗拉克斯曼（1755—1826）是新古典风格画师与镌刻家，1775 年起为威治伍德与班特雷工作，为新产品提供模具。",
+      "description_zh": "约翰·弗拉克斯曼（John Flaxman，1755—1826 年）被源文称为「新古典风格领军画师和镌刻家」。他 1775 年开始为威治伍德和班特雷工作，游历意大利后才开始承接雕刻委托；首个项目可能是 22 枚刻有 18 世纪人物形象的圆形浮雕挂饰（含他自己与妻子），此后制作 6 位希腊缪斯的模型并反复重制为椭圆挂饰、浅浮雕镶板、瓶身装饰与火炉面板装饰。源文对其角色的界定是：为威治伍德的新想法提供模具，并把它有效融入多种形式之中。[S1，L124]",
+      "description_en": "John Flaxman (1755–1826), the leading Neo-Classical draughtsman and engraver, began working for Wedgwood and Bentley in 1775; only after travelling in Italy did he take sculptural commissions. His first project may have been 22 circular medallions of eighteenth-century figures, followed by models of six Greek muses reused as ovals, relief panels, vase decoration and stove panels. His role, the source says, was to give Wedgwood's ideas form as moulds.",
+      "source_context": "陶瓷段最后一位受雇艺术家，说明「艺术设计师」在工厂中的位置。",
+      "gaps": "源文未给其出生地、教育、意大利之行年份与代表作清单；「首个项目」以「可能」限定。",
+      "confidence": "medium",
+      "relations_note": "源文明写「开始为威治伍德和班特雷工作」，属受雇语义，谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "John Flaxman",
+          "span": "L124",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "约翰·弗拉克斯曼（John Flaxman, 1755—1826年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1755—1826 年",
+          "span": "L124",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "John Flaxman, 1755—1826年"
+        },
+        {
+          "name": "occupation",
+          "value": "画师、镌刻家、艺术设计师",
+          "span": "L124",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "新古典风格领军画师和镌刻家约翰·弗拉克斯曼"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "1775 年起为威治伍德与班特雷工作",
+          "span": "L124",
+          "claim": "源文给出年份与雇主。",
+          "scope": "source_claim",
+          "quote": "弗拉克斯曼于1775年开始为威治伍德和班特雷工作"
+        },
+        {
+          "name": "representative_works",
+          "value": "《舞蹈时刻》；6 位希腊缪斯模型；22 枚圆形浮雕挂饰",
+          "span": "L124",
+          "claim": "源文列出作品与图号。",
+          "scope": "source_claim",
+          "quote": "如在其《舞蹈时刻》（Dancing Hours，图8.06）中所展示的"
+        }
+      ]
+    },
+    {
+      "slug": "dancing-hours",
+      "candidate_id": "dancing-hours-work",
+      "type": "work",
+      "title": "舞蹈时刻",
+      "name_en": "Dancing Hours",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L124、L130",
+      "location": "第8章，`## · 起源于英国`，陶瓷段",
+      "sentence_summary": "《舞蹈时刻》是弗拉克斯曼为威治伍德所作的粗陶浮雕，约 1776—1778 年，其母题来自他临摹的希腊花瓶绘画。",
+      "description_zh": "《舞蹈时刻》（Dancing Hours）是弗拉克斯曼为威治伍德与其子所作的粗陶器浮雕，约 1776—1778 年（图 8.06，藏洛杉矶郡立艺术博物馆）。源文指出，弗拉克斯曼的浮雕品基于他临摹的希腊花瓶绘画与古典题材的古代绘画。[S1，L124、L130]",
+      "description_en": "Dancing Hours is Flaxman's relief in earthenware made for Josiah Wedgwood and his son around 1776–1778 (fig. 8.06, Los Angeles County Museum of Art). The source notes that his reliefs were based on his drawings after Greek vase painting and classical subjects.",
+      "source_context": "作为弗拉克斯曼浮雕方法的例证出现。",
+      "gaps": "源文未给尺寸、材质细分与委托人；「粗陶器」为图注用语。",
+      "confidence": "medium",
+      "relations_note": "作者→作品，`creation`（person → work）可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Dancing Hours",
+          "span": "L124",
+          "claim": "源文给出英文名。",
+          "scope": "bibliographic_fact",
+          "quote": "《舞蹈时刻》（Dancing Hours，图8.06）"
+        },
+        {
+          "name": "date",
+          "value": "约 1776—1778 年",
+          "span": "L130",
+          "claim": "图注给出年代。",
+          "scope": "bibliographic_fact",
+          "quote": "约 1776—1778 年"
+        },
+        {
+          "name": "material_medium",
+          "value": "粗陶器",
+          "span": "L130",
+          "claim": "图注给出材质。",
+          "scope": "bibliographic_fact",
+          "quote": "《舞蹈时刻》，粗陶器"
+        },
+        {
+          "name": "design_analysis",
+          "value": "基于临摹的希腊花瓶绘画与古典题材古代绘画",
+          "span": "L124",
+          "claim": "源文给出母题来源。",
+          "scope": "source_claim",
+          "quote": "弗拉克斯曼的浮雕品是基于他临摹的希腊花瓶绘画以及古典题材的古代绘画"
+        }
+      ]
+    },
+    {
+      "slug": "ormolu",
+      "candidate_id": "ormolu-procedure",
+      "type": "procedure",
+      "title": "仿金镀金工艺",
+      "name_en": "Ormolu",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L97",
+      "location": "第8章，`## · 起源于英国`，博尔顿段",
+      "sentence_summary": "仿金镀金是把青铜或黄铜外层镀上金与水银混合物的工艺，博尔顿是英国以此大规模生产的第一人。",
+      "description_zh": "仿金镀金工艺（ormolu）在源文中被界定为：将青铜或黄铜等较为廉价的金属外层镀上金和水银混合物。博尔顿是英国应用该工艺来大规模生产镀金装饰底座和其他产品的第一人。[S1，L97]",
+      "description_en": "Ormolu is defined in the source as gilding the surface of cheaper metals such as bronze or brass with a mixture of gold and mercury. Boulton was the first in Britain to use it for mass-producing gilt mounts and other products.",
+      "source_context": "作为博尔顿工艺能力的证据出现，紧接其产品线扩张。",
+      "gaps": "源文未给汞齐配比、烧成温度、工时与毒性问题；亦未提该工艺的法文来源。",
+      "confidence": "medium",
+      "relations_note": "源文把工艺与博尔顿绑定为「第一个应用者」，属谓词缺口（发明者／采用者→procedure），不建边。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "在青铜或黄铜外镀金与水银混合物",
+          "span": "L97",
+          "claim": "源文给出工艺内容。",
+          "scope": "source_claim",
+          "quote": "这种技艺是将青铜或黄铜等较为廉价的金属外层镀上金和水银混合物"
+        },
+        {
+          "name": "developed_by",
+          "value": "博尔顿为英国大规模应用该工艺的第一人（源文未给发明者）",
+          "span": "L97",
+          "claim": "源文给采用者而非发明者。",
+          "scope": "source_claim",
+          "quote": "博尔顿亦是英国应用仿金镀金工艺（ormolu）来大规模生产镀金装饰底座和其他产品的第一人"
+        },
+        {
+          "name": "outputs",
+          "value": "镀金装饰底座及其他产品",
+          "span": "L97",
+          "claim": "源文给出产物。",
+          "scope": "source_claim",
+          "quote": "来大规模生产镀金装饰底座和其他产品"
+        }
+      ]
+    },
+    {
+      "slug": "birmingham",
+      "candidate_id": "birmingham-place",
+      "type": "place",
+      "title": "伯明翰",
+      "name_en": "Birmingham",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L93、L95",
+      "location": "第8章，`## · 起源于英国`，金属器段",
+      "sentence_summary": "伯明翰是博尔顿公司所在地，1750 年已成为纽扣、带扣、扣钩等金属「小玩意儿」的生产中心。",
+      "description_zh": "伯明翰（Birmingham）在源文中是博尔顿公司的所在地，也是 1750 年英国纽扣、带扣、扣钩等金属「小玩意儿」的生产中心。源文指出，当时大部分金属生产仍在小工坊中完成，博尔顿则把眼光放得更远。需要注意：L93 把「（Birmingham, 1728—1809年）」写在城市名后，这两个年份实为博尔顿的生卒年，源文此处括号位置有误，本库照录并注明。[S1，L93、L95]",
+      "description_en": "Birmingham is where Boulton's works stood and, by 1750, the centre of production for metal 'toys' — buttons, buckles and hooks. Most metalwork was still done in small workshops; Boulton looked further. Note that the source attaches '1728–1809' to the city name, though those are Boulton's dates.",
+      "source_context": "金属器段的地理锚点，与斯塔福德郡（陶瓷）并列。",
+      "gaps": "源文未给城市人口、工坊数量与产业规模数据。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "伯明翰",
+          "span": "L93",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "伯明翰（Birmingham, 1728—1809年）"
+        },
+        {
+          "name": "historical_context",
+          "value": "1750 年成为纽扣、带扣、扣钩等金属「小玩意儿」的生产中心",
+          "span": "L95",
+          "claim": "源文给出年份与产业。",
+          "scope": "source_claim",
+          "quote": "到了1750年，伯明翰成为纽扣、带扣、扣钩等金属“小玩意儿”的生产中心"
+        },
+        {
+          "name": "associated_persons",
+          "value": "马修·博尔顿的公司在此生产镀金或镀银产品",
+          "span": "L93",
+          "claim": "源文给出关联人物与产品。",
+          "scope": "source_claim",
+          "quote": "马修·博尔顿在伯明翰（Birmingham, 1728—1809年）生产各式镀金或镀银产品的公司"
+        },
+        {
+          "name": "data_context",
+          "value": "L93 括号内 1728—1809 为博尔顿生卒年，非城市纪年；源文括号位置有误",
+          "span": "L93",
+          "claim": "本库对源文此处作可靠性说明，不改字。",
+          "scope": "interpretive_claim",
+          "quote": "在伯明翰（Birmingham, 1728—1809年）"
+        }
+      ]
+    },
+    {
+      "slug": "staffordshire",
+      "candidate_id": "staffordshire-place",
+      "type": "place",
+      "title": "斯塔福德郡",
+      "name_en": "Staffordshire",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L93、L114、L122",
+      "location": "第8章，`## · 起源于英国`，陶瓷段",
+      "sentence_summary": "斯塔福德郡是英国中部陶器产业重镇，威治伍德的陶瓷公司与伊特鲁里亚工厂都在此。",
+      "description_zh": "斯塔福德郡（Staffordshire）在源文中是英国中部的陶器产业重镇：中国明代瓷器与德国莱茵兰粗陶器风靡英国，吸引企业家仿制本地陶瓷器，早期陶器主要供给本地消费；威治伍德改进生产技术与营销系统后，该郡陶制品才拓宽销路。威治伍德的陶瓷生产公司与伊特鲁里亚工厂都设在此。[S1，L93、L114、L122]",
+      "description_en": "Staffordshire was the pottery district of the English midlands. Chinese Ming porcelain and German Rhenish stoneware, popular in Britain, prompted local imitation; early Staffordshire wares served local demand, and only after Wedgwood's production and marketing changes did they reach wider markets. Both his company and the Etruria works were there.",
+      "source_context": "与伯明翰并列，构成英国「金属器—陶器」两个产业地理。",
+      "gaps": "源文未给郡内窑场数量、产量与具体城镇（未提 Burslem 等）。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "斯塔福德郡",
+          "span": "L93",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "在斯塔福德郡（Staffordshire）的陶瓷生产公司"
+        },
+        {
+          "name": "historical_context",
+          "value": "英国中部陶器产业重镇，早期主要供给本地消费",
+          "span": "L114",
+          "claim": "源文给出产业地位与市场范围。",
+          "scope": "source_claim",
+          "quote": "当时英国中部地区的斯塔福德郡是陶器产业重镇"
+        },
+        {
+          "name": "associated_works",
+          "value": "威治伍德的陶瓷公司、伊特鲁里亚工厂",
+          "span": "L122",
+          "claim": "源文给出两处机构。",
+          "scope": "source_claim",
+          "quote": "威治伍德在斯塔福德郡建立伊特鲁里亚工厂（Etruria）"
+        }
+      ]
+    }
+  ]
+}

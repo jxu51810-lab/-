@@ -1,0 +1,10 @@
+# 证据表：History of the Canadian National Railways
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-stevens-new-york-001 | units/publications/stevens-new-york | title_original | world-design-history-ch14 | L528 | Stevens, G. R. History of the Canadian National Railways. New York: Macmillan Company; London: Collier-Macmillan Publishers, 1973. | bibliographic_fact | book_world-design-history | — |
+| evd-stevens-new-york-002 | units/publications/stevens-new-york | publication_type | world-design-history-ch14 | L528 | Stevens, G. R. History of the Canadian National Railways. New York: Macmillan Company; London: Collier-Macmillan Publishers, 1973. | entity_identity_only | book_world-design-history | — |
+| evd-stevens-new-york-003 | units/publications/stevens-new-york | chicago_citation | world-design-history-ch14 | L528 | Stevens, G. R. History of the Canadian National Railways. New York: Macmillan Company; London: Collier-Macmillan Publishers, 1973. | bibliographic_fact | book_world-design-history | — |
+| evd-stevens-new-york-004 | units/publications/stevens-new-york | bibliographic_boundary | world-design-history-ch14 | L528 | Stevens, G. R. History of the Canadian National Railways. New York: Macmillan Company; London: Collier-Macmillan Publishers, 1973. | entity_identity_only | book_world-design-history | — |
+| evd-stevens-new-york-005 | units/publications/stevens-new-york | publisher | world-design-history-ch14 | L528 | Stevens, G. R. History of the Canadian National Railways. New York: Macmillan Company; London: Collier-Macmillan Publishers, 1973. | bibliographic_fact | book_world-design-history | — |
+| evd-stevens-new-york-006 | units/publications/stevens-new-york | publication_year | world-design-history-ch14 | L528 | Stevens, G. R. History of the Canadian National Railways. New York: Macmillan Company; London: Collier-Macmillan Publishers, 1973. | bibliographic_fact | book_world-design-history | — |

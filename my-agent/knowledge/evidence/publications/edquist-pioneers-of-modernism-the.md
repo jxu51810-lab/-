@@ -1,0 +1,9 @@
+# 证据表：Pioneers of Modernism: The Arts and Crafts Movement in Australia
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-edquist-pioneers-of-modernism-the-001 | units/publications/edquist-pioneers-of-modernism-the | title_original | world-design-history-ch14 | L585 | Edquist, Harriet. Pioneers of Modernism: The Arts and Crafts Movement in Australia. Carleton, Victoria: Miegunyah Press, 2008. | bibliographic_fact | book_world-design-history | — |
+| evd-edquist-pioneers-of-modernism-the-002 | units/publications/edquist-pioneers-of-modernism-the | publication_type | world-design-history-ch14 | L585 | Edquist, Harriet. Pioneers of Modernism: The Arts and Crafts Movement in Australia. Carleton, Victoria: Miegunyah Press, 2008. | entity_identity_only | book_world-design-history | — |
+| evd-edquist-pioneers-of-modernism-the-003 | units/publications/edquist-pioneers-of-modernism-the | chicago_citation | world-design-history-ch14 | L585 | Edquist, Harriet. Pioneers of Modernism: The Arts and Crafts Movement in Australia. Carleton, Victoria: Miegunyah Press, 2008. | bibliographic_fact | book_world-design-history | — |
+| evd-edquist-pioneers-of-modernism-the-004 | units/publications/edquist-pioneers-of-modernism-the | bibliographic_boundary | world-design-history-ch14 | L585 | Edquist, Harriet. Pioneers of Modernism: The Arts and Crafts Movement in Australia. Carleton, Victoria: Miegunyah Press, 2008. | entity_identity_only | book_world-design-history | — |
+| evd-edquist-pioneers-of-modernism-the-005 | units/publications/edquist-pioneers-of-modernism-the | publisher | world-design-history-ch14 | L585 | Edquist, Harriet. Pioneers of Modernism: The Arts and Crafts Movement in Australia. Carleton, Victoria: Miegunyah Press, 2008. | bibliographic_fact | book_world-design-history | — |

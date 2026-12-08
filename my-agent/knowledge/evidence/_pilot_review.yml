@@ -1,0 +1,187 @@
+# 证据行级判读（2026-12-03 试点）
+# stance: supports / contradicts / partial
+# support_review: confirmed / revised / pending
+
+evd-three-age-001:
+  claim_ids: [claim-three-age-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L16 原文直接给出石、青铜、铁三分。"
+
+evd-three-age-002:
+  claim_ids: [claim-three-age-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L81 原文将托姆森与19世纪初的系统总结相连。"
+
+evd-three-age-003:
+  claim_ids: [claim-three-age-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L83 原文明确说各地区并不同步。"
+
+evd-cuneiform-001:
+  claim_ids: [claim-cuneiform-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L39 原文给出 cuneiform 的拉丁词源与箭头外形。"
+
+evd-cuneiform-002:
+  claim_ids: [claim-cuneiform-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L41 原文给出芦苇笔、湿黏土与晒干/窑烤。"
+
+evd-cuneiform-003:
+  claim_ids: [claim-cuneiform-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L51 原文列举商业、行政、学校、书信与仪式用途。"
+
+evd-cuneiform-004:
+  claim_ids: [claim-cuneiform-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L39 原文称其为最早有记载的文字；保留为来源判断。"
+
+evd-leakey-001:
+  claim_ids: [claim-leakey-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L38 原文给出考古学家身份与奥杜韦峡谷语境。"
+
+evd-leakey-002:
+  claim_ids: [claim-leakey-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L38 原文给出20世纪30年代发现第一批奥杜韦工具。"
+
+evd-seal-001:
+  claim_ids: [claim-seal-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L71 图注给出公元前2350—2150年及现代印记。"
+
+evd-seal-002:
+  claim_ids: [claim-seal-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L59 原文给出硬岩、人类与动物斗争场景、黏土压印浮雕。"
+
+evd-seal-003:
+  claim_ids: [claim-seal-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L75 版权行给出 MET 与 1999.325.4。"
+
+evd-piece-mold-001:
+  claim_ids: [claim-piece-mold-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L224 原文用“极有可能”连接二里头与范铸法；保留不确定性。"
+
+evd-piece-mold-002:
+  claim_ids: [claim-piece-mold-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L224 原文给出制模、按压翻范、形成陶范。"
+
+evd-piece-mold-003:
+  claim_ids: [claim-piece-mold-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L224 原文给出剥范、浇铸、嵌入预铸部件、冷却结合。"
+
+evd-mesopotamia-001:
+  claim_ids: [claim-mesopotamia-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L13 原文给出两河位置与现代国家对应。"
+
+evd-mesopotamia-002:
+  claim_ids: [claim-mesopotamia-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L13 原文称“文明”生活方式首次出现于此；保留为来源判断。"
+
+evd-kaogongji-001:
+  claim_ids: [claim-kaogongji-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L248 原文称其为最早的手工业书籍；保留为来源判断。"
+
+evd-kaogongji-002:
+  claim_ids: [claim-kaogongji-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L248 原文给出检验指南与六大类三十种工作。"
+
+evd-kaogongji-003:
+  claim_ids: [claim-kaogongji-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L248 原文给出地方政府提供原料与工坊空间、统一调度。"
+
+evd-kadesh-001:
+  claim_ids: [claim-kadesh-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L89 原文给出公元前1274年。"
+
+evd-kadesh-002:
+  claim_ids: [claim-kadesh-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L89 原文给出赫梯人与埃及人。"
+
+evd-kadesh-003:
+  claim_ids: [claim-kadesh-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "L89 原文给出5,000到6,000辆战车用于进攻。"

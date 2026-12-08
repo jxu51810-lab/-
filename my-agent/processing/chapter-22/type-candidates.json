@@ -1,0 +1,370 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch22/full.md",
+  "source_sha256": "B0A9CFEB824CD7C4D0FE5FC44271EBE28535A9C9EB3F801493714A4ECCEC1D86",
+  "source_line_count": 621,
+  "note": "第 13 章：10 类共 18 张卡（term 18）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L294 # IL A GAGNÉ!"
+  ],
+  "candidates": [
+    {
+      "id": "ch22-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 6,
+          "line_end": 8,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 22 章「简介」小节（源文 L6）。（来源：L6—L8；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-01.md"
+    },
+    {
+      "id": "ch22-section-02-term",
+      "label": "法国风格派先锋艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 法国风格派先锋艺术",
+          "line_start": 72,
+          "line_end": 72,
+          "anchor": "## · 法国风格派先锋艺术"
+        }
+      ],
+      "decision_note": "第 22 章「法国风格派先锋艺术」小节（源文 L72）。（来源：L72—L72；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-02.md"
+    },
+    {
+      "id": "ch22-section-03-term",
+      "label": "荷兰风格派",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 荷兰风格派",
+          "line_start": 74,
+          "line_end": 76,
+          "anchor": "## 荷兰风格派"
+        }
+      ],
+      "decision_note": "第 22 章「荷兰风格派」小节（源文 L74）。（来源：L74—L76；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-03.md"
+    },
+    {
+      "id": "ch22-section-04-term",
+      "label": "新精神和纯粹主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 新精神和纯粹主义",
+          "line_start": 82,
+          "line_end": 84,
+          "anchor": "## 新精神和纯粹主义"
+        }
+      ],
+      "decision_note": "第 22 章「新精神和纯粹主义」小节（源文 L82）。（来源：L82—L84；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-04.md"
+    },
+    {
+      "id": "ch22-section-05-term",
+      "label": "达达主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 达达主义",
+          "line_start": 103,
+          "line_end": 105,
+          "anchor": "## 达达主义"
+        }
+      ],
+      "decision_note": "第 22 章「达达主义」小节（源文 L103）。（来源：L103—L105；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-05.md"
+    },
+    {
+      "id": "ch22-section-06-term",
+      "label": "艺术家 - 装饰家协会和现代艺术联盟",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 艺术家 - 装饰家协会和现代艺术联盟",
+          "line_start": 116,
+          "line_end": 118,
+          "anchor": "## · 艺术家 - 装饰家协会和现代艺术联盟"
+        }
+      ],
+      "decision_note": "第 22 章「艺术家 - 装饰家协会和现代艺术联盟」小节（源文 L116）。（来源：L116—L118；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-06.md"
+    },
+    {
+      "id": "ch22-section-07-term",
+      "label": "家居艺术沙龙",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 家居艺术沙龙",
+          "line_start": 157,
+          "line_end": 159,
+          "anchor": "## · 家居艺术沙龙"
+        }
+      ],
+      "decision_note": "第 22 章「家居艺术沙龙」小节（源文 L157）。（来源：L157—L159；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-07.md"
+    },
+    {
+      "id": "ch22-section-08-term",
+      "label": "火车、汽车和飞机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 火车、汽车和飞机",
+          "line_start": 176,
+          "line_end": 178,
+          "anchor": "## · 火车、汽车和飞机"
+        }
+      ],
+      "decision_note": "第 22 章「火车、汽车和飞机」小节（源文 L176）。（来源：L176—L178；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-08.md"
+    },
+    {
+      "id": "ch22-section-09-term",
+      "label": "国际殖民地展览",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 国际殖民地展览",
+          "line_start": 230,
+          "line_end": 232,
+          "anchor": "## · 国际殖民地展览"
+        }
+      ],
+      "decision_note": "第 22 章「国际殖民地展览」小节（源文 L230）。（来源：L230—L232；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-09.md"
+    },
+    {
+      "id": "ch22-section-10-term",
+      "label": "海洋大客轮",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·海洋大客轮",
+          "line_start": 248,
+          "line_end": 250,
+          "anchor": "## ·海洋大客轮"
+        }
+      ],
+      "decision_note": "第 22 章「海洋大客轮」小节（源文 L248）。（来源：L248—L250；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-10.md"
+    },
+    {
+      "id": "ch22-section-11-term",
+      "label": "1937年巴黎展",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·1937年巴黎展",
+          "line_start": 269,
+          "line_end": 271,
+          "anchor": "## ·1937年巴黎展"
+        }
+      ],
+      "decision_note": "第 22 章「1937年巴黎展」小节（源文 L269）。（来源：L269—L271；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-11.md"
+    },
+    {
+      "id": "ch22-section-12-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 平面设计",
+          "line_start": 275,
+          "line_end": 275,
+          "anchor": "## · 平面设计"
+        }
+      ],
+      "decision_note": "第 22 章「平面设计」小节（源文 L275）。（来源：L275—L275；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-12.md"
+    },
+    {
+      "id": "ch22-section-13-term",
+      "label": "杂志和广告",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志和广告",
+          "line_start": 277,
+          "line_end": 279,
+          "anchor": "## 杂志和广告"
+        }
+      ],
+      "decision_note": "第 22 章「杂志和广告」小节（源文 L277）。（来源：L277—L279；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-13.md"
+    },
+    {
+      "id": "ch22-section-14-term",
+      "label": "商标和标志",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 商标和标志",
+          "line_start": 352,
+          "line_end": 354,
+          "anchor": "## 商标和标志"
+        }
+      ],
+      "decision_note": "第 22 章「商标和标志」小节（源文 L352）。（来源：L352—L354；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-14.md"
+    },
+    {
+      "id": "ch22-section-15-term",
+      "label": "平面设计和排版",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计和排版",
+          "line_start": 367,
+          "line_end": 369,
+          "anchor": "## 平面设计和排版"
+        }
+      ],
+      "decision_note": "第 22 章「平面设计和排版」小节（源文 L367）。（来源：L367—L369；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-15.md"
+    },
+    {
+      "id": "ch22-section-16-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 391,
+          "line_end": 391,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 22 章「参考文献」小节（源文 L391）。（来源：L391—L391；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-16.md"
+    },
+    {
+      "id": "ch22-section-17-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 393,
+          "line_end": 395,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 22 章「文献综述」小节（源文 L393）。（来源：L393—L395；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-17.md"
+    },
+    {
+      "id": "ch22-section-18-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 399,
+          "line_end": 403,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 22 章「著作」小节（源文 L399）。（来源：L399—L403；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch22-section-18.md"
+    }
+  ]
+}

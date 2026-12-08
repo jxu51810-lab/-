@@ -1,0 +1,434 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch36/full.md",
+  "source_sha256": "E32E41B31873EF53A371FBF883387E6E6FA10B570C980CCB14157C1D13077DFC",
+  "source_line_count": 940,
+  "note": "第 13 章：10 类共 21 张卡（term 21）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L240 # 愛して頂載 ピックダ-民謠曲I",
+    "L354 # · maVo",
+    "L415 # 島津又ネキノ新作品展覧會 5月56日於札幌駅前ブランドホテル2階大宴會場"
+  ],
+  "candidates": [
+    {
+      "id": "ch36-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 5,
+          "line_end": 7,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 36 章「简介」小节（源文 L5）。（来源：L5—L7；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-01.md"
+    },
+    {
+      "id": "ch36-section-02-term",
+      "label": "发展设计的策略",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 发展设计的策略",
+          "line_start": 19,
+          "line_end": 21,
+          "anchor": "## · 发展设计的策略"
+        }
+      ],
+      "decision_note": "第 36 章「发展设计的策略」小节（源文 L19）。（来源：L19—L21；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-02.md"
+    },
+    {
+      "id": "ch36-section-03-term",
+      "label": "法国的影响",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 法国的影响",
+          "line_start": 29,
+          "line_end": 31,
+          "anchor": "## · 法国的影响"
+        }
+      ],
+      "decision_note": "第 36 章「法国的影响」小节（源文 L29）。（来源：L29—L31；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-03.md"
+    },
+    {
+      "id": "ch36-section-04-term",
+      "label": "工业合理化运动",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·工业合理化运动",
+          "line_start": 41,
+          "line_end": 43,
+          "anchor": "## ·工业合理化运动"
+        }
+      ],
+      "decision_note": "第 36 章「工业合理化运动」小节（源文 L41）。（来源：L41—L43；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-04.md"
+    },
+    {
+      "id": "ch36-section-05-term",
+      "label": "生活方式改革和西式产品",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·生活方式改革和西式产品",
+          "line_start": 92,
+          "line_end": 94,
+          "anchor": "## ·生活方式改革和西式产品"
+        }
+      ],
+      "decision_note": "第 36 章「生活方式改革和西式产品」小节（源文 L92）。（来源：L92—L94；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-05.md"
+    },
+    {
+      "id": "ch36-section-06-term",
+      "label": "民间艺术和新兴民间艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·民间艺术和新兴民间艺术",
+          "line_start": 122,
+          "line_end": 124,
+          "anchor": "## ·民间艺术和新兴民间艺术"
+        }
+      ],
+      "decision_note": "第 36 章「民间艺术和新兴民间艺术」小节（源文 L122）。（来源：L122—L124；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-06.md"
+    },
+    {
+      "id": "ch36-section-07-term",
+      "label": "重工业和交通",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·重工业和交通",
+          "line_start": 138,
+          "line_end": 140,
+          "anchor": "## ·重工业和交通"
+        }
+      ],
+      "decision_note": "第 36 章「重工业和交通」小节（源文 L138）。（来源：L138—L140；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-07.md"
+    },
+    {
+      "id": "ch36-section-08-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·平面设计",
+          "line_start": 194,
+          "line_end": 196,
+          "anchor": "## ·平面设计"
+        }
+      ],
+      "decision_note": "第 36 章「平面设计」小节（源文 L194）。（来源：L194—L196；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-08.md"
+    },
+    {
+      "id": "ch36-section-09-term",
+      "label": "平面设计的诞生",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计的诞生",
+          "line_start": 212,
+          "line_end": 214,
+          "anchor": "## 平面设计的诞生"
+        }
+      ],
+      "decision_note": "第 36 章「平面设计的诞生」小节（源文 L212）。（来源：L212—L214；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-09.md"
+    },
+    {
+      "id": "ch36-section-10-term",
+      "label": "美人画海报",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 美人画海报",
+          "line_start": 253,
+          "line_end": 255,
+          "anchor": "## 美人画海报"
+        }
+      ],
+      "decision_note": "第 36 章「美人画海报」小节（源文 L253）。（来源：L253—L255；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-10.md"
+    },
+    {
+      "id": "ch36-section-11-term",
+      "label": "美术设计的成熟期",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 美术设计的成熟期",
+          "line_start": 292,
+          "line_end": 294,
+          "anchor": "## 美术设计的成熟期"
+        }
+      ],
+      "decision_note": "第 36 章「美术设计的成熟期」小节（源文 L292）。（来源：L292—L294；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-11.md"
+    },
+    {
+      "id": "ch36-section-12-term",
+      "label": "前卫和无产阶级美术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 前卫和无产阶级美术",
+          "line_start": 346,
+          "line_end": 348,
+          "anchor": "## 前卫和无产阶级美术"
+        }
+      ],
+      "decision_note": "第 36 章「前卫和无产阶级美术」小节（源文 L346）。（来源：L346—L348；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-12.md"
+    },
+    {
+      "id": "ch36-section-13-term",
+      "label": "广告和出版物中的摄影",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告和出版物中的摄影",
+          "line_start": 382,
+          "line_end": 384,
+          "anchor": "## 广告和出版物中的摄影"
+        }
+      ],
+      "decision_note": "第 36 章「广告和出版物中的摄影」小节（源文 L382）。（来源：L382—L384；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-13.md"
+    },
+    {
+      "id": "ch36-section-14-term",
+      "label": "海外的日本人",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 海外的日本人",
+          "line_start": 440,
+          "line_end": 442,
+          "anchor": "## · 海外的日本人"
+        }
+      ],
+      "decision_note": "第 36 章「海外的日本人」小节（源文 L440）。（来源：L440—L442；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-14.md"
+    },
+    {
+      "id": "ch36-section-15-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 552,
+          "line_end": 552,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 36 章「参考文献」小节（源文 L552）。（来源：L552—L552；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-15.md"
+    },
+    {
+      "id": "ch36-section-16-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 554,
+          "line_end": 556,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 36 章「文献综述」小节（源文 L554）。（来源：L554—L556；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-16.md"
+    },
+    {
+      "id": "ch36-section-17-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 570,
+          "line_end": 574,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 36 章「著作」小节（源文 L570）。（来源：L570—L574；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-17.md"
+    },
+    {
+      "id": "ch36-section-18-term",
+      "label": "著作章节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 856,
+          "line_end": 860,
+          "anchor": "## 著作章节"
+        }
+      ],
+      "decision_note": "第 36 章「著作章节」小节（源文 L856）。（来源：L856—L860；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-18.md"
+    },
+    {
+      "id": "ch36-section-19-term",
+      "label": "文章和会议论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文章和会议论文",
+          "line_start": 894,
+          "line_end": 896,
+          "anchor": "## 文章和会议论文"
+        }
+      ],
+      "decision_note": "第 36 章「文章和会议论文」小节（源文 L894）。（来源：L894—L896；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-19.md"
+    },
+    {
+      "id": "ch36-section-20-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 926,
+          "line_end": 928,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 36 章「论文」小节（源文 L926）。（来源：L926—L928；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-20.md"
+    },
+    {
+      "id": "ch36-section-21-term",
+      "label": "网络",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 网络",
+          "line_start": 930,
+          "line_end": 932,
+          "anchor": "## 网络"
+        }
+      ],
+      "decision_note": "第 36 章「网络」小节（源文 L930）。（来源：L930—L932；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch36-section-21.md"
+    }
+  ]
+}

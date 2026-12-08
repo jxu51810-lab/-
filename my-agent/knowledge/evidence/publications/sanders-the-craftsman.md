@@ -1,0 +1,12 @@
+# 证据表：The Craftsman
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-sanders-the-craftsman-001 | units/publications/sanders-the-craftsman | title_original | world-design-history-ch13 | L1360 | Sanders, Barry, ed. The Craftsman: An Anthology. Santa Barbara and Salt Lake City: Peregrine Smith, 1978. | bibliographic_fact | book_world-design-history | — |
+| evd-sanders-the-craftsman-002 | units/publications/sanders-the-craftsman | author | world-design-history-ch13 | L1360 | Sanders, Barry, ed. The Craftsman: An Anthology. Santa Barbara and Salt Lake City: Peregrine Smith, 1978. | bibliographic_fact | book_world-design-history | — |
+| evd-sanders-the-craftsman-003 | units/publications/sanders-the-craftsman | publication_year | world-design-history-ch13 | L1360 | Sanders, Barry, ed. The Craftsman: An Anthology. Santa Barbara and Salt Lake City: Peregrine Smith, 1978. | bibliographic_fact | book_world-design-history | — |
+| evd-sanders-the-craftsman-004 | units/publications/sanders-the-craftsman | publisher | world-design-history-ch13 | L1360 | Sanders, Barry, ed. The Craftsman: An Anthology. Santa Barbara and Salt Lake City: Peregrine Smith, 1978. | bibliographic_fact | book_world-design-history | — |
+| evd-sanders-the-craftsman-005 | units/publications/sanders-the-craftsman | publication_place | world-design-history-ch13 | L1360 | Sanders, Barry, ed. The Craftsman: An Anthology. Santa Barbara and Salt Lake City: Peregrine Smith, 1978. | bibliographic_fact | book_world-design-history | — |
+| evd-sanders-the-craftsman-006 | units/publications/sanders-the-craftsman | publication_type | world-design-history-ch13 | L1360 | Sanders, Barry, ed. The Craftsman: An Anthology. Santa Barbara and Salt Lake City: Peregrine Smith, 1978. | entity_identity_only | book_world-design-history | — |
+| evd-sanders-the-craftsman-007 | units/publications/sanders-the-craftsman | chicago_citation | world-design-history-ch13 | L1360 | Sanders, Barry, ed. The Craftsman: An Anthology. Santa Barbara and Salt Lake City: Peregrine Smith, 1978. | bibliographic_fact | book_world-design-history | — |
+| evd-sanders-the-craftsman-008 | units/publications/sanders-the-craftsman | bibliographic_boundary | world-design-history-ch13 | L1360 | Sanders, Barry, ed. The Craftsman: An Anthology. Santa Barbara and Salt Lake City: Peregrine Smith, 1978. | entity_identity_only | book_world-design-history | — |

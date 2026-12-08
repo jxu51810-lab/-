@@ -1,0 +1,749 @@
+{
+  "batch": "2026-12-04-ch5-a",
+  "cards": [
+    {
+      "slug": "terracotta-army",
+      "candidate_id": "terracotta-army-work",
+      "type": "work",
+      "title": "秦始皇兵马俑",
+      "name_en": "Terracotta Army",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L19、L29",
+      "location": "第5章，中国，早期系列生产和发明，西安帝陵段落",
+      "sentence_summary": "西安帝陵内有几千个等大尺寸的士兵与马匹陶俑组成兵马俑军队，每个陶俑由七大部分分别塑造后以湿黏土粘接，工人以有限部件组合出不同姿态。",
+      "description_zh": "秦始皇兵马俑是源文所述西安帝陵中几千个实际等大尺寸、栩栩如生的士兵与马匹陶俑所组成的军队。每个陶俑一般由七大部分组成，分别塑造后用湿黏土粘接；模块基本形状完成后由陶工手工添加细节，因此每个陶俑略有不同。[S1，L19、L29]",
+      "description_en": "The Terracotta Army is the force of several thousand life-size soldiers and horses found in the imperial tomb at Xi'an. Each figure was built from about seven separately modelled parts joined with wet clay, with details added by hand so that no two are identical. [S1, L19, L29]",
+      "source_context": "源文以兵马俑证明秦代已能熟练运用大规模技术生产陶俑，并以它说明模块化组合与工队组织。",
+      "gaps": "源文未载陶俑总数、单体尺寸、烧制温度与窑址；未出现委托动词，帝陵与陶俑的制作指令关系未明写。",
+      "confidence": "high",
+      "relations_note": "与秦始皇的委托关系在源文中没有委托动词，判为证据不足，未建边（见 rel-qin-terracotta）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "兵马俑（兵马俑军队）",
+          "span": "L19",
+          "claim": "源文以“兵马俑军队”称这批陶俑。",
+          "scope": "basic_fact",
+          "quote": "士兵与马匹所组成的兵马俑军队"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "西安帝陵内几千个实际等大尺寸的士兵与马匹陶俑，构成一支军队。",
+          "span": "L19",
+          "claim": "源文给出兵马俑的规模与构成。",
+          "scope": "source_claim",
+          "quote": "里面有几千个实际等大尺寸、栩栩如生的士兵与马匹所组成的兵马俑军队"
+        },
+        {
+          "name": "material_medium",
+          "value": "陶俑；由七大部分分别塑造后用湿黏土粘接。",
+          "span": "L19",
+          "claim": "源文说明陶俑的分件塑造与粘接方式。",
+          "scope": "source_claim",
+          "quote": "每个陶俑一般由七大部分组成，需要分别塑造然后用湿黏土粘接"
+        },
+        {
+          "name": "design_analysis",
+          "value": "两种脚和腿与八种躯干和头部组合出多样姿态，小细节由手工添加造成个体差异。",
+          "span": "L19",
+          "claim": "源文以部件组合解释姿态差异的来源。",
+          "scope": "source_claim",
+          "quote": "两种类型的脚和腿与八种不同的躯干和头部的组合"
+        },
+        {
+          "name": "cultural_context",
+          "value": "模块使用与工队组织被视为中国对批量生产技术的思考和探索。",
+          "span": "L29",
+          "claim": "源文把兵马俑的生产方式定为批量生产技术的探索。",
+          "scope": "interpretive_claim",
+          "quote": "陶瓷模块的使用和陶俑组装工人的团队组织标志着中国对批量生产技术的思考和探索"
+        }
+      ]
+    },
+    {
+      "slug": "qin-shi-huang",
+      "candidate_id": "qin-shi-huang-person",
+      "type": "person",
+      "title": "秦始皇",
+      "name_en": "Qin Shi Huang",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L19",
+      "location": "第5章，中国，早期系列生产和发明，西安帝陵段落",
+      "sentence_summary": "秦始皇于公元前221年统一中国，此时中国已能熟练运用大规模技术生产陶俑，其西安帝陵出土兵马俑。",
+      "description_zh": "秦始皇是中国第一个皇帝，于公元前221年统一中国。源文以他所处的时代为界，说明此时中国已可熟练运用大规模技术生产陶俑，并以西安帝陵的兵马俑为证。[S1，L19]",
+      "description_en": "Qin Shi Huang, the first emperor of China, unified the country in 221 BCE. The source uses his reign as the point at which China could already mass-produce tomb figurines, citing the army in the imperial tomb at Xi'an. [S1, L19]",
+      "source_context": "源文把秦始皇统一作为秦代大规模陶俑生产的时间坐标。",
+      "gaps": "源文未载其生卒年、在位年数、陵墓营建过程与工官制度；亦未载他本人对陶俑制作的任何指令。",
+      "confidence": "medium",
+      "relations_note": "源文未出现秦始皇下令制作陶俑的表述，委托关系未建边（见 rel-qin-terracotta，判为证据不足）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "秦始皇",
+          "span": "L19",
+          "claim": "源文称其为秦始皇。",
+          "scope": "basic_fact",
+          "quote": "中国第一个皇帝秦始皇于公元前221年统一中国"
+        },
+        {
+          "name": "period",
+          "value": "公元前221年统一中国。",
+          "span": "L19",
+          "claim": "源文把统一之年定在公元前221年。",
+          "scope": "basic_fact",
+          "quote": "秦始皇于公元前221年统一中国"
+        },
+        {
+          "name": "major_contributions",
+          "value": "统一中国；其西安帝陵出土兵马俑。",
+          "span": "L19",
+          "claim": "源文以统一与帝陵两事定位秦始皇。",
+          "scope": "source_claim",
+          "quote": "西安帝陵的发现就证明了这个事实"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文只在陶俑生产段落提及秦始皇，未述其政治制度与文化政策。",
+          "span": "L19",
+          "claim": "源文对秦始皇的叙述限于统一与帝陵。",
+          "scope": "source_claim",
+          "quote": "这时中国已经可以熟练地运用大规模的技术生产陶俑"
+        }
+      ]
+    },
+    {
+      "slug": "imperial-kiln",
+      "candidate_id": "imperial-kiln-term",
+      "type": "term",
+      "title": "官窑（秦代陶俑作坊）",
+      "name_en": "imperial kiln",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L19、L31",
+      "location": "第5章，中国，早期系列生产和发明，官营作坊段落",
+      "sentence_summary": "负责生产兵马俑的是具有高度严密组织的官窑；汉代漆器亦主要由朝廷控制的工厂生产，工匠分工明确并由监工监管。",
+      "description_zh": "官窑是源文所述负责生产兵马俑的、具有高度严密组织的官营作坊。其管理方式被比作工厂：组织大量生产工人在较短时期内制造皇帝的“军队”。汉代漆器生产同样由朝廷控制的工厂承担，工种包括漆匠、轮金工、画家和抛光工，皆由监工监管。[S1，L19、L31]",
+      "description_en": "The imperial kiln is the tightly organised state workshop that produced the tomb figurines; the source compares its management to a factory. Han lacquer production was likewise run by court-controlled workshops with divided crafts and supervisors. [S1, L19, L31]",
+      "source_context": "源文以官窑与汉代官营作坊说明早期工厂式生产制度在中国的成立。",
+      "gaps": "源文未载官窑的名称、地点、规模与工官层级；也未说明其与后世“官窑”瓷器概念的关系。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与兵马俑、漆器的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "官窑",
+          "span": "L19",
+          "claim": "源文以“官窑”称生产陶俑的官营作坊。",
+          "scope": "basic_fact",
+          "quote": "负责生产这些陶俑的是具有高度严密组织的官窑"
+        },
+        {
+          "name": "definition",
+          "value": "具有高度严密组织、负责生产陶俑的官营窑场。",
+          "span": "L19",
+          "claim": "源文以组织严密与官营属性界定官窑。",
+          "scope": "source_claim",
+          "quote": "具有高度严密组织的官窑"
+        },
+        {
+          "name": "characteristics",
+          "value": "组织大量工人在短期内制造皇帝的“军队”，管理技术更接近工厂。",
+          "span": "L29",
+          "claim": "源文把官窑的管理技术比作工厂。",
+          "scope": "interpretive_claim",
+          "quote": "这种管理技术更像是出自一家工厂"
+        },
+        {
+          "name": "related_terms",
+          "value": "汉代漆器由朝廷控制的工厂生产，工匠含漆匠、轮金工、画家与抛光工。",
+          "span": "L31",
+          "claim": "源文以汉代漆器作坊类比官营工厂的分工。",
+          "scope": "source_claim",
+          "quote": "主要由朝廷控制的工厂生产并供给皇室和各种朝廷机构的官员使用"
+        }
+      ]
+    },
+    {
+      "slug": "modular-assembly",
+      "candidate_id": "modular-assembly-procedure",
+      "type": "procedure",
+      "title": "模块化组装生产",
+      "name_en": "modular assembly",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L19、L29",
+      "location": "第5章，中国，早期系列生产和发明，模块与工队段落",
+      "sentence_summary": "陶工掌握制造陶瓷模块并组合成陶俑的方法：小队工人在监工管理下用相同的有限基本部件制作，不使用装配线，姿态差异来自组合方式。",
+      "description_zh": "模块化组装生产是源文所述秦代陶俑的制作方式：陶工制造陶瓷模块并将其组合在一起，生产过程不采用装配线，而是小队工人在监工管理下使用相同的、数量有限的基本部件；姿态差异源于工人的创造性组合。源文并称公元前3000年已有模块化生产的陶罐。[S1，L19、L29]",
+      "description_en": "Modular assembly is the method described for the Qin figurines: potters made ceramic modules and combined them, with small teams under supervisors using a limited set of identical parts rather than an assembly line; variety came from combination. The source also notes modular pottery jars by 3000 BCE. [S1, L19, L29]",
+      "source_context": "源文用模块与工队解释秦代如何在短期内造出大量陶俑，并把它与工厂式管理区分开。",
+      "gaps": "源文未载模块的具体尺寸、模具材料与成品率；“公元前3000年已有模块化陶罐”只有一句断言，未给出处。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；「发明者→procedure」在 KDS 16 条谓词中无对应项（creation 的 range 只到 work/publication），故不建边。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "制造陶瓷模块并将其组合成陶俑。",
+          "span": "L19",
+          "claim": "源文以模块制造与组合定义该工序。",
+          "scope": "source_claim",
+          "quote": "掌握了如何制造陶瓷模块并将其组合在一起制作陶俑的陶工"
+        },
+        {
+          "name": "process_steps",
+          "value": "分别塑造七大部分，用湿黏土粘接，模块基本形状完成后再手工添加细节。",
+          "span": "L19",
+          "claim": "源文给出分件—粘接—加细节的步骤。",
+          "scope": "source_claim",
+          "quote": "一旦模块的基本形状完成，陶工即用手工添加细节"
+        },
+        {
+          "name": "operating_mechanism",
+          "value": "以少量标准部件的组合方式产生姿态与状态的差异。",
+          "span": "L19",
+          "claim": "源文把多样性归因于组合方式。",
+          "scope": "source_claim",
+          "quote": "陶俑呈现的各种不同的姿势和状态源于工人的创造性组合方式"
+        },
+        {
+          "name": "constraints",
+          "value": "不使用装配线；由小队工人在监工管理下以有限基本部件制作。",
+          "span": "L19",
+          "claim": "源文明确排除装配线，并给出工队组织方式。",
+          "scope": "source_claim",
+          "quote": "生产过程不采用装配线，而是小队工人在监工的管理下使用相同的、数量有限的基本部件进行制作"
+        },
+        {
+          "name": "period_developed",
+          "value": "秦朝（公元前221年起）；源文称公元前3000年已有模块化生产的陶罐。",
+          "span": "L29",
+          "claim": "源文给出模块化生产的最早迹象与秦代应用。",
+          "scope": "source_claim",
+          "quote": "早在公元前3000年就有模块化生产的陶罐"
+        }
+      ]
+    },
+    {
+      "slug": "porcelain",
+      "candidate_id": "porcelain-term",
+      "type": "term",
+      "title": "瓷器（白瓷与青花）",
+      "name_en": "porcelain",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L33",
+      "location": "第5章，中国，早期系列生产和发明，陶瓷技术段落",
+      "sentence_summary": "商朝已能生产白陶，7世纪唐朝能生产白瓷，10世纪可制极薄瓷器，14世纪景德镇出现青花。",
+      "description_zh": "瓷器是源文所述中国陶瓷技术的产物：商朝已有白陶，7世纪唐朝能生产白瓷，10世纪可把陶瓷器做得如现今餐具一样薄；14世纪景德镇首先出现以蓝色氧化钴料绘纹、上釉烧窑的青花制品。[S1，L33]",
+      "description_en": "Porcelain is the outcome of Chinese ceramic technique described by the source: white pottery under the Shang, white porcelain by the seventh century, vessels as thin as modern tableware by the tenth, and blue-and-white ware first made at Jingdezhen in the fourteenth. [S1, L33]",
+      "source_context": "源文以白陶—白瓷—薄胎—青花的顺序说明陶瓷技术的累积。",
+      "gaps": "源文未载胎土配方、烧成温度、窑炉结构；亦未给出任何具体器物或窑址。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "白瓷、青花",
+          "span": "L33",
+          "claim": "源文以白瓷与青花称两类瓷器。",
+          "scope": "basic_fact",
+          "quote": "在陶瓷行业已经能够生产出一种称之为白瓷的瓷器"
+        },
+        {
+          "name": "definition",
+          "value": "7世纪唐朝可生产的白瓷；10世纪可制得极薄的陶瓷器。",
+          "span": "L33",
+          "claim": "源文给出白瓷的出现时段与薄胎水平。",
+          "scope": "source_claim",
+          "quote": "到了10世纪，他们能把陶瓷器制作得如同现今的餐具一样薄"
+        },
+        {
+          "name": "characteristics",
+          "value": "青花以蓝色氧化钴料绘纹，再上釉烧窑，14世纪首现于景德镇。",
+          "span": "L33",
+          "claim": "源文描述青花的工艺与产地。",
+          "scope": "source_claim",
+          "quote": "一种在瓷器上用蓝色氧化钴料绘制纹饰图像，然后上釉和烧窑的技术首先出现在景德镇"
+        },
+        {
+          "name": "historical_context",
+          "value": "青花是欧洲人梦寐以求的制品。",
+          "span": "L33",
+          "claim": "源文称青花在欧洲享有盛名。",
+          "scope": "source_claim",
+          "quote": "这就是欧洲人梦寐以求的著名“青花”（blue-and-white）制品"
+        }
+      ]
+    },
+    {
+      "slug": "junk-ship",
+      "candidate_id": "junk-ship-term",
+      "type": "term",
+      "title": "舢板（中式帆船）",
+      "name_en": "junk",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L37",
+      "location": "第5章，中国，早期系列生产和发明，船舶设计段落",
+      "sentence_summary": "舢板是中国船舶设计，方形船尾与平底船体，帆可向内转向以适应顶风航行，明代舰队多达400艘。",
+      "description_zh": "舢板（junk）是源文所述中国船舶设计：方形船尾、平底船体，与腓尼基船舶不同；帆可向内转向以适应顶风航行。历史学家 H. 沃灵顿·史密斯认为它特别适合狂风暴雨的海区。汉代之后各朝继续为贸易与战争改良，明代军事指挥官曾指挥多达400艘船的舰队。[S1，L37]",
+      "description_en": "The junk is the Chinese ship type described by the source: square stern, flat bottom, and sails that can be turned inward to work to windward; H. Warrington Smyth is cited as calling it efficient in stormy seas. Later dynasties improved it, and Ming commanders led fleets of up to 400 ships. [S1, L37]",
+      "source_context": "源文把舢板列为中国除陶瓷与漆器之外的工业化方式之一。",
+      "gaps": "源文未载船体尺寸、载重、水密隔舱等结构；亦未给具体船例。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "舢板",
+          "span": "L37",
+          "claim": "源文以“舢板”称该船型。",
+          "scope": "basic_fact",
+          "quote": "被称为“舢板”（junk）的中国船舶设计"
+        },
+        {
+          "name": "characteristics",
+          "value": "方形船尾、平底船体。",
+          "span": "L37",
+          "claim": "源文以船尾与船底形态界定舢板。",
+          "scope": "source_claim",
+          "quote": "其中之一是其方形船尾和平底船体"
+        },
+        {
+          "name": "source_interpretation",
+          "value": "帆可向内转向以适应顶风航行；被评為适合狂风暴雨海区的高效设计。",
+          "span": "L37",
+          "claim": "源文给出帆的转向能力与适用海况。",
+          "scope": "source_claim",
+          "quote": "中式帆船的帆可以向内转向以适应顶风航行"
+        },
+        {
+          "name": "historical_context",
+          "value": "明代军事指挥官曾指挥多达400艘船的舰队投入战斗。",
+          "span": "L37",
+          "claim": "源文以明代舰队规模说明舢板的军事使用。",
+          "scope": "source_claim",
+          "quote": "军事指挥官曾指挥着多达400艘船的舰队投入战斗"
+        }
+      ]
+    },
+    {
+      "slug": "breast-strap-harness",
+      "candidate_id": "breast-strap-harness-term",
+      "type": "term",
+      "title": "胸带马具",
+      "name_en": "breast-strap harness",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L39",
+      "location": "第5章，中国，早期系列生产和发明，发明段落",
+      "sentence_summary": "中国发明了防止马匹窒息的胸带马具，汉代广泛应用，同类装置在欧洲到8世纪才出现。",
+      "description_zh": "胸带马具是源文所述中国发明之一，用于防止马匹窒息。它在汉代（公元前206—公元220年）得到广泛应用，而源文称这在欧洲到8世纪才出现。[S1，L39]",
+      "description_en": "The breast-strap harness is one of the Chinese inventions named by the source, used to keep horses from choking. It was widely applied in the Han period (206 BCE–220 CE), whereas the source says the same device appeared in Europe only in the eighth century. [S1, L39]",
+      "source_context": "源文以胸带马具作为中国早于欧洲的发明例证。",
+      "gaps": "源文未载其形制、材质与系驾方式，也未说明欧洲实例的具体地点。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "胸带马具",
+          "span": "L39",
+          "claim": "源文以“胸带马具”称该装置。",
+          "scope": "basic_fact",
+          "quote": "中国还发明了防止马匹窒息的胸带马具"
+        },
+        {
+          "name": "definition",
+          "value": "防止马匹窒息的系驾装置。",
+          "span": "L39",
+          "claim": "源文以功能界定该装置。",
+          "scope": "source_claim",
+          "quote": "防止马匹窒息的胸带马具"
+        },
+        {
+          "name": "historical_context",
+          "value": "汉代（公元前206—公元220年）广泛应用。",
+          "span": "L39",
+          "claim": "源文给出其在中国广泛应用的时代。",
+          "scope": "source_claim",
+          "quote": "这些发明在汉代得以广泛应用（公元前206—公元220年）"
+        },
+        {
+          "name": "distinctions",
+          "value": "同类装置在欧洲到8世纪才出现。",
+          "span": "L39",
+          "claim": "源文给出欧洲出现的时间以作对照。",
+          "scope": "source_claim",
+          "quote": "而这在8世纪才在欧洲出现"
+        }
+      ]
+    },
+    {
+      "slug": "waterwheel-hammer",
+      "candidate_id": "waterwheel-hammer-term",
+      "type": "term",
+      "title": "水轮杵锤",
+      "name_en": "water-powered trip hammer",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L39",
+      "location": "第5章，中国，早期系列生产和发明，水力机械段落",
+      "sentence_summary": "早在公元前1世纪，中国已用垂直水轮机驱动杵锤进行稻谷去壳并为铁熔炉风箱提供动力；亚当·卢卡斯认为水车的工业应用晚至3世纪末至5世纪初，故系进口。",
+      "description_zh": "水轮杵锤是源文所述以垂直水轮机驱动的机械：早在公元前1世纪，中国就用它进行稻谷去壳，并为铁熔炉的风箱提供动力。源文同时引述亚当·卢卡斯的相反判断——中国直到3世纪末至5世纪初才把装有水平和垂直水轮机的水车用于工业，这表明它们是进口自地中海地区。两种说法并列保留。[S1，L39]",
+      "description_en": "The water-powered trip hammer is the machine the source describes: from as early as the first century BCE, a vertical waterwheel drove trip hammers for hulling rice and for blowing iron-furnace bellows. The source also reports Adam Lucas's contrary view that industrial use of waterwheels came only in the late third to early fifth century, implying import from the Mediterranean. [S1, L39]",
+      "source_context": "源文在同一段并列中国早期使用水力的记载与卢卡斯的进口说。",
+      "gaps": "源文未载水轮机的结构、效率与遗址；两说的依据均未展开，无法在单源内裁决。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与亚当·卢卡斯判断的关系属观点对立，不进关系层。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "水车、杵锤（垂直水轮机）",
+          "span": "L39",
+          "claim": "源文以水车与杵锤称该装置。",
+          "scope": "basic_fact",
+          "quote": "中国就开始利用垂直水轮机驱动杵锤进行稻谷去壳"
+        },
+        {
+          "name": "definition",
+          "value": "以垂直水轮机驱动杵锤，用于稻谷去壳与铁熔炉鼓风的机械。",
+          "span": "L39",
+          "claim": "源文给出该机械的动力来源与两项用途。",
+          "scope": "source_claim",
+          "quote": "为铁熔炉的风箱提供动力"
+        },
+        {
+          "name": "historical_context",
+          "value": "中国早在公元前1世纪已使用。",
+          "span": "L39",
+          "claim": "源文把中国使用时间定在公元前1世纪。",
+          "scope": "source_claim",
+          "quote": "早在公元前1世纪"
+        },
+        {
+          "name": "source_interpretation",
+          "value": "亚当·卢卡斯认为中国到3世纪末至5世纪初才把水车用于工业，故水车系进口自地中海地区。",
+          "span": "L39",
+          "claim": "源文记录卢卡斯对水车来源的相反判断。",
+          "scope": "source_claim",
+          "quote": "这表明它们是进口自地中海地区"
+        }
+      ]
+    },
+    {
+      "slug": "song-dynasty",
+      "candidate_id": "song-dynasty-polity",
+      "type": "polity",
+      "title": "宋朝",
+      "name_en": "Song dynasty",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L46",
+      "location": "第5章，中国，早期系列生产和发明，宋代段落",
+      "sentence_summary": "宋朝存续300多年，分北宋（960—1127）与南宋（1127—1279），初都汴梁后迁临安，1279年为忽必烈所灭。",
+      "description_zh": "宋朝是源文所述中国王朝：经济活跃、掌握先进技术与文化，存续300多年，1279年被忽必烈的军队击败。初都汴梁（今开封），1127年因女真攻击南迁临安（今杭州），年表因此分为北宋（960—1127年）与南宋（1127—1279年）。[S1，L46]",
+      "description_en": "The Song is the dynasty described by the source: economically active and technically advanced, lasting more than three centuries until its defeat by Kublai Khan's armies in 1279. It first ruled from Bianliang (Kaifeng) and moved south to Lin'an (Hangzhou) in 1127, hence the division into Northern (960–1127) and Southern Song (1127–1279). [S1, L46]",
+      "source_context": "源文以宋为五代十国动乱之后的统一王朝，并以其商业与技术的活跃为后文铺垫。",
+      "gaps": "源文未载其疆域、官制、税制与人口数字；仅给出都城与分期。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "宋（北宋、南宋）",
+          "span": "L46",
+          "claim": "源文以宋称该王朝并给出南北两段。",
+          "scope": "basic_fact",
+          "quote": "宋的年表通常分为两个部分：北宋（960—1127年）和南宋（1127—1279年）"
+        },
+        {
+          "name": "active_period",
+          "value": "960—1279年；北宋960—1127年，南宋1127—1279年。",
+          "span": "L46",
+          "claim": "源文给出两段的起讫年。",
+          "scope": "basic_fact",
+          "quote": "北宋（960—1127年）和南宋（1127—1279年）"
+        },
+        {
+          "name": "territory",
+          "value": "初都汴梁（今开封），1127年南迁临安（今杭州）。",
+          "span": "L46",
+          "claim": "源文给出都城及其迁移。",
+          "scope": "source_claim",
+          "quote": "故在1127年向南转移，迁都于临安，即现今的杭州"
+        },
+        {
+          "name": "historical_context",
+          "value": "经济活跃、掌握先进技术与文化，1279年为忽必烈军队击败而退出历史舞台。",
+          "span": "L46",
+          "claim": "源文概述宋朝的经济技术状况与灭亡。",
+          "scope": "source_claim",
+          "quote": "宋朝的经济十分活跃，掌握着先进技术和文化"
+        }
+      ]
+    },
+    {
+      "slug": "paper-money",
+      "candidate_id": "paper-money-term",
+      "type": "term",
+      "title": "纸币",
+      "name_en": "paper money",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L60",
+      "location": "第5章，中国，早期系列生产和发明，宋代商业段落",
+      "sentence_summary": "宋朝廷为促进国内贸易、弥补铸币铜缺口而推出世界上最早的纸币，先在特定区域有限使用，后在金银储备支撑下全国通行。",
+      "description_zh": "纸币是源文所述宋朝廷推出的世界上最早的纸币，目的是促进国内贸易并弥补铸币出现的铜缺口。它最初在特定区域有限使用，在金银储备的支撑下才开始在全国范围内使用。[S1，L60]",
+      "description_en": "Paper money is the world's earliest such currency, issued by the Song court to promote domestic trade and offset a copper shortage in coinage. It was first used on a limited regional basis and later circulated nationally, backed by silver and gold reserves. [S1, L60]",
+      "source_context": "源文把纸币放在城市扩张、人口增长与工匠组织强化的同一段中叙述。",
+      "gaps": "源文未载纸币名称、面额、发行机构与印制方式。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "纸币",
+          "span": "L60",
+          "claim": "源文称该货币为纸币。",
+          "scope": "basic_fact",
+          "quote": "宋朝廷推出了世界上最早的纸币"
+        },
+        {
+          "name": "definition",
+          "value": "宋朝廷为促进国内贸易、弥补铸币铜缺口而发行的纸币，为世界上最早。",
+          "span": "L60",
+          "claim": "源文给出纸币的发行目的与最早地位。",
+          "scope": "source_claim",
+          "quote": "为了促进国内贸易和弥补铸币出现的铜缺口"
+        },
+        {
+          "name": "characteristics",
+          "value": "最初在特定区域有限使用，后在金银储备支撑下全国通行。",
+          "span": "L60",
+          "claim": "源文描述纸币的流通范围变化。",
+          "scope": "source_claim",
+          "quote": "这最初在特定的区域有限使用，但在金银储备的支撑下，纸币开始在全国范围内使用"
+        },
+        {
+          "name": "historical_context",
+          "value": "汴梁与临安人口超过一百万，是当时世界上最大的城市之一。",
+          "span": "L60",
+          "claim": "源文给出纸币出现的城市背景。",
+          "scope": "source_claim",
+          "quote": "超过一百万人口的汴梁和临安都是当时世界上最大的城市之一"
+        }
+      ]
+    },
+    {
+      "slug": "ding-kiln",
+      "candidate_id": "ding-kiln-term",
+      "type": "term",
+      "title": "定窑",
+      "name_en": "Ding kiln",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L62、L64",
+      "location": "第5章，中国，早期系列生产和发明，宋窑段落",
+      "sentence_summary": "定窑以纯净白瓷闻名，代表作是浅刻莲花与缠枝纹的牙白釉瓷盘；其瓷被认为是最薄的宋瓷，属宋代五种经典陶瓷之一，并发明阶梯式叠置筒形窑具。",
+      "description_zh": "定窑是源文所述宋代瓷窑，以生产纯净的白瓷闻名，代表作为有浅刻莲花和缠枝纹的牙白釉瓷盘。定窑陶瓷被认为是最薄的宋瓷，属宋代五种经典陶瓷之一；其重要发明是使用呈阶梯式叠置的筒形窑具，以增加一次性烧制的数量。[S1，L62、L64]",
+      "description_en": "The Ding kiln is the Song kiln known for pure white ware, represented by ivory-glazed dishes with incised lotus and scroll designs. Its ware is called the thinnest of Song porcelain and one of the five classic wares; its notable invention was stepped, stacked cylindrical saggars that increased each firing's output. [S1, L62, L64]",
+      "source_context": "源文以定窑为例说明宋代各窑形成不同彩绘与釉色特征。",
+      "gaps": "源文未载窑址、烧成温度、釉料配方与窑具尺寸。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "定窑",
+          "span": "L62",
+          "claim": "源文称该窑为定窑。",
+          "scope": "basic_fact",
+          "quote": "定窑则以生产纯净的白瓷闻名"
+        },
+        {
+          "name": "definition",
+          "value": "以生产纯净白瓷闻名的宋窑，代表作为浅刻莲花缠枝纹的牙白釉瓷盘。",
+          "span": "L62",
+          "claim": "源文给出定窑的产品特征与代表作。",
+          "scope": "source_claim",
+          "quote": "定窑的代表是有浅刻莲花和缠枝纹的牙白釉瓷盘"
+        },
+        {
+          "name": "characteristics",
+          "value": "被认为是最薄的宋瓷，属宋代五种经典陶瓷之一。",
+          "span": "L64",
+          "claim": "源文给出定窑在宋瓷中的地位。",
+          "scope": "source_claim",
+          "quote": "定窑的陶瓷被认为是最薄的宋瓷，是宋代五种经典陶瓷之一"
+        },
+        {
+          "name": "applications",
+          "value": "使用呈阶梯式叠置的筒形窑具，增加一次性烧制的数量。",
+          "span": "L64",
+          "claim": "源文记载定窑的装烧技术发明。",
+          "scope": "source_claim",
+          "quote": "使用了呈阶梯式叠置的筒形窑具，以此增加一次性烧制的数量"
+        }
+      ]
+    },
+    {
+      "slug": "curved-shaft-plow",
+      "candidate_id": "curved-shaft-plow-term",
+      "type": "term",
+      "title": "曲辕犁与铁犁",
+      "name_en": "curved-shaft plough",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L68",
+      "location": "第5章，中国，早期系列生产和发明，农业工具段落",
+      "sentence_summary": "宋代改良唐朝的曲辕犁；铁犁专用于开垦荒地，附短厚刀片切断芦苇与根茎；另有秧马与木制翻水车。",
+      "description_zh": "曲辕犁是唐代已有、宋代加以改良的犁具。源文另述专为开垦荒地设计的铁犁，其上附加短厚的刀片以切断芦苇和根茎；同段还提到便利种植的“秧马”与提水灌溉的木制翻水车。[S1，L68]",
+      "description_en": "The curved-shaft plough is the Tang implement improved in the Song. The source also describes an iron plough designed for breaking waste land, fitted with short thick blades to cut reeds and roots, alongside the 'seedling horse' and a wooden water-lifting wheel. [S1, L68]",
+      "source_context": "源文以农具改良说明宋代并非只在军事领域有发明。",
+      "gaps": "源文未载犁的尺寸、用材与牵引方式；秧马与翻水车的形制亦未描述。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "曲辕犁、铁犁",
+          "span": "L68",
+          "claim": "源文以曲辕犁与铁犁称两种犁具。",
+          "scope": "basic_fact",
+          "quote": "如改良了唐朝的曲辕犁"
+        },
+        {
+          "name": "characteristics",
+          "value": "铁犁专用于开垦荒地，附加短厚刀片以切断芦苇和根茎。",
+          "span": "L68",
+          "claim": "源文给出铁犁的用途与构造特征。",
+          "scope": "source_claim",
+          "quote": "铁犁被设计出来专门用于开垦荒地，上面还附加了短厚的刀片，用于切断芦苇和根茎"
+        },
+        {
+          "name": "related_terms",
+          "value": "秧马便利种植；木制翻水车用于提水灌溉。",
+          "span": "L68",
+          "claim": "源文同段列出另两种农业器具。",
+          "scope": "source_claim",
+          "quote": "另一个被称作“秧马”的工具方便了种植活动，而木制翻水车则被用来提水灌溉农田"
+        }
+      ]
+    },
+    {
+      "slug": "song-iron",
+      "candidate_id": "song-iron-term",
+      "type": "term",
+      "title": "宋代钢铁生产",
+      "name_en": "Song iron production",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L70",
+      "location": "第5章，中国，早期系列生产和发明，钢铁段落",
+      "sentence_summary": "宋代生产大量钢铁，一些历史学家视作早期工业革命，但它未像欧洲工业革命那样激发经济发展与帝国野心；钢铁用于锤子、针、船钉、悬索桥链条等量产物品。",
+      "description_zh": "宋代钢铁生产是源文所述的大规模冶铁业。中国在此期间生产了大量钢铁，一些历史学家将其视作早期工业革命，但源文同时指出它并没有像欧洲成熟的工业革命那样激发经济发展和帝国的野心。钢铁用于大规模生产锤子、针、船钉、悬索桥链条等物品。[S1，L70]",
+      "description_en": "Song iron production is the large-scale iron industry described by the source. Some historians treat it as an early industrial revolution, yet the source notes it did not spur economic development and imperial ambition as Europe's mature industrial revolution did. Iron went into hammers, needles, ship nails and suspension-bridge chains. [S1, L70]",
+      "source_context": "源文以钢铁产量与用途讨论“早期工业革命”说法的成立限度。",
+      "gaps": "源文未载产量数字、炉型、燃料与工场组织；「早期工业革命」只是转述某些历史学家的说法，未给出处。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与欧洲工业革命的比较属史学判断，不进关系层。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "钢铁（宋代钢铁生产）",
+          "span": "L70",
+          "claim": "源文以钢铁称该产业的产品。",
+          "scope": "basic_fact",
+          "quote": "中国生产了大量的钢铁"
+        },
+        {
+          "name": "historical_context",
+          "value": "一些历史学家把宋代钢铁生产视作早期工业革命。",
+          "span": "L70",
+          "claim": "源文转述「早期工业革命」这一判断。",
+          "scope": "interpretive_claim",
+          "quote": "这让一些历史学家将其视作早期工业革命"
+        },
+        {
+          "name": "distinctions",
+          "value": "未像欧洲成熟的工业革命那样激发经济发展和帝国的野心。",
+          "span": "L70",
+          "claim": "源文给出该判断的反面限定。",
+          "scope": "interpretive_claim",
+          "quote": "而它并没有像欧洲成熟的工业革命一样激发经济发展和帝国的野心"
+        },
+        {
+          "name": "applications",
+          "value": "用于锤子、针、船钉、悬索桥链条及内外贸易所需物品的量产。",
+          "span": "L70",
+          "claim": "源文列出钢铁的量产用途。",
+          "scope": "source_claim",
+          "quote": "包括锤子、针、船钉、悬索桥的链条和其他日益增长的国内和对外贸易中所需要的物品"
+        }
+      ]
+    },
+    {
+      "slug": "wujing-zongyao",
+      "candidate_id": "wujing-zongyao-publication",
+      "type": "publication",
+      "title": "《武经总要》",
+      "name_en": "Wujing Zongyao",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L72",
+      "location": "第5章，中国，早期系列生产和发明，火药段落",
+      "sentence_summary": "《武经总要》1044年出版，是最重要军事技术的集合，最早记录火药配方，涵盖战舰、火攻船、喷火器、发射机等，也是雕版印刷代表作。",
+      "description_zh": "《武经总要》是源文所述1044年出版的军事技术专著，被称为最重要军事技术的集合。它最早记录了火药配方，涵盖从海军战舰、火攻船到喷火器、发射机等许多类型的武器，同时是令人印象深刻的雕版印刷代表作。[S1，L72]",
+      "description_en": "The Wujing Zongyao is the 1044 military compendium described by the source as the most important collection of military technology. It records the earliest gunpowder formula and covers warships, fire ships, flame throwers and launchers, and is itself an impressive example of woodblock printing. [S1, L72]",
+      "source_context": "源文以该书作为火药配方的最早文献，并同时用它说明宋代印刷水平。",
+      "gaps": "源文未载编者、卷数、刊刻地与版式；只给出出版年与内容范围。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《武经总要》",
+          "span": "L72",
+          "claim": "源文以《武经总要》称该书。",
+          "scope": "basic_fact",
+          "quote": "《武经总要》（最重要军事技术的集合）"
+        },
+        {
+          "name": "publication_type",
+          "value": "军事技术专著，插图丰富的雕版印刷书籍。",
+          "span": "L72",
+          "claim": "源文界定其性质与印制方式。",
+          "scope": "source_claim",
+          "quote": "这本插图丰富的中文专著"
+        },
+        {
+          "name": "publication_year",
+          "value": "1044年。",
+          "span": "L72",
+          "claim": "源文给出出版年。",
+          "scope": "basic_fact",
+          "quote": "最早被记录于1044年出版"
+        },
+        {
+          "name": "contents",
+          "value": "最早的火药配方；涵盖海军战舰、火攻船、喷火器、发射机等武器类型。",
+          "span": "L72",
+          "claim": "源文列出该书的内容范围。",
+          "scope": "source_claim",
+          "quote": "涵盖了从海军战舰、火攻船到喷火器、发射机等许多类型的武器"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "编者、卷数、刊刻地与版式未载。",
+          "span": "L72",
+          "claim": "源文未给出书目细节。",
+          "scope": "source_claim",
+          "quote": "同时也是令人印象深刻的雕版印刷代表作"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# 证据表：Furniture
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-luciesmith-furniture-001 | units/publications/luciesmith-furniture | title_original | world-design-history-ch13 | L1240 | Lucie-Smith, Edward. Furniture: A Concise History. New York and Toronto: Oxford University Press, 1979. | bibliographic_fact | book_world-design-history | — |
+| evd-luciesmith-furniture-002 | units/publications/luciesmith-furniture | author | world-design-history-ch13 | L1240 | Lucie-Smith, Edward. Furniture: A Concise History. New York and Toronto: Oxford University Press, 1979. | bibliographic_fact | book_world-design-history | — |
+| evd-luciesmith-furniture-003 | units/publications/luciesmith-furniture | publication_year | world-design-history-ch13 | L1240 | Lucie-Smith, Edward. Furniture: A Concise History. New York and Toronto: Oxford University Press, 1979. | bibliographic_fact | book_world-design-history | — |
+| evd-luciesmith-furniture-004 | units/publications/luciesmith-furniture | publisher | world-design-history-ch13 | L1240 | Lucie-Smith, Edward. Furniture: A Concise History. New York and Toronto: Oxford University Press, 1979. | bibliographic_fact | book_world-design-history | — |
+| evd-luciesmith-furniture-005 | units/publications/luciesmith-furniture | publication_place | world-design-history-ch13 | L1240 | Lucie-Smith, Edward. Furniture: A Concise History. New York and Toronto: Oxford University Press, 1979. | bibliographic_fact | book_world-design-history | — |
+| evd-luciesmith-furniture-006 | units/publications/luciesmith-furniture | publication_type | world-design-history-ch13 | L1240 | Lucie-Smith, Edward. Furniture: A Concise History. New York and Toronto: Oxford University Press, 1979. | entity_identity_only | book_world-design-history | — |
+| evd-luciesmith-furniture-007 | units/publications/luciesmith-furniture | chicago_citation | world-design-history-ch13 | L1240 | Lucie-Smith, Edward. Furniture: A Concise History. New York and Toronto: Oxford University Press, 1979. | bibliographic_fact | book_world-design-history | — |
+| evd-luciesmith-furniture-008 | units/publications/luciesmith-furniture | bibliographic_boundary | world-design-history-ch13 | L1240 | Lucie-Smith, Edward. Furniture: A Concise History. New York and Toronto: Oxford University Press, 1979. | entity_identity_only | book_world-design-history | — |

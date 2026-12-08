@@ -1,0 +1,411 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch34/full.md",
+  "source_sha256": "6565BC669D6027F4F1073B3A14B129CC44F1375BA7D5B2BE6DB2F15B9873F07F",
+  "source_line_count": 708,
+  "note": "第 13 章：10 类共 20 张卡（term 20）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L189 # এ, এচ, জহরের অভিবাদন সহ প্রীতি উপহার।"
+  ],
+  "candidates": [
+    {
+      "id": "ch34-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 7,
+          "line_end": 9,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 34 章「简介」小节（源文 L7）。（来源：L7—L9；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-01.md"
+    },
+    {
+      "id": "ch34-section-02-term",
+      "label": "印度",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 15,
+          "line_end": 15,
+          "anchor": "## ·印度"
+        }
+      ],
+      "decision_note": "第 34 章「印度」小节（源文 L15）。（来源：L15—L15；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-02.md"
+    },
+    {
+      "id": "ch34-section-03-term",
+      "label": "手工业角色",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工业角色",
+          "line_start": 17,
+          "line_end": 19,
+          "anchor": "## 手工业角色"
+        }
+      ],
+      "decision_note": "第 34 章「手工业角色」小节（源文 L17）。（来源：L17—L19；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-03.md"
+    },
+    {
+      "id": "ch34-section-04-term",
+      "label": "抵制英国货运动",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 抵制英国货运动",
+          "line_start": 39,
+          "line_end": 41,
+          "anchor": "## 抵制英国货运动"
+        }
+      ],
+      "decision_note": "第 34 章「抵制英国货运动」小节（源文 L39）。（来源：L39—L41；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-04.md"
+    },
+    {
+      "id": "ch34-section-05-term",
+      "label": "东方学专家和手工浪漫主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 东方学专家和手工浪漫主义",
+          "line_start": 55,
+          "line_end": 57,
+          "anchor": "## 东方学专家和手工浪漫主义"
+        }
+      ],
+      "decision_note": "第 34 章「东方学专家和手工浪漫主义」小节（源文 L55）。（来源：L55—L57；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-05.md"
+    },
+    {
+      "id": "ch34-section-06-term",
+      "label": "国外设计师和印度消费者",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 国外设计师和印度消费者",
+          "line_start": 73,
+          "line_end": 75,
+          "anchor": "## 国外设计师和印度消费者"
+        }
+      ],
+      "decision_note": "第 34 章「国外设计师和印度消费者」小节（源文 L73）。（来源：L73—L75；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-06.md"
+    },
+    {
+      "id": "ch34-section-07-term",
+      "label": "甘地与“印度土布”的政治",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 甘地与“印度土布”的政治",
+          "line_start": 97,
+          "line_end": 99,
+          "anchor": "## 甘地与“印度土布”的政治"
+        }
+      ],
+      "decision_note": "第 34 章「甘地与“印度土布”的政治」小节（源文 L97）。（来源：L97—L99；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-07.md"
+    },
+    {
+      "id": "ch34-section-08-term",
+      "label": "工业化：英国政策",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化：英国政策",
+          "line_start": 121,
+          "line_end": 123,
+          "anchor": "## 工业化：英国政策"
+        }
+      ],
+      "decision_note": "第 34 章「工业化：英国政策」小节（源文 L121）。（来源：L121—L123；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-08.md"
+    },
+    {
+      "id": "ch34-section-09-term",
+      "label": "工业化：印度的回应",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化：印度的回应",
+          "line_start": 145,
+          "line_end": 147,
+          "anchor": "## 工业化：印度的回应"
+        }
+      ],
+      "decision_note": "第 34 章「工业化：印度的回应」小节（源文 L145）。（来源：L145—L147；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-09.md"
+    },
+    {
+      "id": "ch34-section-10-term",
+      "label": "版式、印刷以及广告",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 版式、印刷以及广告",
+          "line_start": 169,
+          "line_end": 171,
+          "anchor": "## 版式、印刷以及广告"
+        }
+      ],
+      "decision_note": "第 34 章「版式、印刷以及广告」小节（源文 L169）。（来源：L169—L171；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-10.md"
+    },
+    {
+      "id": "ch34-section-11-term",
+      "label": "广告",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告",
+          "line_start": 179,
+          "line_end": 181,
+          "anchor": "## 广告"
+        }
+      ],
+      "decision_note": "第 34 章「广告」小节（源文 L179）。（来源：L179—L181；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-11.md"
+    },
+    {
+      "id": "ch34-section-12-term",
+      "label": "印度的电影海报",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 印度的电影海报",
+          "line_start": 248,
+          "line_end": 250,
+          "anchor": "## 印度的电影海报"
+        }
+      ],
+      "decision_note": "第 34 章「印度的电影海报」小节（源文 L248）。（来源：L248—L250；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-12.md"
+    },
+    {
+      "id": "ch34-section-13-term",
+      "label": "缅甸",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·缅甸",
+          "line_start": 269,
+          "line_end": 271,
+          "anchor": "## ·缅甸"
+        }
+      ],
+      "decision_note": "第 34 章「缅甸」小节（源文 L269）。（来源：L269—L271；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-13.md"
+    },
+    {
+      "id": "ch34-section-14-term",
+      "label": "其他地区",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 其他地区",
+          "line_start": 282,
+          "line_end": 284,
+          "anchor": "## · 其他地区"
+        }
+      ],
+      "decision_note": "第 34 章「其他地区」小节（源文 L282）。（来源：L282—L284；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-14.md"
+    },
+    {
+      "id": "ch34-section-15-term",
+      "label": "参考书目",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考书目",
+          "line_start": 298,
+          "line_end": 298,
+          "anchor": "## · 参考书目"
+        }
+      ],
+      "decision_note": "第 34 章「参考书目」小节（源文 L298）。（来源：L298—L298；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-15.md"
+    },
+    {
+      "id": "ch34-section-16-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 300,
+          "line_end": 302,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 34 章「文献综述」小节（源文 L300）。（来源：L300—L302；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-16.md"
+    },
+    {
+      "id": "ch34-section-17-term",
+      "label": "专著",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 专著",
+          "line_start": 312,
+          "line_end": 316,
+          "anchor": "## 专著"
+        }
+      ],
+      "decision_note": "第 34 章「专著」小节（源文 L312）。（来源：L312—L316；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-17.md"
+    },
+    {
+      "id": "ch34-section-18-term",
+      "label": "摘录",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 摘录",
+          "line_start": 625,
+          "line_end": 629,
+          "anchor": "## 摘录"
+        }
+      ],
+      "decision_note": "第 34 章「摘录」小节（源文 L625）。（来源：L625—L629；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-18.md"
+    },
+    {
+      "id": "ch34-section-19-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 657,
+          "line_end": 661,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 34 章「论文」小节（源文 L657）。（来源：L657—L661；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-19.md"
+    },
+    {
+      "id": "ch34-section-20-term",
+      "label": "学位论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 学位论文",
+          "line_start": 706,
+          "line_end": 708,
+          "anchor": "## 学位论文"
+        }
+      ],
+      "decision_note": "第 34 章「学位论文」小节（源文 L706）。（来源：L706—L708；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch34-section-20.md"
+    }
+  ]
+}

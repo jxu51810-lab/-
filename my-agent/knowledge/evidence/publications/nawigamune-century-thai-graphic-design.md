@@ -1,0 +1,10 @@
+# 证据表：A Century of Thai Graphic Design
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-nawigamune-century-thai-graphic-design-001 | units/publications/nawigamune-century-thai-graphic-design | title_original | world-design-history-ch16 | L441 | Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000. | bibliographic_fact | book_world-design-history | — |
+| evd-nawigamune-century-thai-graphic-design-002 | units/publications/nawigamune-century-thai-graphic-design | publication_type | world-design-history-ch16 | L441 | Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000. | entity_identity_only | book_world-design-history | — |
+| evd-nawigamune-century-thai-graphic-design-003 | units/publications/nawigamune-century-thai-graphic-design | chicago_citation | world-design-history-ch16 | L441 | Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000. | bibliographic_fact | book_world-design-history | — |
+| evd-nawigamune-century-thai-graphic-design-004 | units/publications/nawigamune-century-thai-graphic-design | bibliographic_boundary | world-design-history-ch16 | L441 | Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000. | entity_identity_only | book_world-design-history | — |
+| evd-nawigamune-century-thai-graphic-design-005 | units/publications/nawigamune-century-thai-graphic-design | publisher | world-design-history-ch16 | L441 | Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000. | bibliographic_fact | book_world-design-history | — |
+| evd-nawigamune-century-thai-graphic-design-006 | units/publications/nawigamune-century-thai-graphic-design | publication_year | world-design-history-ch16 | L441 | Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000. | bibliographic_fact | book_world-design-history | — |

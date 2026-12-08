@@ -1,0 +1,8 @@
+# 证据表：Industrialization and Dependence: Australia's Road to Economic Development, 1870—1939
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-cochrane-industrialization-and-dependence-australia-001 | units/publications/cochrane-industrialization-and-dependence-australia | title_original | world-design-history-ch14 | L560 | Cochrane, Peter. Industrialization and Dependence: Australia's Road to Economic Development, 1870—1939. St. Lucia, Queensland: | bibliographic_fact | book_world-design-history | — |
+| evd-cochrane-industrialization-and-dependence-australia-002 | units/publications/cochrane-industrialization-and-dependence-australia | publication_type | world-design-history-ch14 | L560 | Cochrane, Peter. Industrialization and Dependence: Australia's Road to Economic Development, 1870—1939. St. Lucia, Queensland: | entity_identity_only | book_world-design-history | — |
+| evd-cochrane-industrialization-and-dependence-australia-003 | units/publications/cochrane-industrialization-and-dependence-australia | chicago_citation | world-design-history-ch14 | L560 | Cochrane, Peter. Industrialization and Dependence: Australia's Road to Economic Development, 1870—1939. St. Lucia, Queensland: | bibliographic_fact | book_world-design-history | — |
+| evd-cochrane-industrialization-and-dependence-australia-004 | units/publications/cochrane-industrialization-and-dependence-australia | bibliographic_boundary | world-design-history-ch14 | L560 | Cochrane, Peter. Industrialization and Dependence: Australia's Road to Economic Development, 1870—1939. St. Lucia, Queensland: | entity_identity_only | book_world-design-history | — |

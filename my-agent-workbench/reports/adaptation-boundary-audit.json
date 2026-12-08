@@ -1,0 +1,513 @@
+{
+  "as_of": "2026-12-01",
+  "audit_scope": "Step 1 automation (adapt_ku_types.py / verify_ku_types.py / config/ku-types.json)",
+  "access": {
+    "e_drive": "read-only",
+    "accepted_config_modified": false,
+    "adapt_main_never_invoked": true
+  },
+  "targets": {
+    "scripts/adapt_ku_types.py": "e1e4f2b7a4375984d315b8e6e7fbcaacd513c45a2e8465db7ddcf58ac88c1550",
+    "scripts/verify_ku_types.py": "1ecb74c9f4406585bba518875860b5cd6308055240cec89bd9180ad8419c696e",
+    "config/ku-types.json": "548ca1b32668926441dae4c2fa1dbe5cd907e29894bc228c53a29e1b453bef1f",
+    "reports/verification.json": "757b775a7f1e946611c8c5a0da083ed3d65cec22de8992dce20b7ed639901257",
+    "reports/ku-type-adaptation.json": "ef227677361318e0f27ae57c3ae28e9938f2d13bd78665da58c87d2d19fb61ef",
+    "reports/real-ku-stats.json": "83635ed946dd2abb582c7e0ba4075cd538cefc57b44792bdfd924d7a0793c806"
+  },
+  "verification_baseline": "35/35 PASS",
+  "counts": {
+    "findings": 11,
+    "confirmed": 10,
+    "critical": 2,
+    "dimensions": [
+      "authority",
+      "input",
+      "invariant",
+      "parsing",
+      "provenance",
+      "scope",
+      "semantic",
+      "validation"
+    ]
+  },
+  "findings": [
+    {
+      "id": "F-01",
+      "dimension": "validation",
+      "severity": "critical",
+      "verdict": "confirmed",
+      "evidence": {
+        "verify_imports_extract": true,
+        "verify_import_lines": "24-29",
+        "extract_call_lines": [
+          53
+        ],
+        "compare_call_lines": [
+          57,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          66,
+          68,
+          70,
+          72,
+          73,
+          75,
+          76,
+          78,
+          79,
+          80,
+          81,
+          83,
+          85,
+          87,
+          89,
+          91
+        ],
+        "compare_count": 23,
+        "verification_report_pass": "35/35",
+        "self_referential_checks": "23 compare + body min count + required-matches-document = 25",
+        "independent_external_checks": "source sha256 / zero KU / 8 dirs / gitkeep / instances empty = 5",
+        "partly_dependent_checks": "no-domain-leak uses SOURCE_DOMAIN_MARKERS imported from adapt; inconsistencies >= 4 only counts entries"
+      },
+      "detail": "verify_ku_types.py 直接 import 生成脚本的 extract()。35 项中 25 项的左右两侧都来自同一解析器（配置 = 上次输出，data = 本次输出），PASS 只证明「配置与解析器自洽」，不证明解析正确、不证明手写常量与源文档相符、不证明出处字符串真实。另有 5 项是真正独立的外部校验（源哈希、0 实例、目录），2 项只查数量或依赖同源手写标记，不应一并算作自证，也不应一并算作有效验收。历史实证：body-template「6 项 / 首节二选一」失真时 33/33 PASS，人工读源文档才发现，修正后 35/35 仍 PASS —— 同一框架下错与对都能通过。"
+    },
+    {
+      "id": "F-02",
+      "dimension": "validation",
+      "severity": "high",
+      "verdict": "confirmed",
+      "evidence": {
+        "config_top_level_keys": [
+          "authority_chain",
+          "body_template",
+          "boundaries",
+          "directory_map",
+          "empty_quality_tables",
+          "frontmatter",
+          "generated_at_utc",
+          "guarantees",
+          "hierarchy",
+          "knowledge_unit_instances",
+          "mechanical_authority",
+          "migration_map_actual_state",
+          "naming",
+          "pending_for_step_3",
+          "provenance",
+          "relations",
+          "schema_version",
+          "source_project_leftovers_to_strip",
+          "source_root",
+          "source_system_inconsistencies",
+          "state_honesty",
+          "status",
+          "step",
+          "unit_types"
+        ],
+        "verify_referenced_top_level_keys": [
+          "body_template",
+          "boundaries",
+          "directory_map",
+          "frontmatter",
+          "hierarchy",
+          "knowledge_unit_instances",
+          "pending_for_step_3",
+          "provenance",
+          "relations",
+          "source_project_leftovers_to_strip",
+          "source_system_inconsistencies",
+          "state_honesty",
+          "unit_types"
+        ],
+        "uncovered_top_level_keys": [
+          "authority_chain",
+          "empty_quality_tables",
+          "generated_at_utc",
+          "guarantees",
+          "mechanical_authority",
+          "migration_map_actual_state",
+          "naming",
+          "schema_version",
+          "source_root",
+          "status",
+          "step"
+        ],
+        "uncovered_top_level_count": 11,
+        "uncovered_config_paths": [
+          "authority_chain",
+          "body_template/first_section_rule",
+          "body_template/note",
+          "body_template/sections",
+          "body_template/source",
+          "boundaries/claim",
+          "boundaries/cluster",
+          "boundaries/deprecated_type_mapping_registry",
+          "boundaries/deprecated_type_mapping_taxonomy",
+          "empty_quality_tables",
+          "empty_quality_tables/claim-registry.yml",
+          "empty_quality_tables/relation-index.yml",
+          "frontmatter/conditional",
+          "frontmatter/initial_status",
+          "frontmatter/sources_structure",
+          "frontmatter/sub_type_vocab",
+          "generated_at_utc",
+          "guarantees",
+          "hierarchy/fields",
+          "hierarchy/note",
+          "hierarchy/source",
+          "mechanical_authority",
+          "migration_map_actual_state",
+          "migration_map_actual_state/entries",
+          "migration_map_actual_state/status",
+          "migration_map_actual_state/total_entries",
+          "naming",
+          "naming/rules_excerpt",
+          "naming/source",
+          "relations/source",
+          "schema_version",
+          "source_root",
+          "state_honesty/rule",
+          "state_honesty/source",
+          "status",
+          "step"
+        ],
+        "uncovered_path_count": 36,
+        "unit_type_comparison_line": "compare(\"unit type set\", [u[\"type\"] for u in config[\"unit_types\"]],",
+        "coverage_metric_scope": "top-level + second-level key paths; whole-dict compares cover their descendants; unit_types list elements are outside this metric and checked separately"
+      },
+      "detail": "35 项复验从未触及的顶层键 11 个、顶层/二级键路径 36 条（清单见 evidence）。尤其 unit_types 只比较 [u['type']]，其 role_registry / definition_taxonomy / directory / 各 *_source 字段全部未比对；sub_type_vocab、naming.rules_excerpt、body_template.sections、hierarchy.fields、authority_chain、initial_status、deprecated_type_mapping_*、guarantees 及所有 source 字符串均不在复验范围内。统计口径：config.get() 引用已计入覆盖；整体 dict 比较（如 directory_map）其下子键视为已覆盖；unit_types 列表元素级字段不在此路径口径内，另以源码行单独举证，未夸大缺口。"
+    },
+    {
+      "id": "F-03",
+      "dimension": "semantic",
+      "severity": "high",
+      "verdict": "confirmed",
+      "evidence": {
+        "handwritten_module_constants": {
+          "CONTRACT_FILES": {
+            "type": "list",
+            "size": 21
+          },
+          "SOURCE_DOMAIN_MARKERS": {
+            "type": "list",
+            "size": 11
+          },
+          "TYPE_HEADING_MAP": {
+            "type": "dict",
+            "size": 8
+          },
+          "ROLE_TITLES": {
+            "type": "dict",
+            "size": 8
+          },
+          "DEFINITIONS": {
+            "type": "dict",
+            "size": 8
+          },
+          "REF": {
+            "type": "str",
+            "size": 43
+          }
+        },
+        "docstring_claim": "adapt_ku_types.py L4-5: 'Every emitted value is parsed from an actual source file and carries a provenance record'",
+        "definitions_vs_taxonomy_L130_137": [
+          {
+            "type": "event",
+            "verbatim_match": true,
+            "config": "特定时间/地点/参与者的历史发生项",
+            "source": "特定时间/地点/参与者的历史发生项"
+          },
+          {
+            "type": "institution",
+            "verbatim_match": false,
+            "config": "具有组织结构、制度目标的实体",
+            "source": "具有组织结构、制度目标的实体（博物馆/图书馆/学校/报社）"
+          },
+          {
+            "type": "person",
+            "verbatim_match": true,
+            "config": "可被指认为个人的行动者（设计师/学者/艺术家/工程师/哲学家）",
+            "source": "可被指认为个人的行动者（设计师/学者/艺术家/工程师/哲学家）"
+          },
+          {
+            "type": "place",
+            "verbatim_match": true,
+            "config": "地理坐标点或空间位置（遗迹/机构/城市/区域）",
+            "source": "地理坐标点或空间位置（遗迹/机构/城市/区域）"
+          },
+          {
+            "type": "procedure",
+            "verbatim_match": true,
+            "config": "可被执行/复用/传授的操作性知识（工艺/方法/流程）",
+            "source": "可被执行/复用/传授的操作性知识（工艺/方法/流程）"
+          },
+          {
+            "type": "publication",
+            "verbatim_match": true,
+            "config": "具有书目身份的文本出版物（专著/论文/宣言/报告）",
+            "source": "具有书目身份的文本出版物（专著/论文/宣言/报告）"
+          },
+          {
+            "type": "term",
+            "verbatim_match": true,
+            "config": "稳定术语、概念名称、设计原则、分类名称",
+            "source": "稳定术语、概念名称、设计原则、分类名称"
+          },
+          {
+            "type": "work",
+            "verbatim_match": true,
+            "config": "可被观看/分析/复制的视觉与物质对象",
+            "source": "可被观看/分析/复制的视觉与物质对象"
+          }
+        ],
+        "definition_mismatches": [
+          "institution"
+        ],
+        "registry_roles_occurrences": [
+          283,
+          285
+        ],
+        "inconsistency_append_lines": [
+          431,
+          441,
+          452,
+          461
+        ],
+        "unconditional_append_lines": [
+          461
+        ]
+      },
+      "detail": "脚本 docstring 声称「每个输出值都从源文件解析」，但 definition_taxonomy / role_registry 来自手写的 DEFINITIONS / ROLE_TITLES，4 条不一致的 detail/resolution/sources 全是手写文案，render_markdown 与 build_config 中大量规则/状态/pending 文案也是静态字符串。实测手写 DEFINITIONS 与 taxonomy.md L130-137 逐字比对，1 条不一致（institution），且 35 项复验完全检测不到。此外 registry_roles 从 §二 表格解析后从未被使用（仅出现在赋值行），实际输出用的是手写 ROLE_TITLES。"
+    },
+    {
+      "id": "F-04",
+      "dimension": "semantic",
+      "severity": "high",
+      "verdict": "confirmed",
+      "evidence": {
+        "total_inconsistency_appends": 4,
+        "condition_triggered": 3,
+        "unconditional_append_lines": [
+          461
+        ],
+        "unconditional_id": "authority-chain-tension",
+        "structure_node_detail_claims": "taxonomy.md 类型总览写 Structure Nodes（5 类，含 Cluster）；taxonomy-registry.md 写 4 类；audit_repo.py STRUCTURE_DIRS 为 4 类；AGENTS.md 第 74 条明确 Cluster 不是 structure node。",
+        "structure_node_sources": [
+          ".agents/skills/01-intake/ingest/references/taxonomy.md §类型总览",
+          "01-domain/taxonomy-registry.md §三",
+          "scripts/audit_repo.py STRUCTURE_DIRS",
+          "AGENTS.md §三 第 18 条"
+        ],
+        "AGENTS_md_L74": "18. 层级主轴为 `domain -> dimension -> theme -> topic -> KU`；A.1/B.2 等稳定代码现表示 Level 3 theme，Topic 是可研究问题，KU 通过多对多 `topic_memberships` 提供材料。Cluster 是可作用于任意层级的发现候选，不是 "
+      },
+      "detail": "4 条「自动检出的不一致」中 3 条由 if 条件触发，authority-chain-tension 是无条件 append 的硬编码结论；4 条 detail 里的具体断言从未被机器核验。实测 structure-node-count 的 detail 写「AGENTS.md 第 74 条」，但 L74 实际是「18. 层级主轴…」即第 18 条（74 是行号），且其 sources 又写「§三 第 18 条」——同一条记录内部自相矛盾。故「脚本自动检出 4 处」应改述为「脚本记录 4 处（3 条件触发 + 1 人工登记）」。"
+    },
+    {
+      "id": "F-05",
+      "dimension": "parsing",
+      "severity": "high",
+      "verdict": "confirmed",
+      "evidence": {
+        "registry_mapping_count": 7,
+        "registry_first_entry": {
+          "old": "旧 type",
+          "new": "新 type | 迁移日期",
+          "source": "01-domain/taxonomy-registry.md §五"
+        },
+        "registry_source_header_L51": "| 旧 type | 新 type | 迁移日期 |",
+        "registry_source_data_rows": 6,
+        "taxonomy_mapping_count": 0,
+        "taxonomy_heading": [
+          148,
+          "### 废弃类型映射"
+        ],
+        "taxonomy_source_data_rows": 4,
+        "h2_section_finds_deprecated_mapping": false,
+        "h2_titles": [
+          "文件命名规范",
+          "类型总览",
+          "Person（人物）",
+          "Institution（机构）",
+          "Term（术语）",
+          "Procedure（规程）",
+          "Event（事件）",
+          "作品（Work）",
+          "核心内容",
+          "著作（Publication）",
+          "地点（Place）",
+          "通用规则"
+        ]
+      },
+      "detail": "表头被 table_rows() 当成数据：deprecated_type_mapping_registry[0] 是「旧 type | 新 type | 迁移日期」这一表头行（源 L51），因为过滤枚举未包含「旧 type」。另 taxonomy.md 的「废弃类型映射」是 ### 三级标题（L148），而 section() 只按 ## 切分，导致 taxonomy 侧 4 条真实映射被静默丢成 []。后果：上一轮发现的「两份废弃类型映射表不一致」在已验收配置里只剩 registry 一侧（且首条为伪数据）；而 35 项复验未覆盖这两个字段。这是 F-01 / F-02 的具体后果实例，三者构成闭环证据。"
+    },
+    {
+      "id": "F-06",
+      "dimension": "input",
+      "severity": "medium",
+      "verdict": "confirmed",
+      "evidence": {
+        "contract_files_count": 21,
+        "files_referenced_by_extract": [
+          ".agents/guards/state-honesty.md",
+          ".agents/skills/01-intake/ingest/references/body-template.md",
+          ".agents/skills/01-intake/ingest/references/hierarchy-field.md",
+          ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md",
+          ".agents/skills/01-intake/ingest/references/relation-types.yml",
+          ".agents/skills/01-intake/ingest/references/taxonomy.md",
+          "01-domain/taxonomy-registry.md",
+          "04-knowledge/quality/claim-registry.yml",
+          "04-knowledge/quality/relation-index.yml",
+          "06-runtime/governance/taxonomy-migration-map.json",
+          "scripts/audit_repo.py"
+        ],
+        "parsed_count": 11,
+        "read_but_not_structurally_parsed": [
+          ".agents/skills/01-intake/ingest/SKILL.md",
+          ".agents/skills/01-intake/ingest/references/citation.md",
+          ".agents/skills/01-intake/ingest/references/distillation-system-contract.md",
+          ".agents/skills/01-intake/ingest/references/relation-types.md",
+          "01-domain/dimension-registry.md",
+          "01-domain/domain-registry.md",
+          "01-domain/index.md",
+          "01-domain/naming-conventions.md",
+          "01-domain/workflow-overrides.md",
+          "AGENTS.md"
+        ],
+        "read_only_count": 10,
+        "provenance_granularity": "file-level sha256 list, not item-level provenance"
+      },
+      "detail": "CONTRACT_FILES 的 21 份是「读取清单」而非「解析清单」：只有 11 份被结构化解析，其余 10 份只参与哈希登记与领域标记 grep（如 AGENTS.md、ingest/SKILL.md、citation.md、domain/dimension-registry.md 等）。provenance 是文件级哈希，不是每个字段值的出处行号；配置里的 '§一' / '第 67–80 行' 等 source 字符串是手写、未校验。"
+    },
+    {
+      "id": "F-07",
+      "dimension": "authority",
+      "severity": "high",
+      "verdict": "confirmed",
+      "evidence": {
+        "external_evidence_file": "reports/real-ku-stats.json",
+        "required_field_coverage": {
+          "INFO-KU": {
+            "covered": 12,
+            "total": 12,
+            "missing": [],
+            "frontmatter_field_union_size": 49
+          },
+          "PNP-KU": {
+            "covered": 6,
+            "total": 12,
+            "missing": [
+              "confidence",
+              "consensus",
+              "last_verified",
+              "review_due",
+              "source_count",
+              "version"
+            ],
+            "frontmatter_field_union_size": 9
+          }
+        }
+      },
+      "detail": "Step 1 的「12 个机械必需字段」是 COPYS / INFO-KU 谱系的局部契约，不是知识元的普遍定义：同一批真实成稿中 INFO-KU 覆盖 12/12，PNP-KU 只覆盖 6/12（缺 confidence / consensus / source_count / last_verified / review_due / version），且 PNP frontmatter 字段并集仅 9 个。因此把 8 类 / 12 字段当作「知识元类型适配的普适成果」属于权威越界；4 个悬置决策两章后仍未拍板正源于此。"
+    },
+    {
+      "id": "F-08",
+      "dimension": "invariant",
+      "severity": "medium",
+      "verdict": "confirmed",
+      "evidence": {
+        "adapt_datetime_now_lines": [
+          749
+        ],
+        "verify_datetime_now_lines": [
+          143
+        ],
+        "config_generated_at_utc": "2026-12-01T12:14:55.488581+00:00",
+        "adaptation_report_generated_at_utc": "2026-12-01T12:14:55.488581+00:00",
+        "timestamps_equal": true
+      },
+      "detail": "build_config 用 datetime.now()，运行报告复用同一时间戳；每次重跑 adapt_ku_types.py 都会改写 config/ku-types.json 与 ku-type-adaptation.json 的时间戳，因此 Step 1 权威配置不可无损复跑（Step 2/3 已改用 profile 固定 as-of）。本轮审查全程未重跑 adapt，故已验收权威文件零改动；verify 的 checked_at_utc 同样每次变，但只影响报告文件。"
+    },
+    {
+      "id": "F-10",
+      "dimension": "provenance",
+      "severity": "medium",
+      "verdict": "confirmed",
+      "evidence": {
+        "config_authority_chain": [
+          "AGENTS.md",
+          "01-domain/taxonomy-registry.md",
+          "01-domain/workflow-overrides.md",
+          "01-domain/naming-conventions.md",
+          ".agents/guards/",
+          "scripts/agent_guard.py",
+          ".agents/skills/**/SKILL.md",
+          ".agents/skills/**/references/*.md",
+          "README.md"
+        ],
+        "AGENTS_md_section5_priority": [
+          "AGENTS.md",
+          "01-domain/taxonomy-registry.md",
+          "01-domain/workflow-overrides.md",
+          "01-domain/naming-conventions.md",
+          ".agents/guards/",
+          "scripts/agent_guard.py",
+          "SKILL.md",
+          "references/*.md",
+          "README.md"
+        ],
+        "rewritten_entries": [
+          {
+            "index": 7,
+            "config": ".agents/skills/**/SKILL.md",
+            "AGENTS_md_L115": "SKILL.md"
+          },
+          {
+            "index": 8,
+            "config": ".agents/skills/**/references/*.md",
+            "AGENTS_md_L116": "references/*.md"
+          }
+        ],
+        "guarantees_claim": "every item carries a source provenance record"
+      },
+      "detail": "config.authority_chain 是手写改写而非逐字转录：AGENTS.md §五 第 7/8 项被泛化为 '**/' glob（见 rewritten_entries），第 6/9 项删去了反引号外的说明文字；该字段无 source、无复验覆盖。guarantees 末条 'every item carries a source provenance record' 与 provenance 的文件级粒度不符 —— 条目级 source 字符串是手写且未校验。"
+    },
+    {
+      "id": "F-11",
+      "dimension": "validation",
+      "severity": "critical",
+      "verdict": "confirmed",
+      "evidence": {
+        "mutation": "body_min_section_count += 1 (simulates a wrong parser)",
+        "injection_ok": true,
+        "correct_value_from_source_numbered_list": 6,
+        "mutated_parser_produced": 7,
+        "mutated_parser_rechecked": 7,
+        "verify_style_comparison_passes": true,
+        "value_is_actually_wrong": true
+      },
+      "detail": "隔离实验（不改任何权威文件）：把解析器故意改错 1 行，用同一错误解析器生成一份配置再复验，比较结果仍然 PASS；而源文档编号清单显示正确值是 6。机器证明：verify 无法区分「解析器正确」与「解析器与配置一起错」。注意实验全程在临时目录，仅只读访问 E 盘 21 份契约。"
+    },
+    {
+      "id": "F-09",
+      "dimension": "scope",
+      "severity": "info",
+      "verdict": "boundary_declaration",
+      "evidence": {
+        "config_status": "adapted_from_source_contracts__domain_values_pending",
+        "domain_values": "pending_source",
+        "pending_for_step_3": [
+          "domain name and boundary",
+          "dimension / theme / topic codes",
+          "real design-history chapter sources",
+          "candidate-driven type changes"
+        ],
+        "ku_instances": 0
+      },
+      "detail": "命名与实质的边界：status 名为 'adapted'，但 8 类 / 12 字段 / 67 关系全部照搬源项目（信息可视化史）契约，未对《世界设计史》做任何语义判定。Step 1 的真实能力 = 机械契约层的只读转录 + 差异登记；不含领域适配、类型裁决、语义验收。真正的适配（8 类是否适用、family/archive、双语、验证字段必填性）被显式推迟到 Step 3，两章真实来源后 4 个悬置决策仍未拍板、8 类锁定。"
+    }
+  ],
+  "recommendation": "本轮只审查与记录，未改动已验收权威配置；修复需单独授权并先解决 F-08 的不可无损复跑问题。"
+}

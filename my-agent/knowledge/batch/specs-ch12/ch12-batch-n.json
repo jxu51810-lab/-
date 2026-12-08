@@ -1,0 +1,673 @@
+{
+  "batch": "ch12-n",
+  "cards": [
+    {
+      "slug": "ver-sacrum",
+      "candidate_id": "ver-sacrum-publication",
+      "type": "publication",
+      "title": "《圣春》",
+      "name_en": "Ver Sacrum",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L522、L535",
+      "location": "第12章，`## 维也纳平面设计`第一段",
+      "sentence_summary": "1897—1903 年维也纳分离派艺术杂志，推广分离派理想与计划；封面设计范围宽泛，正文浓重衬线体配几何图案。",
+      "description_zh": "源文记「维也纳的平面艺术基本局限于『分离派』于1897至1903年出版的艺术杂志《圣春》（Ver Sacrum）以及为『分离派』展览所做的海报」，「1897年首次面世，一 直持续到1903年的《圣春》试图推广『分离派』的理想和计划」；虽目标为广大公众但未获大量读者，不过鼓动了环城大道市民对荒谬艺术的强烈抗议。图 12.26 图注作「沃·萨克罗姆」。[S1，L522、L535]",
+      "description_en": "Ver Sacrum, the Vienna Secession's art magazine published 1897–1903, with wide latitude given to cover designers.",
+      "source_context": "维也纳平面艺术的核心；与《青年》《潘》《装饰艺术》对照。",
+      "gaps": "源文未给出版商、卷期与发行量；『沃·萨克罗姆』异写照录。",
+      "confidence": "high",
+      "relations_note": "与 `secession`、`first-secession-exhibition-poster`、`rudolf-von-larisch`、ch12 L 批 `gustav-klimt`/`joseph-hofmann`/`koloman-moser` 互指；C 批《潘》提及的《沃·萨克鲁》即本刊，异写并列不重建。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Ver Sacrum",
+          "span": "L522",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《圣春》（Ver Sacrum）"
+        },
+        {
+          "name": "publication_type",
+          "value": "艺术杂志",
+          "span": "L522",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "艺术杂志《圣春》（Ver Sacrum）"
+        },
+        {
+          "name": "year",
+          "value": "1897至1903年",
+          "span": "L522",
+          "claim": "源文给出年期。",
+          "scope": "basic_fact",
+          "quote": "1897至1903年出版"
+        },
+        {
+          "name": "historical_context",
+          "value": "1897 年首次面世、持续到 1903 年；试图推广分离派理想与计划",
+          "span": "L522",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "1897年首次面世，一 直持续到1903年的《圣春》试图推广“分离派”的理想和计划"
+        },
+        {
+          "name": "contents",
+          "value": "正文大部分是诗和散文，以浓重衬线体排版，被花、螺旋线及方块组成的几何图案包围",
+          "span": "L522",
+          "claim": "源文给出内容与设计。",
+          "scope": "source_claim",
+          "quote": "正文，大部分是诗和散文，以一种浓重的衬线体予以排版，尽管它们被从花到螺旋线以及方块组成的几何图案所包围"
+        },
+        {
+          "name": "impact",
+          "value": "虽目标为广大公众但未获大量读者，却鼓动了环城大道市民对荒谬艺术的强烈抗议",
+          "span": "L522",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "它从未获得大量的读者，不过它的确鼓动了环城大道市民们对于荒谬艺术的强烈抗议"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "图 12.26 图注作「沃·萨克罗姆」（L535），与 L334「沃·萨克鲁」异写并列；源文未给出版商、卷期与发行量",
+          "span": "L535",
+          "claim": "编辑处置说明：异写与书目缺口。",
+          "scope": "bibliographic_fact",
+          "quote": "早春，沃·萨克罗姆，1901 年"
+        }
+      ]
+    },
+    {
+      "slug": "secession-poster-style",
+      "candidate_id": "secession-poster-style-term",
+      "type": "term",
+      "title": "分离派海报风格",
+      "name_en": "Secession poster style",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L522、L524",
+      "location": "第12章，`## 维也纳平面设计`第一、二段",
+      "sentence_summary": "维也纳平面艺术为其展览海报发展出的华丽复杂视觉风格；短短几年内装饰性大增，几年内即消失。",
+      "description_zh": "源文记「装饰极为华丽的维也纳平面艺术展现了一种在其他地方几乎没有影响的复杂视觉风格，并且几年之内就消失了」；又记克里姆特为第一届分离派展览所作海报「在上部正在搏斗的特修斯和底部的字母之间，是克里姆特所留下来的前所未有的大块白色空间。然而短短几年之内，『分离派』海报就已经变得华丽得多了，装饰性也得到了增强」。[S1，L522、L524]",
+      "description_en": "The ornate Viennese Secession poster style, influential almost nowhere else, which disappeared within a few years.",
+      "source_context": "与维也纳平面艺术的「精致城市风格」相连；与英国民间/乡村取向对照。",
+      "gaps": "源文未给风格起讫年与形式定义。",
+      "confidence": "medium",
+      "relations_note": "与 `first-secession-exhibition-poster`、`ver-sacrum`、`rudolf-von-larisch` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "分离派海报风格",
+          "span": "L522",
+          "claim": "归纳名（源文未给专名，据上下文概括）。",
+          "scope": "source_claim",
+          "quote": "装饰极为华丽的维也纳平面艺术"
+        },
+        {
+          "name": "characteristics",
+          "value": "装饰极为华丽、复杂视觉风格，在其他地方几乎没有影响，几年之内消失",
+          "span": "L522",
+          "claim": "源文给出特征。",
+          "scope": "source_claim",
+          "quote": "装饰极为华丽的维也纳平面艺术展现了一种在其他地方几乎没有影响的复杂视觉风格，并且几年之内就消失了"
+        },
+        {
+          "name": "historical_context",
+          "value": "克里姆特第一届展览海报留有大块白色空间；短短几年内海报变得华丽得多、装饰性增强",
+          "span": "L524",
+          "claim": "源文给出演变。",
+          "scope": "source_claim",
+          "quote": "然而短短几年之内，“分离派”海报就已经变得华丽得多了，装饰性也得到了增强"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给风格起讫年与形式定义；『分离派海报风格』为归纳名",
+          "span": "L522",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "维也纳平面艺术"
+        }
+      ]
+    },
+    {
+      "slug": "first-secession-exhibition-poster",
+      "candidate_id": "first-secession-exhibition-poster-work",
+      "type": "work",
+      "title": "第一届分离派展览海报",
+      "name_en": "Poster for the First Secession Exhibition",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L524",
+      "location": "第12章，`## 维也纳平面设计`第二段",
+      "sentence_summary": "克里姆特为第一届分离派展览所作；描绘分离派艺术家与艺术家之家老一代的斗争，如特修斯与米诺陶罗斯之战。",
+      "description_zh": "源文记「古斯塔夫·克里姆特为第一届『分离派』展览所做的海报描绘了『分离派』艺术家与他们『艺术家之家』（Künstlerhaus）里的老一代艺术家之间所发生的像特修斯（Teseus）和米诺陶罗斯（Minotaur）之间的战斗一样的斗争。特修斯要杀掉米诺陶罗斯，而艺术的保护神雅典娜则旁观」。[S1，L524]",
+      "description_en": "Klimt's poster for the first Secession exhibition, depicting the artists' struggle as Theseus and the Minotaur.",
+      "source_context": "分离派视觉宣言；与艺术家博物馆（L451）对照。",
+      "gaps": "源文未给海报年份（与 1897 年第一届展相关但未明言）、尺寸与现存状况；设计语义归关系层。",
+      "confidence": "high",
+      "relations_note": "设计者 `gustav-klimt`、事件 `secession`(L 批)、对照 `kunstlerhaus`(L 批) 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Poster for the First Secession Exhibition",
+          "span": "L524",
+          "claim": "据源文题名英译。",
+          "scope": "entity_identity_only",
+          "quote": "第一届“分离派”展览所做的海报"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "分离派艺术家与艺术家之家老一代艺术家的斗争，如特修斯与米诺陶罗斯之战，雅典娜旁观",
+          "span": "L524",
+          "claim": "源文给出题材。",
+          "scope": "source_claim",
+          "quote": "像特修斯（Teseus）和米诺陶罗斯（Minotaur）之间的战斗一样的斗争"
+        },
+        {
+          "name": "visual_features",
+          "value": "上部搏斗的特修斯与底部字母之间有前所未有的大块白色空间",
+          "span": "L524",
+          "claim": "源文给出形式。",
+          "scope": "source_claim",
+          "quote": "是克里姆特所留下来的前所未有的大块白色空间"
+        },
+        {
+          "name": "design_analysis",
+          "value": "以大块白色空间形成对比；随后几年分离派海报变得华丽、装饰性增强",
+          "span": "L524",
+          "claim": "源文给出设计演变。",
+          "scope": "source_claim",
+          "quote": "然而短短几年之内，“分离派”海报就已经变得华丽得多了，装饰性也得到了增强"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给海报年份、尺寸与现存状况；『Teseus』拼写照录",
+          "span": "L524",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "特修斯（Teseus）"
+        }
+      ]
+    },
+    {
+      "slug": "rudolf-von-larisch",
+      "candidate_id": "rudolf-von-larisch-person",
+      "type": "person",
+      "title": "鲁道夫·凡·拉里奇",
+      "name_en": "Rudolf von Larisch",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L526",
+      "location": "第12章，`## 维也纳平面设计`第三段",
+      "sentence_summary": "1856—1934 年在应用艺术学校教授字体排印学与纹章学；提出正负空间理论，著《艺术字体范例》《装饰字体指导》。",
+      "description_zh": "源文记「克里姆特对装饰字母的兴趣源于鲁道夫·凡·拉里奇(Rudolf von Larisch, 1856—1934年)的理论，他在应用艺术学校（School of Applied Arts）教授字体排印学和纹章学，霍夫曼和穆萨也曾在这里执教」；「凡·拉里奇想出一种正负空间的理论，使前景和背景的图画价值相等，因此表 现为字母所形成的稠密纹理区域」， theories 出版于多卷本《艺术字体范例》与 1905 年手稿《装饰字体指导》。[S1，L526]",
+      "description_en": "Rudolf von Larisch (1856–1934), teacher of typography at the School of Applied Arts, author of a theory of positive/negative space.",
+      "source_context": "维也纳字体理论的源头；影响克里姆特、穆萨、罗勒。",
+      "gaps": "源文未给完整履历；『表 现为』版面空格照录。",
+      "confidence": "high",
+      "relations_note": "与 `beispiele-kunstlerischer-schrift`、`unterricht-in-ornamentaler-schrift`、`kunstgewerbeschule`(L 批)、`gustav-klimt`(L 批)、`alfred-roller` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Rudolf von Larisch",
+          "span": "L526",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Rudolf von Larisch, 1856—1934年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1856—1934年",
+          "span": "L526",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1856—1934年"
+        },
+        {
+          "name": "occupation",
+          "value": "字体排印学与纹章学教师",
+          "span": "L526",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "教授字体排印学和纹章学"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "在应用艺术学校（School of Applied Arts）执教，霍夫曼和穆萨也曾在此执教",
+          "span": "L526",
+          "claim": "源文给出机构。",
+          "scope": "source_claim",
+          "quote": "他在应用艺术学校（School of Applied Arts）教授字体排印学和纹章学，霍夫曼和穆萨也曾在这里执教"
+        },
+        {
+          "name": "major_contributions",
+          "value": "提出正负空间理论，使前景和背景图画价值相等，表现为字母形成的稠密纹理区域",
+          "span": "L526",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "凡·拉里奇想出一种正负空间的理论，使前景和背景的图画价值相等，因此表 现为字母所形成的稠密纹理区域"
+        },
+        {
+          "name": "key_publications",
+          "value": "多卷本《艺术字体范例》（第一卷 1900 年）；1905 年手稿《装饰字体指导》",
+          "span": "L526",
+          "claim": "源文给出著作。",
+          "scope": "bibliographic_fact",
+          "quote": "《艺术字体范例》（Beispiele künstlerischer Schrift）之中，第一卷面世于1900年。他1905年的手稿《装饰字体指导》（Unterricht in Ornamentaler Schrift）包含他学生的很多原创字母表样本"
+        },
+        {
+          "name": "influences",
+          "value": "其理论在穆萨和罗勒为分离派后期设计的海报中也很明显",
+          "span": "L526",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "凡·拉里奇的理论在卡拉曼·穆萨和阿尔弗莱德·罗勒为“分离派”后期设计的海报中也很明显"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整履历；『表 现为』版面空格照录",
+          "span": "L526",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "表 现为字母所形成的稠密纹理区域"
+        }
+      ]
+    },
+    {
+      "slug": "beispiele-kunstlerischer-schrift",
+      "candidate_id": "beispiele-kunstlerischer-schrift-publication",
+      "type": "publication",
+      "title": "《艺术字体范例》",
+      "name_en": "Beispiele künstlerischer Schrift",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L526",
+      "location": "第12章，`## 维也纳平面设计`第三段",
+      "sentence_summary": "凡·拉里奇出版其正负空间理论的多卷本研究专著，第一卷 1900 年面世。",
+      "description_zh": "源文记「他将自己的理论出版在一个多卷本研究专著《艺术字体范例》（Beispiele künstlerischer Schrift）之中，第一卷面世于1900年」。[S1，L526]",
+      "description_en": "Beispiele künstlerischer Schrift, Larisch's multi-volume study of his typographic theory, first volume 1900.",
+      "source_context": "维也纳字体理论的出版载体；与《装饰字体指导》相连。",
+      "gaps": "源文未给出版社、卷数与完整目录；著者语义归关系层。",
+      "confidence": "medium",
+      "relations_note": "著者 `rudolf-von-larisch` 互指；著者语义归关系层，不建 author 字段。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Beispiele künstlerischer Schrift",
+          "span": "L526",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《艺术字体范例》（Beispiele künstlerischer Schrift）"
+        },
+        {
+          "name": "publication_type",
+          "value": "多卷本研究专著",
+          "span": "L526",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "多卷本研究专著"
+        },
+        {
+          "name": "year",
+          "value": "1900年",
+          "span": "L526",
+          "claim": "源文给出第一卷年份。",
+          "scope": "basic_fact",
+          "quote": "第一卷面世于1900年"
+        },
+        {
+          "name": "contents",
+          "value": "出版凡·拉里奇的正负空间理论",
+          "span": "L526",
+          "claim": "源文给出内容。",
+          "scope": "source_claim",
+          "quote": "他将自己的理论出版在一个多卷本研究专著"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给出版社、卷数与完整目录；著者信息按 CC-01 不建 author 字段",
+          "span": "L526",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "《艺术字体范例》"
+        }
+      ]
+    },
+    {
+      "slug": "unterricht-in-ornamentaler-schrift",
+      "candidate_id": "unterricht-in-ornamentaler-schrift-publication",
+      "type": "publication",
+      "title": "《装饰字体指导》",
+      "name_en": "Unterricht in Ornamentaler Schrift",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L526",
+      "location": "第12章，`## 维也纳平面设计`第三段",
+      "sentence_summary": "凡·拉里奇 1905 年手稿，包含其学生的许多原创字母表样本。",
+      "description_zh": "源文记「他1905年的手稿《装饰字体指导》（Unterricht in Ornamentaler Schrift）包含他学生的很多原创字母表样本」。[S1，L526]",
+      "description_en": "Unterricht in Ornamentaler Schrift (1905), Larisch's manuscript containing many original alphabets by his students.",
+      "source_context": "凡·拉里奇教学成果的载体；与《艺术字体范例》相连。",
+      "gaps": "源文未给出版社、学生名单与完整样本；著者语义归关系层。",
+      "confidence": "medium",
+      "relations_note": "著者 `rudolf-von-larisch`、学生群体（穆萨/罗勒）互指；著者语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Unterricht in Ornamentaler Schrift",
+          "span": "L526",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《装饰字体指导》（Unterricht in Ornamentaler Schrift）"
+        },
+        {
+          "name": "publication_type",
+          "value": "手稿",
+          "span": "L526",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "手稿"
+        },
+        {
+          "name": "year",
+          "value": "1905年",
+          "span": "L526",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1905年的手稿"
+        },
+        {
+          "name": "contents",
+          "value": "包含他学生的很多原创字母表样本",
+          "span": "L526",
+          "claim": "源文给出内容。",
+          "scope": "source_claim",
+          "quote": "包含他学生的很多原创字母表样本"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给出版社、学生名单与完整样本；著者信息按 CC-01 不建 author 字段",
+          "span": "L526",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "装饰字体指导"
+        }
+      ]
+    },
+    {
+      "slug": "leopold-bauer",
+      "candidate_id": "leopold-bauer-person",
+      "type": "person",
+      "title": "利奥波德·鲍尔",
+      "name_en": "Leopold Bauer",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L522",
+      "location": "第12章，`## 维也纳平面设计`第一段",
+      "sentence_summary": "1872—1938 年少为人知的分离派艺术家，与克里姆特、奥布里兹、霍夫曼、穆萨同为《圣春》创作图画和装饰设计。",
+      "description_zh": "源文记「主要的『分离派』艺术家和设计师——克里姆特、奥布里兹、霍夫曼和穆萨就像一些少为人知的人一样，都为该杂志创作了图画和装饰设计，比如利奥波德·鲍尔（Leopold Bauer, 1872—1938年）、威廉·利斯塔（Wilhelm List, 1864—1918年）、阿尔弗雷德·罗勒（Alfred Roller, 1864—1935年）和他的学生诺拉·埃克斯讷（Nora Exner, 1879—1915年）」。[S1，L522]",
+      "description_en": "Leopold Bauer (1872–1938), one of the less-known artists who contributed drawings and ornament to Ver Sacrum.",
+      "source_context": "《圣春》供稿的少为人知艺术家之一。",
+      "gaps": "源文仅列名与生卒年，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `ver-sacrum`、`wilhelm-list`、`alfred-roller`、`nora-exner` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Leopold Bauer",
+          "span": "L522",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Leopold Bauer, 1872—1938年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1872—1938年",
+          "span": "L522",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1872—1938年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为《圣春》创作图画和装饰设计",
+          "span": "L522",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "都为该杂志创作了图画和装饰设计"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名与生卒年，未给具体作品",
+          "span": "L522",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "利奥波德·鲍尔"
+        }
+      ]
+    },
+    {
+      "slug": "wilhelm-list",
+      "candidate_id": "wilhelm-list-person",
+      "type": "person",
+      "title": "威廉·利斯塔",
+      "name_en": "Wilhelm List",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L522",
+      "location": "第12章，`## 维也纳平面设计`第一段",
+      "sentence_summary": "1864—1918 年少为人知的分离派艺术家，为《圣春》创作图画和装饰设计。",
+      "description_zh": "源文记「威廉·利斯塔（Wilhelm List, 1864—1918年）」为《圣春》供稿的少为人知艺术家之一。[S1，L522]",
+      "description_en": "Wilhelm List (1864–1918), one of the less-known artists contributing to Ver Sacrum.",
+      "source_context": "《圣春》供稿的少为人知艺术家之一。",
+      "gaps": "源文仅列名与生卒年，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `ver-sacrum`、`leopold-bauer`、`alfred-roller` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Wilhelm List",
+          "span": "L522",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Wilhelm List, 1864—1918年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1864—1918年",
+          "span": "L522",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1864—1918年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为《圣春》创作图画和装饰设计",
+          "span": "L522",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "都为该杂志创作了图画和装饰设计"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名与生卒年，未给具体作品",
+          "span": "L522",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "威廉·利斯塔"
+        }
+      ]
+    },
+    {
+      "slug": "alfred-roller",
+      "candidate_id": "alfred-roller-person",
+      "type": "person",
+      "title": "阿尔弗雷德·罗勒",
+      "name_en": "Alfred Roller",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L522、L526",
+      "location": "第12章，`## 维也纳平面设计`第一、三段",
+      "sentence_summary": "1864—1935 年《圣春》供稿艺术家，诺拉·埃克斯讷之师；其为分离派后期设计的海报体现凡·拉里奇理论。",
+      "description_zh": "源文记「阿尔弗雷德·罗勒（Alfred Roller, 1864—1935年）和他的学生诺拉·埃克斯讷」为《圣春》供稿；L526 记「凡·拉里奇的理论在卡拉曼·穆萨和阿尔弗莱德·罗勒为『分离派』后期设计的海报中也很明显」。[S1，L522、L526]",
+      "description_en": "Alfred Roller (1864–1935), Ver Sacrum contributor and teacher of Nora Exner; his later Secession posters show Larisch's theory.",
+      "source_context": "连接《圣春》供稿与后期海报字体理论的人物。",
+      "gaps": "源文未给完整作品表；「阿尔弗雷德」/「阿尔弗莱德」同章异写，并列保留。",
+      "confidence": "medium",
+      "relations_note": "与 `ver-sacrum`、`nora-exner`、`rudolf-von-larisch`、`koloman-moser`(L 批) 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Alfred Roller",
+          "span": "L522",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Alfred Roller, 1864—1935年"
+        },
+        {
+          "name": "aliases",
+          "value": "阿尔弗雷德·罗勒（L522）／阿尔弗莱德·罗勒（L526）同章异写",
+          "span": "L526",
+          "claim": "源文异写并列，不统一。",
+          "scope": "entity_identity_only",
+          "quote": "阿尔弗莱德·罗勒"
+        },
+        {
+          "name": "birth_death",
+          "value": "1864—1935年",
+          "span": "L522",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1864—1935年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为《圣春》创作图画和装饰设计；后期分离派海报体现凡·拉里奇理论",
+          "span": "L526",
+          "claim": "源文给出贡献；引文在 L526。",
+          "scope": "source_claim",
+          "quote": "凡·拉里奇的理论在卡拉曼·穆萨和阿尔弗莱德·罗勒为“分离派”后期设计的海报中也很明显"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L522",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "阿尔弗雷德·罗勒"
+        }
+      ]
+    },
+    {
+      "slug": "nora-exner",
+      "candidate_id": "nora-exner-person",
+      "type": "person",
+      "title": "诺拉·埃克斯讷",
+      "name_en": "Nora Exner",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L522",
+      "location": "第12章，`## 维也纳平面设计`第一段",
+      "sentence_summary": "1879—1915 年阿尔弗雷德·罗勒的学生，为《圣春》创作图画和装饰设计。",
+      "description_zh": "源文记「和他的学生诺拉·埃克斯讷（Nora Exner, 1879—1915年）」为《圣春》供稿的少为人知艺术家之一。[S1，L522]",
+      "description_en": "Nora Exner (1879–1915), student of Alfred Roller and contributor to Ver Sacrum.",
+      "source_context": "《圣春》供稿的少为人知艺术家之一；罗勒的学生。",
+      "gaps": "源文仅列名、生卒年与师生关系，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `ver-sacrum`、`alfred-roller` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Nora Exner",
+          "span": "L522",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Nora Exner, 1879—1915年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1879—1915年",
+          "span": "L522",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1879—1915年"
+        },
+        {
+          "name": "education",
+          "value": "阿尔弗雷德·罗勒的学生",
+          "span": "L522",
+          "claim": "源文给出师生关系。",
+          "scope": "basic_fact",
+          "quote": "和他的学生诺拉·埃克斯讷"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为《圣春》创作图画和装饰设计",
+          "span": "L522",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "都为该杂志创作了图画和装饰设计"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名、生卒年与师生关系，未给具体作品",
+          "span": "L522",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "诺拉·埃克斯讷"
+        }
+      ]
+    },
+    {
+      "slug": "secession-hall-poster",
+      "candidate_id": "secession-hall-poster-work",
+      "type": "work",
+      "title": "分离派展览海报（图 12.26 插图）",
+      "name_en": "Secession exhibition poster / Ver Sacrum illustration",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L535",
+      "location": "第12章，`## 维也纳平面设计`图注",
+      "sentence_summary": "图 12.26 图注记穆萨为里尔克诗《早春》所作插图，1901 年；源文刊名作「沃·萨克罗姆」。",
+      "description_zh": "源文图 12.26 图注记「卡拉曼·穆萨，赖内·玛利亚·里尔克诗插图，早春，沃·萨克罗姆，1901 年」。「沃·萨克罗姆」与 L334「沃·萨克鲁」（Ver Sacrum）异写，并列保留，不代统一。[S1，L535]",
+      "description_en": "Fig. 12.26: Moser's illustration to Rilke's 'Early Spring', 1901; the source writes the journal name as a variant of Ver Sacrum.",
+      "source_context": "《圣春》插图实例；连接穆萨与里尔克。",
+      "gaps": "源文仅图注，未给插图尺寸与现存状况。",
+      "confidence": "low",
+      "relations_note": "创作者 `koloman-moser`(L 批)、刊物 `ver-sacrum` 互指；创作语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "早春",
+          "span": "L535",
+          "claim": "图注给出诗题。",
+          "scope": "entity_identity_only",
+          "quote": "早春"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "赖内·玛利亚·里尔克诗《早春》插图",
+          "span": "L535",
+          "claim": "图注给出题材。",
+          "scope": "source_claim",
+          "quote": "赖内·玛利亚·里尔克诗插图，早春"
+        },
+        {
+          "name": "year",
+          "value": "1901年",
+          "span": "L535",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "1901 年"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "图注刊名作「沃·萨克罗姆」，与 L334「沃·萨克鲁」（Ver Sacrum）异写并列，不代统一；源文仅图注，未给插图尺寸与现存状况。",
+          "span": "L535",
+          "claim": "编辑处置说明：异写并列与缺口合并；work 无 bibliographic_boundary。",
+          "scope": "bibliographic_fact",
+          "quote": "早春，沃·萨克罗姆，1901 年"
+        }
+      ]
+    }
+  ]
+}

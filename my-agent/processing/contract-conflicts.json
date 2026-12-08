@@ -1,0 +1,1624 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "policy": "只登记，不裁决。status=unresolved 期间，不得据本文件改卡、删字段或建边。",
+  "conflicts": [
+    {
+      "id": "CC-01",
+      "title": "创作者 / 委托人 / 收藏：写进内容字段，还是只进关系层",
+      "status": "resolved",
+      "decided_by": "用户（本会话确认）",
+      "decided_on": "2026-12-04",
+      "decision": "按 B 执行：创作者/委托人/收藏一律只进关系层，内容层不再保留结构化关系字段。13 条实例的去向：7 条转为 creation 边（希罗 5、菲隆 1、波留克列特斯 1）；2 条因端点缺卡挂起（Honour/Fleming、大都会博物馆）；4 条「未载」记为缺失记录，不建边。非关系信息（图注版权、出土地）已迁至 image_assets / instance_boundary，未随字段删除。schema 文件保持上游原样不动，覆盖规则登记在 README。2026-12-05 第 7 章增补 6 条实例，全部 edge_built：萨哈贡→《新西班牙风物通志》、古阿曼·波马→《新历史与好政府》、富兰克林→《加入或灭亡》、莫利纳→《西墨双语词典》、李渔→《闲情偶寄》（creation 5 条）、沙贾汗→泰姬陵（commission 1 条）；另增补 13 条 endpoint_missing：文献综述段（L551）所列现代学者的著作，作者均未立卡，内容层 author 字段按裁决 B 移除，作者信息转存本表 raw_value 与卡片描述。累计 42 条实例：edge_built 23、absent_recorded 4、endpoint_missing 15。",
+      "blocks": [
+        "关系层密度",
+        "creation / commission / collection 三类边",
+        "跨章同作者聚合"
+      ],
+      "watched_fields": {
+        "creator": "creation",
+        "commissioner": "commission",
+        "collection": "collection",
+        "author": "creation",
+        "collections": "collection",
+        "designer": "creation"
+      },
+      "sides": [
+        {
+          "party": "INFO-KU schema（本仓卡片字段的实际依据）",
+          "claim": "work 类型定义 creator、commissioner、collection 三个内容字段；publication 定义 author；institution 定义 collections（复数，当前 0 实例）。",
+          "evidence": [
+            {
+              "path": "knowledge-types/knowledge-unit-schema.json",
+              "locator": "json:types.work.fields",
+              "quote": "creator"
+            },
+            {
+              "path": "knowledge-types/knowledge-unit-schema.json",
+              "locator": "json:types.publication.fields",
+              "quote": "author"
+            },
+            {
+              "path": "knowledge-types/knowledge-unit-schema.json",
+              "locator": "json:types.institution.fields",
+              "quote": "collections"
+            }
+          ]
+        },
+        {
+          "party": "《知识蒸馏系统搭建手册》§5.1（KDS 路线采用的元数据契约）",
+          "claim": "一条信息只在一个层。亲缘、师承、创作者、委托人、成员、收藏——一律进关系层，不进内容。",
+          "evidence": [
+            {
+              "path": "E:/本地知识库/知识蒸馏系统搭建手册.md",
+              "locator": "L303",
+              "quote": "亲缘、师承、创作者、委托人、成员、收藏——一律进关系层，不进内容。"
+            },
+            {
+              "path": "knowledge/relations/predicates.yml",
+              "locator": "L93",
+              "quote": "creation:"
+            }
+          ]
+        }
+      ],
+      "conversion_hazards": [
+        {
+          "hazard": "方向反转",
+          "detail": "work 卡的 collection 字段表示「此作品收藏于某机构」；谓词 collection 的 domain=[person,institution]、range=[work]，建边时 subject 必须是机构。直接由字段生成边会把方向写反。"
+        },
+        {
+          "hazard": "占位值不是实例",
+          "detail": "4 条值为「未载…」，是缺失记录而非关系；转边时必须排除，否则会造出指向空端点的边。"
+        },
+        {
+          "hazard": "一值多端点",
+          "detail": "visual-arts-history 的 author 为「Hugh Honour; John Fleming」两人；sumerian-cylinder-seal 的 collection 含受赠信息（Gift of Nanette B. Kelekian, 1999）。一个字段拆成几条边需要拆分规则。"
+        },
+        {
+          "hazard": "端点缺卡",
+          "detail": "13 条中 7 条端点已有卡（hero-of-alexandria 5 条、philon 1 条、polykleitos 1 条）；另 3 条（Hugh Honour、John Fleming、The Metropolitan Museum of Art）无卡。"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "label": "以 schema 为准：内容字段合法，关系层不建这三类边",
+          "implies": [
+            "13 条登记保持原样留在内容层",
+            "不建 creation / commission / collection 边",
+            "需在 README 显式登记「本仓不遵循手册 §5.1 的创作者条款」"
+          ],
+          "cost": "与手册第 5 条原则正面冲突；同一信息永远不上图，95 张孤岛卡中至少 7 张失去唯一可连线索。"
+        },
+        {
+          "id": "B",
+          "label": "以手册为准：创作者/委托人/收藏只进关系层",
+          "implies": [
+            "从内容层移除 13 个字段（或改为纯出处引文，不作关系断言）",
+            "改写为 7 条可建边 + 3 条缺端点候选 + 4 条缺失记录",
+            "predicates.yml 的 creation/commission/collection 由「已定义未用」变为在用"
+          ],
+          "cost": "需重写 13 张卡的内容表；4 条「未载」占位必须改为显式缺失，否则转边时被误读。"
+        },
+        {
+          "id": "C",
+          "label": "分层限制：内容只留「原文怎么说」的引文，关系层承载语义",
+          "implies": [
+            "内容字段降级为出处（citation + 原文），不再是结构化关系值",
+            "关系层建边，二者通过 evidence 关联"
+          ],
+          "cost": "双写仍在，容易再次滑回 A 与 B 并存的状态；需要额外校验区分「引文」与「关系值」。"
+        }
+      ],
+      "needs_decision": [
+        "归属层：内容 / 关系 / 分层双写（A / B / C）",
+        "若选关系层：13 个字段是删除，还是保留为纯出处引文",
+        "4 条「未载」占位：删除，还是保留为显式缺失记录",
+        "一个字段值能否拆成多条边（多作者、机构+受赠号）"
+      ],
+      "instances": [
+        {
+          "card": "units/publications/belopoica",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "希罗（Hero）",
+          "value_state": "present",
+          "source_span": "L59",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/hero-of-alexandria",
+          "disposition": "edge_built",
+          "relation_id": "rel-hero-belopoica"
+        },
+        {
+          "card": "units/publications/dioptra",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "希罗（Hero）",
+          "value_state": "present",
+          "source_span": "L59",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/hero-of-alexandria",
+          "disposition": "edge_built",
+          "relation_id": "rel-hero-dioptra"
+        },
+        {
+          "card": "units/publications/kaogongji",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "未载（源文未给作者）。",
+          "value_state": "absent_recorded",
+          "source_span": "L248",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": null,
+          "disposition": "absent_recorded"
+        },
+        {
+          "card": "units/publications/mechanics",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "希罗（Hero）",
+          "value_state": "present",
+          "source_span": "L59",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/hero-of-alexandria",
+          "disposition": "edge_built",
+          "relation_id": "rel-hero-mechanics"
+        },
+        {
+          "card": "units/publications/mechanike-syntaxis",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "菲隆（Philon）",
+          "value_state": "present",
+          "source_span": "L170",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/philon",
+          "disposition": "edge_built",
+          "relation_id": "rel-philon-mechanike"
+        },
+        {
+          "card": "units/publications/pneumatics",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "希罗（Hero）",
+          "value_state": "present",
+          "source_span": "L59",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/hero-of-alexandria",
+          "disposition": "edge_built",
+          "relation_id": "rel-hero-pneumatics"
+        },
+        {
+          "card": "units/publications/visual-arts-history",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "Hugh Honour; John Fleming",
+          "value_state": "present",
+          "source_span": "L130",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/hugh-honour",
+          "disposition": "edge_built",
+          "deferred_endpoints": [
+            "units/persons/hugh-honour",
+            "units/persons/john-fleming"
+          ],
+          "relation_ids": [
+            "rel-honour-visual-arts-history",
+            "rel-fleming-visual-arts-history"
+          ],
+          "disposition_on": "2026-12-04",
+          "disposition_note": "两名作者卡补建后按 CC-01 第 4 问拆成两条 creation 边；证据同为 L130 同一句，独立性相同。"
+        },
+        {
+          "card": "units/works/aeolipile",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "希罗（Hero）",
+          "value_state": "present",
+          "source_span": "L59",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/hero-of-alexandria",
+          "disposition": "edge_built",
+          "relation_id": "rel-hero-aeolipile"
+        },
+        {
+          "card": "units/works/ahiram-sarcophagus",
+          "card_type": "work",
+          "field": "collection",
+          "raw_value": "未载（图源：The Art Archive/Alamy）",
+          "value_state": "absent_recorded",
+          "source_span": "L119",
+          "predicate_if_relational": "collection",
+          "target_card_hypothesis": null,
+          "disposition": "absent_recorded"
+        },
+        {
+          "card": "units/works/harvester-vase",
+          "card_type": "work",
+          "field": "collection",
+          "raw_value": "未载",
+          "value_state": "absent_recorded",
+          "source_span": "L171",
+          "predicate_if_relational": "collection",
+          "target_card_hypothesis": null,
+          "disposition": "absent_recorded"
+        },
+        {
+          "card": "units/works/spear-bearer",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "波留克列特斯（Polykleitos）",
+          "value_state": "present",
+          "source_span": "L10",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/polykleitos",
+          "disposition": "edge_built",
+          "relation_id": "rel-polykleitos-spear-bearer"
+        },
+        {
+          "card": "units/works/sumerian-cylinder-seal",
+          "card_type": "work",
+          "field": "collection",
+          "raw_value": "The Metropolitan Museum of Art，Gift of Nanette B. Kelekian, 1999（1999.325.4）。",
+          "value_state": "present",
+          "source_span": "L75",
+          "predicate_if_relational": "collection",
+          "target_card_hypothesis": "units/institutions/metropolitan-museum-of-art",
+          "disposition": "edge_built",
+          "deferred_endpoints": [
+            "units/institutions/metropolitan-museum-of-art"
+          ],
+          "relation_id": "rel-met-sumerian-seal",
+          "disposition_on": "2026-12-04",
+          "disposition_note": "机构卡补建后建成 collection 边（subject=机构，object=作品，方向按「方向反转」坑位校正）；依据为图注版权行，claim_scope=inferred_attributive。"
+        },
+        {
+          "card": "units/works/tutankhamen-throne",
+          "card_type": "work",
+          "field": "collection",
+          "raw_value": "未载（出自图坦卡蒙陵墓）",
+          "value_state": "absent_recorded",
+          "source_span": "L148",
+          "predicate_if_relational": "collection",
+          "target_card_hypothesis": null,
+          "disposition": "absent_recorded"
+        },
+        {
+          "card": "units/publications/technics-and-civilization",
+          "field": "author",
+          "raw_value": "见关系层（第4章 CC-01 转入）",
+          "disposition": "edge_built",
+          "relation_id": "rel-mumford-technics-and-civilization",
+          "note": "第4章新增。内容层 `author` 按裁决 B 删除，改由 creation 边承载；作者卡与书卡均已存在。"
+        },
+        {
+          "card": "units/publications/furniture-a-concise-history",
+          "field": "author",
+          "raw_value": "见关系层（第4章 CC-01 转入）",
+          "disposition": "edge_built",
+          "relation_id": "rel-lucie-smith-furniture",
+          "note": "第4章新增。内容层 `author` 按裁决 B 删除，改由 creation 边承载；作者卡与书卡均已存在。"
+        },
+        {
+          "card": "units/publications/a-social-history-of-engineering",
+          "field": "author",
+          "raw_value": "见关系层（第4章 CC-01 转入）",
+          "disposition": "edge_built",
+          "relation_id": "rel-armytage-social-history-of-engineering",
+          "note": "第4章新增。内容层 `author` 按裁决 B 删除，改由 creation 边承载；作者卡与书卡均已存在。"
+        },
+        {
+          "card": "units/publications/the-medieval-machine",
+          "field": "author",
+          "raw_value": "见关系层（第4章 CC-01 转入）",
+          "disposition": "edge_built",
+          "relation_id": "rel-gimpel-medieval-machine",
+          "note": "第4章新增。内容层 `author` 按裁决 B 删除，改由 creation 边承载；作者卡与书卡均已存在。"
+        },
+        {
+          "card": "units/publications/the-cathedral-builders",
+          "field": "author",
+          "raw_value": "见关系层（第4章 CC-01 转入）",
+          "disposition": "edge_built",
+          "relation_id": "rel-gimpel-cathedral-builders",
+          "note": "第4章新增。内容层 `author` 按裁决 B 删除，改由 creation 边承载；作者卡与书卡均已存在。"
+        },
+        {
+          "card": "units/publications/epistola-de-secretis",
+          "field": "author",
+          "raw_value": "见关系层（第4章 CC-01 转入）",
+          "disposition": "edge_built",
+          "relation_id": "rel-bacon-epistola",
+          "note": "第4章新增。内容层 `author` 按裁决 B 删除，改由 creation 边承载；作者卡与书卡均已存在。"
+        },
+        {
+          "card": "units/works/verrocchio-lamp",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "安德烈亚·韦罗基奥（源文以「韦罗基奥」称）。",
+          "value_state": "present",
+          "source_span": "L54",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/andrea-del-verrocchio",
+          "disposition": "edge_built",
+          "relation_id": "rel-verrocchio-lamp"
+        },
+        {
+          "card": "units/works/cellini-salt-cellar",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "本韦努托·塞里尼。",
+          "value_state": "present",
+          "source_span": "L122",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/benvenuto-cellini",
+          "disposition": "edge_built",
+          "relation_id": "rel-cellini-salt-cellar"
+        },
+        {
+          "card": "units/publications/canterbury-tales",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "乔叟（源文以「乔叟的」表示所属）。",
+          "value_state": "present",
+          "source_span": "L606",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/geoffrey-chaucer",
+          "disposition": "endpoint_missing",
+          "note": "源文只说卡克斯顿印行「乔叟的《坎特伯雷故事集》」，未展开乔叟生平，故本批未立其卡。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/le-morte-darthur",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "托马斯·马洛里爵士。",
+          "value_state": "present",
+          "source_span": "L606",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/thomas-malory",
+          "disposition": "endpoint_missing",
+          "note": "同段只列书名与作者，无生平材料，本批未立卡。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/works/historia-general-de-nueva-espana",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "贝尔纳迪奥·德·萨哈贡。",
+          "value_state": "present",
+          "source_span": "L94",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/bernardino-de-sahagun",
+          "disposition": "edge_built",
+          "relation_id": "rel-sahagun-historia-general"
+        },
+        {
+          "card": "units/works/nueva-coronica-y-buen-gobierno",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "古阿曼·波马·德·阿亚拉。",
+          "value_state": "present",
+          "source_span": "L162",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/felipe-guaman-poma",
+          "disposition": "edge_built",
+          "relation_id": "rel-guaman-poma-nueva-coronica"
+        },
+        {
+          "card": "units/works/join-or-die",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "本杰明·富兰克林。",
+          "value_state": "present",
+          "source_span": "L371",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/benjamin-franklin",
+          "disposition": "edge_built",
+          "relation_id": "rel-franklin-join-or-die"
+        },
+        {
+          "card": "units/works/taj-mahal",
+          "card_type": "work",
+          "field": "commissioner",
+          "raw_value": "沙贾汗，为第三任妻子修建。",
+          "value_state": "present",
+          "source_span": "L394",
+          "predicate_if_relational": "commission",
+          "target_card_hypothesis": "units/persons/shah-jahan",
+          "disposition": "edge_built",
+          "relation_id": "rel-shah-jahan-taj-mahal",
+          "note": "委托语义靠「他……为其第三任妻子修建的」外推，源文无委托动词；关系层该边已标 inferred_attributive、confidence medium。"
+        },
+        {
+          "card": "units/publications/vocabulario-lengua-castellana-mexicano",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "阿隆索·德·莫利纳。",
+          "value_state": "present",
+          "source_span": "L168",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/alonso-de-molina",
+          "disposition": "edge_built",
+          "relation_id": "rel-molina-vocabulario"
+        },
+        {
+          "card": "units/publications/xianqing-ouji",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "李渔。",
+          "value_state": "present",
+          "source_span": "L460",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/li-yu",
+          "disposition": "edge_built",
+          "relation_id": "rel-li-yu-xianqing-ouji"
+        },
+        {
+          "card": "units/publications/african-furniture-household-objects",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "罗伊·西贝尔（Roy Sieber）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/roy-sieber",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/american-design-ethic",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "亚瑟·普罗斯（Arthur Pulos）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/arthur-pulos",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/art-history-stokstad",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "玛丽琳·斯托克斯塔德（Marilyn Stokstad）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/marilyn-stokstad",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/art-of-the-andes",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "丽贝卡·斯通·米勒（Rebecca Stone Miller）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/rebecca-stone-miller",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/first-hundred-years-printing-british-north-america",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "威廉·S. 瑞瑟（William S. Reeser）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/william-s-reeser",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/friends-of-the-house",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "南希·波林纳（Nancy Berliner）与萨拉·汉德勒（Sarah Handler）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/nancy-berliner",
+          "deferred_endpoints": [
+            "units/persons/nancy-berliner",
+            "units/persons/sarah-handler"
+          ],
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/grafica-e-identidad-nacional",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "约格·贝穆德斯（Jorge Bermúdez）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/jorge-bermudez",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/history-of-printing-publishing-india",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "B.S. 柯沙文（B.S.Kesavan）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/bs-kesavan",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/jesuit-press-in-japan",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "约翰内斯·罗兰（Johannes Laures）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/johannes-laures",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/modern-negro-art",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "詹姆斯·A. 波特（James A. Porter）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/james-a-porter",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/printing-in-the-americas",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "约翰·克莱德·奥斯瓦尔德（John Clyde Oswald）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/john-clyde-oswald",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/the-book-in-japan",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "彼得·弗兰西斯·科尼克基（Peter Francis Kornicki）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/peter-francis-kornicki",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/publications/the-printing-press-in-india",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "阿南特·卡克巴·普里奥尔卡（Anant Kakba Priolkar）。",
+          "value_state": "present",
+          "source_span": "L551",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/anant-kakba-priolkar",
+          "disposition": "endpoint_missing",
+          "note": "文献综述段的现代作者，本库未立卡（元层 source_author）。补卡后必须改建 creation 边。"
+        },
+        {
+          "card": "units/works/catch-me-who-can",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "理查德·特里维西克",
+          "value_state": "present",
+          "source_span": "L32",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/richard-trevithick",
+          "disposition": "edge_built",
+          "relation_id": "rel-trevithick-catch-me-who-can"
+        },
+        {
+          "card": "units/works/rocket",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "乔治·史蒂芬孙与其子罗伯特",
+          "value_state": "present",
+          "source_span": "L42",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/george-stephenson",
+          "disposition": "edge_built",
+          "relation_id": "rel-stephenson-rocket"
+        },
+        {
+          "card": "units/works/dancing-hours",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "约翰·弗拉克斯曼",
+          "value_state": "present",
+          "source_span": "L124",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/john-flaxman",
+          "disposition": "edge_built",
+          "relation_id": "rel-flaxman-dancing-hours"
+        },
+        {
+          "card": "units/works/warren-shoe-polish-advertisement",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "插画：乔治·克鲁克山（George Cruikshank）",
+          "value_state": "present",
+          "source_span": "L438",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/george-cruikshank",
+          "disposition": "edge_built",
+          "relation_id": "rel-cruikshank-warren-ad"
+        },
+        {
+          "card": "units/works/rakes-progress",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "威廉·荷加斯",
+          "value_state": "present",
+          "source_span": "L442",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/william-hogarth",
+          "disposition": "edge_built",
+          "relation_id": "rel-hogarth-rakes-progress"
+        },
+        {
+          "card": "units/works/cugnot-steam-tricycle",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "尼古拉斯·约瑟夫·古诺",
+          "value_state": "present",
+          "source_span": "L588",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/nicolas-joseph-cugnot",
+          "disposition": "edge_built",
+          "relation_id": "rel-cugnot-steam-tricycle"
+        },
+        {
+          "card": "units/works/guriev-service",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "尼古拉·皮姆诺夫",
+          "value_state": "present",
+          "source_span": "L676",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/nikolai-pimenov",
+          "disposition": "edge_built",
+          "relation_id": "rel-pimenov-guriev-service"
+        },
+        {
+          "card": "units/works/colt-revolver",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "萨缪尔·柯尔特",
+          "value_state": "present",
+          "source_span": "L725",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/samuel-colt",
+          "disposition": "edge_built",
+          "relation_id": "rel-colt-colt-revolver"
+        },
+        {
+          "card": "units/works/clermont",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "罗伯特·富尔顿",
+          "value_state": "present",
+          "source_span": "L757",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/robert-fulton",
+          "disposition": "edge_built",
+          "relation_id": "rel-fulton-clermont"
+        },
+        {
+          "card": "units/works/ho-for-kansas",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "本杰明·辛格尔顿（Benjamin Singleton）",
+          "value_state": "present",
+          "source_span": "L783",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/benjamin-singleton",
+          "disposition": "endpoint_missing",
+          "note": "作者为多人，本批未为其立人物卡；端点以合并名占位，实际缺卡数见 raw_value。"
+        },
+        {
+          "card": "units/works/syon-house",
+          "card_type": "work",
+          "field": "designer",
+          "raw_value": "罗伯特·亚当",
+          "value_state": "present",
+          "source_span": "L74",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/robert-adam",
+          "disposition": "edge_built",
+          "relation_id": "rel-adam-syon-house"
+        },
+        {
+          "card": "units/works/osterley-park",
+          "card_type": "work",
+          "field": "designer",
+          "raw_value": "罗伯特·亚当",
+          "value_state": "present",
+          "source_span": "L74",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/robert-adam",
+          "disposition": "edge_built",
+          "relation_id": "rel-adam-osterley-park"
+        },
+        {
+          "card": "units/works/waverly",
+          "card_type": "work",
+          "field": "author",
+          "raw_value": "沃特·斯科特爵士（Sir Walter Scott）",
+          "value_state": "present",
+          "source_span": "L76",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/walter-scott",
+          "disposition": "endpoint_missing",
+          "note": "作者为多人，本批未为其立人物卡；端点以合并名占位，实际缺卡数见 raw_value。"
+        },
+        {
+          "card": "units/publications/wealth-of-nations",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "亚当·斯密（Adam Smith）",
+          "value_state": "present",
+          "source_span": "L26",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/adam-smith",
+          "disposition": "edge_built",
+          "relation_id": "rel-smith-wealth-of-nations"
+        },
+        {
+          "card": "units/publications/gentleman-and-cabinet-makers-director",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "托马斯·齐本德尔",
+          "value_state": "present",
+          "source_span": "L91",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/thomas-chippendale",
+          "disposition": "edge_built",
+          "relation_id": "rel-chippendale-gentlemans-director"
+        },
+        {
+          "card": "units/publications/general-history-of-quadrupeds",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "托马斯·比威克",
+          "value_state": "present",
+          "source_span": "L415",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/thomas-bewick",
+          "disposition": "edge_built",
+          "relation_id": "rel-bewick-quadrupeds"
+        },
+        {
+          "card": "units/publications/history-of-british-birds",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "托马斯·比威克",
+          "value_state": "present",
+          "source_span": "L415",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/thomas-bewick",
+          "disposition": "edge_built",
+          "relation_id": "rel-bewick-british-birds"
+        },
+        {
+          "card": "units/publications/commercial-and-political-atlas",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "威廉·普莱费尔",
+          "value_state": "present",
+          "source_span": "L532",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/william-playfair",
+          "disposition": "edge_built",
+          "relation_id": "rel-playfair-commercial-atlas"
+        },
+        {
+          "card": "units/publications/statistical-breviary",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "威廉·普莱费尔",
+          "value_state": "present",
+          "source_span": "L541",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/william-playfair",
+          "disposition": "edge_built",
+          "relation_id": "rel-playfair-statistical-breviary"
+        },
+        {
+          "card": "units/publications/manuel-typographique-fournier",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "皮埃尔·西蒙·富尼尔·勒·热纳",
+          "value_state": "present",
+          "source_span": "L610",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/pierre-simon-fournier",
+          "disposition": "edge_built",
+          "relation_id": "rel-fournier-manuel-typographique"
+        },
+        {
+          "card": "units/publications/bodoni-manuale-tipografico",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "贾巴蒂斯塔·博多尼",
+          "value_state": "present",
+          "source_span": "L659",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/giambattista-bodoni",
+          "disposition": "edge_built",
+          "relation_id": "rel-bodoni-manuale"
+        },
+        {
+          "card": "units/publications/vedomosti",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "彼得大帝（创建并编辑）",
+          "value_state": "present",
+          "source_span": "L693",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/peter-the-great",
+          "disposition": "edge_built",
+          "relation_id": "rel-peter-vedomosti"
+        },
+        {
+          "card": "units/publications/armytage-social-history-of-engineering",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "W.H.G. 阿米蒂奇（W. H. G. Armytage）",
+          "value_state": "present",
+          "source_span": "L810",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/armytage",
+          "disposition": "edge_built",
+          "relation_id": "rel-armytage-social-history"
+        },
+        {
+          "card": "units/publications/forty-objects-of-desire",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "埃德里安·佛蒂（Adrian Forty）",
+          "value_state": "present",
+          "source_span": "L810",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/adrian-forty",
+          "disposition": "endpoint_missing",
+          "note": "作者为多人，本批未为其立人物卡；端点以合并名占位，实际缺卡数见 raw_value。"
+        },
+        {
+          "card": "units/publications/birth-of-a-consumer-society",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "尼尔·麦肯德里克、约翰·布鲁尔、J.H. 普拉姆",
+          "value_state": "present",
+          "source_span": "L812",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/mckendrick-brewer-plumb",
+          "disposition": "endpoint_missing",
+          "note": "本批未为该现代学者立人物卡；史料层作者属元层，建卡须另立一批，故只登记不建边。"
+        },
+        {
+          "card": "units/publications/edwards-eighteenth-century-furniture",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "克莱夫·D. 爱德华兹（Clive D. Edwards）",
+          "value_state": "present",
+          "source_span": "L812",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/clive-edwards",
+          "disposition": "endpoint_missing",
+          "note": "作者为多人，本批未为其立人物卡；端点以合并名占位，实际缺卡数见 raw_value。"
+        },
+        {
+          "card": "units/publications/kirichenko-russian-design",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "伊芙吉尼娅·基里琴科（Evgenia Kirichenko）",
+          "value_state": "present",
+          "source_span": "L812",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/evgenia-kirichenko",
+          "disposition": "endpoint_missing",
+          "note": "作者为多人，本批未为其立人物卡；端点以合并名占位，实际缺卡数见 raw_value。"
+        },
+        {
+          "card": "units/publications/pulos-american-design-ethic",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "亚瑟·普罗斯（Authur Pulos，源文拼写）",
+          "value_state": "present",
+          "source_span": "L812",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/arthur-pulos",
+          "disposition": "endpoint_missing",
+          "note": "作者为多人，本批未为其立人物卡；端点以合并名占位，实际缺卡数见 raw_value。"
+        },
+        {
+          "card": "units/publications/chappell-short-history-of-the-printed-word",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "沃伦·查普尔（Warren Chappell）",
+          "value_state": "present",
+          "source_span": "L812",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/warren-chappell",
+          "disposition": "endpoint_missing",
+          "note": "作者为多人，本批未为其立人物卡；端点以合并名占位，实际缺卡数见 raw_value。"
+        },
+        {
+          "card": "units/publications/meggs-history-of-graphic-design",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "菲利普·梅格斯（Philip Meggs）",
+          "value_state": "present",
+          "source_span": "L812",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/philip-meggs",
+          "disposition": "endpoint_missing",
+          "note": "作者为多人，本批未为其立人物卡；端点以合并名占位，实际缺卡数见 raw_value。"
+        },
+        {
+          "card": "units/publications/kelly-american-wood-types",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "罗伯·罗伊·凯利（Rob Roy Kelly）",
+          "value_state": "present",
+          "source_span": "L814",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/rob-roy-kelly",
+          "disposition": "endpoint_missing",
+          "note": "作者为多人，本批未为其立人物卡；端点以合并名占位，实际缺卡数见 raw_value。"
+        },
+        {
+          "card": "units/publications/barrow-cosmic-imagery",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "约翰·D. 巴罗（John D. Barrow）",
+          "value_state": "present",
+          "source_span": "L541",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/john-d-barrow",
+          "disposition": "endpoint_missing",
+          "note": "作者为多人，本批未为其立人物卡；端点以合并名占位，实际缺卡数见 raw_value。"
+        },
+        {
+          "card": "units/publications/beniger-robyn-quantitative-graphics",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "詹姆斯·R. 贝尼格、多罗西·L. 罗宾",
+          "value_state": "present",
+          "source_span": "L532",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/beniger-robyn",
+          "disposition": "endpoint_missing",
+          "note": "本批未为该现代学者立人物卡；史料层作者属元层，建卡须另立一批，故只登记不建边。"
+        },
+        {
+          "card": "units/works/red-house",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "菲利普·韦伯",
+          "value_state": "present",
+          "source_span": "L43",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/philip-webb",
+          "disposition": "edge_built",
+          "relation_id": "rel-webb-red-house"
+        },
+        {
+          "card": "units/works/trellis-wallpaper",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "威廉·莫里斯",
+          "value_state": "present",
+          "source_span": "L88",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/william-morris",
+          "disposition": "edge_built",
+          "relation_id": "rel-morris-trellis-wallpaper"
+        },
+        {
+          "card": "units/works/acanthus-wallpaper",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "威廉·莫里斯",
+          "value_state": "present",
+          "source_span": "L88",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/william-morris",
+          "disposition": "edge_built",
+          "relation_id": "rel-morris-acanthus-wallpaper"
+        },
+        {
+          "card": "units/works/evenlode-chintz",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "威廉·莫里斯",
+          "value_state": "present",
+          "source_span": "L94",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/william-morris",
+          "disposition": "edge_built",
+          "relation_id": "rel-morris-evenlode-chintz"
+        },
+        {
+          "card": "units/works/holy-grail-tapestry",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "威廉·莫里斯（设计）；爱德华·伯恩-琼斯（纹章）；约翰·亨利·戴勒（花卉与背景）",
+          "value_state": "present",
+          "source_span": "L96",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/john-henry-dearle",
+          "disposition": "edge_built",
+          "relation_ids": [
+            "rel-morris-holy-grail-tapestry",
+            "rel-burne-jones-holy-grail-tapestry",
+            "rel-dearle-holy-grail-tapestry"
+          ],
+          "note": "三人分工，各建一条 creation 边（莫里斯 direct，伯恩-琼斯与戴勒 direct_with_generalization），不用一条边代表全体。"
+        },
+        {
+          "card": "units/works/morris-chair",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "菲利普·韦伯",
+          "value_state": "present",
+          "source_span": "L102",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/philip-webb",
+          "disposition": "edge_built",
+          "relation_id": "rel-webb-morris-chair"
+        },
+        {
+          "card": "units/works/godwin-sideboard-1867",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "爱德华·威廉·戈德温",
+          "value_state": "present",
+          "source_span": "L162",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/edward-william-godwin",
+          "disposition": "edge_built",
+          "relation_id": "rel-godwin-godwin-sideboard"
+        },
+        {
+          "card": "units/works/the-peacock-room",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "詹姆斯·麦克尼尔·惠斯勒",
+          "value_state": "present",
+          "source_span": "L174",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/james-mcneill-whistler",
+          "disposition": "edge_built",
+          "relation_id": "rel-whistler-the-peacock-room"
+        },
+        {
+          "card": "units/works/perrycroft-house",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "查尔斯·安尼斯莱·沃塞",
+          "value_state": "present",
+          "source_span": "L219",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/charles-voysey",
+          "disposition": "edge_built",
+          "relation_id": "rel-voysey-perrycroft-house"
+        },
+        {
+          "card": "units/works/ducal-palace-darmstadt",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "巴里·司各特（1897 年重装休息室与餐厅）；手工艺协会（家具、灯具与金工）",
+          "value_state": "present",
+          "source_span": "L227",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/baillie-scott",
+          "disposition": "edge_built",
+          "relation_id": "rel-baillie-scott-ducal-palace",
+          "predicate_gap_relation_ids": [
+            "rel-guild-school-ducal-palace"
+          ],
+          "note": "前半（巴里·司各特）已建 creation 边；后半「手工艺协会」为机构作主语，谓词表 domain 装不下，另登记谓词缺口 rel-guild-school-ducal-palace。"
+        },
+        {
+          "card": "units/works/liberty-cymbric-tudric",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "利伯提公司（发行）；阿奇博·克诺斯（背后推动力）",
+          "value_state": "present",
+          "source_span": "L276",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/archibald-knox",
+          "disposition": "edge_built",
+          "relation_id": "rel-knox-liberty-cymbric-tudric",
+          "predicate_gap_relation_ids": [
+            "rel-liberty-cymbric-tudric"
+          ],
+          "note": "前半（克诺斯）已建 creation 边；后半「利伯提公司（发行）」为机构作主语且源文只有宣传语，另登记谓词缺口 rel-liberty-cymbric-tudric。"
+        },
+        {
+          "card": "units/works/green-dining-room",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "莫里斯－马歇尔－福克纳公司（商行）",
+          "value_state": "present",
+          "source_span": "L63",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/institutions/morris-marshall-faulkner",
+          "disposition": "predicate_gap",
+          "candidate_relation_id": "rel-mmf-green-dining-room",
+          "note": "谓词表装不下，只登记缺口：机构作创作者的 creation：谓词表 domain 只有 [person]，商行（institution）进不去。第 7—9 章同判，只记缺口不硬凑边。"
+        },
+        {
+          "card": "units/works/sussex-chair",
+          "card_type": "work",
+          "field": "creator",
+          "raw_value": "莫里斯－马歇尔－福克纳公司（商行）",
+          "value_state": "present",
+          "source_span": "L102",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/institutions/morris-marshall-faulkner",
+          "disposition": "predicate_gap",
+          "candidate_relation_id": "rel-mmf-sussex-chair",
+          "note": "谓词表装不下，只登记缺口：「商行……发展出一系列产品」是机构的创作行为，同样卡在 creation 的 domain 上。原型的构思者罗塞蒂见卡片 design_analysis，源文用「据说」，不足以建边。"
+        },
+        {
+          "card": "units/works/the-peacock-room",
+          "card_type": "work",
+          "field": "commissioner",
+          "raw_value": "弗里德里克·利兰",
+          "value_state": "present",
+          "source_span": "L174",
+          "predicate_if_relational": "commission",
+          "target_card_hypothesis": "units/persons/frederick-leyland",
+          "disposition": "edge_built",
+          "relation_id": "rel-leyland-the-peacock-room"
+        },
+        {
+          "card": "units/works/holy-grail-tapestry",
+          "card_type": "work",
+          "field": "commissioner",
+          "raw_value": "威廉·达西",
+          "value_state": "present",
+          "source_span": "L96",
+          "predicate_if_relational": "commission",
+          "target_card_hypothesis": "units/persons/william-darcy",
+          "disposition": "endpoint_missing",
+          "note": "源文写「受……威廉·达西所委托」，委托关系本身读得通，缺的是委托人卡（全书仅此一见）。"
+        },
+        {
+          "card": "units/works/ducal-palace-darmstadt",
+          "card_type": "work",
+          "field": "commissioner",
+          "raw_value": "黑塞大公爵",
+          "value_state": "present",
+          "source_span": "L227",
+          "predicate_if_relational": "commission",
+          "target_card_hypothesis": "units/persons/grand-duke-of-hesse",
+          "disposition": "endpoint_missing",
+          "note": "源文写「大公爵委托」，缺的是黑塞大公爵的人物卡；该人只以委托人身份出现一次。"
+        },
+        {
+          "card": "units/works/green-dining-room",
+          "card_type": "work",
+          "field": "collection",
+          "raw_value": "南肯辛顿博物馆（今维多利亚与阿尔伯特博物馆）",
+          "value_state": "present",
+          "source_span": "L63",
+          "predicate_if_relational": "collection",
+          "target_card_hypothesis": "units/institutions/south-kensington-museum",
+          "disposition": "predicate_gap",
+          "candidate_relation_id": "rel-skm-green-dining-room",
+          "note": "谓词表装不下，只登记缺口：机构作委托人的 commission：domain 同为 [person]。这条不能按 collection 建边——源文说的是委托装饰，不是收藏；按 collection 建会把「1867 年委托装饰」写成「博物馆收藏该房间」，属失真。南肯辛顿博物馆卡是第 9 章已建。"
+        },
+        {
+          "card": "units/publications/signs-of-the-times",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "托马斯·卡莱尔",
+          "value_state": "present",
+          "source_span": "L9",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/thomas-carlyle",
+          "disposition": "edge_built",
+          "relation_id": "rel-carlyle-signs-of-the-times"
+        },
+        {
+          "card": "units/publications/seven-lamps-of-architecture",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "约翰·拉斯金",
+          "value_state": "present",
+          "source_span": "L11",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/john-ruskin",
+          "disposition": "edge_built",
+          "relation_id": "rel-ruskin-seven-lamps-of-architecture"
+        },
+        {
+          "card": "units/publications/stones-of-venice",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "约翰·拉斯金",
+          "value_state": "present",
+          "source_span": "L11",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/john-ruskin",
+          "disposition": "edge_built",
+          "relation_id": "rel-ruskin-stones-of-venice"
+        },
+        {
+          "card": "units/publications/unto-this-last",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "约翰·拉斯金",
+          "value_state": "present",
+          "source_span": "L27",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/john-ruskin",
+          "disposition": "edge_built",
+          "relation_id": "rel-ruskin-unto-this-last"
+        },
+        {
+          "card": "units/publications/the-lesser-arts",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "威廉·莫里斯",
+          "value_state": "present",
+          "source_span": "L116",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/william-morris",
+          "disposition": "edge_built",
+          "relation_id": "rel-morris-the-lesser-arts"
+        },
+        {
+          "card": "units/publications/news-from-nowhere",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "威廉·莫里斯",
+          "value_state": "present",
+          "source_span": "L124",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/william-morris",
+          "disposition": "edge_built",
+          "relation_id": "rel-morris-news-from-nowhere"
+        },
+        {
+          "card": "units/publications/gothic-forms-applied-to-furniture",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "布鲁斯·塔伯特",
+          "value_state": "present",
+          "source_span": "L176",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/bruce-talbert",
+          "disposition": "edge_built",
+          "relation_id": "rel-talbert-gothic-forms"
+        },
+        {
+          "card": "units/publications/the-anatomy-of-pattern",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "路易斯·戴依",
+          "value_state": "present",
+          "source_span": "L178",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/lewis-f-day",
+          "disposition": "edge_built",
+          "relation_id": "rel-day-anatomy-of-pattern"
+        },
+        {
+          "card": "units/publications/hints-on-household-taste",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "查尔斯·伊斯特列克",
+          "value_state": "present",
+          "source_span": "L180",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/charles-eastlake",
+          "disposition": "edge_built",
+          "relation_id": "rel-eastlake-hints-on-household-taste"
+        },
+        {
+          "card": "units/publications/the-fairy-ship",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "瓦尔特·克兰",
+          "value_state": "present",
+          "source_span": "L186",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/walter-crane",
+          "disposition": "edge_built",
+          "relation_id": "rel-crane-the-fairy-ship"
+        },
+        {
+          "card": "units/publications/salome-wilde",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "奥斯卡·王尔德",
+          "value_state": "present",
+          "source_span": "L194",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/oscar-wilde",
+          "disposition": "edge_built",
+          "relation_id": "rel-wilde-salome"
+        },
+        {
+          "card": "units/publications/the-story-of-the-glittering-plain",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "威廉·莫里斯",
+          "value_state": "present",
+          "source_span": "L320",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/william-morris",
+          "disposition": "edge_built",
+          "relation_id": "rel-morris-the-story-of-the-glittering-plain"
+        },
+        {
+          "card": "units/publications/line-and-form",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "瓦尔特·克兰",
+          "value_state": "present",
+          "source_span": "L373",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/persons/walter-crane",
+          "disposition": "edge_built",
+          "relation_id": "rel-crane-line-and-form"
+        },
+        {
+          "card": "units/persons/frederick-leyland",
+          "card_type": "person",
+          "field": "collections",
+          "raw_value": "中国青花瓷器",
+          "value_state": "present",
+          "source_span": "L174",
+          "predicate_if_relational": "collection",
+          "target_card_hypothesis": "units/works/chinese-blue-and-white-porcelain",
+          "disposition": "endpoint_missing",
+          "note": "藏品「中国青花瓷器」未立 work 卡：源文只说利兰收藏青花瓷并想用它布置餐厅，未给具体器物。"
+        },
+        {
+          "card": "units/persons/frederick-leyland",
+          "card_type": "person",
+          "field": "commissioner",
+          "raw_value": "孔雀屋（委托）",
+          "value_state": "present",
+          "source_span": "L174",
+          "predicate_if_relational": "commission",
+          "target_card_hypothesis": "units/persons/frederick-leyland",
+          "original_field": "associated_works",
+          "disposition": "edge_built",
+          "relation_id": "rel-leyland-the-peacock-room"
+        },
+        {
+          "card": "units/persons/thomas-jekyll",
+          "card_type": "person",
+          "field": "designer",
+          "raw_value": "利兰餐厅（原设计，后被惠斯勒覆盖）",
+          "value_state": "present",
+          "source_span": "L174",
+          "predicate_if_relational": "creation",
+          "target_card_hypothesis": "units/works/leyland-dining-room",
+          "original_field": "associated_works",
+          "disposition": "endpoint_missing",
+          "note": "端点为本章未立卡的器物或人物，只登记不建边。"
+        },
+        {
+          "card": "units/persons/rutherford-alcock",
+          "card_type": "person",
+          "field": "collections",
+          "raw_value": "1862 年伦敦国际博览会日本庭院的展品（其收藏）",
+          "value_state": "present",
+          "source_span": "L156",
+          "predicate_if_relational": "collection",
+          "target_card_hypothesis": "units/works/japanese-court-exhibits-1862",
+          "original_field": "associated_works",
+          "disposition": "endpoint_missing",
+          "note": "端点为本章未立卡的器物或人物，只登记不建边。"
+        },
+        {
+          "card": "units/publications/american-womans-home",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "凯瑟琳·比切与哈丽叶特·比切·斯托合写",
+          "value_state": "present",
+          "source_span": "L450",
+          "predicate_if_relational": "creation",
+          "original_field": "author",
+          "disposition": "edge_built",
+          "relation_ids": [
+            "rel-catharine-beecher-american-womans-home",
+            "rel-harriet-beecher-stowe-american-womans-home"
+          ],
+          "note": "合写两人各记一边（两条 creation direct）。"
+        },
+        {
+          "card": "units/publications/chapters-history-arts-crafts",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs）",
+          "value_state": "present",
+          "source_span": "L252",
+          "predicate_if_relational": "creation",
+          "original_field": "author",
+          "disposition": "edge_built",
+          "relation_ids": [
+            "rel-oscar-lovell-triggs-chapters-history-arts-crafts"
+          ],
+          "note": "「出版了一本著作」判 direct。"
+        },
+        {
+          "card": "units/publications/household-taste",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "查尔斯·伊斯特莱克（Charles Eastlake）",
+          "value_state": "present",
+          "source_span": "L200",
+          "predicate_if_relational": "creation",
+          "original_field": "author",
+          "disposition": "edge_built",
+          "relation_ids": [
+            "rel-charles-eastlake-household-taste"
+          ],
+          "note": "所属格句式判 inferred_attributive。"
+        },
+        {
+          "card": "units/publications/negro-artisan",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "W.E.B.杜波依斯（W.E.B. DuBois）（编写）",
+          "value_state": "present",
+          "source_span": "L159",
+          "predicate_if_relational": "creation",
+          "original_field": "author",
+          "disposition": "edge_built",
+          "relation_ids": [
+            "rel-w-e-b-dubois-negro-artisan"
+          ],
+          "note": "「由杜波依斯于1902年编写」判 direct。"
+        },
+        {
+          "card": "units/publications/teachers-manual-free-hand-drawing",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "沃尔特·史密斯（Walter Smith）",
+          "value_state": "present",
+          "source_span": "L155",
+          "predicate_if_relational": "creation",
+          "original_field": "author",
+          "disposition": "edge_built",
+          "relation_ids": [
+            "rel-walter-smith-teachers-manual-free-hand-drawing"
+          ],
+          "note": "「他的《手册》」所属格判 inferred_attributive。"
+        },
+        {
+          "card": "units/publications/the-philistine",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "阿尔伯特·哈伯德（创办）",
+          "value_state": "present",
+          "source_span": "L346",
+          "predicate_if_relational": "creation",
+          "original_field": "author",
+          "disposition": "edge_built",
+          "relation_ids": [
+            "rel-elbert-hubbard-the-philistine"
+          ],
+          "note": "「创办了《非利士人》」按 ch12 先例归 creation direct。"
+        },
+        {
+          "card": "units/publications/the-two-paths",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "拉斯金（John Ruskin）",
+          "value_state": "present",
+          "source_span": "L246",
+          "predicate_if_relational": "creation",
+          "original_field": "author",
+          "disposition": "edge_built",
+          "relation_ids": [
+            "rel-john-ruskin-the-two-paths"
+          ],
+          "note": "所属格句式判 inferred_attributive。"
+        },
+        {
+          "card": "units/publications/way-marks",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "约瑟夫·米查姆（Joseph Meacham）",
+          "value_state": "present",
+          "source_span": "L33",
+          "predicate_if_relational": "creation",
+          "original_field": "author",
+          "disposition": "edge_built",
+          "relation_ids": [
+            "rel-joseph-meacham-way-marks"
+          ],
+          "note": "「他的著作」所属格判 inferred_attributive。"
+        },
+        {
+          "card": "units/publications/yankee-stonecutter-travels",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "霍拉肖·格里诺（Horatio Greenough）",
+          "value_state": "present",
+          "source_span": "L23",
+          "predicate_if_relational": "creation",
+          "original_field": "author",
+          "disposition": "edge_built",
+          "relation_ids": [
+            "rel-horatio-greenough-yankee-stonecutter-travels"
+          ],
+          "note": "文集收集观点陈述，间接归属判 inferred_attributive。"
+        },
+        {
+          "card": "units/publications/popular-industrial-art-education",
+          "card_type": "publication",
+          "field": "author",
+          "raw_value": "沃尔特·史密斯（Walter Smith）",
+          "value_state": "absent_recorded",
+          "source_span": "L157",
+          "original_field": "author",
+          "disposition": "absent_recorded",
+          "note": "源文 L157 只说「他的绘画教学方法……在许多出版物中都有记载，其中一本名为《通俗工业艺术教育》」，未明确该书为史密斯所著；作者归属证据不足，删字段只登记，不建边。"
+        }
+      ],
+      "resolution": "B",
+      "post_conditions": [
+        "内容层不得再出现 creator / author / collection / commissioner / collections 五个字段（check_contract_conflicts 强制）",
+        "creation / commission / collection 三类关系只能由关系层承载，且必须有 supported 判读",
+        "disposition=endpoint_missing 的实例在端点卡建立后必须改建边，不得长期挂起（条数以 instances 中该 disposition 的计数为准，不在此写死）"
+      ],
+      "resolution_updates": [
+        {
+          "on": "2026-12-04",
+          "by": "用户（本会话指令：先补 3 张端点卡，建完那 2 条实例转边）",
+          "change": "补建 units/persons/hugh-honour、units/persons/john-fleming、units/institutions/metropolitan-museum-of-art 三张端点卡；2 条 endpoint_missing 实例全部转为 edge_built，新增 3 条边：rel-honour-visual-arts-history、rel-fleming-visual-arts-history、rel-met-sumerian-seal。均为 inferred_attributive（前者靠领属结构署名 + 书目作者位，后者靠图注版权行），confidence 全为 low。",
+          "instances_after": {
+            "edge_built": 9,
+            "endpoint_missing": 0,
+            "absent_recorded": 4
+          }
+        },
+        {
+          "on": "2026-12-05",
+          "by": "第 6 章入库（同一套 CC-01 裁决 B 的继续执行）",
+          "change": "第 6 章 4 张卡在内容层写了 creator / author，按裁决 B 全部删除并登记去向：韦罗基奥→灯台、塞里尼→盐罐 2 条转为 creation 边；乔叟→《坎特伯雷故事集》、马洛里→《亚瑟之死》2 条端点卡缺失，按 endpoint_missing 挂起。",
+          "instances_after": {
+            "edge_built": 17,
+            "absent_recorded": 4,
+            "endpoint_missing": 2
+          }
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "out_of_scope": [
+    "transcription_status 不在 schema 内（自造字段）——属字段漂移，另行登记",
+    "sources/registry.yml 只登记第 3 章——属来源登记缺口，另行登记",
+    "短引文（<8 字符）与重复引文——属证据质量问题，另行登记"
+  ],
+  "generated": "2026-12-07"
+}

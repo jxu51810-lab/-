@@ -1,0 +1,857 @@
+{
+  "batch": "ch8-E",
+  "cards": [
+    {
+      "slug": "joseph-priestley",
+      "candidate_id": "joseph-priestley-person",
+      "type": "person",
+      "title": "约瑟夫·普利斯特里",
+      "name_en": "Joseph Priestley",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L530",
+      "location": "第8章，`## 威廉·普莱费尔的统计图表`（L528）首段",
+      "sentence_summary": "普利斯特里（1733—1804）是科学家与神学家，1765 年发布第一幅时间线图，在一张图上并列约两千位历史人物的生平。",
+      "description_zh": "约瑟夫·普利斯特里（Joseph Priestley，1733—1804 年）在源文中以「科学家和神学家」的身份出现。他在 1765 年取得突破并发布了第一幅时间线图，该图表的不同栏目分别呈现约两千位历史人物的生平；源文称「用时间线来呈现历史事件的设计在当时还是新奇的想法」，其发明「迅速在公众中取得了成功」。[S1，L530]",
+      "description_en": "Joseph Priestley (1733–1804), scientist and theologian, published the first timeline chart in 1765, its columns laying out the lives of some two thousand historical figures. Presenting history on a timeline was then a novelty, and the invention quickly succeeded with the public.",
+      "source_context": "统计图表段的第一位人物，威廉·普莱费尔受其方法影响。",
+      "gaps": "源文未给图表名称、尺寸、版式细节与出版者；「约两千位」为概数。",
+      "confidence": "medium",
+      "relations_note": "源文未用「创作/发明」动词描述其与图表的关系，只说「发布了第一幅时间线图」，建边时须谨慎；本卡不预判。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Joseph Priestley",
+          "span": "L530",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "约瑟夫·普利斯特里（Joseph Priestley, 1733—1804 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1733—1804 年",
+          "span": "L530",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Joseph Priestley, 1733—1804 年"
+        },
+        {
+          "name": "occupation",
+          "value": "科学家、神学家",
+          "span": "L530",
+          "claim": "源文给出双重身份。",
+          "scope": "source_claim",
+          "quote": "科学家和神学家约瑟夫·普利斯特里"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1765 年发布第一幅时间线图，并列约两千位历史人物生平",
+          "span": "L530",
+          "claim": "源文给出年份、内容与规模。",
+          "scope": "source_claim",
+          "quote": "在 1765 年取得了突破并发布了第一幅时间线图，该图表的不同栏目中分别呈现出约两千位历史人物的生平"
+        }
+      ]
+    },
+    {
+      "slug": "timeline-chart",
+      "candidate_id": "timeline-chart-term",
+      "type": "term",
+      "title": "时间线图",
+      "name_en": "Timeline chart",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L530、L532",
+      "location": "第8章，`## 威廉·普莱费尔的统计图表`，首段",
+      "sentence_summary": "时间线图是普利斯特里 1765 年发布的第一幅以时间为轴并列人物生平的图表，其方法深刻影响了普莱费尔。",
+      "description_zh": "时间线图在源文中是普利斯特里 1765 年发布的「第一幅」图表：不同栏目分别呈现约两千位历史人物的生平；用时间线呈现历史事件在当时「还是新奇的想法」。源文引两位历史学家的判断：时间线方法深刻影响了威廉·普莱费尔，使其成为数据统计图表发展的重要人物。[S1，L530、L532]",
+      "description_en": "The timeline chart is the first of its kind, published by Priestley in 1765, with columns showing the lives of some two thousand figures. Presenting events on a timeline was then novel. The source, citing two historians, says the method deeply influenced William Playfair.",
+      "source_context": "统计图表段的起点，后面柱形图、饼图、扇形图都是另一种思路。",
+      "gaps": "源文未给图表的图形语言细节（刻度、栏宽、比例）与印制方式。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "时间线图",
+          "span": "L530",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "发布了第一幅时间线图"
+        },
+        {
+          "name": "proposed_by",
+          "value": "约瑟夫·普利斯特里，1765 年",
+          "span": "L530",
+          "claim": "源文给出作者与年份。",
+          "scope": "source_claim",
+          "quote": "在 1765 年取得了突破并发布了第一幅时间线图"
+        },
+        {
+          "name": "characteristics",
+          "value": "不同栏目分别呈现约两千位历史人物的生平",
+          "span": "L530",
+          "claim": "源文给出内容。",
+          "scope": "source_claim",
+          "quote": "该图表的不同栏目中分别呈现出约两千位历史人物的生平"
+        },
+        {
+          "name": "historical_context",
+          "value": "深刻影响普莱费尔，使其成为统计图表发展的重要人物",
+          "span": "L532",
+          "claim": "源文引史家判断。",
+          "scope": "source_claim",
+          "quote": "时间线方法深刻地影响了威廉·普莱费尔（William Playfair, 1759—1823年）"
+        }
+      ]
+    },
+    {
+      "slug": "william-playfair",
+      "candidate_id": "william-playfair-person",
+      "type": "person",
+      "title": "威廉·普莱费尔",
+      "name_en": "William Playfair",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L532、L541",
+      "location": "第8章，`## 威廉·普莱费尔的统计图表`",
+      "sentence_summary": "普莱费尔（1759—1823）从蒸汽机绘图员转为作家，1786 年《商业与政治图解》以「线性算法」柱形图呈现进出口数据，并发明饼图与扇形图。",
+      "description_zh": "威廉·普莱费尔（William Playfair，1759—1823 年）是源文所述数据统计图表发展的关键人物。他从事过许多职业，曾作为蒸汽机绘图员为瓦特效力；约 1790 年起主要职业是作家。1786 年出版《商业与政治图解》，以「线性算法」（lineal arithmetic）的柱形统计图表示若干国家进出口情况；因缺乏苏格兰数据，他把一年的进出口数据绘成 34 个柱形，呈现苏格兰与 17 个贸易伙伴的互动。源文引巴洛的记载：早期版本保留原始数据，1801 年第三版已自信地省略。他还发明饼状图（1801 年《统计学摘要》用于土耳其帝国领土比例）与扇形图。[S1，L532、L541]",
+      "description_en": "William Playfair (1759–1823) is the pivotal figure in statistical graphics. He worked as a draughtsman for Watt on steam engines and from about 1790 was mainly an author. His Commercial and Political Atlas (1786) used 'lineal arithmetic' bar charts; lacking Scottish data, he drew a year's trade as 34 bars covering 17 partners. He also invented the pie chart (Statistical Breviary, 1801) and the sector or fan chart.",
+      "source_context": "本节以其命名，是「图表作为设计」这一命题的主体。",
+      "gaps": "源文未给其出生地、教育、著作总数与图表设计的制作工艺；「34 个柱形」「17 个贸易伙伴」为具体数字但未说明数据年份。",
+      "confidence": "medium",
+      "relations_note": "作者→著作，`creation`（person → publication）可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "William Playfair",
+          "span": "L532",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "威廉·普莱费尔（William Playfair, 1759—1823年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1759—1823 年",
+          "span": "L532",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "William Playfair, 1759—1823年"
+        },
+        {
+          "name": "occupation",
+          "value": "蒸汽机绘图员、作家",
+          "span": "L532",
+          "claim": "源文给出先后两种职业。",
+          "scope": "source_claim",
+          "quote": "他曾作为蒸汽机绘图员为詹姆斯·瓦特效力"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1786 年柱形统计图；饼状图；扇形图",
+          "span": "L532",
+          "claim": "源文列出三项发明。",
+          "scope": "source_claim",
+          "quote": "应用了称之为“线性算法”（lineal arithmetic）的柱形统计图"
+        },
+        {
+          "name": "representative_works",
+          "value": "《商业与政治图解》（1786）、《统计学摘要》（1801）",
+          "span": "L541",
+          "claim": "源文给出两本书名与年份。",
+          "scope": "source_claim",
+          "quote": "他在1801年的《统计学摘要》（Statistical Breviary）中将其应用于展现土耳其帝国1789年前在亚洲、欧洲和非洲的领土比例"
+        }
+      ]
+    },
+    {
+      "slug": "commercial-and-political-atlas",
+      "candidate_id": "commercial-and-political-atlas-publication",
+      "type": "publication",
+      "title": "商业与政治图解",
+      "name_en": "Commercial and Political Atlas",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L532、L541",
+      "location": "第8章，`## 威廉·普莱费尔的统计图表`",
+      "sentence_summary": "《商业与政治图解》是普莱费尔 1786 年出版的「里程碑式作品」，首次以柱形统计图呈现多国进出口数据，书中折叠插页数量比正文页数多两倍以上。",
+      "description_zh": "《商业与政治图解》（Commercial and Political Atlas）是普莱费尔 1786 年出版的「里程碑式作品」，在其中应用了称为「线性算法」的柱形统计图，用以表示一定年份中若干国家的进出口情况；因缺乏苏格兰数据，他把一年的进出口数据绘成 34 个柱形，呈现苏格兰与 17 个贸易伙伴的互动（图 8.13）。源文另记：这本书的折叠插页数量比正文页数还多出两倍以上，是印刷业的一项成就。[S1，L532、L541]",
+      "description_en": "The Commercial and Political Atlas (1786) is called a landmark: it applied 'lineal arithmetic' bar charts to the trade of several nations, and, lacking Scottish data, drew one year's trade as 34 bars covering 17 partners. Its folded plates, the source notes, outnumber the text pages by more than two to one.",
+      "source_context": "统计图表段的核心文献，图 8.13 出自普莱费尔另一本书（1821 年《关于我国农业困境的信》），须区分。",
+      "gaps": "源文未给出版地、出版社、版次与图版数；「折叠插页比正文多两倍以上」为概略表述。",
+      "confidence": "medium",
+      "relations_note": "作者→出版物，`creation` 可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Commercial and Political Atlas",
+          "span": "L532",
+          "claim": "源文给出英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《商业与政治图解》（Commercial and Political Atlas）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1786 年",
+          "span": "L532",
+          "claim": "源文给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "他在1786年出版"
+        },
+        {
+          "name": "contents",
+          "value": "以「线性算法」柱形图表示多国进出口；34 个柱形、17 个贸易伙伴",
+          "span": "L532",
+          "claim": "源文给出图表内容与规模。",
+          "scope": "source_claim",
+          "quote": "他将一年的进出口数据绘制成了34个柱形，呈现出苏格兰与17个贸易伙伴的互动情况（图8.13）"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "折叠插页数量比正文页数多两倍以上",
+          "span": "L541",
+          "claim": "源文给出书籍形制。",
+          "scope": "source_claim",
+          "quote": "在这本书中折叠插页的数量比这正文本身页数还要多出两倍以上"
+        }
+      ]
+    },
+    {
+      "slug": "bar-chart",
+      "candidate_id": "bar-chart-term",
+      "type": "term",
+      "title": "柱形统计图",
+      "name_en": "Bar chart (lineal arithmetic)",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L532",
+      "location": "第8章，`## 威廉·普莱费尔的统计图表`",
+      "sentence_summary": "柱形统计图是第一种图形量化方法，用于展现纯数据量化比较，不能用于查找时间与空间数据。",
+      "description_zh": "柱形统计图在源文中是「第一种图形量化方法」，普莱费尔称之为「线性算法」（lineal arithmetic）。其功能边界被源文明确限定：不能用于查找时间和空间数据，而是用来展现纯数据的量化比较。[S1，L532]",
+      "description_en": "The bar chart is called the first graphic method of quantification; Playfair named it 'lineal arithmetic'. Its limits are stated plainly: it cannot be used to look up temporal or spatial data, only to show quantitative comparison of pure data.",
+      "source_context": "普莱费尔三项图表发明中的第一项，也是「图表设计」这一概念的技术内核。",
+      "gaps": "源文未给柱宽、刻度、坐标轴规则与印刷实现方式。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "柱形统计图（线性算法）",
+          "span": "L532",
+          "claim": "源文给出两个名称。",
+          "scope": "entity_identity_only",
+          "quote": "称之为“线性算法”（lineal arithmetic）的柱形统计图"
+        },
+        {
+          "name": "definition",
+          "value": "第一种图形量化方法",
+          "span": "L532",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "柱形图是第一种图形量化方法"
+        },
+        {
+          "name": "scope_note",
+          "value": "不能查找时间与空间数据，只展现纯数据量化比较",
+          "span": "L532",
+          "claim": "源文给出功能边界。",
+          "scope": "source_claim",
+          "quote": "它不能用于查找时间和空间数据，而是用来展现纯数据量化比较"
+        },
+        {
+          "name": "examples",
+          "value": "苏格兰与 17 个贸易伙伴的进出口比较，34 个柱形",
+          "span": "L532",
+          "claim": "源文给出具体用例。",
+          "scope": "source_claim",
+          "quote": "呈现出苏格兰与17个贸易伙伴的互动情况"
+        }
+      ]
+    },
+    {
+      "slug": "pie-chart",
+      "candidate_id": "pie-chart-term",
+      "type": "term",
+      "title": "饼状图",
+      "name_en": "Pie chart",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L541",
+      "location": "第8章，`## 威廉·普莱费尔的统计图表`，末段",
+      "sentence_summary": "饼状图是普莱费尔发明的另一种数据呈现方法，1801 年用于展现土耳其帝国在亚、欧、非三洲的领土比例。",
+      "description_zh": "饼状图是源文所述普莱费尔「还发明了另外几种呈现数据的图表统计方法」中的第一种。他在 1801 年的《统计学摘要》（Statistical Breviary）中将其应用于展现土耳其帝国 1789 年前在亚洲、欧洲和非洲的领土比例；同段还提到「扇形图」，但未给其形态说明。[S1，L541]",
+      "description_en": "The pie chart is one of the further statistical methods the source credits to Playfair. He used it in the Statistical Breviary (1801) to show the proportions of the Turkish empire in Asia, Europe and Africa before 1789; a sector chart is mentioned without description.",
+      "source_context": "与柱形图并列，属普莱费尔的第二、三项图表发明。",
+      "gaps": "源文未给饼图的画法、角度计算与配色；「扇形图」只有名称，无形态说明。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "饼状图",
+          "span": "L541",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "普莱费尔还发明了另外几种呈现数据的图表统计方法：饼状"
+        },
+        {
+          "name": "proposed_by",
+          "value": "威廉·普莱费尔",
+          "span": "L541",
+          "claim": "源文归其发明。",
+          "scope": "source_claim",
+          "quote": "普莱费尔还发明了另外几种呈现数据的图表统计方法"
+        },
+        {
+          "name": "historical_context",
+          "value": "1801 年《统计学摘要》，土耳其帝国在亚、欧、非的领土比例",
+          "span": "L541",
+          "claim": "源文给出首次应用。",
+          "scope": "source_claim",
+          "quote": "他在1801年的《统计学摘要》（Statistical Breviary）中将其应用于展现土耳其帝国1789年前在亚洲、欧洲和非洲的领土比例"
+        }
+      ]
+    },
+    {
+      "slug": "statistical-breviary",
+      "candidate_id": "statistical-breviary-publication",
+      "type": "publication",
+      "title": "统计学摘要",
+      "name_en": "Statistical Breviary",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L541",
+      "location": "第8章，`## 威廉·普莱费尔的统计图表`，末段",
+      "sentence_summary": "《统计学摘要》是普莱费尔 1801 年的著作，其中以饼状图展现土耳其帝国三洲领土比例。",
+      "description_zh": "《统计学摘要》（Statistical Breviary）是普莱费尔 1801 年出版的著作，源文只提到一处内容：以饼状图展现土耳其帝国 1789 年前在亚洲、欧洲和非洲的领土比例。未给出版地、出版社与篇幅。[S1，L541]",
+      "description_en": "The Statistical Breviary (1801) is cited only for one thing: the pie chart showing the Turkish empire's territories in Asia, Europe and Africa before 1789.",
+      "source_context": "与《商业与政治图解》并列，是普莱费尔图表实验的两处载体。",
+      "gaps": "无出版地、出版社、篇幅与图版数。",
+      "confidence": "medium",
+      "relations_note": "作者→出版物，`creation` 可承接；建边时判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Statistical Breviary",
+          "span": "L541",
+          "claim": "源文给出英文书名。",
+          "scope": "bibliographic_fact",
+          "quote": "《统计学摘要》（Statistical Breviary）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1801 年",
+          "span": "L541",
+          "claim": "源文给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "在1801年的《统计学摘要》"
+        },
+        {
+          "name": "contents",
+          "value": "土耳其帝国 1789 年前在亚洲、欧洲和非洲的领土比例（饼状图）",
+          "span": "L541",
+          "claim": "源文给出内容。",
+          "scope": "source_claim",
+          "quote": "展现土耳其帝国1789年前在亚洲、欧洲和非洲的领土比例"
+        }
+      ]
+    },
+    {
+      "slug": "charles-stanhope",
+      "candidate_id": "charles-stanhope-person",
+      "type": "person",
+      "title": "查尔斯·斯坦霍普勋爵",
+      "name_en": "Lord Charles Stanhope",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L547",
+      "location": "第8章，`## 印刷技术`（L543）",
+      "sentence_summary": "斯坦霍普（1753—1816）1799 年以铸铁零件制造印刷机，可印双倍大小纸张，只需拉动控制杆操作。",
+      "description_zh": "查尔斯·斯坦霍普勋爵（Lord Charles Stanhope，1753—1816 年）在源文中是印刷机改良者：1800 年使用的设备与早期木质手动印刷机差别不大，直到 1799 年他才用铸铁零件制造印刷机，做出重大改良。斯坦霍普印刷机可印刷双倍大小的纸张，工人只需拉动控制杆即可操作；在 19 世纪 60 年代之前，它与其竞争产品哥伦比亚机、阿尔比恩机一直是英国印刷行业的标准设备。[S1，L547]",
+      "description_en": "Lord Charles Stanhope (1753–1816) improved the press by building it from cast-iron parts in 1799. His press took double-sized sheets and was worked by a single lever; with the Columbian and Albion presses it remained standard equipment in Britain until the 1860s.",
+      "source_context": "印刷技术段的第一项改良，此后是蒸汽动力与铅版。",
+      "gaps": "源文未给其爵位全称、改良的机械细节（杠杆机构、压力）与产量数据。",
+      "confidence": "medium",
+      "relations_note": "源文把印刷机与他绑定为「改良／制造」，属发明者→器物（term）语义，谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Lord Charles Stanhope",
+          "span": "L547",
+          "claim": "源文给出原名与爵位。",
+          "scope": "entity_identity_only",
+          "quote": "查尔斯·斯坦霍普勋爵（Lord Charles Stanhope, 1753—1816年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1753—1816 年",
+          "span": "L547",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Lord Charles Stanhope, 1753—1816年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1799 年用铸铁零件制造印刷机",
+          "span": "L547",
+          "claim": "源文给出年份与材料。",
+          "scope": "source_claim",
+          "quote": "直到1799年查尔斯·斯坦霍普勋爵（Lord Charles Stanhope, 1753—1816年）才对印刷机设计做出重大改良，即用铸铁零件来制造印刷机"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "可印双倍大小纸张，只需拉动控制杆操作",
+          "span": "L547",
+          "claim": "源文给出两项性能。",
+          "scope": "source_claim",
+          "quote": "斯坦霍普（Stanhope）印刷机可以印刷双倍大小的纸"
+        }
+      ]
+    },
+    {
+      "slug": "stanhope-press",
+      "candidate_id": "stanhope-press-term",
+      "type": "term",
+      "title": "斯坦霍普印刷机",
+      "name_en": "Stanhope press",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L547",
+      "location": "第8章，`## 印刷技术`",
+      "sentence_summary": "斯坦霍普印刷机是以铸铁零件制造、可印双倍纸张、单手拉杆操作的印刷机，与哥伦比亚机、阿尔比恩机同为 19 世纪 60 年代前英国标准设备。",
+      "description_zh": "斯坦霍普印刷机在源文中是 1799 年出现的重大改良：以铸铁零件制造，可印刷双倍大小的纸张，工人只需拉动控制杆即可操作。在 19 世纪 60 年代之前，它以及竞争产品哥伦比亚（Columbian）印刷机和阿尔比恩（Albion）印刷机等「一直都是英国印刷行业的标准设备」，直到更便宜、更小的滚筒印刷机出现才改变格局。[S1，L547]",
+      "description_en": "The Stanhope press of 1799 was built of cast iron, took double-sized sheets and was worked by a lever. With the rival Columbian and Albion presses it remained standard equipment in the British trade until the 1860s, when cheaper, smaller cylinder presses displaced it.",
+      "source_context": "印刷技术段的技术坐标，与后文滚筒机形成代际对比。",
+      "gaps": "源文未给机身尺寸、压力吨位、印速（每小时印数）与价格。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "斯坦霍普印刷机",
+          "span": "L547",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "斯坦霍普（Stanhope）印刷机"
+        },
+        {
+          "name": "definition",
+          "value": "以铸铁零件制造的手动印刷机",
+          "span": "L547",
+          "claim": "源文给出材料与结构。",
+          "scope": "source_claim",
+          "quote": "即用铸铁零件来制造印刷机"
+        },
+        {
+          "name": "characteristics",
+          "value": "可印双倍大小纸张；拉动控制杆即可操作",
+          "span": "L547",
+          "claim": "源文给出性能。",
+          "scope": "source_claim",
+          "quote": "并且使工人只需要拉动控制杆就可以操作"
+        },
+        {
+          "name": "historical_context",
+          "value": "19 世纪 60 年代前与哥伦比亚机、阿尔比恩机同为英国标准设备",
+          "span": "L547",
+          "claim": "源文给出行业地位。",
+          "scope": "source_claim",
+          "quote": "斯坦霍普印刷机以及竞争产品哥伦比亚（Columbian）印刷机和阿尔比恩（Albion）印刷机等一直都是英国印刷行业的标准设备"
+        }
+      ]
+    },
+    {
+      "slug": "friedrich-koenig",
+      "candidate_id": "friedrich-koenig-person",
+      "type": "person",
+      "title": "弗雷德里希·康尼格",
+      "name_en": "Friedrich Koenig",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L549",
+      "location": "第8章，`## 印刷技术`",
+      "sentence_summary": "康尼格（1774—1833）是德国印刷匠，1804 年到伦敦，1810 年获专利，1814 年造出蒸汽驱动的滚筒上墨印刷机，每小时一千份。",
+      "description_zh": "弗雷德里希·康尼格（Friedrich Koenig，1774—1833 年）是源文所述蒸汽滚筒印刷机的发明者。他 1804 年来到伦敦，从一位英国资助人处获得资金；1810 年获得专利的第一台印刷机与蒸汽手动印刷机类似，但他设计了用滚筒给活字上墨的方法以取代手持墨球；1814 年成功研制改良模型，利用圆桶来回滚动使平板活字均匀受墨，过程靠蒸汽驱动，印刷工人只需换纸。《泰晤士报》为其改良提供经济支持并因提速扩大发行。其机器每小时印一千份，是螺旋冲压印刷机的四倍。[S1，L549]",
+      "description_en": "Friedrich Koenig (1774–1833), a German printer, came to London in 1804 with backing from an English patron, patented his first press in 1810, and in 1814 produced a steam-driven machine inking the forme with rollers instead of hand balls. The Times backed the work and expanded its circulation; the press ran a thousand copies an hour, four times a screw press.",
+      "source_context": "印刷技术段的核心人物，把蒸汽动力引入印刷。",
+      "gaps": "源文未给资助人姓名、专利号、机器尺寸与后续型号；「每小时一千份」为源文数据。",
+      "confidence": "medium",
+      "relations_note": "发明者→器物（term），谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Friedrich Koenig",
+          "span": "L549",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "弗雷德里希·康尼格（Friedrich Koenig, 1774—1833年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1774—1833 年",
+          "span": "L549",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Friedrich Koenig, 1774—1833年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1810 年获专利；1814 年造出蒸汽驱动滚筒上墨印刷机",
+          "span": "L549",
+          "claim": "源文给出两个年份与关键改动。",
+          "scope": "source_claim",
+          "quote": "他在1810年获得专利的第一台印刷机与蒸汽手动印刷机类似"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "每小时一千份，为螺旋冲压印刷机的四倍",
+          "span": "L549",
+          "claim": "源文给出产能对比。",
+          "scope": "source_claim",
+          "quote": "康尼格印刷机的印制速度是每小时一千份，而螺旋冲压印刷机只有其四分之一"
+        }
+      ]
+    },
+    {
+      "slug": "steam-cylinder-press",
+      "candidate_id": "steam-cylinder-press-term",
+      "type": "term",
+      "title": "蒸汽滚筒印刷机",
+      "name_en": "Steam cylinder press",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L549、L551",
+      "location": "第8章，`## 印刷技术`",
+      "sentence_summary": "蒸汽滚筒印刷机以蒸汽驱动、用滚筒给活字上墨，1814 年康尼格改良版每小时印一千份，1827 年柯珀四缸机双侧各每小时四千份。",
+      "description_zh": "蒸汽滚筒印刷机是源文所述印刷速度的重大突破。其关键技术是用滚筒给活字上墨以取代手持墨球，并以蒸汽驱动；康尼格 1814 年的改良模型利用圆桶来回滚动使平板活字均匀受墨。1827 年《泰晤士报》向柯珀与奥普加斯订购的四缸机，双侧可每小时各印四千份。源文判定：高速蒸汽印刷机实现了印刷过程的机械化，并「淘汰了大部分印刷匠」，但排字在 19 世纪末整行铸造排字机发明前仍靠手工。[S1，L549、L551]",
+      "description_en": "The steam cylinder press marked the breakthrough in speed: rollers inked the forme instead of hand balls, and steam drove the machine. Koenig's 1814 version inked a flat forme with a travelling cylinder; the four-cylinder press ordered by The Times in 1827 printed 4,000 an hour on each side. Mechanisation eliminated most pressmen, though composition stayed manual until the Linotype.",
+      "source_context": "印刷技术段的顶点，同时交代了「排字仍手工」这一限度。",
+      "gaps": "源文未给机型名称、气缸尺寸、纸张幅面与故障率；「淘汰大部分印刷匠」为概括判断。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "蒸汽滚筒印刷机",
+          "span": "L549",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "发明的蒸汽滚筒印刷机在印刷速度上取得了重大突破"
+        },
+        {
+          "name": "characteristics",
+          "value": "以滚筒给活字上墨、蒸汽驱动、圆桶来回滚动使平板均匀受墨",
+          "span": "L549",
+          "claim": "源文给出工作原理。",
+          "scope": "source_claim",
+          "quote": "他设计了一种利用滚筒给活字上墨的方法，用以取代传统手持墨球的方式"
+        },
+        {
+          "name": "technical_specification",
+          "value": "1814 年机型每小时一千份；1827 年四缸机双侧各每小时四千份",
+          "span": "L551",
+          "claim": "源文给出两代产能。",
+          "scope": "source_claim",
+          "quote": "双侧可以每小时各四千份的速度印刷"
+        },
+        {
+          "name": "historical_context",
+          "value": "实现印刷机械化，淘汰大部分印刷匠；排字仍靠手工",
+          "span": "L551",
+          "claim": "源文给出对劳动的影响与限度。",
+          "scope": "source_claim",
+          "quote": "高速蒸汽印刷机实现了印刷 过程的机械化，并且淘汰了大部分印刷匠"
+        }
+      ]
+    },
+    {
+      "slug": "william-cowper",
+      "candidate_id": "william-cowper-person",
+      "type": "person",
+      "title": "威廉·柯珀",
+      "name_en": "William Cowper",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L551",
+      "location": "第8章，`## 印刷技术`",
+      "sentence_summary": "柯珀（生卒年不详）以纸胶模具制作曲面金属铅版，1827 年与奥普加斯为《泰晤士报》造四缸蒸汽印刷机。",
+      "description_zh": "威廉·柯珀（William Cowper，生卒年不详）在源文中以「用纸胶模具（papier-mâché mold）制作曲面金属铅版」的技术出现：模具源自手持活字，继而制造金属铅版，通过把铅版包裹在圆筒上再上墨，每小时印刷数量获得极大提升。1827 年，《泰晤士报》向柯珀与其合伙人安布罗斯·奥普加斯（生卒年不详）订购四缸蒸汽印刷机。[S1，L551]",
+      "description_en": "William Cowper (dates unknown) developed curved metal plates cast from papier-mâché moulds taken from standing type; wrapping the plate round a cylinder greatly raised hourly output. In 1827 The Times ordered a four-cylinder press from Cowper and his partner Ambrose Appelgarth.",
+      "source_context": "把「铅版」与「滚筒机」两件事接起来的人物。",
+      "gaps": "生卒年明写不详；源文未给公司名、专利与机型编号。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "William Cowper",
+          "span": "L551",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "威廉·柯珀（William Cowper，生卒年不详）"
+        },
+        {
+          "name": "birth_death",
+          "value": "生卒年不详",
+          "span": "L551",
+          "claim": "源文明确标注不详，不得回填。",
+          "scope": "entity_identity_only",
+          "quote": "生卒年不详"
+        },
+        {
+          "name": "major_contributions",
+          "value": "以纸胶模具制作曲面金属铅版，使滚筒上墨提速",
+          "span": "L551",
+          "claim": "源文给出技术贡献。",
+          "scope": "source_claim",
+          "quote": "用纸胶模具（papier-mâché mold）制作的曲面金属铅版"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "与安布罗斯·奥普加斯合伙，1827 年为《泰晤士报》造四缸机",
+          "span": "L551",
+          "claim": "源文给出合伙人与订单。",
+          "scope": "source_claim",
+          "quote": "向柯珀和其合伙人安布罗斯·奥普加斯（Ambrose Appelgarth，生卒年不详）订购了一款四缸蒸汽印刷机"
+        }
+      ]
+    },
+    {
+      "slug": "stereotype-plate",
+      "candidate_id": "stereotype-plate-procedure",
+      "type": "procedure",
+      "title": "铅版（纸胶模具翻制）",
+      "name_en": "Stereotype plate",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L551",
+      "location": "第8章，`## 印刷技术`",
+      "sentence_summary": "铅版工艺以纸胶模具从手持活字翻制曲面金属版，再把版包在圆筒上上墨，使每小时印数大增。",
+      "description_zh": "铅版工艺在源文中的步骤是：以纸胶模具（papier-mâché mold）从手持活字取得模具，再制造金属铅版；把铅版包裹在圆筒上再上墨，每小时的印刷数量就获得极大提升。源文未给合金成分、浇铸温度与版厚。[S1，L551]",
+      "description_en": "The stereotype process as described runs: take a papier-mâché mould from standing type, cast a metal plate from it, wrap the curved plate round a cylinder and ink it — which greatly raised hourly output. Alloy, casting temperature and plate thickness are not given.",
+      "source_context": "蒸汽滚筒机的配套工艺，二者共同构成「高速印文本」的技术组合。",
+      "gaps": "无合金配比、浇铸温度、版厚与耐用度数据；与第 6 章「铅版」是否有同一工艺未在源文中关联。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "以纸胶模具从活字翻制金属铅版并包在圆筒上印刷",
+          "span": "L551",
+          "claim": "源文给出工艺链。",
+          "scope": "source_claim",
+          "quote": "用纸胶模具（papier-mâché mold）制作的曲面金属铅版"
+        },
+        {
+          "name": "process_steps",
+          "value": "取模→铸版→包圆筒→上墨压印",
+          "span": "L551",
+          "claim": "源文按顺序给出四个动作。",
+          "scope": "source_claim",
+          "quote": "通过将铅版包裹在圆筒上再进行上墨的流程"
+        },
+        {
+          "name": "outputs",
+          "value": "每小时印刷数量获得极大提升",
+          "span": "L551",
+          "claim": "源文给出效果。",
+          "scope": "source_claim",
+          "quote": "每小时的印刷数量就可以获得极大提升"
+        }
+      ]
+    },
+    {
+      "slug": "alois-senefelder",
+      "candidate_id": "alois-senefelder-person",
+      "type": "person",
+      "title": "阿罗斯·塞尼菲尔德",
+      "name_en": "Alois Senefelder",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L553",
+      "location": "第8章，`## 印刷技术`，平版印刷段",
+      "sentence_summary": "塞尼菲尔德（1771—1834）是德国演员与剧作家，约 1796 年发明平版印刷，起因是为自己的剧作寻找更便宜的印法。",
+      "description_zh": "阿罗斯·塞尼菲尔德（Alois Senefelder，1771—1834 年）在源文中以「德国演员、剧作家」身份出现，约 1796 年发明平版印刷。其发明过程被源文写成一个偶然：他在小型印刷办公室学印刷，但更向往剧作，故用铜版印自己的作品；为找更好的方式，先尝试在石头上蚀刻浮雕字母，却「不经意间发现」用油笔在平石板上书写、上墨后用纸压印即可。此后他改良方法：水先浸湿未涂油区域，油性墨水附着于油性区域而不残留石面。[S1，L553]",
+      "description_en": "Alois Senefelder (1771–1834), German actor and playwright, invented lithography around 1796. The source tells it as an accident: learning printing to publish his own plays on copper, he tried etching letters in stone and found that writing on a flat stone with a greasy crayon, inking and pressing gave a satisfactory print. He then refined the method, exploiting water's wetting of the non-greasy areas.",
+      "source_context": "把印刷史从「凸版」推到「平版」，是本章技术叙事的转折。",
+      "gaps": "源文未给其生平的其余细节、专利（巴伐利亚授予）与第一台平版机的形制。",
+      "confidence": "medium",
+      "relations_note": "发明者→procedure，谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Alois Senefelder",
+          "span": "L553",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "阿罗斯·塞尼菲尔德（Alois Senefelder, 1771—1834年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1771—1834 年",
+          "span": "L553",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Alois Senefelder, 1771—1834年"
+        },
+        {
+          "name": "occupation",
+          "value": "演员、剧作家",
+          "span": "L553",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "德国演员、剧作家阿罗斯·塞尼菲尔德"
+        },
+        {
+          "name": "major_contributions",
+          "value": "约 1796 年发明平版印刷",
+          "span": "L553",
+          "claim": "源文给出年份与发明。",
+          "scope": "source_claim",
+          "quote": "大约在1796年发明了这项技术"
+        }
+      ]
+    },
+    {
+      "slug": "lithography",
+      "candidate_id": "lithography-procedure",
+      "type": "procedure",
+      "title": "平版印刷",
+      "name_en": "Lithography",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L553、L555、L557",
+      "location": "第8章，`## 印刷技术`，平版印刷段",
+      "sentence_summary": "平版印刷是在水平石面上以油水相斥原理印制，与凸版、凹版并列，19 世纪 30 年代起用于插图书与商业印刷。",
+      "description_zh": "平版印刷在源文中被界定为「在水平表面进行印刷的技术」，可与金属活字或木刻雕版的凸版印刷、以及通过蚀刻或雕刻形成凹槽的凹版印刷相对照。其原理是：水先扩散浸湿石面上油笔涂墨区域之外的部分，油性部分排斥水，油墨只吸附其上而不残留在石面。初为黑白，19 世纪 20 年代后期他人发展出石版套色。源文记其传入英国后遭偏见，1857 年拉斯金公开劝人「若非绝路，莫让平版印刷品进入你的家门」；但它仍从 19 世纪 30 年代起用于重要插图书与商业印刷。[S1，L553、L555、L557]",
+      "description_en": "Lithography is printing from a flat surface, set against relief printing from type or wood block and against intaglio, where ink sits in etched or engraved grooves. Water wets the stone outside the greasy drawn areas, so ink adheres only to them. Initially monochrome, it was extended to colour in the late 1820s. British opinion was hostile — Ruskin advised in 1857 against letting lithographs into the house — yet it was used for illustrated books from the 1830s.",
+      "source_context": "印刷技术段的终点，与「彩印」和「海报」直接相关。",
+      "gaps": "源文未给石版规格、压印机结构、油墨配方与产量；「平版」与「石版」两词并用，未作区分。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "在水平石面上以油水相斥原理印刷",
+          "span": "L555",
+          "claim": "源文给出印刷面与原理。",
+          "scope": "source_claim",
+          "quote": "在水平表面进行印刷的技术，即后世所称的平版印刷"
+        },
+        {
+          "name": "operating_mechanism",
+          "value": "水浸湿未涂油区域，油墨只吸附油性区域",
+          "span": "L553",
+          "claim": "源文给出排斥机制。",
+          "scope": "source_claim",
+          "quote": "这一油性部分对于水的排斥性强，而油性墨水可以吸附在上面且不会残留在石板上"
+        },
+        {
+          "name": "historical_context",
+          "value": "传入英国后被视为廉价替代品；1857 年拉斯金公开劝拒",
+          "span": "L557",
+          "claim": "源文给出接受阻力。",
+          "scope": "source_claim",
+          "quote": "当时有不少人对其抱有偏见，认为它是凹版腐蚀制版法或雕版印刷的廉价替代品"
+        },
+        {
+          "name": "outputs",
+          "value": "19 世纪 30 年代起用于插图书、亚麻制品标签与海报",
+          "span": "L557",
+          "claim": "源文给出应用领域。",
+          "scope": "source_claim",
+          "quote": "平版印刷术还是从19世纪30年代起应用于一些面向成年人和儿童的重要插图书中"
+        }
+      ]
+    },
+    {
+      "slug": "chromolithography",
+      "candidate_id": "chromolithography-procedure",
+      "type": "procedure",
+      "title": "石版套色印刷",
+      "name_en": "Chromolithography",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L553",
+      "location": "第8章，`## 印刷技术`，平版印刷段",
+      "sentence_summary": "石版套色印刷是 19 世纪 20 年代后期在平版基础上发展出的多版套色法，可印层次与纹理复杂的彩色图案。",
+      "description_zh": "石版套色印刷在源文中是平版印刷的后续发展：塞尼菲尔德起初只做出黑白平版，到 19 世纪 20 年代后期，其他人在此基础上发明石版套色印刷。其做法是纸张在不同石板上经多次印刷，使不同颜色的墨水层层叠加，从而印制出颜色复杂的图案，体现丰富层次与纹理。源文未给套色版数与对版方法。[S1，L553]",
+      "description_en": "Chromolithography developed from lithography in the late 1820s: sheets were printed from several stones so that differently coloured inks built up in layers, producing complex colour and texture. The number of stones and the registration method are not given.",
+      "source_context": "解决「彩色图片印刷」的关键一步，与木刻雕版的黑白分工。",
+      "gaps": "无套色版数、对版方式、油墨成分与代表出版物。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "多块石板分色套印",
+          "span": "L553",
+          "claim": "源文给出方法。",
+          "scope": "source_claim",
+          "quote": "纸张可以在不同石板上经多次印刷，可以使不同颜色的墨水层层叠加"
+        },
+        {
+          "name": "period_developed",
+          "value": "19 世纪 20 年代后期",
+          "span": "L553",
+          "claim": "源文给出时间。",
+          "scope": "source_claim",
+          "quote": "但到了19世纪20年代后期，其他人在此基础上发明了石版套色印刷术"
+        },
+        {
+          "name": "outputs",
+          "value": "颜色复杂的图案，层次与纹理丰富",
+          "span": "L553",
+          "claim": "源文给出效果。",
+          "scope": "source_claim",
+          "quote": "这一过程能够印制出颜色复杂的图案，体现出图案的丰富层次和纹理"
+        }
+      ]
+    },
+    {
+      "slug": "john-ruskin",
+      "candidate_id": "john-ruskin-person",
+      "type": "person",
+      "title": "约翰·拉斯金",
+      "name_en": "John Ruskin",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L557",
+      "location": "第8章，`## 印刷技术`，平版印刷段",
+      "sentence_summary": "拉斯金是 19 世纪评论家，1857 年公开发表劝词反对平版印刷品进入家庭。",
+      "description_zh": "约翰·拉斯金在源文中以「评论家」身份出现：1857 年，他公开发表了一份「蕴含偏见的劝词」——「若非绝路，莫让平版印刷品进入你的家门」。源文以此说明平版印刷初入英国时所受的抵制。[S1，L557]",
+      "description_en": "John Ruskin appears as the critic who in 1857 published a prejudiced warning against letting lithographs into the home — evidence, in the source, of the resistance lithography met in Britain.",
+      "source_context": "作为「技术接受史」的反面证据出现，不是本章的设计主体。",
+      "gaps": "源文未给其生卒年、著作与批评体系；引语为中文意译，未见英文原文。",
+      "confidence": "low",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "aliases",
+          "value": "约翰·拉斯金（源文未给英文原名与生卒年）",
+          "span": "L557",
+          "claim": "源文只写中文名与身份。",
+          "scope": "interpretive_claim",
+          "quote": "评论家约翰·拉斯金"
+        },
+        {
+          "name": "occupation",
+          "value": "评论家",
+          "span": "L557",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "评论家约翰·拉斯金公开发表了一份蕴含偏见的劝词"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1857 年劝人「若非绝路，莫让平版印刷品进入你的家门」",
+          "span": "L557",
+          "claim": "源文给出年份与引语。",
+          "scope": "source_claim",
+          "quote": "若非绝路，莫让平版印刷品进入你的家门"
+        }
+      ]
+    }
+  ]
+}

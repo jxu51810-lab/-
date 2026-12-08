@@ -1,0 +1,10 @@
+# 证据表：The Technological Transformation of Japan: From the Seventeenth to the Twenty-First Century
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-morris-suzuki-tech-transformation-japan-001 | units/publications/morris-suzuki-tech-transformation-japan | title_original | world-design-history-ch15 | L604 | Morris-Suzuki, Tessa. The Technological Transformation of Japan: From the Seventeenth to | bibliographic_fact | book_world-design-history | — |
+| evd-morris-suzuki-tech-transformation-japan-002 | units/publications/morris-suzuki-tech-transformation-japan | publication_type | world-design-history-ch15 | L604 | Morris-Suzuki, Tessa. The Technological Transformation of Japan: From the Seventeenth to | entity_identity_only | book_world-design-history | — |
+| evd-morris-suzuki-tech-transformation-japan-003 | units/publications/morris-suzuki-tech-transformation-japan | chicago_citation | world-design-history-ch15 | L604 | Morris-Suzuki, Tessa. The Technological Transformation of Japan: From the Seventeenth to | bibliographic_fact | book_world-design-history | — |
+| evd-morris-suzuki-tech-transformation-japan-004 | units/publications/morris-suzuki-tech-transformation-japan | bibliographic_boundary | world-design-history-ch15 | L604 | Morris-Suzuki, Tessa. The Technological Transformation of Japan: From the Seventeenth to | entity_identity_only | book_world-design-history | — |
+| evd-morris-suzuki-tech-transformation-japan-005 | units/publications/morris-suzuki-tech-transformation-japan | publisher | world-design-history-ch15 | L604 | Morris-Suzuki, Tessa. The Technological Transformation of Japan: From the Seventeenth to | bibliographic_fact | book_world-design-history | — |
+| evd-morris-suzuki-tech-transformation-japan-006 | units/publications/morris-suzuki-tech-transformation-japan | publication_year | world-design-history-ch15 | L604 | Morris-Suzuki, Tessa. The Technological Transformation of Japan: From the Seventeenth to | bibliographic_fact | book_world-design-history | — |

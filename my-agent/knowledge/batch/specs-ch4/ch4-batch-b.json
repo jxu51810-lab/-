@@ -1,0 +1,1161 @@
+{
+  "batch": "2026-12-04-ch4-b",
+  "cards": [
+    {
+      "slug": "treadle-loom",
+      "candidate_id": "treadle-loom-term",
+      "type": "term",
+      "title": "踏板梭织机",
+      "name_en": "treadle loom",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L53",
+      "location": "第4章，中世纪欧洲，手工艺与科技，纺织业段落",
+      "sentence_summary": "踏板梭织机是弗兰德斯及英格兰纺织业用以取代简单纺织机的织机，这类新工艺在12世纪迅速传遍欧洲。",
+      "description_zh": "踏板梭织机是源文所述弗兰德斯及英格兰纺织业采用的织机，用以取代简单的纺织机。与之配套的还有以纺轮取代圈线杆或纺纱杆、以水力磨坊收紧和增厚布料；这些新工艺在12世纪的整个欧洲迅速传播。[S1，L53]",
+      "description_en": "The treadle loom is the loom adopted in the textile industry of Flanders and England, according to the source, replacing the simple loom. Alongside it came the spinning wheel in place of the distaff or spindle, and water mills for fulling and thickening cloth; these new processes spread rapidly across Europe in the twelfth century. [S1, L53]",
+      "source_context": "源文把纺织业的机械化作为中世纪对省力设备兴趣更浓的证据，并指出机械化初期要求织工更自由，因而与行会发生冲突。",
+      "gaps": "源文未载英文名、结构构造、操作方式与效率数据；“踏板梭”的具体机构未描述。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与纺轮、水力磨坊、手工业行会的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "踏板梭织机",
+          "span": "L53",
+          "claim": "源文的中文名为“踏板梭织机”。",
+          "scope": "basic_fact",
+          "quote": "这些地区用踏板梭织机取代简单的纺织机"
+        },
+        {
+          "name": "definition",
+          "value": "用以取代简单纺织机的织机。",
+          "span": "L53",
+          "claim": "源文以“取代简单的纺织机”说明其位置。",
+          "scope": "source_claim",
+          "quote": "这些地区用踏板梭织机取代简单的纺织机"
+        },
+        {
+          "name": "historical_context",
+          "value": "弗兰德斯及英格兰地区纺织业采用；这类新工艺在12世纪的整个欧洲迅速传播。",
+          "span": "L53",
+          "claim": "源文给出采用地区与传播时间。",
+          "scope": "source_claim",
+          "quote": "这些新工艺在12世纪的整个欧洲迅速传播。"
+        },
+        {
+          "name": "applications",
+          "value": "机械化初期要求纺织工人更为自由，由此造成与行会间的冲突；纺织工作坊和工人开始搬离行会控制的市区。",
+          "span": "L53",
+          "claim": "源文记载机械化与行会秩序的冲突。",
+          "scope": "source_claim",
+          "quote": "机械化初期要求纺织工人更为自由，由此造成与行会间的冲突。因此，纺织工作坊和纺织工人开始搬离行会控制的市区。"
+        }
+      ]
+    },
+    {
+      "slug": "spinning-wheel",
+      "candidate_id": "spinning-wheel-term",
+      "type": "term",
+      "title": "纺轮",
+      "name_en": "spinning wheel",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L53",
+      "location": "第4章，中世纪欧洲，手工艺与科技，纺织业段落",
+      "sentence_summary": "纺轮是弗兰德斯及英格兰纺织业用来取代圈线杆或纺纱杆的纺纱工具。",
+      "description_zh": "纺轮是源文所述取代圈线杆或纺纱杆的纺纱工具。源文在说明纺织业新工艺时，把纺轮与踏板梭织机、水力磨坊并列为12世纪迅速传播的技术。[S1，L53]",
+      "description_en": "The spinning wheel is the spinning tool that, according to the source, replaced the distaff or spindle. The source lists it with the treadle loom and the water mill among the processes that spread rapidly in the twelfth century. [S1, L53]",
+      "source_context": "源文用圈线杆与纺纱杆说明旧工具的构造（杆末端分开、夹着待纺的亚麻或羊毛），以此衬托纺轮的替代关系。",
+      "gaps": "源文未载英文名、纺轮形制（手摇或脚踏）、传动方式与效率；也未说明其传入欧洲的路径。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与踏板梭织机的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "纺轮",
+          "span": "L53",
+          "claim": "源文的中文名为“纺轮”。",
+          "scope": "basic_fact",
+          "quote": "并且用纺轮取代了圈线杆或纺纱杆"
+        },
+        {
+          "name": "definition",
+          "value": "取代圈线杆或纺纱杆的纺纱工具。",
+          "span": "L53",
+          "claim": "源文以被取代的旧工具说明纺轮的位置。",
+          "scope": "source_claim",
+          "quote": "并且用纺轮取代了圈线杆或纺纱杆"
+        },
+        {
+          "name": "distinctions",
+          "value": "旧工具圈线杆或纺纱杆在末端分开，夹着待纺成线的亚麻或羊毛。",
+          "span": "L53",
+          "claim": "源文描述被取代工具的构造。",
+          "scope": "source_claim",
+          "quote": "这些杆在末端分开，夹着待纺成线的亚麻或羊毛"
+        }
+      ]
+    },
+    {
+      "slug": "dagobert",
+      "candidate_id": "dagobert-person",
+      "type": "person",
+      "title": "达戈贝特（Dagobert）",
+      "name_en": "Dagobert",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L57",
+      "location": "第4章，中世纪欧洲，手工艺与科技，家具段落",
+      "sentence_summary": "达戈贝特是法国墨洛温王朝国王，X形凳子启发了他的铁质折叠椅（图4.01）。",
+      "description_zh": "达戈贝特（Dagobert）是源文所述法国墨洛温王朝（Merovingian）的国王。源文称X形凳子启发了他的铁质折叠椅（图4.01）的产生。[S1，L57]",
+      "description_en": "Dagobert is named by the source as a king of the Merovingian dynasty in France; the source says the X-shaped stool inspired the making of his iron folding chair (fig. 4.01). [S1, L57]",
+      "source_context": "源文在说明早期家具样式被保存时，以X形凳子与达戈贝特铁质折叠椅的关联为例证。",
+      "gaps": "源文未载其生卒、在位年代与事迹；折叠椅与其关系仅表述为“启发”。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与铁质折叠椅的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Dagobert",
+          "span": "L57",
+          "claim": "达戈贝特的原文名为 Dagobert。",
+          "scope": "basic_fact",
+          "quote": "国王达戈贝特（Dagobert）"
+        },
+        {
+          "name": "occupation",
+          "value": "法国墨洛温王朝国王。",
+          "span": "L57",
+          "claim": "源文称其为墨洛温王朝国王。",
+          "scope": "source_claim",
+          "quote": "法国墨洛温王朝（Merovingian）国王达戈贝特（Dagobert）"
+        },
+        {
+          "name": "period",
+          "value": "墨洛温王朝。",
+          "span": "L57",
+          "claim": "源文把他系于墨洛温王朝。",
+          "scope": "source_claim",
+          "quote": "法国墨洛温王朝（Merovingian）国王"
+        },
+        {
+          "name": "major_contributions",
+          "value": "X形凳子启发了他的铁质折叠椅（图4.01）的产生。",
+          "span": "L57",
+          "claim": "源文把折叠椅与X形凳子的启发关系归于他。",
+          "scope": "source_claim",
+          "quote": "它还启发了法国墨洛温王朝（Merovingian）国王达戈贝特（Dagobert）的铁质折叠椅（图4.01）的产生"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文只在家具样式传承处提及；生卒、在位年代与事迹未载。",
+          "span": "L57",
+          "claim": "源文未给达戈贝特的生平信息。",
+          "scope": "source_claim",
+          "quote": "一些早期家具样式被保存了下来，其中包括X形凳子"
+        }
+      ]
+    },
+    {
+      "slug": "dagobert-folding-chair",
+      "candidate_id": "dagobert-folding-chair-work",
+      "type": "work",
+      "title": "达戈贝特的铁质折叠椅（图4.01）",
+      "name_en": "Iron folding chair of Dagobert",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L57",
+      "location": "第4章，中世纪欧洲，手工艺与科技，家具段落",
+      "sentence_summary": "这是一件7世纪的铁质折叠椅，椅背与扶手有复杂纹饰，椅腿作动物造型，体现中世纪早期金属匠人的技艺。",
+      "description_zh": "这件铁质折叠椅（图4.01）可追溯至7世纪。椅背和扶手上设计了复杂的纹饰，由动物造型作为椅腿，表现了中世纪早期金属匠人高超的技艺。从外形和用途看，它是过渡性物品，容易让人联想到罗马的克尔利斯椅以及用动物形象装饰象征权利的埃及王座。[S1，L57]",
+      "description_en": "This iron folding chair (fig. 4.01) dates to the seventh century. Its back and arms carry complex ornament and its legs take animal form, showing the skill of early medieval metalworkers. In form and use it is transitional, recalling the Roman sella curulis and Egyptian thrones decorated with animal figures as symbols of power. [S1, L57]",
+      "source_context": "源文以该椅说明早期家具样式在基督教中世纪被延续，并把动物造型的椅腿读作权力的象征。",
+      "gaps": "源文未载尺寸、重量、制作地点、制作者与现藏地；图4.01 本身在提供的 Markdown 中未附可见图注。",
+      "confidence": "medium",
+      "relations_note": "创作者与收藏信息按契约层口径不进内容字段；与达戈贝特、克尔利斯椅的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "无（源文作“铁质折叠椅”，图4.01）",
+          "span": "L57",
+          "claim": "源文未给该椅的专名，只以“铁质折叠椅（图4.01）”指称。",
+          "scope": "entity_identity_only",
+          "quote": "国王达戈贝特（Dagobert）的铁质折叠椅（图4.01）"
+        },
+        {
+          "name": "material_medium",
+          "value": "铁。",
+          "span": "L57",
+          "claim": "源文称其为铁质。",
+          "scope": "basic_fact",
+          "quote": "铁质折叠椅（图4.01）"
+        },
+        {
+          "name": "date",
+          "value": "7世纪。",
+          "span": "L57",
+          "claim": "源文称该物件可追溯至7世纪。",
+          "scope": "source_claim",
+          "quote": "这种物件可追溯至7世纪"
+        },
+        {
+          "name": "visual_features",
+          "value": "椅背和扶手上设计了复杂的纹饰；由动物造型作为椅腿。",
+          "span": "L57",
+          "claim": "源文描述该椅的纹饰与椅腿造型。",
+          "scope": "source_claim",
+          "quote": "椅背和扶手上设计了复杂的纹饰，由动物造型作为椅腿，这表现了中世纪早期金属匠人高超的技艺"
+        },
+        {
+          "name": "design_analysis",
+          "value": "从外形和用途看是过渡性物品，容易让人回想起罗马的克尔利斯椅，以及用动物形象装饰象征权利的埃及王座。",
+          "span": "L57",
+          "claim": "源文把该椅读作罗马与埃及座椅传统之间的过渡。",
+          "scope": "interpretive_claim",
+          "quote": "从外形和用途来看，这是一种过渡性物品，容易让人回想起罗马的克尔利斯椅，以及用动物形象装饰象征权利的埃及王座。"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "尺寸、重量、制作地点、制作者与现藏地均未载；只有图4.01 一处图版指称。",
+          "span": "L57",
+          "claim": "源文未给该椅的技术与收藏信息。",
+          "scope": "source_claim",
+          "quote": "这种物件可追溯至7世纪，椅背和扶手上设计了复杂的纹饰"
+        }
+      ]
+    },
+    {
+      "slug": "coffer",
+      "candidate_id": "coffer-term",
+      "type": "term",
+      "title": "床头柜（coffer）",
+      "name_en": "coffer",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L63、L67、L69",
+      "location": "第4章，中世纪欧洲，手工艺与科技，家具段落",
+      "sentence_summary": "床头柜是中世纪可移动家具的典型，用于运输和储存物品，多为橡木制、带锁，以移动为目的者盖作曲面防水。",
+      "description_zh": "床头柜是源文所述可移动家具的经典之作，能够用于运输和储存物品。普通的床头柜有雕刻而成的柜脚和平坦的盖，而以移动为目的者没有柜脚、盖设计成曲面用来防水；大部分由橡木制成，通常带锁，锁由行会里的金属匠制作。大多数不加装饰，有些则有精巧的雕刻图案，特别是圆形或复杂的环形纹饰。[S1，L67、L69]",
+      "description_en": "The coffer is the classic piece of movable furniture described by the source, used for transporting and storing goods. Ordinary coffers have carved feet and a flat lid, while travelling coffers have no feet and a curved lid to shed water; most are oak, and they are usually locked, with locks made by guild metalworkers. Most are undecorated, some carry carved patterns, especially circular or complex ring ornament. [S1, L67, L69]",
+      "source_context": "源文在图4.02（橡木床头柜，英国，1200—1300年）的图版语境中讨论这类家具；并引爱德华·卢西·史密斯的判断说明其社会属性。",
+      "gaps": "源文未载英文名、尺寸、典型构造剖面与地区差异；“床头柜”是源文译名，与今天的床头柜并非同一物。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与橱柜、手工业行会的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "床头柜（源文亦作“橱柜”与之对举）",
+          "span": "L67",
+          "claim": "源文的中文名为“床头柜”。",
+          "scope": "basic_fact",
+          "quote": "家具如床头柜、橱柜、餐桌和床等均由木头制成。"
+        },
+        {
+          "name": "definition",
+          "value": "可移动家具的经典之作，能够用于运输和储存物品。",
+          "span": "L67",
+          "claim": "源文以可移动与储运功能界定床头柜。",
+          "scope": "source_claim",
+          "quote": "床头柜是可移动家具的经典之作，能够用于运输和储存物品。"
+        },
+        {
+          "name": "characteristics",
+          "value": "普通者有雕刻柜脚与平坦的盖；以移动为目的者无柜脚、盖为曲面以防水；大部分由橡木制成；通常带锁。",
+          "span": "L69",
+          "claim": "源文按类型差异描述床头柜的构造与材料。",
+          "scope": "source_claim",
+          "quote": "普通的床头柜有雕刻而成的柜脚和平坦的盖，而那些以移动为目的的床头柜则没有柜脚，盖设计成曲面用来防水。大部分床头柜由橡木制成，这种材料特别耐用（图4.02）。床头柜通常带锁，这由行会里的金属匠制作。"
+        },
+        {
+          "name": "distinctions",
+          "value": "大多数床头柜不加装饰，有些则有精巧雕刻图案；橱柜与之不同，表面绘有丰富图案，部分由金箔装饰。",
+          "span": "L69",
+          "claim": "源文以装饰的有无区分床头柜与橱柜。",
+          "scope": "source_claim",
+          "quote": "大多数床头柜不加装饰，而有些则拥有精巧的雕刻图案，特别是圆形或复杂的环形纹饰。另一种实用物件是可移动的橱柜或衣橱，它与床头柜不同，表面绘有丰富的图案，部分由金箔装饰。"
+        },
+        {
+          "name": "examples",
+          "value": "图4.02 橡木床头柜，英国，1200—1300年（藏维多利亚与艾尔伯特博物馆）。",
+          "span": "L63",
+          "claim": "源文图注给出该实例的年代与收藏地。",
+          "scope": "source_claim",
+          "quote": "图 4.02：橡木床头柜，英国，1200—1300 年。"
+        }
+      ]
+    },
+    {
+      "slug": "edward-lucie-smith",
+      "candidate_id": "edward-lucie-smith-person",
+      "type": "person",
+      "title": "爱德华·卢西·史密斯（Edward Lucie-Smith）",
+      "name_en": "Edward Lucie-Smith",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L69、L71、L229",
+      "location": "第4章，中世纪欧洲，手工艺与科技，家具段落；文献综述（L229）",
+      "sentence_summary": "爱德华·卢西·史密斯是源文引述的家具史作者，区分普通与可移动床头柜，并指出床头柜与橱柜是少数不用于彰显社会地位的家具。",
+      "description_zh": "爱德华·卢西·史密斯（Edward Lucie-Smith）是源文引述的论者。他指出普通床头柜有雕刻柜脚和平坦的盖，以移动为目的者则无柜脚、盖作曲面；又指出床头柜和橱柜是为数不多的不用于彰显社会地位的家具，而其他大部分家具特别是椅子具有这一属性。源文文献综述称其《家具简史》广泛描述了中世纪家具。[S1，L69、L71、L229]",
+      "description_en": "Edward Lucie-Smith is the author cited by the source. He distinguished ordinary coffers, with carved feet and a flat lid, from travelling coffers without feet and with a curved lid; he also held that coffers and cupboards are among the few furniture types not used to display status, whereas most other furniture, especially chairs, is. The source's bibliographic essay says his Furniture: A Concise History describes medieval furniture extensively. [S1, L69, L71, L229]",
+      "source_context": "源文把史密斯的判断作为家具与社会等级关系的依据，并在文献综述中列出其著作。",
+      "gaps": "源文未载其生卒、国籍与职业；也未引其原书文句，只作转述。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与其《家具简史》的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Edward Lucie-Smith",
+          "span": "L71",
+          "claim": "史密斯的原文名为 Edward Lucie-Smith。",
+          "scope": "basic_fact",
+          "quote": "爱德华·卢西·史密斯也曾表明"
+        },
+        {
+          "name": "major_contributions",
+          "value": "区分普通床头柜与以移动为目的的床头柜；指出床头柜和橱柜是少数不用于彰显社会地位的家具。",
+          "span": "L71",
+          "claim": "源文把这两项判断归于史密斯。",
+          "scope": "source_claim",
+          "quote": "爱德华·卢西·史密斯也曾表明，床头柜和橱柜是为数不多的几种不用于彰显社会地位的家具。而其他大部分家具，特别是椅子则具有这一属性。"
+        },
+        {
+          "name": "key_publications",
+          "value": "《家具简史》（Furniture: A Concise History）。",
+          "span": "L229",
+          "claim": "源文文献综述列出该书并称其广泛描述中世纪家具。",
+          "scope": "bibliographic_fact",
+          "quote": "爱德华·卢西·史密斯在《家具简史》（Furniture: A Concise History）中广泛描述了中世纪家具"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文只转述其关于家具的判断；生卒、国籍与职业未载。",
+          "span": "L69",
+          "claim": "源文未给史密斯的生平信息。",
+          "scope": "source_claim",
+          "quote": "正如爱德华·卢西·史密斯曾提到的"
+        }
+      ]
+    },
+    {
+      "slug": "furniture-a-concise-history",
+      "candidate_id": "furniture-a-concise-history-publication",
+      "type": "publication",
+      "title": "《家具简史》（Furniture: A Concise History）",
+      "name_en": "Furniture: A Concise History",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L229",
+      "location": "第4章，参考文献，文献综述",
+      "sentence_summary": "《家具简史》是爱德华·卢西·史密斯的著作，源文称其广泛描述了中世纪家具。",
+      "description_zh": "《家具简史》（Furniture: A Concise History）是源文文献综述所列爱德华·卢西·史密斯的著作，源文称其“广泛描述了中世纪家具”。[S1，L229]",
+      "description_en": "Furniture: A Concise History is the work by Edward Lucie-Smith listed in the source's bibliographic essay, which says it describes medieval furniture extensively. [S1, L229]",
+      "source_context": "源文在文献综述中说明该书的用途，未引原文。",
+      "gaps": "源文未载出版年、出版地与出版社；提供书目仅到“New York and Toronto: Oxford University Press, 1979”。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与爱德华·卢西·史密斯的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Furniture: A Concise History",
+          "span": "L229",
+          "claim": "该书的原文题名为 Furniture: A Concise History。",
+          "scope": "bibliographic_fact",
+          "quote": "《家具简史》（Furniture: A Concise History）"
+        },
+        {
+          "name": "contents",
+          "value": "广泛描述中世纪家具。",
+          "span": "L229",
+          "claim": "源文概括该书对中世纪家具的覆盖。",
+          "scope": "source_claim",
+          "quote": "广泛描述了中世纪家具"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "正文未给出版信息；书目另列 New York and Toronto: Oxford University Press, 1979。",
+          "span": "L271",
+          "claim": "源文书目列出该书的出版地与出版社及年份。",
+          "scope": "bibliographic_fact",
+          "quote": "Lucie-Smith, Edward. Furniture: A Concise History. New York and Toronto: Oxford University Press, 1979."
+        }
+      ]
+    },
+    {
+      "slug": "armytage",
+      "candidate_id": "armytage-person",
+      "type": "person",
+      "title": "W. H. G. 阿米蒂奇（W. H. G. Armytage）",
+      "name_en": "W. H. G. Armytage",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L74、L229",
+      "location": "第4章，中世纪欧洲，手工艺与科技，围攻机器段落；文献综述（L229）",
+      "sentence_summary": "阿米蒂奇认为工程师可能就是手工匠人，如火药之前建造围攻机器的木匠；其《工程社会史》阐述中世纪工程学。",
+      "description_zh": "W. H. G. 阿米蒂奇（W. H. G. Armytage）是源文引述的论者。他认为工程师可能就是手工匠人，例如接受过一些技术培训的木匠；这些匠人在使用火药之前建造了抛石机、投石机和弩炮等大型围攻机器。源文文献综述称其《工程社会史》阐述了中世纪工程学。[S1，L74、L229]",
+      "description_en": "W. H. G. Armytage is cited by the source. He held that engineers may have been craftsmen, for example carpenters with some technical training, and that before gunpowder such craftsmen built large siege machines—trebuchets, mangonels and ballistae. The source's bibliographic essay says his A Social History of Engineering set out medieval engineering. [S1, L74, L229]",
+      "source_context": "源文用阿米蒂奇的判断回答“谁设计了这些新型农具与围攻机器”，因为发明者与设计者都无从知晓。",
+      "gaps": "源文未载其生卒、国籍与学术职位；也未展开其论证。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与其《工程社会史》、抛石机的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "W. H. G. Armytage",
+          "span": "L74",
+          "claim": "阿米蒂奇的原文名为 W. H. G. Armytage。",
+          "scope": "basic_fact",
+          "quote": "W. H. G. 阿米蒂奇（W. H. G. Armytage）认为"
+        },
+        {
+          "name": "major_contributions",
+          "value": "认为工程师可能就是手工匠人，例如接受过一些技术培训的木匠；这些匠人在火药之前建造大型围攻机器。",
+          "span": "L74",
+          "claim": "源文把该判断归于阿米蒂奇。",
+          "scope": "source_claim",
+          "quote": "然而，W. H. G. 阿米蒂奇（W. H. G. Armytage）认为，工程师可能就是手工匠人，例如接受过一些技术培训的木匠。在使用火药之前，这些匠人建造了大型围攻机器，如抛石机、投石机和弩炮。"
+        },
+        {
+          "name": "key_publications",
+          "value": "《工程社会史》（A Social History of Engineering）。",
+          "span": "L229",
+          "claim": "源文文献综述列出该书并称其阐述中世纪工程学。",
+          "scope": "bibliographic_fact",
+          "quote": "W.H.G.阿米蒂奇在《工程社会史》（A Social History of Engineering）一书中阐述了中世纪工程学"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文只转述其一则判断；生卒、国籍与学术职位未载。",
+          "span": "L74",
+          "claim": "源文未给阿米蒂奇的生平信息。",
+          "scope": "source_claim",
+          "quote": "我们也无从知晓新型省力农具的制造者"
+        }
+      ]
+    },
+    {
+      "slug": "a-social-history-of-engineering",
+      "candidate_id": "a-social-history-of-engineering-publication",
+      "type": "publication",
+      "title": "《工程社会史》（A Social History of Engineering）",
+      "name_en": "A Social History of Engineering",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L229、L235",
+      "location": "第4章，参考文献，文献综述；著作书目",
+      "sentence_summary": "《工程社会史》是阿米蒂奇的著作，源文称其阐述了中世纪工程学。",
+      "description_zh": "《工程社会史》（A Social History of Engineering）是源文文献综述所列阿米蒂奇的著作，源文称其阐述了中世纪工程学。[S1，L229]",
+      "description_en": "A Social History of Engineering is the work by Armytage listed in the source's bibliographic essay, which says it sets out medieval engineering. [S1, L229]",
+      "source_context": "源文在文献综述中说明该书对中世纪工程学的覆盖，未引原文。",
+      "gaps": "正文未载出版信息；书目另列 Cambridge, MA: MIT Press, 1961。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与阿米蒂奇的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "A Social History of Engineering",
+          "span": "L229",
+          "claim": "该书的原文题名为 A Social History of Engineering。",
+          "scope": "bibliographic_fact",
+          "quote": "《工程社会史》（A Social History of Engineering）"
+        },
+        {
+          "name": "contents",
+          "value": "阐述中世纪工程学。",
+          "span": "L229",
+          "claim": "源文概括该书内容为阐述中世纪工程学。",
+          "scope": "source_claim",
+          "quote": "阐述了中世纪工程学"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "书目另列 Cambridge, MA: MIT Press, 1961。",
+          "span": "L235",
+          "claim": "源文书目给出该书的出版信息。",
+          "scope": "bibliographic_fact",
+          "quote": "Armytage, W. H. G. A Social History of Engineering. Cambridge, MA: MIT Press, 1961."
+        }
+      ]
+    },
+    {
+      "slug": "trebuchet",
+      "candidate_id": "trebuchet-term",
+      "type": "term",
+      "title": "抛石机",
+      "name_en": "trebuchet",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L74、L76",
+      "location": "第4章，中世纪欧洲，手工艺与科技，围攻机器段落",
+      "sentence_summary": "抛石机是类似弹射弹弓、通过投掷重石摧毁城堡或城墙的围攻机器，概念可追溯至中国周朝，法国早在公元500年即已使用。",
+      "description_zh": "抛石机是源文所述最出名的围攻机器，类似弹射弹弓，通过投掷重石来摧毁城堡或城墙（图4.03）。其概念最早可追溯至中国周朝时期，法国早在公元500年就开始使用。源文称它是最初的抛射物发射器，在石头供给减少时投掷尖锐的木杆或飞镖；此前负责拉动绳索的战士已被固定的大型重物取代。[S1，L74、L76]",
+      "description_en": "The trebuchet is the most famous siege engine described by the source: like a catapult, it destroyed castles or walls by hurling heavy stones (fig. 4.03). Its concept can be traced to China's Zhou period, and France used it as early as 500 CE. The source calls it the first projectile launcher, throwing sharpened wooden poles or darts when stone ran short; the soldiers who had pulled ropes were replaced by a fixed heavy counterweight. [S1, L74, L76]",
+      "source_context": "源文在讨论无名的匠人与工程师时列举围攻机器，并把抛石机作为最著名者单独展开。",
+      "gaps": "源文未载英文名、尺寸、配重与射程数据；“中国周朝”与“法国公元500年”两点未给依据。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与弩炮、阿米蒂奇的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "抛石机",
+          "span": "L76",
+          "claim": "源文的中文名为“抛石机”。",
+          "scope": "basic_fact",
+          "quote": "抛石机可能是最为出名的了"
+        },
+        {
+          "name": "definition",
+          "value": "类似弹射弹弓、通过投掷重石来摧毁城堡或城墙的围攻机器。",
+          "span": "L76",
+          "claim": "源文以类比与用途界定抛石机。",
+          "scope": "source_claim",
+          "quote": "它类似于弹射弹弓，通过投掷重石来摧毁城堡或城墙(图4.03)"
+        },
+        {
+          "name": "historical_context",
+          "value": "概念最早可追溯至中国周朝时期；法国早在公元500年就开始使用。",
+          "span": "L76",
+          "claim": "源文给出抛石机的两个时间地点坐标。",
+          "scope": "source_claim",
+          "quote": "抛石机的概念最早可追溯至中国周朝时期。法国早在公元500年就开始使用抛石机。"
+        },
+        {
+          "name": "characteristics",
+          "value": "是最初的抛射物发射器，石头供给减少时投掷尖锐的木杆或飞镖；此前负责拉动绳索的战士被固定的大型重物取代。",
+          "span": "L76",
+          "claim": "源文描述其发射物与动力方式的演变。",
+          "scope": "source_claim",
+          "quote": "之前负责拉动绳索的战士被固定的大型重物所取代。抛石机也是最初的抛射物发射器，在石头供给减少时则投掷尖锐的木杆或飞镖。"
+        },
+        {
+          "name": "distinctions",
+          "value": "与弩炮不同：弩炮把弹丸置于碗形容器，一次投多枚小弹丸；源文另提重型投石机为其变种，在低轨道投掷高速弹丸以摧毁城墙。",
+          "span": "L76",
+          "claim": "源文以发射方式区分抛石机与弩炮及其变种。",
+          "scope": "source_claim",
+          "quote": "重型投石机是抛石机的一个变种，在低轨道上投掷高速弹丸，旨在摧毁城墙而非越过城墙。"
+        }
+      ]
+    },
+    {
+      "slug": "ballista",
+      "candidate_id": "ballista-term",
+      "type": "term",
+      "title": "弩炮",
+      "name_en": "ballista",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L74、L76",
+      "location": "第4章，中世纪欧洲，手工艺与科技，围攻机器段落",
+      "sentence_summary": "弩炮是火药之前的大型围攻机器之一，将弹丸置于碗形容器内，可一次投掷许多小弹丸而非单一大型物体。",
+      "description_zh": "弩炮是源文所述火药之前的大型围攻机器之一。与投石机不同，它将弹丸置于一个碗形容器内，可以一次投掷许多小弹丸，而不是单一的大型物体。[S1，L74、L76]",
+      "description_en": "The ballista is one of the large siege machines used before gunpowder, as named by the source. Unlike the mangonel, it placed its projectiles in a bowl-shaped container and could throw many small missiles at once rather than a single large object. [S1, L74, L76]",
+      "source_context": "源文把它与抛石机、投石机并列为无名匠人建造的围攻机器，并在末句作对比说明。",
+      "gaps": "源文未载英文名、形制、张力来源与射程；与希腊罗马弩炮的异同未讨论。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与抛石机的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "弩炮",
+          "span": "L76",
+          "claim": "源文的中文名为“弩炮”。",
+          "scope": "basic_fact",
+          "quote": "弩炮将弹丸置于一个碗形容器内"
+        },
+        {
+          "name": "definition",
+          "value": "将弹丸置于碗形容器内、可一次投掷许多小弹丸的围攻机器。",
+          "span": "L76",
+          "claim": "源文以容器形态与投掷方式界定弩炮。",
+          "scope": "source_claim",
+          "quote": "弩炮将弹丸置于一个碗形容器内，可以一次投掷许多小弹丸，而不是单一的大型物体。"
+        },
+        {
+          "name": "distinctions",
+          "value": "与投石机不同：后者投掷单一大型物体。",
+          "span": "L76",
+          "claim": "源文以投掷物数量区分弩炮与投石机。",
+          "scope": "source_claim",
+          "quote": "与投石机不同，弩炮将弹丸置于一个碗形容器内"
+        }
+      ]
+    },
+    {
+      "slug": "adam-lucas",
+      "candidate_id": "adam-lucas-person",
+      "type": "person",
+      "title": "亚当·卢卡斯（Adam Lucas）",
+      "name_en": "Adam Lucas",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L78、L83、L229",
+      "location": "第4章，中世纪欧洲，手工艺与科技，水磨段落；文献综述（L229）",
+      "sentence_summary": "亚当·卢卡斯质疑“中世纪水磨即工业革命早期形式”之说，指出水磨数量更少且早已被多地使用，并论及西欧用水磨生产17种产品。",
+      "description_zh": "亚当·卢卡斯（Adam Lucas）是源文引述的学者。他质疑一些科技史学家把中世纪水磨视为工业革命早期形式的观点：指出这些水磨数量比此前宣称的少，且水磨已在希腊人、罗马人、中国人以及伊斯兰社会民众中广泛应用。他还指出英国、法国及意大利是当时科技最发达的地区，西欧将水磨用于17种不同产品的生产，并认为水磨在这些行业的使用解放了一批工人。[S1，L78、L83]",
+      "description_en": "Adam Lucas is a scholar cited by the source. He questioned the view of some historians of technology that the medieval water mill was an early form of the Industrial Revolution: he noted that there were fewer mills than previously claimed and that water mills were already widely used by Greeks, Romans, Chinese and Islamic societies. He also identified England, France and Italy as the most technologically advanced regions of the period, and noted that Western Europe used water mills to make seventeen different products, freeing workers for other tasks. [S1, L78, L83]",
+      "source_context": "源文在水磨一节先引卢卡斯的质疑，再用他的统计说明水磨的适用范围，形成与佩尔“中世纪工业革命”说的对照。",
+      "gaps": "源文未载其生卒、国籍与任职；其统计口径与样本范围未说明。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与佩尔的判断构成对照，但谓词表中无“质疑/反驳”谓词，只登记在候选池。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Adam Lucas",
+          "span": "L78",
+          "claim": "卢卡斯的原文名为 Adam Lucas。",
+          "scope": "basic_fact",
+          "quote": "亚当·卢卡斯（Adam Lucas）"
+        },
+        {
+          "name": "occupation",
+          "value": "学者（源文作“等学者”）。",
+          "span": "L78",
+          "claim": "源文称卢卡斯等为学者。",
+          "scope": "source_claim",
+          "quote": "亚当·卢卡斯（Adam Lucas）等学者曾质疑"
+        },
+        {
+          "name": "major_contributions",
+          "value": "质疑“中世纪水磨是工业革命早期形式”的观点；指出水磨数量比此前宣称的少、且已被希腊罗马中国与伊斯兰社会广泛使用；指出英法意为当时科技最发达地区；西欧用水磨生产17种产品。",
+          "span": "L83",
+          "claim": "源文把上述质疑与统计归于卢卡斯。",
+          "scope": "source_claim",
+          "quote": "卢卡斯指出，英国、法国及意大利是这一时期科技最为发达的地区。"
+        },
+        {
+          "name": "key_publications",
+          "value": "《古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查》，《科技和文化》2005年1月。",
+          "span": "L229",
+          "claim": "源文文献综述列出其论文题目与刊物。",
+          "scope": "bibliographic_fact",
+          "quote": "亚当·罗伯特·卢卡斯（Adam Robert Lucas）在他的文章《古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查》"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文只转述其质疑与统计，未展开论证；生卒、国籍与任职未载。",
+          "span": "L78",
+          "claim": "源文未给卢卡斯的生平信息。",
+          "scope": "source_claim",
+          "quote": "即中世纪水磨的使用被视为工业革命的一种早期形式"
+        }
+      ]
+    },
+    {
+      "slug": "medieval-watermill",
+      "candidate_id": "medieval-watermill-term",
+      "type": "term",
+      "title": "水磨（中世纪水磨）",
+      "name_en": "water mill",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L78、L83",
+      "location": "第4章，中世纪欧洲，手工艺与科技，水磨段落",
+      "sentence_summary": "水磨是中世纪工程师建造的动力装置，经加入凸轮、曲柄及杵锤后适用于漂洗、挤压、锻铁、鼓风等工业生产程序。",
+      "description_zh": "水磨是源文所述中世纪工程师建造的动力来源。中世纪工程师进一步开发了罗马水磨的潜力，在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明，使水磨适用于一系列工业生产程序——从清洗布料或毛织品的漂洗，到挤压树皮和大麻，再到锻铁和鼓风。源文称西欧将水磨用于17种不同产品的生产。[S1，L78、L83]",
+      "description_en": "The water mill is the power source built by medieval engineers, according to the source. They further developed the potential of the Roman water mill by adding cams, cranks and trip-hammers, which made mills suitable for a range of industrial processes—fulling cloth, pressing bark and hemp, forging iron and blowing air. The source says Western Europe used water mills to make seventeen different products. [S1, L78, L83]",
+      "source_context": "源文以水磨为例讨论中世纪技术是否构成“工业革命”，并在伊斯兰一节再次提到水磨的传播与用途。",
+      "gaps": "源文未载英文名、水轮形制（上射/下射）、效率数据与具体磨坊实例；“17种产品”未列全清单。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与踏板梭织机、亚当·卢卡斯、佩尔的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "水磨（水力磨坊）",
+          "span": "L78",
+          "claim": "源文的中文名为“水磨”，另作“水力磨坊”。",
+          "scope": "basic_fact",
+          "quote": "中世纪工程师还建造了水磨作为动力来源。"
+        },
+        {
+          "name": "definition",
+          "value": "中世纪工程师建造的、作为动力来源的磨坊装置。",
+          "span": "L78",
+          "claim": "源文以动力来源界定水磨。",
+          "scope": "source_claim",
+          "quote": "中世纪工程师还建造了水磨作为动力来源。"
+        },
+        {
+          "name": "characteristics",
+          "value": "在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明。",
+          "span": "L83",
+          "claim": "源文列出中世纪对水磨的技术改进。",
+          "scope": "source_claim",
+          "quote": "中世纪工程师进一步开发了罗马水磨的潜力，通过在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明得以实现。"
+        },
+        {
+          "name": "applications",
+          "value": "漂洗布料或毛织品、挤压树皮和大麻、锻铁和鼓风；西欧将其用于17种不同产品的生产，包括麦芽、呢绒、皮革、大麻、铁、木材、丝绸、橄榄油、矿石、电线及颜料等。",
+          "span": "L83",
+          "claim": "源文列出水磨的工业用途与产品种类。",
+          "scope": "source_claim",
+          "quote": "因此，这些水磨适用于一系列工业生产程序，从清洗布料或毛织品（这一过程被称作漂洗）到挤压树皮和大麻，再到锻铁和鼓风。"
+        },
+        {
+          "name": "historical_context",
+          "value": "源文称水磨最早于7世纪传入地中海地区，11世纪十字军东征时期伊斯兰世界各地区都已在使用。",
+          "span": "L197",
+          "claim": "源文在伊斯兰工程一节给出水磨传入地中海的时间。",
+          "scope": "source_claim",
+          "quote": "历史学家亚当·卢卡斯曾写道，水磨最早于7世纪传入地中海地区。"
+        }
+      ]
+    },
+    {
+      "slug": "jean-gimpel",
+      "candidate_id": "jean-gimpel-person",
+      "type": "person",
+      "title": "吉姆·佩尔（Jean Gimpel）",
+      "name_en": "Jean Gimpel",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L85、L87、L93、L229",
+      "location": "第4章，中世纪欧洲，手工艺与科技，环境与技术段落；文献综述（L229）",
+      "sentence_summary": "吉姆·佩尔指出工业化对西欧环境的破坏、伦敦是首个遭人为大气污染的城市，并称中世纪拥有自己的工业革命。",
+      "description_zh": "吉姆·佩尔（Jean Gimpel）是源文引述的历史学家。他明确指出工业化的出现对西欧自然环境造成破坏性影响；据其所述，伦敦是世界上第一个遭受人为大气污染的城市，污染源主要是石灰窑中的煤炭烟尘；他还称中世纪拥有自己的工业革命，并区分了它与18世纪晚期工业革命的差异。[S1，L85、L87、L93]",
+      "description_en": "Jean Gimpel is the historian cited by the source. He stated that industrialisation had a destructive impact on the natural environment of Western Europe; according to him London was the first city to suffer man-made air pollution, chiefly from coal smoke in lime kilns; and he argued that the Middle Ages had its own industrial revolution, distinguishing it from that of the late eighteenth century. [S1, L85, L87, L93]",
+      "source_context": "源文用佩尔说明中世纪技术的环境代价，并在章末以他的“中世纪工业革命”说收束技术进步的长期意义。",
+      "gaps": "源文未载其生卒、国籍与学术职位；正文作“吉姆·佩尔”，文献综述作“珍·吉姆佩尔”，中译不一致。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；其判断与卢卡斯对“工业革命”说的质疑构成对照，谓词缺失，只登记候选。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Jean Gimpel",
+          "span": "L85",
+          "claim": "佩尔的原文名为 Jean Gimpel。",
+          "scope": "basic_fact",
+          "quote": "吉姆·佩尔（Jean Gimpel）曾明确指出"
+        },
+        {
+          "name": "occupation",
+          "value": "历史学家。",
+          "span": "L93",
+          "claim": "源文称其为历史学家。",
+          "scope": "source_claim",
+          "quote": "历史学家吉姆·佩尔称"
+        },
+        {
+          "name": "major_contributions",
+          "value": "指出工业化对西欧自然环境造成破坏性影响；称伦敦是首个遭人为大气污染的城市；称中世纪拥有自己的工业革命。",
+          "span": "L93",
+          "claim": "源文把上述判断归于佩尔。",
+          "scope": "source_claim",
+          "quote": "历史学家吉姆·佩尔称，事实上中世纪拥有自己的工业革命。"
+        },
+        {
+          "name": "key_publications",
+          "value": "《中世纪机器：中世纪工业革命》《大教堂建设者》。",
+          "span": "L229",
+          "claim": "源文文献综述列出其两本书。",
+          "scope": "bibliographic_fact",
+          "quote": "我还参考了珍·吉姆佩尔（Jean Gimpel）的《中世纪机器：中世纪工业革命》（The Medieval Machine: The Industrial Revolution of the Middle Ages）一书"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文只转述其判断；生卒、国籍与学术职位未载，中译名前后不一致。",
+          "span": "L85",
+          "claim": "源文未给佩尔的生平信息。",
+          "scope": "source_claim",
+          "quote": "吉姆·佩尔（Jean Gimpel）曾明确指出，工业化的出现对西欧自然环境造成了破坏性的影响。"
+        }
+      ]
+    },
+    {
+      "slug": "the-medieval-machine",
+      "candidate_id": "the-medieval-machine-publication",
+      "type": "publication",
+      "title": "《中世纪机器：中世纪工业革命》（The Medieval Machine）",
+      "name_en": "The Medieval Machine: The Industrial Revolution of the Middle Ages",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L229、L253",
+      "location": "第4章，参考文献，文献综述；著作书目",
+      "sentence_summary": "《中世纪机器》是佩尔的著作，源文据其获取欧洲这一时期的环境状况。",
+      "description_zh": "《中世纪机器：中世纪工业革命》（The Medieval Machine: The Industrial Revolution of the Middle Ages）是源文文献综述所列佩尔的著作，源文称参考该书以获取欧洲这一时期的环境状况。[S1，L229]",
+      "description_en": "The Medieval Machine: The Industrial Revolution of the Middle Ages is the work by Gimpel listed in the source's bibliographic essay; the source says it was consulted for the environmental conditions of Europe in this period. [S1, L229]",
+      "source_context": "源文在文献综述中说明该书的用途，未引原文；佩尔关于森林破坏与伦敦污染的叙述应出自此书。",
+      "gaps": "正文未载出版信息；书目另列 2nd ed., Aldershot: Wildwood House, 1988 (1976)。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与吉姆·佩尔的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Medieval Machine: The Industrial Revolution of the Middle Ages",
+          "span": "L229",
+          "claim": "该书的原文题名如源文括注。",
+          "scope": "bibliographic_fact",
+          "quote": "《中世纪机器：中世纪工业革命》（The Medieval Machine: The Industrial Revolution of the Middle Ages）"
+        },
+        {
+          "name": "contents",
+          "value": "源文据其获取欧洲这一时期的环境状况。",
+          "span": "L229",
+          "claim": "源文说明该书提供环境状况。",
+          "scope": "source_claim",
+          "quote": "以获取欧洲这一时期的环境状况"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "书目另列 2nd ed., Aldershot: Wildwood House, 1988 (1976)。",
+          "span": "L253",
+          "claim": "源文书目给出该书的版次与出版信息。",
+          "scope": "bibliographic_fact",
+          "quote": "—The Medieval Machine: The Industrial Revolution of the Middle Ages, 2nd ed. Aldershot: Wildwood House, 1988 (1976)."
+        }
+      ]
+    },
+    {
+      "slug": "the-cathedral-builders",
+      "candidate_id": "the-cathedral-builders-publication",
+      "type": "publication",
+      "title": "《大教堂建设者》（The Cathedral Builders）",
+      "name_en": "The Cathedral Builders",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L229、L247",
+      "location": "第4章，参考文献，文献综述；著作书目",
+      "sentence_summary": "《大教堂建设者》是佩尔的著作，源文据其了解大教堂设计与施工是如何进行组织的。",
+      "description_zh": "《大教堂建设者》（The Cathedral Builders）是源文文献综述所列佩尔的著作，源文称从该书中了解大教堂设计与施工是如何进行组织的。[S1，L229]",
+      "description_en": "The Cathedral Builders is the work by Gimpel listed in the source's bibliographic essay; the source says it was used to learn how cathedral design and construction were organised. [S1, L229]",
+      "source_context": "源文以该书作为大教堂建造组织方式的依据，正文关于设计团队等级的叙述应出自此。",
+      "gaps": "正文未载出版信息；书目另列 New York: GrovePress, 1983（原样保留拼写）。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与吉姆·佩尔、哥特式教堂的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Cathedral Builders",
+          "span": "L229",
+          "claim": "该书的原文题名为 The Cathedral Builders。",
+          "scope": "bibliographic_fact",
+          "quote": "《大教堂建设者》（The Cathedral Builders）"
+        },
+        {
+          "name": "contents",
+          "value": "了解大教堂设计与施工是如何进行组织的。",
+          "span": "L229",
+          "claim": "源文说明该书关于大教堂组织方式的内容。",
+          "scope": "source_claim",
+          "quote": "了解大教堂设计与施工是如何进行组织的"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "书目另列 New York: GrovePress, 1983（出版社名原样保留）。",
+          "span": "L247",
+          "claim": "源文书目给出该书的出版信息。",
+          "scope": "bibliographic_fact",
+          "quote": "Gimpel, Jean. The Cathedral Builders. New York: GrovePress, 1983."
+        }
+      ]
+    },
+    {
+      "slug": "villard-de-honnecourt",
+      "candidate_id": "villard-de-honnecourt-person",
+      "type": "person",
+      "title": "维拉尔·德·奥内库尔（Villard de Honnecourt）",
+      "name_en": "Villard de Honnecourt",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L89、L105",
+      "location": "第4章，中世纪欧洲，手工艺与科技（L89）；艺术集大成之作——大教堂（L105）",
+      "sentence_summary": "维拉尔·德·奥内库尔是约1200—1250年的艺术家，留下内容广泛的绘画集，并为教堂装置绘制图纸、设想升降机械与永动机。",
+      "description_zh": "维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年）是源文所述艺术家。他的视野比早期社会中的创新人物更为开阔；其绘画集描绘的内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置。他为安装在教堂内的装置绘制图纸，例如诵读福音书时头部会转向执事的机械鹰；还设想通过运用螺丝和杠杆制成升降重物的机器，并设想出解放人力的永动机（图4.04）。[S1，L89、L105]",
+      "description_en": "Villard de Honnecourt (c. 1200–1250) is the artist named by the source. His outlook was broader than that of earlier inventive figures; his portfolio depicts everything from architectural plans and elevations to ornament, church sculpture, furniture design and mechanical devices. He drew devices installed in churches, such as a mechanical eagle whose head turns toward the deacon during the reading of the Gospel, imagined machines for lifting weights with screws and levers, and conceived a perpetual-motion machine to free human labour (fig. 4.04). [S1, L89, L105]",
+      "source_context": "源文把他与罗吉尔·培根并举，作为能在尚不存在的技术基础上预见新发明的例子；并称他并非所处时代的典型代表。",
+      "gaps": "源文未载其出生地、受教育经历、雇主与绘画集的存世状况；图4.04 只标为永动机。",
+      "confidence": "medium",
+      "relations_note": "创作者关系按契约层口径只进关系层；与绘画集、罗吉尔·培根的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Villard de Honnecourt",
+          "span": "L89",
+          "claim": "维拉尔的原文名为 Villard de Honnecourt。",
+          "scope": "basic_fact",
+          "quote": "艺术家维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "约1200—1250年。",
+          "span": "L89",
+          "claim": "源文括注其生卒为约1200—1250年。",
+          "scope": "source_claim",
+          "quote": "约1200—1250年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家（源文另称“13世纪艺术家”“兴趣广泛的画家”）。",
+          "span": "L89",
+          "claim": "源文称其为艺术家。",
+          "scope": "source_claim",
+          "quote": "艺术家维拉尔·德·奥内库尔"
+        },
+        {
+          "name": "major_contributions",
+          "value": "绘画集内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置；为教堂装置绘制图纸；设想螺丝杠杆升降重物的机器与永动机。",
+          "span": "L105",
+          "claim": "源文概述其绘画集内容与技术设想。",
+          "scope": "source_claim",
+          "quote": "他的素描描绘的内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置。他对机器十分感兴趣，并为安装在教堂内的装置绘制图纸，例如诵读福音书时头部会转向执事的机械鹰。"
+        },
+        {
+          "name": "representative_works",
+          "value": "绘画集（含图4.04 永动机）。",
+          "span": "L105",
+          "claim": "源文以其绘画集为代表作。",
+          "scope": "source_claim",
+          "quote": "一个例子是13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文称他并不是所处时代的典型代表；出生地、教育与雇主未载。",
+          "span": "L107",
+          "claim": "源文特别声明其非时代典型。",
+          "scope": "interpretive_claim",
+          "quote": "维拉尔并不是所处时代的典型代表，但他展现出了尽可能塑造世界的想法。"
+        }
+      ]
+    },
+    {
+      "slug": "roger-bacon",
+      "candidate_id": "roger-bacon-person",
+      "type": "person",
+      "title": "罗吉尔·培根（Roger Bacon）",
+      "name_en": "Roger Bacon",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L89",
+      "location": "第4章，中世纪欧洲，手工艺与科技，技术预见段落",
+      "sentence_summary": "罗吉尔·培根是约1214—1294年的英国哲学家与方济会修士，1250年发表论著预见多种未来机器并阐述火药配方。",
+      "description_zh": "罗吉尔·培根（Roger Bacon，约1214—1294年）是源文所述英国哲学家和方济会修士。很多学者认为他从书本中获得大量知识，而非通过他所提倡的“科学方法”。1250年他发表《论艺术和自然界的秘密以及论魔法荒诞的信》，在论著中预见没有桨手的船只、取代动物的可快速移动汽车、带人工机翼的飞行机器以及可沉入水底而无危险的设备；还阐述了贤者之石的配方与欧洲最早的火药配方（最后一种成分用密语表示）。[S1，L89]",
+      "description_en": "Roger Bacon (c. 1214–1294) is the English philosopher and Franciscan friar named by the source. Many scholars hold that he drew much of his knowledge from books rather than from the 'scientific method' he advocated. In 1250 he published the Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae, in which he foresaw ships without rowers, fast-moving cars replacing animals, flying machines with artificial wings, and a device that could sink underwater without danger; he also set out a recipe for the philosopher's stone and the earliest gunpowder recipe in Europe, the last ingredient written in cipher. [S1, L89]",
+      "source_context": "源文把培根与维拉尔并列为能预见尚不存在之发明的中世纪人物，并对他是否使用“科学方法”保留了学者争议。",
+      "gaps": "源文未载其出生地、教育机构与在方济会中的职衔；论著原题只给拉丁文，未给英译。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与其论著、罗伯特·格罗斯泰斯特的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Roger Bacon",
+          "span": "L89",
+          "claim": "培根的原文名为 Roger Bacon。",
+          "scope": "basic_fact",
+          "quote": "罗吉尔·培根（Roger Bacon，约1214—1294年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "约1214—1294年。",
+          "span": "L89",
+          "claim": "源文括注其生卒。",
+          "scope": "source_claim",
+          "quote": "约1214—1294年"
+        },
+        {
+          "name": "occupation",
+          "value": "英国哲学家、方济会修士。",
+          "span": "L89",
+          "claim": "源文称其为英国哲学家和方济会修士。",
+          "scope": "source_claim",
+          "quote": "英国哲学家和方济会修士罗吉尔·培根"
+        },
+        {
+          "name": "major_contributions",
+          "value": "预见无桨手的船只、快速移动的汽车、人工机翼的飞行机器与可沉入水底的设备；阐述贤者之石配方与欧洲最早的火药配方。",
+          "span": "L89",
+          "claim": "源文列出其论著中的预见与配方。",
+          "scope": "source_claim",
+          "quote": "在论著中，他预见了各式各样的未来机器，包括没有桨手的船只、取代动物的可快速移动的汽车、带有人工机翼的飞行机器（像鸟的翅膀一样拍打空气）以及可以沉入水底且不会有任何危险的设备；他还阐述了贤者之石（philosopher's stone，译者注：贤者之石是炼金术的最高境界）的配方以及出现在欧洲的最早的火药配方（最后一种成分用密语表示）。"
+        },
+        {
+          "name": "key_publications",
+          "value": "《论艺术和自然界的秘密以及论魔法荒诞的信》（1250）。",
+          "span": "L89",
+          "claim": "源文称该论著于1250年发表。",
+          "scope": "bibliographic_fact",
+          "quote": "1250年培根发表了他的论著《论艺术和自然界的秘密以及论魔法荒诞的信》（Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文转述“很多学者认为”其知识来自书本而非其提倡的科学方法，未作判断。",
+          "span": "L89",
+          "claim": "源文对培根的知识来源保留争议。",
+          "scope": "interpretive_claim",
+          "quote": "很多学者认为培根是从书本中获得了大量知识，而非通过他所提倡的“科学方法”。"
+        }
+      ]
+    },
+    {
+      "slug": "epistola-de-secretis",
+      "candidate_id": "epistola-de-secretis-publication",
+      "type": "publication",
+      "title": "《论艺术和自然界的秘密以及论魔法荒诞的信》（Epistola de Secretis）",
+      "name_en": "Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L89",
+      "location": "第4章，中世纪欧洲，手工艺与科技，技术预见段落",
+      "sentence_summary": "这是罗吉尔·培根1250年发表的论著，预见多种未来机器，并载有贤者之石与欧洲最早火药配方的论述。",
+      "description_zh": "《论艺术和自然界的秘密以及论魔法荒诞的信》（Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae）是罗吉尔·培根1250年发表的论著。书中预见没有桨手的船只、快速移动的汽车、带人工机翼的飞行机器以及可沉入水底而无危险的设备；还阐述了贤者之石的配方与出现在欧洲的最早的火药配方，最后一种成分用密语表示。[S1，L89]",
+      "description_en": "The Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae is the treatise Roger Bacon published in 1250. It foresees ships without rowers, fast-moving cars, flying machines with artificial wings and a device that can sink underwater without danger; it also sets out a recipe for the philosopher's stone and the earliest gunpowder recipe in Europe, with the last ingredient written in cipher. [S1, L89]",
+      "source_context": "源文以该论著为培根技术预见的载体，并特别注明最后一种火药成分配方用密语写就。",
+      "gaps": "源文未载出版地、出版社、篇幅与存世版本；书名只给拉丁原题与中译。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与罗吉尔·培根的候选关系待判读。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae",
+          "span": "L89",
+          "claim": "该论著的原文题名如源文括注。",
+          "scope": "bibliographic_fact",
+          "quote": "《论艺术和自然界的秘密以及论魔法荒诞的信》（Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1250年。",
+          "span": "L89",
+          "claim": "源文给出发表年份。",
+          "scope": "source_claim",
+          "quote": "1250年培根发表了他的论著"
+        },
+        {
+          "name": "contents",
+          "value": "预见无桨手船只、快速移动汽车、人工机翼飞行机器与可沉水底的设备；阐述贤者之石配方与欧洲最早火药配方（最后一种成分用密语表示）。",
+          "span": "L89",
+          "claim": "源文概述论著内容。",
+          "scope": "source_claim",
+          "quote": "他还阐述了贤者之石（philosopher's stone，译者注：贤者之石是炼金术的最高境界）的配方以及出现在欧洲的最早的火药配方（最后一种成分用密语表示）。"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "出版地、出版社、篇幅与存世版本未载；贤者之石的定义出自译者注而非正文论断。",
+          "span": "L89",
+          "claim": "源文未给该论著的书目与技术细节。",
+          "scope": "source_claim",
+          "quote": "1250年培根发表了他的论著"
+        }
+      ]
+    },
+    {
+      "slug": "robert-grosseteste",
+      "candidate_id": "robert-grosseteste-person",
+      "type": "person",
+      "title": "罗伯特·格罗斯泰斯特（Robert Grosseteste）",
+      "name_en": "Robert Grosseteste",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L91",
+      "location": "第4章，中世纪欧洲，手工艺与科技，光学与眼镜段落",
+      "sentence_summary": "罗伯特·格罗斯泰斯特（1168—1253）是第一个系统性讨论光学法则的中世纪作家，也是罗吉尔·培根的老师。",
+      "description_zh": "罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）是源文所述第一个系统性讨论光学法则的中世纪作家，也是罗吉尔·培根的老师。[S1，L91]",
+      "description_en": "Robert Grosseteste (1168–1253) is named by the source as the first medieval writer to discuss the laws of optics systematically, and as Roger Bacon's teacher. [S1, L91]",
+      "source_context": "源文由培根转入光学，再以光学为眼镜的设计基础，格罗斯泰斯特是这一链条上的关键人物。",
+      "gaps": "源文未载其任职、著作与具体光学论述内容；“第一个”是源文的判断，未给依据。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与罗吉尔·培根、眼镜的候选关系待判读。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Robert Grosseteste",
+          "span": "L91",
+          "claim": "格罗斯泰斯特的原文名为 Robert Grosseteste。",
+          "scope": "basic_fact",
+          "quote": "罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1168—1253年。",
+          "span": "L91",
+          "claim": "源文括注其生卒。",
+          "scope": "source_claim",
+          "quote": "1168—1253年"
+        },
+        {
+          "name": "occupation",
+          "value": "中世纪作家。",
+          "span": "L91",
+          "claim": "源文称其为中世纪作家。",
+          "scope": "source_claim",
+          "quote": "第一个系统性讨论光学法则的中世纪作家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "第一个系统性讨论光学法则的中世纪作家。",
+          "span": "L91",
+          "claim": "源文把光学系统讨论的首创归于他。",
+          "scope": "source_claim",
+          "quote": "培根还是第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）的学生。"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "罗吉尔·培根是其学生。",
+          "span": "L91",
+          "claim": "源文以师生关系连接培根与他。",
+          "scope": "source_claim",
+          "quote": "培根还是第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）的学生。"
+        }
+      ]
+    },
+    {
+      "slug": "spectacles",
+      "candidate_id": "spectacles-term",
+      "type": "term",
+      "title": "眼镜",
+      "name_en": "spectacles",
+      "doc_id": "world-design-history-ch4",
+      "chapter_id": "ch4",
+      "citation": "《世界设计史》第4章“中世纪欧洲和伊斯兰世界”，L91",
+      "location": "第4章，中世纪欧洲，手工艺与科技，光学与眼镜段落",
+      "sentence_summary": "眼镜是以光学为基础的中世纪重要发明，核心在镜架：两片凸透镜或水晶石由金属框包绕，经薄金属拱架于鼻梁。",
+      "description_zh": "眼镜是源文所称中世纪最重要的一项发明，其设计基础是光学。1286年左右眼镜在意大利比萨已十分常见，但发明者无从知晓。源文强调这项发明的核心是镜架而非镜片：两片凸透镜或水晶石都由金属框架包绕，并由一个薄薄的金属拱连接起来放置于鼻梁上。第一张人们佩戴眼镜的图像出现于1352年，表现的是普罗旺斯红衣主教休。[S1，L91]",
+      "description_en": "Spectacles are called the most important medieval invention by the source, designed on the basis of optics. They were already common in Pisa around 1286, though their inventor is unknown. The source stresses that the core of the invention was the frame rather than the lenses: two convex lenses or crystals were enclosed in metal frames joined by a thin metal arch resting on the bridge of the nose. The first image of a person wearing spectacles dates to 1352 and depicts Hugh, cardinal of Provence. [S1, L91]",
+      "source_context": "源文把眼镜作为新型消费品的例子，说明商人通过制造此类商品推动新式发明的市场化。",
+      "gaps": "源文未载英文名、镜片磨制方法与度数；比萨“十分常见”的依据未给。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与罗伯特·格罗斯泰斯特、普罗旺斯红衣主教休的候选关系待判读。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "眼镜",
+          "span": "L91",
+          "claim": "源文的中文名为“眼镜”。",
+          "scope": "basic_fact",
+          "quote": "中世纪最重要的一项发明是眼镜"
+        },
+        {
+          "name": "definition",
+          "value": "以光学为设计基础、以镜架包绕两片凸透镜或水晶石并架于鼻梁的器物。",
+          "span": "L91",
+          "claim": "源文以光学基础与镜架结构界定眼镜。",
+          "scope": "source_claim",
+          "quote": "它的设计基础是光学"
+        },
+        {
+          "name": "characteristics",
+          "value": "核心是镜架而非镜片；两片凸透镜或水晶石由金属框架包绕，并由薄薄的金属拱连接起来放置于鼻梁上。",
+          "span": "L91",
+          "claim": "源文强调镜架结构是发明核心。",
+          "scope": "source_claim",
+          "quote": "然而，这项发明的核心是镜架而非镜片。两片凸透镜或水晶石都由金属框架包绕，并由一个薄薄的金属拱连接起来放置于鼻梁上。"
+        },
+        {
+          "name": "historical_context",
+          "value": "1286年左右在意大利比萨已十分常见，发明者无从知晓；首张佩戴眼镜的图像出现于1352年。",
+          "span": "L91",
+          "claim": "源文给出眼镜流行的时间地点与首张图像年代。",
+          "scope": "source_claim",
+          "quote": "1286年左右，眼镜在意大利比萨已十分常见，但它的发明者无从知晓。"
+        },
+        {
+          "name": "applications",
+          "value": "作为新型消费品，商人通过制造这一商品推动新式发明的市场化。",
+          "span": "L93",
+          "claim": "源文把眼镜置于消费品市场化的脉络中。",
+          "scope": "interpretive_claim",
+          "quote": "眼镜是新型消费品的一种，商人通过制造这一商品推动新式发明的市场化。"
+        }
+      ]
+    }
+  ]
+}

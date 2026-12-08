@@ -1,0 +1,11 @@
+# 证据表：Reston, VA
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-athcenturygo-reston-va-001 | units/publications/athcenturygo-reston-va | title_original | world-design-history-ch13 | L1083 | A 19th Century Government Drawing Master: The Walter Smith Reader. Reston, VA: National Art Education Association, 2000. | bibliographic_fact | book_world-design-history | — |
+| evd-athcenturygo-reston-va-002 | units/publications/athcenturygo-reston-va | author | world-design-history-ch13 | L1083 | A 19th Century Government Drawing Master: The Walter Smith Reader. Reston, VA: National Art Education Association, 2000. | bibliographic_fact | book_world-design-history | — |
+| evd-athcenturygo-reston-va-003 | units/publications/athcenturygo-reston-va | publisher | world-design-history-ch13 | L1083 | A 19th Century Government Drawing Master: The Walter Smith Reader. Reston, VA: National Art Education Association, 2000. | bibliographic_fact | book_world-design-history | — |
+| evd-athcenturygo-reston-va-004 | units/publications/athcenturygo-reston-va | publication_place | world-design-history-ch13 | L1083 | A 19th Century Government Drawing Master: The Walter Smith Reader. Reston, VA: National Art Education Association, 2000. | bibliographic_fact | book_world-design-history | — |
+| evd-athcenturygo-reston-va-005 | units/publications/athcenturygo-reston-va | publication_type | world-design-history-ch13 | L1083 | A 19th Century Government Drawing Master: The Walter Smith Reader. Reston, VA: National Art Education Association, 2000. | entity_identity_only | book_world-design-history | — |
+| evd-athcenturygo-reston-va-006 | units/publications/athcenturygo-reston-va | chicago_citation | world-design-history-ch13 | L1083 | A 19th Century Government Drawing Master: The Walter Smith Reader. Reston, VA: National Art Education Association, 2000. | bibliographic_fact | book_world-design-history | — |
+| evd-athcenturygo-reston-va-007 | units/publications/athcenturygo-reston-va | bibliographic_boundary | world-design-history-ch13 | L1083 | A 19th Century Government Drawing Master: The Walter Smith Reader. Reston, VA: National Art Education Association, 2000. | entity_identity_only | book_world-design-history | — |

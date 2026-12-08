@@ -1,0 +1,152 @@
+{
+  "generated_at": "2026-12-04T03:21:30+00:00",
+  "counts": {
+    "topic": 6,
+    "theme": 2,
+    "dimension": 2,
+    "domain": 1
+  },
+  "total": 11,
+  "problems": [],
+  "nodes": [
+    {
+      "id": "topic-craft-differentiation",
+      "layer": "topic",
+      "title": "武器、石器与容器在材料工艺上的分化",
+      "members": [
+        "units/works/holmgaard-bow",
+        "units/works/langdale-greenstone-axe",
+        "units/cultures/jomon"
+      ],
+      "parent": "theme-technology-periodization",
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/topics/topic-craft-differentiation.md"
+    },
+    {
+      "id": "topic-handaxe-function-debate",
+      "layer": "topic",
+      "title": "手斧是实用工具还是象征展示",
+      "members": [
+        "units/cultures/acheulean",
+        "units/persons/marek-kohn",
+        "units/persons/steven-mithen"
+      ],
+      "parent": "theme-interpretive-contest",
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/topics/topic-handaxe-function-debate.md"
+    },
+    {
+      "id": "topic-hominin-origin-theories",
+      "layer": "topic",
+      "title": "现代人类起源的两种竞争理论",
+      "members": [
+        "units/persons/christopher-stringer",
+        "units/persons/milford-wolpoff"
+      ],
+      "parent": "theme-interpretive-contest",
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/topics/topic-hominin-origin-theories.md"
+    },
+    {
+      "id": "topic-palaeolithic-imagery",
+      "layer": "topic",
+      "title": "史前图像的地点分布与题材变化",
+      "members": [
+        "units/places/lascaux",
+        "units/places/altamira",
+        "units/places/tassili-n-ajjer"
+      ],
+      "parent": "theme-interpretive-contest",
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/topics/topic-palaeolithic-imagery.md"
+    },
+    {
+      "id": "topic-stone-mode-sequence",
+      "layer": "topic",
+      "title": "石器工业的 Mode 序列如何组织技术演进",
+      "members": [
+        "units/cultures/oldowan",
+        "units/cultures/acheulean",
+        "units/procedures/levallois-technique",
+        "units/cultures/mousterian",
+        "units/cultures/aurignacian"
+      ],
+      "parent": "theme-technology-periodization",
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/topics/topic-stone-mode-sequence.md"
+    },
+    {
+      "id": "topic-three-age-diffusion",
+      "layer": "topic",
+      "title": "三时代体系如何被建立并向英语世界传播",
+      "members": [
+        "units/terms/three-age-system",
+        "units/persons/thomsen",
+        "units/persons/daniel-wilson"
+      ],
+      "parent": "theme-technology-periodization",
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/topics/topic-three-age-diffusion.md"
+    },
+    {
+      "id": "theme-interpretive-contest",
+      "layer": "theme",
+      "title": "器物与图像的解释之争",
+      "members": [
+        "topic-hominin-origin-theories",
+        "topic-handaxe-function-debate",
+        "topic-palaeolithic-imagery"
+      ],
+      "parent": "dimension-interpretation",
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/themes/theme-interpretive-contest.md"
+    },
+    {
+      "id": "theme-technology-periodization",
+      "layer": "theme",
+      "title": "技术演进如何被分期与分类",
+      "members": [
+        "topic-stone-mode-sequence",
+        "topic-three-age-diffusion",
+        "topic-craft-differentiation"
+      ],
+      "parent": "dimension-time-and-material",
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/themes/theme-technology-periodization.md"
+    },
+    {
+      "id": "dimension-interpretation",
+      "layer": "dimension",
+      "title": "造物意义的解释框架",
+      "members": [
+        "theme-interpretive-contest"
+      ],
+      "parent": "domain-emergence-of-design",
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/dimensions/dimension-interpretation.md"
+    },
+    {
+      "id": "dimension-time-and-material",
+      "layer": "dimension",
+      "title": "时间框架与物质序列",
+      "members": [
+        "theme-technology-periodization"
+      ],
+      "parent": "domain-emergence-of-design",
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/dimensions/dimension-time-and-material.md"
+    },
+    {
+      "id": "domain-emergence-of-design",
+      "layer": "domain",
+      "title": "设计的发生：从工具制造到图像与器物",
+      "members": [
+        "dimension-time-and-material",
+        "dimension-interpretation"
+      ],
+      "parent": null,
+      "lifecycle": "active",
+      "path": "03-knowledge/structure/domains/domain-emergence-of-design.md"
+    }
+  ]
+}

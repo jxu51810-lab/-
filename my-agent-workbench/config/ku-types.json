@@ -1,0 +1,1469 @@
+{
+  "schema_version": "1.0.0",
+  "step": "step-1-knowledge-unit-types",
+  "status": "adapted_from_source_contracts__domain_values_pending",
+  "generated_at_utc": "2026-12-01T12:14:55.488581+00:00",
+  "source_root": "E:\\知识库\\COPYS\\knowledge-distillation-workflow",
+  "guarantees": [
+    "no knowledge unit instance created",
+    "no invented type / field / enum / sample content",
+    "no source-project domain value adopted as a current value",
+    "every item carries a source provenance record"
+  ],
+  "authority_chain": [
+    "AGENTS.md",
+    "01-domain/taxonomy-registry.md",
+    "01-domain/workflow-overrides.md",
+    "01-domain/naming-conventions.md",
+    ".agents/guards/",
+    "scripts/agent_guard.py",
+    ".agents/skills/**/SKILL.md",
+    ".agents/skills/**/references/*.md",
+    "README.md"
+  ],
+  "mechanical_authority": "scripts/audit_repo.py",
+  "unit_types": [
+    {
+      "type": "person",
+      "directory": "persons",
+      "role_registry": "自然人行动者",
+      "role_registry_source": "01-domain/taxonomy-registry.md §二 表格",
+      "definition_taxonomy": "可被指认为个人的行动者（设计师/学者/艺术家/工程师/哲学家）",
+      "definition_source": ".agents/skills/01-intake/ingest/references/taxonomy.md §类型总览 第 127–137 行",
+      "mechanical_source": "scripts/audit_repo.py BASE_UNIT_TYPES / TYPE_DIR_MAP"
+    },
+    {
+      "type": "institution",
+      "directory": "institutions",
+      "role_registry": "组织实体（博物馆/图书馆/学校/报社/出版社）",
+      "role_registry_source": "01-domain/taxonomy-registry.md §二 表格",
+      "definition_taxonomy": "具有组织结构、制度目标的实体",
+      "definition_source": ".agents/skills/01-intake/ingest/references/taxonomy.md §类型总览 第 127–137 行",
+      "mechanical_source": "scripts/audit_repo.py BASE_UNIT_TYPES / TYPE_DIR_MAP"
+    },
+    {
+      "type": "place",
+      "directory": "places",
+      "role_registry": "地理坐标点",
+      "role_registry_source": "01-domain/taxonomy-registry.md §二 表格",
+      "definition_taxonomy": "地理坐标点或空间位置（遗迹/机构/城市/区域）",
+      "definition_source": ".agents/skills/01-intake/ingest/references/taxonomy.md §类型总览 第 127–137 行",
+      "mechanical_source": "scripts/audit_repo.py BASE_UNIT_TYPES / TYPE_DIR_MAP"
+    },
+    {
+      "type": "work",
+      "directory": "works",
+      "role_registry": "视觉/物质/设计对象",
+      "role_registry_source": "01-domain/taxonomy-registry.md §二 表格",
+      "definition_taxonomy": "可被观看/分析/复制的视觉与物质对象",
+      "definition_source": ".agents/skills/01-intake/ingest/references/taxonomy.md §类型总览 第 127–137 行",
+      "mechanical_source": "scripts/audit_repo.py BASE_UNIT_TYPES / TYPE_DIR_MAP"
+    },
+    {
+      "type": "publication",
+      "directory": "publications",
+      "role_registry": "书目身份文本",
+      "role_registry_source": "01-domain/taxonomy-registry.md §二 表格",
+      "definition_taxonomy": "具有书目身份的文本出版物（专著/论文/宣言/报告）",
+      "definition_source": ".agents/skills/01-intake/ingest/references/taxonomy.md §类型总览 第 127–137 行",
+      "mechanical_source": "scripts/audit_repo.py BASE_UNIT_TYPES / TYPE_DIR_MAP"
+    },
+    {
+      "type": "term",
+      "directory": "terms",
+      "role_registry": "稳定术语/概念名称/设计原则",
+      "role_registry_source": "01-domain/taxonomy-registry.md §二 表格",
+      "definition_taxonomy": "稳定术语、概念名称、设计原则、分类名称",
+      "definition_source": ".agents/skills/01-intake/ingest/references/taxonomy.md §类型总览 第 127–137 行",
+      "mechanical_source": "scripts/audit_repo.py BASE_UNIT_TYPES / TYPE_DIR_MAP"
+    },
+    {
+      "type": "procedure",
+      "directory": "procedures",
+      "role_registry": "可操作知识/流程/工艺",
+      "role_registry_source": "01-domain/taxonomy-registry.md §二 表格",
+      "definition_taxonomy": "可被执行/复用/传授的操作性知识（工艺/方法/流程）",
+      "definition_source": ".agents/skills/01-intake/ingest/references/taxonomy.md §类型总览 第 127–137 行",
+      "mechanical_source": "scripts/audit_repo.py BASE_UNIT_TYPES / TYPE_DIR_MAP"
+    },
+    {
+      "type": "event",
+      "directory": "events",
+      "role_registry": "单一历史发生项",
+      "role_registry_source": "01-domain/taxonomy-registry.md §二 表格",
+      "definition_taxonomy": "特定时间/地点/参与者的历史发生项",
+      "definition_source": ".agents/skills/01-intake/ingest/references/taxonomy.md §类型总览 第 127–137 行",
+      "mechanical_source": "scripts/audit_repo.py BASE_UNIT_TYPES / TYPE_DIR_MAP"
+    }
+  ],
+  "directory_map": {
+    "persons": "person",
+    "institutions": "institution",
+    "places": "place",
+    "works": "work",
+    "publications": "publication",
+    "terms": "term",
+    "procedures": "procedure",
+    "events": "event",
+    "concepts": "[DEPRECATED] concept",
+    "techniques": "[DEPRECATED] technique",
+    "cases": "[DEPRECATED] case",
+    "ideas": "[DEPRECATED] idea"
+  },
+  "frontmatter": {
+    "required": {
+      "fields": [
+        "title",
+        "name_en",
+        "type",
+        "sources",
+        "created",
+        "updated",
+        "confidence",
+        "consensus",
+        "source_count",
+        "last_verified",
+        "review_due",
+        "version"
+      ],
+      "source": "scripts/audit_repo.py REQUIRED_FIELDS / .agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md §一"
+    },
+    "required_matches_document": true,
+    "recommended": {
+      "fields": [
+        "sub_type",
+        "tags",
+        "evidence_status"
+      ],
+      "source": "scripts/audit_repo.py RECOMMENDED_FIELDS"
+    },
+    "conditional": {
+      "verification_level": "required when consensus != tentative",
+      "source": ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md §一"
+    },
+    "optional_groups": {
+      "fields": [
+        "sub_type",
+        "tags",
+        "disambiguation",
+        "doc_id",
+        "name_original",
+        "language_original",
+        "script_original",
+        "name_latinized",
+        "name_ascii",
+        "name_zh",
+        "aliases",
+        "authority_sources",
+        "translation_status",
+        "translation_note",
+        "evidence_status",
+        "verification_level",
+        "verification_methods",
+        "primary_domain",
+        "secondary_domains",
+        "primary_dimension",
+        "secondary_dimensions",
+        "primary_theme",
+        "secondary_themes",
+        "role_in_theme",
+        "topic_memberships",
+        "hierarchy_scope_note",
+        "relations",
+        "weak_associations",
+        "related",
+        "conflicts"
+      ],
+      "source": ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md §二",
+      "rule": "only write when real content exists; no empty placeholders"
+    },
+    "type_specific": {
+      "field_contract": {
+        "fields": {
+          "person": [
+            "birth_death",
+            "nationality",
+            "occupation",
+            "contribution_scope",
+            "representative_works",
+            "associated_institutions"
+          ],
+          "institution": [
+            "official_name",
+            "institution_type",
+            "location",
+            "active_period",
+            "parent_institution",
+            "collections"
+          ],
+          "place": [
+            "modern_name",
+            "historical_names",
+            "coordinates",
+            "spatial_scope",
+            "administrative_context",
+            "related_events"
+          ],
+          "work": [
+            "title_original",
+            "creator",
+            "year",
+            "medium",
+            "format",
+            "collection",
+            "image_assets",
+            "visual_features"
+          ],
+          "publication": [
+            "title_original",
+            "author",
+            "publication_year",
+            "publisher",
+            "doi",
+            "isbn",
+            "worldcat",
+            "archive_url",
+            "edition"
+          ],
+          "term": [
+            "term_original",
+            "term_zh",
+            "definition",
+            "scope_note",
+            "broader_terms",
+            "narrower_terms",
+            "related_terms"
+          ],
+          "procedure": [
+            "action_name",
+            "steps",
+            "inputs",
+            "outputs",
+            "constraints",
+            "example_works",
+            "historical_context"
+          ],
+          "event": [
+            "date",
+            "location",
+            "participants",
+            "cause",
+            "result",
+            "associated_works",
+            "source_basis"
+          ]
+        },
+        "source": ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md §五",
+        "authority_for": "KU field and storage"
+      },
+      "body_template": {
+        "fields": {
+          "person": [
+            "name_original",
+            "language_original",
+            "name_zh",
+            "birth_death",
+            "occupation",
+            "nationality",
+            "contribution_scope",
+            "representative_works",
+            "authority_sources"
+          ],
+          "institution": [
+            "official_name",
+            "institution_type",
+            "location",
+            "active_period",
+            "parent_institution",
+            "collections",
+            "publishing_roles"
+          ],
+          "place": [
+            "modern_name",
+            "historical_names",
+            "coordinates",
+            "spatial_scope",
+            "administrative_context",
+            "related_events"
+          ],
+          "work": [
+            "title_original",
+            "creator",
+            "year",
+            "medium",
+            "format",
+            "collection",
+            "image_assets",
+            "visual_features"
+          ],
+          "publication": [
+            "title_original",
+            "author",
+            "publication_year",
+            "publisher",
+            "doi",
+            "isbn",
+            "worldcat",
+            "archive_url",
+            "edition"
+          ],
+          "term": [
+            "term_original",
+            "term_zh",
+            "definition",
+            "scope_note",
+            "broader_terms",
+            "narrower_terms",
+            "related_terms",
+            "academic_translation_status"
+          ],
+          "procedure": [
+            "action_name",
+            "steps",
+            "inputs",
+            "outputs",
+            "constraints",
+            "example_works",
+            "historical_context"
+          ],
+          "event": [
+            "date",
+            "location",
+            "participants",
+            "cause",
+            "result",
+            "associated_works",
+            "source_basis"
+          ]
+        },
+        "source": ".agents/skills/01-intake/ingest/references/body-template.md §三"
+      },
+      "taxonomy_examples": {
+        "fields": {
+          "person": [
+            "sub_type",
+            "name_en",
+            "birth_death",
+            "nationality",
+            "period",
+            "domain",
+            "major_contributions",
+            "key_works",
+            "key_publications",
+            "influences",
+            "influenced_by"
+          ],
+          "institution": [
+            "sub_type",
+            "name_en",
+            "name_original",
+            "language_original",
+            "name_zh",
+            "location",
+            "period_active",
+            "associated_persons",
+            "associated_works",
+            "associated_publications"
+          ],
+          "term": [
+            "sub_type",
+            "name_en",
+            "term_original",
+            "term_original_language",
+            "term_zh",
+            "academic_translation_status",
+            "proposed_by",
+            "definition",
+            "domain",
+            "related_terms"
+          ],
+          "procedure": [
+            "sub_type",
+            "name_en",
+            "period_developed",
+            "developed_by",
+            "materials_used",
+            "process_steps",
+            "significance",
+            "predecessor_procedures",
+            "successor_procedures"
+          ],
+          "event": [
+            "sub_type",
+            "name_en",
+            "date_range",
+            "location",
+            "key_participants",
+            "cause",
+            "process",
+            "outcome"
+          ],
+          "work": [
+            "name_en",
+            "creator",
+            "date",
+            "material_medium",
+            "dimensions",
+            "current_location",
+            "cultural_context",
+            "academic_significance",
+            "design_analysis"
+          ],
+          "publication": [
+            "sub_type",
+            "name_en",
+            "author",
+            "year",
+            "publisher",
+            "language",
+            "doi",
+            "isbn",
+            "journal",
+            "volume_issue",
+            "pages",
+            "core_arguments",
+            "methodology",
+            "key_concepts_introduced",
+            "impact",
+            "citation_count",
+            "related_ku",
+            "apa_citation",
+            "chicago_citation"
+          ],
+          "place": [
+            "sub_type",
+            "name_en",
+            "location_coords",
+            "period_active",
+            "associated_persons",
+            "associated_cases",
+            "academic_significance"
+          ]
+        },
+        "source": ".agents/skills/01-intake/ingest/references/taxonomy.md §各类型"
+      },
+      "differences": {
+        "person": {
+          "field_contract_only": [
+            "associated_institutions"
+          ],
+          "body_template_only": [
+            "authority_sources",
+            "language_original",
+            "name_original",
+            "name_zh"
+          ],
+          "taxonomy_example_only": [
+            "domain",
+            "influenced_by",
+            "influences",
+            "key_publications",
+            "key_works",
+            "major_contributions",
+            "name_en",
+            "period",
+            "sub_type"
+          ],
+          "shared_by_all_three": [
+            "birth_death",
+            "nationality"
+          ]
+        },
+        "institution": {
+          "field_contract_only": [],
+          "body_template_only": [
+            "publishing_roles"
+          ],
+          "taxonomy_example_only": [
+            "associated_persons",
+            "associated_publications",
+            "associated_works",
+            "language_original",
+            "name_en",
+            "name_original",
+            "name_zh",
+            "period_active",
+            "sub_type"
+          ],
+          "shared_by_all_three": [
+            "location"
+          ]
+        },
+        "place": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "academic_significance",
+            "associated_cases",
+            "associated_persons",
+            "location_coords",
+            "name_en",
+            "period_active",
+            "sub_type"
+          ],
+          "shared_by_all_three": []
+        },
+        "work": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "academic_significance",
+            "cultural_context",
+            "current_location",
+            "date",
+            "design_analysis",
+            "dimensions",
+            "material_medium",
+            "name_en"
+          ],
+          "shared_by_all_three": [
+            "creator"
+          ]
+        },
+        "publication": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "apa_citation",
+            "chicago_citation",
+            "citation_count",
+            "core_arguments",
+            "impact",
+            "journal",
+            "key_concepts_introduced",
+            "language",
+            "methodology",
+            "name_en",
+            "pages",
+            "related_ku",
+            "sub_type",
+            "volume_issue",
+            "year"
+          ],
+          "shared_by_all_three": [
+            "author",
+            "doi",
+            "isbn",
+            "publisher"
+          ]
+        },
+        "term": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "domain",
+            "name_en",
+            "proposed_by",
+            "sub_type",
+            "term_original_language"
+          ],
+          "shared_by_all_three": [
+            "definition",
+            "related_terms",
+            "term_original",
+            "term_zh"
+          ]
+        },
+        "procedure": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "developed_by",
+            "materials_used",
+            "name_en",
+            "period_developed",
+            "predecessor_procedures",
+            "process_steps",
+            "significance",
+            "sub_type",
+            "successor_procedures"
+          ],
+          "shared_by_all_three": []
+        },
+        "event": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "date_range",
+            "key_participants",
+            "name_en",
+            "outcome",
+            "process",
+            "sub_type"
+          ],
+          "shared_by_all_three": [
+            "cause",
+            "location"
+          ]
+        }
+      }
+    },
+    "sub_type_vocab": {
+      "values": {
+        "person": [
+          "designer",
+          "scholar",
+          "artist",
+          "engineer",
+          "architect",
+          "philosopher",
+          "explorer",
+          "other"
+        ],
+        "institution": [
+          "museum",
+          "library",
+          "archive",
+          "school",
+          "university",
+          "publisher",
+          "newspaper",
+          "research_institute",
+          "government_agency",
+          "other"
+        ],
+        "term": [
+          "concept_name",
+          "design_principle",
+          "theoretical_framework",
+          "methodology",
+          "classification",
+          "other"
+        ],
+        "procedure": [
+          "manufacturing",
+          "design_method",
+          "process",
+          "workflow",
+          "analytical_method",
+          "other"
+        ],
+        "event": [
+          "historical_occurrence",
+          "movement",
+          "exhibition",
+          "discovery",
+          "experiment",
+          "other"
+        ],
+        "publication": [
+          "monograph",
+          "journal_article",
+          "manifesto",
+          "report",
+          "textbook",
+          "edited_volume"
+        ],
+        "place": [
+          "archaeological_site",
+          "design_institution",
+          "city",
+          "geographical_region",
+          "museum",
+          "school"
+        ]
+      },
+      "source": ".agents/skills/01-intake/ingest/references/taxonomy.md §各类型"
+    },
+    "enums": {
+      "type": {
+        "values": [
+          "person",
+          "institution",
+          "place",
+          "work",
+          "publication",
+          "term",
+          "procedure",
+          "event"
+        ],
+        "source": ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md §一"
+      },
+      "confidence": {
+        "values": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "source": "scripts/audit_repo.py VALID_CONFIDENCE",
+        "mechanically_checked": true
+      },
+      "consensus": {
+        "values": [
+          "confirmed",
+          "disputed",
+          "tentative"
+        ],
+        "source": "scripts/audit_repo.py VALID_CONSENSUS",
+        "mechanically_checked": true
+      },
+      "evidence_status": {
+        "values": [
+          "unverified",
+          "source_backed",
+          "partially_verified",
+          "externally_verified",
+          "model_supported"
+        ],
+        "source": ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md §二",
+        "mechanically_checked": false
+      },
+      "verification_level": {
+        "values": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5",
+          "L6",
+          "L7"
+        ],
+        "source": ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md §二",
+        "mechanically_checked": false
+      }
+    },
+    "sources_structure": {
+      "source": ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md §三 / .agents/skills/01-intake/ingest/references/citation.md",
+      "note": "source_count must equal de-duplicated bound sources; no fabricated source_file paths"
+    },
+    "initial_status": {
+      "confidence": "medium",
+      "consensus": "tentative",
+      "evidence_status": "source_backed",
+      "source": ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md §七"
+    }
+  },
+  "boundaries": {
+    "structure_nodes": {
+      "values": [
+        "domains",
+        "dimensions",
+        "themes",
+        "topics"
+      ],
+      "source": "scripts/audit_repo.py STRUCTURE_DIRS / 01-domain/taxonomy-registry.md §三"
+    },
+    "cluster": "discovery candidate, not a structure node",
+    "claim": "Assertion & Evidence layer, stored in 04-knowledge/quality/claim-registry.yml",
+    "deprecated_directories": {
+      "values": [
+        "concepts",
+        "techniques",
+        "cases",
+        "ideas"
+      ],
+      "source": "scripts/audit_repo.py DEPRECATED_DIRS"
+    },
+    "deprecated_type_mapping_registry": [
+      {
+        "old": "旧 type",
+        "new": "新 type | 迁移日期",
+        "source": "01-domain/taxonomy-registry.md §五"
+      },
+      {
+        "old": "concept",
+        "new": "`term` | 2026-05-08",
+        "source": "01-domain/taxonomy-registry.md §五"
+      },
+      {
+        "old": "technique",
+        "new": "`procedure` 或 `term` | 2026-05-08",
+        "source": "01-domain/taxonomy-registry.md §五"
+      },
+      {
+        "old": "case",
+        "new": "`event` 或 `topic`（structure node） | 2026-05-08",
+        "source": "01-domain/taxonomy-registry.md §五"
+      },
+      {
+        "old": "idea",
+        "new": "`claim-registry.yml` 或 `term` | 2026-05-08",
+        "source": "01-domain/taxonomy-registry.md §五"
+      },
+      {
+        "old": "theme",
+        "new": "structure node（非 knowledge unit） | 2026-05-08",
+        "source": "01-domain/taxonomy-registry.md §五"
+      },
+      {
+        "old": "conflict",
+        "new": "frontmatter `conflicts` 字段或 quality/ | 2026-05-08",
+        "source": "01-domain/taxonomy-registry.md §五"
+      }
+    ],
+    "deprecated_type_mapping_taxonomy": []
+  },
+  "naming": {
+    "source": ".agents/skills/01-intake/ingest/references/taxonomy.md §文件命名规范 / 01-domain/naming-conventions.md",
+    "rules_excerpt": [
+      "1. 禁止使用 doc-id 前缀",
+      "❌ 2019-rendgen-charles-joseph-minard.md",
+      "✅ charles-joseph-minard.md",
+      "2. 禁止在 publications 目录使用 -publication 后缀",
+      "❌ hooke-micrographia-publication.md",
+      "✅ hooke-micrographia.md",
+      "3. 禁止使用中文拼音",
+      "❌ zhongguo.md、RendgenSandra.md",
+      "4. 禁止使用空格（用短横线 - 代替）",
+      "❌ Charles Joseph Minard.md",
+      "✅ charles-joseph-minard.md",
+      "5. 禁止使用特殊字符（只允许 a-z、0-9、连字符 -）",
+      "❌ 亚伯拉罕·林肯.md、data-vis.md",
+      "6. 禁止 type 值使用复数形式",
+      "❌ type: persons / works / techniques",
+      "✅ type: person / work / procedure",
+      "7. 禁止在 works 目录的文件名中包含 -work/-product 后缀",
+      "8. 禁止在 procedures 目录的文件名中包含 -procedure/-method 后缀",
+      "9. 禁止在 places 目录的文件名中包含 -place/-location 后缀",
+      "✅ minard-napoleon-march-1869.md",
+      "✅ nightingale-rose-diagram-1858.md",
+      "✅ cholera-epidemics-coverage-1849-1854.md",
+      "✅ graphic-method.md（无具体年代）",
+      "✅ forma-urbis-romae.md（古代作品无确切日期）"
+    ]
+  },
+  "body_template": {
+    "sections": [
+      "## 描述",
+      "## 定义",
+      "## 核心内容",
+      "## 在层级体系中的位置",
+      "## 相关知识元",
+      "## 验证状态",
+      "## 参考文献"
+    ],
+    "source": ".agents/skills/01-intake/ingest/references/body-template.md §一",
+    "minimum_section_count": 6,
+    "first_section_rule": "one_of",
+    "first_section_alternatives": [
+      "## 描述",
+      "## 定义"
+    ],
+    "note": "sections is the union of allowed headings, not a list of parallel mandatory sections; item 1 of the source numbered list is an either/or choice"
+  },
+  "hierarchy": {
+    "fields": [
+      "primary_domain",
+      "secondary_domains",
+      "primary_dimension",
+      "secondary_dimensions",
+      "primary_theme",
+      "secondary_themes",
+      "role_in_theme",
+      "topic_memberships",
+      "hierarchy_scope_note"
+    ],
+    "role_vocab": [
+      "term_anchor",
+      "representative_work",
+      "key_person",
+      "key_institution",
+      "geographical_context",
+      "source_publication",
+      "procedure",
+      "evidence_event",
+      "historical_context",
+      "counterexample",
+      "boundary_case",
+      "supporting_source",
+      "contested_claim"
+    ],
+    "source": ".agents/skills/01-intake/ingest/references/hierarchy-field.md §二 / §四",
+    "current_values": "pending_source",
+    "note": "real values require a real domain definition and real sources; not filled in this step"
+  },
+  "relations": {
+    "controlled_vocabulary": [
+      "associated_institution",
+      "associated_person",
+      "associated_work",
+      "author_of",
+      "authored_by",
+      "challenged_by",
+      "challenges_claim",
+      "cited_by",
+      "cites",
+      "commentary_by",
+      "commentator_on",
+      "commissioned_by",
+      "commissioner_of",
+      "compiled_by",
+      "compiler_of",
+      "contains",
+      "contributed_by",
+      "contributor_to",
+      "created_by",
+      "creator_of",
+      "derived_from",
+      "disambiguates",
+      "exemplified_by",
+      "has_subject",
+      "host_of",
+      "hosted_by",
+      "illustrated_by",
+      "illustrator_of",
+      "includes_unit",
+      "influenced",
+      "influenced_by",
+      "instantiates",
+      "introduced_by",
+      "introducer_of",
+      "located_at",
+      "location_of",
+      "member_of",
+      "merged_into",
+      "name_authority_for",
+      "occurred_at",
+      "operated_by",
+      "operates",
+      "operationalized_by",
+      "operationalizes",
+      "part_of",
+      "popularized_by",
+      "popularizer_of",
+      "predecessor_of",
+      "procedure_used_by",
+      "published_by",
+      "publisher_of",
+      "renamed_from",
+      "replaces",
+      "same_as",
+      "scene_of",
+      "source_of",
+      "subject_of",
+      "successor_of",
+      "supported_by",
+      "supports_claim",
+      "text_author_of",
+      "text_authored_by",
+      "translation_of",
+      "uses_procedure",
+      "variant_of",
+      "visualized_in",
+      "visualizes"
+    ],
+    "legacy_generic_types": [
+      "involves_person",
+      "relates_to_event",
+      "relates_to_publication",
+      "relates_to_term",
+      "relates_to_work",
+      "related_to"
+    ],
+    "inverse": {
+      "author_of": "authored_by",
+      "authored_by": "author_of",
+      "challenged_by": "challenges_claim",
+      "challenges_claim": "challenged_by",
+      "cited_by": "cites",
+      "cites": "cited_by",
+      "commentary_by": "commentator_on",
+      "commentator_on": "commentary_by",
+      "commissioned_by": "commissioner_of",
+      "commissioner_of": "commissioned_by",
+      "compiled_by": "compiler_of",
+      "compiler_of": "compiled_by",
+      "contains": "member_of",
+      "contributed_by": "contributor_to",
+      "contributor_to": "contributed_by",
+      "created_by": "creator_of",
+      "creator_of": "created_by",
+      "derived_from": "source_of",
+      "exemplified_by": "instantiates",
+      "has_subject": "subject_of",
+      "host_of": "hosted_by",
+      "hosted_by": "host_of",
+      "illustrated_by": "illustrator_of",
+      "illustrator_of": "illustrated_by",
+      "includes_unit": "member_of",
+      "influenced": "influenced_by",
+      "influenced_by": "influenced",
+      "instantiates": "exemplified_by",
+      "introduced_by": "introducer_of",
+      "introducer_of": "introduced_by",
+      "located_at": "location_of",
+      "location_of": "located_at",
+      "member_of": "contains",
+      "occurred_at": "scene_of",
+      "operated_by": "operates",
+      "operates": "operated_by",
+      "operationalized_by": "operationalizes",
+      "operationalizes": "operationalized_by",
+      "part_of": "contains",
+      "popularized_by": "popularizer_of",
+      "popularizer_of": "popularized_by",
+      "predecessor_of": "successor_of",
+      "procedure_used_by": "uses_procedure",
+      "published_by": "publisher_of",
+      "publisher_of": "published_by",
+      "scene_of": "occurred_at",
+      "source_of": "derived_from",
+      "subject_of": "has_subject",
+      "successor_of": "predecessor_of",
+      "supported_by": "supports_claim",
+      "supports_claim": "supported_by",
+      "text_author_of": "text_authored_by",
+      "text_authored_by": "text_author_of",
+      "uses_procedure": "procedure_used_by",
+      "visualized_in": "visualizes",
+      "visualizes": "visualized_in"
+    },
+    "source": ".agents/skills/01-intake/ingest/references/relation-types.yml / .agents/skills/01-intake/ingest/references/relation-types.md"
+  },
+  "state_honesty": {
+    "uncertainty_markers": [
+      "needs_evidence",
+      "weak_inference",
+      "source_backed_only",
+      "external_not_found",
+      "model_supported",
+      "unresolved",
+      "deferred",
+      "tentative"
+    ],
+    "source": ".agents/guards/state-honesty.md §一",
+    "rule": "script check passing is not knowledge confirmation"
+  },
+  "source_project_leftovers_to_strip": [
+    {
+      "marker": "信息可视化史与信息图表史",
+      "file": "01-domain/index.md",
+      "line": 7,
+      "excerpt": "- **领域名称**：信息可视化史与信息图表史"
+    },
+    {
+      "marker": "信息可视化史与信息图表史",
+      "file": "01-domain/workflow-overrides.md",
+      "line": 3,
+      "excerpt": "本文件只保存“信息可视化史与信息图表史”实例的领域级覆盖规则。通用 workflow、编码执行、system-upgrade 与 Git 规则分别由 `.agents/pipeline.md`、相关 Skill 和治理 reference 定义，不在这里复制。"
+    },
+    {
+      "marker": "信息可视化的历史与理论",
+      "file": "01-domain/domain-registry.md",
+      "line": 3,
+      "excerpt": "Domain 是五级主干的 Level 1，总结一套能够独立提出问题、组织分析维度并持续吸收来源的研究领域。当前只 materialize “信息可视化的历史与理论”，但数量不是永久上限。"
+    },
+    {
+      "marker": "信息可视化的历史与理论",
+      "file": "01-domain/domain-registry.md",
+      "line": 40,
+      "excerpt": "| `information-visualization-history-and-theory` | 信息可视化的历史与理论 | active |"
+    },
+    {
+      "marker": "信息可视化的历史与理论",
+      "file": "01-domain/workflow-overrides.md",
+      "line": 9,
+      "excerpt": "3. 当前 Level 1 是“信息可视化的历史与理论”；A–E 是 Level 2 维度，不是五个 domain。"
+    },
+    {
+      "marker": "information-visualization-history-and-theory",
+      "file": "01-domain/domain-registry.md",
+      "line": 40,
+      "excerpt": "| `information-visualization-history-and-theory` | 信息可视化的历史与理论 | active |"
+    },
+    {
+      "marker": "information-visualization-history-and-theory",
+      "file": ".agents/skills/01-intake/ingest/references/hierarchy-field.md",
+      "line": 20,
+      "excerpt": "primary_domain: information-visualization-history-and-theory"
+    },
+    {
+      "marker": "information-visualization-history-and-theory",
+      "file": ".agents/skills/01-intake/ingest/references/hierarchy-field.md",
+      "line": 55,
+      "excerpt": "primary_domain: information-visualization-history-and-theory"
+    },
+    {
+      "marker": "A–E 五维度",
+      "file": "01-domain/taxonomy-registry.md",
+      "line": 31,
+      "excerpt": "| `structure/dimensions/` | `dimension` | Level 2 分析维度 | 当前 A–E 五维度 |"
+    },
+    {
+      "marker": "A-E 五维度",
+      "file": ".agents/skills/01-intake/ingest/references/distillation-system-contract.md",
+      "line": 23,
+      "excerpt": "5. A-E 五维度、33 个稳定 Theme 代码、8 类 KU 与 4 类 structure node 不因摄入工具变化而被改写；Topic 数和实时 KU 数以现行结构与 health 快照为准。"
+    },
+    {
+      "marker": "33 个稳定 Theme",
+      "file": ".agents/skills/01-intake/ingest/references/distillation-system-contract.md",
+      "line": 23,
+      "excerpt": "5. A-E 五维度、33 个稳定 Theme 代码、8 类 KU 与 4 类 structure node 不因摄入工具变化而被改写；Topic 数和实时 KU 数以现行结构与 health 快照为准。"
+    },
+    {
+      "marker": "1,285",
+      "file": "01-domain/dimension-registry.md",
+      "line": 7,
+      "excerpt": "1. **当前稳定，不代表永久固定**：5 个维度通过 2026-07-16 的 1,285 KU 重评，不是系统上限；实时 KU 数量以 health 快照为准。"
+    },
+    {
+      "marker": "1,285",
+      "file": "01-domain/dimension-registry.md",
+      "line": 48,
+      "excerpt": "2026-07-16 的重评样本包含 1,285 个知识元，5 个核心维度仍可解释该样本；暂不新增第 6 维。该数字是历史评估基线，不是实时库存。2026-05-10 以来新增对象主要落入既有的历史实践、视觉编码、新闻制度、身体图像与管理可视化边界，未形成至少 5 个无法自然归类的 KU。需要重点观察："
+    },
+    {
+      "marker": "1,285",
+      "file": "01-domain/dimension-registry.md",
+      "line": 58,
+      "excerpt": "- 2026-07-16：基于 1,285 个 KU 执行 v6.1 重评；5 个维度继续有效，历史 KU 层级字段挂载转入显式语义队列。"
+    },
+    {
+      "marker": "v7.1",
+      "file": "01-domain/index.md",
+      "line": 10,
+      "excerpt": "- **当前 hierarchy**：v7.1"
+    },
+    {
+      "marker": "B.7",
+      "file": ".agents/skills/01-intake/ingest/references/hierarchy-field.md",
+      "line": 24,
+      "excerpt": "primary_theme: B.7"
+    },
+    {
+      "marker": "B.7",
+      "file": ".agents/skills/01-intake/ingest/references/hierarchy-field.md",
+      "line": 32,
+      "excerpt": "hierarchy_scope_note: \"B.7 提供主导航；该 KU 仍可在其他 Topic 中承担不同角色。\""
+    },
+    {
+      "marker": "B.7",
+      "file": ".agents/skills/01-intake/ingest/references/hierarchy-field.md",
+      "line": 45,
+      "excerpt": "| `primary_theme` | string | Level 3 Theme code，例如 `B.7` |"
+    },
+    {
+      "marker": "B.7",
+      "file": ".agents/skills/01-intake/ingest/references/hierarchy-field.md",
+      "line": 57,
+      "excerpt": "parent_theme: B.7"
+    },
+    {
+      "marker": "C:\\Users\\001\\.cache",
+      "file": "01-domain/index.md",
+      "line": 45,
+      "excerpt": "C:\\Users\\001\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe scripts\\audit_repo.py"
+    }
+  ],
+  "source_system_inconsistencies": [
+    {
+      "id": "structure-node-count",
+      "detail": "taxonomy.md 类型总览写 Structure Nodes（5 类，含 Cluster）；taxonomy-registry.md 写 4 类；audit_repo.py STRUCTURE_DIRS 为 4 类；AGENTS.md 第 74 条明确 Cluster 不是 structure node。",
+      "sources": [
+        ".agents/skills/01-intake/ingest/references/taxonomy.md §类型总览",
+        "01-domain/taxonomy-registry.md §三",
+        "scripts/audit_repo.py STRUCTURE_DIRS",
+        "AGENTS.md §三 第 18 条"
+      ],
+      "resolution": "按 AGENTS.md 与机械审计采用 4 类；不替源系统改写 taxonomy.md。"
+    },
+    {
+      "id": "empty-migration-map",
+      "detail": "taxonomy-migration-map.json 实际为 status=not_initialized / total_entries=0 / entries=[]，但 taxonomy-registry.md 与 taxonomy.md 均声称『完整映射见该文件』。",
+      "sources": [
+        "06-runtime/governance/taxonomy-migration-map.json",
+        "01-domain/taxonomy-registry.md §五",
+        ".agents/skills/01-intake/ingest/references/taxonomy.md §废弃类型映射"
+      ],
+      "resolution": "如实记录为空；本次不生成任何映射条目，留待有真实迁移需求时再建。"
+    },
+    {
+      "id": "type-specific-field-naming",
+      "detail": "三份契约的类型专有字段并不完全一致（如 active_period / period_active、coordinates / location_coords、date / date_range）。",
+      "sources": [
+        ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md §五",
+        ".agents/skills/01-intake/ingest/references/body-template.md §三",
+        ".agents/skills/01-intake/ingest/references/taxonomy.md §各类型"
+      ],
+      "resolution": "三套并列保留并标注差异；按 AGENTS.md 规则分发表，字段与存储以 knowledge-unit-field-contract.md 为准。",
+      "per_type": {
+        "person": {
+          "field_contract_only": [
+            "associated_institutions"
+          ],
+          "body_template_only": [
+            "authority_sources",
+            "language_original",
+            "name_original",
+            "name_zh"
+          ],
+          "taxonomy_example_only": [
+            "domain",
+            "influenced_by",
+            "influences",
+            "key_publications",
+            "key_works",
+            "major_contributions",
+            "name_en",
+            "period",
+            "sub_type"
+          ],
+          "shared_by_all_three": [
+            "birth_death",
+            "nationality"
+          ]
+        },
+        "institution": {
+          "field_contract_only": [],
+          "body_template_only": [
+            "publishing_roles"
+          ],
+          "taxonomy_example_only": [
+            "associated_persons",
+            "associated_publications",
+            "associated_works",
+            "language_original",
+            "name_en",
+            "name_original",
+            "name_zh",
+            "period_active",
+            "sub_type"
+          ],
+          "shared_by_all_three": [
+            "location"
+          ]
+        },
+        "place": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "academic_significance",
+            "associated_cases",
+            "associated_persons",
+            "location_coords",
+            "name_en",
+            "period_active",
+            "sub_type"
+          ],
+          "shared_by_all_three": []
+        },
+        "work": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "academic_significance",
+            "cultural_context",
+            "current_location",
+            "date",
+            "design_analysis",
+            "dimensions",
+            "material_medium",
+            "name_en"
+          ],
+          "shared_by_all_three": [
+            "creator"
+          ]
+        },
+        "publication": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "apa_citation",
+            "chicago_citation",
+            "citation_count",
+            "core_arguments",
+            "impact",
+            "journal",
+            "key_concepts_introduced",
+            "language",
+            "methodology",
+            "name_en",
+            "pages",
+            "related_ku",
+            "sub_type",
+            "volume_issue",
+            "year"
+          ],
+          "shared_by_all_three": [
+            "author",
+            "doi",
+            "isbn",
+            "publisher"
+          ]
+        },
+        "term": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "domain",
+            "name_en",
+            "proposed_by",
+            "sub_type",
+            "term_original_language"
+          ],
+          "shared_by_all_three": [
+            "definition",
+            "related_terms",
+            "term_original",
+            "term_zh"
+          ]
+        },
+        "procedure": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "developed_by",
+            "materials_used",
+            "name_en",
+            "period_developed",
+            "predecessor_procedures",
+            "process_steps",
+            "significance",
+            "sub_type",
+            "successor_procedures"
+          ],
+          "shared_by_all_three": []
+        },
+        "event": {
+          "field_contract_only": [],
+          "body_template_only": [],
+          "taxonomy_example_only": [
+            "date_range",
+            "key_participants",
+            "name_en",
+            "outcome",
+            "process",
+            "sub_type"
+          ],
+          "shared_by_all_three": [
+            "cause",
+            "location"
+          ]
+        }
+      }
+    },
+    {
+      "id": "authority-chain-tension",
+      "detail": "AGENTS.md §五 执行优先级把 01-domain/taxonomy-registry.md 排第 2、references/*.md 排第 8；但 §四 规则分发表把『KU 字段与存储』指向 knowledge-unit-field-contract.md、把『taxonomy』指向 taxonomy.md。",
+      "sources": [
+        "AGENTS.md §四 规则分发表",
+        "AGENTS.md §五 执行优先级"
+      ],
+      "resolution": "按主题分工理解（类型体系 / 字段存储各有权威），此处不替源系统裁决。"
+    }
+  ],
+  "empty_quality_tables": {
+    "claim-registry.yml": "# 新项目断言表；尚无断言。\n[]",
+    "relation-index.yml": "# 新项目空关系投影；使用 build_relation_index.py 重建。\n[]"
+  },
+  "migration_map_actual_state": {
+    "status": "not_initialized",
+    "total_entries": 0,
+    "entries": []
+  },
+  "pending_for_step_3": [
+    "domain name and boundary",
+    "dimension / theme / topic codes",
+    "real design-history chapter sources",
+    "candidate-driven type changes"
+  ],
+  "knowledge_unit_instances": [],
+  "provenance": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 9864,
+      "sha256": "490164d611ceec91d09ff24c9dd88b7b49f907a1693bb39c278490ad84eb1a46"
+    },
+    {
+      "path": "01-domain/index.md",
+      "bytes": 2895,
+      "sha256": "8958f7ac832b8d82cbd0ec295020c0c2d99c2ed0f04b813abbbe876ab535d9c8"
+    },
+    {
+      "path": "01-domain/taxonomy-registry.md",
+      "bytes": 3061,
+      "sha256": "cae17ad3e05129dff77d05b1b6ded56cc0054752a44dfd6ee859d9d8975250b7"
+    },
+    {
+      "path": "01-domain/domain-registry.md",
+      "bytes": 1637,
+      "sha256": "c0d8859ffa190948d48f4849b37b747c0348b005cc34da39df87f45f01b6b37d"
+    },
+    {
+      "path": "01-domain/dimension-registry.md",
+      "bytes": 4178,
+      "sha256": "f731a510b16b84b7e3e60482596972cd67e3c2ebd7aee13d4ce576926eb0b4c5"
+    },
+    {
+      "path": "01-domain/workflow-overrides.md",
+      "bytes": 2419,
+      "sha256": "6d415aff84e65446edf8d36254705d7ebc0f80180fd5834770f1b6a692f37798"
+    },
+    {
+      "path": "01-domain/naming-conventions.md",
+      "bytes": 2687,
+      "sha256": "86118ff92fceff1155431056552bfc4b2d2029ecd07e9c0d7575b7b30c2c4ac7"
+    },
+    {
+      "path": ".agents/guards/state-honesty.md",
+      "bytes": 1893,
+      "sha256": "0672e5822c95da0e7bf2e0c50211a9a17ec053b8ab074519ccbabcc981069c24"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/SKILL.md",
+      "bytes": 5976,
+      "sha256": "9d52cb4c9511e2d6de67e89158490a1d5a8db849898f4477e19dd67cccacd41f"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/distillation-system-contract.md",
+      "bytes": 2572,
+      "sha256": "cb9d86a548619facf5ba73fcd72df8393aedf22f6c85def8a368a5a3de9cc26a"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md",
+      "bytes": 6159,
+      "sha256": "021af99136738675e37ac5cba4d0ccf32f8a6aa1c450558a7803ee5506ed9128"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/taxonomy.md",
+      "bytes": 11779,
+      "sha256": "ccf6427569161ba3e1250c63a624c6a625b8e1971c56e95c35c7d7e55efb88cb"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/body-template.md",
+      "bytes": 3508,
+      "sha256": "0bd9114797c0238a4f5a4878f95696764ec7a7e88a141dbd60291bc0a8e248c3"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/hierarchy-field.md",
+      "bytes": 3730,
+      "sha256": "cfc60d29a0de78a3dc55ae801036bd0888ecaa0ef6cd4815209359f15ed87ac5"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/relation-types.md",
+      "bytes": 2430,
+      "sha256": "dbefb183d3f35b33df3bd4e5ee65de8651019843a9e07cf64964e30119a5af7d"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/relation-types.yml",
+      "bytes": 2974,
+      "sha256": "7b97958c53b2f1ef4c72dcf8d37592816802e3634b73ac3801501037065c3f54"
+    },
+    {
+      "path": ".agents/skills/01-intake/ingest/references/citation.md",
+      "bytes": 1237,
+      "sha256": "4e67e0dc3438155639aedbec085a1b4646d360489c7ec429bf2f22e3e4e34296"
+    },
+    {
+      "path": "scripts/audit_repo.py",
+      "bytes": 83642,
+      "sha256": "1f9cebe90cebcd335f925de3f1d8efa4ef8ba79a71cfaea3932256ba9c974bf1"
+    },
+    {
+      "path": "06-runtime/governance/taxonomy-migration-map.json",
+      "bytes": 73,
+      "sha256": "b7243b95c7b825f08ca7be8c43f9c2e2b57f449aafe541779a44dc6566094dba"
+    },
+    {
+      "path": "04-knowledge/quality/claim-registry.yml",
+      "bytes": 42,
+      "sha256": "f85139109274659a0b63783f2c9396e198accf24d866cd9170a68366df0ba9d7"
+    },
+    {
+      "path": "04-knowledge/quality/relation-index.yml",
+      "bytes": 73,
+      "sha256": "5c79b86c2bd46291926641debaefb5bd78e7e96eb8d267f4dac3a6f0b898d1a2"
+    }
+  ]
+}

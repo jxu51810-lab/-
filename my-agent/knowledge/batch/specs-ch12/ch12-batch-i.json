@@ -1,0 +1,1381 @@
+{
+  "batch": "ch12-i",
+  "cards": [
+    {
+      "slug": "germany-industrial-rise",
+      "candidate_id": "germany-industrial-rise-polity",
+      "type": "polity",
+      "title": "德国（1873—1913 年产业崛起）",
+      "name_en": "Germany",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L328",
+      "location": "第12章，`## ·德国`第一段",
+      "sentence_summary": "1873 至 1913 年间德国成长为产业力量，在除法国外的欧洲大陆主要市场占主导；非工业化部分仍存，逾两百万人于传统手工企业。",
+      "description_zh": "源文记「在 1873 至 1913 年间，德国迅速成长为一支产业力量，在除法国外的欧洲大陆各国的所有主要市场上占据主导地位」，同时「尽管德国工厂比欧洲大部分工厂都更为现代，但非工业化部分相对欠发达，有超过两百万德国人继续在传统手工企业中工作」。[S1，L328]",
+      "description_en": "Between 1873 and 1913 Germany grew into an industrial power dominant in all major continental European markets except France, while over two million Germans still worked in traditional craft businesses.",
+      "source_context": "德国段开篇的时代背景：工业化与手工企业并存，构成青年风格与装饰艺术运动的社会条件。",
+      "gaps": "源文未给产业统计口径、市场清单与手工企业的行业分布。",
+      "confidence": "high",
+      "relations_note": "与 `jugendstil`、`friedrich-nietzsche`、`enlightenment-rationalism` 在同段文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_zh",
+          "value": "德国",
+          "span": "L328",
+          "claim": "源文标题与正文。",
+          "scope": "entity_identity_only",
+          "quote": "在 1873 至 1913 年间，德国迅速成长为一支产业力量"
+        },
+        {
+          "name": "active_period",
+          "value": "1873 至 1913 年间",
+          "span": "L328",
+          "claim": "源文给出时段。",
+          "scope": "basic_fact",
+          "quote": "在 1873 至 1913 年间"
+        },
+        {
+          "name": "historical_context",
+          "value": "迅速成长为一支产业力量，在除法国外的欧洲大陆各国的所有主要市场上占据主导地位",
+          "span": "L328",
+          "claim": "源文给出产业地位。",
+          "scope": "source_claim",
+          "quote": "德国迅速成长为一支产业力量，在除法国外的欧洲大陆各国的所有主要市场上占据主导地位"
+        },
+        {
+          "name": "functions",
+          "value": "有超过两百万德国人继续在传统手工企业中工作",
+          "span": "L328",
+          "claim": "源文给出手工部门状况。",
+          "scope": "source_claim",
+          "quote": "有超过两百万德国人继续在传统手工企业中工作"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给产业统计口径、市场清单与手工企业的行业分布",
+          "span": "L328",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "非工业化部分相对欠发达"
+        }
+      ]
+    },
+    {
+      "slug": "enlightenment-rationalism",
+      "candidate_id": "enlightenment-rationalism-term",
+      "type": "term",
+      "title": "启蒙理性主义",
+      "name_en": "Enlightenment rationalism",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L328",
+      "location": "第12章，`## ·德国`第一段",
+      "sentence_summary": "在德国段被尼采哲学挑战的思想传统；源文称其受挑战为青年风格做好了准备。",
+      "description_zh": "源文括注「启蒙理性主义（Enlightenment rationalism）」，称「随着象征主义运动在法国和比利时的发展，启蒙理性主义（Enlightenment rationalism）受到了弗里德里希·尼采（Friedrich Nietzsche）的哲学的挑战」，并指此举「在某种意义上为『青年风格』（Jugendstil）……做好了准备」。[S1，L328]",
+      "description_en": "Enlightenment rationalism, challenged by Nietzsche's philosophy and thereby, in the source's phrasing, preparing the ground for Jugendstil.",
+      "source_context": "与象征主义运动、尼采哲学、青年风格同段出现，是德国段思想转折的一环。",
+      "gaps": "源文未给该主义的定义、代表者与著作。",
+      "confidence": "medium",
+      "relations_note": "与 `friedrich-nietzsche`、`jugendstil` 在同句中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Enlightenment rationalism",
+          "span": "L328",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Enlightenment rationalism"
+        },
+        {
+          "name": "term_zh",
+          "value": "启蒙理性主义",
+          "span": "L328",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "启蒙理性主义（Enlightenment rationalism）"
+        },
+        {
+          "name": "definition",
+          "value": "受到弗里德里希·尼采的哲学的挑战的思想传统",
+          "span": "L328",
+          "claim": "由源文句归纳。",
+          "scope": "basic_fact",
+          "quote": "启蒙理性主义（Enlightenment rationalism）受到了弗里德里希·尼采（Friedrich Nietzsche）的哲学的挑战"
+        },
+        {
+          "name": "historical_context",
+          "value": "随着象征主义运动在法国和比利时的发展而受挑战",
+          "span": "L328",
+          "claim": "源文给出上下文。",
+          "scope": "source_claim",
+          "quote": "随着象征主义运动在法国和比利时的发展"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给该主义的定义、代表者与著作",
+          "span": "L328",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "启蒙理性主义"
+        }
+      ]
+    },
+    {
+      "slug": "friedrich-nietzsche",
+      "candidate_id": "friedrich-nietzsche-person",
+      "type": "person",
+      "title": "弗里德里希·尼采",
+      "name_en": "Friedrich Nietzsche",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L328",
+      "location": "第12章，`## ·德国`第一段",
+      "sentence_summary": "其哲学挑战启蒙理性主义；源文称其对个体的狂热与对中产阶级文化的批评为青年风格做好准备。",
+      "description_zh": "源文括注「弗里德里希·尼采（Friedrich Nietzsche）」，称「他对个体的狂热和对中产阶级文化的批评在某种意义上为『青年风格』（Jugendstil），相当于德国人的新艺术风格（Art Nouveau），做好了准备」。[S1，L328]",
+      "description_en": "Friedrich Nietzsche, whose philosophy challenged Enlightenment rationalism; his cult of the individual and critique of middle-class culture are said to have prepared Jugendstil.",
+      "source_context": "德国段思想背景人物；与 L396 尼采著作《查拉图斯特拉如是说》《看这个人》由因色－沃莱革出版相呼应。",
+      "gaps": "源文未给生卒年、著作清单（L396 另给两部书名，见 J 批）；仅给出哲学立场与设计史定位。",
+      "confidence": "high",
+      "relations_note": "与 `enlightenment-rationalism`、`jugendstil` 在同句中互指；L396 两部著作见 J 批 `also-sprach-zarathustra` / `ecce-homo`；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Friedrich Nietzsche",
+          "span": "L328",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Friedrich Nietzsche"
+        },
+        {
+          "name": "critiques",
+          "value": "他对个体的狂热和对中产阶级文化的批评",
+          "span": "L328",
+          "claim": "源文给出哲学立场。",
+          "scope": "source_claim",
+          "quote": "他对个体的狂热和对中产阶级文化的批评"
+        },
+        {
+          "name": "influences",
+          "value": "在某种意义上为『青年风格』（Jugendstil）做好了准备",
+          "span": "L328",
+          "claim": "源文给出对设计史的影响。",
+          "scope": "interpretive_claim",
+          "quote": "在某种意义上为“青年风格”（Jugendstil），相当于德国人的新艺术风格（Art Nouveau），做好了准备"
+        },
+        {
+          "name": "influenced_by",
+          "value": "与象征主义运动在法国和比利时的发展同段并置",
+          "span": "L328",
+          "claim": "源文给出并置语境，未明言因果。",
+          "scope": "source_claim",
+          "quote": "随着象征主义运动在法国和比利时的发展"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年与完整著作清单",
+          "span": "L328",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "弗里德里希·尼采"
+        }
+      ]
+    },
+    {
+      "slug": "jugendstil",
+      "candidate_id": "jugendstil-term",
+      "type": "term",
+      "title": "青年风格",
+      "name_en": "Jugendstil",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L328、L332",
+      "location": "第12章，`## ·德国`第一段、`## 出版物设计和印刷`第一段",
+      "sentence_summary": "德国的新艺术风格，得名于 1896 年慕尼黑文学杂志《青年》；源文称其相当于德国人的新艺术风格。",
+      "description_zh": "L328 作「『青年风格』（Jugendstil），相当于德国人的新艺术风格（Art Nouveau）」；L332 又记「该运动的名字取自首次出版于1896年的慕尼黑的文学杂志《青年》（Jugend）」。两处并列保留。[S1，L328、L332]",
+      "description_en": "Jugendstil, the German equivalent of Art Nouveau, named after the Munich literary magazine Jugend first published in 1896.",
+      "source_context": "德国段核心术语；与《青年》《潘》两刊、艾克曼/伯恩斯/博科林三体字相互关联。",
+      "gaps": "源文未给该风格的起讫年、地域边界与形式定义。",
+      "confidence": "high",
+      "relations_note": "与 `jugend-magazine`、`pan-magazine`、`eckmann-type`、`friedrich-nietzsche` 在文字中互指；`richard-riemerschmid`（ch10 已建）等为源文列举的参与者；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Jugendstil",
+          "span": "L328",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Jugendstil"
+        },
+        {
+          "name": "term_zh",
+          "value": "青年风格",
+          "span": "L328",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "青年风格"
+        },
+        {
+          "name": "definition",
+          "value": "相当于德国人的新艺术风格（Art Nouveau）",
+          "span": "L328",
+          "claim": "源文给出等同关系。",
+          "scope": "basic_fact",
+          "quote": "相当于德国人的新艺术风格（Art Nouveau）"
+        },
+        {
+          "name": "scope_note",
+          "value": "该运动的名字取自首次出版于1896年的慕尼黑的文学杂志《青年》",
+          "span": "L332",
+          "claim": "源文给出命名来源。",
+          "scope": "source_claim",
+          "quote": "该运动的名字取自首次出版于1896年的慕尼黑的文学杂志《青年》（Jugend）"
+        },
+        {
+          "name": "historical_context",
+          "value": "尼采对个体的狂热和对中产阶级文化的批评在某种意义上为其做好了准备",
+          "span": "L328",
+          "claim": "源文给出思想准备。",
+          "scope": "interpretive_claim",
+          "quote": "在某种意义上为“青年风格”（Jugendstil）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给起讫年、地域边界与形式定义",
+          "span": "L328",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "青年风格"
+        }
+      ]
+    },
+    {
+      "slug": "jugend-magazine",
+      "candidate_id": "jugend-magazine-publication",
+      "type": "publication",
+      "title": "《青年》",
+      "name_en": "Jugend",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L332",
+      "location": "第12章，`## 出版物设计和印刷`第一段",
+      "sentence_summary": "1896 年创于慕尼黑的文学杂志，青年风格得名于它；每期更换封面并允许艺术家设计一致的新报头。",
+      "description_zh": "源文记「该运动的名字取自首次出版于1896年的慕尼黑的文学杂志《青年》（Jugend）」，「该杂志 由艺术家和哲学家乔治·赫斯（George Hirth, 1841—1916年）创办并任编辑」，「杂志将其内容奉献给了艺术和文学中的新动向以及精神性主题，如自然崇拜」，且「《青年》杂志每一期的封面都要更换，它允许艺术家设计一个与封面设计相一致的新报头」。[S1，L332]",
+      "description_en": "Jugend, a Munich literary magazine first published in 1896, which gave Jugendstil its name; each issue changed its cover and allowed an artist to design a matching masthead.",
+      "source_context": "德国出版物设计段的起点；与《潘》《同步画派》同为段内三份刊物。",
+      "gaps": "源文未给出版商、卷期与停刊年；创办与编辑身份按 CC-01 只进关系层，内容层以 editor 记任编辑一事。",
+      "confidence": "high",
+      "relations_note": "创办/编辑乔治·赫斯见 `george-hirth`（ creator 语义归关系层）；主要插图师见各人物卡；`richard-riemerschmid`（ch10 已建）复用；不建内容层边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Jugend",
+          "span": "L332",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Jugend"
+        },
+        {
+          "name": "publication_type",
+          "value": "文学杂志",
+          "span": "L332",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "慕尼黑的文学杂志《青年》（Jugend）"
+        },
+        {
+          "name": "editor",
+          "value": "乔治·赫斯（George Hirth, 1841—1916年）创办并任编辑",
+          "span": "L332",
+          "claim": "源文给出任编辑一事；创办语义归关系层。",
+          "scope": "basic_fact",
+          "quote": "乔治·赫斯（George Hirth, 1841—1916年）创办并任编辑"
+        },
+        {
+          "name": "publication_place",
+          "value": "慕尼黑",
+          "span": "L332",
+          "claim": "源文给出出版地。",
+          "scope": "basic_fact",
+          "quote": "1896年的慕尼黑"
+        },
+        {
+          "name": "publication_year",
+          "value": "1896年",
+          "span": "L332",
+          "claim": "源文给出创刊年。",
+          "scope": "basic_fact",
+          "quote": "首次出版于1896年"
+        },
+        {
+          "name": "contents",
+          "value": "将其内容奉献给了艺术和文学中的新动向以及精神性主题，如自然崇拜",
+          "span": "L332",
+          "claim": "源文给出内容取向。",
+          "scope": "source_claim",
+          "quote": "杂志将其内容奉献给了艺术和文学中的新动向以及精神性主题，如自然崇拜"
+        },
+        {
+          "name": "impact",
+          "value": "每一期的封面都要更换，它允许艺术家设计一个与封面设计相一致的新报头",
+          "span": "L332",
+          "claim": "源文给出设计机制。",
+          "scope": "source_claim",
+          "quote": "《青年》杂志每一期的封面都要更换，它允许艺术家设计一个与封面设计相一致的新报头"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给出版商、卷期与停刊年；创办人信息按 CC-01 不进内容层",
+          "span": "L332",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "该杂志 由艺术家和哲学家"
+        }
+      ]
+    },
+    {
+      "slug": "george-hirth",
+      "candidate_id": "george-hirth-person",
+      "type": "person",
+      "title": "乔治·赫斯",
+      "name_en": "George Hirth",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L332",
+      "location": "第12章，`## 出版物设计和印刷`第一段",
+      "sentence_summary": "艺术家和哲学家，《青年》杂志创办人并任编辑；源文给生卒年 1841—1916。",
+      "description_zh": "源文括注「艺术家和哲学家乔治·赫斯（George Hirth, 1841—1916年）」，记其「创办并任编辑」《青年》杂志。[S1，L332]",
+      "description_en": "George Hirth (1841–1916), artist and philosopher, founder and editor of the magazine Jugend.",
+      "source_context": "德国出版物设计段《青年》刊物的编辑人物。",
+      "gaps": "源文未给其艺术作品、哲学著作与创办经过。",
+      "confidence": "high",
+      "relations_note": "与 `jugend-magazine` 的创办/编辑关系归关系层；本卡不写 creator/author 字段。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "George Hirth",
+          "span": "L332",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "George Hirth"
+        },
+        {
+          "name": "birth_death",
+          "value": "1841—1916年",
+          "span": "L332",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1841—1916年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家和哲学家",
+          "span": "L332",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "艺术家和哲学家"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《青年》杂志创办并任编辑",
+          "span": "L332",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "创办并任编辑"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给其艺术作品、哲学著作与创办经过",
+          "span": "L332",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "乔治·赫斯"
+        }
+      ]
+    },
+    {
+      "slug": "hans-christensen",
+      "candidate_id": "hans-christensen-person",
+      "type": "person",
+      "title": "汉斯·克里斯坦森",
+      "name_en": "Hans Christiansen",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L332",
+      "location": "第12章，`## 出版物设计和印刷`第一段",
+      "sentence_summary": "《青年》杂志主要艺术家和插图师之一，源文给生卒年 1866—1945。",
+      "description_zh": "源文在《青年》「主要艺术家和插图师」列举中作「汉斯·克里斯坦森（Hans Christensen, 1866—1945年）」，并称「他们所有人也都非常活跃地从事装饰艺术」。[S1，L332]",
+      "description_en": "Hans Christiansen (1866–1945), listed among the principal artists and illustrators of Jugend.",
+      "source_context": "《青年》七位主要艺术家和插图师之一。",
+      "gaps": "源文仅列名与生卒年，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `jugend-magazine` 的供稿关系归关系层；同列者见该卡 rel。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Hans Christensen",
+          "span": "L332",
+          "claim": "源文括注原名，拼写照录。",
+          "scope": "entity_identity_only",
+          "quote": "Hans Christensen, 1866—1945年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1945年",
+          "span": "L332",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1866—1945年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家和插图师，也从事装饰艺术",
+          "span": "L332",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "他们所有人也都非常活跃地从事装饰艺术"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名与生卒年，未给具体作品",
+          "span": "L332",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "汉斯·克里斯坦森"
+        }
+      ]
+    },
+    {
+      "slug": "bruno-paul",
+      "candidate_id": "bruno-paul-person",
+      "type": "person",
+      "title": "布鲁诺·保罗",
+      "name_en": "Bruno Paul",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L332、L400",
+      "location": "第12章，`## 出版物设计和印刷`第一段、《同步画派》段",
+      "sentence_summary": "《青年》主要插图师之一；另为《同步画派》画数百幅卡通并从事家具与家用物品设计。",
+      "description_zh": "L332 作「布鲁诺·保罗（Bruno Paul, 1874—1968年）」列为《青年》主要艺术家和插图师；L400 记「后者为杂志画了数百幅卡通画，同时还从事家具和其他家用物品的设计」。[S1，L332、L400]",
+      "description_en": "Bruno Paul (1874–1968), a principal illustrator for Jugend who also drew hundreds of cartoons for Simplicissimus and designed furniture.",
+      "source_context": "跨《青年》与《同步画派》两刊的人物，连接平面与产品设计。",
+      "gaps": "L400 卡通数量与家具作品未给具体名目与年份。",
+      "confidence": "high",
+      "relations_note": "与 `jugend-magazine`、`simplicissimus`（J 批）在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Bruno Paul",
+          "span": "L332",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Bruno Paul, 1874—1968年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1874—1968年",
+          "span": "L332",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1874—1968年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家和插图师，兼家具与家用物品设计",
+          "span": "L332",
+          "claim": "L332 与 L400 合并归纳。",
+          "scope": "source_claim",
+          "quote": "他们所有人也都非常活跃地从事装饰艺术"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为《同步画派》画了数百幅卡通画",
+          "span": "L400",
+          "claim": "源文给出贡献（J 批行，本卡先记）。",
+          "scope": "source_claim",
+          "quote": "后者为杂志画了数百幅卡通画"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给家具作品名目与年份",
+          "span": "L400",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "同时还从事家具和其他家用物品的设计"
+        }
+      ]
+    },
+    {
+      "slug": "ludwig-von-zumbusch",
+      "candidate_id": "ludwig-von-zumbusch-person",
+      "type": "person",
+      "title": "路德维希·凡·祖博世",
+      "name_en": "Ludwig von Zumbusch",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L332",
+      "location": "第12章，`## 出版物设计和印刷`第一段",
+      "sentence_summary": "《青年》杂志主要艺术家和插图师之一，源文给生卒年 1861—1927。",
+      "description_zh": "源文作「路德维希·凡·祖博世（Ludwig von Zumbusch, 1861—1927年）」，列于《青年》主要艺术家和插图师之中。[S1，L332]",
+      "description_en": "Ludwig von Zumbusch (1861–1927), listed among the principal artists and illustrators of Jugend.",
+      "source_context": "《青年》七位主要艺术家和插图师之一。",
+      "gaps": "源文仅列名与生卒年，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `jugend-magazine` 的供稿关系归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Ludwig von Zumbusch",
+          "span": "L332",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Ludwig von Zumbusch, 1861—1927年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1861—1927年",
+          "span": "L332",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1861—1927年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家和插图师",
+          "span": "L332",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "主要艺术家和插图师有"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名与生卒年，未给具体作品",
+          "span": "L332",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "路德维希·凡·祖博世"
+        }
+      ]
+    },
+    {
+      "slug": "peter-behrens",
+      "candidate_id": "peter-behrens-person",
+      "type": "person",
+      "title": "皮特·伯恩斯",
+      "name_en": "Peter Behrens",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L332、L386",
+      "location": "第12章，`## 出版物设计和印刷`第一段",
+      "sentence_summary": "《青年》主要插图师之一；源文另记其以钢笔写字探索较不流畅的风格，设计伯恩斯－施密特体。",
+      "description_zh": "L332 作「皮特·伯恩斯（Peter Behrens, 1868—1940年）」列为《青年》主要艺术家和插图师；L386 记「由建筑师皮特·伯恩斯（图12.18）设计」伯恩斯－施密特体，「与艾克曼不同，伯恩斯用钢笔写他的字母，探索一种不太流畅的风格」。[S1，L332、L386]",
+      "description_en": "Peter Behrens (1868–1940), a principal illustrator for Jugend and designer of the Behrens-Schrift typeface.",
+      "source_context": "跨《青年》插图与铸字设计的人物；伯恩斯－施密特体详见 J 批 `behrens-schrift`。",
+      "gaps": "本批仅取 L332 字段；L386–L396 的《岛》与因色－沃莱革设计留 J 批。",
+      "confidence": "high",
+      "relations_note": "与 `jugend-magazine`、`behrens-schrift`（J 批）、`klingspor-foundry` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Peter Behrens",
+          "span": "L332",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Peter Behrens, 1868—1940年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1868—1940年",
+          "span": "L332",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1868—1940年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师、艺术家和插图师",
+          "span": "L332",
+          "claim": "L332 列名 + L386 建筑师身份。",
+          "scope": "source_claim",
+          "quote": "主要艺术家和插图师有"
+        },
+        {
+          "name": "major_contributions",
+          "value": "设计伯恩斯－施密特体",
+          "span": "L386",
+          "claim": "源文给出设计贡献（J 批行，本卡先记）。",
+          "scope": "source_claim",
+          "quote": "由建筑师皮特·伯恩斯（图12.18）设计"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未在本行列其具体插图作品",
+          "span": "L332",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "皮特·伯恩斯"
+        }
+      ]
+    },
+    {
+      "slug": "otto-eckmann",
+      "candidate_id": "otto-eckmann-person",
+      "type": "person",
+      "title": "奥托·艾克曼",
+      "name_en": "Otto Eckmann",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L332、L334、L356、L362",
+      "location": "第12章，`## 出版物设计和印刷`多段",
+      "sentence_summary": "《青年》插图师与《潘》平面艺术家；设计艾克曼体，1901 年出版《艾克曼体范例》。",
+      "description_zh": "L332 列为《青年》主要艺术家和插图师（1865—1902年）；L334 记其为《潘》「以新艺术风格的平面艺术家奥托·艾克曼（Otto Eckmann）首次做出来的书页边缘小插图为特色」；L356 记「艾克曼也是用扁形笔写字母」；L362 记「艾克曼在他1901年出版的书籍《艾克曼体范例》(Eckmann-Shriftprobe)中进一步传播着他关于字体设计的想法」。[S1，L332、L334、L356、L362]",
+      "description_en": "Otto Eckmann (1865–1902), illustrator for Jugend, graphic artist for Pan, designer of the Eckmann typeface and author of Eckmann-Schriftprobe (1901).",
+      "source_context": "本段贯穿人物：连接《青年》《潘》两刊与艾克曼体、铸造厂三条线。",
+      "gaps": "源文未给其全部字体作品与插图清单。",
+      "confidence": "high",
+      "relations_note": "与 `jugend-magazine`、`pan-magazine`、`eckmann-type`、`rudhardsche-foundry`、`eckmann-schriftprobe` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Otto Eckmann",
+          "span": "L332",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Otto Eckmann, 1865—1902年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1865—1902年",
+          "span": "L332",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1865—1902年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《潘》以他首次做出来的书页边缘小插图为特色",
+          "span": "L334",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "《潘》以新艺术风格的平面艺术家奥托·艾克曼（Otto Eckmann）首次做出来的书页边缘小插图为特色（彩图41）"
+        },
+        {
+          "name": "representative_works",
+          "value": "《艾克曼体范例》(Eckmann-Shriftprobe)，1901年",
+          "span": "L362",
+          "claim": "源文给出著作与年。",
+          "scope": "bibliographic_fact",
+          "quote": "《艾克曼体范例》(Eckmann-Shriftprobe)"
+        },
+        {
+          "name": "influenced_by",
+          "value": "用扁形笔写字母，受到日本美学的影响",
+          "span": "L356",
+          "claim": "源文给出技法与影响源。",
+          "scope": "source_claim",
+          "quote": "艾克曼也是用扁形笔写字母，反映出与欧洲其他地方的新艺术的艺术家同样的受到了日本美学的影响"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给其全部字体作品与插图清单",
+          "span": "L362",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "艾克曼"
+        }
+      ]
+    },
+    {
+      "slug": "bernhard-pankok",
+      "candidate_id": "bernhard-pankok-person",
+      "type": "person",
+      "title": "伯纳德·潘考克",
+      "name_en": "Bernhard Pankok",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L332",
+      "location": "第12章，`## 出版物设计和印刷`第一段",
+      "sentence_summary": "《青年》杂志主要艺术家和插图师之一，源文给生卒年 1872—1943。",
+      "description_zh": "源文作「伯纳德·潘考克（Bernhard Pankok, 1872—1943年）」，列于《青年》主要艺术家和插图师之中，并称「他们所有人也都非常活跃地从事装饰艺术」。[S1，L332]",
+      "description_en": "Bernhard Pankok (1872–1943), listed among the principal artists and illustrators of Jugend.",
+      "source_context": "《青年》七位主要艺术家和插图师之一。",
+      "gaps": "源文仅列名与生卒年，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `jugend-magazine` 的供稿关系归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Bernhard Pankok",
+          "span": "L332",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Bernhard Pankok, 1872—1943年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1872—1943年",
+          "span": "L332",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1872—1943年"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家和插图师，也从事装饰艺术",
+          "span": "L332",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "他们所有人也都非常活跃地从事装饰艺术"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名与生卒年，未给具体作品",
+          "span": "L332",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "伯纳德·潘考克"
+        }
+      ]
+    },
+    {
+      "slug": "pan-magazine",
+      "candidate_id": "pan-magazine-publication",
+      "type": "publication",
+      "title": "《潘》",
+      "name_en": "Pan",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L334",
+      "location": "第12章，`## 出版物设计和印刷`第二段",
+      "sentence_summary": "1895—1900 年柏林文学杂志，青年风格平面设计与字体的先声；麦耶-格拉非为创建人之一。",
+      "description_zh": "源文记「《青年》是对另一份文学杂志《潘》（1895—1900年）的呼应，该杂志一年前在柏林首次发行。创建人之一是艺术批评家朱尔斯·麦耶-格拉非，他在杂志面世不久后去了巴黎」，并称「《潘》中新的平面装饰和字体为后来主流印刷和书籍设计的发展准备好了道路」。[S1，L334]",
+      "description_en": "Pan (1895–1900), a Berlin literary magazine whose new graphic ornament and type prepared the way for mainstream printing and book design.",
+      "source_context": "与《青年》《凡·努·恩·斯塔克斯》《沃·萨克鲁》并列的小型文学杂志。",
+      "gaps": "源文未给出版商、卷期与全部创建人；麦耶-格拉非见 ch12 C 批 `julius-meier-graefe`（跨批复用）。",
+      "confidence": "high",
+      "relations_note": "创建人朱尔斯·麦耶-格拉非 = ch12 C 批 `julius-meier-graefe`（复用不重建）；`otto-eckmann` 供稿见人物卡；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Pan",
+          "span": "L334",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《潘》（1895—1900年）"
+        },
+        {
+          "name": "publication_type",
+          "value": "文学杂志",
+          "span": "L334",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "另一份文学杂志《潘》"
+        },
+        {
+          "name": "publication_place",
+          "value": "柏林",
+          "span": "L334",
+          "claim": "源文给出出版地。",
+          "scope": "basic_fact",
+          "quote": "该杂志一年前在柏林首次发行"
+        },
+        {
+          "name": "year",
+          "value": "1895—1900年",
+          "span": "L334",
+          "claim": "源文括注年期；归位到 publication 条件字段 year。",
+          "scope": "basic_fact",
+          "quote": "1895—1900年"
+        },
+        {
+          "name": "historical_context",
+          "value": "第一份记录德国新艺术和文学以与国外类似做法相呼应的杂志",
+          "span": "L334",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "它是第一份记录德国新艺术和文学以与国外类似做法相呼应的杂志"
+        },
+        {
+          "name": "impact",
+          "value": "《潘》中新的平面装饰和字体为后来主流印刷和书籍设计的发展准备好了道路",
+          "span": "L334",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "《潘》中新的平面装饰和字体为后来主流印刷和书籍设计的发展准备好了道路"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "创建人之一为艺术批评家朱尔斯·麦耶-格拉非，他在杂志面世不久后去了巴黎；源文未给出版商、卷期与全部创建人。按 CC-01 不建 author 字段，ch12 C 批已建其卡。",
+          "span": "L334",
+          "claim": "来源人物按 CC-01 不建 author 字段；缺口已在卡级 gaps 承载。",
+          "scope": "bibliographic_fact",
+          "quote": "创建人之一是艺术批评家朱尔斯·麦耶-格拉非，他在杂志面世不久后去了巴黎"
+        }
+      ]
+    },
+    {
+      "slug": "rudhardsche-foundry",
+      "candidate_id": "rudhardsche-foundry-institution",
+      "type": "institution",
+      "title": "鲁哈德斯铸造厂",
+      "name_en": "Rudhard'sche Foundry",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L334、L352",
+      "location": "第12章，`## 出版物设计和印刷`第二段",
+      "sentence_summary": "1900 年将艾克曼字母表铸成金属字体（艾克曼体）的铸造厂，后改名柯林斯坡铸造厂。",
+      "description_zh": "源文记「1900年，鲁哈德斯铸造厂（Rudhard'sche Foundry）将一种艾克曼字母表铸造成金属字体，被称作艾克曼体（图12.16）」，图 12.16 图注作「奥托·艾克曼，艾克曼体，鲁哈德斯铸造厂，1900 年」。[S1，L334、L352]",
+      "description_en": "Rudhard'sche Foundry, which cast Eckmann's alphabet into metal type in 1900 and later became Klingspor Foundry.",
+      "source_context": "德国铸字业的一环；与柯林斯坡铸造厂为前后身关系。",
+      "gaps": "源文未给厂址（书影 L350/L360 作 Offenbach am Main，属图注字样未入正文）、成立年与完整产品表。",
+      "confidence": "high",
+      "relations_note": "与 `eckmann-type`、`karl-klingspor`、`klingspor-foundry` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Rudhard'sche Foundry",
+          "span": "L334",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Rudhard'sche Foundry"
+        },
+        {
+          "name": "name_zh",
+          "value": "鲁哈德斯铸造厂",
+          "span": "L334",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "鲁哈德斯铸造厂"
+        },
+        {
+          "name": "institution_type",
+          "value": "铸造厂",
+          "span": "L334",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "鲁哈德斯铸造厂（Rudhard'sche Foundry）"
+        },
+        {
+          "name": "products",
+          "value": "1900 年将一种艾克曼字母表铸造成金属字体，被称作艾克曼体",
+          "span": "L334",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "1900年，鲁哈德斯铸造厂（Rudhard'sche Foundry）将一种艾克曼字母表铸造成金属字体，被称作艾克曼体（图12.16）"
+        },
+        {
+          "name": "publishing_roles",
+          "value": "铸造厂还铸造了艾克曼的一些装饰，将《潘》的装饰美学传播到更广泛的出版物中",
+          "span": "L356",
+          "claim": "源文给出传播角色。",
+          "scope": "source_claim",
+          "quote": "铸造厂还铸造了他的一些装饰，这一做法将《潘》的装饰美学传播到了更为广泛的出版物中"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成立年与完整产品表；书影中 Offenbach am Main 未入正文",
+          "span": "L334",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "鲁哈德斯铸造厂"
+        }
+      ]
+    },
+    {
+      "slug": "karl-klingspor",
+      "candidate_id": "karl-klingspor-person",
+      "type": "person",
+      "title": "卡尔·柯林斯坡",
+      "name_en": "Karl Klingspor",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L334、L386",
+      "location": "第12章，`## 出版物设计和印刷`第二段",
+      "sentence_summary": "鲁哈德斯铸造厂厂长；源文记其决定发布伯恩斯－施密特体，工厂后改名柯林斯坡铸造厂。",
+      "description_zh": "源文记「该厂厂长为卡尔·柯林斯坡（Karl Klingspor），工厂不久也变成柯林斯坡铸造厂（Klingspor Foundry）」；L386 又记「随着艾克曼体的成功，卡尔·柯林斯坡决定发布另一种由青年风格设计师设计的字体伯恩斯－施密特体」。[S1，L334、L386]",
+      "description_en": "Karl Klingspor, director of Rudhard'sche Foundry, which became Klingspor Foundry; he commissioned the Behrens-Schrift typeface.",
+      "source_context": "德国铸字业的决策人物，连接艾克曼体与伯恩斯－施密特体。",
+      "gaps": "源文未给生卒年与完整履历。",
+      "confidence": "high",
+      "relations_note": "与 `rudhardsche-foundry`、`klingspor-foundry`、`eckmann-type`、`behrens-schrift`（J 批）互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Karl Klingspor",
+          "span": "L334",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Karl Klingspor"
+        },
+        {
+          "name": "occupation",
+          "value": "鲁哈德斯铸造厂厂长",
+          "span": "L334",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "该厂厂长为卡尔·柯林斯坡（Karl Klingspor）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "工厂不久变成柯林斯坡铸造厂；决定发布伯恩斯－施密特体",
+          "span": "L334",
+          "claim": "L334 与 L386 合并归纳。",
+          "scope": "source_claim",
+          "quote": "工厂不久也变成柯林斯坡铸造厂（Klingspor Foundry）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年与完整履历",
+          "span": "L334",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "卡尔·柯林斯坡"
+        }
+      ]
+    },
+    {
+      "slug": "klingspor-foundry",
+      "candidate_id": "klingspor-foundry-institution",
+      "type": "institution",
+      "title": "柯林斯坡铸造厂",
+      "name_en": "Klingspor Foundry",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L334",
+      "location": "第12章，`## 出版物设计和印刷`第二段",
+      "sentence_summary": "鲁哈德斯铸造厂改名后的铸造厂；源文记其由厂长卡尔·柯林斯坡主理。",
+      "description_zh": "源文记「该厂厂长为卡尔·柯林斯坡（Karl Klingspor），工厂不久也变成柯林斯坡铸造厂（Klingspor Foundry）」。[S1，L334]",
+      "description_en": "Klingspor Foundry, the renamed Rudhard'sche Foundry under director Karl Klingspor.",
+      "source_context": "铸字厂更名节点；与鲁哈德斯铸造厂为前后身。",
+      "gaps": "源文未给更名年份与厂址；L358 书影作 Offenbach am Main，未入正文。",
+      "confidence": "medium",
+      "relations_note": "与 `rudhardsche-foundry`、`karl-klingspor` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Klingspor Foundry",
+          "span": "L334",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Klingspor Foundry"
+        },
+        {
+          "name": "name_zh",
+          "value": "柯林斯坡铸造厂",
+          "span": "L334",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "柯林斯坡铸造厂"
+        },
+        {
+          "name": "institution_type",
+          "value": "铸造厂",
+          "span": "L334",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "柯林斯坡铸造厂"
+        },
+        {
+          "name": "historical_context",
+          "value": "由鲁哈德斯铸造厂不久改名而来",
+          "span": "L334",
+          "claim": "源文给出更名关系。",
+          "scope": "basic_fact",
+          "quote": "工厂不久也变成柯林斯坡铸造厂（Klingspor Foundry）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给更名年份与厂址",
+          "span": "L334",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "柯林斯坡铸造厂"
+        }
+      ]
+    },
+    {
+      "slug": "eckmann-type",
+      "candidate_id": "eckmann-type-term",
+      "type": "term",
+      "title": "艾克曼体",
+      "name_en": "Eckmann type",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L334、L352、L356",
+      "location": "第12章，`## 出版物设计和印刷`第二段",
+      "sentence_summary": "1900 年由鲁哈德斯铸造厂将艾克曼字母表铸成的金属字体；源文称很可能是德国第一种反映现代感性的字体。",
+      "description_zh": "源文记「1900年，鲁哈德斯铸造厂（Rudhard'sche Foundry）将一种艾克曼字母表铸造成金属字体，被称作艾克曼体（图12.16）」；L356 记「艾克曼体不是直接从罗马字体中发展出来的，它有一些仍然占据德国印刷主流的德文黑体（Fraktur type）中的不规则和交角因素，也有一些传统罗马字母表中没有的优美笔触」「尽管艾克曼体相对于正文更适合于书籍、杂志的标题和题头，但它很可能是德国第一种反映出现代感性的字体」。[S1，L334、L352、L356]",
+      "description_en": "Eckmann type, cast by Rudhard'sche Foundry in 1900; described as probably the first German typeface to reflect modern sensibility.",
+      "source_context": "德国现代字体的开端；与奥理奥勒体、博科林体、伯恩斯体同段并论。",
+      "gaps": "源文未给字体的完整字符集与样张尺寸。",
+      "confidence": "high",
+      "relations_note": "与 `otto-eckmann`、`rudhardsche-foundry`、`akzidenz-grotesk`、`fraktur`（ch8 复用）、`auriol-type`（ch12 D 批复用）互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Eckmann",
+          "span": "L334",
+          "claim": "源文给出字体名。",
+          "scope": "entity_identity_only",
+          "quote": "被称作艾克曼体（图12.16）"
+        },
+        {
+          "name": "term_zh",
+          "value": "艾克曼体",
+          "span": "L334",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "艾克曼体"
+        },
+        {
+          "name": "definition",
+          "value": "将一种艾克曼字母表铸造成金属字体的字体",
+          "span": "L334",
+          "claim": "源文给出定义。",
+          "scope": "basic_fact",
+          "quote": "将一种艾克曼字母表铸造成金属字体，被称作艾克曼体"
+        },
+        {
+          "name": "characteristics",
+          "value": "不是直接从罗马字体中发展出来的，有德文黑体中的不规则和交角因素，也有传统罗马字母表中没有的优美笔触",
+          "span": "L356",
+          "claim": "源文给出形式特征。",
+          "scope": "source_claim",
+          "quote": "艾克曼体不是直接从罗马字体中发展出来的，它有一些仍然占据德国印刷主流的德文黑体（Fraktur type）中的不规则和交角因素，也有一些传统罗马字母表中没有的优美笔触"
+        },
+        {
+          "name": "applications",
+          "value": "相对于正文更适合于书籍、杂志的标题和题头",
+          "span": "L356",
+          "claim": "源文给出适用范围。",
+          "scope": "source_claim",
+          "quote": "尽管艾克曼体相对于正文更适合于书籍、杂志的标题和题头"
+        },
+        {
+          "name": "historical_context",
+          "value": "很可能是德国第一种反映出现代感性的字体",
+          "span": "L356",
+          "claim": "源文给出历史定位。",
+          "scope": "interpretive_claim",
+          "quote": "它很可能是德国第一种反映出现代感性的字体"
+        },
+        {
+          "name": "scope_note",
+          "value": "L334 行末「与法国的乔」+ L356 行首「治·奥理奥勒相似」被书影与图注切断，不代补",
+          "span": "L356",
+          "claim": "编辑处置说明：版面切裂。",
+          "scope": "source_claim",
+          "quote": "治·奥理奥勒相似，艾克曼也是用扁形笔写字母"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整字符集与样张尺寸",
+          "span": "L356",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "艾克曼体"
+        }
+      ]
+    },
+    {
+      "slug": "akzidenz-grotesk",
+      "candidate_id": "akzidenz-grotesk-term",
+      "type": "term",
+      "title": "阿克兹登兹·格罗塔斯克体",
+      "name_en": "Akzidenz Grotesk",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L356",
+      "location": "第12章，`## 出版物设计和印刷`第二段末",
+      "sentence_summary": "1906 年波萨德铸造厂的无衬线字体，源文称艾克曼体通向的更正式字体之一。",
+      "description_zh": "源文记「这一字体将通向更正式的字体，如1906年波萨德铸造厂（Berthold Foundry）的无衬线阿克兹登兹·格罗塔斯克体（Akzidenz Grotesk）」；中译「波萨德」与英文「Berthold」不对应，照录不代改。[S1，L356]",
+      "description_en": "Akzidenz Grotesk, a sans-serif type issued by Berthold Foundry in 1906, described as a more formal successor to Eckmann type.",
+      "source_context": "艾克曼体之后的德国字体谱系节点；与福图拉体、卡贝体同属无衬线一脉。",
+      "gaps": "源文未给字体设计者、字形特征与完整发布信息。",
+      "confidence": "medium",
+      "relations_note": "与 `eckmann-type`、`berthold-foundry`、`futura`、`kabel-type` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Akzidenz Grotesk",
+          "span": "L356",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Akzidenz Grotesk"
+        },
+        {
+          "name": "term_zh",
+          "value": "阿克兹登兹·格罗塔斯克体",
+          "span": "L356",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "无衬线阿克兹登兹·格罗塔斯克体"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1906年",
+          "span": "L356",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1906年"
+        },
+        {
+          "name": "characteristics",
+          "value": "无衬线",
+          "span": "L356",
+          "claim": "源文给出特征。",
+          "scope": "basic_fact",
+          "quote": "无衬线阿克兹登兹·格罗塔斯克体"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "艾克曼体通向的更正式字体之一",
+          "span": "L356",
+          "claim": "源文给出谱系。",
+          "scope": "source_claim",
+          "quote": "这一字体将通向更正式的字体"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给设计者、字形特征与完整发布信息；中译「波萨德」与英文不对应，照录",
+          "span": "L356",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "波萨德铸造厂（Berthold Foundry）"
+        }
+      ]
+    },
+    {
+      "slug": "berthold-foundry",
+      "candidate_id": "berthold-foundry-institution",
+      "type": "institution",
+      "title": "波萨德铸造厂",
+      "name_en": "Berthold Foundry",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L356",
+      "location": "第12章，`## 出版物设计和印刷`第二段末",
+      "sentence_summary": "1906 年发布无衬线阿克兹登兹·格罗塔斯克体的铸造厂；中译名与英文不对应，照录。",
+      "description_zh": "源文作「1906年波萨德铸造厂（Berthold Foundry）的无衬线阿克兹登兹·格罗塔斯克体（Akzidenz Grotesk）」。[S1，L356]",
+      "description_en": "Berthold Foundry, issuer of the sans-serif Akzidenz Grotesk in 1906; the Chinese rendering in the source does not match the English name.",
+      "source_context": "德国铸字业节点；与鲁哈德斯/柯林斯坡铸造厂同段出现。",
+      "gaps": "源文未给厂址、成立年与完整产品表。",
+      "confidence": "medium",
+      "relations_note": "与 `akzidenz-grotesk`、`eckmann-type` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Berthold Foundry",
+          "span": "L356",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Berthold Foundry"
+        },
+        {
+          "name": "name_zh",
+          "value": "波萨德铸造厂",
+          "span": "L356",
+          "claim": "源文中文名，与英文不对应，照录。",
+          "scope": "entity_identity_only",
+          "quote": "波萨德铸造厂"
+        },
+        {
+          "name": "institution_type",
+          "value": "铸造厂",
+          "span": "L356",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "波萨德铸造厂"
+        },
+        {
+          "name": "products",
+          "value": "1906 年发布无衬线阿克兹登兹·格罗塔斯克体",
+          "span": "L356",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "1906年波萨德铸造厂（Berthold Foundry）的无衬线阿克兹登兹·格罗塔斯克体（Akzidenz Grotesk）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给厂址、成立年与完整产品表；中译与英文不对应",
+          "span": "L356",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "波萨德铸造厂（Berthold Foundry）"
+        }
+      ]
+    },
+    {
+      "slug": "futura",
+      "candidate_id": "futura-term",
+      "type": "term",
+      "title": "福图拉体",
+      "name_en": "Futura",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L362",
+      "location": "第12章，`## 出版物设计和印刷`第二段末（跨书影）",
+      "sentence_summary": "源文在艾克曼体谱系末尾列出的无衬线字体之一，与卡贝体并列。",
+      "description_zh": "L356 行末「然后大约在此20年后是」+ L362 行首「其他无衬线福图拉体(Futura)和卡贝体(Kabel)」——中间插入 L358 书影一级标题与 L360 版权信息；源文仅列名，未展开。[S1，L356、L362]",
+      "description_en": "Futura, listed at the end of the Eckmann-type lineage as a sans-serif typeface alongside Kabel.",
+      "source_context": "无衬线字体谱系末端；与卡贝体、阿克兹登兹·格罗塔斯克体同列。",
+      "gaps": "源文仅列名，未给发布年、设计者与字形特征。",
+      "confidence": "medium",
+      "relations_note": "与 `kabel-type`、`akzidenz-grotesk`、`eckmann-type` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Futura",
+          "span": "L362",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Futura"
+        },
+        {
+          "name": "term_zh",
+          "value": "福图拉体",
+          "span": "L362",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "福图拉体"
+        },
+        {
+          "name": "characteristics",
+          "value": "无衬线字体",
+          "span": "L362",
+          "claim": "源文给出类型特征。",
+          "scope": "basic_fact",
+          "quote": "其他无衬线福图拉体(Futura)和卡贝体(Kabel)"
+        },
+        {
+          "name": "scope_note",
+          "value": "L356 行末「然后大约在此20年后是」+ L362 行首「其他无衬线福图拉体(Futura)」跨书影切断，不代补",
+          "span": "L362",
+          "claim": "编辑处置说明：版面切裂。",
+          "scope": "source_claim",
+          "quote": "其他无衬线福图拉体(Futura)和卡贝体(Kabel)"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名，未给发布年、设计者与字形特征",
+          "span": "L362",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "福图拉体"
+        }
+      ]
+    },
+    {
+      "slug": "kabel-type",
+      "candidate_id": "kabel-type-term",
+      "type": "term",
+      "title": "卡贝体",
+      "name_en": "Kabel",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L362",
+      "location": "第12章，`## 出版物设计和印刷`第二段末（跨书影）",
+      "sentence_summary": "源文在艾克曼体谱系末尾列出的无衬线字体之一，与福图拉体并列。",
+      "description_zh": "源文作「其他无衬线福图拉体(Futura)和卡贝体(Kabel)」，仅列名，未展开。[S1，L362]",
+      "description_en": "Kabel, listed alongside Futura as a sans-serif typeface at the end of the Eckmann-type lineage.",
+      "source_context": "无衬线字体谱系末端。",
+      "gaps": "源文仅列名，未给发布年、设计者与字形特征。",
+      "confidence": "medium",
+      "relations_note": "与 `futura`、`akzidenz-grotesk`、`eckmann-type` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Kabel",
+          "span": "L362",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Kabel"
+        },
+        {
+          "name": "term_zh",
+          "value": "卡贝体",
+          "span": "L362",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "卡贝体"
+        },
+        {
+          "name": "characteristics",
+          "value": "无衬线字体",
+          "span": "L362",
+          "claim": "源文给出类型特征。",
+          "scope": "basic_fact",
+          "quote": "其他无衬线福图拉体(Futura)和卡贝体(Kabel)"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名，未给发布年、设计者与字形特征",
+          "span": "L362",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "卡贝体"
+        }
+      ]
+    },
+    {
+      "slug": "eckmann-schriftprobe",
+      "candidate_id": "eckmann-schriftprobe-publication",
+      "type": "publication",
+      "title": "《艾克曼体范例》",
+      "name_en": "Eckmann-Shriftprobe",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L362",
+      "location": "第12章，`## 出版物设计和印刷`第二段末",
+      "sentence_summary": "艾克曼 1901 年出版的书籍，源文称其进一步传播了作者关于字体设计的想法。",
+      "description_zh": "源文记「艾克曼在他1901年出版的书籍《艾克曼体范例》(Eckmann-Shriftprobe)中进一步传播着他关于字体设计的想法」。[S1，L362]",
+      "description_en": "Eckmann-Shriftprobe (1901), a book in which Eckmann further disseminated his ideas on type design.",
+      "source_context": "艾克曼字体理论的载体；与艾克曼体互为表里。",
+      "gaps": "源文未给出版社、版次与页数；著者信息按 CC-01 不建 author 字段。",
+      "confidence": "medium",
+      "relations_note": "著者奥托·艾克曼见 `otto-eckmann`（creator/author 语义归关系层）；与 `eckmann-type` 互指；不建内容层边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Eckmann-Shriftprobe",
+          "span": "L362",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Eckmann-Shriftprobe"
+        },
+        {
+          "name": "publication_type",
+          "value": "书籍",
+          "span": "L362",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "他1901年出版的书籍"
+        },
+        {
+          "name": "publication_year",
+          "value": "1901年",
+          "span": "L362",
+          "claim": "源文给出出版年。",
+          "scope": "basic_fact",
+          "quote": "1901年出版的书籍"
+        },
+        {
+          "name": "impact",
+          "value": "进一步传播着他关于字体设计的想法",
+          "span": "L362",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "进一步传播着他关于字体设计的想法"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "源文未给出版社、版次与页数；著者信息按 CC-01 不建 author 字段",
+          "span": "L362",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "《艾克曼体范例》(Eckmann-Shriftprobe)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1001 @@
+{
+  "batch": "2026-12-04-ch5-d",
+  "cards": [
+    {
+      "slug": "nok-culture",
+      "candidate_id": "nok-culture-culture",
+      "type": "culture",
+      "title": "诺克文化",
+      "name_en": "Nok culture",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L168",
+      "location": "第5章，非洲，早期工艺段落",
+      "sentence_summary": "诺克文化（公元前1000—公元500年）在非洲西部，提供最早铁制工艺品的证明，其雕塑家也是陶瓦专家，被认为是撒哈拉以南第一批陶俑生产者。",
+      "description_zh": "诺克文化是源文所述非洲西部的文化，年代为公元前1000年至公元500年，提供了最早铁制工艺品的证明。诺克的雕塑家也是使用陶瓦方面的专家，被认为撒哈拉以南地区的第一批陶俑生产者。[S1，L168]",
+      "description_en": "The Nok culture of West Africa (1000 BCE–500 CE) provides the earliest evidence of ironwork in the source. Its sculptors were also expert in terracotta and are regarded as the first figurine makers south of the Sahara. [S1, L168]",
+      "source_context": "源文以诺克文化说明非洲在罗马商人到来之前已有独立的铁器与陶塑传统。",
+      "gaps": "源文未载其聚落形态、语言与社会组织；铁器与陶俑的具体出土地点亦未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "诺克文化（公元前1000—公元500年）",
+          "span": "L168",
+          "claim": "源文给出其名称与年代。",
+          "scope": "basic_fact",
+          "quote": "最早铁制工艺品的证明来自于非洲西部的诺克文化（公元前1000—公元500年）"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "非洲西部。",
+          "span": "L168",
+          "claim": "源文给出其地理范围。",
+          "scope": "source_claim",
+          "quote": "来自于非洲西部的诺克文化"
+        },
+        {
+          "name": "characteristics",
+          "value": "最早铁制工艺品的证明；雕塑家兼精于陶瓦，被认为是撒哈拉以南第一批陶俑生产者。",
+          "span": "L168",
+          "claim": "源文给出其工艺特征与历史地位。",
+          "scope": "source_claim",
+          "quote": "他们被认为是撒哈拉以南地区的第一批陶俑生产者"
+        }
+      ]
+    },
+    {
+      "slug": "igbo-ukwu",
+      "candidate_id": "igbo-ukwu-place",
+      "type": "place",
+      "title": "伊博乌科渥",
+      "name_en": "Igbo-Ukwu",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L170",
+      "location": "第5章，非洲，青铜铸造段落",
+      "sentence_summary": "伊博乌科渥是尼日利亚东南部小镇，9世纪青铜铸造兴盛，铁匠率先在西非使用铜及其合金，生产盆、碗、刀、剑与随葬品。",
+      "description_zh": "伊博乌科渥（Igbo-Ukwu）是源文所述尼日利亚东南部的一个小镇。在该地及附近遗址的考古发掘中，人们发现青铜铸造在9世纪逐渐兴盛，出土了不同类型的黄铜、青铜和铁制工艺品。伊博乌科渥的铁匠率先在西非使用了铜及其合金，生产的日用金属物品包括盆、碗、刀、剑以及统治者坟墓中的随葬品。[S1，L170]",
+      "description_en": "Igbo-Ukwu is the town in south-eastern Nigeria where excavation showed bronze casting flourishing in the ninth century. Its smiths were the first in West Africa to use copper and its alloys, making basins, bowls, knives, swords and grave goods for rulers. [S1, L170]",
+      "source_context": "源文以伊博乌科渥作为非洲本土金属工艺的独立发展实例。",
+      "gaps": "源文未载遗址面积、墓葬数量与合金配比；「率先」的判断依据未给出。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "伊博乌科渥（Igbo-Ukwu）",
+          "span": "L170",
+          "claim": "源文给出该地名。",
+          "scope": "basic_fact",
+          "quote": "尼日利亚东南部的一个小镇伊博乌科渥（Igbo-Ukwu）"
+        },
+        {
+          "name": "place_type",
+          "value": "小镇，附近有考古遗址。",
+          "span": "L170",
+          "claim": "源文说明其聚落性质与遗址关系。",
+          "scope": "source_claim",
+          "quote": "和其他附近的遗址考古发掘中"
+        },
+        {
+          "name": "historical_context",
+          "value": "青铜铸造在9世纪兴盛；铁匠率先在西非使用铜及其合金。",
+          "span": "L170",
+          "claim": "源文给出该地的工艺时间与技术地位。",
+          "scope": "source_claim",
+          "quote": "伊博乌科渥的铁匠率先在西非使用了铜及其合金"
+        },
+        {
+          "name": "related_events",
+          "value": "出土黄铜、青铜与铁制工艺品，含盆、碗、刀、剑与统治者坟墓随葬品。",
+          "span": "L170",
+          "claim": "源文列出出土物的种类。",
+          "scope": "source_claim",
+          "quote": "他们生产的日用金属物品包括盆、碗、刀、剑以及统治者坟墓中的随葬品"
+        }
+      ]
+    },
+    {
+      "slug": "berber",
+      "candidate_id": "berber-term",
+      "type": "term",
+      "title": "柏柏尔语（本土准文字）",
+      "name_en": "Berber script",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L180",
+      "location": "第5章，非洲，文字与口述传统段落",
+      "sentence_summary": "柏柏尔语是非洲古老的本土准文字，发现于刻或画在石头上的史前艺术，具体年代不能确定，被认为是提非纳文的起源。",
+      "description_zh": "柏柏尔语（Berber）是源文所述非洲古老的本土准文字，也是非洲诸多语言维持口述传统的一个例外。人们在雕刻或画于石头的史前艺术上发现了它，其具体年代尚不能确定；源文并认为它是提非纳文（Tifinagh）的起源。[S1，L180]",
+      "description_en": "Berber is the old indigenous quasi-script of Africa named by the source as an exception to the continent's oral traditions. It is found in rock art carved or painted on stone, cannot be dated securely, and is regarded as the origin of Tifinagh. [S1, L180]",
+      "source_context": "源文以柏柏尔语说明非洲在殖民列强到来之前并非全无文字。",
+      "gaps": "源文未载字符数量、释读状况与使用地域；「准文字」的界定亦未展开。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "柏柏尔语（Berber）",
+          "span": "L180",
+          "claim": "源文给出中文名与原文名。",
+          "scope": "basic_fact",
+          "quote": "古老的本土准文字柏柏尔语（Berber）"
+        },
+        {
+          "name": "definition",
+          "value": "非洲古老的本土准文字。",
+          "span": "L180",
+          "claim": "源文以「准文字」界定其性质。",
+          "scope": "source_claim",
+          "quote": "古老的本土准文字柏柏尔语（Berber）则是一个例外"
+        },
+        {
+          "name": "characteristics",
+          "value": "发现于雕刻或画于石头的史前艺术上，具体年代尚不能确定。",
+          "span": "L180",
+          "claim": "源文给出其载体与断代状况。",
+          "scope": "source_claim",
+          "quote": "人们在雕刻或画于石头的史前艺术上发现了它，其具体年代尚不能确定"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "被认为是提非纳文（Tifinagh）的起源。",
+          "span": "L180",
+          "claim": "源文给出它与提非纳文的关系。",
+          "scope": "source_claim",
+          "quote": "柏柏尔语被认为是提非纳文（Tifinagh）的起源"
+        }
+      ]
+    },
+    {
+      "slug": "tifinagh",
+      "candidate_id": "tifinagh-term",
+      "type": "term",
+      "title": "提非纳文",
+      "name_en": "Tifinagh",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L180",
+      "location": "第5章，非洲，文字与口述传统段落",
+      "sentence_summary": "提非纳文被发现于公元前3世纪，现在以改良形式在北非图瓦雷克人中继续使用。",
+      "description_zh": "提非纳文（Tifinagh）是源文所述非洲文字之一，被发现于公元前3世纪。现在它以改良后的形式在北非的图瓦雷克（Taureg）被继续使用；源文认为其起源是柏柏尔语。[S1，L180]",
+      "description_en": "Tifinagh is dated by the source to the third century BCE and survives in a modified form among the Tuareg of North Africa; Berber is named as its origin. [S1, L180]",
+      "source_context": "源文把提非纳文列为非洲少数延续至今的本土文字。",
+      "gaps": "源文未载其字符系统、使用范围与改良的具体内容；图瓦雷克拼作 Taureg，属源文原样。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与柏柏尔语的源流关系只在内容层记录（契约无 term→term 的演变谓词）。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "提非纳文（Tifinagh）",
+          "span": "L180",
+          "claim": "源文给出中文名与原文名。",
+          "scope": "basic_fact",
+          "quote": "提非纳文（Tifinagh）"
+        },
+        {
+          "name": "proposed_period",
+          "value": "被发现于公元前3世纪。",
+          "span": "L180",
+          "claim": "源文给出该文字的年代。",
+          "scope": "basic_fact",
+          "quote": "提非纳文被发现于公元前3世纪"
+        },
+        {
+          "name": "historical_context",
+          "value": "现在以改良后的形式在北非的图瓦雷克人中继续使用。",
+          "span": "L180",
+          "claim": "源文说明其当代延续。",
+          "scope": "source_claim",
+          "quote": "现在以一种改良后的形式在北非的图瓦雷克（Taureg）被继续使用"
+        }
+      ]
+    },
+    {
+      "slug": "umayyad-caliphate",
+      "candidate_id": "umayyad-caliphate-polity",
+      "type": "polity",
+      "title": "倭马亚王朝",
+      "name_en": "Umayyad caliphate",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L182、L186",
+      "location": "第5章，非洲，伊斯兰教传播段落",
+      "sentence_summary": "倭马亚王朝成立于661年，是世界上最大的帝国之一；641年穆斯林征服埃及后由其军队把伊斯兰教引进北非。",
+      "description_zh": "倭马亚（Umayyad）王朝成立于661年，源文称它是世界上最大的帝国之一。641年穆斯林征服埃及之后，倭马亚王朝的军队负责将伊斯兰教引进北非；凯鲁万大清真寺即建造于670年左右的倭马亚王朝。[S1，L182、L186]",
+      "description_en": "The Umayyad caliphate, founded in 661, is called one of the largest empires in the world by the source. After the Muslim conquest of Egypt in 641 its armies introduced Islam to North Africa, and the Great Mosque of Kairouan was built under it around 670. [S1, L182, L186]",
+      "source_context": "源文以倭马亚王朝说明伊斯兰教在北非的传播路径。",
+      "gaps": "源文未载其疆域、都城与哈里发序列；L182「1632年伊斯兰教的创始人穆罕默德去世」与通行年代（632年）不符，属源文原样，未改字。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "倭马亚（Umayyad）王朝",
+          "span": "L182",
+          "claim": "源文给出中文名与原文名。",
+          "scope": "basic_fact",
+          "quote": "成立于661年的倭马亚（Umayyad）王朝"
+        },
+        {
+          "name": "active_period",
+          "value": "成立于661年；源文另称其在756年瓦解。",
+          "span": "L182",
+          "claim": "源文给出其成立年。",
+          "scope": "basic_fact",
+          "quote": "成立于661年"
+        },
+        {
+          "name": "functions",
+          "value": "641年穆斯林征服埃及后，其军队负责将伊斯兰教引进北非。",
+          "span": "L182",
+          "claim": "源文记载该王朝在北非的宗教扩张。",
+          "scope": "source_claim",
+          "quote": "倭马亚王朝的军队负责将伊斯兰教引进北非"
+        },
+        {
+          "name": "historical_context",
+          "value": "源文称它是世界上最大的帝国之一；凯鲁万大清真寺建于670年左右的倭马亚王朝。",
+          "span": "L186",
+          "claim": "源文给出其规模与建筑活动的年代。",
+          "scope": "source_claim",
+          "quote": "它建造于670年左右的倭马亚王朝"
+        }
+      ]
+    },
+    {
+      "slug": "great-mosque-kairouan",
+      "candidate_id": "great-mosque-kairouan-institution",
+      "type": "institution",
+      "title": "凯鲁万大清真寺",
+      "name_en": "Great Mosque of Kairouan",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L186",
+      "location": "第5章，非洲，伊斯兰建筑段落",
+      "sentence_summary": "凯鲁万大清真寺是阿拉伯建筑技术与设计的代表，约670年建于倭马亚王朝，位于今突尼斯，汇集无数工匠，同规模欧洲大教堂晚6个多世纪。",
+      "description_zh": "凯鲁万（Kairouan）的大清真寺（Great Mosque）是源文所述阿拉伯建筑技术和设计的代表，建造于670年左右的倭马亚王朝，位于如今的突尼斯。建造工程中汇集了无数工匠和技术建造工人；源文称相同规模的欧洲大教堂则出现在6个多世纪以后。[S1，L186]",
+      "description_en": "The Great Mosque of Kairouan is the source's example of Arab building technology and design, built around 670 under the Umayyads in present-day Tunisia, gathering numerous craftsmen and construction workers. Cathedrals of comparable scale appear in Europe more than six centuries later. [S1, L186]",
+      "source_context": "源文以该寺说明伊斯兰建筑在北非的早期成就。",
+      "gaps": "源文未载其平面、尺度、材料与现存状态；也未说明「同规模」的具体标准。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "凯鲁万大清真寺（Great Mosque）",
+          "span": "L186",
+          "claim": "源文给出该寺名称。",
+          "scope": "basic_fact",
+          "quote": "凯鲁万（Kairouan）的大清真寺（Great Mosque）"
+        },
+        {
+          "name": "institution_type",
+          "value": "清真寺；被源文作为阿拉伯建筑技术与设计的代表。",
+          "span": "L186",
+          "claim": "源文界定其性质与代表性。",
+          "scope": "source_claim",
+          "quote": "是阿拉伯建筑技术和设计的代表"
+        },
+        {
+          "name": "location",
+          "value": "今突尼斯。",
+          "span": "L186",
+          "claim": "源文给出其所在。",
+          "scope": "basic_fact",
+          "quote": "位于如今的突尼斯"
+        },
+        {
+          "name": "founding_year",
+          "value": "约670年，倭马亚王朝时期。",
+          "span": "L186",
+          "claim": "源文给出建造年代。",
+          "scope": "source_claim",
+          "quote": "它建造于670年左右的倭马亚王朝"
+        },
+        {
+          "name": "academic_significance",
+          "value": "建造汇集无数工匠与技术工人；同规模的欧洲大教堂出现在6个多世纪以后。",
+          "span": "L186",
+          "claim": "源文以欧洲大教堂的年代作比较。",
+          "scope": "interpretive_claim",
+          "quote": "相同规模的欧洲大教堂则出现在6个多世纪以后"
+        }
+      ]
+    },
+    {
+      "slug": "berbers",
+      "candidate_id": "berbers-culture",
+      "type": "culture",
+      "title": "柏柏尔人",
+      "name_en": "Berbers",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L188",
+      "location": "第5章，非洲，柏柏尔人段落",
+      "sentence_summary": "柏柏尔人是游牧民族兼活跃商人，依赖驯养骆驼运输的传统至少从3世纪开始，从事制陶、编织品、皮革品等手艺，大量皈依伊斯兰教。",
+      "description_zh": "柏柏尔人是源文所述的游牧民族，同时也是活跃的商人。他们依赖驯养骆驼运输的传统至少从3世纪就已经开始，并从事制陶、编织品、皮革品等传统手艺以供日常所需。经过几个世纪的努力，大量柏柏尔人皈依了伊斯兰教。[S1，L188]",
+      "description_en": "The Berbers are described as a pastoral people and active traders whose reliance on domesticated camels for transport dates at least to the third century. They practised pottery, weaving and leatherwork, and over centuries most converted to Islam. [S1, L188]",
+      "source_context": "源文以柏柏尔人说明伊斯兰教向西传播时的地方社会基础。",
+      "gaps": "源文未载其语言分支、部落结构与聚居地域；与「柏柏尔语」准文字的关系亦未说明。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与「柏柏尔语」为同名不同指（人群 vs 文字），未建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "柏柏尔人",
+          "span": "L188",
+          "claim": "源文以柏柏尔人称该人群。",
+          "scope": "basic_fact",
+          "quote": "大量柏柏尔人还是皈依了伊斯兰教"
+        },
+        {
+          "name": "definition",
+          "value": "游牧民族，同时是活跃的商人。",
+          "span": "L188",
+          "claim": "源文给出其生计方式。",
+          "scope": "source_claim",
+          "quote": "柏柏尔人是一个游牧民族，还是活跃的商人"
+        },
+        {
+          "name": "temporal_scope",
+          "value": "依赖驯养骆驼运输的传统至少从3世纪开始。",
+          "span": "L188",
+          "claim": "源文给出其运输传统的最早时间。",
+          "scope": "source_claim",
+          "quote": "他们依赖驯养骆驼运输的传统至少从3世纪就已经开始"
+        },
+        {
+          "name": "characteristics",
+          "value": "从事制陶、编织品、皮革品等传统手艺以供日常所需。",
+          "span": "L188",
+          "claim": "源文列出其手艺门类。",
+          "scope": "source_claim",
+          "quote": "他们从事制陶、编织品、皮革品等传统手艺以供日常所需"
+        }
+      ]
+    },
+    {
+      "slug": "ghana-empire",
+      "candidate_id": "ghana-empire-polity",
+      "type": "polity",
+      "title": "加纳帝国",
+      "name_en": "Ghana Empire",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L192、L194",
+      "location": "第5章，非洲，西非贸易王国段落",
+      "sentence_summary": "加纳帝国由索宁克人先民建立，首都昆比撒勒城，靠贸易与农业积累财富，黄金为主要来源，11世纪中衰落，1230年被台克鲁尔占领首都而亡。",
+      "description_zh": "加纳帝国是源文所述西非王国，由索宁克（Soninke）人的先民建立，全盛时期非常富有，首都是昆比撒勒城（Kumbi Saleh）。王国通过贸易和农业积攒财富，虽也用奴隶和铜交换纺织品、珠子等制成品，但黄金是其财富的主要来源。源文特别指出：支撑起加纳和非洲其他经济体的是贸易而不是制造业。加纳王国在11世纪中衰落，1230年其首都为台克鲁尔占领，帝国随即灭亡。[S1，L192、L194]",
+      "description_en": "The Ghana Empire, founded by forebears of the Soninke, was rich at its height with its capital at Kumbi Saleh, accumulating wealth through trade and agriculture with gold as the main source. The source stresses that trade, not manufacture, underpinned Ghana and other African economies; it declined in the mid-eleventh century and fell when Takrur took its capital in 1230. [S1, L192, L194]",
+      "source_context": "源文以加纳说明西非贸易帝国的财富来源与脆弱性。",
+      "gaps": "源文未载其疆域、王朝世系与人口；「11世纪中衰落」的原因只列为「也许部分原因」，未定论。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与昆比撒勒城的首都关系，契约无 polity→place 的对应谓词。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "加纳（Ghana）帝国",
+          "span": "L192",
+          "claim": "源文以加纳帝国称该政权。",
+          "scope": "basic_fact",
+          "quote": "加纳由索宁克（Soninke）人的先民建立"
+        },
+        {
+          "name": "polity_type",
+          "value": "贸易王国／帝国。",
+          "span": "L192",
+          "claim": "源文以帝国与王国并称。",
+          "scope": "source_claim",
+          "quote": "全盛时期的帝国非常富有"
+        },
+        {
+          "name": "territory",
+          "value": "首都昆比撒勒城（Kumbi Saleh），位于撒哈拉贸易之路的南部终点。",
+          "span": "L192",
+          "claim": "源文给出其首都与区位。",
+          "scope": "source_claim",
+          "quote": "帝国的首都是昆比撒勒城（Kumbi Saleh）"
+        },
+        {
+          "name": "functions",
+          "value": "以贸易和农业积累财富，黄金为主要来源；用奴隶和铜交换纺织品、珠子等制成品。",
+          "span": "L192",
+          "claim": "源文给出其经济基础。",
+          "scope": "source_claim",
+          "quote": "但黄金是其财富的主要来源"
+        },
+        {
+          "name": "historical_context",
+          "value": "11世纪中衰落，1230年台克鲁尔占领其首都，帝国随即灭亡。",
+          "span": "L194",
+          "claim": "源文给出其衰亡过程。",
+          "scope": "source_claim",
+          "quote": "台克鲁尔（Takrur）在1230年占领其首都"
+        }
+      ]
+    },
+    {
+      "slug": "kumbi-saleh",
+      "candidate_id": "kumbi-saleh-place",
+      "type": "place",
+      "title": "昆比撒勒城",
+      "name_en": "Kumbi Saleh",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L192、L194",
+      "location": "第5章，非洲，西非贸易王国段落",
+      "sentence_summary": "昆比撒勒城是加纳帝国首都与撒哈拉贸易之路南端终点的贸易中心，因地理位置对贸易课税；都城分两城区，穆斯林城区有不少于12个清真寺。",
+      "description_zh": "昆比撒勒城（Kumbi Saleh）是加纳帝国的首都，位于撒哈拉沙漠贸易之路的南部终点，是这里的贸易中心，其重要性无可比拟，所处地理位置也令其有理由对贸易课税。加纳的建筑和城市规划高度发达，穆斯林居住在都城两个独立城区中的一个，该城区有不少于12个清真寺；另一个城区是国王的属地，围绕城墙。[S1，L192、L194]",
+      "description_en": "Kumbi Saleh was the capital of Ghana at the southern terminus of the Saharan trade, a trading centre whose position justified taxing commerce. Its planning was advanced: Muslims lived in one of two separate urban quarters with at least twelve mosques, the other being the king's walled domain. [S1, L192, L194]",
+      "source_context": "源文以昆比撒勒城说明西非城市的规划水平与贸易区位。",
+      "gaps": "源文未载城市面积、人口与建筑遗存状况；「不少于12个清真寺」未给出处。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "昆比撒勒城（Kumbi Saleh）",
+          "span": "L192",
+          "claim": "源文给出该地名。",
+          "scope": "basic_fact",
+          "quote": "帝国的首都是昆比撒勒城（Kumbi Saleh）"
+        },
+        {
+          "name": "place_type",
+          "value": "帝国首都与贸易中心。",
+          "span": "L192",
+          "claim": "源文界定其城市职能。",
+          "scope": "source_claim",
+          "quote": "昆比撒勒城是这里的贸易中心"
+        },
+        {
+          "name": "spatial_scope",
+          "value": "位于撒哈拉沙漠贸易之路的南部终点。",
+          "span": "L192",
+          "claim": "源文给出其区位。",
+          "scope": "source_claim",
+          "quote": "在撒哈拉沙漠贸易之路的南部终点"
+        },
+        {
+          "name": "historical_context",
+          "value": "都城分两个独立城区：穆斯林城区有不少于12个清真寺，国王城区围绕城墙、内有宫殿与穹顶建筑。",
+          "span": "L194",
+          "claim": "源文描述都城的双城区结构。",
+          "scope": "source_claim",
+          "quote": "穆斯林城区有不少于12个清真寺"
+        }
+      ]
+    },
+    {
+      "slug": "bantu",
+      "candidate_id": "bantu-culture",
+      "type": "culture",
+      "title": "班图人",
+      "name_en": "Bantu peoples",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L198",
+      "location": "第5章，非洲，南部非洲段落",
+      "sentence_summary": "班图部落继承铁器时代技术，自大陆中心缓慢南迁，公元500年在夸祖鲁-纳塔尔引入铁器时代文化，1050年左右建立早期钢铁厂，部分部落仍继续狩猎采集。",
+      "description_zh": "班图人是源文所述非洲南部的部落群体，继承铁器时代的技术，缓慢地从大陆的中心向南迁移。他们使用长矛、弓箭、网与挖掘棒，并设置捕捉动物的陷阱，定居在今赞比亚、津巴布韦和南非地区。在南非夸祖鲁-纳塔尔省，班图人在公元500年引入了铁器时代的文化，1050年左右建立了早期的钢铁厂；一些部落即使造出铁制工具，仍继续狩猎和采集。[S1，L198]",
+      "description_en": "The Bantu are the southern African peoples described by the source as inheritors of Iron Age technique who moved slowly south from the continent's centre. In KwaZulu-Natal they introduced Iron Age culture around 500 CE and built early ironworks by about 1050; some groups kept hunting and gathering despite making iron tools. [S1, L198]",
+      "source_context": "源文以班图人的南迁说明铁器技术在非洲南部的传播方式。",
+      "gaps": "源文未载语言分支、迁徙路线与人口规模；「钢铁厂」的规模与技术细节亦未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "班图（Bantu）部落",
+          "span": "L198",
+          "claim": "源文以班图部落称该群体。",
+          "scope": "basic_fact",
+          "quote": "在非洲南部，班图部落继承铁器时代的技术"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "自大陆中心南迁，定居于今赞比亚、津巴布韦和南非。",
+          "span": "L198",
+          "claim": "源文给出其迁徙方向与定居地。",
+          "scope": "source_claim",
+          "quote": "他们定居在今天的赞比亚、津巴布韦和南非地区"
+        },
+        {
+          "name": "characteristics",
+          "value": "公元500年在夸祖鲁-纳塔尔引入铁器时代文化，1050年左右建立早期钢铁厂。",
+          "span": "L198",
+          "claim": "源文给出其技术时间表。",
+          "scope": "source_claim",
+          "quote": "班图人在公元500年引入了铁器时代的文化，1050年左右建立了早期的钢铁厂"
+        },
+        {
+          "name": "distinctions",
+          "value": "部分部落即使造出铁制工具，仍继续狩猎和采集，未发展农业文化。",
+          "span": "L198",
+          "claim": "源文指出其生计的多样性。",
+          "scope": "source_claim",
+          "quote": "一些班图人部落并没有像其他地区一样发展出农业文化"
+        }
+      ]
+    },
+    {
+      "slug": "zapotec",
+      "candidate_id": "zapotec-culture",
+      "type": "culture",
+      "title": "萨巴特克文化",
+      "name_en": "Zapotec",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L202",
+      "location": "第5章，拉丁美洲，萨巴特克段落",
+      "sentence_summary": "萨巴特克文化起源于瓦哈卡山谷，中心在阿尔班山，以动物与拟人形瓮棺闻名，属农耕定居文明，其文字是中美洲最早的文字系统之一且未能破译。",
+      "description_zh": "萨巴特克（Zapotec）文化是源文所述起源于瓦哈卡（Oaxaca）山谷的早期文化，中心是阿尔班山举行仪式的地区。尽管有金匠和陶工等工匠，它仍属农耕定居文明；陶工以制造有动物和拟人化形状的瓮棺而闻名，祖先崇拜是其中心信仰。萨巴特克人的文字系统是中美洲最早的文字系统之一，但年代不确定、文字亦未能破译。[S1，L202]",
+      "description_en": "The Zapotec are the early culture from the Oaxaca valley described by the source, centred on the ceremonial site of Monte Albán. Though they had goldsmiths and potters, they were a settled farming civilisation; potters are known for urns in animal and anthropomorphic form, and ancestor worship was central. Their script is among Mesoamerica's earliest but is undeciphered. [S1, L202]",
+      "source_context": "源文以萨巴特克作为拉丁美洲在欧洲人到来前已形成复杂文化的例证。",
+      "gaps": "源文未载其聚落规模、政治组织与年代序列的细节；文字「未能被破译」意味着无法从内部文献取得证据。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "萨巴特克（Zapotec）",
+          "span": "L202",
+          "claim": "源文给出其中文名与原文名。",
+          "scope": "basic_fact",
+          "quote": "早期萨巴特克（Zapotec）文化"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "起源于瓦哈卡（Oaxaca）山谷，中心在阿尔班山。",
+          "span": "L202",
+          "claim": "源文给出其地理范围与中心。",
+          "scope": "source_claim",
+          "quote": "起源于瓦哈卡（Oaxaca）山谷的早期萨巴特克（Zapotec）文化"
+        },
+        {
+          "name": "temporal_scope",
+          "value": "公元前500到公元前200年之间是最早的繁荣时期。",
+          "span": "L202",
+          "claim": "源文给出其早期繁荣时段。",
+          "scope": "source_claim",
+          "quote": "公元前500到公元前200年之间是最早的繁荣时期"
+        },
+        {
+          "name": "characteristics",
+          "value": "农耕定居文明；陶工以动物与拟人形瓮棺闻名；祖先崇拜为中心信仰。",
+          "span": "L202",
+          "claim": "源文给出其生计、工艺与信仰特征。",
+          "scope": "source_claim",
+          "quote": "陶工以制造有动物和拟人化形状的瓮棺而闻名"
+        },
+        {
+          "name": "research_boundary",
+          "value": "文字系统为中美洲最早之一，但年代不确定、文字未能破译。",
+          "span": "L202",
+          "claim": "源文注明其文字的研究限制。",
+          "scope": "source_claim",
+          "quote": "但是它们的年代还不确定，文字亦未能被破译"
+        }
+      ]
+    },
+    {
+      "slug": "monte-alban",
+      "candidate_id": "monte-alban-place",
+      "type": "place",
+      "title": "阿尔班山",
+      "name_en": "Monte Albán",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L202",
+      "location": "第5章，拉丁美洲，萨巴特克段落",
+      "sentence_summary": "阿尔班山是萨巴特克文化的仪式中心，公元前500至前200年为最早繁荣期，其石碑上有雕刻的文字和图形，年代不确定。",
+      "description_zh": "阿尔班山是源文所述萨巴特克文化举行仪式的地区，也是其中心所在。公元前500到公元前200年之间是最早的繁荣时期；考古学家在阿尔班山的石碑上发现了雕刻的文字和图形，但其年代还不确定，文字亦未能被破译。[S1，L202]",
+      "description_en": "Monte Albán is the ceremonial centre of Zapotec culture named by the source, flourishing earliest between 500 and 200 BCE. Its stelae carry carved glyphs and figures, but their date is uncertain and the script undeciphered. [S1, L202]",
+      "source_context": "源文以阿尔班山作为萨巴特克仪式与文字证据的所在地。",
+      "gaps": "源文未载遗址范围、建筑群构成与人口；石碑数量与形制亦未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "阿尔班（Albán）山",
+          "span": "L202",
+          "claim": "源文给出该地名。",
+          "scope": "basic_fact",
+          "quote": "其中心是阿尔班（Albán）山举行仪式的地区"
+        },
+        {
+          "name": "place_type",
+          "value": "举行仪式的地区（仪式中心）。",
+          "span": "L202",
+          "claim": "源文界定其职能。",
+          "scope": "source_claim",
+          "quote": "阿尔班（Albán）山举行仪式的地区"
+        },
+        {
+          "name": "period_active",
+          "value": "公元前500到公元前200年之间为最早繁荣期。",
+          "span": "L202",
+          "claim": "源文给出其繁荣时段。",
+          "scope": "source_claim",
+          "quote": "公元前500到公元前200年之间是最早的繁荣时期"
+        },
+        {
+          "name": "historical_context",
+          "value": "石碑上发现雕刻的文字和图形，年代不确定。",
+          "span": "L202",
+          "claim": "源文记载该地的文字证据及其限制。",
+          "scope": "source_claim",
+          "quote": "考古学家在阿尔班山的石碑上发现了雕刻的文字和图形"
+        }
+      ]
+    },
+    {
+      "slug": "teotihuacan",
+      "candidate_id": "teotihuacan-culture",
+      "type": "culture",
+      "title": "特奥蒂瓦坎",
+      "name_en": "Teotihuacán",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L204、L214",
+      "location": "第5章，拉丁美洲，特奥蒂瓦坎段落",
+      "sentence_summary": "特奥蒂瓦坎是可能多达20万居民的大都市，公元600年左右达顶峰，陶器作坊超过150个，一个作坊出土15,000多个陶土模具，其陶瓷在中美洲广泛交易。",
+      "description_zh": "特奥蒂瓦坎（Teotihuacán）是源文所述位于今墨西哥城附近的大都市，可能有多达20万居民，在公元600年左右发展至顶峰，是中美洲发现的第一个具有一系列陶器和其他瓷制品制造痕迹的地方。城中陶器生产作坊超过150个；在一个作坊中，考古学家发现了15,000多个用来制造碗的基本形状的陶土模具。其陶瓷曾在中美洲被广泛用于交易，换取绿咬鹃羽毛等奢侈品。[S1，L204、L214]",
+      "description_en": "Teotihuacán is the metropolis near modern Mexico City described by the source, possibly housing 200,000 people and peaking around 600 CE — the first place in Mesoamerica with evidence of systematic pottery manufacture. Over 150 workshops operated; one yielded more than 15,000 clay moulds for bowls, and its ceramics were traded widely for luxuries such as quetzal feathers. [S1, L204, L214]",
+      "source_context": "源文以特奥蒂瓦坎说明人口规模如何催生模具化的批量陶作。",
+      "gaps": "源文未载其建筑群、政治结构与衰亡过程；「可能多达20万」为估计值，未给出处。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "特奥蒂瓦坎（Teotihuacán）",
+          "span": "L204",
+          "claim": "源文给出其中文名与原文名。",
+          "scope": "basic_fact",
+          "quote": "特奥蒂瓦坎（Teotihuacán）是一个可能有多达20万居民的大都市"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "位于今天的墨西哥城不远。",
+          "span": "L204",
+          "claim": "源文给出其位置。",
+          "scope": "source_claim",
+          "quote": "位于今天的墨西哥城不远"
+        },
+        {
+          "name": "temporal_scope",
+          "value": "公元600年左右发展至顶峰。",
+          "span": "L204",
+          "claim": "源文给出其鼎盛时间。",
+          "scope": "source_claim",
+          "quote": "它在公元600年左右发展至顶峰"
+        },
+        {
+          "name": "characteristics",
+          "value": "陶器作坊超过150个；一个作坊出土15,000多个制造碗的陶土模具；容器饰鸟类与动物图案，施红棕与绿色。",
+          "span": "L204",
+          "claim": "源文以作坊数量与模具数量说明其生产规模。",
+          "scope": "source_claim",
+          "quote": "考古学家发现了15,000多个用来制造碗的基本形状的陶土模具"
+        },
+        {
+          "name": "historical_context",
+          "value": "陶瓷在中美洲被广泛用于交易，换取绿咬鹃羽毛等奢侈品。",
+          "span": "L214",
+          "claim": "源文说明其陶瓷的交换范围。",
+          "scope": "source_claim",
+          "quote": "特奥蒂瓦坎陶瓷曾在中美洲被广泛用于交易"
+        }
+      ]
+    },
+    {
+      "slug": "moche",
+      "candidate_id": "moche-culture",
+      "type": "culture",
+      "title": "莫希文化",
+      "name_en": "Moche",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L216",
+      "location": "第5章，拉丁美洲，莫希段落",
+      "sentence_summary": "莫希文化约公元200至700年主导秘鲁北海岸，使用陶瓷模具批量生产，改善马镫壶嘴并制作人形、动物形与建筑形容器及头部形器皿。",
+      "description_zh": "莫希（Moche）文化是源文所述约公元200到700年间主导秘鲁北海岸的文化，同样使用陶瓷模具进行批量生产。莫希陶工改善了马镫壶嘴，使之成为圆弧与直线管的结合形态，并附着在模仿人类、动物、建筑形状的容器上；他们还创造了人类头部形状的器皿。[S1，L216]",
+      "description_en": "The Moche dominated Peru's north coast between about 200 and 700 CE and also mass-produced pottery from moulds. Their potters refined the stirrup spout into a combination of curved and straight tube, attached to vessels shaped as humans, animals and buildings, and made vessels in the form of human heads. [S1, L216]",
+      "source_context": "源文以莫希说明模具批量生产在安第斯地区的独立出现。",
+      "gaps": "源文未载其聚落、灌溉系统与政治组织；器物的具体出土地与数量亦未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "莫希（Moche）文化",
+          "span": "L216",
+          "claim": "源文给出其中文名与原文名。",
+          "scope": "basic_fact",
+          "quote": "莫希（Moche）文化主导着秘鲁北海岸"
+        },
+        {
+          "name": "temporal_scope",
+          "value": "大约公元200到700年之间。",
+          "span": "L216",
+          "claim": "源文给出其存续时段。",
+          "scope": "source_claim",
+          "quote": "大约在公元200到700年之间"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "秘鲁北海岸。",
+          "span": "L216",
+          "claim": "源文给出其地理范围。",
+          "scope": "source_claim",
+          "quote": "主导着秘鲁北海岸"
+        },
+        {
+          "name": "characteristics",
+          "value": "使用陶瓷模具批量生产；改善马镫壶嘴为圆弧与直线管结合；制作人形、动物形、建筑形容器与头部形器皿。",
+          "span": "L216",
+          "claim": "源文给出其成型技术与器形特征。",
+          "scope": "source_claim",
+          "quote": "莫希陶工改善了马镫壶嘴，使之呈现为一种圆弧和直线管的结合形态"
+        }
+      ]
+    },
+    {
+      "slug": "maya",
+      "candidate_id": "maya-culture",
+      "type": "culture",
+      "title": "玛雅文化",
+      "name_en": "Maya",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L218",
+      "location": "第5章，拉丁美洲，玛雅段落",
+      "sentence_summary": "玛雅文化在特奥蒂瓦坎与奥尔梅克影响下发展，中心公元前600年已形成、前250至公元900年鼎盛，有复杂日历与中美洲最先进文字系统，记录员多为统治阶层。",
+      "description_zh": "玛雅文化是源文所述在特奥蒂瓦坎文明和早期奥尔梅克文化强烈影响下获得极大发展的文化。玛雅中心早在公元前600年就已形成，在公元前250年到公元900年之间达到鼎盛；其独特成就包括复杂的日历系统和中美洲最先进的文字系统。玛雅的记录员和花瓶画家往往是统治阶层的成员，甚至包括非嫡系的皇室成员。[S1，L218]",
+      "description_en": "The Maya are the culture the source says developed strongly under Teotihuacán and earlier Olmec influence. Centres formed by 600 BCE and flourished between 250 BCE and 900 CE; distinctive achievements include a complex calendar and Mesoamerica's most advanced script. Scribes and vase painters were often members of the ruling class. [S1, L218]",
+      "source_context": "源文以玛雅说明文字与图像生产如何由统治阶层承担。",
+      "gaps": "源文未载其城邦数量、政治结构与衰亡原因；「最先进」为源文的比较判断。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "玛雅（Maya）文化",
+          "span": "L218",
+          "claim": "源文以玛雅文化称该文化。",
+          "scope": "basic_fact",
+          "quote": "玛雅文化获得了极大的发展"
+        },
+        {
+          "name": "temporal_scope",
+          "value": "中心公元前600年已形成，公元前250年至公元900年达鼎盛。",
+          "span": "L218",
+          "claim": "源文给出其形成与鼎盛时段。",
+          "scope": "source_claim",
+          "quote": "玛雅中心早在公元前600年就已形成，同时在公元前250年到公元900年之间达到鼎盛时期"
+        },
+        {
+          "name": "characteristics",
+          "value": "复杂的日历系统与中美洲最先进的文字系统；字符见于彩绘花瓶、插图书籍、石碑与壁画。",
+          "span": "L218",
+          "claim": "源文列出其两项独特成就与载体。",
+          "scope": "source_claim",
+          "quote": "玛雅人独特的成就中有复杂的日历系统和中美洲最先进的文字系统"
+        },
+        {
+          "name": "historical_context",
+          "value": "记录员和花瓶画家往往是统治阶层成员，甚至包括非嫡系皇室成员。",
+          "span": "L218",
+          "claim": "源文给出书写者的社会身份。",
+          "scope": "source_claim",
+          "quote": "玛雅的记录员和花瓶画家往往是统治阶层的成员"
+        }
+      ]
+    },
+    {
+      "slug": "maya-script",
+      "candidate_id": "maya-script-term",
+      "type": "term",
+      "title": "玛雅文字",
+      "name_en": "Maya script",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L218",
+      "location": "第5章，拉丁美洲，玛雅段落",
+      "sentence_summary": "玛雅文字是由代表玛雅语言符号组成的象形文字书写系统，见于彩绘花瓶、插图书籍、石碑与壁画。",
+      "description_zh": "玛雅文字是源文所述中美洲最先进的文字系统，是一个由代表玛雅语言符号组成的象形文字书写系统。这些字符最常出现在彩绘花瓶、插图书籍或文本、大量的石碑和壁画中。[S1，L218]",
+      "description_en": "Maya script is the most advanced writing system in Mesoamerica according to the source: a hieroglyphic system of signs representing the Maya language, found above all on painted vases, illustrated books, stelae and murals. [S1, L218]",
+      "source_context": "源文把玛雅文字与日历并列为玛雅的两项独特成就。",
+      "gaps": "源文未载字符数量、释读史与语法结构；插图书籍的实物状况亦未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "玛雅文字",
+          "span": "L218",
+          "claim": "源文以「文字系统」称之。",
+          "scope": "basic_fact",
+          "quote": "中美洲最先进的文字系统"
+        },
+        {
+          "name": "definition",
+          "value": "由代表玛雅语言符号组成的象形文字书写系统。",
+          "span": "L218",
+          "claim": "源文给出其符号性质。",
+          "scope": "source_claim",
+          "quote": "后者是一个由代表玛雅语言符号组成的象形文字书写系统"
+        },
+        {
+          "name": "examples",
+          "value": "彩绘花瓶、插图书籍或文本、石碑与壁画。",
+          "span": "L218",
+          "claim": "源文列出字符出现的载体。",
+          "scope": "source_claim",
+          "quote": "在彩绘花瓶、插图书籍或文本、大量的石碑和壁画中最常出现这些字符"
+        },
+        {
+          "name": "source_interpretation",
+          "value": "被源文评为中美洲最先进的文字系统。",
+          "span": "L218",
+          "claim": "源文给出比较性评价。",
+          "scope": "interpretive_claim",
+          "quote": "中美洲最先进的文字系统"
+        }
+      ]
+    },
+    {
+      "slug": "woodland-period",
+      "candidate_id": "woodland-period-term",
+      "type": "term",
+      "title": "林地时期",
+      "name_en": "Woodland period",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L244",
+      "location": "第5章，北美洲，林地时期段落",
+      "sentence_summary": "“林地”指北美公元前1000年到公元1000年的时期，出现农业定居点与广泛贸易网络，工具生产发展缓慢，制陶并继续用长矛打猎，后期才以弓箭替代。",
+      "description_zh": "林地时期是源文所述北美在公元前1000年到公元1000年之间的时期。在此期间出现过一些农业定居点；尽管广泛的贸易网络已经发展起来，许多小部落仍继续半游牧式的狩猎和采集。这一时期工具生产发展缓慢：人们制作陶器，并继续用长矛打猎，仅在后期才以弓和箭替代长矛。[S1，L244]",
+      "description_en": "The Woodland period is the source's term for North America between 1000 BCE and 1000 CE. Some farming settlements appeared and trade networks spread, yet many small tribes remained semi-nomadic hunters and gatherers. Tool production changed slowly: pottery was made, hunting continued with spears, and bows and arrows replaced spears only late. [S1, L244]",
+      "source_context": "源文以林地时期作为北美与中南部美洲对比的基准。",
+      "gaps": "源文未载该时期的区域分期、陶器形制与贸易网络的具体路线。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "林地（Woodland）时期",
+          "span": "L244",
+          "claim": "源文给出该术语与原文名。",
+          "scope": "basic_fact",
+          "quote": "“林地”（Woodland）一词指的是北美在公元前1000年到公元1000年的时期"
+        },
+        {
+          "name": "historical_context",
+          "value": "公元前1000年到公元1000年。",
+          "span": "L244",
+          "claim": "源文给出该时期的起讫。",
+          "scope": "basic_fact",
+          "quote": "北美在公元前1000年到公元1000年的时期"
+        },
+        {
+          "name": "characteristics",
+          "value": "出现农业定居点与广泛贸易网络，但许多小部落继续半游牧狩猎采集。",
+          "span": "L244",
+          "claim": "源文给出该时期的经济形态。",
+          "scope": "source_claim",
+          "quote": "尽管在这个时期广泛的贸易网络已经发展起来，但许多小部落继续半游牧式的狩猎和采集"
+        },
+        {
+          "name": "distinctions",
+          "value": "工具生产发展缓慢；制陶并继续用长矛打猎，仅在后期以弓箭替代。",
+          "span": "L244",
+          "claim": "源文给出该时期的技术变化节奏。",
+          "scope": "source_claim",
+          "quote": "这一时期内的工具生产发展缓慢"
+        }
+      ]
+    },
+    {
+      "slug": "thule-culture",
+      "candidate_id": "thule-culture-culture",
+      "type": "culture",
+      "title": "图勒文化",
+      "name_en": "Thule culture",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L246、L254",
+      "location": "第5章，北美洲，北极段落",
+      "sentence_summary": "图勒的原始因纽特人约公元1000年在阿拉斯加沿海发展、13世纪到达格陵兰，以雪块圆屋冰屋为象征，用小型鱼叉刃捕海豹，制造木质雪橇。",
+      "description_zh": "图勒文化是源文所述原始因纽特人的文化：公元1000年左右在阿拉斯加沿海发展起来，并在13世纪左右到达格陵兰岛，最终取代了多塞特文化。他们用雪块建造圆形房子——冰屋，已被当作图勒的象征；其鱼叉顶端刀刃很小，用大型鱼叉捕捉海豹和其他海洋哺乳动物，用较小鱼叉狩猎小型陆地动物和鸟类，并制造由北极特种犬拉动的木质雪橇。[S1，L246、L254]",
+      "description_en": "Thule culture is that of the proto-Inuit who developed along the Alaskan coast around 1000 CE, reached Greenland by the thirteenth century and replaced the Dorset. Their round snow-block houses, igloos, stand as the emblem of Thule; small harpoon blades served for seals and sea mammals, and they built wooden sledges drawn by Arctic dogs. [S1, L246, L254]",
+      "source_context": "源文以图勒说明北极人群在严酷气候中的技术适应。",
+      "gaps": "源文未载其迁徙路线、聚落数量与工具组合的完整清单；与多塞特文化的关系只述「取代」。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与多塞特文化的取代关系，契约无 culture→culture 的更替谓词。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "图勒（Thule）的原始因纽特人",
+          "span": "L246",
+          "claim": "源文以图勒的原始因纽特人称该群体。",
+          "scope": "basic_fact",
+          "quote": "他们最终被图勒（Thule）的原始因纽特人"
+        },
+        {
+          "name": "temporal_scope",
+          "value": "公元1000年左右在阿拉斯加沿海发展，13世纪左右到达格陵兰岛。",
+          "span": "L254",
+          "claim": "源文给出其发展时间与扩散。",
+          "scope": "source_claim",
+          "quote": "公元1000年左右，原始因纽特人在阿拉斯加沿海发展起来，并在13世纪左右到达格陵兰岛"
+        },
+        {
+          "name": "characteristics",
+          "value": "雪块圆屋（冰屋）为象征；鱼叉刃很小，分大型与小型鱼叉用途；木质雪橇由特种犬拉动。",
+          "span": "L254",
+          "claim": "源文列出其居住与捕猎技术。",
+          "scope": "source_claim",
+          "quote": "图勒人制作的鱼叉顶端刀刃很小"
+        },
+        {
+          "name": "distinctions",
+          "value": "多塞特文化最终被图勒的原始因纽特人所取代。",
+          "span": "L246",
+          "claim": "源文说明图勒与多塞特文化的更替关系。",
+          "scope": "source_claim",
+          "quote": "他们最终被图勒（Thule）的原始因纽特人"
+        }
+      ]
+    },
+    {
+      "slug": "igloo",
+      "candidate_id": "igloo-term",
+      "type": "term",
+      "title": "冰屋",
+      "name_en": "igloo",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L254",
+      "location": "第5章，北美洲，北极段落",
+      "sentence_summary": "冰屋是用雪块建造的圆形房子，与整个因纽特文化密切相关，已被当作图勒的象征。",
+      "description_zh": "冰屋（igloo）是源文所述用雪块建造的圆形房子。源文指出，尽管它与整个因纽特文化都有密切联系，但已被当作图勒的象征。[S1，L254]",
+      "description_en": "The igloo is the round house built of snow blocks described by the source. Although tied to Inuit culture as a whole, it has come to stand as the emblem of Thule. [S1, L254]",
+      "source_context": "源文以冰屋说明北极人群如何以本地材料解决居住问题。",
+      "gaps": "源文未载其建造工序、尺寸与使用季节。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "冰屋（igloo）",
+          "span": "L254",
+          "claim": "源文给出中文名与原文名。",
+          "scope": "basic_fact",
+          "quote": "圆形房子——冰屋（igloo）"
+        },
+        {
+          "name": "definition",
+          "value": "用雪块建造的圆形房子。",
+          "span": "L254",
+          "claim": "源文给出其材料与形状。",
+          "scope": "source_claim",
+          "quote": "他们用雪块建造的圆形房子"
+        },
+        {
+          "name": "historical_context",
+          "value": "与整个因纽特文化密切相关，但已被当作图勒的象征。",
+          "span": "L254",
+          "claim": "源文说明其归属与象征地位。",
+          "scope": "source_claim",
+          "quote": "尽管与整个因纽特文化都有密切联系，但已被当作图勒的象征"
+        }
+      ]
+    }
+  ]
+}

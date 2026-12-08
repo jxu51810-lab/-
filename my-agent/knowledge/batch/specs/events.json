@@ -1,0 +1,72 @@
+{
+  "cards": [
+    {
+      "slug": "persian-conquest-babylon",
+      "candidate_id": "persian-conquest-babylon-event",
+      "type": "event",
+      "title": "波斯征服巴比伦（公元前539年）",
+      "name_en": "Persian conquest of Babylon",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L91",
+      "location": "第2章，美索不达米亚，波斯征服段落",
+      "sentence_summary": "公元前539年，居鲁士大帝发动战争，波斯人征服巴比伦。",
+      "description_zh": "公元前539年，居鲁士大帝发动战争，波斯人征服了巴比伦。源文只用这一句记载该事件，未展开战争过程、具体地点或战后结果。[S1，L91]",
+      "description_en": "In 539 BCE, Cyrus the Great launched a war and the Persians conquered Babylon. The source records the event in a single sentence and does not elaborate on the campaign, its specific location, or its aftermath. [S1, L91]",
+      "source_context": "源文在讨论美索不达米亚被波斯征服、地区市场经济要素延续时提到该事件。",
+      "gaps": "战争过程、具体地点、双方兵力、战后治理与直接后果未载；不能补写。",
+      "confidence": "low",
+      "relations_note": "暂无正式关系；与居鲁士大帝、巴比伦、波斯等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "波斯征服巴比伦",
+          "span": "L91",
+          "claim": "该事件为波斯征服巴比伦。",
+          "scope": "basic_fact",
+          "quote": "波斯人征服了巴比伦"
+        },
+        {
+          "name": "date_range",
+          "value": "公元前539年",
+          "span": "L91",
+          "claim": "事件发生于公元前539年。",
+          "scope": "basic_fact",
+          "quote": "公元前539年"
+        },
+        {
+          "name": "location",
+          "value": "巴比伦",
+          "span": "L91",
+          "claim": "事件地点为巴比伦。",
+          "scope": "basic_fact",
+          "quote": "波斯人征服了巴比伦"
+        },
+        {
+          "name": "participants",
+          "value": "居鲁士大帝、波斯人、巴比伦",
+          "span": "L91",
+          "claim": "参与者包括居鲁士大帝、波斯人与巴比伦。",
+          "scope": "basic_fact",
+          "quote": "居鲁士大帝（Cyrus the Great）发动战争，波斯人征服了巴比伦"
+        },
+        {
+          "name": "cause",
+          "value": "居鲁士大帝发动战争。",
+          "span": "L91",
+          "claim": "源文称居鲁士大帝发动战争。",
+          "scope": "source_claim",
+          "quote": "居鲁士大帝（Cyrus the Great）发动战争"
+        },
+        {
+          "name": "result",
+          "value": "波斯人征服巴比伦。",
+          "span": "L91",
+          "claim": "结果为波斯人征服巴比伦。",
+          "scope": "basic_fact",
+          "quote": "波斯人征服了巴比伦"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "source_id": "world-design-history-ch10",
+  "kind": "text",
+  "path": "sources/world-design-history-ch10/full.md",
+  "original_pdf": null,
+  "original_filename": "10.md（微信接收，无 MinerU 前缀；正文结构与前九章 MinerU 输出一致）",
+  "work_id": "world-design-history",
+  "independence_group": "book_world-design-history",
+  "sha256": "95AEF8D6FB4D53EEDA872EF9D6DD466B19DA3B2E684CD13096FE3B7167507D76",
+  "line_count": 624,
+  "char_count": 45314,
+  "byte_count": 98794,
+  "pages": null,
+  "empty_text_pages": null,
+  "extraction": {
+    "tool": "MinerU",
+    "version": "user-provided 2026-12-06",
+    "status": "provided_transcription_unreviewed"
+  },
+  "page_map": "sources/world-design-history-ch10/page-map.json",
+  "previous_transcription": null,
+  "previous_page_map": null,
+  "notes": [
+    "用户提供的 Markdown（微信接收文件名 10.md）；按字节原样入库，未做任何字符替换，保留原文。",
+    "未提供对应 PDF，故 pages/empty_text_pages 为空、无页级映射；行号仅对应本 Markdown。",
+    "**章题与时段同在一行**：L1 是纯文本 `第 10 章 手工艺理想与艺术运动：英国及其他地区 (1861–1915) `（无 `#`，行末带一个半角空格），文件内没有任何 `# 第 10 章…` 标题。第一个 `##` 是 L3 `## ·简介`（「简介」前无空格，与第 9 章 `## · 简介` 不同形）。build_ch10_candidates 的 section 回算依赖这两点。",
+    "**`##` 共 16 条，全部是真小节**：L3 简介、L31 英国艺术与手工艺运动、L128 世纪行会、L154 艺术运动、L184 新的美学与书籍插图、L207 其他行会和工作室、L262 利伯提公司、L287 木马行会／凯尔姆斯哥特印刷厂以及私人出版运动、L367 设计教育和艺术与手工艺、L379 英国之外的艺术与手工艺运动、L395 参考文献、L397 文献综述、L405 著作、L608 著作章节、L614 论文、L622 学位论文。本章假标题不在 `##` 层，而在 `#` 层。",
+    "**两个一级标题都是书影排字，不得当章题**：L330 `# THE STORY OF THE GLITTER ING PLAIN OR THE LAND OF LIVING MEN CHAPTER I. OF THOSE THREE WHO CAME TO THE HOUSE OF THE RAVEN`（莫里斯《闪亮平原》章首，`GLITTER ING` 是版面断行留下的分裂拼写）、L361 `# IN THE BEGINNING`（《丹弗圣经》创世记开篇）。两条都排在被切断的正文句子之间，见下条。",
+    "**书影页插在正文句子中间（本章最严重的一处切裂）**：L328 以「霍恩斯倾向于古典——修」结尾（该句本身也不完整），L330–L364 是两页书影（L330 标题 + L332 图 + L335/L337 英文正文；L361 标题 + L363 英文圣经正文），L365 以「字、独创的木刻首字母、以红黑颜色印刷的描述性标题以及美观的双栏排版版式。」接续 L359 的「⋯⋯所出的主要作品是1902年印刷的用」。也就是说 L328–L365 之间至少有两条被切断的长句，跨过去取引文会拼出源文里并不相邻的文字。",
+    "**版面切裂（残句/断行/图注插入句中）**：L11→L13（「他」/「在认同克莱尔⋯⋯」）；L59→L61（「露西·福克纳（Lucy」/「Faulkner）」，姓名被行末切断）；L63→L65（「佣金的价格机」/ 图，后半句被图版挤走）；L113→L116（图注版权行插在正文句末与下句之间）；L196→L198（「《黄书》，一份大胆」/ 图）；**L223→L225（「（图」/「10.08）」，连图号都被切成两行，引文若跨此二行会同时含图号残片）**；L235→L238（图 10.08 的版权行插在正文中）；L258→L260（「埃塞克斯府印刷厂（Essex House」/「Press）」）；L266→L268（「利伯提家具和装饰工作室（Liberty Furniture and Decoration」/「Studio），韦伯德很多年⋯⋯」）；L284→L287（图 10.10 版权行之后直接接小节标题）；L353→L355（「五卷本《丹弗圣经》（Doves」/「Bible）」）；L385→L387（「1907年的建立中，」/ 图）；L618→L620（论文条目的标题被拆成两行）。",
+    "**分栏断行在行内留下单空格（28 行）**：L1、L9、L23、L29、L35、L90、L94、L106、L122、L150、L162、L174、L178、L182、L188、L194、L229、L240、L278、L289、L297、L304、L314、L320、L371、L383、L399、L401 各有一处「汉字 空格 汉字」。引文必须逐字含空格，否则 `_check_quotes` 会判为不逐字（第 9 章已因 L174「感 觉」踩过一次）。",
+    "**图注 14 条，图号不连续**：图 10.01（L53）、10.02（L69）、10.03（L78）、10.04（L112）、10.05（L144）、10.06（L168）、10.07（L202）、10.08（L235）、10.09（L246）、10.10（L284）、10.11（L292）、10.12（L310）、10.14（L348）、10.16（L391）。**图 10.13 全章未被引用也无图注；图 10.15 在 L355 正文中被引用（「（图10.15）」）却无图注**，两条都不补齐、不推测。另有跨章通用的「彩图」编号：L186「（彩图33）」。",
+    "**同章异写（并列照录，不改字、不取舍）**：① 戈德温／古德温——L158、L162 作「戈德温（E.W.Godwin）」，L266 作「古德温（E.W.Godwin）」，同一人两种译名；② 沃塞的名字——L158「查尔斯·安尼斯雷·沃塞」、L219「查尔斯·安尼斯莱·沃塞」（Annesley 一作「安尼斯雷」一作「安尼斯莱」）；③ 塔伯特／塔波特——同在 L176 内，「布鲁斯·塔伯特（Bruce Talbert）」「塔波特公司」「塔波特给杰弗里公司」，一行之内两种写法；④ 科布登-桑德森——L33「科布登-桑德森（T.J.Cobden-Sanderson）」、L351「库布顿·桑德森（T. J. Cobden-Sanderson）」、L355「库伯登-桑德森（Cobden-Sanderson）」，三种中文译名加两种缩写间距；⑤ 肯顿公司——L240「肯顿公司（Kendon and Company）」、L369「肯顿公司（Kenton and Company）」，同一机构两种拼写；⑥ 罗塞蒂——L21、L102 均作 `Rosetti`（通行 Rossetti）；⑦ 马多克斯·布朗——L21 作 `Ford Maddox Brown`（通行 Madox）；⑧ 马洛礼——L192 作 `Sir Tomas Malory`（通行 Thomas），且 L174 的 Jekyll 也作 `Tomas`；⑨ 库卡特——L176 作 `Tomas Edward Colcutt`（通行 Thomas Edward Collcutt）；⑩ 内勒／格里——L399 `Gillian Naylor` 作「基里安·内勒」、`Charlotte Gere` 作「柴洛特·格里」（通行译法分别为吉莉安、夏洛特）。",
+    "**源文自身的史实错讹（照录并标注，不改写）**：L23 称工人学院由「弗里德里克·丹尼森·莫里斯（F. D. Maurice, 1805—1872年）创立」——`F. D. Maurice` 即 John Frederick Denison Maurice，与威廉·莫里斯无亲属关系，源文把 Maurice 译作「莫里斯」，与同页的「威廉·莫里斯」撞名；L176 称「塔波特公司的亨利·W.伯特利（Henry W. Batley, 1872—1910年）的学生克里斯托弗·德莱赛」，生卒年与通行说法不符；L355 有 OCR 乱码「因美因库伯登-桑德森」。以上均按「原文如此」记录，建卡时不据此改写事实。",
+    "**注释混杂**：L130 的 `[Fors Clavigera，译者注：Force, symbolised by the club (clava) of Hercules; ⋯⋯ 代表的是人类的天赋、选择适当时机和努力进取]` 是中文译者插入的长注，方括号内为中英混排；引文若取此串须整段照录，不得删节后仍标同一 span。",
+    "**参考文献层可建卡的材料**：L399–L403 是中文撰写的文献综述（佩夫斯纳、内勒、安斯康与格里、兰伯恩、卡伦、斯坦斯基、卡明斯与卡普兰、卡普兰编、阿斯琳、利维、坎普、林德斯、瓦特金森、斯宾塞、麦卡西、克罗弗德、提尔布鲁克、富兰克林与特纳、尼德汉姆／邓拉普／德雷福斯）；L409–L607 是英文著作条目（`## 著作`，近 200 行）；L610–L612 著作章节；L616–L620 论文；L624 学位论文。英文条目可逐条核对作者、书名、出版地与年份，但仍属未逐页校对的书目转录；`## 著作` 内条目多为一行一条，亦有跨两行的（如 L500/L501 的 Lindsay 条目）。",
+    "**书目与正文的著录差异**：佩夫斯纳那本书，正文 L399 作 `Pioneers of the Modern Movement from William Morris to Walter Gropius`，书目 L549 作 `Pioneers of Modern Design from William Morris to Walter Gropius`（通行改题后的书名），且条目缺作者行；两处并存，并列保留，不合并、不改字。",
+    "**跨章重复实体**：普金（`pugin`，第 4 章）、威廉·莫里斯（`william-morris`，第 4 章）、凯尔姆斯哥特印刷厂（`kelmscott-press`，第 4 章）、《亚瑟王之死》（`le-morte-darthur`，第 6 章）、斯蒂芬·戴（`stephen-day`，第 7 章）、威廉·卡斯隆（`william-caslon`）与卡斯隆体（`caslon-type`，第 7 章）、罗伯特·索恩（`robert-thorne`，第 8 章）、约翰·拉斯金（`john-ruskin`，第 8 章）、弗雷德里克·沃克（`frederick-walker`，第 9 章）、南肯辛顿博物馆（`south-kensington-museum`，第 9 章）、《对比》（`contrasts-pugin`）、《现代设计先驱》（`pioneers-of-modern-design`）、《平面设计史》（`meggs-history-of-graphic-design`）——本章一律不重复建卡，只在关系层与文字中复用。",
+    "章节末无 PDF，故 `pages: null`；文件末尾无换行（末三字符为 `6. `），按 split 计 624 行（`wc -l` 计 623）。",
+    "引用前仍须对照纸本原页；不得据未逐页校对的行号写 original_quote。"
+  ]
+}

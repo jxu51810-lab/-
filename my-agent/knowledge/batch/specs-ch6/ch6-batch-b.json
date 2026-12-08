@@ -1,0 +1,853 @@
+{
+  "batch": "2026-12-05-ch6-b",
+  "cards": [
+    {
+      "slug": "caravel",
+      "candidate_id": "caravel-term",
+      "type": "term",
+      "title": "卡拉维尔轻帆船",
+      "name_en": "caravel",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L98",
+      "location": "第6章，葡萄牙和西班牙，船舶段落，图 6.03",
+      "sentence_summary": "卡拉维尔是葡萄牙王子与航海家亨利用于探索非洲海岸的轻型帆船：阔体、两到三根桅杆、三角形船帆，可高速航行。",
+      "description_zh": "卡拉维尔是源文所述15到17世纪葡萄牙崛起为航海大国的主要原因之一：一种轻型帆船，是葡萄牙王子以及航海家亨利用来探索非洲海岸的原创发明（图6.03）。它是一种阔体船只，配有两到三根桅杆，采用了三角形船帆，可以高速航行，葡萄牙人在探索非洲海岸时使用得非常频繁。[S1，L98]",
+      "description_en": "The caravel is the light sailing ship the source credits with Portugal's rise as a maritime power: a broad-hulled vessel with two or three masts and triangular sails, fast enough to be used constantly in exploring the African coast. [S1, L98]",
+      "source_context": "源文以卡拉维尔说明船体设计从划桨到风帆的转变。",
+      "gaps": "源文未载吨位、船长与具体建造地；「原创发明」是源文表述，未给出技术来源。",
+      "confidence": "high",
+      "relations_note": "与亨利王子的关联在源文以「用来探索非洲海岸的原创发明」表述，非明确的 creator 结构，未建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "caravel（源文括注英文）",
+          "span": "L98",
+          "claim": "源文给出英文词形。",
+          "scope": "basic_fact",
+          "quote": "轻型帆船“卡拉维尔”（caravel）"
+        },
+        {
+          "name": "characteristics",
+          "value": "阔体，两到三根桅杆，三角形船帆，可高速航行。",
+          "span": "L98",
+          "claim": "源文描述船型特征。",
+          "scope": "source_claim",
+          "quote": "配有两到三根桅杆，采用了三角形船帆"
+        },
+        {
+          "name": "applications",
+          "value": "葡萄牙人探索非洲海岸时频繁使用。",
+          "span": "L98",
+          "claim": "源文给出使用场景。",
+          "scope": "source_claim",
+          "quote": "葡萄牙人在探索非洲海岸时使用得非常频繁"
+        }
+      ]
+    },
+    {
+      "slug": "carrack",
+      "candidate_id": "carrack-term",
+      "type": "term",
+      "title": "克拉克大帆船",
+      "name_en": "carrack",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L100",
+      "location": "第6章，葡萄牙和西班牙，船舶段落",
+      "sentence_summary": "克拉克大帆船是15世纪末取代卡拉维尔的更大吨位船型，三到四根桅杆、操作更复杂，用于印度航线与跨大西洋远途航行。",
+      "description_zh": "克拉克大帆船是源文所述到15世纪末期取代卡拉维尔轻帆船的船型：吨位更大、操作更复杂，配备三到四根桅杆，设计主要用来适应印度航线和横跨大西洋等远途航行。为了制造它，葡萄牙船舶设计师融合了已知船只类型的各方面设计，加入了一种更先进的新式帆索具以帮助船只在大风大浪中保持稳定。[S1，L100]",
+      "description_en": "The carrack replaced the caravel late in the fifteenth century: larger, more complex to handle and rigged with three or four masts for the India route and Atlantic crossings, combining features of known ship types with new rigging for stability in heavy weather. [S1, L100]",
+      "source_context": "源文以克拉克说明远洋航线的船型升级。",
+      "gaps": "源文未载吨位数字、建造港口与帆索具细节。",
+      "confidence": "high",
+      "relations_note": "与卡拉维尔为前后取代关系，但无对应谓词（preceded_by 的 domain/range 为 culture），未建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "carrack",
+          "span": "L100",
+          "claim": "源文给出英文词形。",
+          "scope": "basic_fact",
+          "quote": "克拉克（carrack）大帆船"
+        },
+        {
+          "name": "characteristics",
+          "value": "吨位更大、操作更复杂，三到四根桅杆，配备新式帆索具。",
+          "span": "L100",
+          "claim": "源文描述船型特征。",
+          "scope": "source_claim",
+          "quote": "新型船只吨位更大、操作更复杂，配备有三到四根桅杆"
+        },
+        {
+          "name": "applications",
+          "value": "适应印度航线与横跨大西洋的远途航行。",
+          "span": "L100",
+          "claim": "源文给出设计目的。",
+          "scope": "source_claim",
+          "quote": "设计主要用来适应印度航线和横跨大西洋等远途航行"
+        }
+      ]
+    },
+    {
+      "slug": "henry-the-navigator",
+      "candidate_id": "henry-the-navigator-person",
+      "type": "person",
+      "title": "航海家亨利",
+      "name_en": "Henry the Navigator",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L98",
+      "location": "第6章，葡萄牙和西班牙，船舶段落",
+      "sentence_summary": "航海家亨利是葡萄牙王子，卡拉维尔轻帆船是他用来探索非洲海岸的原创发明。",
+      "description_zh": "航海家亨利是源文所述葡萄牙王子。源文指出卡拉维尔轻帆船是这位王子用来探索非洲海岸的原创发明。[S1，L98]",
+      "description_en": "Henry the Navigator is the Portuguese prince whom the source credits with the caravel as an original invention for exploring the African coast. [S1, L98]",
+      "source_context": "源文在说明卡拉维尔的来历提到他。",
+      "gaps": "源文未载其生卒年、航海学校与具体资助活动；仅出现一次。",
+      "confidence": "low",
+      "relations_note": "与卡拉维尔的创造关系依赖「原创发明」一词，但主语是船而非明确的制作行为，未建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "葡萄牙王子、航海家。",
+          "span": "L98",
+          "claim": "源文标注其身份。",
+          "scope": "basic_fact",
+          "quote": "葡萄牙王子以及航海家亨利（Henry）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "以卡拉维尔轻帆船探索非洲海岸。",
+          "span": "L98",
+          "claim": "源文把船与他的探索相连。",
+          "scope": "source_claim",
+          "quote": "这是葡萄牙王子以及航海家亨利（Henry）用来探索非洲海岸的原创发明"
+        }
+      ]
+    },
+    {
+      "slug": "christopher-columbus",
+      "candidate_id": "christopher-columbus-person",
+      "type": "person",
+      "title": "克里斯托弗·哥伦布",
+      "name_en": "Christopher Columbus",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L102",
+      "location": "第6章，葡萄牙和西班牙，航海段落",
+      "sentence_summary": "西班牙国王费迪南德与王后伊莎贝拉资助哥伦布寻找香料，1492年他意外登陆加勒比群岛。",
+      "description_zh": "克里斯托弗·哥伦布是源文所述受西班牙费迪南德国王和伊莎贝拉王后资助的航海者：两国资助他在西印度群岛的香料探寻之旅，可是1492年他意外登陆了美洲大陆上的加勒比群岛。[S1，L102]",
+      "description_en": "Columbus is the navigator funded by Ferdinand and Isabella for a spice voyage to the Indies who instead landed in the Caribbean in 1492. [S1, L102]",
+      "source_context": "源文以此说明西、葡两国对新世界资源的争夺。",
+      "gaps": "源文未载其生卒年、船队规模与航线细节。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "1492年意外登陆美洲大陆上的加勒比群岛。",
+          "span": "L102",
+          "claim": "源文记其航行结果。",
+          "scope": "source_claim",
+          "quote": "可是1492年他意外登陆了美洲大陆上的加勒比（Caribbean）群岛"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "受西班牙费迪南德国王与伊莎贝拉王后资助，进行西印度群岛的香料探寻。",
+          "span": "L102",
+          "claim": "源文说明资助关系。",
+          "scope": "source_claim",
+          "quote": "资助克里斯托弗·哥伦布（Christopher Columbus）在西印度群岛的香料探寻之旅"
+        }
+      ]
+    },
+    {
+      "slug": "vargueno",
+      "candidate_id": "vargueno-term",
+      "type": "term",
+      "title": "雕花立橱（vargueño）",
+      "name_en": "vargueño",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L104",
+      "location": "第6章，葡萄牙和西班牙，家具段落",
+      "sentence_summary": "雕花立橱是16世纪西班牙出现的一种放置在木架子上的橱柜，体现穆迪哈尔人设计风格，用骨、象牙、乌木或黄杨木做几何镶嵌。",
+      "description_zh": "雕花立橱是源文所述16世纪出现在西班牙的一种放置在木架子上的橱柜，体现出穆迪哈尔人的设计风格，他们使用精致的骨质、象牙、乌木或黄杨木制作出呈现几何图形的镶嵌物。源文把它放在西班牙受阿拉伯习俗与手工艺影响的脉络里。[S1，L104]",
+      "description_en": "The vargueño is the sixteenth-century Spanish cabinet set on a stand, showing Mudejar design in its geometric inlays of bone, ivory, ebony or boxwood. [S1, L104]",
+      "source_context": "源文以它说明西班牙家具受北非穆斯林文化影响。",
+      "gaps": "源文未载尺寸、结构与具体收藏。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "放置在木架子上的橱柜，16世纪出现于西班牙。",
+          "span": "L104",
+          "claim": "源文给出形制与出现时间。",
+          "scope": "source_claim",
+          "quote": "出现在16世纪的“雕花立橱”（vargueño）是一种放置在木架子上的橱柜"
+        },
+        {
+          "name": "characteristics",
+          "value": "穆迪哈尔人风格，用骨质、象牙、乌木或黄杨木制作几何图形镶嵌物。",
+          "span": "L104",
+          "claim": "源文说明装饰技法与材料。",
+          "scope": "source_claim",
+          "quote": "他们使用精致的骨质、象牙、乌木或黄杨木制作出呈现几何图形的镶嵌物"
+        }
+      ]
+    },
+    {
+      "slug": "sillon-frailero",
+      "candidate_id": "sillon-frailero-term",
+      "type": "term",
+      "title": "修士椅（sillón frailero）",
+      "name_en": "sillón frailero",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L104、L110",
+      "location": "第6章，葡萄牙和西班牙，家具段落",
+      "sentence_summary": "修士椅是西班牙的一种折叠椅，设计师采用皮质靠背和坐垫。",
+      "description_zh": "修士椅是源文所述西班牙的一种折叠椅，即修士椅（sillón frailero）。源文引爱德华·卢西·史密斯的说法，指出西班牙家居设计师深入探索了皮革的应用，特别是在这种典型的木质折叠椅上，设计师采用了皮质靠背和坐垫。[S1，L104、L110]",
+      "description_en": "The sillón frailero is the Spanish folding chair that, per Edward Lucie-Smith cited by the source, uses leather for back and seat. [S1, L104, L110]",
+      "source_context": "源文以它说明西班牙对皮革的运用。",
+      "gaps": "源文未载尺寸、木种与制作年代。",
+      "confidence": "medium",
+      "relations_note": "卢西·史密斯的观点为转述，属引用而非其著作关系，未建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "西班牙的折叠椅，采用皮质靠背和坐垫。",
+          "span": "L110",
+          "claim": "源文说明其形制与材料。",
+          "scope": "source_claim",
+          "quote": "设计师采用了皮质靠背和坐垫"
+        },
+        {
+          "name": "term_original",
+          "value": "sillón frailero",
+          "span": "L110",
+          "claim": "源文给出西班牙语词形。",
+          "scope": "basic_fact",
+          "quote": "即修士椅（sillón frailero）"
+        }
+      ]
+    },
+    {
+      "slug": "dutch-east-india-company",
+      "candidate_id": "dutch-east-india-company-institution",
+      "type": "institution",
+      "title": "荷兰东印度公司",
+      "name_en": "Dutch East India Company (VOC)",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L114",
+      "location": "第6章，荷兰，贸易公司段落",
+      "sentence_summary": "荷兰东印度公司1602年成立，由政府授权垄断亚洲殖民经营，是第一家发行股票的公司，也被认为拥有发动战争、缔约、铸币与建立殖民地等国家权力。",
+      "description_zh": "荷兰东印度公司是源文所述1602年成立、由荷兰政府授权垄断亚洲地区殖民经营活动的公司。它是第一家发行股票的公司；一些观点认为，它也是第一家拥有发动战争、条约谈判、铸印钱币和建立殖民地等国家权力的大型公司。[S1，L114]",
+      "description_en": "The Dutch East India Company, chartered in 1602 with a government monopoly on Asian colonial trade, was the first company to issue shares and is described as the first large corporation with state powers such as waging war, negotiating treaties, minting coin and founding colonies. [S1, L114]",
+      "source_context": "源文以它说明荷兰为争夺海外贸易而做的制度创新。",
+      "gaps": "源文未载股本、董事会结构与特许状条文；「第一家」为源文所述「一些观点」。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1602年",
+          "span": "L114",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "1602年，荷兰东印度公司（East India Company）成立"
+        },
+        {
+          "name": "functions",
+          "value": "由政府授权垄断亚洲地区的殖民经营活动。",
+          "span": "L114",
+          "claim": "源文说明其职能来源。",
+          "scope": "source_claim",
+          "quote": "由荷兰政府授权其垄断了亚洲地区的殖民经营活动"
+        },
+        {
+          "name": "academic_significance",
+          "value": "第一家发行股票的公司，也被认为拥有发动战争、缔约、铸币与建立殖民地等国家权力。",
+          "span": "L114",
+          "claim": "源文给出两项「第一」的判断（后者为「一些观点」）。",
+          "scope": "interpretive_claim",
+          "quote": "它是第一家发行股票的公司"
+        }
+      ]
+    },
+    {
+      "slug": "fluitschip",
+      "candidate_id": "fluitschip-term",
+      "type": "term",
+      "title": "快速平底船",
+      "name_en": "fluitschip",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L114",
+      "location": "第6章，荷兰，船舶段落",
+      "sentence_summary": "快速平底船是荷兰为海外贸易发明的一种长窄、三桅、单层甲板下带大货仓的船只，专为装货设计，所需船员少、造价低。",
+      "description_zh": "快速平底船是源文所述荷兰为在海外贸易中抢得先机而发明的船型，被称为15世纪后期到19世纪间船舶设计中最伟大的创新。它采用长窄造型，安装三根桅杆，单层甲板下面设计有大型货仓；与兼作贸易与战争的克拉克帆船不同，它的主要用途就是装货，功能类似今天的大型油轮。它所需船员较少，加上设计简便与高效的组装方法，荷兰能以远低于他国的价格造船。[S1，L114]",
+      "description_en": "The fluitschip is the Dutch long, narrow, three-masted cargo ship with a large hold below a single deck, designed purely for carrying goods; fewer crew and simplified assembly let the Dutch build ships far more cheaply than rivals. [S1, L114]",
+      "source_context": "源文以它说明荷兰靠船型设计取得海运优势。",
+      "gaps": "源文未载吨位、尺寸与船厂数量。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "fluitschip",
+          "span": "L114",
+          "claim": "源文给出荷兰语词形。",
+          "scope": "basic_fact",
+          "quote": "荷兰发明了快速平底船（fluitschip）"
+        },
+        {
+          "name": "characteristics",
+          "value": "长窄造型，三根桅杆，单层甲板下有大型货仓，所需船员少。",
+          "span": "L114",
+          "claim": "源文描述船型特征。",
+          "scope": "source_claim",
+          "quote": "快速平底船采用了长窄造型，安装有三根桅杆，单层甲板下面设计有大型货仓"
+        },
+        {
+          "name": "applications",
+          "value": "主要用途是装货，运输谷物、木材等大宗货物，功能类似今天的大型油轮。",
+          "span": "L114",
+          "claim": "源文说明用途与类比。",
+          "scope": "source_claim",
+          "quote": "荷兰船只设计的主要用途就是装货"
+        }
+      ]
+    },
+    {
+      "slug": "francis-i",
+      "candidate_id": "francis-i-person",
+      "type": "person",
+      "title": "弗朗西斯一世",
+      "name_en": "Francis I",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L120",
+      "location": "第6章，法国，王室赞助段落",
+      "sentence_summary": "弗朗西斯一世是1515—1547年的法国统治者，更关心吸引意大利工匠来法为王室制造奢侈品，招募工匠与艺术家安置于皇家工厂，并在1516年邀请达·芬奇赴法。",
+      "description_zh": "弗朗西斯一世是源文所述1515年到1547年的法国统治者。与西、葡两国扩张海外贸易不同，他更关心如何吸引意大利优秀工匠来法国王室制造奢侈品；作为意大利文化的拥趸，他和继任者们招募了不少意大利工匠和艺术家，安置在顶尖的皇家工厂，负责生产丝绸、挂毯、瓷器、新奇的玻璃制品等。他还在1516年宣布希望邀请李奥纳多·达·芬奇赴法。[S1，L120]",
+      "description_en": "Francis I, ruler of France from 1515 to 1547, is described as seeking Italian craftsmen to make luxury goods for the crown, settling them in royal manufactories producing silk, tapestry, porcelain and novel glass, and inviting Leonardo to France in 1516. [S1, L120]",
+      "source_context": "源文以他说明法国以王室赞助建立奢侈品生产的路径。",
+      "gaps": "源文未载其生卒年（仅给在位年）与具体工厂名。",
+      "confidence": "medium",
+      "relations_note": "与达·芬奇的邀请关系不是制作关系，未建边。",
+      "fields": [
+        {
+          "name": "period",
+          "value": "1515—1547年在位。",
+          "span": "L120",
+          "claim": "源文给出在位年。",
+          "scope": "basic_fact",
+          "quote": "1515年到1547年的法国统治者弗朗西斯一世（Francis I）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "招募意大利工匠与艺术家，安置于皇家工厂生产丝绸、挂毯、瓷器与玻璃制品。",
+          "span": "L120",
+          "claim": "源文说明其赞助方式。",
+          "scope": "source_claim",
+          "quote": "招募了不少意大利工匠和艺术家，将他们安置在了顶尖的皇家 工厂"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "1516年宣布希望邀请李奥纳多·达·芬奇赴法。",
+          "span": "L120",
+          "claim": "源文记其邀请达·芬奇。",
+          "scope": "source_claim",
+          "quote": "弗朗西斯在1516年宣布自己希望邀请李奥纳多·达·芬奇赴法"
+        }
+      ]
+    },
+    {
+      "slug": "benvenuto-cellini",
+      "candidate_id": "benvenuto-cellini-person",
+      "type": "person",
+      "title": "本韦努托·塞里尼",
+      "name_en": "Benvenuto Cellini",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L122",
+      "location": "第6章，法国，塞里尼段落，彩图12",
+      "sentence_summary": "塞里尼（1500—1571）是意大利金匠，在佛罗伦萨学艺，曾任罗马教皇铸币厂设计师与铸模师，1540年抵法为国王制作黄金珐琅盐罐。",
+      "description_zh": "本韦努托·塞里尼是源文所述意大利金匠（1500—1571年）。他本人在佛罗伦萨学艺，但是在罗马教皇铸币厂任职设计师和铸模师，并在负责了几项教皇克勉七世的硬币和奖章委托后成名。1540年抵达法国时，他随身带了一只原为红衣主教伊波利托·艾斯特设计盐罐的陶土模具，并在1540到1543年间为国王完成了黄金珐琅质地的作品（彩图12）。[S1，L122]",
+      "description_en": "Benvenuto Cellini (1500–1571), trained in Florence, worked as designer and die-caster at the papal mint and made coins and medals for Clement VII before arriving in France in 1540 with a clay model for a salt cellar, completing the gold and enamel piece for the king between 1540 and 1543. [S1, L122]",
+      "source_context": "源文以塞里尼说明意大利工匠在法国王室的作用。",
+      "gaps": "源文未载其自传与其他作品。",
+      "confidence": "high",
+      "relations_note": "塞里尼→盐罐可建 creation 边；委托人为弗朗西斯一世（以「为国王完成」表述），commission 可建。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1500—1571年",
+          "span": "L122",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Benvenuto Cellini, 1500—1571年"
+        },
+        {
+          "name": "education",
+          "value": "在佛罗伦萨学艺，后在罗马教皇铸币厂任设计师与铸模师。",
+          "span": "L122",
+          "claim": "源文说明学艺与任职。",
+          "scope": "source_claim",
+          "quote": "他本人在佛罗伦萨学艺，但是在罗马教皇铸币厂任职设计师和铸模师"
+        },
+        {
+          "name": "representative_works",
+          "value": "1540—1543年为法国国王完成的黄金珐琅盐罐（彩图12）。",
+          "span": "L122",
+          "claim": "源文记其代表作。",
+          "scope": "source_claim",
+          "quote": "他在1540到1543年间为国王完成了这件黄金珐琅质地的作品"
+        }
+      ]
+    },
+    {
+      "slug": "cellini-salt-cellar",
+      "candidate_id": "cellini-salt-cellar-work",
+      "type": "work",
+      "title": "塞里尼黄金盐罐",
+      "name_en": "Cellini Salt Cellar",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L122、L124",
+      "location": "第6章，法国，塞里尼段落，彩图12",
+      "sentence_summary": "盐罐以海神与化身为美妇的土地两个形象为核心，海神持三叉戟、下方为船形盛盐器，土地旁为装胡椒的微型爱奥尼亚神殿，四周点缀海陆生物与四季、四风形象。",
+      "description_zh": "塞里尼黄金盐罐是源文所述1540到1543年间为法国国王完成的黄金珐琅质地作品（彩图12）。它包含许多形象，最著名的两个是「海」（通常称之为海神），象征盐的发源地；化身为美妇的「土地」，代表胡椒的发源。海神手持三叉戟，下方是船型无盖的盛盐器；「土地」旁一个带盖的微型爱奥尼亚神殿里装着胡椒。两个主要形象周围点缀大地与海洋中的生物、代表不同季节的四种形象，以及代表四种风的一个集合。[S1，L122]",
+      "description_en": "Cellini's gold and enamel salt cellar pairs a sea god holding a trident above a boat-shaped salt container with an earth goddess beside a small lidded Ionic temple holding pepper, surrounded by marine and terrestrial creatures, the seasons and the winds. [S1, L122]",
+      "source_context": "源文以盐罐说明文艺复兴工匠需掌握丰富文化知识。",
+      "gaps": "源文未载尺寸、重量与收藏地；不载制作年代的技术细节。",
+      "confidence": "high",
+      "relations_note": "creator 已按 CC-01 裁决 B 移出内容层，改建 creation 边至塞里尼（源文「他在1540到1543年间为国王完成了这件……作品」，主语承前句的塞里尼，判 direct）；委托人造 commission 边至弗朗西斯一世（源文只给「赞助工坊＋为国王完成」，无委托动词，判 inferred_attributive，属本卡最需复核的一条）。",
+      "fields": [
+        {
+          "name": "material_medium",
+          "value": "黄金与珐琅。",
+          "span": "L122",
+          "claim": "源文说明材质。",
+          "scope": "source_claim",
+          "quote": "这件黄金珐琅质地的作品"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "海神与土地两个主形象，配船形盛盐器、装胡椒的微型神殿，以及海陆生物、四季与四风。",
+          "span": "L122",
+          "claim": "源文详列图像构成。",
+          "scope": "source_claim",
+          "quote": "这只精美的盐罐包含了许多形象"
+        },
+        {
+          "name": "academic_significance",
+          "value": "被视为微型雕刻技艺里程碑式的代表，说明工匠在大小型作品上的操控能力。",
+          "span": "L124",
+          "claim": "源文给出评价。",
+          "scope": "interpretive_claim",
+          "quote": "盐罐是微型雕刻技艺一个里程碑式的代表"
+        }
+      ]
+    },
+    {
+      "slug": "jean-baptiste-colbert",
+      "candidate_id": "jean-baptiste-colbert-person",
+      "type": "person",
+      "title": "简·巴普蒂斯特·科博特",
+      "name_en": "Jean-Baptiste Colbert",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L126、L128、L130",
+      "location": "第6章，法国，国家制造体系段落",
+      "sentence_summary": "科博特（1619—1683）任法国财政部长，以国家经济主义政策强化本土经济：改造造船工艺、设三所造船学校、创办法国东印度公司、发布产品标准并把行会体系扩大为质量控制手段。",
+      "description_zh": "简·巴普蒂斯特·科博特是源文所述法国财政部长（1619—1683年），路易十四继位时被指派管理实际事务。他的管理方法是国家经济主义的一个经典案例，政策加强了对本土经济的控制；他遵从弗朗西斯一世设立皇家赞助工厂的做法，但把生产体系当作扩大国际贸易的方式。他着力改造法国造船工艺，在1680和1681年召集军舰设计师和将军开会，之后设立三所学校研究造船理论，并创立法国东印度公司。他还针对数百种产品发布精确而详细的指南，成立专门监察组织贯彻规章。[S1，L126—L130]",
+      "description_en": "Colbert (1619–1683), Louis XIV's finance minister, is the source's model of state mercantilism: he reorganised shipbuilding, convened designers and generals in 1680–81, founded three schools of shipbuilding theory and a French East India Company, and issued detailed standards for hundreds of products enforced by inspectors. [S1, L126–L130]",
+      "source_context": "源文以科博特与英国中产阶级市场对照，说明法国国家主导模式的得失。",
+      "gaps": "源文未载其具体法规名称与财政数据。",
+      "confidence": "high",
+      "relations_note": "与哥白林厂改造相关（源文「科博特将……改造成了家具工厂」），但对象是机构改造而非创作，未建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1619—1683年",
+          "span": "L126",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Jean-Baptiste Colbert, 1619—1683年"
+        },
+        {
+          "name": "occupation",
+          "value": "法国财政部长。",
+          "span": "L126",
+          "claim": "源文标注职位。",
+          "scope": "basic_fact",
+          "quote": "指派了颇具才能的简·巴普蒂斯特·科博特(Jean-Baptiste Colbert, 1619—1683年)就任财政部长"
+        },
+        {
+          "name": "major_contributions",
+          "value": "改造造船工艺、设立三所造船理论学校、创立法国东印度公司。",
+          "span": "L128",
+          "claim": "源文列举其造船与贸易举措。",
+          "scope": "source_claim",
+          "quote": "之后设立了三所学校研究造船理论"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "针对数百种产品发布精确详细的指南，并设监察组织贯彻规章，把行会体系扩大为质量控制手段。",
+          "span": "L130",
+          "claim": "源文说明其标准化与监管做法。",
+          "scope": "source_claim",
+          "quote": "科博特针对数百种产品发布了精确而详细的指南"
+        }
+      ]
+    },
+    {
+      "slug": "gobelins",
+      "candidate_id": "gobelins-institution",
+      "type": "institution",
+      "title": "哥白林厂",
+      "name_en": "Gobelins Manufactory",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L132",
+      "location": "第6章，法国，皇家工厂段落",
+      "sentence_summary": "哥白林厂原生产挂毯，1663年起由勒·布朗主事，1667年升格为「皇家家具工厂之冠」，生产家具、挂毯与艺术品供凡尔赛宫等皇家宫殿使用。",
+      "description_zh": "哥白林厂是源文所述法国皇家制造机构：原先生产挂毯，在路易十四要求下由科博特改造成家具工厂；查尔斯·勒·布朗在1663年任主事，并把由财政部长尼古拉斯·福格设立的挂毯工坊扩大为生产家具、挂毯和艺术品的工厂。1667年，哥白林厂的地位被提升为「皇家家具工厂之冠」（Manufacture Royale des Meubles de la Couronne）。[S1，L132]",
+      "description_en": "The Gobelins, originally a tapestry works, was converted into a furniture factory under Louis XIV; Charles Le Brun took charge in 1663 and it was elevated in 1667 to 'Manufacture Royale des Meubles de la Couronne', supplying furniture, tapestry and artworks to royal palaces. [S1, L132]",
+      "source_context": "源文以哥白林说明法国王室工厂的组织方式。",
+      "gaps": "源文未载厂址细节、工匠人数与产品清单。",
+      "confidence": "high",
+      "relations_note": "勒·布朗与该厂的任职关系无对应谓词（非 creation/commission），未建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "哥白林厂；1667年称「皇家家具工厂之冠」（Manufacture Royale des Meubles de la Couronne）。",
+          "span": "L132",
+          "claim": "源文给出升格后的正式称号。",
+          "scope": "basic_fact",
+          "quote": "哥白林厂的地位被提升为“皇家家具 工厂之冠”"
+        },
+        {
+          "name": "functions",
+          "value": "生产家具、挂毯和艺术品，供凡尔赛宫等皇家宫殿与公共建筑使用。",
+          "span": "L132",
+          "claim": "源文说明生产内容。",
+          "scope": "source_claim",
+          "quote": "将其改造成了一家生产家具、挂毯和艺术品的工厂"
+        },
+        {
+          "name": "active_period",
+          "value": "1663年勒·布朗任主事；1667年升格。",
+          "span": "L132",
+          "claim": "源文给出关键年份。",
+          "scope": "basic_fact",
+          "quote": "查尔斯·勒·布朗（Charles Le Brun, 1619—1690年）在1663年任主事"
+        }
+      ]
+    },
+    {
+      "slug": "charles-le-brun",
+      "candidate_id": "charles-le-brun-person",
+      "type": "person",
+      "title": "查尔斯·勒·布朗",
+      "name_en": "Charles Le Brun",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L132、L134",
+      "location": "第6章，法国，皇家工厂段落",
+      "sentence_summary": "勒·布朗（1619—1690）1660年成为「首席国王画师」，1663年主事哥白林厂，管理织工、细木工、金匠、银匠等工匠群体，并继续设计小圆桌、挂链、镜子和挂毯。",
+      "description_zh": "查尔斯·勒·布朗是源文所述法国艺术家与工匠管理者（1619—1690年）。他曾研习绘画，在效力路易十四期间于1660年成为「首席国王画师」，同年为路易十四和玛利亚·特丽莎王后回巴黎设计了凯旋门；他也设计了很多图书的卷头插画。1663年任哥白林厂主事，作为工匠群体的管理者，组织织工、细木工、金匠、银匠为皇家宫殿制造奢华家具与室内物件，同时继续自己的设计工作，如小圆桌、挂链、镜子和挂毯。[S1，L132、L134]",
+      "description_en": "Charles Le Brun (1619–1690) became premier peintre du roi in 1660, designed a triumphal arch for the king's return to Paris the same year, and from 1663 directed the Gobelins, managing weavers, cabinetmakers, gold- and silversmiths while continuing to design tables, portières, mirrors and tapestries. [S1, L132, L134]",
+      "source_context": "源文以勒·布朗说明皇家工厂内部的分工与管理。",
+      "gaps": "源文未载其具体作品清单与学院职务。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1619—1690年",
+          "span": "L132",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Charles Le Brun, 1619—1690年"
+        },
+        {
+          "name": "awards",
+          "value": "1660年成为「首席国王画师」。",
+          "span": "L132",
+          "claim": "源文给出头衔与年份。",
+          "scope": "source_claim",
+          "quote": "他于1660年成为“首席国王画师”"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "管理织工、细木工、金匠、银匠等工匠群体，为皇家宫殿制造奢华家具与室内物件。",
+          "span": "L134",
+          "claim": "源文说明其管理职能。",
+          "scope": "source_claim",
+          "quote": "勒·布朗是工匠群体的管理者"
+        }
+      ]
+    },
+    {
+      "slug": "andre-charles-boulle",
+      "candidate_id": "andre-charles-boulle-person",
+      "type": "person",
+      "title": "安德烈·查尔斯·布勒",
+      "name_en": "André-Charles Boulle",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L139、L141",
+      "location": "第6章，法国，布勒风格段落，图 6.04",
+      "sentence_summary": "布勒（1642—1732）以黄铜与玳瑁镶嵌的表层装饰著称，1672年被路易十四选为凡尔赛宫细木工匠，其风格席卷欧洲并在18—19世纪被广泛模仿。",
+      "description_zh": "安德烈·查尔斯·布勒是源文所述与路易十四时期豪华家具联系最紧密的工匠（1642—1732年）。他在镶嵌内饰上的技艺被称作「布勒风格」，席卷欧洲大陆，在18到19世纪期间受到广泛模仿。由于拥有巴黎全城最优秀的家居设计师头衔，路易十四在1672年挑选他作为凡尔赛宫的细木工匠，宫中大部分家具都出自其手。他还研究了印度和南美进口木质的适用性，开创了使用贵重材料的先例。[S1，L139]",
+      "description_en": "André-Charles Boulle (1642–1732) is known for brass-and-tortoiseshell marquetry that became the 'Boulle style'; chosen by Louis XIV in 1672 as cabinetmaker to Versailles, he also tested Indian and South American woods, setting a precedent for exotic materials. [S1, L139]",
+      "source_context": "源文以布勒说明法国巴洛克家具的装饰技术与材料选择。",
+      "gaps": "源文未载其作坊规模、师承与具体存世作品。",
+      "confidence": "high",
+      "relations_note": "与「布勒风格」为命名关系，但 named_after 的 domain/range 为 culture→place，不适用，未建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1642—1732年",
+          "span": "L139",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "André-Charles Boulle, 1642—1732年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "以黄铜与玳瑁镶嵌的表层装饰著称，该技艺被称为「布勒风格」。",
+          "span": "L139",
+          "claim": "源文说明其技艺与命名。",
+          "scope": "source_claim",
+          "quote": "使用黄铜和玳瑁镶嵌处理"
+        },
+        {
+          "name": "awards",
+          "value": "1672年被路易十四选为凡尔赛宫的细木工匠，宫中大部分家具出自其手。",
+          "span": "L139",
+          "claim": "源文记其任命与产出。",
+          "scope": "source_claim",
+          "quote": "路易十四在1672年挑选他作为凡尔赛宫的细木工匠"
+        }
+      ]
+    },
+    {
+      "slug": "boulle-style",
+      "candidate_id": "boulle-style-term",
+      "type": "term",
+      "title": "布勒风格",
+      "name_en": "Boulle work (buhl)",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L139",
+      "location": "第6章，法国，布勒风格段落",
+      "sentence_summary": "布勒风格指以黄铜和玳瑁镶嵌的表层装饰技艺，源自16世纪意大利工匠，经布勒发扬后成为法国巴洛克家具的标志，后世凡黑红底板上带铜质镶嵌的家具都称此名。",
+      "description_zh": "布勒风格是源文所述以布勒命名的家具装饰风格（boulle，或buhl）。其特点是精致的表层装饰，使用黄铜和玳瑁镶嵌处理，这种技艺最早出自16世纪的意大利工匠。布勒的风格受到热烈欢迎，在随后的几代人中，任何在黑色或红色底板上带有铜质镶嵌的家具都被称为「布勒风格」。[S1，L139]",
+      "description_en": "The Boulle style is the marquetry of brass and tortoiseshell on furniture, a technique first used by sixteenth-century Italian craftsmen and named after Boulle; later any brass-inlaid furniture on a black or red ground was called Boulle work. [S1, L139]",
+      "source_context": "源文以该风格说明法国巴洛克家具对后世的影响。",
+      "gaps": "源文未载技法工序细节与传播路径。",
+      "confidence": "medium",
+      "relations_note": "与布勒为命名关系，但 named_after 的 domain/range 不适用，未建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "boulle（或 buhl）",
+          "span": "L139",
+          "claim": "源文给出两种拼写。",
+          "scope": "basic_fact",
+          "quote": "被称作“布勒风格”（boulle，或buhl）"
+        },
+        {
+          "name": "characteristics",
+          "value": "精致表层装饰，使用黄铜和玳瑁镶嵌。",
+          "span": "L139",
+          "claim": "源文说明技法特征。",
+          "scope": "source_claim",
+          "quote": "布勒风格的特点是精致的表层装饰，使用黄铜和玳瑁镶嵌处理"
+        },
+        {
+          "name": "historical_context",
+          "value": "技艺最早出自16世纪意大利工匠；18—19世纪在欧洲被广泛模仿。",
+          "span": "L139",
+          "claim": "源文给出技艺来源与传播。",
+          "scope": "source_claim",
+          "quote": "这种技艺最早出自16世纪的意大利工匠"
+        }
+      ]
+    },
+    {
+      "slug": "english-east-india-company",
+      "candidate_id": "english-east-india-company-institution",
+      "type": "institution",
+      "title": "英国东印度公司",
+      "name_en": "English East India Company",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L153、L155",
+      "location": "第6章，英国，贸易公司段落",
+      "sentence_summary": "英国东印度公司1600年成立，起初为在东亚、东南亚与印度建立贸易关系，是16世纪中期一系列特许公司中最成功、延续最久的一家，并在中国海岸设立海关与贸易中心。",
+      "description_zh": "英国东印度公司是源文所述16世纪中期英国政府成立的一系列贸易公司中最成功、延续时间最长的一家。它成立于1600年，起初是为了在东亚、东南亚和印度（1757年成为英国殖民地）建立贸易关系，还与中国开展了贸易；它靠自己的影响力在中国海岸设立海关和贸易中心，但广阔的中国内陆对欧洲贸易商仍是难以触及的区域。[S1，L153、L155]",
+      "description_en": "The English East India Company, founded in 1600 to build trade with East and Southeast Asia and India, is called the most successful and longest-lived of the chartered companies, setting up customs posts and trading centres on the Chinese coast. [S1, L153, L155]",
+      "source_context": "源文以它说明英国以特许公司参与远洋贸易。",
+      "gaps": "源文未载特许状条款、股本与在印度的具体据点。",
+      "confidence": "high",
+      "relations_note": "与荷兰东印度公司同名不同实体，源文未做比较，未建边。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1600年",
+          "span": "L153",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "它成立于1600年"
+        },
+        {
+          "name": "functions",
+          "value": "在东亚、东南亚和印度建立贸易关系，并在中国海岸设立海关与贸易中心。",
+          "span": "L153",
+          "claim": "源文说明初期目标。",
+          "scope": "source_claim",
+          "quote": "起初是为了在东亚、东南亚和印度"
+        },
+        {
+          "name": "academic_significance",
+          "value": "是16世纪中期一系列贸易公司中最成功、延续时间最长的一家。",
+          "span": "L153",
+          "claim": "源文给出评价。",
+          "scope": "interpretive_claim",
+          "quote": "东印度公司是其中最成功、延续时间最长的公司"
+        }
+      ]
+    },
+    {
+      "slug": "nonesuch-chest",
+      "candidate_id": "nonesuch-chest-term",
+      "type": "term",
+      "title": "无双柜",
+      "name_en": "nonesuch chest",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L159",
+      "location": "第6章，英国，家具段落",
+      "sentence_summary": "无双柜是英国模仿意大利原型的储物箱，或从德国进口、或由在英德国工人制造，因亨利八世1541年建成的「无双宫」得名，其镶嵌形式模仿建筑风格。",
+      "description_zh": "无双柜是源文所述英国16世纪下半叶的储物箱。它模仿意大利原型，或从德国进口，或由居住在英国的德国工人制造；因亨利八世1541年建成的「无双宫」（Nonesuch Palace）得名，其镶嵌形式模仿了建筑的风格，并引领了所有家具的镶嵌技巧。[S1，L159]",
+      "description_en": "The nonesuch chest is the English storage chest modelled on Italian prototypes, imported from Germany or made by German craftsmen in England, named after Henry VIII's Nonesuch Palace (1541) and decorated with architectural marquetry. [S1, L159]",
+      "source_context": "源文以它说明英国家具在16世纪下半叶的形制来源。",
+      "gaps": "源文未载具体尺寸、木种与存世件数。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "nonesuch chests",
+          "span": "L159",
+          "claim": "源文给出英文名。",
+          "scope": "basic_fact",
+          "quote": "这些储物箱通常被称为“无双柜”（nonesuch chests）"
+        },
+        {
+          "name": "characteristics",
+          "value": "镶嵌形式模仿建筑风格，引领了家具的镶嵌技巧。",
+          "span": "L159",
+          "claim": "源文说明装饰特征。",
+          "scope": "source_claim",
+          "quote": "其镶嵌形式模仿了建筑的风格"
+        },
+        {
+          "name": "historical_context",
+          "value": "因亨利八世1541年建成的「无双宫」得名；或从德国进口，或由在英德国工人制造。",
+          "span": "L159",
+          "claim": "源文给出命名由来与生产来源。",
+          "scope": "source_claim",
+          "quote": "因亨利八世1541年建成的“无双宫”（Nonesuch Palace）得名"
+        }
+      ]
+    },
+    {
+      "slug": "tallboy",
+      "candidate_id": "tallboy-term",
+      "type": "term",
+      "title": "高脚橱柜",
+      "name_en": "tallboy (highboy)",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L163",
+      "location": "第6章，英国，家具段落",
+      "sentence_summary": "高脚橱柜是17世纪英国把橱柜高度翻倍以增加储藏空间的衣柜，英国称 tallboys、美国称 highbys，柜体用轮子或其他平台支撑。",
+      "description_zh": "高脚橱柜是源文所述17世纪英国的一种家具。1620年出现简洁的抽屉柜，到本世纪80年代整个橱柜空间全部换成抽屉；人们还将橱柜的高度翻倍以增加空间，这种双层衣柜在英国被称之为「高脚橱柜」（tallboys），在美国被称之为「高脚抽屉柜」（highbys），橱柜用轮子或其他形式的平台支撑起来。[S1，L163]",
+      "description_en": "The tallboy is the doubled-height chest of drawers developed in seventeenth-century England (called highboy in America) and raised on wheels or a platform. [S1, L163]",
+      "source_context": "源文以它说明英国家具对储藏功能的改良。",
+      "gaps": "源文未载尺寸与典型木材。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "tallboys（英国）/ highbys（美国）",
+          "span": "L163",
+          "claim": "源文给出两地称谓。",
+          "scope": "basic_fact",
+          "quote": "这种双层衣柜在英国被称之为“高脚橱柜”（tallboys）"
+        },
+        {
+          "name": "characteristics",
+          "value": "橱柜高度翻倍以增加空间，用轮子或其他形式的平台支撑。",
+          "span": "L163",
+          "claim": "源文说明结构特征。",
+          "scope": "source_claim",
+          "quote": "人们还将橱柜的高度翻倍以增加空间"
+        }
+      ]
+    },
+    {
+      "slug": "gerrit-jensen",
+      "candidate_id": "gerrit-jensen-person",
+      "type": "person",
+      "title": "加瑞特·简森",
+      "name_en": "Gerrit Jensen",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L167",
+      "location": "第6章，英国，王室家具段落",
+      "sentence_summary": "简森（1680年前生，1715年卒）为英国王室工作，为威廉三世与玛丽二世制作涂漆、金属镶嵌或细木镶嵌家具，被称为「英国的布勒」，可能是英国第一位获个人声誉的家具工匠。",
+      "description_zh": "加瑞特·简森是源文所述为英国王室工作的家具工匠（生于1680年之前，卒于1715年）。他为威廉三世和玛丽二世制作了不少家具，用涂漆和金属镶嵌或细木镶嵌，还有一些使用了镜面装饰。他有时被称为「英国的布勒」（English Boulle），可能是英国第一位获得个人声誉的家具工匠，并管理一家招募了各式设计风格领域专家的工坊。[S1，L167]",
+      "description_en": "Gerrit Jensen (d. 1715), who worked for William III and Mary II, made furniture with lacquer, metal or wood marquetry and mirror work; called the 'English Boulle', he may have been the first English furniture maker to win personal fame and ran a workshop of specialists. [S1, L167]",
+      "source_context": "源文以简森说明英国王室对法国风格家具的需求。",
+      "gaps": "源文未载其出生年、族裔与作坊地址。",
+      "confidence": "medium",
+      "relations_note": "与布勒为并称关系（「英国的布勒」），非师承，未建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "生于1680年之前，卒于1715年。",
+          "span": "L167",
+          "claim": "源文给出卒年与出生上限。",
+          "scope": "basic_fact",
+          "quote": "生于1680年之前，卒于1715年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为威廉三世与玛丽二世制作涂漆、金属镶嵌或细木镶嵌家具，部分使用镜面装饰。",
+          "span": "L167",
+          "claim": "源文说明其作品与技法。",
+          "scope": "source_claim",
+          "quote": "为威廉三世和玛丽二世制作了不少家具"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "被称为「英国的布勒」，可能是英国第一位获得个人声誉的家具工匠。",
+          "span": "L167",
+          "claim": "源文给出称号与定位。",
+          "scope": "interpretive_claim",
+          "quote": "他可能是英国第一位获得个人声誉的家具工匠"
+        }
+      ]
+    }
+  ]
+}

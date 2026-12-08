@@ -1,0 +1,1217 @@
+{
+  "batch": "ch7-c",
+  "cards": [
+    {
+      "slug": "birchbark-canoe",
+      "candidate_id": "birchbark-canoe-term",
+      "type": "term",
+      "title": "桦树皮独木舟",
+      "name_en": "birchbark canoe",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L182、L208",
+      "location": "第7章，·美洲殖民地，第一代美国人",
+      "sentence_summary": "桦树皮独木舟是东北海岸土著以柔韧防水的桦树皮包覆木质船架、用根须缝合、树脂堵缝制成的船，典型长约15英尺，可运货、载猎人与渔夫。",
+      "description_zh": "桦树皮独木舟是源文所述北美东北海岸土著人的船具。他们把柔韧防水的桦树皮紧密包裹在木质船架外面，用根须缝合，再用树脂堵住缝隙。东北部的阿尔冈昆（Algonquin）印第安人最先使用独木舟，西部地区紧随其后。典型独木舟长约15英尺（约4.57米），可运送货物、猎人和渔夫（图7.07）；打仗用的轻舟长达100英尺（约30.48米），可容纳20名桨手。另有以一根长树干掏空而成的独木舟，最先出现在美国东南部。[S1，L182、L208]",
+      "description_en": "The birchbark canoe is the northeastern seaboard indigenous craft described in the source: birch bark, both pliable and waterproof, wrapped tightly over a wooden frame, sewn with roots and sealed with resin. The Algonquin were the first to use it; a typical canoe was about fifteen feet long for carrying goods, hunters, and fishermen (fig. 7.07), while war canoes reached a hundred feet with twenty paddlers. Dugouts hollowed from a single trunk appeared first in the southeast. [S1, L182, L208]",
+      "source_context": "源文以独木舟与帐篷说明土著的材料与结构知识先于欧洲殖民者到来。",
+      "gaps": "源文未给树皮剥取季节、船架木种与榫接细部；「15英尺/100英尺」为源文所给概数。",
+      "confidence": "high",
+      "relations_note": "不建边：无具名制作者，源文以族群为主语。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "源文未给英文原词，仅作「独木舟」；图注未附原词。",
+          "span": "L182",
+          "claim": "源文以中文叙述，未括注英文。",
+          "scope": "source_claim",
+          "quote": "还能将其紧密地包裹在木质船架外面制作独木舟"
+        },
+        {
+          "name": "characteristics",
+          "value": "桦树皮包覆木质船架，根须缝合，树脂堵缝。",
+          "span": "L182",
+          "claim": "源文说明材料与接合方式。",
+          "scope": "source_claim",
+          "quote": "当地人用根须把桦树皮缝在一块，再用树脂堵住缝隙"
+        },
+        {
+          "name": "examples",
+          "value": "典型长约15英尺（约4.57米）；战用轻舟长达100英尺（约30.48米），可容20名桨手。",
+          "span": "L182",
+          "claim": "源文给出两类尺寸。",
+          "scope": "source_claim",
+          "quote": "一艘典型的独木舟长约15英尺（约4.57米），可以用来运送货物、猎人和渔夫"
+        },
+        {
+          "name": "historical_context",
+          "value": "阿尔冈昆人最先使用，西部随后；另有树干掏空的独木舟首见于东南部。",
+          "span": "L182",
+          "claim": "源文给出传播次序与另一形制。",
+          "scope": "source_claim",
+          "quote": "东北部的阿尔冈昆（Algonquin）印第安人最先使用独木舟，西部地区紧随其后"
+        }
+      ]
+    },
+    {
+      "slug": "algonquin",
+      "candidate_id": "algonquin-culture",
+      "type": "culture",
+      "title": "阿尔冈昆人",
+      "name_en": "Algonquin",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L182、L281",
+      "location": "第7章，·美洲殖民地，东北海岸土著",
+      "sentence_summary": "阿尔冈昆人是东北海岸最先使用桦树皮独木舟的土著群体；美国最早的《圣经》即用阿尔冈昆语印成，以便向印第安人传教。",
+      "description_zh": "阿尔冈昆（Algonquin）人是源文所述北美东北部的土著群体，最先使用桦树皮独木舟，西部地区紧随其后。源文另记：为向土著印第安人传播基督教义，美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的。[S1，L182、L281]",
+      "description_en": "The Algonquin are the northeastern indigenous people in the source, the first to use the birchbark canoe, with western groups following. The source also records that the earliest American Bible was printed in the Algonquin language to convert indigenous people. [S1, L182, L281]",
+      "source_context": "源文以阿尔冈昆人串起两条线索：船具的原创与传教印刷的语言选择。",
+      "gaps": "源文未给其分布范围、人口与社会组织；「阿尔冈昆语《圣经》」未给版本与年份。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "北美东北部的土著群体，最先使用桦树皮独木舟。",
+          "span": "L182",
+          "claim": "源文说明其地理位置与技术贡献。",
+          "scope": "source_claim",
+          "quote": "东北部的阿尔冈昆（Algonquin）印第安人最先使用独木舟"
+        },
+        {
+          "name": "historical_context",
+          "value": "美国最早的《圣经》以阿尔冈昆语印成，用于传教。",
+          "span": "L281",
+          "claim": "源文说明其在早期印刷史中的位置。",
+          "scope": "source_claim",
+          "quote": "美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的"
+        }
+      ]
+    },
+    {
+      "slug": "tipi",
+      "candidate_id": "tipi-term",
+      "type": "term",
+      "title": "圆锥形帐篷",
+      "name_en": "tipi",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L184、L208",
+      "location": "第7章，·美洲殖民地，平原印第安人住所",
+      "sentence_summary": "圆锥形帐篷是游牧平原印第安人发明的可携带住所，三四根长杆为骨架、外蒙防水兽皮，顶部开口利于排烟，迁徙时可折叠用马匹运输。",
+      "description_zh": "圆锥形帐篷是源文所述游牧平原（Plains）印第安人发明的轻便可携带住所（图7.08）。帐篷由三四根长杆组成骨架，再用一些杆子搭好，外面蒙上防水的兽皮，可抵御草原风沙雨水。顶部开口的圆锥结构利于中间火炉排烟；墙壁下部和地板周围用内衬围挡，使居住者免受穿堂风。迁徙时可折叠用马匹运输，也因此成为运输其他用品的载体。[S1，L184、L208]",
+      "description_en": "The tipi is the portable dwelling the nomadic Plains Indians invented (fig. 7.08): a frame of three or four long poles covered with waterproof hides, able to withstand wind, sand, and rain. The smoke hole at the apex vents the central fire, lining at the base blocks drafts, and the whole folds for transport by horse, which also made it a carrier for other goods. [S1, L184, L208]",
+      "source_context": "源文以帐篷说明平原印第安人把「可迁移」作为设计的首要约束。",
+      "gaps": "源文未给兽皮种类、杆长与搭建人数；「三四根长杆」与常见的三脚/四脚结构描述一致，但不作补充。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "以长杆为骨架、外蒙防水兽皮的可携带圆锥形住所。",
+          "span": "L184",
+          "claim": "源文给出结构与材料。",
+          "scope": "source_claim",
+          "quote": "帐篷由三四根长杆组成骨架，再用一些杆子搭好，外面蒙上防水的兽皮"
+        },
+        {
+          "name": "characteristics",
+          "value": "顶部开口利于排烟；下部内衬防风；迁徙时可折叠用马匹运输。",
+          "span": "L184",
+          "claim": "源文说明三处设计考量。",
+          "scope": "source_claim",
+          "quote": "这种顶部开口构造的圆锥形结构利于中间的火炉排烟"
+        },
+        {
+          "name": "examples",
+          "value": "图 7.08 阿西尼玻河圆锥帐篷，1850 年。",
+          "span": "L203",
+          "claim": "图注给出实例与年代。",
+          "scope": "source_claim",
+          "quote": "图 7.08：阿西尼玻河圆锥帐篷，1850 年。"
+        }
+      ]
+    },
+    {
+      "slug": "tlingit",
+      "candidate_id": "tlingit-culture",
+      "type": "culture",
+      "title": "特林吉特人",
+      "name_en": "Tlingit",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L206",
+      "location": "第7章，·美洲殖民地，西北海岸土著",
+      "sentence_summary": "特林吉特是西北方的部落，擅长织工与木雕，长排房屋、图腾柱和仪式面具上有精密复杂的象征图形。",
+      "description_zh": "特林吉特（Tlingit）是源文所述西北方的部落，擅长织工和木雕技术。其长排房屋、图腾柱和仪式面具上呈现出精密复杂的象征图形，展示出精湛的木雕工艺水平。[S1，L206]",
+      "description_en": "The Tlingit are the northwestern people in the source, skilled in weaving and woodcarving; their long houses, totem poles, and ceremonial masks carry intricate symbolic designs revealing a high level of carving. [S1, L206]",
+      "source_context": "源文以特林吉特说明北美土著工艺的地域差异：西南为女性陶织，西北为木雕与象征图形。",
+      "gaps": "源文未给其社会结构、图腾制度与具体器物；「长排房屋」为源文用语。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "北美西北海岸擅长织工与木雕的部落。",
+          "span": "L206",
+          "claim": "源文说明其地域与技艺。",
+          "scope": "source_claim",
+          "quote": "像特林吉特（Tlingit）这样的部落擅长织工和木雕技术"
+        },
+        {
+          "name": "characteristics",
+          "value": "长排房屋、图腾柱与仪式面具上有精密复杂的象征图形。",
+          "span": "L206",
+          "claim": "源文列举其代表性器物与装饰特征。",
+          "scope": "source_claim",
+          "quote": "特林吉特的长排房屋、图腾柱和仪式面具上呈现出精密复杂的象征图形"
+        }
+      ]
+    },
+    {
+      "slug": "jamestown",
+      "candidate_id": "jamestown-place",
+      "type": "place",
+      "title": "詹姆斯敦",
+      "name_en": "Jamestown",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L212",
+      "location": "第7章，·美洲殖民地，英国殖民者的到来",
+      "sentence_summary": "詹姆斯敦是1607年第一批英国殖民者在今弗吉尼亚州的聚居地，南方殖民地由此以种植园形式栽种烟草与棉花。",
+      "description_zh": "詹姆斯敦（Jamestown）是源文所述1607年第一批英国殖民者抵达北美后的聚居地，位于今天弗吉尼亚州。在此之前的英国殖民尝试是瓦尔特·罗里爵士在洛亚诺克岛建立殖民地，但未成功。南方殖民地以农耕为主，并以种植园形式栽种烟草和棉花。[S1，L212]",
+      "description_en": "Jamestown is the settlement where the first English colonists arrived in 1607, in present-day Virginia. An earlier attempt by Sir Walter Raleigh at Roanoke Island had failed. The southern colonies were agrarian, growing tobacco and cotton on plantations. [S1, L212]",
+      "source_context": "源文以詹姆斯敦为英国北美殖民的起点，随后展开南方种植园与奴隶工匠的叙述。",
+      "gaps": "源文未给定居点规模、选址原因与存续状况。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "country",
+          "value": "今美国弗吉尼亚州。",
+          "span": "L212",
+          "claim": "源文给出其现代位置。",
+          "scope": "source_claim",
+          "quote": "聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)"
+        },
+        {
+          "name": "historical_context",
+          "value": "1607年成为第一批英国殖民者的聚居地。",
+          "span": "L212",
+          "claim": "源文给出年份与事件。",
+          "scope": "source_claim",
+          "quote": "1607年，第一批英国殖民者抵达北美洲"
+        }
+      ]
+    },
+    {
+      "slug": "walter-raleigh",
+      "candidate_id": "walter-raleigh-person",
+      "type": "person",
+      "title": "瓦尔特·罗里",
+      "name_en": "Sir Walter Raleigh",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L212",
+      "location": "第7章，·美洲殖民地，英国殖民者的到来",
+      "sentence_summary": "罗里爵士曾在洛亚诺克岛试图建立英国殖民地但未成功，事在1607年詹姆斯敦之前。",
+      "description_zh": "瓦尔特·罗里爵士（Sir Walter Raleigh）是源文所述在洛亚诺克岛（Roanoke Island，位于今北卡罗来纳州）试图建立英国殖民地的人，但未成功。此事在1607年詹姆斯敦建立之前。[S1，L212]",
+      "description_en": "Sir Walter Raleigh attempted to establish an English colony on Roanoke Island (in present-day North Carolina) but failed, before the 1607 settlement at Jamestown. [S1, L212]",
+      "source_context": "源文以罗里的失败对照詹姆斯敦的成功，说明英国殖民并非一次成功。",
+      "gaps": "源文未给其生卒年、 expedition 次数与失败原因。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "试图在洛亚诺克岛建立英国殖民地，未成功。",
+          "span": "L212",
+          "claim": "源文说明其殖民尝试与结果。",
+          "scope": "source_claim",
+          "quote": "瓦尔特·罗里爵士（Sir Walter Raleigh）曾试图在洛亚诺克岛（Roanoke Island，位于今北卡罗来纳州）上建立一块英国殖民地，但没有成功"
+        }
+      ]
+    },
+    {
+      "slug": "marcus-jernigan",
+      "candidate_id": "marcus-jernigan-person",
+      "type": "person",
+      "title": "马库斯·杰尼根",
+      "name_en": "Marcus Jernigan",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L214",
+      "location": "第7章，·美洲殖民地，奴隶工匠的四种关系",
+      "sentence_summary": "杰尼根把掌握工匠技艺的黑人奴隶与其白人主人的关系分为四种：为主人制造、师徒束缚、出借取酬、获自由后自找工作。",
+      "description_zh": "马库斯·杰尼根（Marcus Jernigan）是源文所引的研究者，他把掌握工匠技艺的黑人奴隶及其白人主人的关系分成四种类型：一是奴隶为主人制造物品；二是师傅和学徒关系，学徒受白人师傅束缚；三是白人将黑奴工匠出借并获得劳动报酬；四是获得自由的黑奴，可自由寻找工作机会。[S1，L214]",
+      "description_en": "Marcus Jernigan is the researcher cited in the source for a fourfold typology of the relation between enslaved skilled artisans and their white owners: slaves making goods for masters; master-apprentice bondage; hiring out of enslaved craftsmen for wages paid to the owner; and freed blacks seeking work freely. [S1, L214]",
+      "source_context": "源文用这一分类说明南方殖民地技艺劳动的构成，而非笼统称「奴隶工匠」。",
+      "gaps": "源文未给该分类的出处文献与适用地区；杰尼根本人的身份与年代源文未载。",
+      "confidence": "medium",
+      "relations_note": "不建边：其研究著作未在本章建卡。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "提出奴隶工匠与白人主人关系的四种类型。",
+          "span": "L214",
+          "claim": "源文说明其分类贡献。",
+          "scope": "source_claim",
+          "quote": "马库斯·杰尼根（Marcus Jernigan）将掌握工匠技艺的黑人奴隶及其白人主人的关系分成了四种类型"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "四类：为主人制造物品；师徒束缚；出借取酬；获自由后自找工作。",
+          "span": "L214",
+          "claim": "源文列出四类内容。",
+          "scope": "source_claim",
+          "quote": "第四种是获得自由的黑奴，他们可以自由寻找工作机会"
+        }
+      ]
+    },
+    {
+      "slug": "new-england-puritans",
+      "candidate_id": "new-england-puritans-culture",
+      "type": "culture",
+      "title": "新英格兰清教徒",
+      "name_en": "New England Puritans",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L216",
+      "location": "第7章，·美洲殖民地，英国殖民者的到来",
+      "sentence_summary": "清教徒因不满英国圣公会而出走，把拒绝奢靡、提倡勤俭的生活方式带到美洲；1635年逾两万名移民抵新英格兰，多为希望改良英国国教的清教徒。",
+      "description_zh": "新英格兰清教徒是源文所述一群对英国圣公会（the Anglican Church）不满而出走的移民。他们把拒绝奢靡享受、提倡勤俭节制的生活方式带到美洲大陆。到1635年，超过20,000名移民抵达新英格兰，其中大多数是英国的清教徒，希望以宗教改革的信条改良英国国教。尽管北美殖民地仍受英国国王管辖，但他并不想控制移民的生产活动，于是高度独立和自给自足的观念在移民中生成。[S1，L216]",
+      "description_en": "The New England Puritans are the migrants in the source who left in discontent with the Anglican Church, bringing a frugal, abstemious way of life to America. By 1635 more than twenty thousand migrants had arrived in New England, most of them Puritans seeking to reform the Church of England; since the king did not control their production, strongly independent and self-sufficient habits took root. [S1, L216]",
+      "source_context": "源文用清教徒的价值观解释新英格兰工具改良为何重功能而轻装饰。",
+      "gaps": "源文未给其教会组织、迁徙批次与内部差异；「20,000名」为源文数字，未注出处。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "因不满英国圣公会而出走、提倡勤俭节制的新英格兰移民群体。",
+          "span": "L216",
+          "claim": "源文说明其出走缘由与价值观。",
+          "scope": "source_claim",
+          "quote": "他们把一种拒绝奢靡享受、提倡勤俭节制的生活方式带到了美洲大陆"
+        },
+        {
+          "name": "temporal_scope",
+          "value": "到1635年，逾20,000名移民抵达新英格兰，多数为清教徒。",
+          "span": "L216",
+          "claim": "源文给出时间与规模。",
+          "scope": "source_claim",
+          "quote": "到了1635年，超过20,000名移民抵达了新英格兰，其中大多数是英国的清教徒"
+        }
+      ]
+    },
+    {
+      "slug": "american-felling-axe",
+      "candidate_id": "american-felling-axe-term",
+      "type": "term",
+      "title": "殖民地改良斧",
+      "name_en": "colonial improved felling axe",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L218",
+      "location": "第7章，·美洲殖民地，工具改良",
+      "sentence_summary": "殖民地改良斧在短柄斧前端与钝头末端增加重量以便挥舞更准，有时加第二面刃省去磨斧时间，斧柄加长加弯并重新塑形以省力。",
+      "description_zh": "殖民地改良斧是源文所述新英格兰移民对欧洲斧头的持续改良。欧洲的短柄斧在前端和钝头末端都增加了重量，挥舞更顺手、更精确；某些情况下斧头再加一面刃，伐木工不必停下来磨斧，可用工作时间翻倍；另一改进是把斧柄加长加弯并重新塑形，使挥舞加重后的斧头更轻松。改良者既不是工匠也不是工程师，而是务实的普通人。[S1，L220]",
+      "description_en": "The colonial improved axe is the New England reinvention of the European axe described in the source: weight added at both the bit and the poll for balance and accuracy, sometimes a second edge so the axeman need not stop to sharpen, and a longer, curved, reshaped helve for easier swinging. The improvers were neither craftsmen nor engineers but practical ordinary people. [S1, L220]",
+      "source_context": "源文用斧与镰刀的改良说明殖民地设计以功能效率为唯一目标。",
+      "gaps": "源文未给具体尺寸、重量与改良的年代序列；「翻了一倍」是源文的估算表述。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "characteristics",
+          "value": "前端与钝头末端增加重量；有时加第二面刃；斧柄加长加弯并重新塑形。",
+          "span": "L218",
+          "claim": "源文列出三项改良。",
+          "scope": "source_claim",
+          "quote": "欧洲的短柄斧，前端和钝头末端都增加了重量，这样挥舞起来更顺手、更精确"
+        },
+        {
+          "name": "historical_context",
+          "value": "改良者为务实普通人，非工匠或工程师。",
+          "span": "L224",
+          "claim": "源文说明改良者的身份。",
+          "scope": "source_claim",
+          "quote": "改良斧头和镰刀的人既不是工匠也不是工程师，他们是务实的普通人"
+        }
+      ]
+    },
+    {
+      "slug": "american-cradle-scythe",
+      "candidate_id": "american-cradle-scythe-term",
+      "type": "term",
+      "title": "殖民地长柄镰刀",
+      "name_en": "cradle scythe",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L220",
+      "location": "第7章，·美洲殖民地，工具改良",
+      "sentence_summary": "新英格兰农民效仿斧的改良，把欧洲较短的镰刀加长加弯，使农民能站得稍直、工作更久，刈痕更整齐、收割面更大。",
+      "description_zh": "殖民地长柄镰刀是源文所述新英格兰农民对欧洲镰刀的改良。他们效仿斧子的改进，把较短的镰刀加长、加弯，这样能在农田中站得稍直，工作更久也不易疲惫；长柄大镰刀因此有利于收割，刈痕更整齐，收割面也更大。[S1，L222]",
+      "description_en": "The colonial long-handled scythe is the New England adaptation described in the source: following the axe, farmers lengthened and curved the shorter European scythe so they could stand more upright and work longer without fatigue, yielding cleaner cuts and a wider swath. [S1, L222]",
+      "source_context": "源文以镰刀说明工具改良的思路在农具之间迁移。",
+      "gaps": "源文未给刃长、柄长与材料变化。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "characteristics",
+          "value": "镰刀加长、加弯，使人站得更直、工作更久。",
+          "span": "L220",
+          "claim": "源文说明改良方式与效果。",
+          "scope": "source_claim",
+          "quote": "新英格兰的农民也把欧洲较短的镰刀加长、加弯，这样能在农田中站得稍直，工作更久也不会疲惫"
+        },
+        {
+          "name": "applications",
+          "value": "收割；刈痕更整齐，收割面更大。",
+          "span": "L220",
+          "claim": "源文说明其农事效果。",
+          "scope": "source_claim",
+          "quote": "由此，长柄大镰刀自然有利于农民收割，刈痕更整齐，收割面也更大"
+        }
+      ]
+    },
+    {
+      "slug": "william-and-mary-style",
+      "candidate_id": "william-and-mary-style-term",
+      "type": "term",
+      "title": "威廉—玛丽风格",
+      "name_en": "William and Mary style",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L228、L236",
+      "location": "第7章，·美洲殖民地，殖民地家具",
+      "sentence_summary": "威廉—玛丽风格是1700年由新任皇家总督引入殖民地的巴洛克家具风格，受意大利与荷兰影响，遵循英国家具工匠格利特·杰森的设计思想，代表富裕殖民者与英国皇室品位。",
+      "description_zh": "威廉—玛丽（William and Mary）风格是源文所述1700年由新任皇家总督引进殖民地的装饰华丽堂皇的巴洛克风格家具。在精巧的意大利和荷兰风格影响下，它遵循英国家具工匠格利特·杰森（Gerrit Jensen，1680—1715年）的设计思想，代表富裕殖民者和英国皇室的品位（图7.09）。[S1，L228、L236]",
+      "description_en": "The William and Mary style is the ornate Baroque furniture style introduced to the colonies by the new royal governor in 1700. Shaped by Italian and Dutch models, it followed the design thinking of the English cabinetmaker Gerrit Jensen (1680–1715) and represented the taste of wealthy colonists and the English court (fig. 7.09). [S1, L228, L236]",
+      "source_context": "源文以三种风格（威廉—玛丽、安妮女王、温莎椅）说明殖民地家具从仿英国到形成本土样式。",
+      "gaps": "源文未给该风格的具体构件特征与用材；图 7.09 为英国制品（约1674年），非殖民地制品。",
+      "confidence": "medium",
+      "relations_note": "杰森已于第 6 章建卡（units/persons/gerrit-jensen，据 ch6 L167），本章不再重复建卡；本章该句补出的是「殖民地风格遵循其设计思想」这一层，不构成 creation 关系，不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "1700年引入殖民地的巴洛克风格家具，装饰华丽堂皇。",
+          "span": "L228",
+          "claim": "源文给出年代、来源与风格性质。",
+          "scope": "source_claim",
+          "quote": "1700年，新任皇家总督向殖民地引进了装饰华丽堂皇的巴洛克风格家具"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "受意大利与荷兰风格影响，遵循英国家具工匠格利特·杰森的设计思想。",
+          "span": "L228",
+          "claim": "源文说明其风格来源与所循人物。",
+          "scope": "source_claim",
+          "quote": "这种“威廉-玛丽”（William and Mary）风格遵循了英国家具工匠格利特·杰森（Gerrit Jensen, 1680—1715年）的设计思想"
+        },
+        {
+          "name": "examples",
+          "value": "图 7.09 威廉－玛丽风格的雕花桌，英国，约1674年。",
+          "span": "L236",
+          "claim": "图注给出实例、产地与年代。",
+          "scope": "source_claim",
+          "quote": "图 7.09：威廉－玛丽风格的雕花桌，英国，约 1674 年。"
+        }
+      ]
+    },
+    {
+      "slug": "queen-anne-style",
+      "candidate_id": "queen-anne-style-term",
+      "type": "term",
+      "title": "安妮女王风格",
+      "name_en": "Queen Anne style",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L230",
+      "location": "第7章，·美洲殖民地，殖民地家具",
+      "sentence_summary": "安妮女王风格更重形制而非装饰，桌腿落脚弧度借鉴希腊罗马，曲线造型灵感来自四足动物腿部，并被用于保暖锅等器物与后来的炉子冰箱。",
+      "description_zh": "安妮女王（Queen Anne）风格是源文所述殖民地另一种典雅的家具风格，更关注形制而非装饰。桌腿处颇具特色的优雅落脚弧度借鉴自希腊和罗马；曲线造型的灵感来源于四脚动物的腿部外形，不仅用于家具，也见于保暖锅等装饰性物件，以及后来的炉子和冰箱等家庭用具。[S1，L230]",
+      "description_en": "The Queen Anne style is another refined colonial furniture style in the source, concerned with form rather than ornament. Its characteristic elegant leg terminal derives from Greek and Roman models, and the curved profile was inspired by the legs of quadrupeds, appearing not only in furniture but in warming pans and later in stoves and refrigerators. [S1, L230]",
+      "source_context": "源文以安妮女王风格说明装饰语汇如何从建筑与动物形态转写到日用品。",
+      "gaps": "源文未给该风格的年代、用材与地域差异；「借鉴自希腊和罗马」是源文的溯源判断。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "重形制而非装饰的殖民地家具风格。",
+          "span": "L230",
+          "claim": "源文给出其取向。",
+          "scope": "source_claim",
+          "quote": "这种风格更关注形制而不是装饰"
+        },
+        {
+          "name": "characteristics",
+          "value": "桌腿有优雅的落脚弧度，借鉴希腊罗马；曲线灵感来自四足动物腿部。",
+          "span": "L230",
+          "claim": "源文说明其形式来源。",
+          "scope": "source_claim",
+          "quote": "桌腿处颇具特色的优雅的落脚弧度设计借鉴自希腊和罗马"
+        }
+      ]
+    },
+    {
+      "slug": "windsor-chair",
+      "candidate_id": "windsor-chair-term",
+      "type": "term",
+      "title": "温莎椅",
+      "name_en": "Windsor chair",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L230、L244",
+      "location": "第7章，·美洲殖民地，殖民地家具",
+      "sentence_summary": "温莎椅原为英国乡下使用的细轴靠背椅，在殖民地极受欢迎，1725年前后自费城开始大量仿制，进入各阶层家庭、酒馆旅店与户外场合，最终被认定为美国殖民地风格。",
+      "description_zh": "温莎椅（Windsor chair）是源文所述殖民地流行的第三种家具风格，原为英国乡下使用的细轴靠背椅（图7.10）。这种风格最终被认定为美国殖民地风格。在殖民地极受欢迎，1725年前后从费城开始制造出各式仿制品；与英国相反，温莎椅进入殖民地各阶层的家庭、酒馆、旅店以及公园和花园的户外场合。[S1，L230、L244]",
+      "description_en": "The Windsor chair is the third popular colonial furniture style in the source, originally a spindle-back chair used in the English countryside (fig. 7.10) and eventually recognized as the American colonial style. Immensely popular, it was copied in many variants from Philadelphia around 1725 and, unlike in England, entered households of every class, taverns, inns, and outdoor settings. [S1, L230, L244]",
+      "source_context": "源文以温莎椅的反向流动（英国乡下→殖民地各阶层）说明样式在传播中改变社会含义。",
+      "gaps": "源文未给其结构细节（细轴数量、座面材质）与具体工匠。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Windsor",
+          "span": "L230",
+          "claim": "源文括注原词。",
+          "scope": "entity_identity_only",
+          "quote": "细轴靠背的温莎(Windsor)椅(图7.10)"
+        },
+        {
+          "name": "definition",
+          "value": "原为英国乡下使用的细轴靠背椅，后被认定为美国殖民地风格。",
+          "span": "L230",
+          "claim": "源文给出来源与最终归属。",
+          "scope": "source_claim",
+          "quote": "这种风格最终也被认定为美国殖民地风格"
+        },
+        {
+          "name": "historical_context",
+          "value": "1725年前后自费城开始大量仿制；进入各阶层家庭、酒馆旅店与户外场合。",
+          "span": "L230",
+          "claim": "源文给出仿制起点与使用范围。",
+          "scope": "source_claim",
+          "quote": "1725年前后从费城开始，人们制造出了各式各样的仿制品"
+        },
+        {
+          "name": "examples",
+          "value": "图 7.10 温莎椅，英国，1700—1750 年。",
+          "span": "L244",
+          "claim": "图注给出实例、产地与年代。",
+          "scope": "source_claim",
+          "quote": "图 7.10：温莎椅，英国，1700—1750 年。"
+        }
+      ]
+    },
+    {
+      "slug": "stephen-day",
+      "candidate_id": "stephen-day-person",
+      "type": "person",
+      "title": "史蒂芬·戴",
+      "name_en": "Stephen Day",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L250",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "戴（约1594—1698）是英国锁匠，在坎布里奇成立印刷厂，1640年印出殖民地第一本书《海湾圣诗》。",
+      "description_zh": "史蒂芬·戴（Stephen Day，约1594—1698年）是源文所述英国锁匠。他在马萨诸塞州的坎布里奇（Cambridge）成立坎布里奇印刷厂，于1640年印刷了殖民地的第一本书《海湾圣诗》（Bay Psalm Book，图7.11）。[S1，L250]",
+      "description_en": "Stephen Day (c. 1594–1698), an English locksmith, established the Cambridge press in Massachusetts and in 1640 printed the colonies' first book, the Bay Psalm Book (fig. 7.11). [S1, L250]",
+      "source_context": "源文以戴的锁匠出身说明早期印刷从业者多由其他手艺转来。",
+      "gaps": "源文未给其迁居时间与在印刷中的具体分工；「锁匠」与印刷的转行原因未说明。",
+      "confidence": "high",
+      "relations_note": "戴→《海湾圣诗》在源文以「印刷了」表述，属印制而非创作，不建 creation 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1594—1698年。",
+          "span": "L250",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Stephen Day，约 1594—1698 年"
+        },
+        {
+          "name": "occupation",
+          "value": "英国锁匠，后经营印刷厂。",
+          "span": "L250",
+          "claim": "源文点明其原职业。",
+          "scope": "source_claim",
+          "quote": "英国锁匠史蒂芬·戴"
+        },
+        {
+          "name": "major_contributions",
+          "value": "在坎布里奇成立印刷厂，1640年印出殖民地第一本书《海湾圣诗》。",
+          "span": "L250",
+          "claim": "源文说明其印刷业地位。",
+          "scope": "source_claim",
+          "quote": "于 1640 年印刷了殖民地的第一本书《海湾圣诗》"
+        }
+      ]
+    },
+    {
+      "slug": "cambridge-press",
+      "candidate_id": "cambridge-press-institution",
+      "type": "institution",
+      "title": "坎布里奇印刷厂",
+      "name_en": "Cambridge Press",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L250",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "坎布里奇印刷厂由史蒂芬·戴在马萨诸塞州坎布里奇成立，1640年印出殖民地第一本书《海湾圣诗》。",
+      "description_zh": "坎布里奇印刷厂是源文所述由英国锁匠史蒂芬·戴在马萨诸塞州坎布里奇（Cambridge）成立的印刷机构，1640年印刷了殖民地的第一本书《海湾圣诗》（图7.11）。[S1，L250]",
+      "description_en": "The Cambridge Press was established by the English locksmith Stephen Day at Cambridge, Massachusetts, and in 1640 printed the colonies' first book, the Bay Psalm Book (fig. 7.11). [S1, L250]",
+      "source_context": "源文以该厂标志英属北美印刷业的开端。",
+      "gaps": "源文未给该厂的设备来源、存续年限与出版物总数。",
+      "confidence": "high",
+      "relations_note": "不建边：出版者→印本属谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "坎布里奇印刷厂（源文中文名，未给英文原名）。",
+          "span": "L250",
+          "claim": "源文给出中文厂名。",
+          "scope": "source_claim",
+          "quote": "在马萨诸塞州的坎布里奇（Cambridge）成立了坎布里奇印刷厂"
+        },
+        {
+          "name": "location",
+          "value": "马萨诸塞州坎布里奇。",
+          "span": "L250",
+          "claim": "源文给出所在地。",
+          "scope": "source_claim",
+          "quote": "在马萨诸塞州的坎布里奇（Cambridge）"
+        },
+        {
+          "name": "active_period",
+          "value": "1640年印出第一本书。",
+          "span": "L250",
+          "claim": "源文给出首个出版年份。",
+          "scope": "source_claim",
+          "quote": "于 1640 年印刷了殖民地的第一本书"
+        }
+      ]
+    },
+    {
+      "slug": "bay-psalm-book",
+      "candidate_id": "bay-psalm-book-publication",
+      "type": "publication",
+      "title": "海湾圣诗",
+      "name_en": "Bay Psalm Book",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L250、L276",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "《海湾圣诗》是1640年由坎布里奇印刷厂印出的殖民地第一本书，书名页作《THE WHOLE BOOKE OF PSALMES》。",
+      "description_zh": "《海湾圣诗》（Bay Psalm Book）是源文所述殖民地的第一本书，1640年由史蒂芬·戴的坎布里奇印刷厂印出（图7.11）。图注标为「史蒂芬·戴印刷厂，《海湾圣诗》，标题页，1640年」。[S1，L250、L276]",
+      "description_en": "The Bay Psalm Book is the first book printed in the colonies, issued in 1640 from Stephen Day's Cambridge press (fig. 7.11), whose caption reads \"Stephen Day press, Bay Psalm Book, title page, 1640.\" [S1, L250, L276]",
+      "source_context": "源文以该书作为英属北美印刷业的起点，随后转向字体与业务模式。",
+      "gaps": "源文未给其印数、译者与版本流变；标题页原文为英文书影 OCR，只在图注中作中文说明。",
+      "confidence": "high",
+      "relations_note": "不建边（印制关系，谓词缺口）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Bay Psalm Book（书名页作 THE WHOLE BOOKE OF PSALMES）。",
+          "span": "L276",
+          "claim": "图注给出通行书名。",
+          "scope": "entity_identity_only",
+          "quote": "《海湾圣诗》，标题页，1640 年"
+        },
+        {
+          "name": "publication_year",
+          "value": "1640年。",
+          "span": "L250",
+          "claim": "源文给出出版年。",
+          "scope": "source_claim",
+          "quote": "于 1640 年印刷了殖民地的第一本书《海湾圣诗》"
+        },
+        {
+          "name": "publication_place",
+          "value": "马萨诸塞州坎布里奇。",
+          "span": "L250",
+          "claim": "源文说明印制地。",
+          "scope": "source_claim",
+          "quote": "在马萨诸塞州的坎布里奇（Cambridge）成立了坎布里奇印刷厂"
+        },
+        {
+          "name": "impact",
+          "value": "殖民地的第一本书。",
+          "span": "L250",
+          "claim": "源文给出其地位。",
+          "scope": "source_claim",
+          "quote": "印刷了殖民地的第一本书"
+        }
+      ]
+    },
+    {
+      "slug": "william-caslon",
+      "candidate_id": "william-caslon-person",
+      "type": "person",
+      "title": "威廉·卡斯隆",
+      "name_en": "William Caslon",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L279",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "卡斯隆是英国雕刻师，其设计的卡斯隆体是殖民地使用最多的字体，直到18世纪仍主导殖民地印刷字体，并最终用于《独立宣言》。",
+      "description_zh": "威廉·卡斯隆（William Caslon）是源文所述英国雕刻师。他在殖民地时期设计的卡斯隆体是使用最多的字体；直到18世纪，卡斯隆体仍主导殖民地所有印刷字体，并最终应用到《独立宣言》（Declaration of Independence）上（图7.12）。[S1，L279]",
+      "description_en": "William Caslon is the English engraver in the source whose Caslon type was the most used in the colonies; it dominated colonial printing into the eighteenth century and was eventually used for the Declaration of Independence (fig. 7.12). [S1, L279]",
+      "source_context": "源文以卡斯隆体说明殖民地印刷在字体上依赖英国。",
+      "gaps": "源文未给其生卒年与铸字厂；「雕刻师」为源文用语，未称其为本刻师或铸字师。",
+      "confidence": "high",
+      "relations_note": "卡斯隆→卡斯隆体属字体设计，`creation` 的 range 不含 term，属谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "nationality",
+          "value": "英国。",
+          "span": "L279",
+          "claim": "源文称其为英国雕刻师。",
+          "scope": "source_claim",
+          "quote": "英国雕刻师威廉·卡斯隆"
+        },
+        {
+          "name": "major_contributions",
+          "value": "设计卡斯隆体，成为殖民地主导字体并用于《独立宣言》。",
+          "span": "L279",
+          "claim": "源文说明其字体的地位与最终用途。",
+          "scope": "source_claim",
+          "quote": "并最终应用到了《独立宣言》（Declaration of Independence）上"
+        }
+      ]
+    },
+    {
+      "slug": "caslon-type",
+      "candidate_id": "caslon-type-term",
+      "type": "term",
+      "title": "卡斯隆体",
+      "name_en": "Caslon type",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L279、L371",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "卡斯隆体是英国雕刻师卡斯隆设计的字体，主导殖民地印刷直到18世纪并用于《独立宣言》；富兰克林虽赞赏巴斯克维尔体，多数印品仍用卡斯隆体，巩固了其主导地位。",
+      "description_zh": "卡斯隆体是源文所述殖民地使用最多的字体，由英国雕刻师威廉·卡斯隆设计。直到18世纪，它仍主导殖民地所有印刷字体，并最终应用于《独立宣言》（图7.12）。本杰明·富兰克林虽对约翰·巴斯克维尔使用的英国字体赞赏有加，绝大多数印刷品仍选择卡斯隆体，从而巩固了这种字体在美国印刷业中的主导地位。[S1，L279、L371]",
+      "description_en": "Caslon type is the most used typeface in the colonies, designed by the English engraver William Caslon. It dominated colonial printing into the eighteenth century and was used for the Declaration of Independence (fig. 7.12); Benjamin Franklin, though admiring John Baskerville's English types, chose Caslon for most of his printing, consolidating its dominance in America. [S1, L279, L371]",
+      "source_context": "源文以卡斯隆体的长期主导说明字体选择上的路径依赖。",
+      "gaps": "源文未给字体的设计年代、字号系列与铸字来源。",
+      "confidence": "high",
+      "relations_note": "不建边：字体设计不在 16 条谓词 range 内。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "卡斯隆体（源文未给英文原词，按人名音译）。",
+          "span": "L279",
+          "claim": "源文以中文名指称该字体。",
+          "scope": "source_claim",
+          "quote": "使用最多的字体是英国雕刻师威廉·卡斯隆设计的卡斯隆体"
+        },
+        {
+          "name": "historical_context",
+          "value": "直到18世纪仍主导殖民地印刷字体，并用于《独立宣言》。",
+          "span": "L279",
+          "claim": "源文说明其主导期与最终用途。",
+          "scope": "source_claim",
+          "quote": "直到18世纪，卡斯隆体仍主导着殖民地所有的印刷字体"
+        },
+        {
+          "name": "applications",
+          "value": "富兰克林多数印品选用卡斯隆体，巩固其在美国印刷业的主导地位。",
+          "span": "L371",
+          "claim": "源文说明富兰克林的选择对该字体的作用。",
+          "scope": "source_claim",
+          "quote": "但他绝大多数的印刷品还是选择了卡斯隆体，从而巩固了这种字体在美国印刷业中的主导地位"
+        }
+      ]
+    },
+    {
+      "slug": "benjamin-harris",
+      "candidate_id": "benjamin-harris-person",
+      "type": "person",
+      "title": "本杰明·哈里斯",
+      "name_en": "Benjamin Harris",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L285",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "哈里斯（1673—1716）1690年发行殖民地首份报纸《国内外公共事件报》，因无出版许可证出版一期即被查封，本人被关押。",
+      "description_zh": "本杰明·哈里斯（Benjamin Harris，1673—1716年）是源文所述1690年发行殖民地首份报纸《国内外公共事件报》（Publik Occurrences Both Foreign and Domestik）的人。该报在活页单张基础上扩展到四页，留出最后一张空白页供读者发表意见。因无出版许可证，报纸出版一期后即遭英国当局查封，哈里斯被关进监狱。[S1，L287]",
+      "description_en": "Benjamin Harris (1673–1716) issued the colonies' first newspaper, Publik Occurrences Both Foreign and Domestik, in 1690. It expanded the single-sheet broadside to four pages with a blank final page for readers' opinions, but lacking a license it was suppressed after one issue and Harris was imprisoned. [S1, L287]",
+      "source_context": "源文以哈里斯的遭遇说明殖民地印刷业在起步阶段受许可证制度压制。",
+      "gaps": "源文未给其生卒地、报纸篇幅与查封的具体依据；括注年份与其他资料常有出入，按原文照录。",
+      "confidence": "medium",
+      "relations_note": "哈里斯→该报为创刊/发行关系，不属 creation（源文未称其撰写），不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1673—1716年（按源文括注照录）。",
+          "span": "L285",
+          "claim": "源文括注年份。",
+          "scope": "basic_fact",
+          "quote": "Benjamin Harris, 1673—1716年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1690年发行殖民地首份报纸《国内外公共事件报》。",
+          "span": "L285",
+          "claim": "源文给出年份与地位。",
+          "scope": "source_claim",
+          "quote": "于1690年发行了殖民地首份报纸《国内外公共事件报》"
+        }
+      ]
+    },
+    {
+      "slug": "publick-occurrences",
+      "candidate_id": "publick-occurrences-publication",
+      "type": "publication",
+      "title": "国内外公共事件报",
+      "name_en": "Publik Occurrences Both Foreign and Domestik",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L285",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "《国内外公共事件报》是1690年哈里斯发行的殖民地首份报纸，由活页单张扩为四页并留空白页供读者发表意见，因无许可证一期即被查封。",
+      "description_zh": "《国内外公共事件报》（Publik Occurrences Both Foreign and Domestik）是源文所述殖民地首份报纸，1690年由本杰明·哈里斯发行。它把早先的活页单张格式扩展到四页，留出最后一张空白页供读者发表意见。因为没有出版许可证，出版一期后即遭英国当局查封。[S1，L287]",
+      "description_en": "Publik Occurrences Both Foreign and Domestik is the colonies' first newspaper, issued by Benjamin Harris in 1690. It expanded the broadside to four pages with a blank last page for readers' views; lacking a license, it was suppressed after a single issue. [S1, L287]",
+      "source_context": "源文以该报说明殖民地报纸从一开始就与政治管制冲突。",
+      "gaps": "源文未给其印数与存世情况；英文报名按源文拼写（Publik）照录。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Publik Occurrences Both Foreign and Domestik",
+          "span": "L285",
+          "claim": "源文括注原报名。",
+          "scope": "entity_identity_only",
+          "quote": "《国内外公共事件报》（Publik Occurrences Both Foreign and Domestik）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1690年。",
+          "span": "L285",
+          "claim": "源文给出创刊年。",
+          "scope": "source_claim",
+          "quote": "于1690年发行了殖民地首份报纸"
+        },
+        {
+          "name": "pages",
+          "value": "由活页单张扩展为四页，末页留白供读者发表意见。",
+          "span": "L285",
+          "claim": "源文说明其版式安排。",
+          "scope": "source_claim",
+          "quote": "报纸在早先的活页单张格式的基础上扩展到四页，留出最后一张空白页供读者发表意见"
+        },
+        {
+          "name": "impact",
+          "value": "出版一期即被查封，发行人入狱。",
+          "span": "L285",
+          "claim": "源文给出其结局。",
+          "scope": "source_claim",
+          "quote": "因为没有出版许可证，报纸出版了一期之后就遭英国当局查封，哈里斯也被关进了监狱"
+        }
+      ]
+    },
+    {
+      "slug": "john-campbell",
+      "candidate_id": "john-campbell-person",
+      "type": "person",
+      "title": "约翰·坎贝尔",
+      "name_en": "John Campbell",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L287",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "坎贝尔（卒于1732年）是波士顿书商兼邮政局长，1704年发行殖民地第一份稳定发行的报纸《波士顿新闻通报》。",
+      "description_zh": "约翰·坎贝尔（John Campbell，生年不详—1732年）是源文所述波士顿书商、邮政局长。1704年他发行《波士顿新闻通报》（Boston News-Letter），这是殖民地第一份稳定发行的报纸。该报采用单页双面印刷，在1776年前曾多次更改名字。[S1，L287]",
+      "description_en": "John Campbell (d. 1732), a Boston bookseller and postmaster, issued the Boston News-Letter in 1704, the first continuously published newspaper in the colonies. It was printed on a single sheet both sides and changed its name several times before 1776. [S1, L287]",
+      "source_context": "源文以《波士顿新闻通报》说明殖民地报纸从一次性尝试走向稳定发行。",
+      "gaps": "源文未给其生年与报纸的编者变动。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "生年不详—1732年。",
+          "span": "L287",
+          "claim": "源文括注卒年。",
+          "scope": "basic_fact",
+          "quote": "John Campbell，生年不详—1732年"
+        },
+        {
+          "name": "occupation",
+          "value": "波士顿书商、邮政局长。",
+          "span": "L287",
+          "claim": "源文说明其双重身份。",
+          "scope": "source_claim",
+          "quote": "来自波士顿的书商、邮政局长约翰·坎贝尔"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1704年发行殖民地第一份稳定发行的报纸《波士顿新闻通报》。",
+          "span": "L287",
+          "claim": "源文给出年份与地位。",
+          "scope": "source_claim",
+          "quote": "这是殖民地第一份稳定发行的报纸"
+        }
+      ]
+    },
+    {
+      "slug": "boston-news-letter",
+      "candidate_id": "boston-news-letter-publication",
+      "type": "publication",
+      "title": "波士顿新闻通报",
+      "name_en": "Boston News-Letter",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L287、L369",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "《波士顿新闻通报》是1704年坎贝尔发行的殖民地第一份稳定发行报纸，单页双面印刷，1776年前多次改名；其后的报纸版面采用双侧分栏、报头大号字置顶。",
+      "description_zh": "《波士顿新闻通报》（Boston News-Letter）是源文所述殖民地第一份稳定发行的报纸，1704年由约翰·坎贝尔发行。它采用单页双面印刷，在1776年前曾多次更改名字。自这份报纸后，版面设计开始采用双侧分栏格式，报头使用大号字体置顶；当时美国报纸版面仿效伦敦做法，字体布局紧密，除英国国王发布公告或演说外不加大标题。[S1，L287、L369]",
+      "description_en": "The Boston News-Letter is the first continuously published colonial newspaper, issued by John Campbell in 1704. Printed on a single sheet both sides, it changed names several times before 1776. After it, page design adopted two-column setting with a large masthead; American papers followed London practice with tight type and no banner headlines except for royal proclamations. [S1, L287, L369]",
+      "source_context": "源文以该报的版式说明殖民地报纸确立了此后沿用的版面惯例。",
+      "gaps": "源文未给其发行周期、印数与改名序列。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Boston News-Letter",
+          "span": "L287",
+          "claim": "源文括注原报名。",
+          "scope": "entity_identity_only",
+          "quote": "《波士顿新闻通报》（Boston News-Letter）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1704年。",
+          "span": "L287",
+          "claim": "源文给出创刊年。",
+          "scope": "source_claim",
+          "quote": "1704年，来自波士顿的书商、邮政局长约翰·坎贝尔"
+        },
+        {
+          "name": "publication_type",
+          "value": "单页双面印刷；此后版面采用双侧分栏、报头大号字置顶。",
+          "span": "L287",
+          "claim": "源文说明其印制方式与后续版式。",
+          "scope": "source_claim",
+          "quote": "这份报纸采用单页双面印刷，在1776年前曾多次更改名字"
+        }
+      ]
+    },
+    {
+      "slug": "william-bradford",
+      "candidate_id": "william-bradford-person",
+      "type": "person",
+      "title": "威廉·布拉德福特",
+      "name_en": "William Bradford",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L369",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "布拉德福特（1663—1752）是英国印刷商，1725年创立纽约第一份报纸《纽约公报》。",
+      "description_zh": "威廉·布拉德福特（1663—1752年）是源文所述英国印刷商，1725年创立《纽约公报》（New York Gazette），这是纽约的第一份报纸。[S1，L369]",
+      "description_en": "William Bradford (1663–1752) is the English printer who founded the New York Gazette in 1725, the first newspaper in New York. [S1, L369]",
+      "source_context": "源文以布拉德福特说明报纸从波士顿向纽约扩散。",
+      "gaps": "源文未给其在宾夕法尼亚的从业经历与报纸存续时间。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1663—1752年。",
+          "span": "L369",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "英国印刷商威廉·布拉德福特（1663—1752年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1725年创立纽约第一份报纸《纽约公报》。",
+          "span": "L369",
+          "claim": "源文给出年份与地位。",
+          "scope": "source_claim",
+          "quote": "《纽约公报》（New York Gazette）是纽约的第一份报纸"
+        }
+      ]
+    },
+    {
+      "slug": "new-york-gazette",
+      "candidate_id": "new-york-gazette-publication",
+      "type": "publication",
+      "title": "纽约公报",
+      "name_en": "New York Gazette",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L369",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "《纽约公报》是纽约的第一份报纸，1725年由英国印刷商布拉德福特创立。",
+      "description_zh": "《纽约公报》（New York Gazette）是源文所述纽约的第一份报纸，由英国印刷商威廉·布拉德福特（1663—1752年）在1725年创立。[S1，L369]",
+      "description_en": "The New York Gazette is the first newspaper in New York, founded in 1725 by the English printer William Bradford (1663–1752). [S1, L369]",
+      "source_context": "源文列举各殖民地的首份报纸，说明印刷网络的地理扩散。",
+      "gaps": "源文未给其版式、发行周期与存续情况。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "New York Gazette",
+          "span": "L369",
+          "claim": "源文括注原报名。",
+          "scope": "entity_identity_only",
+          "quote": "《纽约公报》（New York Gazette）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1725年。",
+          "span": "L369",
+          "claim": "源文给出创刊年。",
+          "scope": "source_claim",
+          "quote": "由英国印刷商威廉·布拉德福特（1663—1752年）在1725年创立"
+        }
+      ]
+    },
+    {
+      "slug": "benjamin-franklin",
+      "candidate_id": "benjamin-franklin-person",
+      "type": "person",
+      "title": "本杰明·富兰克林",
+      "name_en": "Benjamin Franklin",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L371、L373",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "富兰克林（1706—1790）除发明家、科学家、外交家外还是印刷商，1729年在费城设印刷厂并收购报纸改名《宾夕法尼亚公报》，革新版式与广告编排，1754年创作政治漫画《加入或灭亡》。",
+      "description_zh": "本杰明·富兰克林（Benjamin Franklin，1706—1790年）是源文所述兼具发明家、科学家、外交家与印刷商身份的人物。他1729年在费城成立印刷厂，同年收购一家费城报纸并改名《宾夕法尼亚公报》（Pennsylvania Gazette）。他为报纸版式带来重要革新：加大字号、改进油墨质量、采用新行距、留出更多空间。1754年创作政治漫画《加入或灭亡》（Join or Die）刊于该报，可能是美国首份政治漫画。在广告方面，他把各广告栏目分开、上下留白、加入分隔线，比英美同行更欢迎图片式广告，1758年改用更大纸张并扩展至三个分栏，把广告分散于报纸中，改变从封底向前排版的做法。[S1，L371、L373]",
+      "description_en": "Benjamin Franklin (1706–1790), inventor, scientist, diplomat, and printer, established a press in Philadelphia in 1729 and that same year bought a Philadelphia paper, renaming it the Pennsylvania Gazette. He reformed its typography — larger type, better ink, new leading, more white space — and in 1754 created the political cartoon Join or Die, possibly the first in America. In advertising he separated columns with rules and white space, welcomed pictorial ads more than British or American peers, and in 1758 moved to larger paper and three columns, scattering ads through the paper instead of back-to-front. [S1, L371, L373]",
+      "source_context": "源文用富兰克林集中说明殖民地印刷商同时是版式设计者与政治宣传者。",
+      "gaps": "源文未给其印刷厂规模、印品目录与《宾夕法尼亚公报》的发行量；「可能是美国首份政治漫画」为存疑表述。",
+      "confidence": "high",
+      "relations_note": "富兰克林→《加入或灭亡》以「创作了此漫画」表述，`creation` 的 range 含 work，第 7 章关系层建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1706—1790年。",
+          "span": "L371",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Benjamin Franklin, 1706—1790年"
+        },
+        {
+          "name": "occupation",
+          "value": "发明家、科学家、外交家、印刷商。",
+          "span": "L371",
+          "claim": "源文列举其多重身份。",
+          "scope": "source_claim",
+          "quote": "除了发明家、科学家、外交家的身份之外，还是一位印刷商"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1729年在费城设印刷厂；收购报纸改名《宾夕法尼亚公报》；革新版式与广告编排；1754年创作《加入或灭亡》。",
+          "span": "L371",
+          "claim": "源文概括其印刷与设计贡献。",
+          "scope": "source_claim",
+          "quote": "富兰克林为报纸的版式设计带来了重要革新：加大字号，更加注重油墨质量的改进，采用新行距，留出更多空间"
+        },
+        {
+          "name": "representative_works",
+          "value": "《加入或灭亡》（Join or Die），1754年。",
+          "span": "L371",
+          "claim": "源文给出作品名与年份。",
+          "scope": "source_claim",
+          "quote": "他在1754年创作了此漫画，并将其刊载于《宾夕法尼亚公报》上"
+        }
+      ]
+    },
+    {
+      "slug": "pennsylvania-gazette",
+      "candidate_id": "pennsylvania-gazette-publication",
+      "type": "publication",
+      "title": "宾夕法尼亚公报",
+      "name_en": "Pennsylvania Gazette",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L371、L373",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "《宾夕法尼亚公报》是富兰克林1729年收购并改名的费城报纸，成为其版式与广告革新的载体，1754年刊载政治漫画《加入或灭亡》。",
+      "description_zh": "《宾夕法尼亚公报》（Pennsylvania Gazette）是富兰克林1729年在成立印刷厂的同年收购的费城报纸，被其改名。富兰克林在此报上实施版式革新，并于1754年刊载政治漫画《加入或灭亡》（图7.13）。他还在此报上试验广告编排：分开栏目、上下留白、加入分隔线，1758年改用更大纸张并扩展至三个分栏。[S1，L371、L373]",
+      "description_en": "The Pennsylvania Gazette is the Philadelphia paper Franklin bought and renamed in 1729, the vehicle for his typographic and advertising reforms and, in 1754, for the Join or Die cartoon (fig. 7.13). There he separated advertisement columns with rules and white space, and in 1758 moved to larger paper and three columns. [S1, L371, L373]",
+      "source_context": "源文以该报为个案说明殖民地报纸的版式设计如何被具体印刷商改造。",
+      "gaps": "源文未给其创刊原名、发行量与存续时间。",
+      "confidence": "high",
+      "relations_note": "不建边（收购与出版，非创作）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Pennsylvania Gazette",
+          "span": "L371",
+          "claim": "源文括注原报名。",
+          "scope": "entity_identity_only",
+          "quote": "将其改名为《宾夕法尼亚公报》（Pennsylvania Gazette）"
+        },
+        {
+          "name": "publication_place",
+          "value": "费城。",
+          "span": "L371",
+          "claim": "源文说明其所在城市。",
+          "scope": "source_claim",
+          "quote": "他收购了一家费城报纸"
+        },
+        {
+          "name": "publication_year",
+          "value": "1729年被富兰克林收购并改名。",
+          "span": "L371",
+          "claim": "源文给出改名年份。",
+          "scope": "source_claim",
+          "quote": "就在富兰克林成立印刷厂的同年，他收购了一家费城报纸"
+        },
+        {
+          "name": "contents",
+          "value": "1754年刊载政治漫画《加入或灭亡》。",
+          "span": "L371",
+          "claim": "源文说明其刊登内容。",
+          "scope": "source_claim",
+          "quote": "并将其刊载于《宾夕法尼亚公报》上"
+        }
+      ]
+    },
+    {
+      "slug": "join-or-die",
+      "candidate_id": "join-or-die-work",
+      "type": "work",
+      "title": "加入或灭亡",
+      "name_en": "Join or Die",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L371、L381",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "《加入或灭亡》是富兰克林1754年创作、刊于《宾夕法尼亚公报》的木刻政治漫画，蛇身被切成碎块象征各殖民地，告诫团结是反抗英国的关键，可能是美国首份政治漫画。",
+      "description_zh": "《加入或灭亡》（Join or Die）是富兰克林1754年创作并刊于《宾夕法尼亚公报》的政治漫画（图7.13）。源文称这可能是美国的首份政治漫画；这张木刻图像中被切成碎块的蛇象征各殖民地，作者意在告诫读者：殖民地的团结是反抗英国的关键。[S1，L371、L381]",
+      "description_en": "Join or Die is the political cartoon Franklin created in 1754 and published in the Pennsylvania Gazette (fig. 7.13), possibly the first American political cartoon. In the woodcut a snake is cut into segments standing for the colonies, warning that unity is essential to resist Britain. [S1, L371, L381]",
+      "source_context": "源文以该图说明印刷品可直接承担政治动员。",
+      "gaps": "源文未给图幅尺寸、木刻作者与后续翻印情况；「可能是美国的首份政治漫画」为存疑表述。",
+      "confidence": "high",
+      "relations_note": "富兰克林卡已承载 creator 语义，本卡不重复建边。 CC-01（裁决 B，2026-12-05）：内容层不再保留 `creator` 字段，创作者/委托关系只存在于关系层 `rel-franklin-join-or-die`（creation，direct）；作者/委托人信息保留在描述、来源引文与登记表 instances 中。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Join or Die",
+          "span": "L371",
+          "claim": "源文括注英文名。",
+          "scope": "entity_identity_only",
+          "quote": "政治漫画《加入或灭亡》（Join or Die）"
+        },
+        {
+          "name": "date",
+          "value": "1754年。",
+          "span": "L371",
+          "claim": "源文给出创作年。",
+          "scope": "source_claim",
+          "quote": "他在1754年创作了此漫画，并将其刊载于《宾夕法尼亚公报》上"
+        },
+        {
+          "name": "visual_features",
+          "value": "木刻图像，蛇被切成碎块象征各殖民地。",
+          "span": "L371",
+          "claim": "源文描述图像与寓意。",
+          "scope": "source_claim",
+          "quote": "这张木刻图像中被切成碎块的蛇象征着各殖民地"
+        },
+        {
+          "name": "cultural_context",
+          "value": "可能是美国首份政治漫画；意在告诫团结是反抗英国的关键。",
+          "span": "L371",
+          "claim": "源文给出其地位与意图，地位用「可能」限定。",
+          "scope": "interpretive_claim",
+          "quote": "这可能是美国的首份政治漫画"
+        }
+      ]
+    },
+    {
+      "slug": "declaration-of-independence",
+      "candidate_id": "declaration-of-independence-publication",
+      "type": "publication",
+      "title": "独立宣言",
+      "name_en": "Declaration of Independence",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L365、L279",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "《独立宣言》1776年7月4日由约翰·当列普印制，其字体为殖民地长期主导的卡斯隆体。",
+      "description_zh": "《独立宣言》（Declaration of Independence）是源文所述1776年7月4日由约翰·当列普（John Dunlap）印制的文件（图7.12）。源文另记：卡斯隆体直到18世纪仍主导殖民地印刷字体，并最终应用到《独立宣言》上。[S1，L365、L279]",
+      "description_en": "The Declaration of Independence is the document printed by John Dunlap on July 4, 1776 (fig. 7.12). The source also notes that Caslon type dominated colonial printing into the eighteenth century and was eventually used for the Declaration. [S1, L365, L279]",
+      "source_context": "源文以《独立宣言》的印制说明殖民地印刷字体与政治文本的结合。",
+      "gaps": "源文未给其起草者、签署者与印数；宣言正文在源文件中为英文书影 OCR（L289–L363），本卡不引用该段。",
+      "confidence": "high",
+      "relations_note": "当列普→《独立宣言》为印制关系，不建 creation 边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Declaration of Independence",
+          "span": "L279",
+          "claim": "源文括注英文名。",
+          "scope": "entity_identity_only",
+          "quote": "《独立宣言》（Declaration of Independence）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1776年7月4日。",
+          "span": "L365",
+          "claim": "图注给出日期。",
+          "scope": "source_claim",
+          "quote": "《独立宣言》，1776 年 7 月 4 日"
+        },
+        {
+          "name": "publisher",
+          "value": "约翰·当列普（John Dunlap）印制。",
+          "span": "L365",
+          "claim": "图注给出印制者。",
+          "scope": "source_claim",
+          "quote": "约翰·当列普（John Dunlap）印制"
+        },
+        {
+          "name": "publication_type",
+          "value": "单页印刷的政治宣言。",
+          "span": "L365",
+          "claim": "图注指明其为印刷品，性质由标题与语境确定。",
+          "scope": "source_claim",
+          "quote": "图 7.12：《独立宣言》"
+        }
+      ]
+    },
+    {
+      "slug": "john-dunlap",
+      "candidate_id": "john-dunlap-person",
+      "type": "person",
+      "title": "约翰·当列普",
+      "name_en": "John Dunlap",
+      "doc_id": "world-design-history-ch7",
+      "chapter_id": "ch7",
+      "citation": "《世界设计史》第7章“文化的交汇”，L365",
+      "location": "第7章，美国殖民地的书籍与报纸",
+      "sentence_summary": "当列普是1776年7月4日印制《独立宣言》的印刷商。",
+      "description_zh": "约翰·当列普（John Dunlap）是源文所述印制《独立宣言》的印刷商，图7.12 图注记「《独立宣言》，1776年7月4日，约翰·当列普（John Dunlap）印制」。[S1，L365]",
+      "description_en": "John Dunlap is the printer who printed the Declaration of Independence on July 4, 1776, per the caption of figure 7.12. [S1, L365]",
+      "source_context": "源文只在图注中出现其名，正文未展开其生平。",
+      "gaps": "源文未给其生卒年、印刷所名称与所在地；本条只据图注，信息量极薄，仅作端点记录。",
+      "confidence": "medium",
+      "relations_note": "印制关系，不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "印刷商（据图注「印制」）。",
+          "span": "L365",
+          "claim": "图注说明其角色为印制者。",
+          "scope": "source_claim",
+          "quote": "约翰·当列普（John Dunlap）印制"
+        }
+      ]
+    }
+  ]
+}

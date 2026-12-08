@@ -1,0 +1,257 @@
+{
+  "batch": "2026-12-04-ch5-e",
+  "cards": [
+    {
+      "slug": "ten-thousand-things",
+      "candidate_id": "ten-thousand-things-publication",
+      "type": "publication",
+      "title": "《一万件中国艺术品：模具与大批量生产》",
+      "name_en": "Ten Thousand Things: Modules and Mass Production in Chinese Art",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L252、L270",
+      "location": "第5章，参考文献，文献综述与中国书目",
+      "sentence_summary": "该书是雷德侯关于中国模块化生产的著作，源文自述本章相关阐述来源于此；2000年由普林斯顿大学出版社出版，原为1998年A. W. Mellon讲座。",
+      "description_zh": "《一万件中国艺术品：模具与大批量生产》（Ten Thousand Things: Modules and Mass Production in Chinese Art）是源文所述雷德侯教授（Lothar Ledderose）的著作，源文自述「对中国模块化生产的阐述」来源于此。书目信息为：普林斯顿大学出版社，2000年出版，属 1998 年 A. W. Mellon 美术讲座系列。[S1，L252、L270]",
+      "description_en": "Ten Thousand Things: Modules and Mass Production in Chinese Art is Lothar Ledderose's book, named by the source as the basis of its account of Chinese modular production. It was published by Princeton University Press in 2000, from the 1998 A. W. Mellon Lectures. [S1, L252, L270]",
+      "source_context": "源文在文献综述中说明本章中国部分的模块化论断取自该书。",
+      "gaps": "源文未载页数、ISBN 与中译本；书目项来自本章末的著作清单，未与正文互证。",
+      "confidence": "medium",
+      "relations_note": "与雷德侯的创作关系为原文直述，已建 creation 正式边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Ten Thousand Things: Modules and Mass Production in Chinese Art",
+          "span": "L270",
+          "claim": "源文书目清单给出英文原题。",
+          "scope": "bibliographic_fact",
+          "quote": "Ten Thousand Things: Modules and Mass Production in Chinese Art (The A. W. Mellon Lectures in the Fine Arts 1998)"
+        },
+        {
+          "name": "publisher",
+          "value": "Princeton University Press。",
+          "span": "L270",
+          "claim": "书目清单给出出版社。",
+          "scope": "bibliographic_fact",
+          "quote": "Princeton, NJ: Princeton University Press, 2000"
+        },
+        {
+          "name": "publication_year",
+          "value": "2000年。",
+          "span": "L270",
+          "claim": "书目清单给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Princeton University Press, 2000"
+        },
+        {
+          "name": "contents",
+          "value": "中国艺术中的模具与大批量生产；源文的中国模块化生产阐述来源于此。",
+          "span": "L252",
+          "claim": "源文说明本章对本书内容的使用。",
+          "scope": "source_claim",
+          "quote": "我对中国的模块化生产的阐述来源于雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》"
+        }
+      ]
+    },
+    {
+      "slug": "chinese-arts-crafts",
+      "candidate_id": "chinese-arts-crafts-publication",
+      "type": "publication",
+      "title": "《中国工艺：历史、技艺与形式》",
+      "name_en": "Chinese Arts & Crafts: History, Techniques and Forms",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L252、L268",
+      "location": "第5章，参考文献，文献综述与中国书目",
+      "sentence_summary": "该书由杭间与郭秋惠著，提供中国手工艺品的其他信息；2006年由北京五洲传播出版社出版，朱友优与宋培明英译。",
+      "description_zh": "《中国工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）是源文所述杭间和郭秋惠的著作，提供了其他关于中国手工艺品的信息。书目信息为：朱友优（Zhu Youruo）与宋培明（Song Peiming）英译，北京五洲传播出版社（China Intercontinental Press），2006年出版。[S1，L252、L268]",
+      "description_en": "Chinese Arts & Crafts: History, Techniques and Forms by Hang Jian and Guo Qiuhui supplied further information on Chinese craft objects. The bibliography gives the English translation by Zhu Youruo and Song Peiming, published in Beijing by China Intercontinental Press in 2006. [S1, L252, L268]",
+      "source_context": "源文把它列为中国工艺品部分的补充文献。",
+      "gaps": "源文未载页数、ISBN 与中文原书名；作者名在正文与书目中写法不同（杭间／Jian, Hang），属书目著录差异。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；两位作者未建卡，故无 creation 边（作者只进关系层，见 CC-01）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Chinese Arts & Crafts: History, Techniques and Forms",
+          "span": "L268",
+          "claim": "书目清单给出英文原题。",
+          "scope": "bibliographic_fact",
+          "quote": "Jian, Hang and Guo Qiuhui. Chinese Arts & Crafts: History, Techniques and Forms."
+        },
+        {
+          "name": "publisher",
+          "value": "China Intercontinental Press（北京）。",
+          "span": "L268",
+          "claim": "书目清单给出出版社与出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "Beijing: China Intercontinental Press, 2006"
+        },
+        {
+          "name": "publication_year",
+          "value": "2006年。",
+          "span": "L268",
+          "claim": "书目清单给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "China Intercontinental Press, 2006"
+        },
+        {
+          "name": "contents",
+          "value": "提供关于中国手工艺品的其他信息。",
+          "span": "L252",
+          "claim": "源文说明该书在本章中的用途。",
+          "scope": "source_claim",
+          "quote": "提供了其他关于中国手工艺品的信息"
+        }
+      ]
+    },
+    {
+      "slug": "lothar-ledderose",
+      "candidate_id": "lothar-ledderose-person",
+      "type": "person",
+      "title": "雷德侯",
+      "name_en": "Lothar Ledderose",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L252",
+      "location": "第5章，参考文献，文献综述",
+      "sentence_summary": "雷德侯（Lothar Ledderose）是教授，著有《一万件中国艺术品：模具与大批量生产》，源文关于中国模块化生产的阐述来源于他。",
+      "description_zh": "雷德侯（Lothar Ledderose）是源文所称的教授，其《一万件中国艺术品：模具与大批量生产》是源文阐述中国模块化生产的依据。源文只给出其姓氏汉译「雷德侯」与原名，未述其任职机构。[S1，L252]",
+      "description_en": "Lothar Ledderose is the professor whose Ten Thousand Things the source names as the basis of its account of Chinese modular production. Only his surname in Chinese and his original name are given. [S1, L252]",
+      "source_context": "源文在文献综述中交代中国部分的二手依据。",
+      "gaps": "源文未载其任职机构、生年与其他著作；「教授」是唯一的身份信息。",
+      "confidence": "medium",
+      "relations_note": "与《一万件中国艺术品》的创作关系为原文直述，已建 creation 正式边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Lothar Ledderose（汉译雷德侯）",
+          "span": "L252",
+          "claim": "源文给出原名与汉译。",
+          "scope": "basic_fact",
+          "quote": "雷德侯教授（Lothar Ledderose）"
+        },
+        {
+          "name": "occupation",
+          "value": "教授。",
+          "span": "L252",
+          "claim": "源文以教授称其身份。",
+          "scope": "basic_fact",
+          "quote": "雷德侯教授"
+        },
+        {
+          "name": "major_contributions",
+          "value": "著《一万件中国艺术品：模具与大批量生产》，为源文中国模块化生产论述的依据。",
+          "span": "L252",
+          "claim": "源文说明其著作与本章论述的关系。",
+          "scope": "source_claim",
+          "quote": "我对中国的模块化生产的阐述来源于雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》"
+        }
+      ]
+    },
+    {
+      "slug": "technology-medieval-india",
+      "candidate_id": "technology-medieval-india-publication",
+      "type": "publication",
+      "title": "《中世纪印度科技650—1750》",
+      "name_en": "Technology in Medieval India c. 650–1750",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L256、L282",
+      "location": "第5章，参考文献，文献综述与印度书目",
+      "sentence_summary": "该书由伊尔凡·哈比布著，是早期印度科技信息的有用文献来源；2008年由新德里Tulika Books出版，属《印度人民史》第20种。",
+      "description_zh": "《中世纪印度科技650—1750》（Technology in Medieval India c. 650–1750）是源文所述伊尔凡·哈比布（Irfan Habib）的著作，被称为早期印度科技信息的有用文献来源。书目信息为：新德里 Tulika Books，2008年，属《印度人民史》（A People's History of India）第20种。[S1，L256、L282]",
+      "description_en": "Technology in Medieval India c. 650–1750 by Irfan Habib is named by the source as a useful source for early Indian technology. The bibliography gives Tulika Books, New Delhi, 2008, as volume 20 of A People's History of India. [S1, L256, L282]",
+      "source_context": "源文把它列为印度科技部分的文献来源。",
+      "gaps": "源文未载页数与 ISBN；L256 原题印作「Indiac」，属源文原样，书目条目的题名不含该字。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；作者伊尔凡·哈比布未建卡。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Technology in Medieval India c. 650–1750",
+          "span": "L282",
+          "claim": "书目清单给出英文原题。",
+          "scope": "bibliographic_fact",
+          "quote": "Habib, Irfan. Technology in Medieval India c. 650—1750."
+        },
+        {
+          "name": "publisher",
+          "value": "Tulika Books（新德里）。",
+          "span": "L282",
+          "claim": "书目清单给出出版社与出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "New Dehli: Tulika Books, 2008"
+        },
+        {
+          "name": "publication_year",
+          "value": "2008年。",
+          "span": "L282",
+          "claim": "书目清单给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Tulika Books, 2008"
+        },
+        {
+          "name": "contents",
+          "value": "中世纪印度科技，650—1750；被源文评为早期印度科技信息的有用来源。",
+          "span": "L256",
+          "claim": "源文说明该书的用途。",
+          "scope": "source_claim",
+          "quote": "是早期印度科技信息的有用文献来源"
+        }
+      ]
+    },
+    {
+      "slug": "art-of-mesoamerica",
+      "candidate_id": "art-of-mesoamerica-publication",
+      "type": "publication",
+      "title": "《中美洲艺术——从奥尔梅克文明到阿兹特克文明》",
+      "name_en": "The Art of Mesoamerica from Olmec to Aztec",
+      "doc_id": "world-design-history-ch5",
+      "chapter_id": "ch5",
+      "citation": "《世界设计史》第5章“亚洲、非洲和美洲”，L258、L310",
+      "location": "第5章，参考文献，文献综述与拉丁美洲书目",
+      "sentence_summary": "该书由玛丽·艾伦·米勒著，是拉丁美洲手工艺领域的有用文献来源；1996年由伦敦Thames and Hudson出版修订版，属World of Art丛书。",
+      "description_zh": "《中美洲艺术——从奥尔梅克文明到阿兹特克文明·修订版》（The Art of Mesoamerica from Olmec to Aztec, Rev. ed.）是源文所述玛丽·艾伦·米勒（Mary Ellen Miller）的著作，与丽贝卡·斯通·米勒的《安第斯艺术》同为拉丁美洲手工艺领域的有用文献来源。书目信息为：伦敦 Thames and Hudson，1996年修订版，属 World of Art 丛书。[S1，L258、L310]",
+      "description_en": "The Art of Mesoamerica from Olmec to Aztec by Mary Ellen Miller is named by the source, together with Rebecca Stone Miller's Art of the Andes, as a useful source for Latin American craft. The bibliography gives the revised edition, Thames and Hudson, London, 1996, in the World of Art series. [S1, L258, L310]",
+      "source_context": "源文把它列为拉丁美洲部分的文献来源。",
+      "gaps": "源文未载页数与 ISBN；初版年份只在书目中以括注出现（2002（1995）属另一书条目，本书只标 1996）。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；作者玛丽·艾伦·米勒未建卡。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Art of Mesoamerica from Olmec to Aztec. Rev. ed.",
+          "span": "L310",
+          "claim": "书目清单给出英文原题与版次。",
+          "scope": "bibliographic_fact",
+          "quote": "Miller, Mary Ellen. The Art of Mesoamerica from Olmec to Aztec. Rev. ed. (World of Art)."
+        },
+        {
+          "name": "publisher",
+          "value": "Thames and Hudson（伦敦）。",
+          "span": "L310",
+          "claim": "书目清单给出出版社与出版地。",
+          "scope": "bibliographic_fact",
+          "quote": "London: Thames and Hudson, 1996"
+        },
+        {
+          "name": "publication_year",
+          "value": "1996年（修订版）。",
+          "span": "L310",
+          "claim": "书目清单给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "Thames and Hudson, 1996"
+        },
+        {
+          "name": "contents",
+          "value": "中美洲艺术，从奥尔梅克到阿兹特克；被源文评为拉丁美洲手工艺领域的有用来源。",
+          "span": "L258",
+          "claim": "源文说明该书的用途与范围。",
+          "scope": "source_claim",
+          "quote": "都是拉丁美洲手工艺领域的有用文献来源"
+        }
+      ]
+    }
+  ]
+}

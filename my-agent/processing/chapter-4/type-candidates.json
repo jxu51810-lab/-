@@ -1,0 +1,1499 @@
+{
+  "manifest_version": "2026-12-04",
+  "source_path": "../../sources/world-design-history-ch4/full.md",
+  "source_sha256": "17C981000D21A1BD952FD039B37EB2E0F9727FA6237CCC8E285254F730D9C973",
+  "source_line_count": 303,
+  "candidates": [
+    {
+      "id": "vikings-culture",
+      "label": "维京人（Vikings）",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "term_zh",
+        "temporal_scope",
+        "characteristics",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 16,
+          "line_end": 16,
+          "anchor": "维京人（Vikings）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，城镇与入侵段落"
+        }
+      ],
+      "decision_note": "维京人是公元800至1000年间袭击欧洲沿海地区的入侵者，以造船业为经济中心，并建立拥有2,000艘舰船的船队。",
+      "drafted_card": "knowledge/units/cultures/vikings.md"
+    },
+    {
+      "id": "viking-longship-term",
+      "label": "维京战船",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "related_terms",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 16,
+          "line_end": 16,
+          "anchor": "他们的战船带有桅杆及方形帆",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，城镇与入侵段落"
+        }
+      ],
+      "decision_note": "维京战船带桅杆及方形帆，类似罗马三排桨座战船，由桨手驱动，船首弯曲度极大，船身雕刻复杂抽象装饰图案。",
+      "drafted_card": "knowledge/units/terms/viking-longship.md"
+    },
+    {
+      "id": "manorial-estate-term",
+      "label": "封建庄园（manor）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 18,
+          "line_end": 18,
+          "anchor": "西欧农业经济主要在封建领主所有的大型庄园周围得以发展",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，农业与庄园段落"
+        }
+      ],
+      "decision_note": "西欧农业经济主要在封建领主所有的大型庄园周围发展；农民为领主耕种土地，并缴纳一部分收获换取庇护。",
+      "drafted_card": "knowledge/units/terms/manorial-estate.md"
+    },
+    {
+      "id": "benedictine-order-institution",
+      "label": "本笃会（Benedictine order）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "name_zh",
+        "institution_type",
+        "functions",
+        "geographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 20,
+          "line_end": 20,
+          "anchor": "本笃会（Benedictine order）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，修道会与技术态度段落"
+        }
+      ],
+      "decision_note": "本笃会是源文所述修道会之一，强调人类劳作同冥想及礼拜仪式诵读之间的兼容性。",
+      "drafted_card": "knowledge/units/institutions/benedictine-order.md"
+    },
+    {
+      "id": "cistercian-order-institution",
+      "label": "西多会（Cistercian order）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "name_zh",
+        "institution_type",
+        "active_period",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 20,
+          "line_end": 20,
+          "anchor": "西多会（Cistercian order）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，修道会与技术态度段落"
+        }
+      ],
+      "decision_note": "西多会是12世纪的修道会，因采用机械装置组合而声名远播，源文称其具有远见卓识。",
+      "drafted_card": "knowledge/units/institutions/cistercian-order.md"
+    },
+    {
+      "id": "scriptorium-term",
+      "label": "缮写室（scriptorium）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 18,
+          "line_end": 120,
+          "anchor": "被称为缮写室（scriptoria）的特殊工坊",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技（L18）；泥金手抄本（L116）"
+        }
+      ],
+      "decision_note": "缮写室是修道院中制作书籍的特殊工坊，有抄写员、饰稿员或插图师、作家三类工种的基本分工。",
+      "drafted_card": "knowledge/units/terms/scriptorium.md"
+    },
+    {
+      "id": "lewis-mumford-person",
+      "label": "刘易斯·芒福德（Lewis Mumford）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "major_contributions",
+        "key_publications",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 22,
+          "line_end": 22,
+          "anchor": "刘易斯·芒福德认为时钟是中世纪后期的重大发明",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，时钟与资本主义段落"
+        }
+      ],
+      "decision_note": "刘易斯·芒福德认为时钟是中世纪后期的重大发明，并在《技术与文明》中论及时间可量化对劳动商品化的作用。",
+      "drafted_card": "knowledge/units/persons/lewis-mumford.md"
+    },
+    {
+      "id": "technics-and-civilization-publication",
+      "label": "《技术与文明》（Technics and Civilization）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "author",
+        "contents",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 22,
+          "line_end": 22,
+          "anchor": "他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，时钟与资本主义段落"
+        }
+      ],
+      "decision_note": "《技术与文明》是芒福德的著作，书中提到13世纪晚期已有机械钟表记录、现代时钟于1370年在巴黎制成，并论及时间量化与资本主义。",
+      "drafted_card": "knowledge/units/publications/technics-and-civilization.md"
+    },
+    {
+      "id": "henri-pirenne-person",
+      "label": "亨利·皮雷纳（Henri Pirenne）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "major_contributions",
+        "key_publications",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 24,
+          "line_end": 229,
+          "anchor": "亨利·皮雷纳（Henri Pirenne）认为",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技（L24）；文献综述（L229）"
+        }
+      ],
+      "decision_note": "亨利·皮雷纳认为商人阶层的存在相比土地所有权的保障具有很大不确定性；源文文献综述另列其《中世纪城市》与《中世纪欧洲经济社会史》。",
+      "drafted_card": "knowledge/units/persons/henri-pirenne.md"
+    },
+    {
+      "id": "heavy-plough-term",
+      "label": "重轮犁",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 26,
+          "line_end": 34,
+          "anchor": "特别是重轮犁",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，农业技术段落"
+        }
+      ],
+      "decision_note": "重轮犁是与地中海轻型农具不同的新型农具，能开垦欧洲厚实的土壤，需畜力拉动，最初由八头公牛拖动，后改用马匹。",
+      "drafted_card": "knowledge/units/terms/heavy-plough.md"
+    },
+    {
+      "id": "horse-collar-term",
+      "label": "马匹颈圈（horse collar）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 26,
+          "line_end": 26,
+          "anchor": "而马匹使用的是颈圈",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，农业技术段落"
+        }
+      ],
+      "decision_note": "马匹颈圈是套在马颈上、不会扼住喉咙的挽具，最早起源于中国，8世纪引入欧洲，使役畜拖力增至公牛的三到四倍。",
+      "drafted_card": "knowledge/units/terms/horse-collar.md"
+    },
+    {
+      "id": "horseshoe-term",
+      "label": "马蹄铁",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 28,
+          "line_end": 28,
+          "anchor": "另一项改善马匹作为役畜效率的发明便是马蹄铁",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，马具与马镫段落"
+        }
+      ],
+      "decision_note": "马蹄铁是钉于马蹄上的承重铁片，用于防止马蹄受伤而无法工作，中世纪之前未受重视，10世纪左右广泛应用。",
+      "drafted_card": "knowledge/units/terms/horseshoe.md"
+    },
+    {
+      "id": "stirrup-term",
+      "label": "马镫",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 28,
+          "line_end": 28,
+          "anchor": "马镫和马具可能也是从中国传入欧洲的。",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，马具与马镫段落"
+        }
+      ],
+      "decision_note": "马镫是悬挂在马鞍两侧的轻型框架或吊环，用于固定骑手脚部；源文称其可能从中国传入欧洲。",
+      "drafted_card": "knowledge/units/terms/stirrup.md"
+    },
+    {
+      "id": "lynn-white-person",
+      "label": "小林恩·怀特（Lynn White Jr.）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "key_publications"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 28,
+          "line_end": 229,
+          "anchor": "历史学家小林恩·怀特（Lynn White Jr.）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技（L28）；文献综述（L229）"
+        }
+      ],
+      "decision_note": "小林恩·怀特是历史学家，认为中世纪马镫有助于马匹和骑手在作战中达到最完美状态；其《中世纪科技和社会变革》被列为标准文本。",
+      "drafted_card": "knowledge/units/persons/lynn-white.md"
+    },
+    {
+      "id": "chain-mail-term",
+      "label": "锁子甲",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 30,
+          "line_end": 30,
+          "anchor": "中世纪士兵最初受锁子甲的保护",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，盔甲段落"
+        }
+      ],
+      "decision_note": "锁子甲是由小铁环相连成网格曲面组成的盔甲，发明归功于巴比伦人，13世纪晚期或14世纪早期被板甲及头盔取代。",
+      "drafted_card": "knowledge/units/terms/chain-mail.md"
+    },
+    {
+      "id": "plate-armour-term",
+      "label": "板甲",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 30,
+          "line_end": 30,
+          "anchor": "锁子甲被胸部、腿部的板甲及头盔所取代",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，盔甲段落"
+        }
+      ],
+      "decision_note": "板甲是由链接在一起的金属板组成的整套盔甲，由技艺精湛的铁匠制成，15世纪中因枪支失去效力后主要用于仪式。",
+      "drafted_card": "knowledge/units/terms/plate-armour.md"
+    },
+    {
+      "id": "konrad-keyser-person",
+      "label": "康拉德·凯泽（Konrad Keyser）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "major_contributions",
+        "key_publications",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 32,
+          "line_end": 32,
+          "anchor": "康拉德·凯泽（Konrad Keyser）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，枪支手册与标准化段落"
+        }
+      ],
+      "decision_note": "康拉德·凯泽是15世纪枪支结构手册《战争防御工事》的作者，该书涵盖军事技术并强调枪支生产的标准方法。",
+      "drafted_card": "knowledge/units/persons/konrad-keyser.md"
+    },
+    {
+      "id": "bellifortis-publication",
+      "label": "《战争防御工事》（Bellifortis）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "publication_year",
+        "contents",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 32,
+          "line_end": 32,
+          "anchor": "《战争防御工事》（Bellifortis）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，枪支手册与标准化段落"
+        }
+      ],
+      "decision_note": "《战争防御工事》是15世纪的军事技术论著，讨论新旧技术，详述攻城锤、大炮、战车、火箭、战舰及刑具，并强调枪支生产的标准方法。",
+      "drafted_card": "knowledge/units/publications/bellifortis.md"
+    },
+    {
+      "id": "craft-guild-institution",
+      "label": "手工业行会",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "functions",
+        "active_period",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 36,
+          "line_end": 44,
+          "anchor": "手工业行会严格管控着中世纪商品生产",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，行会段落"
+        }
+      ],
+      "decision_note": "手工业行会严格管控中世纪商品生产，是城镇工业生产中心，制订行业规则、提供社会身份，同时也限制创新。",
+      "drafted_card": "knowledge/units/institutions/craft-guild.md"
+    },
+    {
+      "id": "catherine-of-aragon-person",
+      "label": "阿拉贡的凯萨琳（Catherine of Aragon）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "family",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 36,
+          "line_end": 36,
+          "anchor": "阿拉贡的凯萨琳（Catherine of Aragon，英国国王亨利八世的第一个王后）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，手工艺与社会阶层段落"
+        }
+      ],
+      "decision_note": "阿拉贡的凯萨琳是英国国王亨利八世的第一个王后，被丈夫抛弃后隐居，并教授刺绣技巧及花边工艺。",
+      "drafted_card": "knowledge/units/persons/catherine-of-aragon.md"
+    },
+    {
+      "id": "treadle-loom-term",
+      "label": "踏板梭织机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 53,
+          "line_end": 53,
+          "anchor": "这些地区用踏板梭织机取代简单的纺织机",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，纺织业段落"
+        }
+      ],
+      "decision_note": "踏板梭织机是弗兰德斯及英格兰纺织业用以取代简单纺织机的织机，这类新工艺在12世纪迅速传遍欧洲。",
+      "drafted_card": "knowledge/units/terms/treadle-loom.md"
+    },
+    {
+      "id": "spinning-wheel-term",
+      "label": "纺轮",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 53,
+          "line_end": 53,
+          "anchor": "并且用纺轮取代了圈线杆或纺纱杆",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，纺织业段落"
+        }
+      ],
+      "decision_note": "纺轮是弗兰德斯及英格兰纺织业用来取代圈线杆或纺纱杆的纺纱工具。",
+      "drafted_card": "knowledge/units/terms/spinning-wheel.md"
+    },
+    {
+      "id": "dagobert-person",
+      "label": "达戈贝特（Dagobert）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "period",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 57,
+          "line_end": 57,
+          "anchor": "国王达戈贝特（Dagobert）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，家具段落"
+        }
+      ],
+      "decision_note": "达戈贝特是法国墨洛温王朝国王，X形凳子启发了他的铁质折叠椅（图4.01）。",
+      "drafted_card": "knowledge/units/persons/dagobert.md"
+    },
+    {
+      "id": "dagobert-folding-chair-work",
+      "label": "达戈贝特的铁质折叠椅（图4.01）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "material_medium",
+        "date",
+        "visual_features",
+        "design_analysis",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 57,
+          "line_end": 57,
+          "anchor": "国王达戈贝特（Dagobert）的铁质折叠椅（图4.01）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，家具段落"
+        }
+      ],
+      "decision_note": "这是一件7世纪的铁质折叠椅，椅背与扶手有复杂纹饰，椅腿作动物造型，体现中世纪早期金属匠人的技艺。",
+      "drafted_card": "knowledge/units/works/dagobert-folding-chair.md"
+    },
+    {
+      "id": "coffer-term",
+      "label": "床头柜（coffer）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "distinctions",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 63,
+          "line_end": 69,
+          "anchor": "家具如床头柜、橱柜、餐桌和床等均由木头制成。",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，家具段落"
+        }
+      ],
+      "decision_note": "床头柜是中世纪可移动家具的典型，用于运输和储存物品，多为橡木制、带锁，以移动为目的者盖作曲面防水。",
+      "drafted_card": "knowledge/units/terms/coffer.md"
+    },
+    {
+      "id": "edward-lucie-smith-person",
+      "label": "爱德华·卢西·史密斯（Edward Lucie-Smith）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "major_contributions",
+        "key_publications",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 69,
+          "line_end": 229,
+          "anchor": "爱德华·卢西·史密斯也曾表明",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，家具段落；文献综述（L229）"
+        }
+      ],
+      "decision_note": "爱德华·卢西·史密斯是源文引述的家具史作者，区分普通与可移动床头柜，并指出床头柜与橱柜是少数不用于彰显社会地位的家具。",
+      "drafted_card": "knowledge/units/persons/edward-lucie-smith.md"
+    },
+    {
+      "id": "furniture-a-concise-history-publication",
+      "label": "《家具简史》（Furniture: A Concise History）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "author",
+        "contents",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 229,
+          "line_end": 271,
+          "anchor": "《家具简史》（Furniture: A Concise History）",
+          "section_note": "第4章，参考文献，文献综述"
+        }
+      ],
+      "decision_note": "《家具简史》是爱德华·卢西·史密斯的著作，源文称其广泛描述了中世纪家具。",
+      "drafted_card": "knowledge/units/publications/furniture-a-concise-history.md"
+    },
+    {
+      "id": "armytage-person",
+      "label": "W. H. G. 阿米蒂奇（W. H. G. Armytage）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "major_contributions",
+        "key_publications",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 74,
+          "line_end": 229,
+          "anchor": "W. H. G. 阿米蒂奇（W. H. G. Armytage）认为",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，围攻机器段落；文献综述（L229）"
+        }
+      ],
+      "decision_note": "阿米蒂奇认为工程师可能就是手工匠人，如火药之前建造围攻机器的木匠；其《工程社会史》阐述中世纪工程学。",
+      "drafted_card": "knowledge/units/persons/armytage.md"
+    },
+    {
+      "id": "a-social-history-of-engineering-publication",
+      "label": "《工程社会史》（A Social History of Engineering）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "author",
+        "contents",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 229,
+          "line_end": 235,
+          "anchor": "《工程社会史》（A Social History of Engineering）",
+          "section_note": "第4章，参考文献，文献综述；著作书目"
+        }
+      ],
+      "decision_note": "《工程社会史》是阿米蒂奇的著作，源文称其阐述了中世纪工程学。",
+      "drafted_card": "knowledge/units/publications/a-social-history-of-engineering.md"
+    },
+    {
+      "id": "trebuchet-term",
+      "label": "抛石机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "historical_context",
+        "characteristics",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 76,
+          "line_end": 76,
+          "anchor": "抛石机可能是最为出名的了",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，围攻机器段落"
+        }
+      ],
+      "decision_note": "抛石机是类似弹射弹弓、通过投掷重石摧毁城堡或城墙的围攻机器，概念可追溯至中国周朝，法国早在公元500年即已使用。",
+      "drafted_card": "knowledge/units/terms/trebuchet.md"
+    },
+    {
+      "id": "ballista-term",
+      "label": "弩炮",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 76,
+          "line_end": 76,
+          "anchor": "弩炮将弹丸置于一个碗形容器内",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，围攻机器段落"
+        }
+      ],
+      "decision_note": "弩炮是火药之前的大型围攻机器之一，将弹丸置于碗形容器内，可一次投掷许多小弹丸而非单一大型物体。",
+      "drafted_card": "knowledge/units/terms/ballista.md"
+    },
+    {
+      "id": "adam-lucas-person",
+      "label": "亚当·卢卡斯（Adam Lucas）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "key_publications",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 78,
+          "line_end": 229,
+          "anchor": "亚当·卢卡斯（Adam Lucas）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，水磨段落；文献综述（L229）"
+        }
+      ],
+      "decision_note": "亚当·卢卡斯质疑“中世纪水磨即工业革命早期形式”之说，指出水磨数量更少且早已被多地使用，并论及西欧用水磨生产17种产品。",
+      "drafted_card": "knowledge/units/persons/adam-lucas.md"
+    },
+    {
+      "id": "medieval-watermill-term",
+      "label": "水磨（中世纪水磨）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "applications",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 78,
+          "line_end": 197,
+          "anchor": "中世纪工程师还建造了水磨作为动力来源。",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，水磨段落"
+        }
+      ],
+      "decision_note": "水磨是中世纪工程师建造的动力装置，经加入凸轮、曲柄及杵锤后适用于漂洗、挤压、锻铁、鼓风等工业生产程序。",
+      "drafted_card": "knowledge/units/terms/medieval-watermill.md"
+    },
+    {
+      "id": "jean-gimpel-person",
+      "label": "吉姆·佩尔（Jean Gimpel）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "key_publications",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 85,
+          "line_end": 229,
+          "anchor": "吉姆·佩尔（Jean Gimpel）曾明确指出",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，环境与技术段落；文献综述（L229）"
+        }
+      ],
+      "decision_note": "吉姆·佩尔指出工业化对西欧环境的破坏、伦敦是首个遭人为大气污染的城市，并称中世纪拥有自己的工业革命。",
+      "drafted_card": "knowledge/units/persons/jean-gimpel.md"
+    },
+    {
+      "id": "the-medieval-machine-publication",
+      "label": "《中世纪机器：中世纪工业革命》（The Medieval Machine）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "author",
+        "contents",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 229,
+          "line_end": 253,
+          "anchor": "《中世纪机器：中世纪工业革命》（The Medieval Machine: The Industrial Revolut",
+          "section_note": "第4章，参考文献，文献综述；著作书目"
+        }
+      ],
+      "decision_note": "《中世纪机器》是佩尔的著作，源文据其获取欧洲这一时期的环境状况。",
+      "drafted_card": "knowledge/units/publications/the-medieval-machine.md"
+    },
+    {
+      "id": "the-cathedral-builders-publication",
+      "label": "《大教堂建设者》（The Cathedral Builders）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "author",
+        "contents",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 229,
+          "line_end": 247,
+          "anchor": "《大教堂建设者》（The Cathedral Builders）",
+          "section_note": "第4章，参考文献，文献综述；著作书目"
+        }
+      ],
+      "decision_note": "《大教堂建设者》是佩尔的著作，源文据其了解大教堂设计与施工是如何进行组织的。",
+      "drafted_card": "knowledge/units/publications/the-cathedral-builders.md"
+    },
+    {
+      "id": "villard-de-honnecourt-person",
+      "label": "维拉尔·德·奥内库尔（Villard de Honnecourt）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "representative_works",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 89,
+          "line_end": 107,
+          "anchor": "艺术家维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技（L89）；艺术集大成之作——大教堂（L105）"
+        }
+      ],
+      "decision_note": "维拉尔·德·奥内库尔是约1200—1250年的艺术家，留下内容广泛的绘画集，并为教堂装置绘制图纸、设想升降机械与永动机。",
+      "drafted_card": "knowledge/units/persons/villard-de-honnecourt.md"
+    },
+    {
+      "id": "roger-bacon-person",
+      "label": "罗吉尔·培根（Roger Bacon）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "key_publications",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 89,
+          "line_end": 89,
+          "anchor": "罗吉尔·培根（Roger Bacon，约1214—1294年）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，技术预见段落"
+        }
+      ],
+      "decision_note": "罗吉尔·培根是约1214—1294年的英国哲学家与方济会修士，1250年发表论著预见多种未来机器并阐述火药配方。",
+      "drafted_card": "knowledge/units/persons/roger-bacon.md"
+    },
+    {
+      "id": "epistola-de-secretis-publication",
+      "label": "《论艺术和自然界的秘密以及论魔法荒诞的信》（Epistola de Secretis）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "author",
+        "publication_year",
+        "contents",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 89,
+          "line_end": 89,
+          "anchor": "《论艺术和自然界的秘密以及论魔法荒诞的信》（Epistola de Secretis Operibus Artis et",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，技术预见段落"
+        }
+      ],
+      "decision_note": "这是罗吉尔·培根1250年发表的论著，预见多种未来机器，并载有贤者之石与欧洲最早火药配方的论述。",
+      "drafted_card": "knowledge/units/publications/epistola-de-secretis.md"
+    },
+    {
+      "id": "robert-grosseteste-person",
+      "label": "罗伯特·格罗斯泰斯特（Robert Grosseteste）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "education_and_associations"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 91,
+          "line_end": 91,
+          "anchor": "罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，光学与眼镜段落"
+        }
+      ],
+      "decision_note": "罗伯特·格罗斯泰斯特（1168—1253）是第一个系统性讨论光学法则的中世纪作家，也是罗吉尔·培根的老师。",
+      "drafted_card": "knowledge/units/persons/robert-grosseteste.md"
+    },
+    {
+      "id": "spectacles-term",
+      "label": "眼镜",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺与科技",
+          "line_start": 91,
+          "line_end": 93,
+          "anchor": "中世纪最重要的一项发明是眼镜",
+          "section_note": "第4章，中世纪欧洲，手工艺与科技，光学与眼镜段落"
+        }
+      ],
+      "decision_note": "眼镜是以光学为基础的中世纪重要发明，核心在镜架：两片凸透镜或水晶石由金属框包绕，经薄金属拱架于鼻梁。",
+      "drafted_card": "knowledge/units/terms/spectacles.md"
+    },
+    {
+      "id": "gothic-cathedral-term",
+      "label": "哥特式教堂",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "historical_context",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术集大成之作——大教堂",
+          "line_start": 97,
+          "line_end": 97,
+          "anchor": "哥特式（Gothic）教堂",
+          "section_note": "第4章，中世纪欧洲，艺术集大成之作——大教堂"
+        }
+      ],
+      "decision_note": "哥特式教堂以高耸尖塔、雕刻圣徒肖像的外墙与宏大内部空间为特征，其建筑黄金时代始于12世纪、持续超过150年。",
+      "drafted_card": "knowledge/units/terms/gothic-cathedral.md"
+    },
+    {
+      "id": "notre-dame-de-paris-work",
+      "label": "巴黎圣母院（Notre-Dame de Paris）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "format",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术集大成之作——大教堂",
+          "line_start": 97,
+          "line_end": 97,
+          "anchor": "巴黎圣母院（Notre-Dame de Paris）",
+          "section_note": "第4章，中世纪欧洲，艺术集大成之作——大教堂"
+        }
+      ],
+      "decision_note": "巴黎圣母院是哥特式教堂建筑黄金时代（12世纪起、逾150年）建造的大教堂之一。",
+      "drafted_card": "knowledge/units/works/notre-dame-de-paris.md"
+    },
+    {
+      "id": "chartres-cathedral-work",
+      "label": "沙特尔大教堂（Chartres）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "format",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术集大成之作——大教堂",
+          "line_start": 97,
+          "line_end": 97,
+          "anchor": "沙特尔大教堂（Chartres）",
+          "section_note": "第4章，中世纪欧洲，艺术集大成之作——大教堂"
+        }
+      ],
+      "decision_note": "沙特尔大教堂是哥特式教堂建筑黄金时代建造的大教堂之一。",
+      "drafted_card": "knowledge/units/works/chartres-cathedral.md"
+    },
+    {
+      "id": "rouen-cathedral-work",
+      "label": "鲁昂大教堂（Rouen）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "format",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术集大成之作——大教堂",
+          "line_start": 97,
+          "line_end": 97,
+          "anchor": "鲁昂大教堂（Rouen）",
+          "section_note": "第4章，中世纪欧洲，艺术集大成之作——大教堂"
+        }
+      ],
+      "decision_note": "鲁昂大教堂是哥特式教堂建筑黄金时代建造的大教堂之一。",
+      "drafted_card": "knowledge/units/works/rouen-cathedral.md"
+    },
+    {
+      "id": "pugin-person",
+      "label": "A. W. N. 普金（A. W. N. Pugin）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术集大成之作——大教堂",
+          "line_start": 101,
+          "line_end": 101,
+          "anchor": "A. W. N. 普金(A. W. N. Pugin)",
+          "section_note": "第4章，中世纪欧洲，艺术集大成之作——大教堂"
+        }
+      ],
+      "decision_note": "普金是源文所述受大教堂建造启发的后世建筑师及设计师之一。",
+      "drafted_card": "knowledge/units/persons/pugin.md"
+    },
+    {
+      "id": "william-morris-person",
+      "label": "威廉·莫里斯（William Morris）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "associated_institutions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术集大成之作——大教堂",
+          "line_start": 101,
+          "line_end": 131,
+          "anchor": "威廉·莫里斯(William",
+          "section_note": "第4章，中世纪欧洲，艺术集大成之作——大教堂（L101）；泥金手抄本（L131）"
+        }
+      ],
+      "decision_note": "威廉·莫里斯是受大教堂建造启发的后世设计师，也是工艺美术设计师，主管凯姆斯科特出版社并从早期泥金写本设计中取材。",
+      "drafted_card": "knowledge/units/persons/william-morris.md"
+    },
+    {
+      "id": "walter-gropius-person",
+      "label": "沃尔特·格罗皮乌斯（Walter Gropius）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "associated_institutions",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术集大成之作——大教堂",
+          "line_start": 103,
+          "line_end": 103,
+          "anchor": "沃尔特·格罗皮乌斯 (Walter Gropius)",
+          "section_note": "第4章，中世纪欧洲，艺术集大成之作——大教堂"
+        }
+      ],
+      "decision_note": "格罗皮乌斯是德国包豪斯的第一位代表人物，在学院宣言中把教堂视作匠人为崇高目标合作的典范。",
+      "drafted_card": "knowledge/units/persons/walter-gropius.md"
+    },
+    {
+      "id": "bauhaus-institution",
+      "label": "包豪斯（Bauhaus）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "name_zh",
+        "institution_type",
+        "location",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术集大成之作——大教堂",
+          "line_start": 103,
+          "line_end": 103,
+          "anchor": "作为德国包豪斯的第一位代表人物",
+          "section_note": "第4章，中世纪欧洲，艺术集大成之作——大教堂"
+        }
+      ],
+      "decision_note": "包豪斯是德国的设计学院，格罗皮乌斯为其第一位代表人物，并在学院宣言中把教堂视作匠人合作的典范。",
+      "drafted_card": "knowledge/units/institutions/bauhaus.md"
+    },
+    {
+      "id": "villard-sketchbook-work",
+      "label": "维拉尔·德·奥内库尔的绘画集",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "visual_features",
+        "academic_significance",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术集大成之作——大教堂",
+          "line_start": 105,
+          "line_end": 107,
+          "anchor": "13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集",
+          "section_note": "第4章，中世纪欧洲，艺术集大成之作——大教堂"
+        }
+      ],
+      "decision_note": "这是13世纪维拉尔的绘画集，内容从建筑平面图、立面图、装饰物、雕刻品、家具设计到机械装置，是建筑草稿得以保存的形式之一。",
+      "drafted_card": "knowledge/units/works/villard-sketchbook.md"
+    },
+    {
+      "id": "illuminated-manuscript-term",
+      "label": "泥金手抄本（精装插图本）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 116,
+          "line_end": 118,
+          "anchor": "中世纪美学还体现于精装插图本中复杂的书法和插图。",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本"
+        }
+      ],
+      "decision_note": "泥金手抄本是以复杂书法与插图为特征的精装插图本，在缮写室中按抄写、饰稿、排版分工制作。",
+      "drafted_card": "knowledge/units/terms/illuminated-manuscript.md"
+    },
+    {
+      "id": "manuscript-production-procedure",
+      "label": "缮写室书籍制作（抄写—饰稿—排版分工）",
+      "type_candidate": "procedure",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "action_name",
+        "roles",
+        "process_steps",
+        "outputs",
+        "constraints",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 116,
+          "line_end": 133,
+          "anchor": "大部分书籍在修道院的写作室或缮写室（scriptoria）中制作",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本"
+        }
+      ],
+      "decision_note": "这是缮写室中制作手抄本的流程，分工为抄写员按预定格式书写、饰稿员绘制装饰与配图、作家负责编辑排版并指定配图位置。",
+      "drafted_card": "knowledge/units/procedures/manuscript-production.md"
+    },
+    {
+      "id": "book-of-kells-work",
+      "label": "《凯尔经》（Book of Kells）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "format",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 118,
+          "line_end": 118,
+          "anchor": "令人印象最为深刻的一本图书是《凯尔经》",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本"
+        }
+      ],
+      "decision_note": "《凯尔经》是可能于8世纪在苏格兰爱奥那岛修道院编撰的福音书，其Chi Rho Iota页以复杂精巧的大写字母著称。",
+      "drafted_card": "knowledge/units/works/book-of-kells.md"
+    },
+    {
+      "id": "books-of-hours-term",
+      "label": "《祈祷书》（Books of Hours）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 122,
+          "line_end": 122,
+          "anchor": "被称为《祈祷书》（Books of Hours）的私人祷告书",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本"
+        }
+      ],
+      "decision_note": "《祈祷书》是私人祷告书，含每日每时诵读的宗教文章、祷告词与圣徒日历，13世纪晚期起流行并促成修道院外的书写编辑室。",
+      "drafted_card": "knowledge/units/terms/books-of-hours.md"
+    },
+    {
+      "id": "tres-riches-heures-work",
+      "label": "《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "visual_features",
+        "academic_significance",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 128,
+          "line_end": 131,
+          "anchor": "《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本"
+        }
+      ],
+      "decision_note": "这是1412—1416年间创作的泥金手抄本杰作，插画比重远超文本，每月插画配天文图表，作者去世前未完成。",
+      "drafted_card": "knowledge/units/works/tres-riches-heures.md"
+    },
+    {
+      "id": "duc-du-berry-person",
+      "label": "贝里公爵（Duc du Berry）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "nationality",
+        "period",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 131,
+          "line_end": 131,
+          "anchor": "法国贝里公爵（Duc du Berry）",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本"
+        }
+      ],
+      "decision_note": "贝里公爵是15世纪早期法国贵族，开办书写室并招募林堡家三兄弟，后者创作了《贝里公爵的豪华时祷书》。",
+      "drafted_card": "knowledge/units/persons/duc-du-berry.md"
+    },
+    {
+      "id": "limbourg-brothers-person",
+      "label": "林堡兄弟（Limbourgs）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "aliases",
+        "nationality",
+        "family",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 131,
+          "line_end": 131,
+          "anchor": "来自荷兰林堡家（Limbourgs）的三兄弟",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本"
+        }
+      ],
+      "decision_note": "林堡兄弟是来自荷兰的三兄弟，在贝里公爵书写室工作，1412—1416年创作《贝里公爵的豪华时祷书》，去世前未完成。",
+      "drafted_card": "knowledge/units/persons/limbourg-brothers.md"
+    },
+    {
+      "id": "kelmscott-press-institution",
+      "label": "凯姆斯科特出版社（Kelmscott Press）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "name_zh",
+        "institution_type",
+        "active_period",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 131,
+          "line_end": 131,
+          "anchor": "凯姆斯科特（Kelmscott）出版社",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本"
+        }
+      ],
+      "decision_note": "凯姆斯科特出版社是莫里斯主管的出版社，19世纪晚期从早期泥金写本的设计中吸取了大量养分。",
+      "drafted_card": "knowledge/units/institutions/kelmscott-press.md"
+    },
+    {
+      "id": "uncial-term",
+      "label": "安色尔字体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "proposed_by",
+        "historical_context",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 133,
+          "line_end": 133,
+          "anchor": "一是希腊人发明的安色尔字体开始复兴",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本，字体改革段落"
+        }
+      ],
+      "decision_note": "安色尔字体是约3世纪由希腊人发明的随性绘制大写字母，比罗马方正字体和粗糙大写体更适合书写。",
+      "drafted_card": "knowledge/units/terms/uncial.md"
+    },
+    {
+      "id": "carolingian-minuscule-term",
+      "label": "卡洛林小草书体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "characteristics",
+        "historical_context",
+        "proposed_by"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 133,
+          "line_end": 133,
+          "anchor": "小草书体（miniscule）",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本，字体改革段落"
+        }
+      ],
+      "decision_note": "卡洛林小草书体是查理曼支持下创造的字体，被视为现今小写字母的鼻祖，一度成为欧洲书写规范。",
+      "drafted_card": "knowledge/units/terms/carolingian-minuscule.md"
+    },
+    {
+      "id": "charlemagne-person",
+      "label": "查理曼大帝（Charlemagne）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "period",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 泥金手抄本",
+          "line_start": 133,
+          "line_end": 133,
+          "anchor": "查理曼大帝（Charlemagne）",
+          "section_note": "第4章，中世纪欧洲，泥金手抄本，字体改革段落"
+        }
+      ],
+      "decision_note": "查理曼是法兰克国王，源文称其在750至900年间统一中欧，并推动易读新型字体（卡洛林小草书体）的发展。",
+      "drafted_card": "knowledge/units/persons/charlemagne.md"
+    },
+    {
+      "id": "heraldry-term",
+      "label": "纹章与徽章",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "applications",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 公共标志和徽章",
+          "line_start": 145,
+          "line_end": 145,
+          "anchor": "人们用纹章和徽章来代表封建等级制度中地位较高的家族",
+          "section_note": "第4章，中世纪欧洲，公共标志和徽章"
+        }
+      ],
+      "decision_note": "纹章与徽章是代表封建等级制度中地位较高家族的标志，印于盔甲或所有物上，使用范围后扩及行会、辖区、教堂与学院。",
+      "drafted_card": "knowledge/units/terms/heraldry.md"
+    },
+    {
+      "id": "inn-sign-term",
+      "label": "客栈招牌",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "examples",
+        "historical_context",
+        "scope_note"
+      ],
+      "evidence": [
+        {
+          "section": "## 公共标志和徽章",
+          "line_start": 147,
+          "line_end": 147,
+          "anchor": "有些客栈取名为红色狮子（the Red Lion）、绿色的龙（the Green Dragon）或国王的力量（the K",
+          "section_note": "第4章，中世纪欧洲，公共标志和徽章"
+        }
+      ],
+      "decision_note": "客栈招牌是绘制或雕刻并以铁条附着于建筑的标志，名称参照贵族家徽（如红色狮子、绿色的龙、国王的力量）。",
+      "drafted_card": "knowledge/units/terms/inn-sign.md"
+    }
+  ]
+}

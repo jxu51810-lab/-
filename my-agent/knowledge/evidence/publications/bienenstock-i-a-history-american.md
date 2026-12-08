@@ -1,0 +1,9 @@
+# 证据表：I. “A History of American Furniture” (Special Issue), Furniture World 148, no. 1 (January 1970)
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bienenstock-i-a-history-american-001 | units/publications/bienenstock-i-a-history-american | title_original | world-design-history-ch13 | L1449 | Bienenstock, N. I. “A History of American Furniture” (Special Issue), Furniture World 148, no. 1 (January 1970). | bibliographic_fact | book_world-design-history | — |
+| evd-bienenstock-i-a-history-american-002 | units/publications/bienenstock-i-a-history-american | author | world-design-history-ch13 | L1449 | Bienenstock, N. I. “A History of American Furniture” (Special Issue), Furniture World 148, no. 1 (January 1970). | bibliographic_fact | book_world-design-history | — |
+| evd-bienenstock-i-a-history-american-003 | units/publications/bienenstock-i-a-history-american | publication_type | world-design-history-ch13 | L1449 | Bienenstock, N. I. “A History of American Furniture” (Special Issue), Furniture World 148, no. 1 (January 1970). | entity_identity_only | book_world-design-history | — |
+| evd-bienenstock-i-a-history-american-004 | units/publications/bienenstock-i-a-history-american | chicago_citation | world-design-history-ch13 | L1449 | Bienenstock, N. I. “A History of American Furniture” (Special Issue), Furniture World 148, no. 1 (January 1970). | bibliographic_fact | book_world-design-history | — |
+| evd-bienenstock-i-a-history-american-005 | units/publications/bienenstock-i-a-history-american | bibliographic_boundary | world-design-history-ch13 | L1449 | Bienenstock, N. I. “A History of American Furniture” (Special Issue), Furniture World 148, no. 1 (January 1970). | entity_identity_only | book_world-design-history | — |

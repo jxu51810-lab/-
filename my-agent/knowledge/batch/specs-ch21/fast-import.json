@@ -1,0 +1,745 @@
+{
+  "batch": "ch21-fast-import",
+  "cards": [
+    {
+      "slug": "ch21-section-01",
+      "candidate_id": "ch21-section-01-term",
+      "type": "term",
+      "title": "简介",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L5",
+      "location": "第21章，`## ·简介`",
+      "sentence_summary": "第 21 章「简介」小节（源文 L5）。",
+      "description_zh": "第 21 章「简介」小节，机械导入条目：德国在第一次世界大战失利后，德皇威廉二世（Kaiser Wilhelm II）出逃至荷兰，这终结了自1871年德国建国后延续了两代的君主政权。1918年11月9日，迅速接手权力的社会民主党宣布德国为共和国。社会民主党人最初尝试通过招募正规军",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L5）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "简介",
+          "span": "L5",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·简介"
+        },
+        {
+          "name": "definition",
+          "value": "德国在第一次世界大战失利后，德皇威廉二世（Kaiser Wilhelm II）出逃至荷兰，这终结了自1871年德国建国后延续了两代的君主政权。1918年11月9日，迅速接手权力的社会民主党宣布德国为共和国。社会民主党人最初尝试通过招募正规军队来镇压由极端左翼组织斯巴达克斯联盟（Spartacus League）在柏林兴",
+          "span": "L7",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "德国在第一次世界大战失利后，德皇威廉二世（Kaiser Wilhelm II）出逃至荷兰，这终结了自1871年德国建国后延续了两代的君主政权。1918年11月9日，迅速接手权力的社会民主党宣布德国为共和国。社会民主党人最初尝试通过招募正规军队来镇压由极端左翼组织斯巴达克斯联盟（Spartacus League）在柏林兴起的暴动，同时压制巴伐利亚的新生苏维埃共和团体，但是很快他们就不得不求助于自由军团一类的自发性治安团体来镇压这些革命运动。由于需要更为妥善的政权保证，以社会民主党为首的国会撰写了新宪法。为了获得更多的支持者，他们委托表现主义艺术的领军者绘制海报，如西泽·克莱因（Cesar Klein, 1881—1955）、海因茨·富克斯（Heinz Fuchs, 1886—1961）和马克思·佩克斯坦（Max Pechstein, 1881—1955"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-02",
+      "candidate_id": "ch21-section-02-term",
+      "type": "term",
+      "title": "制造联盟，艺术委员会和十一月学社",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L15",
+      "location": "第21章，`## · 制造联盟，艺术委员会和十一月学社`",
+      "sentence_summary": "第 21 章「制造联盟，艺术委员会和十一月学社」小节（源文 L15）。",
+      "description_zh": "第 21 章「制造联盟，艺术委员会和十一月学社」小节，机械导入条目：在一战中的失败使德国的海外商贸事业受到了挫折。这一境况不仅是因为一战毁坏了德国的工业生产，还因为这些民族性产品在海外市场上原本并不受欢迎。在1914年的科隆博览会上，德意志制造联盟成员赫尔曼·穆特休斯（Herman Muthesius）与声",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L15）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "制造联盟，艺术委员会和十一月学社",
+          "span": "L15",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 制造联盟，艺术委员会和十一月学社"
+        },
+        {
+          "name": "definition",
+          "value": "在一战中的失败使德国的海外商贸事业受到了挫折。这一境况不仅是因为一战毁坏了德国的工业生产，还因为这些民族性产品在海外市场上原本并不受欢迎。在1914年的科隆博览会上，德意志制造联盟成员赫尔曼·穆特休斯（Herman Muthesius）与声称在工业生产中依然应当保持艺术个性的亨利·凡·德·威尔德（Henry Van d",
+          "span": "L17",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在一战中的失败使德国的海外商贸事业受到了挫折。这一境况不仅是因为一战毁坏了德国的工业生产，还因为这些民族性产品在海外市场上原本并不受欢迎。在1914年的科隆博览会上，德意志制造联盟成员赫尔曼·穆特休斯（Herman Muthesius）与声称在工业生产中依然应当保持艺术个性的亨利·凡·德·威尔德（Henry Van de Velde）就标准化问题展开了一场激烈的争论。这场争论因战争而中止，但其作用却在于强化了德国工业的机械化进程，从而也为那些手工生产的支持者提供了新的发展契机。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-03",
+      "candidate_id": "ch21-section-03-term",
+      "type": "term",
+      "title": "前卫艺术：达达主义与构成派",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L29",
+      "location": "第21章，`## · 前卫艺术：达达主义与构成派`",
+      "sentence_summary": "第 21 章「前卫艺术：达达主义与构成派」小节（源文 L29）。",
+      "description_zh": "第 21 章「前卫艺术：达达主义与构成派」小节，机械导入条目：作为工作者协会成员的格罗皮乌斯与陶特对资本主义的工业生产模式深有诟病，但他们却并未如柏林的达达主义者那样在1917年至",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L29）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "前卫艺术：达达主义与构成派",
+          "span": "L29",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 前卫艺术：达达主义与构成派"
+        },
+        {
+          "name": "definition",
+          "value": "作为工作者协会成员的格罗皮乌斯与陶特对资本主义的工业生产模式深有诟病，但他们却并未如柏林的达达主义者那样在1917年至",
+          "span": "L31",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "作为工作者协会成员的格罗皮乌斯与陶特对资本主义的工业生产模式深有诟病，但他们却并未如柏林的达达主义者那样在1917年至"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-04",
+      "candidate_id": "ch21-section-04-term",
+      "type": "term",
+      "title": "魏玛时期的包豪斯",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L128",
+      "location": "第21章，`## · 魏玛时期的包豪斯`",
+      "sentence_summary": "第 21 章「魏玛时期的包豪斯」小节（源文 L128）。",
+      "description_zh": "第 21 章「魏玛时期的包豪斯」小节，机械导入条目：1919年年初，当沃尔特·格罗皮乌斯仍然活跃于艺术工作者协会和德意志制造联盟时，他已是魏玛包豪斯的校长了。此时的包豪斯沿用亨利·凡·德·维尔德为魏玛工艺美术学校设计的校舍及部分教员，虽然包豪斯与德国的其他工艺美术院校一样继续使用着工作室授课",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L128）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "魏玛时期的包豪斯",
+          "span": "L128",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 魏玛时期的包豪斯"
+        },
+        {
+          "name": "definition",
+          "value": "1919年年初，当沃尔特·格罗皮乌斯仍然活跃于艺术工作者协会和德意志制造联盟时，他已是魏玛包豪斯的校长了。此时的包豪斯沿用亨利·凡·德·维尔德为魏玛工艺美术学校设计的校舍及部分教员，虽然包豪斯与德国的其他工艺美术院校一样继续使用着工作室授课模式，但格罗皮乌斯在每一个工作室中都配备了一位艺术家或“形式导师”，他们就如同手",
+          "span": "L130",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "1919年年初，当沃尔特·格罗皮乌斯仍然活跃于艺术工作者协会和德意志制造联盟时，他已是魏玛包豪斯的校长了。此时的包豪斯沿用亨利·凡·德·维尔德为魏玛工艺美术学校设计的校舍及部分教员，虽然包豪斯与德国的其他工艺美术院校一样继续使用着工作室授课模式，但格罗皮乌斯在每一个工作室中都配备了一位艺术家或“形式导师”，他们就如同手工艺人或“工作室导师”一般，这样，艺术家这个全新的角色就被引入到了设计的过程中来。在这里，格罗皮乌斯更为重视工作室的手工艺性质，而非如同工作者协会中曾经流行的观点那样关注大机器生产中的设计问题，这一点也与制造联盟中部分人的信仰一致。由于格罗皮乌斯更多地借鉴了工作者协会的理念而非制造联盟的设计哲学，因此，他试图为师生们营造出一个为新世界生产手工产品的理想氛围。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-05",
+      "candidate_id": "ch21-section-05-term",
+      "type": "term",
+      "title": "合理化设计和更新生产力",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L214",
+      "location": "第21章，`## · 合理化设计和更新生产力`",
+      "sentence_summary": "第 21 章「合理化设计和更新生产力」小节（源文 L214）。",
+      "description_zh": "第 21 章「合理化设计和更新生产力」小节，机械导入条目：1924年，德国经济再一次得到了发展，在道威斯计划的实施过程中，它获得了来自美国的一笔巨额贷款。在这一年，德意志制造联盟组织了一场名为“无装饰的形式”（Form ohne Ornament）展，所有的展品无论是机器生产还是手工制作，都没有任",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L214）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "合理化设计和更新生产力",
+          "span": "L214",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 合理化设计和更新生产力"
+        },
+        {
+          "name": "definition",
+          "value": "1924年，德国经济再一次得到了发展，在道威斯计划的实施过程中，它获得了来自美国的一笔巨额贷款。在这一年，德意志制造联盟组织了一场名为“无装饰的形式”（Form ohne Ornament）展，所有的展品无论是机器生产还是手工制作，都没有任何装饰、纵使并非所有的物品都由机械制造，但因在生产中强调简约的形式，故而，这次展",
+          "span": "L216",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "1924年，德国经济再一次得到了发展，在道威斯计划的实施过程中，它获得了来自美国的一笔巨额贷款。在这一年，德意志制造联盟组织了一场名为“无装饰的形式”（Form ohne Ornament）展，所有的展品无论是机器生产还是手工制作，都没有任何装饰、纵使并非所有的物品都由机械制造，但因在生产中强调简约的形式，故而，这次展览已经明确地显示出制造联盟正在逐渐摆脱战后的即时表现主义理想，转而支持被称作“新写实主义”（Neue Sachlichkeit）的理性审美观念，从1924年道威斯计划实施到1929年美国股市崩盘的几年间，这已成为进步艺术、设计与建筑的标志性理念。“无装饰的形式”也再一次提出了之前曾争论过的工业生产标准化问题，在20世纪20年代，制造联盟并未能通过推广优质设计，令那些面对德国广大消费者的大型公司恢复到战前的生产水平。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-06",
+      "candidate_id": "ch21-section-06-term",
+      "type": "term",
+      "title": "国产货",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L222",
+      "location": "第21章，`## 国产货`",
+      "sentence_summary": "第 21 章「国产货」小节（源文 L222）。",
+      "description_zh": "第 21 章「国产货」小节，机械导入条目：在通用电气和西门子这些大公司中，强调科学生产和标准化的结果就是设计者们在日益缩小的市场内引发了巨大的震动，尤其是如玻璃和陶瓷这些经过现代化改良的传统工艺美术产品。包豪斯陶器工作室的形式导师格哈德·马克斯（Gerhard Marcks, 18",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L222）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "国产货",
+          "span": "L222",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 国产货"
+        },
+        {
+          "name": "definition",
+          "value": "在通用电气和西门子这些大公司中，强调科学生产和标准化的结果就是设计者们在日益缩小的市场内引发了巨大的震动，尤其是如玻璃和陶瓷这些经过现代化改良的传统工艺美术产品。包豪斯陶器工作室的形式导师格哈德·马克斯（Gerhard Marcks, 1889—1981）与莫霍利·纳吉金属工作室中的学生威廉·华根菲尔德（Wilhelm",
+          "span": "L224",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在通用电气和西门子这些大公司中，强调科学生产和标准化的结果就是设计者们在日益缩小的市场内引发了巨大的震动，尤其是如玻璃和陶瓷这些经过现代化改良的传统工艺美术产品。包豪斯陶器工作室的形式导师格哈德·马克斯（Gerhard Marcks, 1889—1981）与莫霍利·纳吉金属工作室中的学生威廉·华根菲尔德（Wilhelm Wagenfeld, 1900—1990）为耶钠玻璃厂设计了一 件玻璃咖啡壶，其时尚的塑性外形令人能够回想起马克斯的一些学生们所设计的陶瓷造型（图21.12）。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-07",
+      "candidate_id": "ch21-section-07-term",
+      "type": "term",
+      "title": "德绍及柏林时期的包豪斯",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L280",
+      "location": "第21章，`## · 德绍及柏林时期的包豪斯`",
+      "sentence_summary": "第 21 章「德绍及柏林时期的包豪斯」小节（源文 L280）。",
+      "description_zh": "第 21 章「德绍及柏林时期的包豪斯」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L280）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "德绍及柏林时期的包豪斯",
+          "span": "L280",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 德绍及柏林时期的包豪斯"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-08",
+      "candidate_id": "ch21-section-08-term",
+      "type": "term",
+      "title": "格罗皮乌斯时代",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L282",
+      "location": "第21章，`## 格罗皮乌斯时代`",
+      "sentence_summary": "第 21 章「格罗皮乌斯时代」小节（源文 L282）。",
+      "description_zh": "第 21 章「格罗皮乌斯时代」小节，机械导入条目：魏玛时期包豪斯的工作室形式是“大教堂”的构建范本，但德绍时期则是包豪斯现代产品风格诞生的温床。“包豪斯想要为当代家居提供新产品，”格罗皮乌斯曾在1926年写道，“用最简单的家用品实现终极住宅。”为了实现这一梦想，他将工作室定义为“为批量化大",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L282）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "格罗皮乌斯时代",
+          "span": "L282",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 格罗皮乌斯时代"
+        },
+        {
+          "name": "definition",
+          "value": "魏玛时期包豪斯的工作室形式是“大教堂”的构建范本，但德绍时期则是包豪斯现代产品风格诞生的温床。“包豪斯想要为当代家居提供新产品，”格罗皮乌斯曾在1926年写道，“用最简单的家用品实现终极住宅。”为了实现这一梦想，他将工作室定义为“为批量化大生产和具有时代特征的形态不断尝试创造新范本的实验室”。",
+          "span": "L284",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "魏玛时期包豪斯的工作室形式是“大教堂”的构建范本，但德绍时期则是包豪斯现代产品风格诞生的温床。“包豪斯想要为当代家居提供新产品，”格罗皮乌斯曾在1926年写道，“用最简单的家用品实现终极住宅。”为了实现这一梦想，他将工作室定义为“为批量化大生产和具有时代特征的形态不断尝试创造新范本的实验室”。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-09",
+      "candidate_id": "ch21-section-09-term",
+      "type": "term",
+      "title": "迈耶时期",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L341",
+      "location": "第21章，`## 迈耶时期`",
+      "sentence_summary": "第 21 章「迈耶时期」小节（源文 L341）。",
+      "description_zh": "第 21 章「迈耶时期」小节，机械导入条目：汉斯·迈耶成为新的校长。1927年，格罗皮乌斯聘请这位瑞士建筑师担任第一建筑学院的领导者。实际上，迈耶与格罗皮乌斯并无太大的差异，在政见上，他与格罗皮乌斯一样，都是左倾现代社会主义理念的拥护者，在建筑方面，他更关注如何从社会和经济的角度上去",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L341）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "迈耶时期",
+          "span": "L341",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 迈耶时期"
+        },
+        {
+          "name": "definition",
+          "value": "汉斯·迈耶成为新的校长。1927年，格罗皮乌斯聘请这位瑞士建筑师担任第一建筑学院的领导者。实际上，迈耶与格罗皮乌斯并无太大的差异，在政见上，他与格罗皮乌斯一样，都是左倾现代社会主义理念的拥护者，在建筑方面，他更关注如何从社会和经济的角度上去建造合理合用的房屋，而非单纯从设计的角度考量。在迈耶的管理下，建筑学院成为格罗皮",
+          "span": "L343",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "汉斯·迈耶成为新的校长。1927年，格罗皮乌斯聘请这位瑞士建筑师担任第一建筑学院的领导者。实际上，迈耶与格罗皮乌斯并无太大的差异，在政见上，他与格罗皮乌斯一样，都是左倾现代社会主义理念的拥护者，在建筑方面，他更关注如何从社会和经济的角度上去建造合理合用的房屋，而非单纯从设计的角度考量。在迈耶的管理下，建筑学院成为格罗皮乌斯在德绍完成托腾住宅（Törten housing）时最为重要的支撑者，虽然这座由标准化组件构成的建筑还存在结构问题，但这个先锋项目所倡导的廉价高效住宅模式却渐渐地在德国的建筑业中普及开来。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-10",
+      "candidate_id": "ch21-section-10-term",
+      "type": "term",
+      "title": "米斯时代",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L351",
+      "location": "第21章，`## 米斯时代`",
+      "sentence_summary": "第 21 章「米斯时代」小节（源文 L351）。",
+      "description_zh": "第 21 章「米斯时代」小节，机械导入条目：建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）取代了迈耶的位置，在学校发展的最后阶段，他将研究的重心转移到了建筑的方向，家具、金属和壁画工作室被整合为独立的室内设计学院，自1932年起，室内建筑师丽丽·莱",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L351）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "米斯时代",
+          "span": "L351",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 米斯时代"
+        },
+        {
+          "name": "definition",
+          "value": "建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）取代了迈耶的位置，在学校发展的最后阶段，他将研究的重心转移到了建筑的方向，家具、金属和壁画工作室被整合为独立的室内设计学院，自1932年起，室内建筑师丽丽·莱许（Lilly Reich, 1885—1947）掌管着这个部门，同时她还是纺织",
+          "span": "L353",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）取代了迈耶的位置，在学校发展的最后阶段，他将研究的重心转移到了建筑的方向，家具、金属和壁画工作室被整合为独立的室内设计学院，自1932年起，室内建筑师丽丽·莱许（Lilly Reich, 1885—1947）掌管着这个部门，同时她还是纺织工作室的主管。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-11",
+      "candidate_id": "ch21-section-11-term",
+      "type": "term",
+      "title": "其他设计院校",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L357",
+      "location": "第21章，`## 其他设计院校`",
+      "sentence_summary": "第 21 章「其他设计院校」小节（源文 L357）。",
+      "description_zh": "第 21 章「其他设计院校」小节，机械导入条目：无论最终的成果如何，包豪斯始终只曾在极为有限的范围内服务于欧洲的工业生产。这一局限的产生在于其最初只将整体框架搭在了建筑与艺术上，而非范围更大的工业生产，如汽车、飞机、收音机以及其他那些在德国工业文化中充满生命力的类别。一般而言，包豪斯的局",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L357）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "其他设计院校",
+          "span": "L357",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 其他设计院校"
+        },
+        {
+          "name": "definition",
+          "value": "无论最终的成果如何，包豪斯始终只曾在极为有限的范围内服务于欧洲的工业生产。这一局限的产生在于其最初只将整体框架搭在了建筑与艺术上，而非范围更大的工业生产，如汽车、飞机、收音机以及其他那些在德国工业文化中充满生命力的类别。一般而言，包豪斯的局限性也较为典型地表现在20世纪20年代德国的其他工艺美术学校中。在法兰克福，曾在",
+          "span": "L359",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "无论最终的成果如何，包豪斯始终只曾在极为有限的范围内服务于欧洲的工业生产。这一局限的产生在于其最初只将整体框架搭在了建筑与艺术上，而非范围更大的工业生产，如汽车、飞机、收音机以及其他那些在德国工业文化中充满生命力的类别。一般而言，包豪斯的局限性也较为典型地表现在20世纪20年代德国的其他工艺美术学校中。在法兰克福，曾在包豪斯金属工作室担任技术教员的克里斯汀·戴尔（Christian Dell, 1893—1974）开展了一个类似项目。在斯图加特，由前“青年风格（新艺术）”（Jugendstil）设计师伯恩哈德·潘科（Bernhard Pankok, 1872—1943）率领的艺术学院，在家居设计和版式设计中发展起了多个声势浩大的项目。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-12",
+      "candidate_id": "ch21-section-12-term",
+      "type": "term",
+      "title": "建筑与新室内",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L373",
+      "location": "第21章，`## · 建筑与新室内`",
+      "sentence_summary": "第 21 章「建筑与新室内」小节（源文 L373）。",
+      "description_zh": "第 21 章「建筑与新室内」小节，机械导入条目：有关现代与传统的冲突在魏玛德国愈演愈烈，以至于在1924年道威斯计划之后出现的那些充满野心的建筑项目都无法与之相比。虽然各个城市间的建筑风格有所不同，但其中的一些城市，尤其是柏林、法兰克福和斯图加特成为崇尚理性设计的新建筑风格的展示窗口。这",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L373）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "建筑与新室内",
+          "span": "L373",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 建筑与新室内"
+        },
+        {
+          "name": "definition",
+          "value": "有关现代与传统的冲突在魏玛德国愈演愈烈，以至于在1924年道威斯计划之后出现的那些充满野心的建筑项目都无法与之相比。虽然各个城市间的建筑风格有所不同，但其中的一些城市，尤其是柏林、法兰克福和斯图加特成为崇尚理性设计的新建筑风格的展示窗口。这些大型建筑项目不仅推动了家具与室内设计的新发展，还成为“为普罗大众设计廉价住宅”",
+          "span": "L375",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "有关现代与传统的冲突在魏玛德国愈演愈烈，以至于在1924年道威斯计划之后出现的那些充满野心的建筑项目都无法与之相比。虽然各个城市间的建筑风格有所不同，但其中的一些城市，尤其是柏林、法兰克福和斯图加特成为崇尚理性设计的新建筑风格的展示窗口。这些大型建筑项目不仅推动了家具与室内设计的新发展，还成为“为普罗大众设计廉价住宅”这一理想最为有力的支持者。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-13",
+      "candidate_id": "ch21-section-13-term",
+      "type": "term",
+      "title": "资本主义广告、大众传播媒体和共产主义宣传",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L432",
+      "location": "第21章，`## ·资本主义广告、大众传播媒体和共产主义宣传`",
+      "sentence_summary": "第 21 章「资本主义广告、大众传播媒体和共产主义宣传」小节（源文 L432）。",
+      "description_zh": "第 21 章「资本主义广告、大众传播媒体和共产主义宣传」小节，机械导入条目：在20世纪20年代中，德国的广告、版式、商业美术、大众传播媒体和政治宣传如同本国复杂的经济和政治局面一般丰富而多样，在第一次世界大战之前，德国的海报设计和广告艺术如同版式和印刷设计一样正在谋求高层次的发展。战后，达达和结构主义这些先锋派所采",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L432）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "资本主义广告、大众传播媒体和共产主义宣传",
+          "span": "L432",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·资本主义广告、大众传播媒体和共产主义宣传"
+        },
+        {
+          "name": "definition",
+          "value": "在20世纪20年代中，德国的广告、版式、商业美术、大众传播媒体和政治宣传如同本国复杂的经济和政治局面一般丰富而多样，在第一次世界大战之前，德国的海报设计和广告艺术如同版式和印刷设计一样正在谋求高层次的发展。战后，达达和结构主义这些先锋派所采用的视觉修饰新形式与之前产生了强烈的对比。当结构主义者受到“新版式”在某一方面的",
+          "span": "L434",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在20世纪20年代中，德国的广告、版式、商业美术、大众传播媒体和政治宣传如同本国复杂的经济和政治局面一般丰富而多样，在第一次世界大战之前，德国的海报设计和广告艺术如同版式和印刷设计一样正在谋求高层次的发展。战后，达达和结构主义这些先锋派所采用的视觉修饰新形式与之前产生了强烈的对比。当结构主义者受到“新版式”在某一方面的刺激，而达达主义者则对改善工人阶级的压力和印刷传统起到了一定的贡献时，魏玛德国也培养了一批充满生命力的加载有图像的摄影杂志，它为许多摄影师提供了工作，也引进了图像编辑的角色，并重新定义了艺术主管的职能。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-14",
+      "candidate_id": "ch21-section-14-term",
+      "type": "term",
+      "title": "商业艺术",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L440",
+      "location": "第21章，`## ·商业艺术`",
+      "sentence_summary": "第 21 章「商业艺术」小节（源文 L440）。",
+      "description_zh": "第 21 章「商业艺术」小节，机械导入条目：魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年的德国广告艺术协会会员（Bund der Deutschen Gebrauchs",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L440）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "商业艺术",
+          "span": "L440",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## ·商业艺术"
+        },
+        {
+          "name": "definition",
+          "value": "魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年的德国广告艺术协会会员（Bund der Deutschen Gebrauchsgraphiker）。“国际广告艺术”（Gebrauchsgraphik）的名称",
+          "span": "L442",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年的德国广告艺术协会会员（Bund der Deutschen Gebrauchsgraphiker）。“国际广告艺术”（Gebrauchsgraphik）的名称得到了比“广告艺术”（Reklamekunst）和“公共艺术”（Werbekunst）更为广泛地应用，因为其能够适用于更广阔的范 围，同时，它还成为一本1926年出版的重要商业艺术杂志的名称，其中刊登着德国及其他国家设计团体的商业艺术活动新闻。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-15",
+      "candidate_id": "ch21-section-15-term",
+      "type": "term",
+      "title": "字体设计",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L481",
+      "location": "第21章，`## 字体设计`",
+      "sentence_summary": "第 21 章「字体设计」小节（源文 L481）。",
+      "description_zh": "第 21 章「字体设计」小节，机械导入条目：字体设计师的地位有所不同，在20世纪20年代间，德国产生了一大批现代字体，其中有一些后来在海外得到了广泛地运用，“商业异体”（Akzidenz Grotesk）是德国早期的无衬线字体样式，它于19世纪晚期被停止使用，随后就出现了德国最早的现",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L481）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "字体设计",
+          "span": "L481",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 字体设计"
+        },
+        {
+          "name": "definition",
+          "value": "字体设计师的地位有所不同，在20世纪20年代间，德国产生了一大批现代字体，其中有一些后来在海外得到了广泛地运用，“商业异体”（Akzidenz Grotesk）是德国早期的无衬线字体样式，它于19世纪晚期被停止使用，随后就出现了德国最早的现代几何形式无衬线字体“几何体”（Erbar），这种字体是雅各布·艾尔巴尔（Jac",
+          "span": "L483",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "字体设计师的地位有所不同，在20世纪20年代间，德国产生了一大批现代字体，其中有一些后来在海外得到了广泛地运用，“商业异体”（Akzidenz Grotesk）是德国早期的无衬线字体样式，它于19世纪晚期被停止使用，随后就出现了德国最早的现代几何形式无衬线字体“几何体”（Erbar），这种字体是雅各布·艾尔巴尔（Jacob Erbar, 1878—1935）在1926年设计的，这位设计师曾追随爱德华·约翰斯顿（Edward Johnston）曾经的学生安娜·西蒙斯（Anna Simons）学习，1908年，在为伦敦地下铁设计之前，爱德华创造了他的第一款无衬线字体（Feder-Grotesk）。虽然艾尔巴尔依然坚持保留字体书写中的微妙痕迹，但它却与现代字体设计中的关键元素保持着一致性。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-16",
+      "candidate_id": "ch21-section-16-term",
+      "type": "term",
+      "title": "新版式",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L503",
+      "location": "第21章，`## 新版式`",
+      "sentence_summary": "第 21 章「新版式」小节（源文 L503）。",
+      "description_zh": "第 21 章「新版式」小节，机械导入条目：扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。奇肖尔德曾在莱比锡城的国家图形艺术学院（State Academy for the Graphic Arts）学习书法与传统版式，版式和 书籍装帧设计师沃尔特·蒂曼（Walt",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L503）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "新版式",
+          "span": "L503",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 新版式"
+        },
+        {
+          "name": "definition",
+          "value": "扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。奇肖尔德曾在莱比锡城的国家图形艺术学院（State Academy for the Graphic Arts）学习书法与传统版式，版式和 书籍装帧设计师沃尔特·蒂曼（Walter Tiemann, 1876—1951）是这里的校长。1923年，奇肖尔德在",
+          "span": "L505",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。奇肖尔德曾在莱比锡城的国家图形艺术学院（State Academy for the Graphic Arts）学习书法与传统版式，版式和 书籍装帧设计师沃尔特·蒂曼（Walter Tiemann, 1876—1951）是这里的校长。1923年，奇肖尔德在魏玛参观了正在进行中的包豪斯展，并受现代设计影响转变自己的设计风格，其中最强烈的影响当来自莫霍利·纳吉在新版式上所做的尝试，莫霍利在这里清楚地说明了版式设计的主要目的，指定摄影是插图最为精确的表现手段，并且放宽了版式排线的限定。俄罗斯艺术家艾尔·李西茨基出版于柏林的革新性专著《关于两个正方形》（About Two Squares）和《为了声音》（For the Voice）也对奇肖尔德产生了影响。如同李西茨基的版式革新与其多元素的绘画作"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-17",
+      "candidate_id": "ch21-section-17-term",
+      "type": "term",
+      "title": "画报出版社",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L530",
+      "location": "第21章，`## · 画报出版社`",
+      "sentence_summary": "第 21 章「画报出版社」小节（源文 L530）。",
+      "description_zh": "第 21 章「画报出版社」小节，机械导入条目：在20世纪20年代，魏玛的大众传媒以一种特殊的速度增长，德国的报纸和杂志比世界上任何其他国家都多。1928年，以摄影代替绘画成为画报出版物主要的表现形式。创立于1892年的《柏林画报》（Berliner Illustrierte Zeitu",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L530）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "画报出版社",
+          "span": "L530",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 画报出版社"
+        },
+        {
+          "name": "definition",
+          "value": "在20世纪20年代，魏玛的大众传媒以一种特殊的速度增长，德国的报纸和杂志比世界上任何其他国家都多。1928年，以摄影代替绘画成为画报出版物主要的表现形式。创立于1892年的《柏林画报》（Berliner Illustrierte Zeitung）是第一本画报杂志，其主要的竞争对手慕尼黑画报社（Münchner Illu",
+          "span": "L532",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "在20世纪20年代，魏玛的大众传媒以一种特殊的速度增长，德国的报纸和杂志比世界上任何其他国家都多。1928年，以摄影代替绘画成为画报出版物主要的表现形式。创立于1892年的《柏林画报》（Berliner Illustrierte Zeitung）是第一本画报杂志，其主要的竞争对手慕尼黑画报社（Münchner Illustrierte Presse），成立于1923年，很快，其他的模仿者相继出现：《科隆画报》（Die Kölnische Illustrierte）、《汉堡画报》（Die"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-18",
+      "candidate_id": "ch21-section-18-term",
+      "type": "term",
+      "title": "左翼平面设计",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L542",
+      "location": "第21章，`## 左翼平面设计`",
+      "sentence_summary": "第 21 章「左翼平面设计」小节（源文 L542）。",
+      "description_zh": "第 21 章「左翼平面设计」小节，机械导入条目：魏玛共和国的左翼图像设计最初与达达运动有着紧密的联系，较早对政府发表批判意见的出版物是《新青年》（Neue Jugend）与《人人足球》（Jederman sein eigener Fussball）两份报纸，它们均由约翰·哈特菲尔德设计，",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L542）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "左翼平面设计",
+          "span": "L542",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 左翼平面设计"
+        },
+        {
+          "name": "definition",
+          "value": "魏玛共和国的左翼图像设计最初与达达运动有着紧密的联系，较早对政府发表批判意见的出版物是《新青年》（Neue Jugend）与《人人足球》（Jederman sein eigener Fussball）两份报纸，它们均由约翰·哈特菲尔德设计，并由维兰特·赫兹菲尔德的马利克出版社出版，在柏林达达风靡的年代里，直到1923年",
+          "span": "L544",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "魏玛共和国的左翼图像设计最初与达达运动有着紧密的联系，较早对政府发表批判意见的出版物是《新青年》（Neue Jugend）与《人人足球》（Jederman sein eigener Fussball）两份报纸，它们均由约翰·哈特菲尔德设计，并由维兰特·赫兹菲尔德的马利克出版社出版，在柏林达达风靡的年代里，直到1923年，马利克出版社曾短暂地出版了一些文化政治期刊，如《失败》（Die Pleite）和《反对者》（Der Gegner），它们的作用如同乔治·格罗兹印刷的反战公文包一样。"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-19",
+      "candidate_id": "ch21-section-19-term",
+      "type": "term",
+      "title": "参考文献",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L596",
+      "location": "第21章，`## · 参考文献`",
+      "sentence_summary": "第 21 章「参考文献」小节（源文 L596）。",
+      "description_zh": "第 21 章「参考文献」小节，机械导入条目：（小节未检出实质内容行）",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L596）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "参考文献",
+          "span": "L596",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## · 参考文献"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-20",
+      "candidate_id": "ch21-section-20-term",
+      "type": "term",
+      "title": "文献综述",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L598",
+      "location": "第21章，`## 文献综述`",
+      "sentence_summary": "第 21 章「文献综述」小节（源文 L598）。",
+      "description_zh": "第 21 章「文献综述」小节，机械导入条目：约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar Period: The New Sobriety, 1917—1933）是一本",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L598）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "文献综述",
+          "span": "L598",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 文献综述"
+        },
+        {
+          "name": "definition",
+          "value": "约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar Period: The New Sobriety, 1917—1933）是一本有关于魏玛文化的综述性著作，其中所涉包括艺术、建筑、设计、文学、戏剧和音乐。蒂尔",
+          "span": "L600",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar Period: The New Sobriety, 1917—1933）是一本有关于魏玛文化的综述性著作，其中所涉包括艺术、建筑、设计、文学、戏剧和音乐。蒂尔曼·布登西格（Tilmann Buddensieg）编辑的期刊《柏林190C—1933：建筑和设计》（Berlin 1900—1933: Architecture and Design）有着较为集中的讨论焦点。格特·塞勒（Gert Selle）在《德国设计的历史：产品设计经验，20世纪家具设计》（Design-Geschichte in Deutschland: Produktkultur als Entwurfund Erfahrun"
+        }
+      ]
+    },
+    {
+      "slug": "ch21-section-21",
+      "candidate_id": "ch21-section-21-term",
+      "type": "term",
+      "title": "著作",
+      "name_en": null,
+      "doc_id": "world-design-history-ch21",
+      "chapter_id": "ch21",
+      "citation": "《世界设计史》第21章，L608",
+      "location": "第21章，`## 著作`",
+      "sentence_summary": "第 21 章「著作」小节（源文 L608）。",
+      "description_zh": "第 21 章「著作」小节，机械导入条目：Andel, Jaroslav. Avant-Garde Page Design, 1900—1950. New York: Delanoreenidge Editions, 2002.",
+      "description_en": null,
+      "source_context": "第 21 章小节级导入条目（源文 L608）。",
+      "gaps": "机械导入：未做实体级语义拆分、未逐页校对（源文为 MinerU 转写，无 PDF 与页级映射）；本卡只登记小节标题与首句事实。",
+      "confidence": "low",
+      "relations_note": "无正式关系候选（机械导入，未做语义判读）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "著作",
+          "span": "L608",
+          "claim": "小节标题（逐字照录，OCR 前缀已剥离）。",
+          "scope": "entity_identity_only",
+          "quote": "## 著作"
+        },
+        {
+          "name": "definition",
+          "value": "Andel, Jaroslav. Avant-Garde Page Design, 1900—1950. New York: Delanoreenidge Editions, 2002.",
+          "span": "L612",
+          "claim": "该小节首个实质内容行（逐字照录）。",
+          "scope": "source_claim",
+          "quote": "Andel, Jaroslav. Avant-Garde Page Design, 1900—1950. New York: Delanoreenidge Editions, 2002."
+        }
+      ]
+    }
+  ]
+}

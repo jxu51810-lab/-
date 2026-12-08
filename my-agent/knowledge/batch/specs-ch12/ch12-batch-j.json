@@ -1,0 +1,1381 @@
+{
+  "batch": "ch12-j",
+  "cards": [
+    {
+      "slug": "bocklin-type",
+      "candidate_id": "bocklin-type-term",
+      "type": "term",
+      "title": "博科林体",
+      "name_en": "Böcklin",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L364、L384",
+      "location": "第12章，`## 出版物设计和印刷`第三段",
+      "sentence_summary": "斯图加特奥托·韦斯特铸造厂发布的折衷主义字体，以德国象征主义画家阿诺德·博科林命名，1908 年。",
+      "description_zh": "源文记「或许这些字体中传播最为广泛的是博科林体（Böcklin），由斯图加特（Stuttgart）的舍特哲色利·奥托·韦斯特（Schriftgiesserei Otto Weisert）发布的一种折衷主义字体」；图 12.17 图注作「博科林体，奥托·韦斯特铸造厂，1908 年」。[S1，L364、L370、L384]",
+      "description_en": "Böcklin, an eclectic typeface issued by Schriftgiesserei Otto Weisert of Stuttgart in 1908, named after the German Symbolist painter Arnold Böcklin.",
+      "source_context": "铸造厂推出的新奇字体之一；与艾克曼体、伯恩斯－施密特体同段。",
+      "gaps": "源文未给完整字符集；L364/L384 之间被书影与图注切断。",
+      "confidence": "high",
+      "relations_note": "与 `otto-weiser`、`arnold-bocklin`、`stuttgart` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Böcklin",
+          "span": "L364",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "博科林体（Böcklin）"
+        },
+        {
+          "name": "term_zh",
+          "value": "博科林体",
+          "span": "L364",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "博科林体"
+        },
+        {
+          "name": "definition",
+          "value": "由斯图加特的舍特哲色利·奥托·韦斯特发布的一种折衷主义字体",
+          "span": "L364",
+          "claim": "源文给出定义。",
+          "scope": "basic_fact",
+          "quote": "由斯图加特（Stuttgart）的舍特哲色利·奥托·韦斯特（Schriftgiesserei Otto Weisert）发布的一种折衷主义字体"
+        },
+        {
+          "name": "characteristics",
+          "value": "将比利时和法国新艺术的流畅线条转移到字体上，形式受标准罗马衬线体等其他来源启发",
+          "span": "L364",
+          "claim": "源文给出形式来源。",
+          "scope": "source_claim",
+          "quote": "设计师将比利时和法国新艺术的流畅线条转移到字体上，这些字体的形式受到了其他来源的启发，包括标准罗马衬线体"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1908年",
+          "span": "L370",
+          "claim": "图注给出发布年。",
+          "scope": "bibliographic_fact",
+          "quote": "图 12.17：博科林体，奥托·韦斯特铸造厂，1908 年"
+        },
+        {
+          "name": "scope_note",
+          "value": "L364 行末「因此掩盖了它」+ L384 行首「的德国根源」被书影与图注切断，不代补",
+          "span": "L384",
+          "claim": "编辑处置说明：版面切裂。",
+          "scope": "source_claim",
+          "quote": "的德国根源，但是获得了流行的新艺术风格的感觉（图12.17）。"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整字符集",
+          "span": "L364",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "博科林体"
+        }
+      ]
+    },
+    {
+      "slug": "otto-weiser",
+      "candidate_id": "otto-weiser-person",
+      "type": "person",
+      "title": "奥托·韦斯特",
+      "name_en": "Otto Weisert",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L364、L370",
+      "location": "第12章，`## 出版物设计和印刷`第三段",
+      "sentence_summary": "斯图加特舍特哲色利·奥托·韦斯特铸造厂主，亲自设计博科林体并以阿诺德·博科林命名。",
+      "description_zh": "源文记「由斯图加特（Stuttgart）的舍特哲色利·奥托·韦斯特（Schriftgiesserei Otto Weisert）发布的一种折衷主义字体。韦斯特亲自设计了这一字体，以德国象征主义画家阿诺德·博科林（Arnold Böcklin）的名字命名」。[S1，L364、L370]",
+      "description_en": "Otto Weisert of Schriftgiesserei Otto Weisert in Stuttgart, who designed the Böcklin typeface himself and named it after Arnold Böcklin.",
+      "source_context": "德国铸字业人物；博科林体的设计者与发布者。",
+      "gaps": "源文未给生卒年与完整履历；「舍特哲色利·奥托·韦斯特」为 Schriftgiesserei Otto Weisert（铸造厂）音译，是厂名非人名，照录。",
+      "confidence": "medium",
+      "relations_note": "与 `bocklin-type`、`arnold-bocklin`、`stuttgart` 互指；设计关系归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Otto Weisert",
+          "span": "L364",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Otto Weisert"
+        },
+        {
+          "name": "occupation",
+          "value": "铸造厂主、字体设计师",
+          "span": "L364",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "韦斯特亲自设计了这一字体"
+        },
+        {
+          "name": "major_contributions",
+          "value": "亲自设计博科林体，以阿诺德·博科林命名",
+          "span": "L364",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "韦斯特亲自设计了这一字体，以德国象征主义画家阿诺德·博科林（Arnold Böcklin）的名字命名"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "舍特哲色利·奥托·韦斯特（Schriftgiesserei Otto Weisert），斯图加特",
+          "span": "L364",
+          "claim": "源文给出所属机构。",
+          "scope": "basic_fact",
+          "quote": "斯图加特（Stuttgart）的舍特哲色利·奥托·韦斯特（Schriftgiesserei Otto Weisert）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年与完整履历；「舍特哲色利」为厂名音译，照录",
+          "span": "L364",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "舍特哲色利·奥托·韦斯特"
+        }
+      ]
+    },
+    {
+      "slug": "arnold-bocklin",
+      "candidate_id": "arnold-bocklin-person",
+      "type": "person",
+      "title": "阿诺德·博科林",
+      "name_en": "Arnold Böcklin",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L364",
+      "location": "第12章，`## 出版物设计和印刷`第三段",
+      "sentence_summary": "德国象征主义画家，博科林体以其名字命名；源文记其在字体发布前几年去世。",
+      "description_zh": "源文记「以德国象征主义画家阿诺德·博科林（Arnold Böcklin）的名字命名，他在该字体发布之前几年去世」。[S1，L364]",
+      "description_en": "Arnold Böcklin, German Symbolist painter after whom the Böcklin typeface was named; he died a few years before its release.",
+      "source_context": "字体命名的纪念对象；连接象征主义绘画与字体设计。",
+      "gaps": "源文未给生卒年、画作与确切去世年份。",
+      "confidence": "medium",
+      "relations_note": "与 `bocklin-type`、`otto-weiser` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Arnold Böcklin",
+          "span": "L364",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Arnold Böcklin"
+        },
+        {
+          "name": "nationality",
+          "value": "德国",
+          "span": "L364",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "德国象征主义画家"
+        },
+        {
+          "name": "occupation",
+          "value": "象征主义画家",
+          "span": "L364",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "德国象征主义画家"
+        },
+        {
+          "name": "period",
+          "value": "德国象征主义画家，在博科林体发布之前几年去世",
+          "span": "L364",
+          "claim": "源文给出时间与字体的关系；归位到 person.period。",
+          "scope": "source_claim",
+          "quote": "德国象征主义画家阿诺德·博科林（Arnold Böcklin）的名字命名，他在该字体发布之前几年去世"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年、画作与确切去世年份",
+          "span": "L364",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "阿诺德·博科林"
+        }
+      ]
+    },
+    {
+      "slug": "stuttgart",
+      "candidate_id": "stuttgart-place",
+      "type": "place",
+      "title": "斯图加特",
+      "name_en": "Stuttgart",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L364",
+      "location": "第12章，`## 出版物设计和印刷`第三段",
+      "sentence_summary": "博科林体发布地；源文记奥托·韦斯特铸造厂位于此地。",
+      "description_zh": "源文记「由斯图加特（Stuttgart）的舍特哲色利·奥托·韦斯特（Schriftgiesserei Otto Weisert）发布的」博科林体。[S1，L364]",
+      "description_en": "Stuttgart, seat of Schriftgiesserei Otto Weisert, issuer of the Böcklin typeface.",
+      "source_context": "德国铸字业地理节点。",
+      "gaps": "源文仅作厂址地名，未给城市其他设计史信息。",
+      "confidence": "low",
+      "relations_note": "与 `otto-weiser`、`bocklin-type` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "historical_names",
+          "value": "Stuttgart（斯图加特）",
+          "span": "L364",
+          "claim": "源文括注原名与中文名；place 无 name_original/name_zh，归位到 historical_names。",
+          "scope": "entity_identity_only",
+          "quote": "斯图加特（Stuttgart）"
+        },
+        {
+          "name": "historical_context",
+          "value": "舍特哲色利·奥托·韦斯特铸造厂所在地，博科林体在此发布",
+          "span": "L364",
+          "claim": "源文给出地点角色。",
+          "scope": "basic_fact",
+          "quote": "由斯图加特（Stuttgart）的舍特哲色利·奥托·韦斯特（Schriftgiesserei Otto Weisert）发布"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅作厂址地名，未给城市其他设计史信息",
+          "span": "L364",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "斯图加特（Stuttgart）"
+        }
+      ]
+    },
+    {
+      "slug": "behrens-schrift",
+      "candidate_id": "behrens-schrift-term",
+      "type": "term",
+      "title": "伯恩斯－施密特体",
+      "name_en": "Behrens-Schrift",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L386、L394",
+      "location": "第12章，`## 出版物设计和印刷`第四段",
+      "sentence_summary": "1902 年鲁哈德斯铸造厂发布的字体，由建筑师皮特·伯恩斯设计，融合安色尔体与德国哥特体。",
+      "description_zh": "源文记「随着艾克曼体的成功，卡尔·柯林斯坡决定发布另一种由青年风格设计师设计的字体伯恩斯－施密特体（Behrens-Schrift），由建筑师皮特·伯恩斯（图12.18）设计」；「与艾克曼不同，伯恩斯用钢笔写他的字母，探索一种不太流畅的风格，最后看起来像是一种传统罗马体或安色尔体（Antiqua）和德国哥特体（Fraktur）字母的混合」；图注作「伯恩斯体，鲁哈德斯铸造厂，1902年」。[S1，L386、L394]",
+      "description_en": "Behrens-Schrift, a 1902 typeface designed by Peter Behrens, a hybrid of Antiqua and Fraktur with a density akin to Morris's Chaucer type.",
+      "source_context": "德国现代字体的第二波浪潮；与艾克曼体、乔叟体、安色尔体/哥特体对照。",
+      "gaps": "源文未给完整字符集；「伯恩斯－施密特体」与图注「伯恩斯体」异称并列。",
+      "confidence": "high",
+      "relations_note": "设计者 `peter-behrens`、决策者 `karl-klingspor`、`rudhardsche-foundry`（均 ch12 I 批）互指；`fraktur`(ch8)、`william-morris`(ch10) 跨章复用；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Behrens-Schrift",
+          "span": "L386",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "伯恩斯－施密特体（Behrens-Schrift）"
+        },
+        {
+          "name": "term_zh",
+          "value": "伯恩斯－施密特体",
+          "span": "L386",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "伯恩斯－施密特体"
+        },
+        {
+          "name": "definition",
+          "value": "由建筑师皮特·伯恩斯设计的字体",
+          "span": "L386",
+          "claim": "源文给出定义；设计语义归关系层。",
+          "scope": "basic_fact",
+          "quote": "由建筑师皮特·伯恩斯（图12.18）设计"
+        },
+        {
+          "name": "characteristics",
+          "value": "用钢笔写字，不太流畅，看起来像安色尔体和德国哥特体字母的混合",
+          "span": "L386",
+          "claim": "源文给出形式特征。",
+          "scope": "source_claim",
+          "quote": "与艾克曼不同，伯恩斯用钢笔写他的字母，探索一种不太流畅的风格，最后看起来像是一种传统罗马体或安色尔体（Antiqua）和德国哥特体（Fraktur）字母的混合"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "有一种与威廉·莫里斯的乔叟体相似的稠密感，也借鉴了早期的德国哥特体",
+          "span": "L386",
+          "claim": "源文给出谱系参照。",
+          "scope": "source_claim",
+          "quote": "有一种与威廉·莫里斯的乔叟体相似的稠密感，该字体也借鉴了早期的德国哥特体"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1902年",
+          "span": "L394",
+          "claim": "图注给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "图12.18：皮特·伯恩斯，伯恩斯体，鲁哈德斯铸造厂，1902年。"
+        },
+        {
+          "name": "scope_note",
+          "value": "「伯恩斯－施密特体」（L386）与图注「伯恩斯体」（L394）异称并列保留",
+          "span": "L394",
+          "claim": "编辑处置说明：异称并列。",
+          "scope": "source_claim",
+          "quote": "图12.18：皮特·伯恩斯，伯恩斯体"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整字符集",
+          "span": "L386",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "伯恩斯－施密特体"
+        }
+      ]
+    },
+    {
+      "slug": "die-insel",
+      "candidate_id": "die-insel-publication",
+      "type": "publication",
+      "title": "《岛》",
+      "name_en": "Die Insel",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L386、L396",
+      "location": "第12章，`## 出版物设计和印刷`第四段（跨图注）",
+      "sentence_summary": "1899—1902 年德国艺术杂志，以德奥及欧洲艺术家设计为特色，繁衍出因色－沃莱革出版公司。",
+      "description_zh": "L386 行末「这些杂志的作品包括《彩色的鸟》（Die Bunte Vogel）和《岛》（Die Insel,」与 L396 行首「1899—1902年）。这是一份以德国艺术家……为主设计出的富有特色的杂志」，中间插入 L388–L392 书影字样与 L394 图注，属版面切裂；源文又称「虽然《岛》是一份肤浅出版物，但它却繁衍出了莱比锡出版公司因色－沃莱革（Insel-Verlag）」。[S1，L386、L396]",
+      "description_en": "Die Insel (1899–1902), a magazine designed by German and European artists, which spawned the Insel-Verlag publishing house.",
+      "source_context": "伯恩斯参与设计的杂志；连接《青年》与因色－沃莱革公司。",
+      "gaps": "源文未给出版商、卷期；年期跨图注切裂，按行内逐字取引文。",
+      "confidence": "high",
+      "relations_note": "与 `insel-verlag`、`e-r-weiss`、`felix-vallotton`、`maurice-denis`、`laurence-housman`、`peter-behrens` 互指；`beggarstaff-brothers`/`william-nicholson`(ch9)、`georges-lemmen`/`henry-van-de-velde`(ch12 B 批) 跨章复用；不建关系边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Die Insel",
+          "span": "L386",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《岛》（Die Insel,"
+        },
+        {
+          "name": "publication_type",
+          "value": "杂志",
+          "span": "L396",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "富有特色的杂志"
+        },
+        {
+          "name": "year",
+          "value": "1899—1902年",
+          "span": "L396",
+          "claim": "源文给出年期；跨图注切裂按行内逐字取。",
+          "scope": "basic_fact",
+          "quote": "1899—1902年）"
+        },
+        {
+          "name": "contents",
+          "value": "以德国艺术家如维斯、欧洲艺术家如沃勒顿、丹尼斯、霍斯曼及威廉·尼克尔森为主设计出的富有特色的杂志",
+          "span": "L396",
+          "claim": "源文给出参与者。",
+          "scope": "source_claim",
+          "quote": "这是一份以德国艺术家，如维斯（E. R. Weiss, 1875—1942年）——一位与德国从青年风格向现代设计转变相关联的艺术家和出版物设计师以及欧洲的艺术家，包括法国的菲利克斯·沃勒顿（Félix Vallotton, 1865—1925年）、莫里斯·丹尼斯（Maurice Denis, 1870—1943年）、劳伦斯·霍斯曼（Laurence Housman, 1865—1959年）以及英格兰的贝加斯塔夫兄弟（Beggarstaff Brothers）之一威廉·尼克尔森（William Nicholson）为主设计出的富有特色的杂志"
+        },
+        {
+          "name": "impact",
+          "value": "虽然《岛》是一份肤浅出版物，但它却繁衍出了莱比锡出版公司因色－沃莱革",
+          "span": "L396",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "虽然《岛》是一份肤浅出版物，但它却繁衍出了莱比锡出版公司因色－沃莱革（Insel-Verlag）"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "L386 行末「《岛》（Die Insel,」+ L396 行首「1899—1902年）」跨书影与图注切断，不代补；源文未给出版商与卷期。",
+          "span": "L396",
+          "claim": "编辑处置说明：版面切裂与书目缺口；归位到 publication.bibliographic_boundary。",
+          "scope": "source_claim",
+          "quote": "1899—1902年）。这是一份以德国艺术家"
+        }
+      ]
+    },
+    {
+      "slug": "insel-verlag",
+      "candidate_id": "insel-verlag-institution",
+      "type": "institution",
+      "title": "因色－沃莱革",
+      "name_en": "Insel-Verlag",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L396",
+      "location": "第12章，`## 出版物设计和印刷`第四段",
+      "sentence_summary": "由《岛》繁衍出的莱比锡出版公司，以设计良好的现代书籍闻名；标志为圆圈里的帆船。",
+      "description_zh": "源文记「但它却繁衍出了莱比锡出版公司因色－沃莱革（Insel-Verlag），该公司以设计良好的现代书籍而闻名。伯恩斯设计了公司的标志，一艘在圆圈里的帆船，该标志被用作封面设计、版权标记、标签和水印」，并记其早期印刷尼采两书，由凡·德·维尔德设计、莱曼创字体。[S1，L396]",
+      "description_en": "Insel-Verlag, a Leipzig publishing house spawned by Die Insel, known for well-designed modern books; Behrens designed its circled-sailing-ship mark.",
+      "source_context": "德国现代书籍设计的出版机构；连接伯恩斯、凡·德·维尔德、莱曼与尼采著作。",
+      "gaps": "源文未给成立年份与创办人；标志设计语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `die-insel`、`peter-behrens`、`also-sprach-zarathustra`、`ecce-homo` 互指；`henry-van-de-velde`/`georges-lemmen`(ch12 B 批) 跨章复用；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Insel-Verlag",
+          "span": "L396",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Insel-Verlag"
+        },
+        {
+          "name": "name_zh",
+          "value": "因色－沃莱革",
+          "span": "L396",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "因色－沃莱革"
+        },
+        {
+          "name": "institution_type",
+          "value": "出版公司",
+          "span": "L396",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "莱比锡出版公司"
+        },
+        {
+          "name": "location",
+          "value": "莱比锡",
+          "span": "L396",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "莱比锡出版公司因色－沃莱革"
+        },
+        {
+          "name": "functions",
+          "value": "以设计良好的现代书籍而闻名",
+          "span": "L396",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "该公司以设计良好的现代书籍而闻名"
+        },
+        {
+          "name": "products",
+          "value": "早期主要书籍有尼采《查拉图斯特拉如是说》和《看这个人》，1908年出版",
+          "span": "L396",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "因色－沃莱革公司在早期几年所印刷的主要书籍有弗里德里希·尼采的《查拉图斯特拉如是说》（Also Sprach Zarathustra）和《看这个人》（Ecce Homo），这两本书都是由亨利·凡·德·维尔德设计，出版于1908年"
+        },
+        {
+          "name": "representative_holdings",
+          "value": "公司标志为一艘在圆圈里的帆船，被用作封面设计、版权标记、标签和水印",
+          "span": "L396",
+          "claim": "源文给出标志用途；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "伯恩斯设计了公司的标志，一艘在圆圈里的帆船，该标志被用作封面设计、版权标记、标签和水印"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成立年份与创办人",
+          "span": "L396",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "因色－沃莱革"
+        }
+      ]
+    },
+    {
+      "slug": "e-r-weiss",
+      "candidate_id": "e-r-weiss-person",
+      "type": "person",
+      "title": "维斯",
+      "name_en": "E. R. Weiss",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L396",
+      "location": "第12章，`## 出版物设计和印刷`第四段",
+      "sentence_summary": "德国艺术家与出版物设计师，参与《岛》设计；源文称其与德国从青年风格向现代设计转变相关联。",
+      "description_zh": "源文括注「维斯（E. R. Weiss, 1875—1942年）——一位与德国从青年风格向现代设计转变相关联的艺术家和出版物设计师」。[S1，L396]",
+      "description_en": "E. R. Weiss (1875–1942), artist and book designer associated with the German transition from Jugendstil to modern design.",
+      "source_context": "《岛》的德国设计者之一；青年风格向现代设计过渡的代表人物。",
+      "gaps": "源文未给具体作品。",
+      "confidence": "high",
+      "relations_note": "与 `die-insel`、`jugendstil` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "E. R. Weiss",
+          "span": "L396",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "E. R. Weiss, 1875—1942年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1875—1942年",
+          "span": "L396",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1875—1942年"
+        },
+        {
+          "name": "nationality",
+          "value": "德国",
+          "span": "L396",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "德国艺术家"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术家和出版物设计师",
+          "span": "L396",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "艺术家和出版物设计师"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与德国从青年风格向现代设计转变相关联的艺术家和出版物设计师",
+          "span": "L396",
+          "claim": "源文给出历史定位；归位到 person.contribution_scope。",
+          "scope": "interpretive_claim",
+          "quote": "一位与德国从青年风格向现代设计转变相关联的艺术家和出版物设计师"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品",
+          "span": "L396",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "维斯"
+        }
+      ]
+    },
+    {
+      "slug": "felix-vallotton",
+      "candidate_id": "felix-vallotton-person",
+      "type": "person",
+      "title": "菲利克斯·沃勒顿",
+      "name_en": "Félix Vallotton",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L396",
+      "location": "第12章，`## 出版物设计和印刷`第四段",
+      "sentence_summary": "法国艺术家，参与《岛》设计的欧洲艺术家之一，源文给生卒年 1865—1925。",
+      "description_zh": "源文记「包括法国的菲利克斯·沃勒顿（Félix Vallotton, 1865—1925年）」参与《岛》设计。[S1，L396]",
+      "description_en": "Félix Vallotton (1865–1925), French artist among the European designers of Die Insel.",
+      "source_context": "《岛》的欧洲设计者之一；与丹尼斯、霍斯曼、尼克尔森并列。",
+      "gaps": "源文仅列名、国籍与生卒年，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `die-insel`、`maurice-denis` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Félix Vallotton",
+          "span": "L396",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Félix Vallotton, 1865—1925年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1865—1925年",
+          "span": "L396",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1865—1925年"
+        },
+        {
+          "name": "nationality",
+          "value": "法国",
+          "span": "L396",
+          "claim": "源文给出国籍。",
+          "scope": "entity_identity_only",
+          "quote": "法国的菲利克斯·沃勒顿"
+        },
+        {
+          "name": "major_contributions",
+          "value": "参与《岛》杂志设计",
+          "span": "L396",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "包括法国的菲利克斯·沃勒顿"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名、国籍与生卒年，未给具体作品",
+          "span": "L396",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "菲利克斯·沃勒顿"
+        }
+      ]
+    },
+    {
+      "slug": "maurice-denis",
+      "candidate_id": "maurice-denis-person",
+      "type": "person",
+      "title": "莫里斯·丹尼斯",
+      "name_en": "Maurice Denis",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L396",
+      "location": "第12章，`## 出版物设计和印刷`第四段",
+      "sentence_summary": "法国艺术家，参与《岛》设计的欧洲艺术家之一，源文给生卒年 1870—1943。",
+      "description_zh": "源文记「莫里斯·丹尼斯（Maurice Denis, 1870—1943年）」参与《岛》设计。[S1，L396]",
+      "description_en": "Maurice Denis (1870–1943), French artist among the European designers of Die Insel.",
+      "source_context": "《岛》的欧洲设计者之一。",
+      "gaps": "源文仅列名与生卒年，未给国籍（相邻法国艺术家可推，但源文未逐字标注，不代补）、具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `die-insel`、`felix-vallotton` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Maurice Denis",
+          "span": "L396",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Maurice Denis, 1870—1943年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1870—1943年",
+          "span": "L396",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1870—1943年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "参与《岛》杂志设计",
+          "span": "L396",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "莫里斯·丹尼斯（Maurice Denis, 1870—1943年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未逐字标注其国籍，未给具体作品，不代补",
+          "span": "L396",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "莫里斯·丹尼斯"
+        }
+      ]
+    },
+    {
+      "slug": "laurence-housman",
+      "candidate_id": "laurence-housman-person",
+      "type": "person",
+      "title": "劳伦斯·霍斯曼",
+      "name_en": "Laurence Housman",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L396",
+      "location": "第12章，`## 出版物设计和印刷`第四段",
+      "sentence_summary": "参与《岛》设计的欧洲艺术家之一，源文给生卒年 1865—1959。",
+      "description_zh": "源文记「劳伦斯·霍斯曼（Laurence Housman, 1865—1959年）」参与《岛》设计。[S1，L396]",
+      "description_en": "Laurence Housman (1865–1959), artist among the European designers of Die Insel.",
+      "source_context": "《岛》的欧洲设计者之一。",
+      "gaps": "源文未给国籍与具体作品，不代补。",
+      "confidence": "medium",
+      "relations_note": "与 `die-insel` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Laurence Housman",
+          "span": "L396",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Laurence Housman, 1865—1959年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1865—1959年",
+          "span": "L396",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1865—1959年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "参与《岛》杂志设计",
+          "span": "L396",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "劳伦斯·霍斯曼（Laurence Housman, 1865—1959年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给国籍与具体作品，不代补",
+          "span": "L396",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "劳伦斯·霍斯曼"
+        }
+      ]
+    },
+    {
+      "slug": "also-sprach-zarathustra",
+      "candidate_id": "also-sprach-zarathustra-publication",
+      "type": "publication",
+      "title": "《查拉图斯特拉如是说》",
+      "name_en": "Also Sprach Zarathustra",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L396",
+      "location": "第12章，`## 出版物设计和印刷`第四段",
+      "sentence_summary": "尼采著作，因色－沃莱革公司早期主要书籍之一，1908 年由凡·德·维尔德设计，字体由乔治·莱曼创造。",
+      "description_zh": "源文记「因色－沃莱革公司在早期几年所印刷的主要书籍有弗里德里希·尼采的《查拉图斯特拉如是说》（Also Sprach Zarathustra）和《看这个人》（Ecce Homo），这两本书都是由亨利·凡·德·维尔德设计，出版于1908年。《查拉图斯特拉如是说》的字体由比利时同胞乔治·莱曼（Georges Lemmen）所创造」。[S1，L396]",
+      "description_en": "Nietzsche's Also Sprach Zarathustra, printed by Insel-Verlag in 1908, designed by Henry van de Velde with type by Georges Lemmen.",
+      "source_context": "因色－沃莱革早期书籍；与《看这个人》同批设计。",
+      "gaps": "源文未给版次、页数；设计与字体创作者按 CC-01 归关系层。",
+      "confidence": "high",
+      "relations_note": "著者 `friedrich-nietzsche`(ch12 I 批)、出版方 `insel-verlag`、设计 `henry-van-de-velde`(ch12 B 批)、字体 `georges-lemmen`(ch12 B 批) 互指；设计/创作语义归关系层，不建内容层 author/collections 字段。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Also Sprach Zarathustra",
+          "span": "L396",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Also Sprach Zarathustra"
+        },
+        {
+          "name": "publication_type",
+          "value": "书籍",
+          "span": "L396",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "主要书籍"
+        },
+        {
+          "name": "publication_year",
+          "value": "1908年",
+          "span": "L396",
+          "claim": "源文给出出版年。",
+          "scope": "basic_fact",
+          "quote": "出版于1908年"
+        },
+        {
+          "name": "historical_context",
+          "value": "因色－沃莱革公司在早期几年所印刷的主要书籍之一",
+          "span": "L396",
+          "claim": "源文给出出版语境。",
+          "scope": "source_claim",
+          "quote": "因色－沃莱革公司在早期几年所印刷的主要书籍有弗里德里希·尼采的《查拉图斯特拉如是说》（Also Sprach Zarathustra）和《看这个人》（Ecce Homo）"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "著者为尼采；两书均由凡·德·维尔德设计、出版于1908年；本书字体由乔治·莱曼创造。设计与字体创作者按 CC-01 不建 author/collections 字段。",
+          "span": "L396",
+          "claim": "编辑处置说明：CC-01 裁决 B。",
+          "scope": "bibliographic_fact",
+          "quote": "《查拉图斯特拉如是说》的字体由比利时同胞乔治·莱曼（Georges Lemmen）所创造"
+        }
+      ]
+    },
+    {
+      "slug": "ecce-homo",
+      "candidate_id": "ecce-homo-publication",
+      "type": "publication",
+      "title": "《看这个人》",
+      "name_en": "Ecce Homo",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L396",
+      "location": "第12章，`## 出版物设计和印刷`第四段",
+      "sentence_summary": "尼采著作，因色－沃莱革公司早期主要书籍之一，1908 年由凡·德·维尔德设计。",
+      "description_zh": "源文记「因色－沃莱革公司在早期几年所印刷的主要书籍有弗里德里希·尼采的《查拉图斯特拉如是说》（Also Sprach Zarathustra）和《看这个人》（Ecce Homo），这两本书都是由亨利·凡·德·维尔德设计，出版于1908年」。[S1，L396]",
+      "description_en": "Nietzsche's Ecce Homo, printed by Insel-Verlag in 1908 and designed by Henry van de Velde.",
+      "source_context": "因色－沃莱革早期书籍；与《查拉图斯特拉如是说》同批设计。",
+      "gaps": "源文未给版次、页数与字体设计者（仅《查拉图斯特拉如是说》记莱曼创字体）。",
+      "confidence": "high",
+      "relations_note": "著者 `friedrich-nietzsche`(ch12 I 批)、出版方 `insel-verlag`、设计 `henry-van-de-velde`(ch12 B 批) 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Ecce Homo",
+          "span": "L396",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《看这个人》（Ecce Homo）"
+        },
+        {
+          "name": "publication_type",
+          "value": "书籍",
+          "span": "L396",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "主要书籍"
+        },
+        {
+          "name": "publication_year",
+          "value": "1908年",
+          "span": "L396",
+          "claim": "源文给出出版年。",
+          "scope": "basic_fact",
+          "quote": "出版于1908年"
+        },
+        {
+          "name": "historical_context",
+          "value": "因色－沃莱革公司在早期几年所印刷的主要书籍之一",
+          "span": "L396",
+          "claim": "源文给出出版语境。",
+          "scope": "source_claim",
+          "quote": "因色－沃莱革公司在早期几年所印刷的主要书籍"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "著者为尼采；两书均由凡·德·维尔德设计、出版于1908年。设计者按 CC-01 不建 author/collections 字段。",
+          "span": "L396",
+          "claim": "编辑处置说明：CC-01 裁决 B。",
+          "scope": "bibliographic_fact",
+          "quote": "这两本书都是由亨利·凡·德·维尔德设计，出版于1908年"
+        }
+      ]
+    },
+    {
+      "slug": "stefan-george",
+      "candidate_id": "stefan-george-person",
+      "type": "person",
+      "title": "斯特凡·乔治",
+      "name_en": "Stefan George",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L398",
+      "location": "第12章，`## 出版物设计和印刷`第五段",
+      "sentence_summary": "与法国象征主义运动有关联的诗人，以诗音步、标点和模糊图像试验，用自己的字体出版诗集。",
+      "description_zh": "源文记「与法国象征主义运动有关联的诗人斯特凡·乔治（Stefan George, 1868—1933年）以诗音步（poetic meter）、标点和模糊图像进行试验。他用自己的『斯特凡－乔治－思瑞福特』体出版了几本诗集」。[S1，L398]",
+      "description_en": "Stefan George (1868–1933), poet associated with French Symbolism, who experimented with poetic meter, punctuation and vague imagery.",
+      "source_context": "德国段象征主义诗歌与定制字体的交汇人物。",
+      "gaps": "源文未给诗集名与完整作品表。",
+      "confidence": "high",
+      "relations_note": "与 `stefan-george-schrift`、`otto-von-holten` 互指；`symbolism`(ch12 A 批) 跨章复用；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Stefan George",
+          "span": "L398",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Stefan George, 1868—1933年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1868—1933年",
+          "span": "L398",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1868—1933年"
+        },
+        {
+          "name": "occupation",
+          "value": "诗人",
+          "span": "L398",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "诗人"
+        },
+        {
+          "name": "influenced_by",
+          "value": "与法国象征主义运动有关联",
+          "span": "L398",
+          "claim": "源文给出关联。",
+          "scope": "source_claim",
+          "quote": "与法国象征主义运动有关联的诗人"
+        },
+        {
+          "name": "major_contributions",
+          "value": "以诗音步、标点和模糊图像进行试验，用自己的字体出版几本诗集",
+          "span": "L398",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "以诗音步（poetic meter）、标点和模糊图像进行试验。他用自己的“斯特凡－乔治－思瑞福特”体出版了几本诗集"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给诗集名与完整作品表",
+          "span": "L398",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "斯特凡·乔治"
+        }
+      ]
+    },
+    {
+      "slug": "stefan-george-schrift",
+      "candidate_id": "stefan-george-schrift-term",
+      "type": "term",
+      "title": "斯特凡－乔治－思瑞福特体",
+      "name_en": "Stefan-George-Schrift",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L398",
+      "location": "第12章，`## 出版物设计和印刷`第五段",
+      "sentence_summary": "斯特凡·乔治自用的字体，以无衬线圆形字母为特色，1907 年由奥托·凡·霍顿在柏林铸造厂发布。",
+      "description_zh": "源文记「他用自己的『斯特凡－乔治－思瑞福特』体出版了几本诗集，这种字体以无衬线的圆形字母为特色。该字体于1907年被奥托·凡·霍顿（Otto von Holten）在柏林的字体铸造厂以四点的尺寸发布出来」。[S1，L398]",
+      "description_en": "Stefan-George-Schrift, George's own typeface with sans-serif round letters, issued in 1907 at four-point size by Otto von Holten in Berlin.",
+      "source_context": "诗人定制字体；与艾克曼体、伯恩斯体同属德国现代字体谱系。",
+      "gaps": "源文未给铸造厂全名与完整字符集。",
+      "confidence": "medium",
+      "relations_note": "与 `stefan-george`、`otto-von-holten` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "斯特凡－乔治－思瑞福特体",
+          "span": "L398",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "“斯特凡－乔治－思瑞福特”体"
+        },
+        {
+          "name": "characteristics",
+          "value": "以无衬线的圆形字母为特色",
+          "span": "L398",
+          "claim": "源文给出特征。",
+          "scope": "basic_fact",
+          "quote": "这种字体以无衬线的圆形字母为特色"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1907年",
+          "span": "L398",
+          "claim": "源文给出发布年。",
+          "scope": "basic_fact",
+          "quote": "该字体于1907年"
+        },
+        {
+          "name": "technical_specification",
+          "value": "以四点的尺寸发布",
+          "span": "L398",
+          "claim": "源文给出字号。",
+          "scope": "basic_fact",
+          "quote": "以四点的尺寸发布出来"
+        },
+        {
+          "name": "historical_context",
+          "value": "由奥托·凡·霍顿在柏林的字体铸造厂发布",
+          "span": "L398",
+          "claim": "源文给出发布方与地点。",
+          "scope": "source_claim",
+          "quote": "被奥托·凡·霍顿（Otto von Holten）在柏林的字体铸造厂"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给铸造厂全名与完整字符集",
+          "span": "L398",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "“斯特凡－乔治－思瑞福特”体出版了几本诗集"
+        }
+      ]
+    },
+    {
+      "slug": "otto-von-holten",
+      "candidate_id": "otto-von-holten-person",
+      "type": "person",
+      "title": "奥托·凡·霍顿",
+      "name_en": "Otto von Holten",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L398",
+      "location": "第12章，`## 出版物设计和印刷`第五段",
+      "sentence_summary": "1907 年在柏林的字体铸造厂以四点尺寸发布斯特凡－乔治－思瑞福特体。",
+      "description_zh": "源文记「该字体于1907年被奥托·凡·霍顿（Otto von Holten）在柏林的字体铸造厂以四点的尺寸发布出来」。[S1，L398]",
+      "description_en": "Otto von Holten, who issued the Stefan-George-Schrift in Berlin in 1907 at four-point size.",
+      "source_context": "柏林字体铸造厂的发布者；连接斯特凡·乔治与其定制字体。",
+      "gaps": "源文未给生卒年、铸造厂全名与完整履历。",
+      "confidence": "medium",
+      "relations_note": "与 `stefan-george`、`stefan-george-schrift` 互指；发布语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Otto von Holten",
+          "span": "L398",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Otto von Holten"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1907 年在柏林发布斯特凡－乔治－思瑞福特体",
+          "span": "L398",
+          "claim": "源文给出贡献；发布语义归关系层。",
+          "scope": "source_claim",
+          "quote": "该字体于1907年被奥托·凡·霍顿（Otto von Holten）在柏林的字体铸造厂以四点的尺寸发布出来"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "柏林的字体铸造厂（源文未给全名）",
+          "span": "L398",
+          "claim": "源文给出机构。",
+          "scope": "basic_fact",
+          "quote": "在柏林的字体铸造厂"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给生卒年、铸造厂全名与完整履历",
+          "span": "L398",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "奥托·凡·霍顿"
+        }
+      ]
+    },
+    {
+      "slug": "simplicissimus",
+      "candidate_id": "simplicissimus-publication",
+      "type": "publication",
+      "title": "《同步画派》",
+      "name_en": "Simplicissimus",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L400、L406",
+      "location": "第12章，`## 出版物设计和印刷`第六段",
+      "sentence_summary": "1896 年创于慕尼黑的讽刺周刊，以传统幽默插图和政治卡通为特色，与《青年》同年。",
+      "description_zh": "源文记「重要的青年风格出版物还包括讽刺周刊《同步画派》（Simplicissimus），1896年首次发行于慕尼黑，与《青年》杂志同一年。然而，《同步画派》以传统幽默插图和政治卡通为特色（图12.19），而不是神秘人物或抽象装饰」，图 12.19 图注作「汤姆斯·西奥多·黑恩，《同步画派》，海报，1897 年」。[S1，L400、L406]",
+      "description_en": "Simplicissimus, a satirical weekly first issued in Munich in 1896, featuring traditional humorous illustration and political cartoons.",
+      "source_context": "与《青年》同年的另一份慕尼黑刊物；代表青年风格出版物的另一路向。",
+      "gaps": "源文未给出版商、卷期与停刊年；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "联合创办人 `thomas-theodore-heine`、合伙人 `albert-langen`、绘图者 `olaf-gulbransson`/`josef-sattler`/`emil-preetorius`/`bruno-paul` 互指；创办语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Simplicissimus",
+          "span": "L400",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "《同步画派》（Simplicissimus）"
+        },
+        {
+          "name": "publication_type",
+          "value": "讽刺周刊",
+          "span": "L400",
+          "claim": "源文给出类型。",
+          "scope": "entity_identity_only",
+          "quote": "讽刺周刊"
+        },
+        {
+          "name": "publication_place",
+          "value": "慕尼黑",
+          "span": "L400",
+          "claim": "源文给出出版地。",
+          "scope": "basic_fact",
+          "quote": "1896年首次发行于慕尼黑"
+        },
+        {
+          "name": "publication_year",
+          "value": "1896年",
+          "span": "L400",
+          "claim": "源文给出创刊年。",
+          "scope": "basic_fact",
+          "quote": "1896年首次发行"
+        },
+        {
+          "name": "contents",
+          "value": "以传统幽默插图和政治卡通为特色，而不是神秘人物或抽象装饰",
+          "span": "L400",
+          "claim": "源文给出内容取向。",
+          "scope": "source_claim",
+          "quote": "《同步画派》以传统幽默插图和政治卡通为特色（图12.19），而不是神秘人物或抽象装饰"
+        },
+        {
+          "name": "historical_context",
+          "value": "与《青年》杂志同一年；为重要的青年风格出版物之一",
+          "span": "L400",
+          "claim": "源文给出定位。",
+          "scope": "source_claim",
+          "quote": "重要的青年风格出版物还包括讽刺周刊《同步画派》"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "图 12.19 图注作「汤姆斯·西奥多·黑恩，《同步画派》，海报，1897 年」；源文未给出版商、卷期与停刊年",
+          "span": "L406",
+          "claim": "图注与缺口说明；创办语义归关系层。",
+          "scope": "bibliographic_fact",
+          "quote": "图 12.19：汤姆斯·西奥多·黑恩，《同步画派》，海报，1897 年。"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-theodore-heine",
+      "candidate_id": "thomas-theodore-heine-person",
+      "type": "person",
+      "title": "汤姆斯·西奥多·黑恩",
+      "name_en": "Thomas Theodore Heine",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L400、L406",
+      "location": "第12章，`## 出版物设计和印刷`第六段",
+      "sentence_summary": "《同步画派》联合创办人与背后主要人物，图画和促销海报批评从中产阶级、贵族到军人。",
+      "description_zh": "源文记「《同步画派》联合创办人汤姆斯·西奥多·黑恩（Thomas Theodore Heine, 1867—1948年）是杂志背后的主要人物，他的图画和促销海报批评从中产阶级和贵族阶级到军人的所有人」。[S1，L400、L406]",
+      "description_en": "Thomas Theodore Heine (1867–1948), co-founder and main figure behind Simplicissimus, whose drawings and posters criticized middle class, nobility and military.",
+      "source_context": "《同步画派》的核心人物；与出版商阿尔伯特·兰根为合伙人。",
+      "gaps": "源文未给具体作品名；创办语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `simplicissimus`、`albert-langen` 互指；创办语义归关系层，不建 creator 字段。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Thomas Theodore Heine",
+          "span": "L400",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Thomas Theodore Heine, 1867—1948年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1867—1948年",
+          "span": "L400",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1867—1948年"
+        },
+        {
+          "name": "occupation",
+          "value": "画家、海报设计师",
+          "span": "L400",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "他的图画和促销海报批评"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《同步画派》联合创办人与背后主要人物",
+          "span": "L400",
+          "claim": "源文给出贡献；创办语义归关系层。",
+          "scope": "source_claim",
+          "quote": "《同步画派》联合创办人汤姆斯·西奥多·黑恩"
+        },
+        {
+          "name": "critiques",
+          "value": "他的图画和促销海报批评从中产阶级和贵族阶级到军人的所有人",
+          "span": "L400",
+          "claim": "源文给出批评对象。",
+          "scope": "source_claim",
+          "quote": "他的图画和促销海报批评从中产阶级和贵族阶级到军人的所有人"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给具体作品名",
+          "span": "L400",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "汤姆斯·西奥多·黑恩"
+        }
+      ]
+    },
+    {
+      "slug": "albert-langen",
+      "candidate_id": "albert-langen-person",
+      "type": "person",
+      "title": "阿尔伯特·兰根",
+      "name_en": "Albert Langen",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L400",
+      "location": "第12章，`## 出版物设计和印刷`第六段",
+      "sentence_summary": "《同步画派》黑恩的合伙人、出版商，后来成为包豪斯书籍的发行人。",
+      "description_zh": "源文记「他的合伙人是出版商阿尔伯特·兰根（Albert Langen, 1869—1909年），后来成为包豪斯书籍的发行人」。[S1，L400]",
+      "description_en": "Albert Langen (1869–1909), publisher and partner of Heine on Simplicissimus, later publisher of Bauhaus books.",
+      "source_context": "《同步画派》的出版商；与包豪斯书籍相衔接。",
+      "gaps": "源文未给其出版的其他书目与包豪斯合作细节。",
+      "confidence": "high",
+      "relations_note": "与 `simplicissimus`、`thomas-theodore-heine` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Albert Langen",
+          "span": "L400",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Albert Langen, 1869—1909年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1869—1909年",
+          "span": "L400",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1869—1909年"
+        },
+        {
+          "name": "occupation",
+          "value": "出版商",
+          "span": "L400",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "出版商"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《同步画派》黑恩的合伙人；后来成为包豪斯书籍的发行人",
+          "span": "L400",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "他的合伙人是出版商阿尔伯特·兰根（Albert Langen, 1869—1909年），后来成为包豪斯书籍的发行人"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给其出版的其他书目与包豪斯合作细节",
+          "span": "L400",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "阿尔伯特·兰根"
+        }
+      ]
+    },
+    {
+      "slug": "olaf-gulbransson",
+      "candidate_id": "olaf-gulbransson-person",
+      "type": "person",
+      "title": "奥乐夫·古尔布朗森",
+      "name_en": "Olaf Gulbrannson",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L400",
+      "location": "第12章，`## 出版物设计和印刷`第六段",
+      "sentence_summary": "为《同步画派》绘图的艺术家之一，源文给生卒年 1873—1958。",
+      "description_zh": "源文作「奥乐夫·古尔布朗森（Olaf Gulbrannson, 1873—1958年）」，列于为《同步画派》绘图的艺术家之中；拼写照录，不代改。[S1，L400]",
+      "description_en": "Olaf Gulbrannson (1873–1958), one of the artists who drew for Simplicissimus.",
+      "source_context": "《同步画派》四位绘图艺术家之一。",
+      "gaps": "源文仅列名与生卒年，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `simplicissimus` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Olaf Gulbrannson",
+          "span": "L400",
+          "claim": "源文括注原名，拼写照录。",
+          "scope": "entity_identity_only",
+          "quote": "Olaf Gulbrannson, 1873—1958年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1873—1958年",
+          "span": "L400",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1873—1958年"
+        },
+        {
+          "name": "occupation",
+          "value": "《同步画派》绘图艺术家",
+          "span": "L400",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "其他为《同步画派》绘图的艺术家包括"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名与生卒年，未给具体作品",
+          "span": "L400",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "奥乐夫·古尔布朗森"
+        }
+      ]
+    },
+    {
+      "slug": "josef-sattler",
+      "candidate_id": "josef-sattler-person",
+      "type": "person",
+      "title": "约瑟夫·斯 卡特勒",
+      "name_en": "Josef Sattler",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L400",
+      "location": "第12章，`## 出版物设计和印刷`第六段",
+      "sentence_summary": "为《同步画派》绘图的艺术家之一，源文给生卒年 1867—1931；中文名中有版面空格。",
+      "description_zh": "源文作「约瑟夫·斯 卡特勒(Josef Sattler, 1867—1931年)」，中文名「斯 卡特勒」中有版面空格，照录不代补。[S1，L400]",
+      "description_en": "Josef Sattler (1867–1931), one of the artists who drew for Simplicissimus; the Chinese rendering contains a line-break space in the source.",
+      "source_context": "《同步画派》四位绘图艺术家之一。",
+      "gaps": "源文仅列名与生卒年，未给具体作品；中文名有版面空格。",
+      "confidence": "medium",
+      "relations_note": "与 `simplicissimus` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Josef Sattler, 1867—1931年",
+          "span": "L400",
+          "claim": "源文括注原名，含版面空格的写法照录。",
+          "scope": "entity_identity_only",
+          "quote": "约瑟夫·斯 卡特勒(Josef Sattler, 1867—1931年)"
+        },
+        {
+          "name": "birth_death",
+          "value": "1867—1931年",
+          "span": "L400",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1867—1931年"
+        },
+        {
+          "name": "occupation",
+          "value": "《同步画派》绘图艺术家",
+          "span": "L400",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "其他为《同步画派》绘图的艺术家包括"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名与生卒年；中文名「斯 卡特勒」有版面空格，照录不代补",
+          "span": "L400",
+          "claim": "编辑处置说明：版面空格。",
+          "scope": "source_claim",
+          "quote": "约瑟夫·斯 卡特勒"
+        }
+      ]
+    },
+    {
+      "slug": "emil-preetorius",
+      "candidate_id": "emil-preetorius-person",
+      "type": "person",
+      "title": "埃米尔·普利特留斯",
+      "name_en": "Emil Preetorius",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L400",
+      "location": "第12章，`## 出版物设计和印刷`第六段",
+      "sentence_summary": "为《同步画派》绘图的艺术家之一，源文给生卒年 1883—1973。",
+      "description_zh": "源文作「埃米尔·普利特留斯（Emil Preetorius, 1883—1973年）」，列于为《同步画派》绘图的艺术家之中。[S1，L400]",
+      "description_en": "Emil Preetorius (1883–1973), one of the artists who drew for Simplicissimus.",
+      "source_context": "《同步画派》四位绘图艺术家之一。",
+      "gaps": "源文仅列名与生卒年，未给具体作品。",
+      "confidence": "medium",
+      "relations_note": "与 `simplicissimus` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Emil Preetorius",
+          "span": "L400",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Emil Preetorius, 1883—1973年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1883—1973年",
+          "span": "L400",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1883—1973年"
+        },
+        {
+          "name": "occupation",
+          "value": "《同步画派》绘图艺术家",
+          "span": "L400",
+          "claim": "源文给出身份。",
+          "scope": "source_claim",
+          "quote": "其他为《同步画派》绘图的艺术家包括"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅列名与生卒年，未给具体作品",
+          "span": "L400",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "埃米尔·普利特留斯"
+        }
+      ]
+    }
+  ]
+}

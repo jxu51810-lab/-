@@ -1,0 +1,1393 @@
+{
+  "batch": "ch12-c",
+  "cards": [
+    {
+      "slug": "siegfried-bing",
+      "candidate_id": "siegfried-bing-person",
+      "type": "person",
+      "title": "希格菲尔德·宾",
+      "name_en": "Siegfried Bing",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L7、L133、L135、L137、L139、L141、L143、L145、L663",
+      "location": "第12章，跨简介／巴黎／平面艺术／美国诸段（本批一次写全）",
+      "sentence_summary": "德国艺术品商人、日本艺术品进口商；1888 年发行《风雅日本》，1894 年赴美考察，1895 年以「新艺术」命名巴黎商店使该术语广泛传播。",
+      "description_zh": "源文 L7 作「德国艺术品商人希格弗里德·宾（Siegfried Bing）」，说 1895 年他「将它作为他在巴黎的一家门店的名字，他在这里出售绘画、雕塑、家具和其他装饰品」；L133 作「希格菲尔德·宾（Siegfried Bing, 1838—1905年）」，补其家世与《风雅日本》；L135 记 1894 年法国政府派其赴美研究应用艺术、次年出版《美国的艺术文化》；L137 记 1895 年开店「称之为『新艺术』（L'Art Nouveau）」，并指出「奥克塔·毛斯（Octave Maus）」与宾自己此前已用过该术语；L139 记其经麦耶-格拉非知悉德国新艺术、1896 年拜访凡·德·维尔德；L141 记其有选择地推销艺术与手工艺运动并展出美欧海报；L143 记其展览的世界主义遭法国印刷厂批评、1898 年建设计工作室；L145 记工作室三位首席设计师；L663 记 1903 年应斯迪克里之邀作新艺术辩论最后陈述、并宣布对美国艺术的信念。同章两名（希格弗里德／希格菲尔德）并列保留。[S1，L7、L133、L135、L137、L141、L143、L663]",
+      "description_en": "Siegfried Bing (1838–1905), German art dealer and importer of Japanese art, launched Le Japon Artistique in 1888, toured America for the French government in 1894, and named his Paris shop L'Art Nouveau in 1895, which spread the term widely.",
+      "source_context": "本章术语史与巴黎段的组织者，串起亚洲艺术输入、美国考察、商店、工作室与批评。",
+      "gaps": "源文未给出生地、赴德学习细节、家族企业名、商店地址与 1905 年后的情况；L137 的「奥克塔·毛斯」与 A 批两译并存，未说明三者同指。",
+      "confidence": "high",
+      "relations_note": "与 `art-nouveau`（A 批）、`lart-nouveau-shop`、`le-japon-artistique`、`la-culture-artistique-en-amerique`、`louis-comfort-tiffany`、`julius-meier-graefe`、`henry-van-de-velde`（B 批）、`georges-lemmen`（B 批）在文字中互指。「开店铺／发行杂志／派赴考察／吸收主题」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Siegfried Bing",
+          "span": "L7",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Siegfried Bing"
+        },
+        {
+          "name": "aliases",
+          "value": "希格弗里德·宾（L7）／希格菲尔德·宾（L133、L663），同章两名并存",
+          "span": "L7",
+          "claim": "源文两处译名不同，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "希格弗里德·宾"
+        },
+        {
+          "name": "birth_death",
+          "value": "1838—1905年",
+          "span": "L133",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1838—1905年"
+        },
+        {
+          "name": "occupation",
+          "value": "德国艺术品商人；后成为成功的日本艺术品进口商",
+          "span": "L133",
+          "claim": "源文给出身份转变。",
+          "scope": "basic_fact",
+          "quote": "在巴黎，新艺术最强有力的推动者是德国艺术品商人希格菲尔德·宾"
+        },
+        {
+          "name": "domain",
+          "value": "新艺术的推动、亚洲艺术输入、应用艺术价值的主张",
+          "span": "L133",
+          "claim": "源文给出其活动领域。",
+          "scope": "source_claim",
+          "quote": "通过在巴黎和国外的一系列展览，宾试图建立亚洲艺术与欧洲艺术之间的联系"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1888 年发行《风雅日本》；1894 年赴美研究应用艺术；1895 年以「新艺术」命名巴黎商店，使该术语广泛传播",
+          "span": "L7",
+          "claim": "源文给出术语传播的关键行为（其余行见 claim 与 zh）。",
+          "scope": "source_claim",
+          "quote": "该名词首次获得广泛传播是在1895年，当时，德国艺术品商人希格弗里德·宾（Siegfried Bing）将它作为他在巴黎的一家门店的名字"
+        },
+        {
+          "name": "business_practice",
+          "value": "在德国学习后加入家族在法国的分支企业（业务为从亚洲进口艺术品）；1898 年建起设计家具和装饰艺术的工作室",
+          "span": "L133",
+          "claim": "源文给出其经营脉络。",
+          "scope": "source_claim",
+          "quote": "在德国学习之后，宾加入了其家族在法国的分支企业，公司业务是从亚洲进口艺术品"
+        },
+        {
+          "name": "key_publications",
+          "value": "《风雅日本》（Le Japon Artistique，1888 年）；《美国的艺术文化》（La Culture Artistique en Amerique，1895 年出版）",
+          "span": "L133",
+          "claim": "源文点名两种出版物。",
+          "scope": "basic_fact",
+          "quote": "1888年他发行了一本名为《风雅日本》（Le Japon Artistique）的杂志"
+        },
+        {
+          "name": "critiques",
+          "value": "反对传统中法国把纯艺术放在应用艺术之上的等级分层，主张提升应用艺术的艺术价值",
+          "span": "L133",
+          "claim": "源文给出其批评立场。",
+          "scope": "source_claim",
+          "quote": "他反对传统中法国对艺术进行等级分层的观点，即把纯艺术放在应用艺术之上"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "要求法国忘记对过去的迷恋；1903 年应斯迪克里之邀就新艺术辩论作最后陈述，宣布「美国……是未来艺术最闪耀花朵的注定土壤」",
+          "span": "L135",
+          "claim": "源文给出其主张与晚年立场。",
+          "scope": "interpretive_claim",
+          "quote": "宾称赞了美国人在工业艺术领域中的创新，要求法国忘记对过去的迷恋"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "「新艺术之家」商店（L'Art Nouveau）及其设计工作室",
+          "span": "L137",
+          "claim": "源文点名其店铺。",
+          "scope": "basic_fact",
+          "quote": "宾将他对一种新装饰艺术的想法付诸实践于他1895年所开的店铺"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文 L137 另作「奥克塔·毛斯（Octave Maus）」，与 A 批「奥克特瓦·慕斯／奥克托瓦·麦斯」同指，未说明，不代改",
+          "span": "L137",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "尽管比利时的奥克塔·毛斯（Octave Maus）和宾自己已经在他们之前的写作中使用了该术语"
+        }
+      ]
+    },
+    {
+      "slug": "lart-nouveau-shop",
+      "candidate_id": "lart-nouveau-shop-institution",
+      "type": "institution",
+      "title": "「新艺术之家」商店",
+      "name_en": "L'Art Nouveau",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L7、L137、L141、L143、L145、L147、L219、L663、L665",
+      "location": "第12章，跨简介／巴黎／平面艺术／美国诸段（本批一次写全）",
+      "sentence_summary": "宾 1895 年在巴黎开设的商店，使「新艺术」一词广泛传播；1898 年附设工作室，1900 年巴黎博览会设展厅。",
+      "description_zh": "源文 L7 记宾 1895 年把「新艺术运动」（Art Nouveau）用作「他在巴黎的一家门店的名字，他在这里出售绘画、雕塑、家具和其他装饰品」；L137 记「宾将他对一种新装饰艺术的想法付诸实践于他1895年所开的店铺，他称之为『新艺术』（L'Art Nouveau）」，并说术语与商店的结合导致该词广泛应用。L141 记其展出蒂芙尼等美欧设计师的装饰物与海报（威尔·布拉德利、比亚兹莱、麦金托什、玛格丽特·麦克唐纳）。L143 记「宾最初展览中的多样性在『新艺术之家』（L'Art Nouveau）的单一标题下被展现了出来」，并记 1898 年建工作室。L145 记三位首席设计师与「『新艺术之家』的特有主题」。L147 记 1900 年巴黎国际博览会上的「新艺术之家展厅」。L219 记 1895 年莱曼为开业作海报；L665 记 1895 年蒂芙尼的法夫赖尔玻璃在此展示。[S1，L7、L137、L141、L143、L147、L219、L665]",
+      "description_en": "L'Art Nouveau, the Paris shop Siegfried Bing opened in 1895, gave the term its wide currency; a design workshop was added in 1898 and a pavilion shown at the 1900 Paris exposition.",
+      "source_context": "本章术语史的实体落点，也是巴黎段设计师、展品与批评的汇集处。",
+      "gaps": "源文未给地址、面积、开张具体日期、资本与歇业年；「新艺术」与「新艺术之家」两称未作区分说明。",
+      "confidence": "high",
+      "relations_note": "与 `siegfried-bing`、`edouard-colonna`、`georges-de-feure`、`eugene-gaillard`、`louis-comfort-tiffany`、`georges-lemmen`（B 批）、`art-nouveau`（A 批）在文字中互指。「开设／展出／设展厅」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "L'Art Nouveau",
+          "span": "L137",
+          "claim": "源文括注原文名。",
+          "scope": "entity_identity_only",
+          "quote": "L'Art Nouveau"
+        },
+        {
+          "name": "name_zh",
+          "value": "「新艺术」（L137）／「新艺术之家」（L143）",
+          "span": "L143",
+          "claim": "源文两称并存。",
+          "scope": "entity_identity_only",
+          "quote": "“新艺术之家”（L'Art Nouveau）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1895年",
+          "span": "L137",
+          "claim": "源文给出开店年份。",
+          "scope": "basic_fact",
+          "quote": "他1895年所开的店铺"
+        },
+        {
+          "name": "institution_type",
+          "value": "门店／商店；1898 年起附设设计家具和装饰艺术的工作室",
+          "span": "L7",
+          "claim": "源文给出性质与后续扩展。",
+          "scope": "basic_fact",
+          "quote": "将它作为他在巴黎的一家门店的名字"
+        },
+        {
+          "name": "functions",
+          "value": "出售绘画、雕塑、家具和其他装饰品；展示欧洲和美国设计师的装饰物、海报；1900 年巴黎国际博览会设「新艺术之家展厅」",
+          "span": "L7",
+          "claim": "源文给出经营内容（其余行见 claim 与 zh）。",
+          "scope": "source_claim",
+          "quote": "他在这里出售绘画、雕塑、家具和其他装饰品"
+        },
+        {
+          "name": "products",
+          "value": "地毯、纺织品、挂毯和陶瓷（1898 年工作室门类）；家具",
+          "span": "L143",
+          "claim": "源文列举工作室门类。",
+          "scope": "basic_fact",
+          "quote": "门类包括地毯、纺织品、挂毯和陶瓷"
+        },
+        {
+          "name": "associated_persons",
+          "value": "凡·德·维尔德（1896 年受邀设计房间）、卡拉那、德·弗赫、盖拉德、蒂芙尼、乔治·莱曼",
+          "span": "L145",
+          "claim": "源文点名首席设计师（其余见 claim 与 zh）。",
+          "scope": "source_claim",
+          "quote": "宾工作室中的三位首席设计师是曾在纽约为蒂芙尼工作的爱多尔德·卡拉那"
+        },
+        {
+          "name": "historical_context",
+          "value": "宾展览中的世界主义遭到法国印刷厂相当多的批评，海外批评家的评价要好得多",
+          "span": "L143",
+          "claim": "源文给出接受史。",
+          "scope": "interpretive_claim",
+          "quote": "宾的展览中的世界主义遭到了来自法国印刷厂相当多的批评"
+        },
+        {
+          "name": "academic_significance",
+          "value": "该词汇与商店的结合导致了对于这个词汇广泛的应用；其展览的多样性也显示把该术语与一种特定风格相联系是如何困难",
+          "span": "L137",
+          "claim": "源文给出术语史意义。",
+          "scope": "interpretive_claim",
+          "quote": "这个词汇与宾的商店的结合导致了对于这个词汇广泛的应用"
+        }
+      ]
+    },
+    {
+      "slug": "le-japon-artistique",
+      "candidate_id": "le-japon-artistique-publication",
+      "type": "publication",
+      "title": "《风雅日本》",
+      "name_en": "Le Japon Artistique",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L133",
+      "location": "第12章，`## 巴黎`第一段",
+      "sentence_summary": "宾 1888 年发行的杂志，把日本艺术介绍给法国的广大公众。",
+      "description_zh": "源文写「随后，他成为一名成功的日本艺术品进口商，1888年他发行了一本名为《风雅日本》（Le Japon Artistique）的杂志，把日本艺术介绍给法国的广大公众」。本章仅此一处，未给刊期、停刊年、语种与出版地。[S1，L133]",
+      "description_en": "Le Japon Artistique, a magazine launched by Siegfried Bing in 1888, introduced Japanese art to a broad French public.",
+      "source_context": "作为「亚洲艺术与欧洲艺术之间联系」的具体媒介，服务于宾的推动者形象。",
+      "gaps": "源文未给刊期、停刊年、语种、出版地、编辑与期数。",
+      "confidence": "medium",
+      "relations_note": "与 `siegfried-bing` 在文字中互指。1888 年「发行」谓词表无对应项，不硬凑边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Le Japon Artistique",
+          "span": "L133",
+          "claim": "源文括注原文题名。",
+          "scope": "entity_identity_only",
+          "quote": "Le Japon Artistique"
+        },
+        {
+          "name": "year",
+          "value": "1888年",
+          "span": "L133",
+          "claim": "源文给出发行年。",
+          "scope": "basic_fact",
+          "quote": "1888年他发行了一本名为《风雅日本》"
+        },
+        {
+          "name": "publication_type",
+          "value": "杂志",
+          "span": "L133",
+          "claim": "源文称其为杂志。",
+          "scope": "basic_fact",
+          "quote": "的杂志"
+        },
+        {
+          "name": "contents",
+          "value": "把日本艺术介绍给法国的广大公众",
+          "span": "L133",
+          "claim": "源文给出办刊内容。",
+          "scope": "source_claim",
+          "quote": "把日本艺术介绍给法国的广大公众"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "本章仅 L133 一处，无刊期、停刊年、语种、出版地与编辑",
+          "span": "L133",
+          "claim": "源文信息边界。",
+          "scope": "bibliographic_fact",
+          "quote": "《风雅日本》（Le Japon Artistique）"
+        }
+      ]
+    },
+    {
+      "slug": "la-culture-artistique-en-amerique",
+      "candidate_id": "la-culture-artistique-en-amerique-publication",
+      "type": "publication",
+      "title": "《美国的艺术文化》",
+      "name_en": "La Culture Artistique en Amerique",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L135",
+      "location": "第12章，`## 巴黎`第二段",
+      "sentence_summary": "宾 1894 年受法国政府派遣赴美研究应用艺术后所写的报告，次年出版；称赞美国工业艺术创新。",
+      "description_zh": "源文写「1894年，法国政府派遣宾去美国研究应用艺术，他的题为《美国的艺术文化》（La Culture Artistique en Amerique）的报告在随后一年得以出版。宾称赞了美国人在工业艺术领域中的创新，要求法国忘记对过去的迷恋」，并引其原话：「为什么不努力地去如同具有创造性的天赋一般，赋予早期艺术以生命，而不是继续再现更早期艺术的形式呢？」本章仅此一处，未给出版社与页数。[S1，L135]",
+      "description_en": "La Culture Artistique en Amerique, Bing's report on applied art in the United States, was published the year after his 1894 government mission; it praised American innovation and urged France to abandon its obsession with the past.",
+      "source_context": "作为宾「美国—欧洲」判断的文本依据，并引出蒂芙尼的发现。",
+      "gaps": "源文未给出版社、页数、原文语种版本与中译本；出版年只写「随后一年」，不代推具体年份。",
+      "confidence": "medium",
+      "relations_note": "与 `siegfried-bing`、`louis-comfort-tiffany` 在文字中互指；`author` 属 CC-01 受监视字段，内容层不写。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "La Culture Artistique en Amerique",
+          "span": "L135",
+          "claim": "源文括注原文题名。",
+          "scope": "entity_identity_only",
+          "quote": "La Culture Artistique en Amerique"
+        },
+        {
+          "name": "year",
+          "value": "1894 年赴美考察，报告「在随后一年」出版（源文未给明确出版年）",
+          "span": "L135",
+          "claim": "源文给考察年与相对出版时间，不代推。",
+          "scope": "basic_fact",
+          "quote": "1894年，法国政府派遣宾去美国研究应用艺术"
+        },
+        {
+          "name": "publication_type",
+          "value": "报告",
+          "span": "L135",
+          "claim": "源文称其为报告。",
+          "scope": "basic_fact",
+          "quote": "的报告在随后一年得以出版"
+        },
+        {
+          "name": "core_arguments",
+          "value": "称赞美国人在工业艺术领域中的创新，要求法国忘记对过去的迷恋",
+          "span": "L135",
+          "claim": "源文概述报告主张。",
+          "scope": "source_claim",
+          "quote": "宾称赞了美国人在工业艺术领域中的创新，要求法国忘记对过去的迷恋"
+        },
+        {
+          "name": "contents",
+          "value": "引其原话：「为什么不努力地去如同具有创造性的天赋一般，赋予早期艺术以生命，而不是继续再现更早期艺术的形式呢？」",
+          "span": "L135",
+          "claim": "源文直接引语。",
+          "scope": "source_claim",
+          "quote": "为什么不努力地去如同具有创造性的天赋一般，赋予早期艺术以生命，而不是继续再现更早期艺术的形式呢？"
+        },
+        {
+          "name": "bibliographic_boundary",
+          "value": "本章仅 L135 一处，无出版社、页数与版本信息",
+          "span": "L135",
+          "claim": "源文信息边界。",
+          "scope": "bibliographic_fact",
+          "quote": "《美国的艺术文化》（La Culture Artistique en Amerique）"
+        }
+      ]
+    },
+    {
+      "slug": "louis-comfort-tiffany",
+      "candidate_id": "louis-comfort-tiffany-person",
+      "type": "person",
+      "title": "路易斯·康福特·蒂芙尼",
+      "name_en": "Louis Comfort Tiffany",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L135、L141、L663、L665",
+      "location": "第12章，跨巴黎／美国两段（本批一次写全）",
+      "sentence_summary": "美国画家出身的装饰艺术企业家；1881 年获发光玻璃专利，创法夫赖尔玻璃，其产品经宾的商店进入欧洲。",
+      "description_zh": "源文 L135 记宾在美国「发现了路易斯·康福特·蒂芙尼（Louis Comfort Tiffany）的工作室，此后，他在欧洲推销蒂芙尼的灯具、花瓶以及其他装饰品」；L141 记凡·德·维尔德的室内「被大量来自于欧洲和美国设计师的装饰物所包围，包括蒂芙尼」；L663 作「装饰艺术企业家路易斯·康福特·蒂芙尼（Louis Comfort Tiffany, 1843—1933年）」，记宾 1903 年认可其美国人身份；L665 详记其从画家转为室内装饰师、19 世纪 70 年代生产彩绘玻璃、1881 年获「发光玻璃」专利、1893 年哥伦比亚世纪博览会后创「法夫赖尔玻璃」（favrile glass）、1895 年在宾店展示、1900 年工作室的产品线、以及「很接近于『艺术与手工艺』的以合理的价格将美丽的物品带给中产阶级公众的目标」。L665 另记雇员克拉拉·德里斯科尔与历史学者马丁·埃德尔伯格。[S1，L135、L663、L665]",
+      "description_en": "Louis Comfort Tiffany (1843–1933), American painter turned decorative-arts entrepreneur, patented 'favrile glass' in 1881, created Favrile blown glass after the 1893 Columbian Exposition, and reached Europe through Bing's shop.",
+      "source_context": "美国段的中心人物，也是宾「美国希望」判断的实证；与欧洲新艺术的市场链相连。",
+      "gaps": "源文未给出出生地、教育、公司全名与组织结构；「发光玻璃」专利号、法夫赖尔玻璃工艺细节未给。",
+      "confidence": "high",
+      "relations_note": "与 `siegfried-bing`、`lart-nouveau-shop`、`clara-driscoll`（I 批）、`favrile-glass`（I 批）在文字中互指。「获得专利／命名产品／推销」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Louis Comfort Tiffany",
+          "span": "L663",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Louis Comfort Tiffany"
+        },
+        {
+          "name": "birth_death",
+          "value": "1843—1933年",
+          "span": "L663",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1843—1933年"
+        },
+        {
+          "name": "occupation",
+          "value": "画家出身的室内装饰师；装饰艺术企业家",
+          "span": "L663",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "装饰艺术企业家路易斯·康福特·蒂芙尼"
+        },
+        {
+          "name": "major_contributions",
+          "value": "19 世纪 70 年代生产彩绘玻璃设计；1881 年获「发光玻璃」专利；1893 年后创「法夫赖尔玻璃」吹制产品",
+          "span": "L665",
+          "claim": "源文给出技术脉络。",
+          "scope": "source_claim",
+          "quote": "1881年，他获得了一项被称作是发光玻璃的专门技术专利"
+        },
+        {
+          "name": "business_practice",
+          "value": "先通过自己的公司（Louis C. Tiffany）与相关艺术家做室内装饰师；到 1900 年工作室生产灯和铜件、铁制品、搪瓷、陶瓷和珠宝",
+          "span": "L665",
+          "claim": "源文给出经营与产品线。",
+          "scope": "source_claim",
+          "quote": "到1900年，在欧洲大获成功之后，蒂芙尼的工作室生产灯和铜件、铁制品、搪瓷、陶瓷和珠宝"
+        },
+        {
+          "name": "critiques",
+          "value": "很接近于「艺术与手工艺」以合理的价格将美丽的物品带给中产阶级公众的目标",
+          "span": "L665",
+          "claim": "源文给出评价。",
+          "scope": "interpretive_claim",
+          "quote": "他很接近于“艺术与手工艺”的以合理的价格将美丽的物品带给中产阶级公众的目标"
+        },
+        {
+          "name": "representative_works",
+          "value": "法夫赖尔玻璃花瓶、蝴蝶设计釉彩盒子、铅釉玻璃灯罩台灯、蜻蜓灯（由克拉拉·德里斯科尔设计）",
+          "span": "L665",
+          "claim": "源文列举产品。",
+          "scope": "source_claim",
+          "quote": "这在他的花型法夫赖尔玻璃花瓶、有着蝴蝶设计的釉彩盒子和有着铅釉的法夫赖尔玻璃灯罩的色彩丰富的台灯上体现得很明显"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "源文点名的共事者与研究者：克拉拉·德里斯科尔（1887 年起为其工作，组织玻璃切割工作室）；历史学者马丁·埃德尔伯格",
+          "span": "L665",
+          "claim": "按 person 注册字段归位（`associated_persons` 是 institution 专属字段，不用）。",
+          "scope": "source_claim",
+          "quote": "设计师克拉拉·德里斯科尔（Clara Driscoll, 1861—1944年），1887年起开始为蒂芙尼工作"
+        },
+        {
+          "name": "domain",
+          "value": "彩绘与吹制玻璃、灯具、金属制品、搪瓷、陶瓷、珠宝",
+          "span": "L665",
+          "claim": "源文给出媒介范围。",
+          "scope": "source_claim",
+          "quote": "蒂芙尼试图为中产阶级家庭设计制作系列物品，包括金属墨水台、烛台、盒子、镇纸和其他小饰品"
+        }
+      ]
+    },
+    {
+      "slug": "julius-meier-graefe",
+      "candidate_id": "julius-meier-graefe-person",
+      "type": "person",
+      "title": "朱尔斯·麦耶-格拉非",
+      "name_en": "Julius Meier-Graefe",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L139、L141、L160、L219、L227、L334、L415、L417、L439",
+      "location": "第12章，跨巴黎／平面艺术／德国诸段（本批一次写全）",
+      "sentence_summary": "出生于匈牙利的艺术批评家；《潘》创建人之一，创办《装饰艺术》，成立「现代之家」零售店与家具工作室。",
+      "description_zh": "源文 L139 作「出生于匈牙利，1895年来到巴黎的艺术批评家朱尔斯·麦耶-格拉非（Julius Meier-Graefe, 1867—1935年）」，记宾经其知悉德国新艺术、1896 年二人同访凡·德·维尔德（该处作「梅耶-格拉非」）；L160 记其「成立了一个家具工作室作为他零售店的一部分——『现代之家』（La Maison Moderne）」；L219 作「麦耶·格拉非」；L227 作「朱尔斯·麦耶－格拉非」，记其把格拉谢特字体用于《现代之家》出版物并在 1900 年巴黎世界博览会展出；L334 记其为《潘》「创建人之一」，面世不久后去巴黎；L415 记 1897 年与宾在德累斯顿展示凡·德·维尔德家具；L417 记同年在慕尼黑开办《装饰艺术》（Dekorative Kunst）并发表宾的三部分文章；L439 记科赫同年创办《德国艺术与装饰》。同章四种写法（麦耶-格拉非／梅耶-格拉非／麦耶·格拉非／麦耶－格拉非）并列保留。[S1，L139、L160、L219、L227、L334、L417]",
+      "description_en": "Julius Meier-Graefe (1867–1935), Hungarian-born art critic, co-founded Pan, launched Dekorative Kunst in Munich and established the La Maison Moderne retail shop with its furniture workshop.",
+      "source_context": "连接巴黎与德国新艺术的批评家／出版人，也是「现代之家」与《装饰艺术》的组织者。",
+      "gaps": "源文未给出出生地、教育、著作全目与卒年细节；《潘》与《装饰艺术》的编辑部、刊期未给。",
+      "confidence": "high",
+      "relations_note": "与 `siegfried-bing`、`la-maison-moderne`、`pan`（F 批）、`dekorative-kunst`（F 批）、`grasset-type`（D 批）在文字中互指。「创办杂志／成立工作室」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Julius Meier-Graefe",
+          "span": "L139",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Julius Meier-Graefe"
+        },
+        {
+          "name": "aliases",
+          "value": "麦耶-格拉非（L139）／梅耶-格拉非（L139、L415）／麦耶·格拉非（L219）／朱尔斯·麦耶－格拉非（L227），同章四种写法并存",
+          "span": "L139",
+          "claim": "源文写法不一，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "朱尔斯·麦耶-格拉非"
+        },
+        {
+          "name": "birth_death",
+          "value": "1867—1935年",
+          "span": "L139",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1867—1935年"
+        },
+        {
+          "name": "nationality",
+          "value": "出生于匈牙利，1895 年来到巴黎",
+          "span": "L139",
+          "claim": "源文给出出身与迁居。",
+          "scope": "basic_fact",
+          "quote": "出生于匈牙利，1895年来到巴黎的艺术批评家"
+        },
+        {
+          "name": "occupation",
+          "value": "艺术批评家；杂志创办人、零售店主",
+          "span": "L139",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "的艺术批评家朱尔斯·麦耶-格拉非"
+        },
+        {
+          "name": "major_contributions",
+          "value": "《潘》创建人之一；1897 年在慕尼黑开办《装饰艺术》；成立「现代之家」零售店与家具工作室",
+          "span": "L334",
+          "claim": "源文给出其出版与经营（其余行见 claim 与 zh）。",
+          "scope": "source_claim",
+          "quote": "创建人之一是艺术批评家朱尔斯·麦耶-格拉非，他在杂志面世不久后去了巴黎"
+        },
+        {
+          "name": "business_practice",
+          "value": "把格拉谢特字体吸收后用在《现代之家》的出版物中，并在 1900 年巴黎世界博览会上广泛展出",
+          "span": "L227",
+          "claim": "源文给出字体推广行为。",
+          "scope": "source_claim",
+          "quote": "朱尔斯·麦耶－格拉非把这种字体予以吸收后用在《现代之家》的出版物中"
+        },
+        {
+          "name": "critiques",
+          "value": "在《装饰艺术》里发表宾含有三个主要部分的文章，该文为「一种冷静的美学」建立基础",
+          "span": "L417",
+          "claim": "源文给出其编辑判断的作用。",
+          "scope": "interpretive_claim",
+          "quote": "在这份杂志里，麦耶-格拉非发表了由宾所写的一篇含有三个主要部分的文章"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "「现代之家」、《潘》、《装饰艺术》、宾的「新艺术之家」",
+          "span": "L160",
+          "claim": "源文点名其零售店（其余见 claim 与 zh）。",
+          "scope": "basic_fact",
+          "quote": "麦耶-格拉非也成立了一个家具工作室作为他零售店的一部分——“现代之家”（La Maison Moderne）"
+        }
+      ]
+    },
+    {
+      "slug": "edouard-colonna",
+      "candidate_id": "edouard-colonna-person",
+      "type": "person",
+      "title": "爱多尔德·卡拉那",
+      "name_en": "Edouard Colonna",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L145、L147、L153",
+      "location": "第12章，`## 巴黎`第四、五段",
+      "sentence_summary": "宾工作室三位首席设计师之一，曾在纽约为蒂芙尼工作；除家具外设计首饰、玻璃器、纺织品、陶瓷和彩绘玻璃。",
+      "description_zh": "源文写「宾工作室中的三位首席设计师是曾在纽约为蒂芙尼工作的爱多尔德·卡拉那（Edouard Colonna, 1862—1948年）」；「卡拉那和德·弗赫除家具之外还设计首饰、玻璃器、纺织品、陶瓷和彩绘玻璃」；并引其语「源自比利时人（凡·德·维尔德）的很有特色的弧线被宾吸收当作『新艺术之家』的特有主题」。L147 记三位设计师为 1900 年博览会新艺术之家展厅设计餐厅、起居室和沙龙家具；L153 图注作「爱多尔德·卡拉那，绘图室，1900 年」。[S1，L145、L147、L153]",
+      "description_en": "Edouard Colonna (1862–1948), one of Bing's three chief designers and formerly employed by Tiffany in New York, designed jewellery, glass, textiles, ceramics and stained glass besides furniture.",
+      "source_context": "「新艺术之家」工作室的首席设计师之一，也是宾吸收凡·德·维尔德弧线的见证人。",
+      "gaps": "源文未给出出生地、教育、在蒂芙尼的任职年份与作品图录。",
+      "confidence": "medium",
+      "relations_note": "与 `lart-nouveau-shop`、`siegfried-bing`、`georges-de-feure`、`eugene-gaillard`、`henry-van-de-velde`（B 批）在文字中互指。创作关系由关系层处理。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Edouard Colonna",
+          "span": "L145",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Edouard Colonna"
+        },
+        {
+          "name": "birth_death",
+          "value": "1862—1948年",
+          "span": "L145",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1862—1948年"
+        },
+        {
+          "name": "occupation",
+          "value": "宾工作室三位首席设计师之一；曾在纽约为蒂芙尼工作",
+          "span": "L145",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "宾工作室中的三位首席设计师是曾在纽约为蒂芙尼工作的爱多尔德·卡拉那"
+        },
+        {
+          "name": "major_contributions",
+          "value": "除家具外还设计首饰、玻璃器、纺织品、陶瓷和彩绘玻璃；为 1900 年博览会新艺术之家展厅设计家具",
+          "span": "L145",
+          "claim": "源文给出设计门类。",
+          "scope": "source_claim",
+          "quote": "卡拉那和德·弗赫除家具之外还设计首饰、玻璃器、纺织品、陶瓷和彩绘玻璃"
+        },
+        {
+          "name": "critiques",
+          "value": "称「源自比利时人（凡·德·维尔德）的很有特色的弧线被宾吸收当作『新艺术之家』的特有主题」",
+          "span": "L145",
+          "claim": "源文引其判断。",
+          "scope": "source_claim",
+          "quote": "源自比利时人（凡·德·维尔德）的很有特色的弧线被宾吸收当作‘新艺术之家’的特有主题"
+        },
+        {
+          "name": "representative_works",
+          "value": "1900 年绘图室（图 12.07 图注）",
+          "span": "L153",
+          "claim": "图注点名其作品与年份。",
+          "scope": "basic_fact",
+          "quote": "爱多尔德·卡拉那，绘图室，1900 年"
+        }
+      ]
+    },
+    {
+      "slug": "georges-de-feure",
+      "candidate_id": "georges-de-feure-person",
+      "type": "person",
+      "title": "乔治·德·弗赫",
+      "name_en": "Georges de Feure",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L145、L147、L172、L221",
+      "location": "第12章，跨巴黎／平面艺术两段（本批一次写全）",
+      "sentence_summary": "曾到巴黎学艺的荷兰画家，宾工作室三位首席设计师之一；兼设计海报与平面作品。",
+      "description_zh": "源文 L145 写「乔治·德·弗赫(Georges de Feure, 1868—1928年），他是一位曾到巴黎学习艺术的荷兰画家」，并记其「除家具之外还设计首饰、玻璃器、纺织品、陶瓷和彩绘玻璃，德·弗赫也设计海报和其他平面作品」；L147 记其「为宾展厅中的起居室设计的有着丝绸罩垫的沙发」；L172 图注作「乔治·德·弗赫，沙龙套装家具，1900 年」；L221 记其「在朱尔斯·谢雷特（Jules Chéret）的指导下学习设计海报，受到了尤金·格拉谢特（Eugène Grasset）和奥博利·比亚兹莱（Aubrey Beardsley）作品的影响」。[S1，L145、L147、L172、L221]",
+      "description_en": "Georges de Feure (1868–1928), a Dutch painter trained in Paris and one of Bing's three chief designers, also designed posters and graphic work under the influence of Chéret, Grasset and Beardsley.",
+      "source_context": "宾工作室中跨家具与平面艺术的设计师，也是法国平面艺术段的影响链一环。",
+      "gaps": "源文未给出出生地、教育细节与完整作品表；图 12.08 只有图注与版权信息。",
+      "confidence": "medium",
+      "relations_note": "与 `lart-nouveau-shop`、`eugene-grasset`（D 批）、`jules-cheret`（ch9）、`aubrey-beardsley`（ch10）在文字中互指。创作关系由关系层处理。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Georges de Feure",
+          "span": "L145",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Georges de Feure"
+        },
+        {
+          "name": "birth_death",
+          "value": "1868—1928年",
+          "span": "L145",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1868—1928年"
+        },
+        {
+          "name": "nationality",
+          "value": "荷兰画家，曾到巴黎学习艺术",
+          "span": "L145",
+          "claim": "源文给出出身。",
+          "scope": "basic_fact",
+          "quote": "他是一位曾到巴黎学习艺术的荷兰画家"
+        },
+        {
+          "name": "occupation",
+          "value": "宾工作室三位首席设计师之一；海报设计师和书籍插图师",
+          "span": "L221",
+          "claim": "源文给出双重身份。",
+          "scope": "basic_fact",
+          "quote": "为宾生产家具的乔治·德·弗赫（Georges de Feure）也是一位海报设计师和书籍插图 师"
+        },
+        {
+          "name": "major_contributions",
+          "value": "除家具外设计首饰、玻璃器、纺织品、陶瓷、彩绘玻璃、海报和其他平面作品",
+          "span": "L145",
+          "claim": "源文给出设计门类。",
+          "scope": "source_claim",
+          "quote": "德·弗赫也设计海报和其他平面作品"
+        },
+        {
+          "name": "influenced_by",
+          "value": "在朱尔斯·谢雷特指导下学习设计海报，受尤金·格拉谢特与奥博利·比亚兹莱作品影响",
+          "span": "L221",
+          "claim": "源文给出师承与影响。",
+          "scope": "interpretive_claim",
+          "quote": "他在朱尔斯·谢雷特（Jules Chéret）的指导下学习设计海报，受到了尤金·格拉谢特（Eugène Grasset）和奥博利·比亚兹莱（Aubrey Beardsley）作品的影响"
+        },
+        {
+          "name": "representative_works",
+          "value": "宾展厅起居室带丝绸罩垫的沙发；沙龙套装家具（1900 年，图 12.08）",
+          "span": "L147",
+          "claim": "源文点名其家具。",
+          "scope": "basic_fact",
+          "quote": "德·弗赫为宾展厅中的起居室设计的有着丝绸罩垫的沙发"
+        }
+      ]
+    },
+    {
+      "slug": "eugene-gaillard",
+      "candidate_id": "eugene-gaillard-person",
+      "type": "person",
+      "title": "欧仁·盖拉德",
+      "name_en": "Eugène Gaillard",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L145、L147",
+      "location": "第12章，`## 巴黎`第四、五段",
+      "sentence_summary": "法国家具制造商，宾工作室三位首席设计师之一；只关注家具，突出功能与材料的严格关系。",
+      "description_zh": "源文写「欧仁·盖拉德（Eugène Gaillard, 1862—1933年），他是法国的一名家具制造商。……盖拉德只关注于家具，突出功能和材料之间的严格关系，这表现了他对历史主义风格的厌恶」；L147 记三位设计师为 1900 年博览会新艺术之家展厅设计餐厅、起居室和沙龙家具。[S1，L145、L147]",
+      "description_en": "Eugène Gaillard (1862–1933), French furniture manufacturer and one of Bing's three chief designers, concentrated solely on furniture and stressed a strict relation between function and material.",
+      "source_context": "宾工作室中「反历史主义、重功能」的一端，与卡拉那、德·弗赫的多样门类形成对照。",
+      "gaps": "源文未给出出生地、教育、工厂名与作品图录。",
+      "confidence": "medium",
+      "relations_note": "与 `lart-nouveau-shop`、`edouard-colonna`、`georges-de-feure` 在文字中互指。创作关系由关系层处理。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Eugène Gaillard",
+          "span": "L145",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Eugène Gaillard"
+        },
+        {
+          "name": "birth_death",
+          "value": "1862—1933年",
+          "span": "L145",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1862—1933年"
+        },
+        {
+          "name": "occupation",
+          "value": "法国的一名家具制造商；宾工作室三位首席设计师之一",
+          "span": "L145",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "他是法国的一名家具制造商"
+        },
+        {
+          "name": "critiques",
+          "value": "只关注于家具，突出功能和材料之间的严格关系，这表现了他对历史主义风格的厌恶",
+          "span": "L145",
+          "claim": "源文给出设计立场。",
+          "scope": "interpretive_claim",
+          "quote": "盖拉德只关注于家具，突出功能和材料之间的严格关系，这表现了他对历史主义风格的厌恶"
+        },
+        {
+          "name": "domain",
+          "value": "家具",
+          "span": "L145",
+          "claim": "源文限定其领域。",
+          "scope": "source_claim",
+          "quote": "盖拉德只关注于家具"
+        },
+        {
+          "name": "research_boundary",
+          "value": "本章仅 L145、L147 两处点名，生平与作品不可考",
+          "span": "L145",
+          "claim": "源文信息边界。",
+          "scope": "source_claim",
+          "quote": "欧仁·盖拉德（Eugène Gaillard, 1862—1933年）"
+        }
+      ]
+    },
+    {
+      "slug": "la-maison-moderne",
+      "candidate_id": "la-maison-moderne-institution",
+      "type": "institution",
+      "title": "「现代之家」",
+      "name_en": "La Maison Moderne",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L160、L219、L227、L459",
+      "location": "第12章，跨巴黎／平面艺术／奥地利诸段（本批一次写全）",
+      "sentence_summary": "麦耶-格拉非的零售店及附设家具工作室；外观由凡·德·维尔德用抽象线形风格设计。",
+      "description_zh": "源文 L160 记「循着宾和慕尼黑联合工作室（United Workshops）的先例，麦耶-格拉非也成立了一个家具工作室作为他零售店的一部分——『现代之家』（La Maison Moderne），其外观是由亨利·凡·德·维尔德用他的抽象线形风格所设计的」；L219 记奥拉茨为其创作海报；L227 记麦耶－格拉非把格拉谢特字体「用在《现代之家》的出版物中，并在 1900 年的巴黎世界博览会上进行了广泛的展出」；L459 记 1900 年秋第八届分离派展览的展品「包括来自于麦耶-格拉非以巴黎为基础的商店『现代之家』（La Maison Moderne）的物品」。[S1，L160、L219、L227、L459]",
+      "description_en": "La Maison Moderne, Julius Meier-Graefe's Paris retail shop with an attached furniture workshop, had its exterior designed by Van de Velde in his abstract linear style; its goods appeared in the eighth Vienna Secession exhibition in 1900.",
+      "source_context": "与宾的「新艺术之家」并列的巴黎另一推广装置，并连到维也纳分离派展。",
+      "gaps": "源文未给地址、开张年、资本、歇业年与商品清单；《现代之家》出版物是否即同名刊物未说明。",
+      "confidence": "high",
+      "relations_note": "与 `julius-meier-graefe`、`henry-van-de-velde`（B 批）、`grasset-type`（D 批）、`emmanuel-orazi`（D 批）在文字中互指。「成立工作室／设计外观」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "La Maison Moderne",
+          "span": "L160",
+          "claim": "源文括注原文名。",
+          "scope": "entity_identity_only",
+          "quote": "La Maison Moderne"
+        },
+        {
+          "name": "name_zh",
+          "value": "「现代之家」",
+          "span": "L160",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "“现代之家”（La Maison Moderne）"
+        },
+        {
+          "name": "institution_type",
+          "value": "零售店及其附设的家具工作室",
+          "span": "L160",
+          "claim": "源文给出性质。",
+          "scope": "basic_fact",
+          "quote": "成立了一个家具工作室作为他零售店的一部分"
+        },
+        {
+          "name": "functions",
+          "value": "经销装饰艺术品与出版物；其物品曾参展 1900 年秋第八届维也纳分离派展览",
+          "span": "L459",
+          "claim": "源文给出其展出流通（其余见 claim 与 zh）。",
+          "scope": "source_claim",
+          "quote": "这次展品包括来自于麦耶-格拉非以巴黎为基础的商店“现代之家”（La Maison Moderne）的物品"
+        },
+        {
+          "name": "associated_persons",
+          "value": "朱尔斯·麦耶-格拉非（创办者）；亨利·凡·德·维尔德（外观设计）；哀默努尔·奥拉茨（海报）",
+          "span": "L160",
+          "claim": "源文点名相关人物。",
+          "scope": "source_claim",
+          "quote": "其外观是由亨利·凡·德·维尔德用他的抽象线形风格所设计的"
+        },
+        {
+          "name": "associated_publications",
+          "value": "《现代之家》出版物（L227，使用格拉谢特字体）",
+          "span": "L227",
+          "claim": "源文点名其出版物。",
+          "scope": "basic_fact",
+          "quote": "朱尔斯·麦耶－格拉非把这种字体予以吸收后用在《现代之家》的出版物中"
+        },
+        {
+          "name": "historical_context",
+          "value": "循着宾和慕尼黑联合工作室（United Workshops）的先例而设",
+          "span": "L160",
+          "claim": "源文给出成立契机。",
+          "scope": "interpretive_claim",
+          "quote": "循着宾和慕尼黑联合工作室（United Workshops）的先例"
+        }
+      ]
+    },
+    {
+      "slug": "les-six",
+      "candidate_id": "les-six-institution",
+      "type": "institution",
+      "title": "「六人集团」",
+      "name_en": "Les Six",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L160",
+      "location": "第12章，`## 巴黎`第六段",
+      "sentence_summary": "以有机线条为风格设计家具的巴黎组织；源文点名察平特、普罗米特、塞尔莫斯汉三位成员。",
+      "description_zh": "源文写「另一个以有机线条为风格设计家具的组织是『六人集团』（Les Six），它包括亚历山大·察平特（Alexandre Charpentier, 1856—1919年）、查尔斯·普罗米特（Charles Plumet, 1861—1928年）和托尼·塞尔莫斯汉（Tony Selmersheim, 1871—1971年）」。本章仅此一处，未给成立年、章程与其余三位成员。[S1，L160]",
+      "description_en": "Les Six, a Paris organisation designing furniture in an organic-linear style, is said to include Alexandre Charpentier, Charles Plumet and Tony Selmersheim.",
+      "source_context": "与「现代之家」并列，作为巴黎家具设计中「有机线条」的另一组织。",
+      "gaps": "源文未给成立年、其余三位成员、展览记录与解散年；「六人」与仅列三人的差额未说明。",
+      "confidence": "low",
+      "relations_note": "与 `alexandre-charpentier`、`charles-plumet`、`tony-selmersheim` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Les Six",
+          "span": "L160",
+          "claim": "源文括注原文名。",
+          "scope": "entity_identity_only",
+          "quote": "Les Six"
+        },
+        {
+          "name": "name_zh",
+          "value": "「六人集团」",
+          "span": "L160",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "“六人集团”（Les Six）"
+        },
+        {
+          "name": "institution_type",
+          "value": "以有机线条为风格设计家具的组织",
+          "span": "L160",
+          "claim": "源文给出性质。",
+          "scope": "basic_fact",
+          "quote": "另一个以有机线条为风格设计家具的组织是“六人集团”"
+        },
+        {
+          "name": "associated_persons",
+          "value": "亚历山大·察平特、查尔斯·普罗米特、托尼·塞尔莫斯汉",
+          "span": "L160",
+          "claim": "源文点名三位成员。",
+          "scope": "basic_fact",
+          "quote": "它包括亚历山大·察平特（Alexandre Charpentier, 1856—1919年）"
+        }
+      ]
+    },
+    {
+      "slug": "alexandre-charpentier",
+      "candidate_id": "alexandre-charpentier-person",
+      "type": "person",
+      "title": "亚历山大·察平特",
+      "name_en": "Alexandre Charpentier",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L160",
+      "location": "第12章，`## 巴黎`第六段",
+      "sentence_summary": "「六人集团」成员之一（1856—1919）。",
+      "description_zh": "源文在 L160 把「亚历山大·察平特（Alexandre Charpentier, 1856—1919年）」列为「六人集团」成员。本章仅此一处，未给职业、生平与作品。[S1，L160]",
+      "description_en": "Alexandre Charpentier (1856–1919) is named as a member of Les Six.",
+      "source_context": "作为「六人集团」三名被点名成员之一。",
+      "gaps": "源文未给职业、出生地、代表作与加入年份。",
+      "confidence": "low",
+      "relations_note": "与 `les-six` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Alexandre Charpentier",
+          "span": "L160",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Alexandre Charpentier"
+        },
+        {
+          "name": "birth_death",
+          "value": "1856—1919年",
+          "span": "L160",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1856—1919年"
+        },
+        {
+          "name": "occupation",
+          "value": "「六人集团」成员",
+          "span": "L160",
+          "claim": "源文以列举方式给出身份。",
+          "scope": "basic_fact",
+          "quote": "它包括亚历山大·察平特（Alexandre Charpentier, 1856—1919年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "本章仅 L160 一处点名，生平与作品不可考",
+          "span": "L160",
+          "claim": "源文信息边界。",
+          "scope": "source_claim",
+          "quote": "亚历山大·察平特（Alexandre Charpentier, 1856—1919年）"
+        }
+      ]
+    },
+    {
+      "slug": "charles-plumet",
+      "candidate_id": "charles-plumet-person",
+      "type": "person",
+      "title": "查尔斯·普罗米特",
+      "name_en": "Charles Plumet",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L160",
+      "location": "第12章，`## 巴黎`第六段",
+      "sentence_summary": "「六人集团」成员之一（1861—1928）。",
+      "description_zh": "源文在 L160 把「查尔斯·普罗米特（Charles Plumet, 1861—1928年）」列为「六人集团」成员。本章仅此一处，未给职业、生平与作品。[S1，L160]",
+      "description_en": "Charles Plumet (1861–1928) is named as a member of Les Six.",
+      "source_context": "作为「六人集团」三名被点名成员之一。",
+      "gaps": "源文未给职业、出生地、代表作与加入年份。",
+      "confidence": "low",
+      "relations_note": "与 `les-six` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Charles Plumet",
+          "span": "L160",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Charles Plumet"
+        },
+        {
+          "name": "birth_death",
+          "value": "1861—1928年",
+          "span": "L160",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1861—1928年"
+        },
+        {
+          "name": "occupation",
+          "value": "「六人集团」成员",
+          "span": "L160",
+          "claim": "源文以列举方式给出身份。",
+          "scope": "basic_fact",
+          "quote": "查尔斯·普罗米特（Charles Plumet, 1861—1928年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "本章仅 L160 一处点名，生平与作品不可考",
+          "span": "L160",
+          "claim": "源文信息边界。",
+          "scope": "source_claim",
+          "quote": "查尔斯·普罗米特（Charles Plumet, 1861—1928年）"
+        }
+      ]
+    },
+    {
+      "slug": "tony-selmersheim",
+      "candidate_id": "tony-selmersheim-person",
+      "type": "person",
+      "title": "托尼·塞尔莫斯汉",
+      "name_en": "Tony Selmersheim",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L160",
+      "location": "第12章，`## 巴黎`第六段",
+      "sentence_summary": "「六人集团」成员之一（1871—1971）。",
+      "description_zh": "源文在 L160 把「托尼·塞尔莫斯汉（Tony Selmersheim, 1871—1971年）」列为「六人集团」成员。本章仅此一处，未给职业、生平与作品。[S1，L160]",
+      "description_en": "Tony Selmersheim (1871–1971) is named as a member of Les Six.",
+      "source_context": "作为「六人集团」三名被点名成员之一。",
+      "gaps": "源文未给职业、出生地、代表作与加入年份。",
+      "confidence": "low",
+      "relations_note": "与 `les-six` 在文字中互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Tony Selmersheim",
+          "span": "L160",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Tony Selmersheim"
+        },
+        {
+          "name": "birth_death",
+          "value": "1871—1971年",
+          "span": "L160",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1871—1971年"
+        },
+        {
+          "name": "occupation",
+          "value": "「六人集团」成员",
+          "span": "L160",
+          "claim": "源文以列举方式给出身份。",
+          "scope": "basic_fact",
+          "quote": "托尼·塞尔莫斯汉（Tony Selmersheim, 1871—1971年）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "本章仅 L160 一处点名，生平与作品不可考",
+          "span": "L160",
+          "claim": "源文信息边界。",
+          "scope": "source_claim",
+          "quote": "托尼·塞尔莫斯汉（Tony Selmersheim, 1871—1971年）"
+        }
+      ]
+    },
+    {
+      "slug": "hector-guimard",
+      "candidate_id": "hector-guimard-person",
+      "type": "person",
+      "title": "赫克托·吉玛德",
+      "name_en": "Hector Guimard",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L25、L48、L160、L162、L164、L166、L183、L198、L200、L229",
+      "location": "第12章，跨简介／比利时／巴黎／平面艺术诸段（本批一次写全）",
+      "sentence_summary": "法国建筑师；1895 年结识霍塔后以鞭条线为主要装饰主题，设计贝郎榭公寓与巴黎地铁入口。",
+      "description_zh": "源文 L25 把「赫克多·吉玛德（Hector Guimard）」列为从历史主义根源提炼形式语言的建筑师之一；L48 记「或许正是法国建筑师赫克托·吉玛德（Hector Guimard）在19世纪90年代时在巴黎对霍塔的鞭形线的吸收，最终使霍塔的个人做法成为一种国际化新艺术风格的典型形象」，并引霍塔语「我舍弃了花和叶，而选择了茎」；L160 说「正是建筑师赫克托·吉玛德（Hector Guimard, 1867—1942年），无论如何，对鞭条线的运用最大程度地体现了法国家具及应用艺术中的新艺术风格」。L162 记 1895 年赴比利时结识霍塔、受维欧勒·勒·杜克影响、偏好「抽象自然主义」；L164 记 1895—1898 年贝郎榭公寓；L166 记 1900—1913 年巴黎地铁入口与超过 140 个出口；L183 图注作「赫克托·吉玛德地铁入口，巴黎巴特多分，1900 年」；L198 记其字体启迪大都会体；L200 评其地铁入口是「艺术原则应用于城市手工物品设计的早期范例」；L229 记其地铁指示牌与贝郎榭公寓海报字体「太怪异，以至于不能转化为铁铸字体」。同章两名（赫克多／赫克托）并列保留。[S1，L25、L48、L160、L162、L166、L200、L229]",
+      "description_en": "Hector Guimard (1867–1942), French architect, adopted Horta's whiplash line after meeting him in 1895, designed the Castel Béranger and the Paris Métro entrances (1900–1913), and developed an 'abstract naturalism'.",
+      "source_context": "法国段的核心人物，把比利时鞭形线转译为巴黎公共空间的视觉语言。",
+      "gaps": "源文未给出出生地、教育、合伙人、完整作品表与地铁合同细节；霍塔引语标「据说」，无出处。",
+      "confidence": "high",
+      "relations_note": "与 `victor-horta`（A 批）、`whiplash-line`（A 批）、`castel-beranger`、`paris-metro-entrances`、`metropolitaines-type`、`eugene-viollet-le-duc`（A 批）在文字中互指。创作关系由关系层处理；「结识／受其影响」谓词表无对应项。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Hector Guimard",
+          "span": "L160",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "Hector Guimard"
+        },
+        {
+          "name": "aliases",
+          "value": "赫克多·吉玛德（L25）／赫克托·吉玛德（L48、L160、L183），同章两名并存",
+          "span": "L25",
+          "claim": "源文两处译名不同，并列保留。",
+          "scope": "entity_identity_only",
+          "quote": "赫克多·吉玛德（Hector Guimard）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1867—1942年",
+          "span": "L160",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "1867—1942年"
+        },
+        {
+          "name": "occupation",
+          "value": "法国建筑师；兼设计家具及构成建筑一部分的所有装饰要素",
+          "span": "L160",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "正是建筑师赫克托·吉玛德（Hector Guimard, 1867—1942年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1895 年赴比利时结识霍塔后以鞭条线为主要装饰主题；设计 1895—1898 年贝郎榭公寓与 1900—1913 年巴黎地铁入口",
+          "span": "L162",
+          "claim": "源文给出形式来源（其余行见 claim 与 zh）。",
+          "scope": "source_claim",
+          "quote": "1895年在去比利时的旅途中，他结识了维克多·霍塔，这次相识被证实对于他将鞭条线用作主要装饰主题有着很重要的意 义"
+        },
+        {
+          "name": "critiques",
+          "value": "对鞭条线的运用最大程度地体现了法国家具及应用艺术中的新艺术风格",
+          "span": "L160",
+          "claim": "源文给出定位。",
+          "scope": "interpretive_claim",
+          "quote": "对鞭条线的运用最大程度地体现了法国家具及应用艺术中的新艺术风格"
+        },
+        {
+          "name": "influenced_by",
+          "value": "像霍塔一样受维欧勒·勒·杜克影响；霍塔的鞭形线被其在巴黎吸收",
+          "span": "L48",
+          "claim": "源文给出两条来源。",
+          "scope": "interpretive_claim",
+          "quote": "或许正是法国建筑师赫克托·吉玛德（Hector Guimard）在19世纪90年代时在巴黎对霍塔的鞭形线的吸收"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "偏好表达生命充沛活力而非模仿自然形式的「抽象自然主义」",
+          "span": "L162",
+          "claim": "源文给出其形式主张。",
+          "scope": "source_claim",
+          "quote": "但他偏好于采用一种表达着生命的充沛活力而不是模仿自然形式的“抽象自然主义”"
+        },
+        {
+          "name": "representative_works",
+          "value": "贝郎榭公寓、巴黎地铁入口、大都会（Métropolitan）标志的绿色曲线形字体、为推销贝郎榭公寓所作海报字体",
+          "span": "L166",
+          "claim": "源文列举其设计（其余行见 claim 与 zh）。",
+          "scope": "source_claim",
+          "quote": "同样值得注意的是吉玛德为大都会（Métropolitan）标志所设计的黄色背景上的绿色曲线形字体"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L229 记其地铁指示牌与贝郎榭公寓海报上的字体「太怪异，以至于不能转化为铁铸字体」，不代推其字体未被铸造之外的技术结论",
+          "span": "L229",
+          "claim": "源文信息边界。",
+          "scope": "source_claim",
+          "quote": "这些字体实在是太怪异，以至于不能转化为铁铸字体"
+        }
+      ]
+    },
+    {
+      "slug": "castel-beranger",
+      "candidate_id": "castel-beranger-work",
+      "type": "work",
+      "title": "贝郎榭公寓",
+      "name_en": "Castel Béranger",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L164、L229",
+      "location": "第12章，`## 巴黎`第七段；`## 平面艺术`（法国）第四段",
+      "sentence_summary": "吉玛德 1895—1898 年在巴黎设计的豪华公寓，从门、阳台到家具与铸铁喷泉均由其统一设计。",
+      "description_zh": "源文写「贝郎榭公寓，是吉玛德于1895年至1898年间在巴黎设计的豪华公寓，是他想要创造除建筑之外所有家具和一个项目中所有装饰元素的一个范例。砖石外观几乎没法创新，但吉玛德所增加的门和由弯曲的铁和铜线条所组成的阳台超越了宾在他工作室家具中对于鞭形线的更缓和融入。吉玛德对于作为一种设计构成部分的『生命活力』的更为肆意的使用，是在他为建筑庭院所创造的铸铁喷泉设计上。这个喷泉的抽象形式包含着看起来像是从它的边缘所溢出的水的元素」。L229 另记「为推销贝郎榭公寓所设计的海报上的字体」。源文未给原文名与地址，卡英文名按通行写法标注但不作源文字段值。[S1，L164、L229]",
+      "description_en": "The Castel Béranger, a luxury apartment block Guimard designed in Paris in 1895–98, exemplifies his aim of designing every piece of furniture and decorative element, including iron-and-copper balconies and an abstract cast-iron fountain.",
+      "source_context": "巴黎段「整体化设计」的实例，与霍塔塔塞尔公馆、凡·德·维尔德 Bloemenwerf 并置。",
+      "gaps": "源文未给原文名、地址、层数、委托人、造价与图版编号；海报字体的年代未给。",
+      "confidence": "medium",
+      "relations_note": "与 `hector-guimard` 在文字中互指。`creator` 属 CC-01 受监视字段，内容层不写；创作关系由关系层处理。",
+      "fields": [
+        {
+          "name": "date",
+          "value": "1895年至1898年间",
+          "span": "L164",
+          "claim": "源文给出设计区间。",
+          "scope": "basic_fact",
+          "quote": "是吉玛德于1895年至1898年间在巴黎设计的豪华公寓"
+        },
+        {
+          "name": "visual_features",
+          "value": "弯曲的铁和铜线条组成的阳台；建筑庭院里抽象形式的铸铁喷泉，其边缘似有水溢出",
+          "span": "L164",
+          "claim": "源文列举构件。",
+          "scope": "source_claim",
+          "quote": "吉玛德所增加的门和由弯曲的铁和铜线条所组成的阳台超越了宾在他工作室家具中对于鞭形线的更缓和融入"
+        },
+        {
+          "name": "design_analysis",
+          "value": "想要创造除建筑之外所有家具和一个项目中所有装饰元素的一个范例；砖石外观几乎没法创新",
+          "span": "L164",
+          "claim": "源文给出设计意图与外观评价。",
+          "scope": "source_claim",
+          "quote": "是他想要创造除建筑之外所有家具和一个项目中所有装饰元素的一个范例"
+        },
+        {
+          "name": "medium",
+          "value": "砖石外观；铁、铜线条；铸铁喷泉；家具（低调的边椅、梨木扶手椅及更大型家具）",
+          "span": "L164",
+          "claim": "源文给出材料与家具门类。",
+          "scope": "basic_fact",
+          "quote": "吉玛德为贝郎榭公寓和其他建筑设计的家具包括从低调的边椅和梨木扶手椅到更大型家具的各种样式"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L229 另记为推销该公寓所作海报的字体，属同一项目的另一件作品，不并入本卡",
+          "span": "L229",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "以及为推销贝郎榭公寓所设计的海报上的字体"
+        }
+      ]
+    },
+    {
+      "slug": "paris-metro-entrances",
+      "candidate_id": "paris-metro-entrances-work",
+      "type": "work",
+      "title": "巴黎地铁入口",
+      "name_en": "Paris Métro Entrances",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L166、L183、L198、L200",
+      "location": "第12章，`## 巴黎`第八段；`## 平面艺术`（法国）第五段",
+      "sentence_summary": "吉玛德为巴黎地铁公司设计的模块化预制入口，1900—1913 年间组合成超过 140 个出口。",
+      "description_zh": "源文写「使鞭形线在巴黎人中流行起来的是吉玛德为巴黎地铁公司（Paris Métro）设计的地铁入口，在1900年至1913年间，这些入口得以安装。他发展出一套用铸铁、瓷和玻璃制成的模块化预制构件系列，该系列被组合成超过140个不同的出口，安装在这座城市的不同地点。一些入口用铁和玻璃顶板覆盖，而其他的则只是看起来有着植物一样韧性的巨大铁制拱形茎（图12.09）」。L183 图注作「赫克托·吉玛德地铁入口，巴黎巴特多分，1900 年」；L198 记其字体「在车站与车站之间的表现很相似，但是又有着显而易见的改变」（该句跨 L166/L198 两行拼合）；L200 评其公共性。[S1，L166、L183、L198、L200]",
+      "description_en": "Guimard's Paris Métro entrances, installed 1900–1913 from modular cast-iron, porcelain and glass components, numbered over 140 exits and made the whiplash line popular in Paris.",
+      "source_context": "本章「艺术原则应用于城市手工物品设计」的核心例证，连到字体（大都会体）。",
+      "gaps": "源文未给全部站点名、构件图录、合同与造价；L166 行末「带入字体设计」与 L198 行首「中；」为跨行切裂，不代补。",
+      "confidence": "high",
+      "relations_note": "与 `hector-guimard`、`metropolitaines-type`、`berthier-and-durey` 在文字中互指。`creator` 属 CC-01 受监视字段，内容层不写；创作关系由关系层处理。",
+      "fields": [
+        {
+          "name": "date",
+          "value": "1900年至1913年间安装",
+          "span": "L166",
+          "claim": "源文给出安装区间。",
+          "scope": "basic_fact",
+          "quote": "在1900年至1913年间，这些入口得以安装"
+        },
+        {
+          "name": "material_medium",
+          "value": "铸铁、瓷和玻璃制成的模块化预制构件系列",
+          "span": "L166",
+          "claim": "源文给出材料。",
+          "scope": "basic_fact",
+          "quote": "他发展出一套用铸铁、瓷和玻璃制成的模块化预制构件系列"
+        },
+        {
+          "name": "format",
+          "value": "组合成超过140个不同的出口；部分用铁和玻璃顶板覆盖，部分为巨大铁制拱形茎",
+          "span": "L166",
+          "claim": "源文给出数量与形制。",
+          "scope": "source_claim",
+          "quote": "该系列被组合成超过140个不同的出口，安装在这座城市的不同地点"
+        },
+        {
+          "name": "visual_features",
+          "value": "看起来有着植物一样韧性的巨大铁制拱形茎；黄色背景上的绿色曲线形字体（大都会标志）",
+          "span": "L166",
+          "claim": "源文给出造型与字体。",
+          "scope": "source_claim",
+          "quote": "而其他的则只是看起来有着植物一样韧性的巨大铁制拱形茎"
+        },
+        {
+          "name": "academic_significance",
+          "value": "使鞭形线在巴黎人中流行起来；吉玛德的地铁入口是艺术原则应用于城市手工物品设计的早期范例；几乎遍及了欧洲的所有公共空间，是从有限收藏家受众转向广泛公共事业的稀有实例",
+          "span": "L166",
+          "claim": "源文给出影响判断（「早期范例」见 L200、「公共空间」见 L200，value 合并多处判读，引文取 L166 行内片段）。",
+          "scope": "interpretive_claim",
+          "quote": "使鞭形线在巴黎人中流行起来的是吉玛德为巴黎地铁公司（Paris Métro）设计的地铁入口"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "L166 行末「他没有将与这套元素相同的思路带入字体设计」与 L198 行首「中；」被版面切断，拼合后为完整句；L183 图注「巴黎巴特多分，1900 年」为其中一处实例",
+          "span": "L166",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "但他没有将与这套元素相同的思路带入字体设计"
+        }
+      ]
+    },
+    {
+      "slug": "metropolitaines-type",
+      "candidate_id": "metropolitaines-type-term",
+      "type": "term",
+      "title": "大都会体",
+      "name_en": "Metropolitaines",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L195、L198",
+      "location": "第12章，`## 平面艺术`（法国）第五段",
+      "sentence_summary": "贝尔蒂尔和杜雷公司 1905 年以吉玛德地铁字体为基础发布的大写字体。",
+      "description_zh": "源文 L198 写「吉玛德的字体启迪了巴黎字体铸造厂贝尔蒂尔和杜雷公司（Berthier and Durey），他们以此为基础，于1905年发布一种大写字体，被称作大都会体（Metropolitaines）（图12.10）」；L195 图注作「贝尔蒂尔和杜雷，大都会字体，1905 年」。L187—L193 为该字样张的字母与词例排字（A B C E D E F G H I J K L M / NERO·GERMANIA·ZOLA 等），属书影，不作独立小节。[S1，L195、L198]",
+      "description_en": "Metropolitaines, an uppercase typeface issued in 1905 by the Paris foundry Berthier and Durey, was based on Guimard's lettering for the Métropolitain sign.",
+      "source_context": "吉玛德字体从公共标识向铸造字体的转译，也是本章字样张书影的对象。",
+      "gaps": "源文未给字符集规模、字号、字重、设计者姓名与销售情况；「Metropolitaines」与图注「大都会字体」两称未说明。",
+      "confidence": "medium",
+      "relations_note": "与 `hector-guimard`、`paris-metro-entrances`、`berthier-and-durey` 在文字中互指。铸造／发布谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "大都会体（图注作「大都会字体」）",
+          "span": "L198",
+          "claim": "源文给出中文名。",
+          "scope": "entity_identity_only",
+          "quote": "被称作大都会体（Metropolitaines）"
+        },
+        {
+          "name": "term_original",
+          "value": "Metropolitaines",
+          "span": "L198",
+          "claim": "源文括注原文名。",
+          "scope": "entity_identity_only",
+          "quote": "Metropolitaines"
+        },
+        {
+          "name": "definition",
+          "value": "一种大写字体",
+          "span": "L198",
+          "claim": "源文给出字体类别。",
+          "scope": "basic_fact",
+          "quote": "于1905年发布一种大写字体"
+        },
+        {
+          "name": "proposed_period",
+          "value": "1905年",
+          "span": "L198",
+          "claim": "源文给出发布年。",
+          "scope": "basic_fact",
+          "quote": "于1905年发布一种大写字体"
+        },
+        {
+          "name": "theoretical_lineage",
+          "value": "以吉玛德的字体为基础，受其启迪",
+          "span": "L198",
+          "claim": "源文给出来源。",
+          "scope": "interpretive_claim",
+          "quote": "吉玛德的字体启迪了巴黎字体铸造厂贝尔蒂尔和杜雷公司（Berthier and Durey）"
+        },
+        {
+          "name": "examples",
+          "value": "L195 图注「贝尔蒂尔和杜雷，大都会字体，1905 年」；L187—L193 字样张排字",
+          "span": "L195",
+          "claim": "源文给出图注与字样张。",
+          "scope": "bibliographic_fact",
+          "quote": "贝尔蒂尔和杜雷，大都会字体，1905 年"
+        },
+        {
+          "name": "scope_note",
+          "value": "L187—L193 为字样张书影排字（含 1—99 数字序列与 NERO·GERMANIA·ZOLA 等词例），非正文小节，不据以推断字符集",
+          "span": "L187",
+          "claim": "编辑处置说明，避免把书影当内容。",
+          "scope": "source_claim",
+          "quote": "A B C E D E F G H I J K L M"
+        }
+      ]
+    },
+    {
+      "slug": "berthier-and-durey",
+      "candidate_id": "berthier-and-durey-institution",
+      "type": "institution",
+      "title": "贝尔蒂尔和杜雷公司",
+      "name_en": "Berthier and Durey",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L195、L198",
+      "location": "第12章，`## 平面艺术`（法国）第五段",
+      "sentence_summary": "巴黎字体铸造厂；1905 年以吉玛德字体为基础发布「大都会体」。",
+      "description_zh": "源文 L198 写「吉玛德的字体启迪了巴黎字体铸造厂贝尔蒂尔和杜雷公司（Berthier and Durey），他们以此为基础，于1905年发布一种大写字体，被称作大都会体（Metropolitaines）（图12.10）」；L195 图注作「贝尔蒂尔和杜雷，大都会字体，1905 年」。本章仅此一处，未给创办年、厂址与合伙人。[S1，L195、L198]",
+      "description_en": "Berthier and Durey, a Paris type foundry, issued the uppercase Metropolitaines in 1905 on the basis of Guimard's lettering.",
+      "source_context": "作为吉玛德字体商业化的机构端点。",
+      "gaps": "源文未给创办年、厂址、合伙人与其它字种；L195 图注的中文简称与 L198 全名并存。",
+      "confidence": "medium",
+      "relations_note": "与 `hector-guimard`、`metropolitaines-type`、`paris-metro-entrances` 在文字中互指。「发布字体」谓词表无对应项，登记为谓词缺口。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Berthier and Durey",
+          "span": "L198",
+          "claim": "源文括注原文名。",
+          "scope": "entity_identity_only",
+          "quote": "Berthier and Durey"
+        },
+        {
+          "name": "aliases",
+          "value": "贝尔蒂尔和杜雷公司（L198）／贝尔蒂尔和杜雷（L195 图注）",
+          "span": "L198",
+          "claim": "源文两称并存。",
+          "scope": "entity_identity_only",
+          "quote": "贝尔蒂尔和杜雷公司（Berthier and Durey）"
+        },
+        {
+          "name": "institution_type",
+          "value": "巴黎字体铸造厂",
+          "span": "L198",
+          "claim": "源文给出性质与地点。",
+          "scope": "basic_fact",
+          "quote": "巴黎字体铸造厂贝尔蒂尔和杜雷公司"
+        },
+        {
+          "name": "products",
+          "value": "1905 年发布的大写字体「大都会体」（Metropolitaines）",
+          "span": "L198",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "于1905年发布一种大写字体，被称作大都会体（Metropolitaines）"
+        },
+        {
+          "name": "historical_context",
+          "value": "以吉玛德为大都会标志设计的字体为基础",
+          "span": "L198",
+          "claim": "源文给出产品来源。",
+          "scope": "interpretive_claim",
+          "quote": "他们以此为基础，于1905年发布一种大写字体"
+        },
+        {
+          "name": "representative_holdings",
+          "value": "图 12.10 图注「大都会字体，1905 年」",
+          "span": "L195",
+          "claim": "图注给出图版信息。",
+          "scope": "bibliographic_fact",
+          "quote": "贝尔蒂尔和杜雷，大都会字体，1905 年"
+        }
+      ]
+    }
+  ]
+}

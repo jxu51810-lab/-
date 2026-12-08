@@ -1,0 +1,2529 @@
+# 证据行级判读（第6章批量 2026-12-05）
+
+evd-francis-bacon-001:
+  claim_ids: [claim-francis-bacon-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-francis-bacon-002:
+  claim_ids: [claim-francis-bacon-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概述其主张。"
+
+evd-francis-bacon-003:
+  claim_ids: [claim-francis-bacon-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其1620年著有该文。"
+
+evd-galileo-galilei-001:
+  claim_ids: [claim-galileo-galilei-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-galileo-galilei-002:
+  claim_ids: [claim-galileo-galilei-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概括其成名的两点。"
+
+evd-galileo-galilei-003:
+  claim_ids: [claim-galileo-galilei-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其比例问题的解法与推广。"
+
+evd-ramelli-diverse-machines-001:
+  claim_ids: [claim-ramelli-diverse-machines-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出出版年份。"
+
+evd-ramelli-diverse-machines-002:
+  claim_ids: [claim-ramelli-diverse-machines-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概括两书内容性质。"
+
+evd-zonca-theater-of-machines-001:
+  claim_ids: [claim-zonca-theater-of-machines-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出出版年份。"
+
+evd-zonca-theater-of-machines-002:
+  claim_ids: [claim-zonca-theater-of-machines-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文题名。"
+
+evd-william-petty-001:
+  claim_ids: [claim-william-petty-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-william-petty-002:
+  claim_ids: [claim-william-petty-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其劳动分工实践。"
+
+evd-william-petty-003:
+  claim_ids: [claim-william-petty-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出其历史定位。"
+
+evd-bottega-001:
+  claim_ids: [claim-bottega-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文界定工坊的生产范围。"
+
+evd-bottega-002:
+  claim_ids: [claim-bottega-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明工坊与行会的关系。"
+
+evd-bottega-003:
+  claim_ids: [claim-bottega-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明工坊接单与指导制造的双重角色。"
+
+evd-disegno-001:
+  claim_ids: [claim-disegno-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出意大利语原词。"
+
+evd-disegno-002:
+  claim_ids: [claim-disegno-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文引瓦萨里的界定。"
+
+evd-disegno-003:
+  claim_ids: [claim-disegno-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文并列另一种更宽的定义。"
+
+evd-giorgio-vasari-001:
+  claim_ids: [claim-giorgio-vasari-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-giorgio-vasari-002:
+  claim_ids: [claim-giorgio-vasari-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注其身份。"
+
+evd-leon-battista-alberti-001:
+  claim_ids: [claim-leon-battista-alberti-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-leon-battista-alberti-002:
+  claim_ids: [claim-leon-battista-alberti-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注身份。"
+
+evd-leon-battista-alberti-003:
+  claim_ids: [claim-leon-battista-alberti-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文转述其建筑主张。"
+
+evd-alberti-on-the-art-of-building-001:
+  claim_ids: [claim-alberti-on-the-art-of-building-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注英文题名。"
+
+evd-alberti-on-the-art-of-building-002:
+  claim_ids: [claim-alberti-on-the-art-of-building-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出出版年份与身后出版。"
+
+evd-alberti-on-the-art-of-building-003:
+  claim_ids: [claim-alberti-on-the-art-of-building-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文转述书中主张。"
+
+evd-francesco-de-hollanda-001:
+  claim_ids: [claim-francesco-de-hollanda-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-francesco-de-hollanda-002:
+  claim_ids: [claim-francesco-de-hollanda-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注三重身份。"
+
+evd-francesco-de-hollanda-003:
+  claim_ids: [claim-francesco-de-hollanda-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文转述其定义。"
+
+evd-andrea-del-verrocchio-001:
+  claim_ids: [claim-andrea-del-verrocchio-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-andrea-del-verrocchio-002:
+  claim_ids: [claim-andrea-del-verrocchio-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其学艺路径。"
+
+evd-andrea-del-verrocchio-003:
+  claim_ids: [claim-andrea-del-verrocchio-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列举其委托类型。"
+
+evd-verrocchio-lamp-001:
+  claim_ids: [claim-verrocchio-lamp-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "正文与图注给出略有差异的年代。"
+
+evd-verrocchio-lamp-002:
+  claim_ids: [claim-verrocchio-lamp-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出制造工序。"
+
+evd-leonardo-da-vinci-001:
+  claim_ids: [claim-leonardo-da-vinci-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-leonardo-da-vinci-002:
+  claim_ids: [claim-leonardo-da-vinci-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其学徒经历。"
+
+evd-leonardo-da-vinci-003:
+  claim_ids: [claim-leonardo-da-vinci-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出注册头衔。"
+
+evd-leonardo-da-vinci-004:
+  claim_ids: [claim-leonardo-da-vinci-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列举其在米兰的职能。"
+
+evd-cassone-001:
+  claim_ids: [claim-cassone-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出形制与用途。"
+
+evd-cassone-002:
+  claim_ids: [claim-cassone-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明装饰方式。"
+
+evd-cassone-003:
+  claim_ids: [claim-cassone-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出题材例证。"
+
+evd-murano-glass-001:
+  claim_ids: [claim-murano-glass-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出地点与行业地位。"
+
+evd-murano-glass-002:
+  claim_ids: [claim-murano-glass-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述其特色式样。"
+
+evd-venetian-arsenal-001:
+  claim_ids: [claim-venetian-arsenal-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出两座厂的时间。"
+
+evd-venetian-arsenal-002:
+  claim_ids: [claim-venetian-arsenal-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其职能。"
+
+evd-venetian-arsenal-003:
+  claim_ids: [claim-venetian-arsenal-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出规模与评价。"
+
+evd-caravel-001:
+  claim_ids: [claim-caravel-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文词形。"
+
+evd-caravel-002:
+  claim_ids: [claim-caravel-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述船型特征。"
+
+evd-caravel-003:
+  claim_ids: [claim-caravel-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出使用场景。"
+
+evd-carrack-001:
+  claim_ids: [claim-carrack-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文词形。"
+
+evd-carrack-002:
+  claim_ids: [claim-carrack-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述船型特征。"
+
+evd-carrack-003:
+  claim_ids: [claim-carrack-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出设计目的。"
+
+evd-henry-the-navigator-001:
+  claim_ids: [claim-henry-the-navigator-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注其身份。"
+
+evd-henry-the-navigator-002:
+  claim_ids: [claim-henry-the-navigator-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把船与他的探索相连。"
+
+evd-christopher-columbus-001:
+  claim_ids: [claim-christopher-columbus-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其航行结果。"
+
+evd-christopher-columbus-002:
+  claim_ids: [claim-christopher-columbus-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明资助关系。"
+
+evd-vargueno-001:
+  claim_ids: [claim-vargueno-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出形制与出现时间。"
+
+evd-vargueno-002:
+  claim_ids: [claim-vargueno-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明装饰技法与材料。"
+
+evd-sillon-frailero-001:
+  claim_ids: [claim-sillon-frailero-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其形制与材料。"
+
+evd-sillon-frailero-002:
+  claim_ids: [claim-sillon-frailero-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出西班牙语词形。"
+
+evd-dutch-east-india-company-001:
+  claim_ids: [claim-dutch-east-india-company-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出成立年份。"
+
+evd-dutch-east-india-company-002:
+  claim_ids: [claim-dutch-east-india-company-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其职能来源。"
+
+evd-dutch-east-india-company-003:
+  claim_ids: [claim-dutch-east-india-company-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出两项「第一」的判断（后者为「一些观点」）。"
+
+evd-fluitschip-001:
+  claim_ids: [claim-fluitschip-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出荷兰语词形。"
+
+evd-fluitschip-002:
+  claim_ids: [claim-fluitschip-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述船型特征。"
+
+evd-fluitschip-003:
+  claim_ids: [claim-fluitschip-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明用途与类比。"
+
+evd-francis-i-001:
+  claim_ids: [claim-francis-i-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出在位年。"
+
+evd-francis-i-002:
+  claim_ids: [claim-francis-i-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其赞助方式。"
+
+evd-francis-i-003:
+  claim_ids: [claim-francis-i-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其邀请达·芬奇。"
+
+evd-benvenuto-cellini-001:
+  claim_ids: [claim-benvenuto-cellini-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-benvenuto-cellini-002:
+  claim_ids: [claim-benvenuto-cellini-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明学艺与任职。"
+
+evd-benvenuto-cellini-003:
+  claim_ids: [claim-benvenuto-cellini-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其代表作。"
+
+evd-cellini-salt-cellar-001:
+  claim_ids: [claim-cellini-salt-cellar-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明材质。"
+
+evd-cellini-salt-cellar-002:
+  claim_ids: [claim-cellini-salt-cellar-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文详列图像构成。"
+
+evd-cellini-salt-cellar-003:
+  claim_ids: [claim-cellini-salt-cellar-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出评价。"
+
+evd-jean-baptiste-colbert-001:
+  claim_ids: [claim-jean-baptiste-colbert-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-jean-baptiste-colbert-002:
+  claim_ids: [claim-jean-baptiste-colbert-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注职位。"
+
+evd-jean-baptiste-colbert-003:
+  claim_ids: [claim-jean-baptiste-colbert-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列举其造船与贸易举措。"
+
+evd-jean-baptiste-colbert-004:
+  claim_ids: [claim-jean-baptiste-colbert-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其标准化与监管做法。"
+
+evd-gobelins-001:
+  claim_ids: [claim-gobelins-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出升格后的正式称号。"
+
+evd-gobelins-002:
+  claim_ids: [claim-gobelins-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明生产内容。"
+
+evd-gobelins-003:
+  claim_ids: [claim-gobelins-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出关键年份。"
+
+evd-charles-le-brun-001:
+  claim_ids: [claim-charles-le-brun-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-charles-le-brun-002:
+  claim_ids: [claim-charles-le-brun-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出头衔与年份。"
+
+evd-charles-le-brun-003:
+  claim_ids: [claim-charles-le-brun-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其管理职能。"
+
+evd-andre-charles-boulle-001:
+  claim_ids: [claim-andre-charles-boulle-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-andre-charles-boulle-002:
+  claim_ids: [claim-andre-charles-boulle-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其技艺与命名。"
+
+evd-andre-charles-boulle-003:
+  claim_ids: [claim-andre-charles-boulle-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其任命与产出。"
+
+evd-boulle-style-001:
+  claim_ids: [claim-boulle-style-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出两种拼写。"
+
+evd-boulle-style-002:
+  claim_ids: [claim-boulle-style-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明技法特征。"
+
+evd-boulle-style-003:
+  claim_ids: [claim-boulle-style-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出技艺来源与传播。"
+
+evd-english-east-india-company-001:
+  claim_ids: [claim-english-east-india-company-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出成立年份。"
+
+evd-english-east-india-company-002:
+  claim_ids: [claim-english-east-india-company-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明初期目标。"
+
+evd-english-east-india-company-003:
+  claim_ids: [claim-english-east-india-company-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出评价。"
+
+evd-nonesuch-chest-001:
+  claim_ids: [claim-nonesuch-chest-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文名。"
+
+evd-nonesuch-chest-002:
+  claim_ids: [claim-nonesuch-chest-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明装饰特征。"
+
+evd-nonesuch-chest-003:
+  claim_ids: [claim-nonesuch-chest-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出命名由来与生产来源。"
+
+evd-tallboy-001:
+  claim_ids: [claim-tallboy-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出两地称谓。"
+
+evd-tallboy-002:
+  claim_ids: [claim-tallboy-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明结构特征。"
+
+evd-gerrit-jensen-001:
+  claim_ids: [claim-gerrit-jensen-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出卒年与出生上限。"
+
+evd-gerrit-jensen-002:
+  claim_ids: [claim-gerrit-jensen-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其作品与技法。"
+
+evd-gerrit-jensen-003:
+  claim_ids: [claim-gerrit-jensen-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出称号与定位。"
+
+evd-johann-gutenberg-001:
+  claim_ids: [claim-johann-gutenberg-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-johann-gutenberg-002:
+  claim_ids: [claim-johann-gutenberg-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概述其发明。"
+
+evd-johann-gutenberg-003:
+  claim_ids: [claim-johann-gutenberg-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出其三点问题分解。"
+
+evd-metal-movable-type-001:
+  claim_ids: [claim-metal-movable-type-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述制模与铸字流程。"
+
+evd-metal-movable-type-002:
+  claim_ids: [claim-metal-movable-type-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出材料。"
+
+evd-metal-movable-type-003:
+  claim_ids: [claim-metal-movable-type-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明字体来源。"
+
+evd-peter-schoffer-001:
+  claim_ids: [claim-peter-schoffer-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年（跨 L181/L183 断行）。"
+
+evd-peter-schoffer-002:
+  claim_ids: [claim-peter-schoffer-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注其身份。"
+
+evd-peter-schoffer-003:
+  claim_ids: [claim-peter-schoffer-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其合伙印书。"
+
+evd-johann-fust-001:
+  claim_ids: [claim-johann-fust-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注其身份。"
+
+evd-johann-fust-002:
+  claim_ids: [claim-johann-fust-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其合伙印书与公司地位。"
+
+evd-gutenberg-bible-001:
+  claim_ids: [claim-gutenberg-bible-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出问世年份，印制期见 L189。"
+
+evd-gutenberg-bible-002:
+  claim_ids: [claim-gutenberg-bible-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出版式与页数。"
+
+evd-gutenberg-bible-003:
+  claim_ids: [claim-gutenberg-bible-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明字型构成与手工补充。"
+
+evd-intaglio-001:
+  claim_ids: [claim-intaglio-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出意大利语词形。"
+
+evd-intaglio-002:
+  claim_ids: [claim-intaglio-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述工序。"
+
+evd-intaglio-003:
+  claim_ids: [claim-intaglio-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出与凸版的分野。"
+
+evd-anton-koberger-001:
+  claim_ids: [claim-anton-koberger-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-anton-koberger-002:
+  claim_ids: [claim-anton-koberger-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出规模数据。"
+
+evd-nuremberg-chronicle-001:
+  claim_ids: [claim-nuremberg-chronicle-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出拉丁题名。"
+
+evd-nuremberg-chronicle-002:
+  claim_ids: [claim-nuremberg-chronicle-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出出版年。"
+
+evd-nuremberg-chronicle-003:
+  claim_ids: [claim-nuremberg-chronicle-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出插图规模与复用做法。"
+
+evd-nuremberg-chronicle-004:
+  claim_ids: [claim-nuremberg-chronicle-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概括内容。"
+
+evd-hartmann-schedel-001:
+  claim_ids: [claim-hartmann-schedel-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该书归于他。"
+
+evd-michael-wohlgemut-001:
+  claim_ids: [claim-michael-wohlgemut-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-michael-wohlgemut-002:
+  claim_ids: [claim-michael-wohlgemut-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注身份。"
+
+evd-michael-wohlgemut-003:
+  claim_ids: [claim-michael-wohlgemut-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其职责。"
+
+evd-martin-luther-001:
+  claim_ids: [claim-martin-luther-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注身份。"
+
+evd-martin-luther-002:
+  claim_ids: [claim-martin-luther-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其行动与年份。"
+
+evd-martin-luther-003:
+  claim_ids: [claim-martin-luther-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其对图像的态度。"
+
+evd-ninety-five-theses-001:
+  claim_ids: [claim-ninety-five-theses-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文题名。"
+
+evd-ninety-five-theses-002:
+  claim_ids: [claim-ninety-five-theses-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出年份。"
+
+evd-ninety-five-theses-003:
+  claim_ids: [claim-ninety-five-theses-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出传播效果。"
+
+evd-lucas-cranach-001:
+  claim_ids: [claim-lucas-cranach-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-lucas-cranach-002:
+  claim_ids: [claim-lucas-cranach-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注职位。"
+
+evd-lucas-cranach-003:
+  claim_ids: [claim-lucas-cranach-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其与路德的关系。"
+
+evd-lucas-cranach-004:
+  claim_ids: [claim-lucas-cranach-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明工坊构成。"
+
+evd-albrecht-durer-001:
+  claim_ids: [claim-albrecht-durer-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-albrecht-durer-002:
+  claim_ids: [claim-albrecht-durer-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列举其技术范围。"
+
+evd-albrecht-durer-003:
+  claim_ids: [claim-albrecht-durer-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其设计工作与理论。"
+
+evd-durer-underweysung-001:
+  claim_ids: [claim-durer-underweysung-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出年份。"
+
+evd-durer-underweysung-002:
+  claim_ids: [claim-durer-underweysung-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概述书中提出的两套体系。"
+
+evd-hans-holbein-001:
+  claim_ids: [claim-hans-holbein-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-hans-holbein-002:
+  claim_ids: [claim-hans-holbein-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其学艺与雇主。"
+
+evd-hans-holbein-003:
+  claim_ids: [claim-hans-holbein-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其设计贡献。"
+
+evd-dance-of-death-001:
+  claim_ids: [claim-dance-of-death-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文题名。"
+
+evd-dance-of-death-002:
+  claim_ids: [claim-dance-of-death-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其为木刻雕版作品。"
+
+evd-dance-of-death-003:
+  claim_ids: [claim-dance-of-death-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出影响评价。"
+
+evd-johann-froben-001:
+  claim_ids: [claim-johann-froben-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-johann-froben-002:
+  claim_ids: [claim-johann-froben-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注身份。"
+
+evd-johann-froben-003:
+  claim_ids: [claim-johann-froben-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其人际与继承关系。"
+
+evd-desiderius-erasmus-001:
+  claim_ids: [claim-desiderius-erasmus-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注身份。"
+
+evd-desiderius-erasmus-002:
+  claim_ids: [claim-desiderius-erasmus-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其与印刷商的关系。"
+
+evd-johann-oporinus-001:
+  claim_ids: [claim-johann-oporinus-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-johann-oporinus-002:
+  claim_ids: [claim-johann-oporinus-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其出版工作。"
+
+evd-erhard-ratdolt-001:
+  claim_ids: [claim-erhard-ratdolt-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-erhard-ratdolt-002:
+  claim_ids: [claim-erhard-ratdolt-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出两项首创（前者带「据说」）。"
+
+evd-erhard-ratdolt-003:
+  claim_ids: [claim-erhard-ratdolt-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其科学图解工作。"
+
+evd-albert-pfister-001:
+  claim_ids: [claim-albert-pfister-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-albert-pfister-002:
+  claim_ids: [claim-albert-pfister-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其尝试与影响。"
+
+evd-conrad-sweynheym-001:
+  claim_ids: [claim-conrad-sweynheym-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-conrad-sweynheym-002:
+  claim_ids: [claim-conrad-sweynheym-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其出身。"
+
+evd-conrad-sweynheym-003:
+  claim_ids: [claim-conrad-sweynheym-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其字体贡献。"
+
+evd-arnold-pannartz-001:
+  claim_ids: [claim-arnold-pannartz-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-arnold-pannartz-002:
+  claim_ids: [claim-arnold-pannartz-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注其出版方向。"
+
+evd-subiaco-monastery-001:
+  claim_ids: [claim-subiaco-monastery-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出位置。"
+
+evd-subiaco-monastery-002:
+  claim_ids: [claim-subiaco-monastery-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其印刷活动。"
+
+evd-roman-type-001:
+  claim_ids: [claim-roman-type-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其构成。"
+
+evd-roman-type-002:
+  claim_ids: [claim-roman-type-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明并用情况。"
+
+evd-antonio-sinibaldi-001:
+  claim_ids: [claim-antonio-sinibaldi-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-antonio-sinibaldi-002:
+  claim_ids: [claim-antonio-sinibaldi-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注身份与出身。"
+
+evd-gherardo-del-fora-001:
+  claim_ids: [claim-gherardo-del-fora-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-gherardo-del-fora-002:
+  claim_ids: [claim-gherardo-del-fora-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其代表作与年代。"
+
+evd-psalter-hymnal-001:
+  claim_ids: [claim-psalter-hymnal-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文题名。"
+
+evd-psalter-hymnal-002:
+  claim_ids: [claim-psalter-hymnal-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出年代。"
+
+evd-psalter-hymnal-003:
+  claim_ids: [claim-psalter-hymnal-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其产生语境。"
+
+evd-nicolas-jenson-001:
+  claim_ids: [claim-nicolas-jenson-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-nicolas-jenson-002:
+  claim_ids: [claim-nicolas-jenson-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其出身与转行。"
+
+evd-nicolas-jenson-003:
+  claim_ids: [claim-nicolas-jenson-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其字体成就。"
+
+evd-aldus-manutius-001:
+  claim_ids: [claim-aldus-manutius-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-aldus-manutius-002:
+  claim_ids: [claim-aldus-manutius-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注身份。"
+
+evd-aldus-manutius-003:
+  claim_ids: [claim-aldus-manutius-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其出版活动。"
+
+evd-aldus-manutius-004:
+  claim_ids: [claim-aldus-manutius-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出推测性判断。"
+
+evd-aldine-press-001:
+  claim_ids: [claim-aldine-press-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出成立年。"
+
+evd-aldine-press-002:
+  claim_ids: [claim-aldine-press-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明出版内容与徽记。"
+
+evd-francesco-griffo-001:
+  claim_ids: [claim-francesco-griffo-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-francesco-griffo-002:
+  claim_ids: [claim-francesco-griffo-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出首创判断。"
+
+evd-francesco-griffo-003:
+  claim_ids: [claim-francesco-griffo-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其罗马字体用途。"
+
+evd-italic-type-001:
+  claim_ids: [claim-italic-type-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其来源字体。"
+
+evd-italic-type-002:
+  claim_ids: [claim-italic-type-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其使用定位。"
+
+evd-hypnerotomachia-poliphili-001:
+  claim_ids: [claim-hypnerotomachia-poliphili-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出拉丁题名。"
+
+evd-hypnerotomachia-poliphili-002:
+  claim_ids: [claim-hypnerotomachia-poliphili-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概括内容。"
+
+evd-hypnerotomachia-poliphili-003:
+  claim_ids: [claim-hypnerotomachia-poliphili-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述版面特征。"
+
+evd-hypnerotomachia-poliphili-004:
+  claim_ids: [claim-hypnerotomachia-poliphili-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出设计史评价。"
+
+evd-henri-estienne-001:
+  claim_ids: [claim-henri-estienne-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-henri-estienne-002:
+  claim_ids: [claim-henri-estienne-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其设所与字体演变。"
+
+evd-geoffroy-tory-001:
+  claim_ids: [claim-geoffroy-tory-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-geoffroy-tory-002:
+  claim_ids: [claim-geoffroy-tory-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列举其多重身份。"
+
+evd-geoffroy-tory-003:
+  claim_ids: [claim-geoffroy-tory-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出任命与其推测性质。"
+
+evd-champ-fleury-001:
+  claim_ids: [claim-champ-fleury-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出年份。"
+
+evd-champ-fleury-002:
+  claim_ids: [claim-champ-fleury-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概括书中三项主张。"
+
+evd-champ-fleury-003:
+  claim_ids: [claim-champ-fleury-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出首创判断。"
+
+evd-claude-garamond-001:
+  claim_ids: [claim-claude-garamond-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年（跨 L540/L542 断行）。"
+
+evd-claude-garamond-002:
+  claim_ids: [claim-claude-garamond-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明师承。"
+
+evd-claude-garamond-003:
+  claim_ids: [claim-claude-garamond-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其主要字体工作。"
+
+evd-romain-du-roi-001:
+  claim_ids: [claim-romain-du-roi-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其设计规则。"
+
+evd-romain-du-roi-002:
+  claim_ids: [claim-romain-du-roi-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明设计者与刻模者。"
+
+evd-romain-du-roi-003:
+  claim_ids: [claim-romain-du-roi-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出时间与技术断裂。"
+
+evd-philippe-grandjean-001:
+  claim_ids: [claim-philippe-grandjean-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-philippe-grandjean-002:
+  claim_ids: [claim-philippe-grandjean-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其刻模工作。"
+
+evd-william-caxton-001:
+  claim_ids: [claim-william-caxton-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-william-caxton-002:
+  claim_ids: [claim-william-caxton-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其首次印书。"
+
+evd-william-caxton-003:
+  claim_ids: [claim-william-caxton-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其出版规模与书目。"
+
+evd-william-caxton-004:
+  claim_ids: [claim-william-caxton-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其合作者与字体选择。"
+
+evd-canterbury-tales-001:
+  claim_ids: [claim-canterbury-tales-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文题名。"
+
+evd-le-morte-darthur-001:
+  claim_ids: [claim-le-morte-darthur-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出题名（原文如此拼写）。"
+
+evd-christophe-plantin-001:
+  claim_ids: [claim-christophe-plantin-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-christophe-plantin-002:
+  claim_ids: [claim-christophe-plantin-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其设社与出版。"
+
+evd-christophe-plantin-003:
+  claim_ids: [claim-christophe-plantin-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出代表作与工期。"
+
+evd-house-of-elzevir-001:
+  claim_ids: [claim-house-of-elzevir-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出首书年份。"
+
+evd-house-of-elzevir-002:
+  claim_ids: [claim-house-of-elzevir-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其出版取向。"
+
+evd-jacob-cromberger-001:
+  claim_ids: [claim-jacob-cromberger-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-jacob-cromberger-002:
+  claim_ids: [claim-jacob-cromberger-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其设社与特权。"
+
+evd-jacob-cromberger-003:
+  claim_ids: [claim-jacob-cromberger-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其排版特征。"
+
+evd-abraham-garton-001:
+  claim_ids: [claim-abraham-garton-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其印书与内容。"
+
+evd-abraham-garton-002:
+  claim_ids: [claim-abraham-garton-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其字体选择。"
+
+evd-daniel-bomberg-001:
+  claim_ids: [claim-daniel-bomberg-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-daniel-bomberg-002:
+  claim_ids: [claim-daniel-bomberg-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出规模与代表作。"
+
+evd-soncino-press-001:
+  claim_ids: [claim-soncino-press-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出所在地。"
+
+evd-soncino-press-002:
+  claim_ids: [claim-soncino-press-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出出版规模与内容。"
+
+evd-fell-types-001:
+  claim_ids: [claim-fell-types-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文名。"
+
+evd-fell-types-002:
+  claim_ids: [claim-fell-types-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明设计者与引入者。"
+
+evd-coranto-001:
+  claim_ids: [claim-coranto-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文名。"
+
+evd-coranto-002:
+  claim_ids: [claim-coranto-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出用途。"
+
+evd-london-gazette-001:
+  claim_ids: [claim-london-gazette-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出创刊年。"
+
+evd-london-gazette-002:
+  claim_ids: [claim-london-gazette-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出定位。"
+
+evd-ottoman-empire-001:
+  claim_ids: [claim-ottoman-empire-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文用「帝国」定位。"
+
+evd-ottoman-empire-002:
+  claim_ids: [claim-ottoman-empire-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出疆域概述。"
+
+evd-ottoman-empire-003:
+  claim_ids: [claim-ottoman-empire-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出关键事件与后果。"
+
+evd-mehmed-ii-001:
+  claim_ids: [claim-mehmed-ii-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注在位年。"
+
+evd-mehmed-ii-002:
+  claim_ids: [claim-mehmed-ii-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其征服与地位。"
+
+evd-mehmed-ii-003:
+  claim_ids: [claim-mehmed-ii-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列举其经济措施。"
+
+evd-topkapi-palace-001:
+  claim_ids: [claim-topkapi-palace-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出建成年份。"
+
+evd-topkapi-palace-002:
+  claim_ids: [claim-topkapi-palace-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述规模。"
+
+evd-topkapi-palace-003:
+  claim_ids: [claim-topkapi-palace-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明建造与采购方式。"
+
+evd-suleiman-the-magnificent-001:
+  claim_ids: [claim-suleiman-the-magnificent-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注在位年。"
+
+evd-suleiman-the-magnificent-002:
+  claim_ids: [claim-suleiman-the-magnificent-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其统治成就。"
+
+evd-suleiman-the-magnificent-003:
+  claim_ids: [claim-suleiman-the-magnificent-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其身份与赞助。"
+
+evd-ehl-i-hiref-001:
+  claim_ids: [claim-ehl-i-hiref-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出名称与性质。"
+
+evd-ehl-i-hiref-002:
+  claim_ids: [claim-ehl-i-hiref-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明组织与晋升制度。"
+
+evd-ehl-i-hiref-003:
+  claim_ids: [claim-ehl-i-hiref-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出规模变化。"
+
+evd-saz-style-001:
+  claim_ids: [claim-saz-style-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出名称。"
+
+evd-saz-style-002:
+  claim_ids: [claim-saz-style-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述母题。"
+
+evd-saz-style-003:
+  claim_ids: [claim-saz-style-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明来源与扩散。"
+
+evd-sah-kulu-001:
+  claim_ids: [claim-sah-kulu-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注其身份与升迁。"
+
+evd-sah-kulu-002:
+  claim_ids: [claim-sah-kulu-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该风格归于他。"
+
+evd-kara-memi-001:
+  claim_ids: [claim-kara-memi-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-kara-memi-002:
+  claim_ids: [claim-kara-memi-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其风格与年代。"
+
+evd-iznik-tiles-001:
+  claim_ids: [claim-iznik-tiles-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出产地与时期。"
+
+evd-iznik-tiles-002:
+  claim_ids: [claim-iznik-tiles-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述色彩与图案。"
+
+evd-iznik-tiles-003:
+  claim_ids: [claim-iznik-tiles-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文举出建筑实例。"
+
+evd-murassa-001:
+  claim_ids: [claim-murassa-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出名称与释义。"
+
+evd-murassa-002:
+  claim_ids: [claim-murassa-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明镶嵌对象。"
+
+evd-brazier-001:
+  claim_ids: [claim-brazier-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出形制与用途。"
+
+evd-brazier-002:
+  claim_ids: [claim-brazier-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述主要形制。"
+
+evd-brazier-003:
+  claim_ids: [claim-brazier-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明来源与产地。"
+
+evd-yatagan-001:
+  claim_ids: [claim-yatagan-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "图注给出名称。"
+
+evd-yatagan-002:
+  claim_ids: [claim-yatagan-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明材料。"
+
+evd-yatagan-003:
+  claim_ids: [claim-yatagan-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明形制演变。"
+
+evd-orban-001:
+  claim_ids: [claim-orban-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年（跨 L692/L694 断行）。"
+
+evd-orban-002:
+  claim_ids: [claim-orban-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注身份与国别。"
+
+evd-orban-003:
+  claim_ids: [claim-orban-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其火炮的战果。"
+
+evd-great-turkish-bombard-001:
+  claim_ids: [claim-great-turkish-bombard-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出英文名。"
+
+evd-great-turkish-bombard-002:
+  claim_ids: [claim-great-turkish-bombard-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出尺寸与弹重。"
+
+evd-great-turkish-bombard-003:
+  claim_ids: [claim-great-turkish-bombard-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明用途与战果。"
+
+evd-tophane-foundry-001:
+  claim_ids: [claim-tophane-foundry-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出所在地。"
+
+evd-tophane-foundry-002:
+  claim_ids: [claim-tophane-foundry-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出产品与产量。"
+
+evd-light-galley-001:
+  claim_ids: [claim-light-galley-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出用途。"
+
+evd-light-galley-002:
+  claim_ids: [claim-light-galley-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出分级与技术特征。"
+
+evd-naval-engineers-school-001:
+  claim_ids: [claim-naval-engineers-school-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出成立年与创办人。"
+
+evd-naval-engineers-school-002:
+  claim_ids: [claim-naval-engineers-school-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其职能与作用。"
+
+evd-diwani-script-001:
+  claim_ids: [claim-diwani-script-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出名称。"
+
+evd-diwani-script-002:
+  claim_ids: [claim-diwani-script-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出发明者与流行期。"
+
+evd-diwani-script-003:
+  claim_ids: [claim-diwani-script-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文区分两种子风格。"
+
+evd-husam-rumi-001:
+  claim_ids: [claim-husam-rumi-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该字体归于他。"
+
+evd-tughra-001:
+  claim_ids: [claim-tughra-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出名称。"
+
+evd-tughra-002:
+  claim_ids: [claim-tughra-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出释义。"
+
+evd-tughra-003:
+  claim_ids: [claim-tughra-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明起源与使用场合。"
+
+evd-nakkas-osman-001:
+  claim_ids: [claim-nakkas-osman-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注职位。"
+
+evd-nakkas-osman-002:
+  claim_ids: [claim-nakkas-osman-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其风格与早期作品。"
+
+evd-ibrahim-muteferrika-001:
+  claim_ids: [claim-ibrahim-muteferrika-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-ibrahim-muteferrika-002:
+  claim_ids: [claim-ibrahim-muteferrika-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明出身与宗教转变。"
+
+evd-ibrahim-muteferrika-003:
+  claim_ids: [claim-ibrahim-muteferrika-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出出版规模。"
+
+evd-ibrahim-muteferrika-004:
+  claim_ids: [claim-ibrahim-muteferrika-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明许可的限制条件。"
+
+evd-muteferrika-press-001:
+  claim_ids: [claim-muteferrika-press-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出首印年份。"
+
+evd-muteferrika-press-002:
+  claim_ids: [claim-muteferrika-press-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列举书目类型。"
+
+evd-muteferrika-press-003:
+  claim_ids: [claim-muteferrika-press-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出终止。"
+
+evd-gregorio-de-gregori-001:
+  claim_ids: [claim-gregorio-de-gregori-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-gregorio-de-gregori-002:
+  claim_ids: [claim-gregorio-de-gregori-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记其首印。"
+
+evd-kitab-salat-al-sawai-001:
+  claim_ids: [claim-kitab-salat-al-sawai-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出书名。"
+
+evd-kitab-salat-al-sawai-002:
+  claim_ids: [claim-kitab-salat-al-sawai-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出年份。"
+
+evd-kitab-salat-al-sawai-003:
+  claim_ids: [claim-kitab-salat-al-sawai-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明内容与装饰。"
+
+evd-medici-press-001:
+  claim_ids: [claim-medici-press-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出所在地。"
+
+evd-medici-press-002:
+  claim_ids: [claim-medici-press-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其出版与存续。"
+
+evd-giovan-battista-raimondi-001:
+  claim_ids: [claim-giovan-battista-raimondi-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注生卒年。"
+
+evd-giovan-battista-raimondi-002:
+  claim_ids: [claim-giovan-battista-raimondi-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注职位与语言能力。"
+
+evd-giovan-battista-raimondi-003:
+  claim_ids: [claim-giovan-battista-raimondi-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其设计的作用。"
+
+evd-alphabetum-arabicum-001:
+  claim_ids: [claim-alphabetum-arabicum-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出题名。"
+
+evd-alphabetum-arabicum-002:
+  claim_ids: [claim-alphabetum-arabicum-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其性质。"
+
+evd-alphabetum-arabicum-003:
+  claim_ids: [claim-alphabetum-arabicum-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "图注给出年份。"
+
+evd-abd-allah-zakhir-001:
+  claim_ids: [claim-abd-allah-zakhir-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文标注身份。"
+
+evd-abd-allah-zakhir-002:
+  claim_ids: [claim-abd-allah-zakhir-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其技术成就。"
+
+evd-abd-allah-zakhir-003:
+  claim_ids: [claim-abd-allah-zakhir-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出成果与产量。"

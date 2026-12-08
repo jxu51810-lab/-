@@ -1,0 +1,1017 @@
+{
+  "batch": "ch12-t",
+  "cards": [
+    {
+      "slug": "catalonia",
+      "candidate_id": "catalonia-place",
+      "type": "place",
+      "title": "加泰罗尼亚",
+      "name_en": "Catalonia",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L637",
+      "location": "第12章，`## ·西班牙`第一段",
+      "sentence_summary": "西班牙新艺术运动的所在地；现代风格动力与经济政治主张相联系。",
+      "description_zh": "源文记「新艺术风格的西班牙运动的所在地是加泰罗尼亚地区（region of Catalonia）」。[S1，L637]",
+      "description_en": "Catalonia, the seat of the Spanish Art Nouveau movement.",
+      "source_context": "西班牙现代主义的地理与政治语境。",
+      "gaps": "源文未给行政边界与人口数据。",
+      "confidence": "medium",
+      "relations_note": "与 `modernisme`、`la-renaixenca`、`barcelona` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "加泰罗尼亚",
+          "span": "L637",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "加泰罗尼亚地区（region of Catalonia）"
+        },
+        {
+          "name": "historical_names",
+          "value": "region of Catalonia",
+          "span": "L637",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "（region of Catalonia）"
+        },
+        {
+          "name": "place_type",
+          "value": "地区",
+          "span": "L637",
+          "claim": "源文称「地区」。",
+          "scope": "entity_identity_only",
+          "quote": "加泰罗尼亚地区"
+        },
+        {
+          "name": "historical_context",
+          "value": "西班牙新艺术运动所在地；现代风格动力与经济政治主张相联系",
+          "span": "L637",
+          "claim": "源文给出背景。",
+          "scope": "source_claim",
+          "quote": "新艺术风格的西班牙运动的所在地是加泰罗尼亚地区（region of Catalonia）。在这里，对于一种现代风格的动力与对经济与政治力量的主张相联系"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给行政边界与人口数据",
+          "span": "L637",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "加泰罗尼亚地区"
+        }
+      ]
+    },
+    {
+      "slug": "modernisme",
+      "candidate_id": "modernisme-term",
+      "type": "term",
+      "title": "现代主义",
+      "name_en": "Modernisme",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L637",
+      "location": "第12章，`## ·西班牙`第一段",
+      "sentence_summary": "加泰罗尼亚人对现代风格的称呼；与经济与政治力量主张相联系。",
+      "description_zh": "源文记「对于一种现代风格的动力与对经济与政治力量的主张相联系，这种风格被加泰罗尼亚人称作『现代主义』（Modernisme）」。[S1，L637]",
+      "description_en": "Modernisme, the Catalan name for the modern style tied to economic and political claims.",
+      "source_context": "西班牙新艺术的本地称谓。",
+      "gaps": "源文未给该词与其他现代主义的术语边界。",
+      "confidence": "high",
+      "relations_note": "与 `catalonia`、`la-renaixenca` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Modernisme",
+          "span": "L637",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "“现代主义”（Modernisme）"
+        },
+        {
+          "name": "term_zh",
+          "value": "现代主义",
+          "span": "L637",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "“现代主义”（Modernisme）"
+        },
+        {
+          "name": "definition",
+          "value": "加泰罗尼亚人对现代风格的称呼",
+          "span": "L637",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "这种风格被加泰罗尼亚人称作“现代主义”（Modernisme）"
+        },
+        {
+          "name": "historical_context",
+          "value": "现代风格动力与经济与政治力量主张相联系",
+          "span": "L637",
+          "claim": "源文给出背景。",
+          "scope": "source_claim",
+          "quote": "对于一种现代风格的动力与对经济与政治力量的主张相联系"
+        },
+        {
+          "name": "distinctions",
+          "value": "加泰罗尼亚本地称谓，不等同于一般现代主义",
+          "span": "L637",
+          "claim": "源文限定为加泰罗尼亚人称呼。",
+          "scope": "interpretive_claim",
+          "quote": "这种风格被加泰罗尼亚人称作“现代主义”（Modernisme）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给该词与其他现代主义的术语边界",
+          "span": "L637",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Modernisme"
+        }
+      ]
+    },
+    {
+      "slug": "la-renaixenca",
+      "candidate_id": "la-renaixenca-culture",
+      "type": "culture",
+      "title": "文艺复兴",
+      "name_en": "La Renaixença",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L637",
+      "location": "第12章，`## ·西班牙`第一段",
+      "sentence_summary": "1867 年禁用加泰罗尼亚语引发的复兴运动，回望加泰罗尼亚过去并建设工业化未来。",
+      "description_zh": "源文记「正是西班牙政府在1867年禁用加泰罗尼亚语导致了一场被称作『文艺复兴』（La Renaixença）的复兴运动」，「动力是为了向加泰罗尼亚的过去回望，但对这个省而言也有兴趣建设一个工业化的未来」。[S1，L637]",
+      "description_en": "La Renaixença, the Catalan revival triggered by the 1867 language ban.",
+      "source_context": "加泰罗尼亚文艺复兴；中心在巴塞罗那。",
+      "gaps": "源文未给运动组织与起止年的完整年表。",
+      "confidence": "high",
+      "relations_note": "与 `catalonia`、`barcelona`、`modernisme` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "La Renaixença",
+          "span": "L637",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "“文艺复兴”（La Renaixença）"
+        },
+        {
+          "name": "term_zh",
+          "value": "文艺复兴",
+          "span": "L637",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "“文艺复兴”（La Renaixença）"
+        },
+        {
+          "name": "historical_context",
+          "value": "西班牙政府 1867 年禁用加泰罗尼亚语导致该复兴运动",
+          "span": "L637",
+          "claim": "源文给出起因。",
+          "scope": "source_claim",
+          "quote": "正是西班牙政府在1867年禁用加泰罗尼亚语导致了一场被称作“文艺复兴”"
+        },
+        {
+          "name": "characteristics",
+          "value": "回望加泰罗尼亚过去，同时建设工业化未来",
+          "span": "L637",
+          "claim": "源文给出取向。",
+          "scope": "source_claim",
+          "quote": "尽管“文艺复兴”的动力是为了向加泰罗尼亚的过去回望，但对这个省而言也有兴趣建设一个工业化的未来"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "加泰罗尼亚，中心是巴塞罗那",
+          "span": "L637",
+          "claim": "源文给出地理范围。",
+          "scope": "source_claim",
+          "quote": "加泰罗尼亚文艺复兴的中心是巴塞罗那"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给运动组织与完整年表",
+          "span": "L637",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "La Renaixença"
+        }
+      ]
+    },
+    {
+      "slug": "association-applied-arts-industry",
+      "candidate_id": "association-applied-arts-industry-institution",
+      "type": "institution",
+      "title": "为工业发展应用艺术协会",
+      "name_en": "Associación Para el Fomento de las Artes Aplicadas a la Industria",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L637",
+      "location": "第12章，`## ·西班牙`第一段",
+      "sentence_summary": "1877 年成立以提升加泰罗尼亚工业艺术的协会。",
+      "description_zh": "源文记「1877年，『为工业发展应用艺术协会』（Associación Para el Fomento de las Artes Aplicadas a la Industria）成立以提升加泰罗尼亚的工业艺术」。[S1，L637]",
+      "description_en": "The 1877 association founded to promote Catalan industrial art.",
+      "source_context": "巴塞罗那工业艺术体制的核心机构。",
+      "gaps": "源文未给成员与解散年。",
+      "confidence": "high",
+      "relations_note": "与 `catalonia`、`barcelona`、`lluis-domenech-i-montaner` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Associación Para el Fomento de las Artes Aplicadas a la Industria",
+          "span": "L637",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "“为工业发展应用艺术协会”（Associación Para el Fomento de las Artes Aplicadas a la Industria）"
+        },
+        {
+          "name": "name_zh",
+          "value": "为工业发展应用艺术协会",
+          "span": "L637",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "“为工业发展应用艺术协会”（Associación Para el Fomento de las Artes Aplicadas a la Industria）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1877年",
+          "span": "L637",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "1877年，“为工业发展应用艺术协会”（Associación Para el Fomento de las Artes Aplicadas a la Industria）"
+        },
+        {
+          "name": "functions",
+          "value": "提升加泰罗尼亚的工业艺术",
+          "span": "L637",
+          "claim": "源文给出功能。",
+          "scope": "source_claim",
+          "quote": "成立以提升加泰罗尼亚的工业艺术"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给成员与解散年",
+          "span": "L637",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "为工业发展应用艺术协会"
+        }
+      ]
+    },
+    {
+      "slug": "barcelona",
+      "candidate_id": "barcelona-place",
+      "type": "place",
+      "title": "巴塞罗那",
+      "name_en": "Barcelona",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L637、L639、L651",
+      "location": "第12章，`## ·西班牙`第一、二、四段",
+      "sentence_summary": "加泰罗尼亚文艺复兴中心；纺织、铁、造船与机械工业强盛，1888 年举办国际博览会。",
+      "description_zh": "源文记「加泰罗尼亚文艺复兴的中心是巴塞罗那。与格拉斯哥相似，该市有很多强大工业，包括纺织、铁、造船和制造机械」，「1888年，该市举办了一次国际博览会」。[S1，L637、L651]",
+      "description_en": "Barcelona, centre of the Catalan Renaissance and a major industrial and printing city.",
+      "source_context": "西班牙现代主义的城市舞台。",
+      "gaps": "源文未给城市边界与人口数据。",
+      "confidence": "high",
+      "relations_note": "与 `catalonia`、`la-renaixenca`、`antoni-gaudi` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "巴塞罗那",
+          "span": "L637",
+          "claim": "源文中文名。",
+          "scope": "entity_identity_only",
+          "quote": "中心是巴塞罗那"
+        },
+        {
+          "name": "place_type",
+          "value": "城市",
+          "span": "L637",
+          "claim": "源文以「该市」称之。",
+          "scope": "entity_identity_only",
+          "quote": "该市有很多强大工业"
+        },
+        {
+          "name": "historical_context",
+          "value": "加泰罗尼亚文艺复兴中心，工业包括纺织、铁、造船与制造机械",
+          "span": "L637",
+          "claim": "源文给出背景。",
+          "scope": "source_claim",
+          "quote": "加泰罗尼亚文艺复兴的中心是巴塞罗那。与格拉斯哥相似，该市有很多强大工业，包括纺织、铁、造船和制造机械"
+        },
+        {
+          "name": "related_events",
+          "value": "1888 年国际博览会",
+          "span": "L637",
+          "claim": "源文给出事件。",
+          "scope": "bibliographic_fact",
+          "quote": "1888年，该市举办了一次国际博览会"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给城市边界与人口数据",
+          "span": "L637",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "巴塞罗那"
+        }
+      ]
+    },
+    {
+      "slug": "lluis-domenech-i-montaner",
+      "candidate_id": "lluis-domenech-i-montaner-person",
+      "type": "person",
+      "title": "路易斯·多梅内克·艾·蒙塔内尔",
+      "name_en": "Luis Domènech i Montaner",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L637、L641",
+      "location": "第12章，`## ·西班牙`第一、三段",
+      "sentence_summary": "1850—1923 年建筑师，与格力撒创建工匠训练中心；亦列于现代主义建筑师群。",
+      "description_zh": "源文记「该中心由建筑师路易斯·多梅内克·艾·蒙塔内尔（Luis Domènech i Montaner, 1850—1923年）和他的合作者安东尼·马里亚·格力撒（Antoní María Gallissà, 1861—1903年）创建」；L641 另作「Lluís Domènech y Montaner」。[S1，L637、L641]",
+      "description_en": "Lluís Domènech i Montaner (1850–1923), architect and co-founder of a craft training centre.",
+      "source_context": "加泰罗尼亚现代主义建筑与工艺教育的连接点。",
+      "gaps": "L637「Luis」与 L641「Lluís」异写并列保留。",
+      "confidence": "high",
+      "relations_note": "与 `antoni-maria-gallissa`、`association-applied-arts-industry` 互指；创建语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Luis Domènech i Montaner",
+          "span": "L637",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "路易斯·多梅内克·艾·蒙塔内尔（Luis Domènech i Montaner, 1850—1923年）"
+        },
+        {
+          "name": "aliases",
+          "value": "Lluís Domènech y Montaner",
+          "span": "L641",
+          "claim": "源文异写并列，不统一。",
+          "scope": "entity_identity_only",
+          "quote": "Lluís Domènech y Montaner"
+        },
+        {
+          "name": "birth_death",
+          "value": "1850—1923年",
+          "span": "L637",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1850—1923年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L637",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "该中心由建筑师路易斯·多梅内克·艾·蒙塔内尔（Luis Domènech i Montaner, 1850—1923年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与格力撒创建训练中心，作用像一所学校",
+          "span": "L637",
+          "claim": "源文给出贡献；创建语义归关系层。",
+          "scope": "source_claim",
+          "quote": "和他的合作者安东尼·马里亚·格力撒（Antoní María Gallissà, 1861—1903年）创建"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "训练中心包括陶瓷技工、镶玻璃工、锁匠、地板铺装工和家具设计师",
+          "span": "L637",
+          "claim": "源文给出机构功能。",
+          "scope": "source_claim",
+          "quote": "这个工作室所发挥的作用就像一所学校，包括陶瓷技工、镶玻璃工、锁匠、地板铺装工和家具设计师"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L637「Luis」与 L641「Lluís」异写并列保留",
+          "span": "L641",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "Lluís Domènech y Montaner"
+        }
+      ]
+    },
+    {
+      "slug": "antoni-maria-gallissa",
+      "candidate_id": "antoni-maria-gallissa-person",
+      "type": "person",
+      "title": "安东尼·马里亚·格力撒",
+      "name_en": "Antoní María Gallissà",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L637",
+      "location": "第12章，`## ·西班牙`第一段",
+      "sentence_summary": "1861—1903 年建筑师，多梅内克的合作者，共同创建工匠训练中心。",
+      "description_zh": "源文记「和他的合作者安东尼·马里亚·格力撒（Antoní María Gallissà, 1861—1903年）创建」。[S1，L637]",
+      "description_en": "Antoní María Gallissà (1861–1903), collaborator of Domènech in the craft training centre.",
+      "source_context": "巴塞罗那工艺训练中心的共同创建者。",
+      "gaps": "源文未给完整作品表；创建语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `lluis-domenech-i-montaner` 互指；创建语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Antoní María Gallissà",
+          "span": "L637",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "安东尼·马里亚·格力撒（Antoní María Gallissà, 1861—1903年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1861—1903年",
+          "span": "L637",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "1861—1903年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师（合作者）",
+          "span": "L637",
+          "claim": "源文以合作者身份给出。",
+          "scope": "basic_fact",
+          "quote": "他的合作者安东尼·马里亚·格力撒（Antoní María Gallissà, 1861—1903年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与多梅内克共同创建训练中心",
+          "span": "L637",
+          "claim": "源文给出贡献；创建语义归关系层。",
+          "scope": "source_claim",
+          "quote": "和他的合作者安东尼·马里亚·格力撒（Antoní María Gallissà, 1861—1903年）创建"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表；创建语义归关系层",
+          "span": "L637",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "安东尼·马里亚·格力撒"
+        }
+      ]
+    },
+    {
+      "slug": "eusebi-guell",
+      "candidate_id": "eusebi-guell-person",
+      "type": "person",
+      "title": "戈埃尔",
+      "name_en": "Eusebi Güell i Bacigalupi",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L639",
+      "location": "第12章，`## ·西班牙`第二段行首",
+      "sentence_summary": "1846—1918 年纺织厂主，高迪主要支持者；为工人建企业生活区并委托住宅与公园。",
+      "description_zh": "源文行首记「（Eusebi Güell i Bacigalupi, 1846—1918 年），他是建筑师安东尼·高迪·艾·科耐特……的主要支持者」，又记「戈埃尔是一个纺织厂主，他为他的工人建起了一座企业生活区」。[S1，L639]",
+      "description_en": "Eusebi Güell i Bacigalupi (1846–1918), textile manufacturer and chief patron of Gaudí.",
+      "source_context": "高迪最重要的赞助人与委托方。",
+      "gaps": "L639 行首仅括注原名，中文名由同行后文给出，不代补主语；委托语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `antoni-gaudi`、`parc-guell` 互指；委托语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Eusebi Güell i Bacigalupi",
+          "span": "L639",
+          "claim": "源文行首括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "（Eusebi Güell i Bacigalupi, 1846—1918 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1846—1918 年",
+          "span": "L639",
+          "claim": "源文给出生卒年（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1846—1918 年"
+        },
+        {
+          "name": "occupation",
+          "value": "纺织厂主",
+          "span": "L639",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "戈埃尔是一个纺织厂主"
+        },
+        {
+          "name": "business_practice",
+          "value": "为工人建起一座企业生活区，其中包括高迪设计的一座教堂",
+          "span": "L639",
+          "claim": "源文给出实践。",
+          "scope": "source_claim",
+          "quote": "他为他的工人建起了一座企业生活区，其中包括高迪设计的一座教堂"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "高迪的主要支持者；委托大型住宅与公共公园",
+          "span": "L639",
+          "claim": "源文给出贡献；委托语义归关系层。",
+          "scope": "source_claim",
+          "quote": "他是建筑师安东尼·高迪·艾·科耐特（Antoni Gaudí i Cornet，1852—1926 年）的主要支持者"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L639 行首仅括注原名，不代补主语；委托语义归关系层",
+          "span": "L639",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "（Eusebi Güell i Bacigalupi"
+        }
+      ]
+    },
+    {
+      "slug": "antoni-gaudi",
+      "candidate_id": "antoni-gaudi-person",
+      "type": "person",
+      "title": "安东尼·高迪·艾·科耐特",
+      "name_en": "Antoni Gaudí i Cornet",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L639、L641",
+      "location": "第12章，`## ·西班牙`第二、三段",
+      "sentence_summary": "1852—1926 年建筑师，以多产而兼收并蓄的想象力创造外形奇怪、装饰丰富的建筑。",
+      "description_zh": "源文记「建筑师安东尼·高迪·艾·科耐特（Antoni Gaudí i Cornet，1852—1926 年）」，「他的多产和兼收并蓄的想象力，这使他创造出了不同于当时欧洲任何人的外形奇怪、装饰丰富的建 筑」。[S1，L639、L641]",
+      "description_en": "Antoni Gaudí i Cornet (1852–1926), Catalan architect of singular, richly ornamented forms.",
+      "source_context": "加泰罗尼亚现代主义的核心人物。",
+      "gaps": "L641『建 筑』版面空格照录；委托语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `eusebi-guell`、`parc-guell`、`casa-vicens`、`casa-calvet`、`casa-batllo`、`sagrada-familia` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Antoni Gaudí i Cornet",
+          "span": "L639",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "安东尼·高迪·艾·科耐特（Antoni Gaudí i Cornet，1852—1926 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1852—1926 年",
+          "span": "L639",
+          "claim": "源文给出生卒年（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1852—1926 年"
+        },
+        {
+          "name": "occupation",
+          "value": "建筑师",
+          "span": "L639",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "他是建筑师安东尼·高迪·艾·科耐特（Antoni Gaudí i Cornet，1852—1926 年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "住宅中结合所有工艺，从瓷砖和彩绘玻璃到家具设计",
+          "span": "L639",
+          "claim": "源文给出贡献；设计语义归关系层。",
+          "scope": "source_claim",
+          "quote": "在他为他们所设计的住宅中结合了所有的工艺，从瓷砖和彩绘玻璃到家具设计"
+        },
+        {
+          "name": "critiques",
+          "value": "多产和兼收并蓄的想象力，创造不同于当时欧洲任何人的外形奇怪、装饰丰富的建 筑",
+          "span": "L641",
+          "claim": "源文给出评价；版面空格照录。",
+          "scope": "source_claim",
+          "quote": "他的多产和兼收并蓄的想象力，这使他创造出了不同于当时欧洲任何人的外形奇怪、装饰丰富的建 筑"
+        },
+        {
+          "name": "research_boundary",
+          "value": "L641『建 筑』版面空格照录；委托语义归关系层",
+          "span": "L641",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "装饰丰富的建 筑"
+        }
+      ]
+    },
+    {
+      "slug": "parc-guell",
+      "candidate_id": "parc-guell-work",
+      "type": "work",
+      "title": "戈埃尔公园",
+      "name_en": "Parc Güell",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L639",
+      "location": "第12章，`## ·西班牙`第二段",
+      "sentence_summary": "高迪在巴塞罗那设计的公共公园，奇幻庄园式，龙形喷泉与弯曲马赛克台阶。",
+      "description_zh": "源文记「在巴塞罗那，他委托高迪为他设计一处大型住宅以及一个公共公园——戈埃尔公园（Parc Güell）。高迪把公园设计成一个奇幻庄园，其特点是喷泉外形像龙，广场被弯曲的马赛克台阶所环绕」。[S1，L639]",
+      "description_en": "Parc Güell, Gaudí's fantastic public park in Barcelona with a dragon fountain.",
+      "source_context": "高迪公共景观的代表；委托语义归关系层。",
+      "gaps": "源文未给建成年代与现存状况。",
+      "confidence": "high",
+      "relations_note": "与 `eusebi-guell`、`antoni-gaudi` 互指；委托/设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Parc Güell",
+          "span": "L639",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "戈埃尔公园（Parc Güell）"
+        },
+        {
+          "name": "current_location",
+          "value": "巴塞罗那",
+          "span": "L639",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "在巴塞罗那，他委托高迪为他设计一处大型住宅以及一个公共公园"
+        },
+        {
+          "name": "design_analysis",
+          "value": "奇幻庄园；喷泉外形像龙，广场被弯曲的马赛克台阶环绕",
+          "span": "L639",
+          "claim": "源文给出设计分析。",
+          "scope": "source_claim",
+          "quote": "高迪把公园设计成一个奇幻庄园，其特点是喷泉外形像龙，广场被弯曲的马赛克台阶所环绕"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给建成年代与现存状况",
+          "span": "L639",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "戈埃尔公园（Parc Güell）"
+        }
+      ]
+    },
+    {
+      "slug": "casa-vicens",
+      "candidate_id": "casa-vicens-work",
+      "type": "work",
+      "title": "卡萨·文森",
+      "name_en": "Casa Vicens",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L639",
+      "location": "第12章，`## ·西班牙`第二段",
+      "sentence_summary": "1883—1885 年，巴塞罗那富有中产阶级委托高迪设计的住宅之一。",
+      "description_zh": "源文记「巴塞罗那其他那些富有的中产阶级也将他们的房屋设计委托给高迪，包括卡萨·文森（Casa Vicens, 1883—1885 年）」。[S1，L639]",
+      "description_en": "Casa Vicens (1883–1885), one of Gaudí's Barcelona houses for wealthy patrons.",
+      "source_context": "高迪早期住宅委托。",
+      "gaps": "源文未给地址、材料与现存状况；委托语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `antoni-gaudi` 互指；委托/设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Casa Vicens",
+          "span": "L639",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "卡萨·文森（Casa Vicens, 1883—1885 年）"
+        },
+        {
+          "name": "year",
+          "value": "1883—1885 年",
+          "span": "L639",
+          "claim": "源文给出年代（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1883—1885 年"
+        },
+        {
+          "name": "cultural_context",
+          "value": "富有中产阶级委托高迪设计的住宅之一",
+          "span": "L639",
+          "claim": "源文给出语境；委托语义归关系层。",
+          "scope": "source_claim",
+          "quote": "巴塞罗那其他那些富有的中产阶级也将他们的房屋设计委托给高迪，包括卡萨·文森"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给地址、材料与现存状况；委托语义归关系层",
+          "span": "L639",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "卡萨·文森"
+        }
+      ]
+    },
+    {
+      "slug": "casa-calvet",
+      "candidate_id": "casa-calvet-work",
+      "type": "work",
+      "title": "卡萨·卡尔文特",
+      "name_en": "Casa Calvet",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L639、L647",
+      "location": "第12章，`## ·西班牙`第二段及图 12.31 图注",
+      "sentence_summary": "1898—1900 年高迪设计的住宅；图注记其长椅，1900 年。",
+      "description_zh": "源文记「卡萨·卡尔文特（Casa Calvet（1898—1900 年）」，图注作「安东尼·高迪，卡萨·卡尔文特的长椅，1900 年」。[S1，L639、L647]",
+      "description_en": "Casa Calvet, a Gaudí house whose bench is shown in fig. 12.31 (1900).",
+      "source_context": "高迪住宅委托与家具细节。",
+      "gaps": "源文括注双左括号照录；未给地址与现存状况。",
+      "confidence": "high",
+      "relations_note": "与 `antoni-gaudi` 互指；委托/设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Casa Calvet（1898—1900 年）",
+          "span": "L639",
+          "claim": "源文括注双左括号照录。",
+          "scope": "entity_identity_only",
+          "quote": "卡萨·卡尔文特（Casa Calvet（1898—1900 年）"
+        },
+        {
+          "name": "year",
+          "value": "1898—1900 年",
+          "span": "L639",
+          "claim": "源文给出年代（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1898—1900 年"
+        },
+        {
+          "name": "visual_features",
+          "value": "长椅，1900 年（图 12.31）",
+          "span": "L647",
+          "claim": "图注给出细部。",
+          "scope": "bibliographic_fact",
+          "quote": "卡萨·卡尔文特的长椅，1900 年"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文括注双左括号照录；未给地址与现存状况",
+          "span": "L639",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "卡萨·卡尔文特（Casa Calvet（"
+        }
+      ]
+    },
+    {
+      "slug": "casa-batllo",
+      "candidate_id": "casa-batllo-work",
+      "type": "work",
+      "title": "卡萨·巴特罗",
+      "name_en": "Casa Batlló",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L639",
+      "location": "第12章，`## ·西班牙`第二段",
+      "sentence_summary": "1904—1906 年，巴塞罗那富有中产阶级委托高迪设计的住宅之一。",
+      "description_zh": "源文记「包括卡萨·文森（Casa Vicens, 1883—1885 年）、卡萨·卡尔文特（Casa Calvet（1898—1900 年）、卡萨·巴特罗（Casa Batlló, 1904—1906 年）」。[S1，L639]",
+      "description_en": "Casa Batlló (1904–1906), a Barcelona house designed by Gaudí for a wealthy patron.",
+      "source_context": "高迪中期住宅委托。",
+      "gaps": "源文未给地址、材料与现存状况；委托语义归关系层。",
+      "confidence": "high",
+      "relations_note": "与 `antoni-gaudi` 互指；委托/设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Casa Batlló",
+          "span": "L639",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "卡萨·巴特罗（Casa Batlló, 1904—1906 年）"
+        },
+        {
+          "name": "year",
+          "value": "1904—1906 年",
+          "span": "L639",
+          "claim": "源文给出年代（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1904—1906 年"
+        },
+        {
+          "name": "cultural_context",
+          "value": "富有中产阶级委托高迪设计的住宅之一",
+          "span": "L639",
+          "claim": "源文给出语境；委托语义归关系层。",
+          "scope": "source_claim",
+          "quote": "巴塞罗那其他那些富有的中产阶级也将他们的房屋设计委托给高迪，包括卡萨·文森（Casa Vicens, 1883—1885 年）、卡萨·卡尔文特（Casa Calvet（1898—1900 年）、卡萨·巴特罗"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给地址、材料与现存状况；委托语义归关系层",
+          "span": "L639",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "卡萨·巴特罗"
+        }
+      ]
+    },
+    {
+      "slug": "sagrada-familia",
+      "candidate_id": "sagrada-familia-work",
+      "type": "work",
+      "title": "圣家族大教堂",
+      "name_en": "Catedral de la Sagrada Familia",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L641",
+      "location": "第12章，`## ·西班牙`第三段",
+      "sentence_summary": "高迪的典范之作，至今仍未完工；1883 年至 1926 年他去世前持续工作。",
+      "description_zh": "源文记「高迪的典范之作是至今仍未完工的圣家族大教堂（Catedral de la Sagrada Familia），对此，他从 1883 年一直工作到 1926 年他去世」，「高耸的塔尖和建筑宽广的内部拱门以及它众多的雕像，令人联想起欧洲哥特教堂的工程和设计」。[S1，L641]",
+      "description_en": "The unfinished Sagrada Familia, Gaudí's exemplary work from 1883 until his death in 1926.",
+      "source_context": "高迪生涯的集大成工程。",
+      "gaps": "源文未给完整建筑学与施工史。",
+      "confidence": "high",
+      "relations_note": "与 `antoni-gaudi` 互指；设计语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Catedral de la Sagrada Familia",
+          "span": "L641",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "圣家族大教堂（Catedral de la Sagrada Familia）"
+        },
+        {
+          "name": "year",
+          "value": "1883—1926",
+          "span": "L641",
+          "claim": "源文给出工作起讫年。",
+          "scope": "basic_fact",
+          "quote": "他从 1883 年一直工作到 1926 年他去世"
+        },
+        {
+          "name": "academic_significance",
+          "value": "高迪的典范之作；至今仍未完工",
+          "span": "L641",
+          "claim": "源文给出评价与状态。",
+          "scope": "source_claim",
+          "quote": "高迪的典范之作是至今仍未完工的圣家族大教堂"
+        },
+        {
+          "name": "design_analysis",
+          "value": "高耸塔尖、宽广内部拱门与众多雕像，令人联想起欧洲哥特教堂",
+          "span": "L641",
+          "claim": "源文给出风格分析。",
+          "scope": "source_claim",
+          "quote": "高耸的塔尖和建筑宽广的内部拱门以及它众多的雕像，令人联想起欧洲哥特教堂的工程和设计"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "源文未给完整建筑学与施工史",
+          "span": "L641",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "圣家族大教堂"
+        }
+      ]
+    },
+    {
+      "slug": "josep-puig-y-cadafalch",
+      "candidate_id": "josep-puig-y-cadafalch-person",
+      "type": "person",
+      "title": "约瑟夫·普伊赫·卡达法尔克",
+      "name_en": "Josep Puig y Cadafalch",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L641",
+      "location": "第12章，`## ·西班牙`第三段",
+      "sentence_summary": "1867—1956 年现代主义建筑师，以与高迪平行且丰富的风格建造私人别墅与城市建筑。",
+      "description_zh": "源文记「约瑟夫·普伊赫·卡达法尔克（Josep Puig y Cadafalch, 1867—1956 年）」，并记「他们所有人都是用一种与高迪建筑中的表现和丰富性相平行的风格建造私人别墅和城市建筑」。[S1，L641]",
+      "description_en": "Josep Puig y Cadafalch (1867–1956), Modernista architect parallel to Gaudí.",
+      "source_context": "加泰罗尼亚现代主义建筑师群成员。",
+      "gaps": "源文未给完整作品表。",
+      "confidence": "high",
+      "relations_note": "与 `antoni-gaudi`、`francesc-berenguer-i-mestres`、`josep-maria-jujol-i-gibert` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Josep Puig y Cadafalch",
+          "span": "L641",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "约瑟夫·普伊赫·卡达法尔克（Josep Puig y Cadafalch, 1867—1956 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1867—1956 年",
+          "span": "L641",
+          "claim": "源文给出生卒年（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1867—1956 年"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与高迪建筑的表现和丰富性相平行，建造私人别墅和城市建筑",
+          "span": "L641",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "他们所有人都是用一种与高迪建筑中的表现和丰富性相平行的风格建造私人别墅和城市建筑"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L641",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "约瑟夫·普伊赫·卡达法尔克"
+        }
+      ]
+    },
+    {
+      "slug": "francesc-berenguer-i-mestres",
+      "candidate_id": "francesc-berenguer-i-mestres-person",
+      "type": "person",
+      "title": "弗朗西斯·博人古尔·艾·迈斯特斯",
+      "name_en": "Francesc Berenguer i Mestres",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L641",
+      "location": "第12章，`## ·西班牙`第三段",
+      "sentence_summary": "1866—1914 年现代主义建筑师，以与高迪平行的风格建造私人别墅与城市建筑。",
+      "description_zh": "源文记「弗朗西斯·博人古尔·艾·迈斯特斯（Francesc Berenguer i Mestres, 1866—1914 年）」，「他们所有人都是用一种与高迪建筑中的表现和丰富性相平行的风格建造私人别墅和城市建筑」。[S1，L641]",
+      "description_en": "Francesc Berenguer i Mestres (1866–1914), Modernista architect in Gaudí's circle.",
+      "source_context": "加泰罗尼亚现代主义建筑师群成员。",
+      "gaps": "源文『博人古尔』异写照录；未给完整作品表。",
+      "confidence": "high",
+      "relations_note": "与 `antoni-gaudi`、`josep-puig-y-cadafalch`、`josep-maria-jujol-i-gibert` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Francesc Berenguer i Mestres",
+          "span": "L641",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "弗朗西斯·博人古尔·艾·迈斯特斯（Francesc Berenguer i Mestres, 1866—1914 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1914 年",
+          "span": "L641",
+          "claim": "源文给出生卒年（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1866—1914 年"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与高迪建筑的表现和丰富性相平行，建造私人别墅和城市建筑",
+          "span": "L641",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "他们所有人都是用一种与高迪建筑中的表现和丰富性相平行的风格建造私人别墅和城市建筑"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文『博人古尔』异写照录；未给完整作品表",
+          "span": "L641",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "博人古尔"
+        }
+      ]
+    },
+    {
+      "slug": "josep-maria-jujol-i-gibert",
+      "candidate_id": "josep-maria-jujol-i-gibert-person",
+      "type": "person",
+      "title": "若热普·马里亚·茹若尔·吉伯特",
+      "name_en": "Josep Maria Jujol i Gibert",
+      "doc_id": "world-design-history-ch12",
+      "chapter_id": "ch12",
+      "citation": "《世界设计史》第12章，L641",
+      "location": "第12章，`## ·西班牙`第三段",
+      "sentence_summary": "1879—1949 年现代主义建筑师，以与高迪平行的风格建造私人别墅与城市建筑。",
+      "description_zh": "源文记「若热普·马里亚·茹若尔·吉伯特（Josep Maria Jujol i Gibert, 1879—1949 年）」，「他们所有人都是用一种与高迪建筑中的表现和丰富性相平行的风格建造私人别墅和城市建筑」。[S1，L641]",
+      "description_en": "Josep Maria Jujol i Gibert (1879–1949), Modernista architect in Gaudí's circle.",
+      "source_context": "加泰罗尼亚现代主义建筑师群成员。",
+      "gaps": "源文未给完整作品表。",
+      "confidence": "high",
+      "relations_note": "与 `antoni-gaudi`、`josep-puig-y-cadafalch`、`francesc-berenguer-i-mestres` 互指；不建关系边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Josep Maria Jujol i Gibert",
+          "span": "L641",
+          "claim": "源文括注原名。",
+          "scope": "entity_identity_only",
+          "quote": "若热普·马里亚·茹若尔·吉伯特（Josep Maria Jujol i Gibert, 1879—1949 年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1879—1949 年",
+          "span": "L641",
+          "claim": "源文给出生卒年（数字后有空格，照录）。",
+          "scope": "basic_fact",
+          "quote": "1879—1949 年"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "与高迪建筑的表现和丰富性相平行，建造私人别墅和城市建筑",
+          "span": "L641",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "他们所有人都是用一种与高迪建筑中的表现和丰富性相平行的风格建造私人别墅和城市建筑"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文未给完整作品表",
+          "span": "L641",
+          "claim": "编辑处置说明。",
+          "scope": "source_claim",
+          "quote": "若热普·马里亚·茹若尔·吉伯特"
+        }
+      ]
+    }
+  ]
+}

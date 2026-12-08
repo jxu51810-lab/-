@@ -1,0 +1,1379 @@
+{
+  "actual_baseline": {
+    "d_my_agent": {
+      "authority_hashes": {
+        "01-domain/ku-types.md": "3be2dc998018b1bffe917583b11434e0f1139137ba35dd558ad321e9f4452b44",
+        "config/ku-types.json": "548ca1b32668926441dae4c2fa1dbe5cd907e29894bc228c53a29e1b453bef1f"
+      },
+      "body_first_rule": "one_of",
+      "body_min": 6,
+      "body_sections": [
+        "## 描述",
+        "## 定义",
+        "## 核心内容",
+        "## 在层级体系中的位置",
+        "## 相关知识元",
+        "## 验证状态",
+        "## 参考文献"
+      ],
+      "doc_ids": [
+        "2026-mineru-ch01-prehistoric",
+        "2026-mineru-ch02-early-civilizations"
+      ],
+      "file_count": 47,
+      "has": {
+        "_claim_reviews.jsonl": false,
+        "_relation_reviews.jsonl": false,
+        "_review.yml": false,
+        "_support_bundles.yml": false,
+        "candidate-ledger.jsonl": true,
+        "check_pipeline.py": false,
+        "graph.py": false,
+        "index.py": false,
+        "predicates.yml": false,
+        "registry.yml": false,
+        "semantic_review.py": false,
+        "status.py": false,
+        "structure_build.py": false,
+        "validate.py": false,
+        "verify_fullmd.py": false
+      },
+      "ku_instances": 0,
+      "optional_group_count": 30,
+      "recommended_fields": [
+        "evidence_status",
+        "sub_type",
+        "tags"
+      ],
+      "relation_vocab_count": 67,
+      "required_fields": [
+        "confidence",
+        "consensus",
+        "created",
+        "last_verified",
+        "name_en",
+        "review_due",
+        "source_count",
+        "sources",
+        "title",
+        "type",
+        "updated",
+        "version"
+      ],
+      "role_vocab_count": 13,
+      "root": "D:/+++/2026-12-01-19-51-15/my-agent",
+      "state_markers_count": 8,
+      "sub_type_vocab_types": [
+        "event",
+        "institution",
+        "person",
+        "place",
+        "procedure",
+        "publication",
+        "term"
+      ],
+      "unit_types": [
+        "event",
+        "institution",
+        "person",
+        "place",
+        "procedure",
+        "publication",
+        "term",
+        "work"
+      ]
+    },
+    "e_my_agent": {
+      "candidate_statuses": {
+        "review_required": 10
+      },
+      "candidate_types": [
+        "event",
+        "institution",
+        "person",
+        "place",
+        "procedure",
+        "publication",
+        "term",
+        "work"
+      ],
+      "candidates_count": 10,
+      "discovery_keys": [
+        "policy",
+        "report_version",
+        "signals",
+        "source_line_count",
+        "source_path",
+        "source_sha256",
+        "summary"
+      ],
+      "discovery_signal_count": 142,
+      "field_proposals": [
+        "classification_basis",
+        "geographic_scope",
+        "temporal_scope"
+      ],
+      "file_count": 15,
+      "has": {
+        "_claim_reviews.jsonl": false,
+        "_relation_reviews.jsonl": false,
+        "_review.yml": false,
+        "_support_bundles.yml": false,
+        "check_pipeline.py": false,
+        "graph.py": false,
+        "index.py": false,
+        "predicates.yml": false,
+        "registry.yml": false,
+        "semantic_review.py": false,
+        "status.py": false,
+        "structure_build.py": false,
+        "validate.py": false,
+        "verify_fullmd.py": false
+      },
+      "optional_metadata_count": 30,
+      "required_metadata": [
+        "confidence",
+        "consensus",
+        "created",
+        "last_verified",
+        "name_en",
+        "review_due",
+        "source_count",
+        "sources",
+        "title",
+        "type",
+        "updated",
+        "version"
+      ],
+      "root": "E:/知识库/my-agent",
+      "schema_sha256": "cb57a946477523d2a79dbf3867afd3b777bec41c6c4f9ad7baeef6b121daac6b",
+      "test_files": [
+        "tests/test_knowledge_unit_templates.py",
+        "tests/type_boundary_discovery.test.mjs",
+        "tests/type_candidates.test.mjs"
+      ],
+      "type_field_counts": {
+        "event": 17,
+        "institution": 19,
+        "person": 21,
+        "place": 16,
+        "procedure": 19,
+        "publication": 26,
+        "term": 21,
+        "work": 22
+      },
+      "unit_types": [
+        "event",
+        "institution",
+        "person",
+        "place",
+        "procedure",
+        "publication",
+        "term",
+        "work"
+      ]
+    }
+  },
+  "audit_version": 1,
+  "checks": [
+    {
+      "d_my_agent": "8 类：['event', 'institution', 'person', 'place', 'procedure', 'publication', 'term', 'work']",
+      "e_my_agent": "8 类：['event', 'institution', 'person', 'place', 'procedure', 'publication', 'term', 'work']",
+      "evidence": {
+        "d_missing_7": [
+          "archive",
+          "building",
+          "civilization",
+          "concept",
+          "culture",
+          "family",
+          "political-entity"
+        ],
+        "e_missing_7": [
+          "archive",
+          "building",
+          "civilization",
+          "concept",
+          "culture",
+          "family",
+          "political-entity"
+        ],
+        "manual_15_types": [
+          "人物",
+          "家族",
+          "机构",
+          "政治主体",
+          "文明",
+          "文化",
+          "地点",
+          "建筑",
+          "作品",
+          "出版物",
+          "档案",
+          "术语",
+          "观念",
+          "事件",
+          "工序"
+        ],
+        "manual_en": [
+          "person",
+          "family",
+          "institution",
+          "political-entity",
+          "civilization",
+          "culture",
+          "place",
+          "building",
+          "work",
+          "publication",
+          "archive",
+          "term",
+          "concept",
+          "event",
+          "procedure"
+        ]
+      },
+      "id": "A-01",
+      "manual_lines": "L27-35 / L213-251",
+      "requirement": "分类契约 = 15 类 + 受控子类 + 角色 + 准入四问 + 判定顺序",
+      "step": "第1步 分类",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "config/frontmatter.sub_type_vocab 覆盖 7 类（COPYS 抽取值）",
+      "e_my_agent": "schema 无受控子类表，仅在 optional_metadata 提到 sub_type",
+      "evidence": {
+        "manual_example_subtypes": "机构 18 个受控子类（L259）"
+      },
+      "id": "A-02",
+      "manual_lines": "L255-259",
+      "requirement": "每类有受控 sub_type，未列出值一律非法；子类决定字段模板",
+      "step": "第1步 分类",
+      "track": "主轨·搭建七步",
+      "verdict": "partial"
+    },
+    {
+      "d_my_agent": "hierarchy.role_vocab 有 13 值，但为层级 role 词表，非可建卡/不可建卡闸门",
+      "e_my_agent": "无角色字段、无硬闸门",
+      "evidence": {
+        "manual_roles": [
+          "actor",
+          "apparatus",
+          "context",
+          "mention_only",
+          "source_document",
+          "subject",
+          "subject_matter"
+        ]
+      },
+      "id": "A-03",
+      "manual_lines": "L261-270 / L277",
+      "requirement": "认识论角色 7 值，且『角色是否可建卡』是硬闸门（mention_only/subject_matter/apparatus 一律 reject）",
+      "step": "第1步 分类",
+      "track": "主轨·搭建七步",
+      "verdict": "conflict"
+    },
+    {
+      "d_my_agent": "405 条候选统一 undetermined / candidate / pending；无逐对象四问裁决、无 admit/reject",
+      "e_my_agent": "10 项候选三态 {'review_required': 10}，但无准入四问",
+      "evidence": {
+        "d_candidate_status": "undetermined（统一）",
+        "e_candidate_statuses": {
+          "review_required": 10
+        },
+        "manual_questions": [
+          "断言问",
+          "端点问",
+          "区分问",
+          "角色问"
+        ]
+      },
+      "id": "A-04",
+      "manual_lines": "L272-287 / L619",
+      "requirement": "准入四问（断言/端点/区分/角色）→ admit / pending / reject，并记录分类账与 mention 表",
+      "step": "第1步 分类",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "config 无判定顺序；边界分析只做『能容纳多个 KU → structure node』一条",
+      "e_my_agent": "SKILL.md 有 8 类逐类判断提示，但无 10 步顺序、无观念/建筑/文明等类型",
+      "evidence": {
+        "manual_steps": [
+          "① 一个词可下定义？              → 术语",
+          "② 多个术语构成的思想整体？        → 观念",
+          "③ 可重复、有角色步骤的操作？      → 工序",
+          "④ 一次性、有起止时间的发生？      → 事件",
+          "⑤ 是集体？",
+          "⑥ 地理实体？                    → 地点",
+          "⑦ 不可移动、可进入的建造物？      → 建筑",
+          "⑧ 可移动、可观看的造物？          → 作品",
+          "⑨ 文本？已刊 → 出版物；未刊 → 档案",
+          "⑩ 单个自然人？                  → 人物"
+        ]
+      },
+      "id": "A-05",
+      "manual_lines": "L233-253",
+      "requirement": "判定顺序 10 步，知识种类（术语/观念/工序/事件）优先于对象种类",
+      "step": "第1步 分类",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "无 Other 池；8 类锁定，靠『候选驱动』口头规则",
+      "e_my_agent": "AGENTS.md 明确『不新增知识元类型』、family/archive 不得混入",
+      "evidence": {
+        "note": "E 盘把『不得新增』写死，与手册『攒够同类再涌现』的机制相反"
+      },
+      "id": "A-06",
+      "manual_lines": "L535 / L67 / L74",
+      "requirement": "类型演化、Other 池：类型/子类新增先入池，攒够同类再涌现，不得为单个案例新增",
+      "step": "第1步 分类",
+      "track": "主轨·搭建七步",
+      "verdict": "conflict"
+    },
+    {
+      "d_my_agent": "必填 12 / 推荐 3 / 可选分组 30；必填含手册 14 项之外的验证字段",
+      "e_my_agent": "required_metadata 12 / optional 30",
+      "evidence": {
+        "d_required": [
+          "confidence",
+          "consensus",
+          "created",
+          "last_verified",
+          "name_en",
+          "review_due",
+          "source_count",
+          "sources",
+          "title",
+          "type",
+          "updated",
+          "version"
+        ],
+        "e_required": [
+          "confidence",
+          "consensus",
+          "created",
+          "last_verified",
+          "name_en",
+          "review_due",
+          "source_count",
+          "sources",
+          "title",
+          "type",
+          "updated",
+          "version"
+        ],
+        "manual_14": [
+          "title",
+          "name_en",
+          "type",
+          "sources",
+          "created",
+          "updated",
+          "aliases",
+          "sub_type",
+          "status",
+          "conflicts",
+          "evidence_status",
+          "confidence",
+          "links",
+          "location"
+        ],
+        "manual_mandatory": [
+          "created",
+          "name_en",
+          "sources",
+          "title",
+          "type",
+          "updated"
+        ],
+        "outside_manual_14_in_d": [
+          "consensus",
+          "last_verified",
+          "review_due",
+          "source_count",
+          "version"
+        ],
+        "outside_manual_14_in_e": [
+          "consensus",
+          "last_verified",
+          "review_due",
+          "source_count",
+          "version"
+        ]
+      },
+      "id": "A-07",
+      "manual_lines": "L305-324",
+      "requirement": "元数据 14 项全局统一；硬规则『任何类型不得新增元数据字段』",
+      "step": "第2步 字段",
+      "track": "主轨·搭建七步",
+      "verdict": "conflict"
+    },
+    {
+      "d_my_agent": "confidence 被列入 12 个机械必填字段（手填语义）",
+      "e_my_agent": "confidence/consensus 被列入 required_metadata，空白模板直接写空字符串",
+      "evidence": {
+        "d_has_status_py": false,
+        "e_has_status_py": false,
+        "manual_derived": [
+          "confidence",
+          "evidence_status"
+        ],
+        "manual_status_ladder": "unverified→source_backed→partially_verified→externally_verified"
+      },
+      "id": "A-08",
+      "manual_lines": "L319-320 / L414-427 / L866",
+      "requirement": "evidence_status 与 confidence 是派生的，不手填；由 status.py 逐陈述→字段→整卡取最低",
+      "step": "第2步 字段",
+      "track": "主轨·搭建七步",
+      "verdict": "conflict"
+    },
+    {
+      "d_my_agent": "body_template.sections 并集 7 项、首节 one_of（6 项底线）",
+      "e_my_agent": "create_knowledge_unit_template.py 生成 3 节：描述 / 核心内容 / 参考文献",
+      "evidence": {
+        "d_first_rule": "one_of",
+        "d_sections": [
+          "## 描述",
+          "## 定义",
+          "## 核心内容",
+          "## 在层级体系中的位置",
+          "## 相关知识元",
+          "## 验证状态",
+          "## 参考文献"
+        ],
+        "manual_five": [
+          "描述",
+          "知识主体",
+          "来源语境",
+          "评价与争议",
+          "关系"
+        ]
+      },
+      "id": "A-09",
+      "manual_lines": "L326-334",
+      "requirement": "内容 5 节：['描述', '知识主体', '来源语境', '评价与争议', '关系']；关系单独一层，不进内容",
+      "step": "第2步 字段",
+      "track": "主轨·搭建七步",
+      "verdict": "partial"
+    },
+    {
+      "d_my_agent": "COPYS 类型专有字段含 associated_* / relations 等，未做『关系不进内容』裁决",
+      "e_my_agent": "optional_metadata 含 relations / related / weak_associations，与关系层并存",
+      "evidence": {
+        "note": "手册 §7.1 另禁 related_to / associated_with 泛关联；此处标为需核对的同名风险，不直接判违规"
+      },
+      "id": "A-10",
+      "manual_lines": "L303 / L355 / L863",
+      "requirement": "一条信息只在一个层；亲缘/师承/委托/收藏一律进关系层，不进内容字段",
+      "step": "第2步 字段",
+      "track": "主轨·搭建七步",
+      "verdict": "conflict"
+    },
+    {
+      "d_my_agent": "config 有 3 套并列的类型专有字段（7 类），差异只登记未裁决",
+      "e_my_agent": "schema 有 8 类 fields：{'person': 21, 'institution': 19, 'place': 16, 'work': 22, 'publication': 26, 'term': 21, 'procedure': 19, 'event': 17}",
+      "evidence": {
+        "note": "两套都只有 8 类，故不存在手册 15 类中 7 类的字段组"
+      },
+      "id": "A-11",
+      "manual_lines": "L343-355",
+      "requirement": "各类专有字段组：人物 21 / 机构 12 / 作品 20 / 术语 13 / 观念 18",
+      "step": "第2步 字段",
+      "track": "主轨·搭建七步",
+      "verdict": "partial"
+    },
+    {
+      "d_my_agent": "config 无值形式契约；候选引文用行号但无 [S1，Lxxx] 证据写法",
+      "e_my_agent": "模板写『<依据真实材料说明…>』占位，未定义三选一未知值",
+      "evidence": {},
+      "id": "A-12",
+      "manual_lines": "L336-367",
+      "requirement": "字段确定四方法 + 值的形式（日期精度 / 人名 / 尺寸 / [S1，Lxxx] / 未知三选一 未核·未载·不适用）",
+      "step": "第2步 字段",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "relations.controlled_vocabulary 67 条（来自 COPYS relation-types.yml），无 predicates.yml",
+      "e_my_agent": "无谓词表、无 predicates.yml",
+      "evidence": {
+        "d_predicates_yml": false,
+        "e_predicates_yml": false,
+        "note": "手册只声明 44 个谓词，清单在未提供的 predicates.yml 中；本脚本不编造谓词名"
+      },
+      "id": "A-13",
+      "manual_lines": "L443-451 / L75",
+      "requirement": "44 个正向谓词，predicates.yml 是唯一机器事实源；未列入谓词不得使用",
+      "step": "第3步 关系",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "无 domain/range 表",
+      "e_my_agent": "无 domain/range 表",
+      "evidence": {},
+      "id": "A-14",
+      "manual_lines": "L449 / L877",
+      "requirement": "domain/range 强制表（如 member_of 只允许 person → family/institution），不符不建",
+      "step": "第3步 关系",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "无关系区、0 relation",
+      "e_my_agent": "无关系区、0 relation",
+      "evidence": {},
+      "id": "A-15",
+      "manual_lines": "L453-465",
+      "requirement": "关系区写法：每条一行、谓词受控、链接对方卡、双向都写、机器去重存一条边",
+      "step": "第3步 关系",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "文件不存在",
+      "e_my_agent": "文件不存在",
+      "evidence": {
+        "d_has_file": false,
+        "e_has_file": false
+      },
+      "id": "A-16",
+      "manual_lines": "L467-473 / L104",
+      "requirement": "关系门禁 _relation_reviews.jsonl 显式判读放行，断言指纹匹配",
+      "step": "第3步 关系",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "无 evidence/ 目录、无 9 列表；只有 candidate-ledger.jsonl 与逐字引文校验",
+      "e_my_agent": "无 evidence/ 目录、无 9 列表；候选 json 只有 section/line/anchor",
+      "evidence": {
+        "manual_9_cols": [
+          "evidence_id",
+          "ku_id",
+          "field",
+          "source_id",
+          "source_span",
+          "original_quote",
+          "claim_scope",
+          "independence_group",
+          "accessed_date"
+        ]
+      },
+      "id": "A-17",
+      "manual_lines": "L373-387 / L99-105",
+      "requirement": "证据 9 列：['evidence_id', 'ku_id', 'field', 'source_id', 'source_span', 'original_quote', 'claim_scope', 'independence_group', 'accessed_date']",
+      "step": "第4步 证据",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "无 claim_scope 字段",
+      "e_my_agent": "无 claim_scope 字段",
+      "evidence": {},
+      "id": "A-18",
+      "manual_lines": "L389-399",
+      "requirement": "claim_scope 5 级（['entity_identity_only', 'basic_fact', 'bibliographic_fact', 'source_claim', 'interpretive_claim']），单源一律封顶 source_backed",
+      "step": "第4步 证据",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "无独立性分组；S1/S2 是两个独立 doc-id，无 work_id 归并",
+      "e_my_agent": "只在候选 json 记 source_path/sha256，无独立性组",
+      "evidence": {},
+      "id": "A-19",
+      "manual_lines": "L401-412",
+      "requirement": "independence_group 6 组（['wikimedia', 'book_<doc_id>', 'authority_record', 'scholarly_independent', 'archive_original', 'independent_web']），同组不算独立第二来源",
+      "step": "第4步 证据",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "state_honesty 有 8 个不确定性标记；manifest.status=blocked（人工语义占位）",
+      "e_my_agent": "无 status.py、无派生状态",
+      "evidence": {},
+      "id": "A-20",
+      "manual_lines": "L414-429 / L178",
+      "requirement": "状态派生：逐陈述→字段→整卡取最低；confidence 由缺口与独立性决定",
+      "step": "第4步 证据",
+      "track": "主轨·搭建七步",
+      "verdict": "partial"
+    },
+    {
+      "d_my_agent": "三文件均不存在",
+      "e_my_agent": "三文件均不存在",
+      "evidence": {
+        "d": {
+          "_claim_reviews.jsonl": false,
+          "_review.yml": false,
+          "_support_bundles.yml": false
+        },
+        "e": {
+          "_claim_reviews.jsonl": false,
+          "_review.yml": false,
+          "_support_bundles.yml": false
+        }
+      },
+      "id": "A-21",
+      "manual_lines": "L431-439 / L100-104",
+      "requirement": "语义判读三件套：_review.yml / _claim_reviews.jsonl / _support_bundles.yml",
+      "step": "第4步 证据",
+      "track": "主轨·搭建七步",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "02-sources/<doc-id>/source-registry.json 每章一份；无 registry.yml、work_id、independence_group、kind",
+      "e_my_agent": "无 registry.yml；候选 json 只记 source_path / source_sha256 / line_count",
+      "evidence": {
+        "d_doc_ids": [
+          "2026-mineru-ch01-prehistoric",
+          "2026-mineru-ch02-early-civilizations"
+        ],
+        "d_registry": false,
+        "e_registry": false
+      },
+      "id": "B-01",
+      "manual_lines": "L586-600 / L86",
+      "requirement": "全局 02-sources/registry.yml：kind / path / original_path / work_id / independence_group",
+      "step": "第1步 登记来源",
+      "track": "辅轨·实操清单",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "S1/S2 为两个独立 doc-id；跨章观察只登记共现线索，未归并同一著作",
+      "e_my_agent": "只处理 chapter-1，无跨章登记",
+      "evidence": {},
+      "id": "B-02",
+      "manual_lines": "L600 / L406",
+      "requirement": "检查点：同一著作不同章节共用 work_id 与独立性组（book_<work_id>）",
+      "step": "第1步 登记来源",
+      "track": "辅轨·实操清单",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "verify_fullmd.py 不存在；7/8 项质检缺陷登记在 source-registry.json，但无逐疑点结论",
+      "e_my_agent": "verify_fullmd.py 不存在；chapter-1-prehistory-type-review.md 记录提取缺口，无逐条处置结论",
+      "evidence": {
+        "d_verify_fullmd": false,
+        "e_verify_fullmd": false
+      },
+      "id": "B-03",
+      "manual_lines": "L602-610 / L131 / L889",
+      "requirement": "verify_fullmd.py 检查覆盖 + 收尾疑点，逐条处置并保留行号与修订依据",
+      "step": "第2步 转写检查",
+      "track": "辅轨·实操清单",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "agent-reading-notes.json 只登记『观察到的提及』（73 + 332 条），mention_kind 为文本形式、与类型无关；0 建卡",
+      "e_my_agent": "做了 10 项类型候选 + 142 条边界信号，较接近但无角色/准入/建卡",
+      "evidence": {
+        "d_note": "停在门禁 blocked 在手册里不算错（pending 不建卡），但手册要求逐对象 admit/pending/reject",
+        "e_field_proposals": [
+          "classification_basis",
+          "geographic_scope",
+          "temporal_scope"
+        ]
+      },
+      "id": "B-04",
+      "manual_lines": "L612-619 / L679-732",
+      "requirement": "提示词 1（发现对象）→ 2（消歧/角色/类型/准入四问）→ 3（建卡：14 元数据 + 五节 + 9 列证据表）",
+      "step": "第3步 阅读提炼",
+      "track": "辅轨·实操清单",
+      "verdict": "partial"
+    },
+    {
+      "d_my_agent": "无 catalog、无 mention 表；405 候选统一 undetermined",
+      "e_my_agent": "processing/ 下只有 chapter-1/ 与审阅记录，无 catalog/mention",
+      "evidence": {},
+      "id": "B-05",
+      "manual_lines": "L619 / L118 / L285",
+      "requirement": "分类账 04-processing/catalog/ 逐对象 admit/reject/pending；reject 记 mention 表",
+      "step": "第3步 阅读提炼",
+      "track": "辅轨·实操清单",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "0 张卡、0 条证据表",
+      "e_my_agent": "0 张卡、0 条证据表",
+      "evidence": {},
+      "id": "B-06",
+      "manual_lines": "L621-625 / L734-749",
+      "requirement": "按卡片陈述逐条登记 9 列证据；原书 original_quote 逐字必填，claim_scope 不越级",
+      "step": "第4步 登记证据",
+      "track": "辅轨·实操清单",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "4 个目录且编号错位：03-processing（手册为 04-processing）、04-knowledge（手册为 03-knowledge）",
+      "e_my_agent": "4 个目录：knowledge-types / processing / scripts / tests（无 01-rules、03-knowledge、05-scripts）",
+      "evidence": {
+        "manual_workspaces": 6
+      },
+      "id": "C-01",
+      "manual_lines": "L56-142",
+      "requirement": "六个工作区：01-rules / 02-sources / 03-knowledge / 04-processing / 05-scripts / 06-ui-preview",
+      "step": "全局",
+      "track": "横向·结构与治理",
+      "verdict": "partial"
+    },
+    {
+      "d_my_agent": "无 01-rules/；事实源是 COPYS 空模板契约",
+      "e_my_agent": "无 01-rules/；事实源是 INFO-KU 字段说明",
+      "evidence": {
+        "count_named": 20,
+        "found_in_e_kb": {},
+        "manual_named_rule_files": [
+          "00-principles.md",
+          "01-boundary.md",
+          "01-evolution.md",
+          "01-sub-types.md",
+          "01-taxonomy.md",
+          "02-content-fields.md",
+          "02-fields.md",
+          "03-content.md",
+          "04-relation-evolution.md",
+          "04-relations.md",
+          "05-claim-scope.md",
+          "05-evidence-record.md",
+          "05-evidence.md",
+          "05-independence.md",
+          "05-status-derivation.md",
+          "07-pipeline.md",
+          "08-quality.md",
+          "admission.md",
+          "predicates.yml",
+          "roles.md"
+        ],
+        "missing_count": 20,
+        "missing_in_e_kb": [
+          "00-principles.md",
+          "01-boundary.md",
+          "01-evolution.md",
+          "01-sub-types.md",
+          "01-taxonomy.md",
+          "02-content-fields.md",
+          "02-fields.md",
+          "03-content.md",
+          "04-relation-evolution.md",
+          "04-relations.md",
+          "05-claim-scope.md",
+          "05-evidence-record.md",
+          "05-evidence.md",
+          "05-independence.md",
+          "05-status-derivation.md",
+          "07-pipeline.md",
+          "08-quality.md",
+          "admission.md",
+          "predicates.yml",
+          "roles.md"
+        ],
+        "note": "手册自述配套规则文件在 01-rules/（称 25 个；脚本从 §3.1 目录树抓到具名 20 个，另有 06-*.md 通配项未计入）。E 盘知识库中这 20 个具名文件全部不存在。本脚本只核对手册具名文件，不编造其内容。"
+      },
+      "id": "C-02",
+      "manual_lines": "L62-83 / L1017-1032 / L5",
+      "requirement": "规则正文以 01-rules/ 为准（手册称 25 个文件）",
+      "step": "全局",
+      "track": "横向·结构与治理",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "6 个自写脚本，均非手册点名的 8 个核心脚本；用 verify_* 自建复验替代",
+      "e_my_agent": "3 个脚本 + 3 个测试；无手册点名的核心脚本",
+      "evidence": {
+        "d_has": {
+          "check_pipeline.py": false,
+          "graph.py": false,
+          "index.py": false,
+          "semantic_review.py": false,
+          "status.py": false,
+          "structure_build.py": false,
+          "validate.py": false,
+          "verify_fullmd.py": false
+        },
+        "e_has": {
+          "check_pipeline.py": false,
+          "graph.py": false,
+          "index.py": false,
+          "semantic_review.py": false,
+          "status.py": false,
+          "structure_build.py": false,
+          "validate.py": false,
+          "verify_fullmd.py": false
+        },
+        "manual_named_scripts": [
+          "apply_research_literature.py",
+          "check_pipeline.py",
+          "evidence_utils.py",
+          "extract_wiki_literature.py",
+          "fetch_wiki_full.py",
+          "graph.py",
+          "index.py",
+          "migrate_s1_evidence.py",
+          "refill_original_quote.py",
+          "semantic_review.py",
+          "status.py",
+          "structure_build.py",
+          "validate.py",
+          "verify_fullmd.py"
+        ],
+        "script_missing_count": 14,
+        "script_missing_in_e_kb": [
+          "apply_research_literature.py",
+          "check_pipeline.py",
+          "evidence_utils.py",
+          "extract_wiki_literature.py",
+          "fetch_wiki_full.py",
+          "graph.py",
+          "index.py",
+          "migrate_s1_evidence.py",
+          "refill_original_quote.py",
+          "semantic_review.py",
+          "status.py",
+          "structure_build.py",
+          "validate.py",
+          "verify_fullmd.py"
+        ],
+        "script_named_count": 14,
+        "script_note": "手册称 23 个；脚本从 §3.1 目录树抓到具名 14 个，其余为 test_*.py 等通配或未逐行列出项，故 14 ≠ 23 属口径差异，不是缺口数。"
+      },
+      "id": "C-03",
+      "manual_lines": "L124-139 / L875-897",
+      "requirement": "05-scripts/ 共 23 个脚本，含 status/index/graph/structure_build/check_pipeline/semantic_review/validate/verify_fullmd",
+      "step": "全局",
+      "track": "横向·结构与治理",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "未使用；改为自建 compact-v4 字段与候选 schema",
+      "e_my_agent": "未使用；改为自建候选 manifest 与启发式发现器",
+      "evidence": {
+        "manual_self_inconsistency": {
+          "L578": "> 每一步都给出命令、检查点和对应提示词编号。提示词模板见第十四章。",
+          "note": "§十一 导语称『提示词模板见第十四章』，实际提示词模板在 §十二；§十四 是脚本速查。"
+        },
+        "prompt_titles": [
+          "### 提示词 1 · 阅读提炼（发现对象）",
+          "### 提示词 2 · 消歧、角色、类型、准入",
+          "### 提示词 3 · 建卡",
+          "### 提示词 4 · 登记证据",
+          "### 提示词 5 · 语义判读（陈述是否被支持）",
+          "### 提示词 6 · 组合支持（多段／多源合读）",
+          "### 提示词 7 · 关系判读",
+          "### 提示词 8 · 知识发现",
+          "### 提示词 9 · 审阅",
+          "### 提示词 10 · 补足"
+        ]
+      },
+      "id": "C-04",
+      "manual_lines": "L675-852 / L578",
+      "requirement": "提示词 1–10 模板（手册共 10 条）可直接复制给 Agent",
+      "step": "全局",
+      "track": "横向·结构与治理",
+      "verdict": "missing"
+    },
+    {
+      "d_my_agent": "有 verify_ku_types / verify_processing_package / audit_* 自建复验，非 unittest + check_pipeline",
+      "e_my_agent": "有 unittest + node --test 测试，但无 check_pipeline 统一只读检查",
+      "evidence": {
+        "e_test_files": [
+          "tests/test_knowledge_unit_templates.py",
+          "tests/type_boundary_discovery.test.mjs",
+          "tests/type_candidates.test.mjs"
+        ]
+      },
+      "id": "C-05",
+      "manual_lines": "L518-527 / L654-662",
+      "requirement": "修改后必做：status → index → graph → structure_build → unittest → check_pipeline",
+      "step": "全局",
+      "track": "横向·结构与治理",
+      "verdict": "partial"
+    },
+    {
+      "d_my_agent": "0 KU 实例 → 按门槛未到，不算缺漏；层级值全 pending_source",
+      "e_my_agent": "0 正式知识元 → 同样未到门槛",
+      "evidence": {},
+      "id": "C-06",
+      "manual_lines": "L486 / L557 / L664",
+      "requirement": "知识发现：攒够 20 个新 KU，Agent 触发增量发现（Topic→Theme→Dimension→Domain）",
+      "step": "全局",
+      "track": "横向·结构与治理",
+      "verdict": "aligned"
+    },
+    {
+      "d_my_agent": "事实源是 E:/知识库/COPYS（信息可视化史空模板），与手册不同源",
+      "e_my_agent": "事实源是 E:/知识库/知识元分析/INFO-KU（信息可视化史成稿），与手册不同源",
+      "evidence": {
+        "i_volume_ch17_pdf": [
+          "第17章 欧美现代设计.pdf"
+        ],
+        "manual_example": {
+          "L903": "以「亨利·福特」为例，展示一次完整闭环。",
+          "L930": "- citation: \"《世界设计史》第 17 章，L88–99\""
+        }
+      },
+      "id": "C-07",
+      "manual_lines": "L903 / L930",
+      "requirement": "手册最小完整示例即《世界设计史》第 17 章（亨利·福特），说明手册就是本项目的领域权威标尺",
+      "step": "全局",
+      "track": "横向·事实源",
+      "verdict": "conflict"
+    }
+  ],
+  "counts": {
+    "aligned": 1,
+    "conflict": 6,
+    "missing": 20,
+    "partial": 7
+  },
+  "decisions_resolved_by_manual": [
+    {
+      "id": "D-01",
+      "manual_lines": "L215-231",
+      "manual_ruling": "§4.1 十五类中第 2 类『家族』、第 11 类『档案』为独立类型；另有政治主体/文明/文化/建筑/观念",
+      "pending": "是否引入 family / archive 等类型",
+      "status": "手册已裁决，前四步却悬置 4 轮"
+    },
+    {
+      "id": "D-02",
+      "manual_lines": "L329 / L724",
+      "manual_ruling": "§5.3 内容五节首节『## 描述 中英双语，语义对应』；提示词 3 要求『描述（中英双语）』",
+      "pending": "描述是否双语",
+      "status": "手册已裁决，前四步却悬置 4 轮"
+    },
+    {
+      "id": "D-03",
+      "manual_lines": "L303 / L453-465 / L113",
+      "manual_ruling": "§5.1『一条信息只在一个层…一律进关系层，不进内容』；§7.2 关系在卡末『## 关系』区；§3.1 另有 relations.json 派生",
+      "pending": "关系是否外置",
+      "status": "手册已裁决，前四步却悬置 4 轮"
+    },
+    {
+      "id": "D-04",
+      "manual_lines": "L319-320 / L324",
+      "manual_ruling": "§5.2『evidence_status / confidence 派生，不手填』；且 14 项元数据外不得新增字段",
+      "pending": "验证字段是否必填",
+      "status": "手册已裁决，且前四步实际做法相反（列为必填）"
+    }
+  ],
+  "independence_note": "标尺从手册正文正则提取；被测数据从文件直接读取；未 import 本项目任何其他脚本，规避 F-01 自证循环。",
+  "invariants": {
+    "d_authority_hashes": {
+      "01-domain/ku-types.md": "3be2dc998018b1bffe917583b11434e0f1139137ba35dd558ad321e9f4452b44",
+      "config/ku-types.json": "548ca1b32668926441dae4c2fa1dbe5cd907e29894bc228c53a29e1b453bef1f"
+    },
+    "d_ku_instances": 0,
+    "e_read_only": true,
+    "manual_read_only": true,
+    "no_import_of_project_scripts": true,
+    "scope": "只记录不修复：新增报告与只读脚本；未改 E 盘、未重跑 adapt、未改 config/ku-types.json 与 01-domain/ku-types.md"
+  },
+  "manual": {
+    "admission_questions": [
+      "断言问",
+      "端点问",
+      "区分问",
+      "角色问"
+    ],
+    "claim_scopes": [
+      "entity_identity_only",
+      "basic_fact",
+      "bibliographic_fact",
+      "source_claim",
+      "interpretive_claim"
+    ],
+    "content_sections": [
+      "描述",
+      "知识主体",
+      "来源语境",
+      "评价与争议",
+      "关系"
+    ],
+    "decision_steps": [
+      "① 一个词可下定义？              → 术语",
+      "② 多个术语构成的思想整体？        → 观念",
+      "③ 可重复、有角色步骤的操作？      → 工序",
+      "④ 一次性、有起止时间的发生？      → 事件",
+      "⑤ 是集体？",
+      "⑥ 地理实体？                    → 地点",
+      "⑦ 不可移动、可进入的建造物？      → 建筑",
+      "⑧ 可移动、可观看的造物？          → 作品",
+      "⑨ 文本？已刊 → 出版物；未刊 → 档案",
+      "⑩ 单个自然人？                  → 人物"
+    ],
+    "declared": {
+      "admission_questions": 4,
+      "claim_scope_levels": 5,
+      "content_sections": 5,
+      "decision_steps": 10,
+      "evidence_columns": 9,
+      "independence_groups": 6,
+      "ku_types": 15,
+      "metadata_fields": 14,
+      "predicates": 44,
+      "rule_files": 25,
+      "scripts": 23,
+      "workspaces": 6
+    },
+    "evidence_columns": [
+      "evidence_id",
+      "ku_id",
+      "field",
+      "source_id",
+      "source_span",
+      "original_quote",
+      "claim_scope",
+      "independence_group",
+      "accessed_date"
+    ],
+    "independence_groups": [
+      "wikimedia",
+      "book_<doc_id>",
+      "authority_record",
+      "scholarly_independent",
+      "archive_original",
+      "independent_web"
+    ],
+    "line_count": 1032,
+    "manual_self_inconsistency": {
+      "L578": "> 每一步都给出命令、检查点和对应提示词编号。提示词模板见第十四章。",
+      "note": "§十一 导语称『提示词模板见第十四章』，实际提示词模板在 §十二；§十四 是脚本速查。"
+    },
+    "metadata": [
+      "title",
+      "name_en",
+      "type",
+      "sources",
+      "created",
+      "updated",
+      "aliases",
+      "sub_type",
+      "status",
+      "conflicts",
+      "evidence_status",
+      "confidence",
+      "links",
+      "location"
+    ],
+    "metadata_derived": [
+      "confidence",
+      "evidence_status"
+    ],
+    "metadata_mandatory": [
+      "created",
+      "name_en",
+      "sources",
+      "title",
+      "type",
+      "updated"
+    ],
+    "numbering_systems": {
+      "build_seven_steps": [
+        {
+          "line": 29,
+          "text": "| 1 | **分类** | 15 类 + 子类 + 角色 + 准入四问 | 不知道「它是什么」，就不知道建不建卡 |"
+        },
+        {
+          "line": 30,
+          "text": "| 2 | **字段** | 元数据 14 项 + 内容五节 + 各类字段组 | 分类定了，才知道每类该写什么 |"
+        },
+        {
+          "line": 31,
+          "text": "| 3 | **关系** | 44 谓词 + domain/range + 关系区写法 | 关系不进内容，必须单独一层 |"
+        },
+        {
+          "line": 32,
+          "text": "| 4 | **证据** | 9 列 + claim_scope + 独立性 + 状态派生 | 有值必有证据，状态由证据算 |"
+        },
+        {
+          "line": 33,
+          "text": "| 5 | **工作流** | 五个语义任务 + 触发条件 | 任务按需触发，不强制走全流程 |"
+        },
+        {
+          "line": 34,
+          "text": "| 6 | **发现** | KU→Topic→Theme→Dimension→Domain | 结构从 KU 涌现，不预设 |"
+        },
+        {
+          "line": 35,
+          "text": "| 7 | **门禁** | 脚本检查 + 语义审阅 + 放行顺序 | 机械与语义分开，不能用退出码替代判断 |"
+        }
+      ],
+      "flow_nine_layers": [
+        {
+          "line": 148,
+          "text": "│ ① 来源层  02-sources/                                        │"
+        },
+        {
+          "line": 153,
+          "text": "│ ② 转写层  02-sources/<来源>/full.md                          │"
+        },
+        {
+          "line": 158,
+          "text": "│ ③ 提炼层  Agent 语义                                          │"
+        },
+        {
+          "line": 167,
+          "text": "│ ④ 证据层  03-knowledge/evidence/<类型>/<slug>.md              │"
+        },
+        {
+          "line": 172,
+          "text": "│ ⑤ 判读层  Agent 语义                                          │"
+        },
+        {
+          "line": 178,
+          "text": "│ ⑥ 状态层  status.py                                           │"
+        },
+        {
+          "line": 183,
+          "text": "│ ⑦ 关系层  卡内关系区 → graph.py 去重                           │"
+        },
+        {
+          "line": 188,
+          "text": "│ ⑧ 结构层  攒 20 KU → Agent 语义发现                            │"
+        },
+        {
+          "line": 193,
+          "text": "│ ⑨ 呈现层  _index.json / graph.html / structure/_index.json    │"
+        }
+      ],
+      "full_run_nine_steps": [
+        {
+          "line": 507,
+          "text": "1. 登记来源        02-sources/registry.yml"
+        },
+        {
+          "line": 508,
+          "text": "2. 检查转写        verify_fullmd.py（覆盖 + 收尾）"
+        },
+        {
+          "line": 509,
+          "text": "3. 阅读提炼        建卡 / 补卡 / 分类账"
+        },
+        {
+          "line": 510,
+          "text": "4. 登记证据        证据表 9 列"
+        },
+        {
+          "line": 511,
+          "text": "5. 语义判读        _review.yml / _claim_reviews.jsonl / _support_bundles.yml"
+        },
+        {
+          "line": 512,
+          "text": "6. 状态派生        status.py（先报告，授权后 --fix）"
+        },
+        {
+          "line": 513,
+          "text": "7. 重建派生        index.py → graph.py → structure_build.py"
+        },
+        {
+          "line": 514,
+          "text": "8. 检查            unittest → check_pipeline.py"
+        },
+        {
+          "line": 515,
+          "text": "9. 知识发现        攒够 20 KU 后，Agent 触发"
+        }
+      ],
+      "hands_on_steps": [
+        {
+          "line": 580,
+          "title": "### 第 0 步：环境"
+        },
+        {
+          "line": 586,
+          "title": "### 第 1 步：登记来源"
+        },
+        {
+          "line": 602,
+          "title": "### 第 2 步：转写检查"
+        },
+        {
+          "line": 612,
+          "title": "### 第 3 步：阅读提炼"
+        },
+        {
+          "line": 621,
+          "title": "### 第 4 步：登记证据"
+        },
+        {
+          "line": 627,
+          "title": "### 第 5 步：语义判读"
+        },
+        {
+          "line": 635,
+          "title": "### 第 6 步：状态派生"
+        },
+        {
+          "line": 644,
+          "title": "### 第 7 步：重建派生"
+        },
+        {
+          "line": 654,
+          "title": "### 第 8 步：检查"
+        },
+        {
+          "line": 664,
+          "title": "### 第 9 步：知识发现（攒够 20 个新 KU）"
+        },
+        {
+          "line": 668,
+          "title": "### 第 10 步：审阅与补足（按需）"
+        }
+      ],
+      "prompt_templates": [
+        {
+          "line": 679,
+          "title": "### 提示词 1 · 阅读提炼（发现对象）"
+        },
+        {
+          "line": 693,
+          "title": "### 提示词 2 · 消歧、角色、类型、准入"
+        },
+        {
+          "line": 717,
+          "title": "### 提示词 3 · 建卡"
+        },
+        {
+          "line": 734,
+          "title": "### 提示词 4 · 登记证据"
+        },
+        {
+          "line": 751,
+          "title": "### 提示词 5 · 语义判读（陈述是否被支持）"
+        },
+        {
+          "line": 768,
+          "title": "### 提示词 6 · 组合支持（多段／多源合读）"
+        },
+        {
+          "line": 784,
+          "title": "### 提示词 7 · 关系判读"
+        },
+        {
+          "line": 802,
+          "title": "### 提示词 8 · 知识发现"
+        },
+        {
+          "line": 822,
+          "title": "### 提示词 9 · 审阅"
+        },
+        {
+          "line": 837,
+          "title": "### 提示词 10 · 补足"
+        }
+      ]
+    },
+    "path": "E:/知识库/知识蒸馏系统搭建手册.md",
+    "roles": [
+      "actor",
+      "apparatus",
+      "context",
+      "mention_only",
+      "source_document",
+      "subject",
+      "subject_matter"
+    ],
+    "rule_files_named": [
+      "00-principles.md",
+      "01-boundary.md",
+      "01-evolution.md",
+      "01-sub-types.md",
+      "01-taxonomy.md",
+      "02-content-fields.md",
+      "02-fields.md",
+      "03-content.md",
+      "04-relation-evolution.md",
+      "04-relations.md",
+      "05-claim-scope.md",
+      "05-evidence-record.md",
+      "05-evidence.md",
+      "05-independence.md",
+      "05-status-derivation.md",
+      "07-pipeline.md",
+      "08-quality.md",
+      "admission.md",
+      "predicates.yml",
+      "roles.md"
+    ],
+    "script_files_named": [
+      "apply_research_literature.py",
+      "check_pipeline.py",
+      "evidence_utils.py",
+      "extract_wiki_literature.py",
+      "fetch_wiki_full.py",
+      "graph.py",
+      "index.py",
+      "migrate_s1_evidence.py",
+      "refill_original_quote.py",
+      "semantic_review.py",
+      "status.py",
+      "structure_build.py",
+      "validate.py",
+      "verify_fullmd.py"
+    ],
+    "sha256": "010ed3d7e7be0bf8ad6cc2f3a615cdaa74cbc03c2a344ac9c8cb9d40a8fab145",
+    "types": [
+      "人物",
+      "家族",
+      "机构",
+      "政治主体",
+      "文明",
+      "文化",
+      "地点",
+      "建筑",
+      "作品",
+      "出版物",
+      "档案",
+      "术语",
+      "观念",
+      "事件",
+      "工序"
+    ],
+    "worked_example": {
+      "L903": "以「亨利·福特」为例，展示一次完整闭环。",
+      "L930": "- citation: \"《世界设计史》第 17 章，L88–99\""
+    }
+  },
+  "manual_artifact_presence": {
+    "rule_files_found": {},
+    "rule_files_missing_count": 20,
+    "rule_files_named_count": 20,
+    "script_files_found": {},
+    "script_files_missing_count": 14,
+    "script_files_named_count": 14
+  },
+  "question": "以老师手册为标尺，自查前四步操作流程缺少了什么",
+  "step_numbering_ambiguity": {
+    "conclusion": "两轨结论收敛到同一批缺失契约，故歧义不影响缺漏判定。",
+    "note": "手册内部并存四套步骤编号，『前四步』无唯一映射，故双轨自查，不硬猜。",
+    "primary_track": "§1.1 搭建七步前四步：分类 / 字段 / 关系 / 证据（L27-35）",
+    "secondary_track": "§十一 实操清单第 1–4 步：登记来源 / 转写检查 / 阅读提炼 / 登记证据（L586-625）",
+    "systems": {
+      "build_seven_steps": {
+        "count": 7,
+        "first": "| 1 | **分类** | 15 类 + 子类 + 角色 + 准入四问 | 不知道「它是什么」，就不知道建不建卡 |"
+      },
+      "flow_nine_layers": {
+        "count": 9,
+        "first": "│ ① 来源层  02-sources/                                        │"
+      },
+      "full_run_nine_steps": {
+        "count": 9,
+        "first": "1. 登记来源        02-sources/registry.yml"
+      },
+      "hands_on_steps": {
+        "count": 11,
+        "first": "### 第 0 步：环境"
+      },
+      "prompt_templates": {
+        "count": 10,
+        "first": "### 提示词 1 · 阅读提炼（发现对象）"
+      }
+    }
+  },
+  "total_checks": 34
+}

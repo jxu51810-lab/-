@@ -1,0 +1,184 @@
+{
+  "cards": [
+    {
+      "slug": "olduvai-gorge",
+      "candidate_id": "olduvai-gorge-place",
+      "type": "place",
+      "title": "奥杜韦峡谷（Olduvai Gorge）",
+      "name_en": "Olduvai Gorge",
+      "doc_id": "world-design-history-ch1",
+      "chapter_id": "ch1",
+      "citation": "《世界设计史》第1章“史前时代”，L38",
+      "location": "第1章，最早的工具，奥杜韦文化段落",
+      "sentence_summary": "奥杜韦峡谷位于坦桑尼亚，奥杜韦文化得名于此；利基在此发现第一批奥杜韦工具。",
+      "description_zh": "奥杜韦峡谷（Olduvai Gorge）位于坦桑尼亚；奥杜韦文化得名于此，考古学家路易斯·利基在20世纪30年代于此处发现第一批奥杜韦类型工具。源文未给具体范围或坐标。[S1，L38]",
+      "description_en": "Olduvai Gorge is in Tanzania. The Oldowan culture is named after it, and Louis Leakey discovered the first Oldowan-type tools there in the 1930s. The source gives no precise boundaries or coordinates. [S1, L38]",
+      "source_context": "源文在解释奥杜韦文化得名与发现史时给出该峡谷的国别与发现者。",
+      "gaps": "具体范围、坐标、地质与考古地层信息未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与奥杜韦文化、路易斯·利基等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "奥杜韦峡谷（Olduvai Gorge）",
+          "span": "L38",
+          "claim": "该地点名为奥杜韦峡谷。",
+          "scope": "basic_fact",
+          "quote": "该文化得名于坦桑尼亚的奥杜韦峡谷"
+        },
+        {
+          "name": "place_type",
+          "value": "峡谷/考古遗址",
+          "span": "L38",
+          "claim": "源文称其为峡谷，并与奥杜韦文化的发现相关。",
+          "scope": "source_claim",
+          "quote": "该文化得名于坦桑尼亚的奥杜韦峡谷"
+        },
+        {
+          "name": "country",
+          "value": "坦桑尼亚",
+          "span": "L38",
+          "claim": "奥杜韦峡谷位于坦桑尼亚。",
+          "scope": "basic_fact",
+          "quote": "坦桑尼亚的奥杜韦峡谷"
+        },
+        {
+          "name": "historical_context",
+          "value": "奥杜韦文化得名于此；利基在此发现第一批奥杜韦类型工具。",
+          "span": "L38",
+          "claim": "奥杜韦文化得名于该峡谷，利基在此发现第一批工具。",
+          "scope": "basic_fact",
+          "quote": "在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具"
+        },
+        {
+          "name": "spatial_scope",
+          "value": "源文未给具体范围/坐标。",
+          "span": "L38",
+          "claim": "源文只给国别与峡谷名，未给范围或坐标。",
+          "scope": "entity_identity_only",
+          "quote": "该文化得名于坦桑尼亚的奥杜韦峡谷"
+        }
+      ]
+    },
+    {
+      "slug": "egypt",
+      "candidate_id": "egypt-place",
+      "type": "place",
+      "title": "埃及（Egypt）",
+      "name_en": "Egypt",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L128",
+      "location": "第2章，埃及，文明起源段落",
+      "sentence_summary": "埃及文明约公元前3100年发源于北非尼罗河流域；可耕地有限，人口分布较广，城市多为精英仪礼中心。",
+      "description_zh": "埃及是北非尼罗河流域的文明发源地；源文称埃及文明约在公元前3100年发源于此。与苏美尔相比，埃及可耕种土地更有限，人口分布更广，城市更倾向成为精英型仪礼中心。[S1，L128]",
+      "description_en": "Egypt is the region in the Nile valley of North Africa where, according to the source, Egyptian civilization originated around 3100 BCE. Compared with Sumer, arable land was more limited, population was more dispersed, and cities tended to be elite ceremonial centers. [S1, L128]",
+      "source_context": "源文在比较埃及与苏美尔的城市性质时给出埃及的位置与文明起源年代。",
+      "gaps": "古代与现代边界、具体城市清单、行政范围未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与法老、象形文字、纸莎草纸等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "埃及（Egypt）",
+          "span": "L128",
+          "claim": "该地点为埃及。",
+          "scope": "basic_fact",
+          "quote": "埃及文明发源于北非尼罗河流域"
+        },
+        {
+          "name": "place_type",
+          "value": "区域/文明发源地",
+          "span": "L128",
+          "claim": "源文将埃及作为文明发源的区域讨论。",
+          "scope": "source_claim",
+          "quote": "公元前3100年左右，埃及文明发源于北非尼罗河流域"
+        },
+        {
+          "name": "spatial_scope",
+          "value": "北非尼罗河流域",
+          "span": "L128",
+          "claim": "埃及文明发源于北非尼罗河流域。",
+          "scope": "basic_fact",
+          "quote": "北非尼罗河流域"
+        },
+        {
+          "name": "country",
+          "value": "埃及（现代国家；古代范围不同）",
+          "span": "L128",
+          "claim": "源文对应现代埃及所在区域，但古代范围不同。",
+          "scope": "source_claim",
+          "quote": "埃及文明发源于北非尼罗河流域"
+        },
+        {
+          "name": "historical_context",
+          "value": "埃及文明约公元前3100年发源；城市多为精英仪礼中心。",
+          "span": "L128",
+          "claim": "源文称埃及城市倾向成为精英型仪礼中心，而非人口众多的大都市。",
+          "scope": "source_claim",
+          "quote": "这些城市倾向于成为精英型的仪礼中心，而非居住人口众多的大都市中心"
+        }
+      ]
+    },
+    {
+      "slug": "mohenjo-daro",
+      "candidate_id": "mohenjo-daro-place",
+      "type": "place",
+      "title": "摩亨佐达罗（Mohenjo-Daro）",
+      "name_en": "Mohenjo-Daro",
+      "doc_id": "world-design-history-ch2",
+      "chapter_id": "ch2",
+      "citation": "《世界设计史》第2章“早期文明”，L181、L183",
+      "location": "第2章，印度河流域文明，城市与规划段落",
+      "sentence_summary": "摩亨佐达罗是印度河流域的哈拉帕文化城市，布局基于街道路网，有公共建筑、住宅与大型市场；鼎盛期为南亚最发达城市。",
+      "description_zh": "摩亨佐达罗（Mohenjo-Daro）是印度河流域的哈拉帕文化城市；其布局基于街道路网，确定了公共建筑、设施、住宅与大型市场的位置。源文称其因先进的工程设计与城市规划，在鼎盛期成为南亚最发达的城市。[S1，L181、L183]",
+      "description_en": "Mohenjo-Daro was a Harappan city in the Indus valley. Its layout was based on a street grid and fixed the locations of public buildings, facilities, housing, and a large market. The source states that, thanks to advanced engineering and urban planning, it became the most developed city in South Asia at its height. [S1, L181, L183]",
+      "source_context": "源文在讨论印度河流域城市时以摩亨佐达罗为例，强调其规划与工程。",
+      "gaps": "遗址范围、现代行政区、人口与具体建筑清单未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与哈拉帕文化、印度河流域文明、印章等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "摩亨佐达罗（Mohenjo-Daro）",
+          "span": "L183",
+          "claim": "该城市名为摩亨佐达罗。",
+          "scope": "basic_fact",
+          "quote": "摩亨佐达罗见证了建设方案的雄心"
+        },
+        {
+          "name": "place_type",
+          "value": "城市/考古遗址",
+          "span": "L183",
+          "claim": "源文将其作为城市讨论。",
+          "scope": "source_claim",
+          "quote": "其巅峰时期成为南亚最发达的城市"
+        },
+        {
+          "name": "spatial_scope",
+          "value": "印度河流域（今巴基斯坦东部/印度东北部）",
+          "span": "L181",
+          "claim": "印度河流域大致对应今巴基斯坦东部和印度东北部。",
+          "scope": "basic_fact",
+          "quote": "即今天的巴基斯坦东部和印度东北部地区"
+        },
+        {
+          "name": "administrative_context",
+          "value": "哈拉帕文化城市；布局基于街道路网，含公共建筑、设施、住宅与大型市场。",
+          "span": "L183",
+          "claim": "摩亨佐达罗的布局基于街道路网，并确定了公共建筑、住宅与市场位置。",
+          "scope": "basic_fact",
+          "quote": "其布局基于街道路网，确定了大量公共建筑、设施、住宅建筑以及一个大型市场的位置"
+        },
+        {
+          "name": "historical_context",
+          "value": "鼎盛期为南亚最发达城市。",
+          "span": "L183",
+          "claim": "源文称其鼎盛期为南亚最发达城市。",
+          "scope": "source_claim",
+          "quote": "由于摩亨佐达罗先进的工程设计和城市规划，其巅峰时期成为南亚最发达的城市"
+        }
+      ]
+    }
+  ]
+}

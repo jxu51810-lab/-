@@ -1,0 +1,417 @@
+{
+  "batch": "ch8-A",
+  "cards": [
+    {
+      "slug": "industrial-revolution",
+      "candidate_id": "industrial-revolution-term",
+      "type": "term",
+      "title": "工业革命",
+      "name_en": "Industrial Revolution",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章“欧洲与美国的工业革命”，L5",
+      "location": "第8章，`## · 起源于英国`（L3）首段",
+      "sentence_summary": "源文把「工业革命」一词的流行归给汤因比，并把英国的发生期定在 1760 年至约 1830 年，动力来自新能源、可工业化应用的发明与工厂生产系统三者合力。",
+      "description_zh": "工业革命（Industrial Revolution）是源文用于指称大规模生产体系建成的术语。其命名的广泛流行源自历史学家阿诺尔德·汤因比（Arnold Toynbee）。源文把它的发生条件归为三项共同作用：新能源、可工业化应用的发明、工厂生产系统；发生地是英国，时间从 1760 年延续至约 1830 年。亚布拉罕·达比在高炉中用焦炭提炼铁矿石、煤炭生产、詹姆斯·瓦特的蒸汽机发明，被列为这一过程的关键事件。[S1，L5]",
+      "description_en": "The Industrial Revolution is the term the source uses for the building of the mass-production system. Its wide currency is credited to the historian Arnold Toynbee. The source attributes it to three forces acting together — new energy sources, inventions that could be industrialised, and the factory system — originating in Britain and running from 1760 to about 1830, with Darby's coke-fired iron smelting, coal production and Watt's steam engine as the key events.",
+      "source_context": "位于全章开头，先给术语与时间框架，再逐项展开发明家、工程师与制造商三类角色。",
+      "gaps": "源文未给「工业革命」作为术语的完整学术史，只提到汤因比一人；亦未讨论该词后来在史学界的争议。章题把上限写作 1750（L1），正文作 1760（L5），本库并列照录，不取舍。",
+      "confidence": "medium",
+      "relations_note": "本章后续多张卡片（达比、瓦特、博尔顿、工厂体系等）在源文中是这一术语的构成要素，但 KDS 16 条谓词中没有「构成／属于」类关系可承接（`member_of` 的 domain 是 person），故只在此处文字说明，不建边。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "工业革命",
+          "span": "L5",
+          "claim": "源文给出该术语的中文名。",
+          "scope": "entity_identity_only",
+          "quote": "工业革命”一词的广泛应用"
+        },
+        {
+          "name": "term_original",
+          "value": "Industrial Revolution（源文未给出英文原词，仅给出发明家英文名）",
+          "span": "L5",
+          "claim": "源文全篇使用中文「工业革命」，未附英文对应词。",
+          "scope": "interpretive_claim",
+          "quote": "工业革命对于大规模生产体系的建成"
+        },
+        {
+          "name": "proposed_by",
+          "value": "阿诺尔德·汤因比（Arnold Toynbee）",
+          "span": "L5",
+          "claim": "源文把该词广泛应用的源头归给这位历史学家。",
+          "scope": "source_claim",
+          "quote": "源自历史学家阿诺尔德·汤因比（Arnold Toynbee）"
+        },
+        {
+          "name": "historical_context",
+          "value": "1760 年至约 1830 年",
+          "span": "L5",
+          "claim": "源文给出起止年。",
+          "scope": "source_claim",
+          "quote": "从1760年延续至大约1830年"
+        },
+        {
+          "name": "scope_note",
+          "value": "英国",
+          "span": "L5",
+          "claim": "源文明确发源地为英国。",
+          "scope": "source_claim",
+          "quote": "工业革命发源于英国"
+        },
+        {
+          "name": "characteristics",
+          "value": "新能源、可工业化应用的发明、工厂生产系统",
+          "span": "L5",
+          "claim": "源文列出三项共同作用的因素。",
+          "scope": "source_claim",
+          "quote": "在新能源、可工业化应用的发明以及工厂生产系统的共同作用下"
+        },
+        {
+          "name": "examples",
+          "value": "达比用焦炭炼铁、煤炭生产、瓦特蒸汽机",
+          "span": "L5",
+          "claim": "源文把三件事列为关键事件。",
+          "scope": "source_claim",
+          "quote": "首次在高炉中使用焦炭提炼铁矿石、煤炭生产以及詹姆斯·瓦特（James Watt）的蒸汽机发明是其间的关键事件"
+        }
+      ]
+    },
+    {
+      "slug": "coke-smelting",
+      "candidate_id": "coke-smelting-procedure",
+      "type": "procedure",
+      "title": "焦炭炼铁",
+      "name_en": "Coke smelting of iron",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L7",
+      "location": "第8章，`## · 起源于英国`，第二节（1709 年煤溪谷）",
+      "sentence_summary": "1709 年什罗普郡煤溪谷的铁匠达比以焦炭在高炉中提炼铁矿石，源文在此处被书影图 8.01 切断，句子未完整。",
+      "description_zh": "焦炭炼铁是源文所述工业革命的首项关键技术动作：1709 年，什罗普郡煤溪谷（Coalbrookdale）的英国铁匠达比（1678—1717 年）以焦炭在高炉中提炼铁矿石。需要说明的是，本行在「成功地从烧」处即被图 8.01（珍妮纺纱机）的书影切断，后半句在源文件中不存在，故本卡不补写「焦炭」以外的工艺细节。[S1，L7；另见 L5「首次在高炉中使用焦炭提炼铁矿石」]",
+      "description_en": "Coke smelting is the first key technical act the source attributes to the Industrial Revolution: in 1709 Abraham Darby, an ironmaster at Coalbrookdale in Shropshire, smelted iron ore with coke in a blast furnace. The line is cut off mid-sentence by the plate of the spinning jenny, so no further process detail is available in this file.",
+      "source_context": "该段本应讲述达比用焦炭替代木炭的工艺，但正文被插图切断，只剩半句。",
+      "gaps": "工艺细节（炉型、温度、焦炭配比、产量）源文全无；本行断在「成功地从烧」，后续文字在本 Markdown 中缺失。",
+      "confidence": "low",
+      "relations_note": "源文把达比与该工艺直接绑定，但属「发明者→工艺」语义，`creation` 的 range 只到 work/publication，KDS 16 条谓词无一项可承载，登记为谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "在高炉中以焦炭提炼铁矿石",
+          "span": "L5",
+          "claim": "源文给出该动作的内容。",
+          "scope": "source_claim",
+          "quote": "首次在高炉中使用焦炭提炼铁矿石"
+        },
+        {
+          "name": "developed_by",
+          "value": "什罗普郡煤溪谷的英国铁匠达比",
+          "span": "L7",
+          "claim": "源文点明操作者与地点。",
+          "scope": "source_claim",
+          "quote": "什罗普郡煤溪谷（Coalbrookdale）的英国铁匠达比（1678—1717年）"
+        },
+        {
+          "name": "period_developed",
+          "value": "1709 年",
+          "span": "L7",
+          "claim": "源文给出年份。",
+          "scope": "source_claim",
+          "quote": "1709年"
+        },
+        {
+          "name": "step_attribution",
+          "value": "断句止于「成功地从烧」，后续工序源文缺失",
+          "span": "L7",
+          "claim": "本行确实在此结束，不得据常识补写。",
+          "scope": "interpretive_claim",
+          "quote": "成功地从烧"
+        }
+      ]
+    },
+    {
+      "slug": "abraham-darby",
+      "candidate_id": "abraham-darby-person",
+      "type": "person",
+      "title": "亚布拉罕·达比",
+      "name_en": "Abraham Darby",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L5、L7",
+      "location": "第8章，`## · 起源于英国`，首段与第二节",
+      "sentence_summary": "达比（1678—1717）是煤溪谷的英国铁匠，1709 年以焦炭在高炉中炼铁，源文把他列为工业革命的关键人物之一。",
+      "description_zh": "亚布拉罕·达比（Abraham Darby，1678—1717 年）是源文所述什罗普郡煤溪谷（Coalbrookdale）的英国铁匠。1709 年，他成功地在高炉中用焦炭提炼铁矿石，源文把这件事与煤炭生产、瓦特蒸汽机并列为工业革命「其间的关键事件」。他的职业身份在源文中只写作「铁匠」。[S1，L5、L7]",
+      "description_en": "Abraham Darby (1678–1717) was the English ironmaster at Coalbrookdale in Shropshire who in 1709 successfully smelted iron ore with coke in a blast furnace. The source lists this alongside coal production and Watt's steam engine as the key events of the Industrial Revolution.",
+      "source_context": "出现在全章第二段，作为「技术突破先于制度变革」的第一个例证。",
+      "gaps": "源文未给达比的国籍细节（只说「英国铁匠」）、宗教信仰、家族世代与其铸铁工艺的具体改良；亦未提及其孙子在铁桥上的工作。",
+      "confidence": "medium",
+      "relations_note": "源文以「达比→焦炭炼铁」呈现发明者与工艺的绑定，属谓词缺口（`creation` 的 range 只到 work/publication），不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Abraham Darby",
+          "span": "L5",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "亚布拉罕·达比（Abraham Darby）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1678—1717 年",
+          "span": "L7",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "英国铁匠达比（1678—1717年）"
+        },
+        {
+          "name": "nationality",
+          "value": "英国",
+          "span": "L7",
+          "claim": "源文写作「英国铁匠」。",
+          "scope": "source_claim",
+          "quote": "英国铁匠达比"
+        },
+        {
+          "name": "occupation",
+          "value": "铁匠",
+          "span": "L7",
+          "claim": "源文给出的唯一职业描述。",
+          "scope": "source_claim",
+          "quote": "英国铁匠达比"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1709 年在煤溪谷以焦炭炼铁",
+          "span": "L7",
+          "claim": "源文给出年份、地点与动作。",
+          "scope": "source_claim",
+          "quote": "1709年，什罗普郡煤溪谷（Coalbrookdale）的英国铁匠达比"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-newcomen",
+      "candidate_id": "thomas-newcomen-person",
+      "type": "person",
+      "title": "托马斯·纽克曼",
+      "name_en": "Thomas Newcomen",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L20",
+      "location": "第8章，`## · 起源于英国`，蒸汽动力段",
+      "sentence_summary": "纽克曼（1663—1729）是铁匠与五金商，发明了一种原始的抽水机，后被瓦特改良并由博尔顿推向市场。",
+      "description_zh": "托马斯·纽克曼（Thomas Newcomen，1663—1729 年）在源文中被写作「一名铁匠和五金商」。他发明了一种原始的抽水机，之后经詹姆斯·瓦特（1736—1819 年）改良为性能更好的机器，并在瓦特与企业家马修·博尔顿（1728—1809 年）的合作下成功推向市场。[S1，L20]",
+      "description_en": "Thomas Newcomen (1663–1729), described as an ironmonger and blacksmith, invented a primitive pumping engine which James Watt improved into a better machine and, with the entrepreneur Matthew Boulton, brought successfully to market.",
+      "source_context": "蒸汽动力段以纽克曼为起点，瓦特与博尔顿是改良与商业化的一环。",
+      "gaps": "源文未给抽水机的结构、用途场景（矿井排水）与专利信息，也未说明纽克曼与瓦特之间是否相识。",
+      "confidence": "medium",
+      "relations_note": "源文呈现「纽克曼→抽水机→瓦特改良」的技术链，`preceded_by` 可用于先后关系，但源文未明言后者取代前者，故不建边，只在文字中记录。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Thomas Newcomen",
+          "span": "L20",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "托马斯·纽克曼（Thomas Newcomen, 1663—1729年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1663—1729 年",
+          "span": "L20",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Thomas Newcomen, 1663—1729年"
+        },
+        {
+          "name": "occupation",
+          "value": "铁匠和五金商",
+          "span": "L20",
+          "claim": "源文自述其身份。",
+          "scope": "source_claim",
+          "quote": "作为一名铁匠和五金商"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发明原始的抽水机",
+          "span": "L20",
+          "claim": "源文给出其发明物。",
+          "scope": "source_claim",
+          "quote": "发明了一种原始的抽水机"
+        }
+      ]
+    },
+    {
+      "slug": "james-watt",
+      "candidate_id": "james-watt-person",
+      "type": "person",
+      "title": "詹姆斯·瓦特",
+      "name_en": "James Watt",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L5、L20、L112",
+      "location": "第8章，`## · 起源于英国`，蒸汽动力段与博尔顿段",
+      "sentence_summary": "瓦特（1736—1819）改良纽克曼抽水机为性能更好的蒸汽机，1775 年与博尔顿合伙，1782 年起全力投入蒸汽机的改良与销售。",
+      "description_zh": "詹姆斯·瓦特（James Watt，1736—1819 年）在源文中的角色是改良者与商业化参与者：他把纽克曼的原始抽水机改良成性能更好的机器，与马修·博尔顿合作推向市场；1766 年后博尔顿工厂的水车驱动机器与劳动分工、以及 1787 年瓦特与博尔顿的蒸汽机开始为棉纺织厂提供动力，都是这一技术扩散的节点。1775 年两人成为合作伙伴，1782 年博尔顿把全部精力与资源投入蒸汽机的改良和销售。[S1，L20、L22、L112]",
+      "description_en": "James Watt (1736–1819) appears in the source as improver and commercialiser: he turned Newcomen's primitive pumping engine into a better machine and brought it to market with Matthew Boulton. Their engines began powering cotton mills in 1787; the partnership was formed in 1775 and in 1782 Boulton put all his resources into improving and selling steam engines.",
+      "source_context": "瓦特在两处出现：一次作为技术改良者（L20），一次作为博尔顿的合伙人（L112）。",
+      "gaps": "源文未给瓦特的分离冷凝器、旋转运动转换等具体技术贡献，也未给出专利年表；「瓦特蒸汽机」在源文中是成品名而非技术描述。",
+      "confidence": "medium",
+      "relations_note": "源文明确写有「与企业家马修·博尔顿合作」「1775 年成为合作伙伴」，属合伙／任职语义，KDS 16 条谓词无对应项，登记为谓词缺口（任职／受雇），不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "James Watt",
+          "span": "L5",
+          "claim": "源文给出原名。",
+          "scope": "entity_identity_only",
+          "quote": "詹姆斯·瓦特（James Watt）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1736—1819 年",
+          "span": "L20",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "詹姆斯·瓦特（1736—1819年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "把纽克曼的抽水机改良为性能更好的机器并推向市场",
+          "span": "L20",
+          "claim": "源文给出改良与商业化两件事。",
+          "scope": "source_claim",
+          "quote": "之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "1775 年与马修·博尔顿成为合作伙伴",
+          "span": "L112",
+          "claim": "源文给出合伙年份。",
+          "scope": "source_claim",
+          "quote": "他和詹姆斯·瓦特在1775年成为合作伙伴"
+        }
+      ]
+    },
+    {
+      "slug": "steam-engine",
+      "candidate_id": "steam-engine-term",
+      "type": "term",
+      "title": "蒸汽机（瓦特蒸汽机）",
+      "name_en": "Steam engine (Watt steam engine)",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L20、L22",
+      "location": "第8章，`## · 起源于英国`，蒸汽动力段",
+      "sentence_summary": "源文把瓦特改良后的机器称为「瓦特蒸汽机」，其性能提升催生了面粉厂、铁器加工厂与棉纺织厂等新工厂。",
+      "description_zh": "「蒸汽机」在本章中是瓦特改良后的动力装置，源文多写作「瓦特蒸汽机」。其性能的稳步提升催生了许多新工厂，如面粉厂、铁器加工厂以及棉纺织厂；到 1787 年，瓦特和博尔顿的蒸汽机开始为棉纺织厂提供动力。源文亦提到特里维西克把高压蒸汽释放在气缸中，从而建成更小、更轻且不损失动能的新式引擎。[S1，L20、L22、L30]",
+      "description_en": "The steam engine in this chapter is Watt's improved power plant. Its steady improvement, the source says, generated new factories — flour mills, iron works, cotton mills — and from 1787 Watt and Boulton's engines began powering cotton mills. Trevithick's release of high-pressure steam in the cylinder produced a smaller, lighter engine without loss of power.",
+      "source_context": "蒸汽机是本章动力技术的主线，从矿井抽水扩展到纺织、铁路与船舶。",
+      "gaps": "源文未讲蒸汽机的工作原理、热效率、压力等级与型号差异；「瓦特蒸汽机」的技术边界不明。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "蒸汽机",
+          "span": "L20",
+          "claim": "源文使用该中文名。",
+          "scope": "entity_identity_only",
+          "quote": "瓦特蒸汽机性能的稳步提升"
+        },
+        {
+          "name": "definition",
+          "value": "瓦特改良后用于工厂与交通的动力装置",
+          "span": "L20",
+          "claim": "源文以其催生的工厂类型间接界定用途。",
+          "scope": "interpretive_claim",
+          "quote": "催生了许多新工厂，如面粉厂、铁器加工厂以及棉纺织厂"
+        },
+        {
+          "name": "applications",
+          "value": "面粉厂、铁器加工厂、棉纺织厂；1787 年起为棉纺织厂提供动力",
+          "span": "L22",
+          "claim": "源文给出应用场景与年份。",
+          "scope": "source_claim",
+          "quote": "瓦特和博尔顿的蒸汽机开始为棉纺织厂提供动力"
+        },
+        {
+          "name": "narrower_terms",
+          "value": "高压蒸汽在气缸中释放，可做成更小更轻的引擎",
+          "span": "L30",
+          "claim": "源文描述特里维西克的技术路线。",
+          "scope": "source_claim",
+          "quote": "在气缸中释放高压蒸汽的方式让他建成了一种更小、更轻且不损失动能的新式引擎"
+        }
+      ]
+    },
+    {
+      "slug": "matthew-boulton",
+      "candidate_id": "matthew-boulton-person",
+      "type": "person",
+      "title": "马修·博尔顿",
+      "name_en": "Matthew Boulton",
+      "doc_id": "world-design-history-ch8",
+      "chapter_id": "ch8",
+      "citation": "《世界设计史》第8章，L20、L93、L95、L97、L99、L112",
+      "location": "第8章，`## · 起源于英国`，蒸汽动力段与金属器制造段",
+      "sentence_summary": "博尔顿（1728—1809）是伯明翰的金属器制造商，1762 年与福瑟吉尔合伙，1766 年以水车机械加劳动分工组织六百余名工人，1775 年与瓦特合伙，是源文所称「英国第一制造商」式企业家的代表。",
+      "description_zh": "马修·博尔顿（Mathew Boulton，1728—1809 年）是源文所述英国企业家群体的代表。他在伯明翰生产镀金或镀银产品，1762 年与约翰·福瑟吉尔（1730—1782 年）成立合伙公司；1766 年，其工厂把水车驱动的省力机械与劳动分工结合，组织六百多名工人协同作业并明晰分工。他扩展产品到花瓶、茶水壶、枝状烛台、汤锅等，尤擅在铜等廉价金属外镀银，并且是英国以仿金镀金工艺（ormolu）大规模生产镀金装饰底座的第一人。源文称他「声名狼藉的样品簿、石膏模型和模具收藏者」，设计理念不拘一格；1775 年他与瓦特成为合作伙伴，1782 年把全部精力与资源投入蒸汽机的改良和销售。[S1，L93、L95、L97、L99、L112]",
+      "description_en": "Matthew Boulton (1728–1809) represents the new British entrepreneur in the source. Manufacturing gilt and silvered goods in Birmingham, he formed a partnership with John Fothergill in 1762; by 1766 his works combined water-powered machinery with division of labour across more than six hundred workers. He extended production to vases, teapots, candelabra and tureens, excelled at silvering base metal, and was the first in Britain to mass-produce ormolu mounts. In 1775 he partnered with Watt and in 1782 put all his resources into improving and selling steam engines.",
+      "source_context": "博尔顿在源文中出现两次：L20 作为瓦特的合伙人，L93–L112 作为金属器制造商与企业家。",
+      "gaps": "源文未给博尔顿的出生地、教育、Soho 制造厂之名（只称「公司」「工厂」）、员工规模的年份变化与财务数据；「英国第一制造商」是威治伍德对他的称呼，不是源文作者的评定。",
+      "confidence": "medium",
+      "relations_note": "源文明写博尔顿与福瑟吉尔「成立了合伙公司」、与瓦特「成为合作伙伴」，属合伙语义，KDS 16 条谓词无对应项，登记为谓词缺口，不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Mathew Boulton",
+          "span": "L20",
+          "claim": "源文给出原名（拼作 Mathew）。",
+          "scope": "entity_identity_only",
+          "quote": "马修·博尔顿（Mathew Boulton, 1728—1809年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1728—1809 年",
+          "span": "L20",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Mathew Boulton, 1728—1809年"
+        },
+        {
+          "name": "occupation",
+          "value": "金属器制造商、企业家",
+          "span": "L93",
+          "claim": "源文称其公司生产镀金或镀银产品。",
+          "scope": "source_claim",
+          "quote": "马修·博尔顿在伯明翰（Birmingham, 1728—1809年）生产各式镀金或镀银产品的公司"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "1762 年与约翰·福瑟吉尔成立合伙公司；1775 年与瓦特合伙",
+          "span": "L95",
+          "claim": "源文给出两次合伙关系与年份。",
+          "scope": "source_claim",
+          "quote": "他与约翰·福瑟吉尔（John Fothergill, 1730—1782年）于1762年成立了合伙公司"
+        },
+        {
+          "name": "major_contributions",
+          "value": "水车机械＋劳动分工组织六百余名工人；英国首个以 ormolu 大规模生产者",
+          "span": "L95",
+          "claim": "源文给出组织方式与工艺首创。",
+          "scope": "source_claim",
+          "quote": "后者组织起600多名工人协同作业并明晰各自的分工"
+        },
+        {
+          "name": "representative_works",
+          "value": "萤石镀金广口水壶（图 8.05）",
+          "span": "L105",
+          "claim": "图注把该器归到博尔顿与福瑟吉尔名下。",
+          "scope": "bibliographic_fact",
+          "quote": "马修·博尔顿与约翰·福瑟吉尔, 萤石镀金广口水壶"
+        }
+      ]
+    }
+  ]
+}

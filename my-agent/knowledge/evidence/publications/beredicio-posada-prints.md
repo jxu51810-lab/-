@@ -1,0 +1,10 @@
+# 证据表：Posada's Popular Mexican Prints; 273 Cuts
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-beredicio-posada-prints-001 | units/publications/beredicio-posada-prints | title_original | world-design-history-ch15 | L567 | Beredicio, Roberto and Stanley Appelbaum, eds. Posada's Popular Mexican Prints; 273 Cuts. New York: Dover Publications, 1972. | bibliographic_fact | book_world-design-history | — |
+| evd-beredicio-posada-prints-002 | units/publications/beredicio-posada-prints | publication_type | world-design-history-ch15 | L567 | Beredicio, Roberto and Stanley Appelbaum, eds. Posada's Popular Mexican Prints; 273 Cuts. New York: Dover Publications, 1972. | entity_identity_only | book_world-design-history | — |
+| evd-beredicio-posada-prints-003 | units/publications/beredicio-posada-prints | chicago_citation | world-design-history-ch15 | L567 | Beredicio, Roberto and Stanley Appelbaum, eds. Posada's Popular Mexican Prints; 273 Cuts. New York: Dover Publications, 1972. | bibliographic_fact | book_world-design-history | — |
+| evd-beredicio-posada-prints-004 | units/publications/beredicio-posada-prints | bibliographic_boundary | world-design-history-ch15 | L567 | Beredicio, Roberto and Stanley Appelbaum, eds. Posada's Popular Mexican Prints; 273 Cuts. New York: Dover Publications, 1972. | entity_identity_only | book_world-design-history | — |
+| evd-beredicio-posada-prints-005 | units/publications/beredicio-posada-prints | publisher | world-design-history-ch15 | L567 | Beredicio, Roberto and Stanley Appelbaum, eds. Posada's Popular Mexican Prints; 273 Cuts. New York: Dover Publications, 1972. | bibliographic_fact | book_world-design-history | — |
+| evd-beredicio-posada-prints-006 | units/publications/beredicio-posada-prints | publication_year | world-design-history-ch15 | L567 | Beredicio, Roberto and Stanley Appelbaum, eds. Posada's Popular Mexican Prints; 273 Cuts. New York: Dover Publications, 1972. | bibliographic_fact | book_world-design-history | — |

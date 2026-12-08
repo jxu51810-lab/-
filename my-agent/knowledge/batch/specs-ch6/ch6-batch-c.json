@@ -1,0 +1,925 @@
+{
+  "batch": "2026-12-05-ch6-c",
+  "cards": [
+    {
+      "slug": "johann-gutenberg",
+      "candidate_id": "johann-gutenberg-person",
+      "type": "person",
+      "title": "约翰·古腾堡",
+      "name_en": "Johann Gutenberg",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L173、L181、L185、L189",
+      "location": "第6章，印刷业，德国段落",
+      "sentence_summary": "古腾堡（1398—1468）是美因茨金匠出身，把活字印刷拆成耐用活字、压印机械与稠厚油墨三个问题分别解决，1450—1455年间印成第一本《圣经》。",
+      "description_zh": "约翰·古腾堡是源文所述德国美因茨的印刷术发明者（1398—1468年），在15世纪中期设计出一种利用浮刻字母版进行印刷的方法。他从金匠学徒起步，把问题拆成三点：可大量生产、非手工制造的耐用活字；能把纸张均匀按压到凸文活字上的强大机械；稳定的稠厚油墨。他用亚麻籽油和灯烟制作浓墨水，并用源自葡萄酒、奶酪挤压装置的螺杆印刷机。[S1，L173、L181、L185]",
+      "description_en": "Johann Gutenberg (1398–1468) of Mainz, trained as a goldsmith, divided printing into three problems — durable mass-produced type, a press that pressed paper evenly onto raised type, and a stable thick ink — using oil-and-lampblack ink and a screw press derived from wine and cheese presses. [S1, L173, L181, L185]",
+      "source_context": "源文以古腾堡说明欧洲活字印刷的技术构成。",
+      "gaps": "源文未载其出生地、师承与具体印刷厂址；《圣经》印制过程的资金纠纷见 L189—L193。",
+      "confidence": "high",
+      "relations_note": "《圣经》与古腾堡的关系因源文把成书归于福斯特与舍弗的合伙公司（L193），不归于古腾堡，故未建 creation 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1398—1468年",
+          "span": "L173",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Johann Gutenberg, 1398—1468年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "在15世纪中期设计出利用浮刻字母版进行印刷的方法。",
+          "span": "L173",
+          "claim": "源文概述其发明。",
+          "scope": "source_claim",
+          "quote": "在15世纪中期设计出了一种类似的、利用浮刻字母版进行印刷的方法"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "把印刷拆为耐用活字、压印机械与稠厚油墨三个问题分别解决。",
+          "span": "L181",
+          "claim": "源文列出其三点问题分解。",
+          "scope": "source_claim",
+          "quote": "他将问题拆分成了以下三点"
+        }
+      ]
+    },
+    {
+      "slug": "metal-movable-type",
+      "candidate_id": "metal-movable-type-procedure",
+      "type": "procedure",
+      "title": "金属活字印刷",
+      "name_en": "metal movable type printing",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L173、L181、L185",
+      "location": "第6章，印刷业，德国段落",
+      "sentence_summary": "欧洲金属活字印刷以钢凸模压入铜或黄铜制凹模、铸造可重复使用的活字，配螺杆压印机与油性墨水，字体多仿抄写员的 Textura 哥特体。",
+      "description_zh": "金属活字印刷是源文所述欧洲15世纪中期的印刷方法。其技术要点为：用金匠技艺雕刻每个字母的钢材凸模，再把凸模压入较柔软的铜或黄铜中制作字母凹模；字体上运用德国抄写员常用且较紧凑的 Textura 或哥特字体；用亚麻籽油与灯烟制作浓墨水；用由大型螺杆控制金属板升降的印刷机压印。[S1，L181、L185]",
+      "description_en": "European metal movable type, as the source describes it, used steel punches struck into softer copper or brass to make matrices, cast reusable type in a compact Textura/Gothic face, oil-and-lampblack ink, and a screw press. [S1, L181, L185]",
+      "source_context": "源文以此说明欧洲活字与雕版印刷的关系。",
+      "gaps": "源文未载合金配比、铸字速度与字模规格。",
+      "confidence": "high",
+      "relations_note": "与第 5 章「活字印刷」为不同技术传统（中国泥/木活字 vs 欧洲金属活字），源文未做比较，未建边。",
+      "fields": [
+        {
+          "name": "process_steps",
+          "value": "雕刻钢材凸模 → 压入铜或黄铜制凹模 → 铸字；配螺杆压印机与油性墨水。",
+          "span": "L181",
+          "claim": "源文描述制模与铸字流程。",
+          "scope": "source_claim",
+          "quote": "这些凸模之后被按压进入较为柔软的铜或黄铜中，制作出字母的凹模"
+        },
+        {
+          "name": "materials_used",
+          "value": "钢（凸模）、铜或黄铜（凹模）、亚麻籽油与灯烟（墨水）。",
+          "span": "L185",
+          "claim": "源文给出材料。",
+          "scope": "source_claim",
+          "quote": "古腾堡发明了一种利用亚麻籽油和灯烟制作的浓墨水"
+        },
+        {
+          "name": "historical_context",
+          "value": "字体沿用德国抄写员常用的 Textura 或哥特字体，早期印刷匠因此养成模仿手写字体的习惯。",
+          "span": "L181",
+          "claim": "源文说明字体来源。",
+          "scope": "source_claim",
+          "quote": "古腾堡运用了德国抄写员常用且较为紧凑的Textura或哥特字体"
+        }
+      ]
+    },
+    {
+      "slug": "peter-schoffer",
+      "candidate_id": "peter-schoffer-person",
+      "type": "person",
+      "title": "皮特·舍弗",
+      "name_en": "Peter Schöffer",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L181、L183、L191、L193",
+      "location": "第6章，印刷业，德国段落",
+      "sentence_summary": "舍弗（1425—1503）是有经验的图书彩饰员与抄写员，很可能参与字体设计；他在古腾堡债务诉讼中作证，后与福斯特合伙印出1455年《圣经》。",
+      "description_zh": "皮特·舍弗是源文所述古腾堡的助手和领班（1425—1503年），一位有丰富经验的图书彩饰员和抄写员，很可能也参与了字体的设计。作为福斯特和古腾堡借贷协议的见证人，他指证了前老板；之后福斯特与皮特达成共同印刷《圣经》的协议，并使其于1455年问世。[S1，L181—L193]",
+      "description_en": "Peter Schöffer (1425–1503), Gutenberg's assistant and foreman and an experienced rubricator and scribe, probably helped design the type; he testified for Fust in the loan dispute and then partnered with him to print the 1455 Bible. [S1, L181–L193]",
+      "source_context": "源文以舍弗说明早期印刷厂的人员构成与合伙关系。",
+      "gaps": "源文未载其出生地、独立出版物清单。",
+      "confidence": "high",
+      "relations_note": "与《圣经》的关系为合伙印刷，非单一创作者，未建 creation 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1425—1503年",
+          "span": "L181",
+          "claim": "源文括注生卒年（跨 L181/L183 断行）。",
+          "scope": "basic_fact",
+          "quote": "皮特·舍弗（Peter Schöffer, 1425—"
+        },
+        {
+          "name": "occupation",
+          "value": "图书彩饰员和抄写员，古腾堡的助手与领班。",
+          "span": "L181",
+          "claim": "源文标注其身份。",
+          "scope": "basic_fact",
+          "quote": "他的助手和领班皮特·舍弗"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与福斯特合伙印刷《圣经》，1455年问世。",
+          "span": "L193",
+          "claim": "源文记其合伙印书。",
+          "scope": "source_claim",
+          "quote": "之后，福斯特与皮特达成共同印刷《圣经》的协议，并使其于1455年问世"
+        }
+      ]
+    },
+    {
+      "slug": "johann-fust",
+      "candidate_id": "johann-fust-person",
+      "type": "person",
+      "title": "约翰·福斯特",
+      "name_en": "Johann Fust",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L189、L191、L193",
+      "location": "第6章，印刷业，德国段落",
+      "sentence_summary": "福斯特是美因茨富商，借款给古腾堡并以印刷设备为抵押，后在《圣经》将成时要求连本带息还清，与舍弗合伙印成1455年《圣经》。",
+      "description_zh": "约翰·福斯特是源文所述美因茨富有的商人。古腾堡为负担研究计划与改良费用向他借了一大笔钱，并把印刷设备抵押出去；当古腾堡即将完成《圣经》印刷时，福斯特要求他立刻连本带息还清欠款，古腾堡没能完成这项工程。之后福斯特与皮特·舍弗达成共同印刷《圣经》的协议，使其于1455年问世，这是奠定两人在欧洲印刷业主要地位的第一家合伙公司。[S1，L189—L193]",
+      "description_en": "Johann Fust, a wealthy Mainz merchant, lent Gutenberg money against his printing equipment and called in the loan with interest as the Bible neared completion; he then partnered with Schöffer to issue it in 1455, founding the firm that established both in European printing. [S1, L189–L193]",
+      "source_context": "源文以福斯特说明印刷业早期的资本关系。",
+      "gaps": "源文未载借款金额、诉讼细节与福斯特生卒年。",
+      "confidence": "medium",
+      "relations_note": "与舍弗的合伙关系无对应谓词，未建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "美因茨商人、放贷者，后为印刷业合伙人。",
+          "span": "L189",
+          "claim": "源文标注其身份。",
+          "scope": "basic_fact",
+          "quote": "一位富有的美因茨商人约翰·福斯特（Johann Fust）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "与舍弗合伙印出1455年《圣经》，建立欧洲印刷业的第一家合伙公司。",
+          "span": "L193",
+          "claim": "源文记其合伙印书与公司地位。",
+          "scope": "source_claim",
+          "quote": "这是奠定两人在欧洲印刷业主要地位的第一家合伙公司"
+        }
+      ]
+    },
+    {
+      "slug": "gutenberg-bible",
+      "candidate_id": "gutenberg-bible-work",
+      "type": "work",
+      "title": "古腾堡《圣经》",
+      "name_en": "Gutenberg Bible",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L189、L195",
+      "location": "第6章，印刷业，德国段落，彩图14",
+      "sentence_summary": "1455年问世的《圣经》每页两栏、每栏42行，每页排版2,500多字，共1,282页，一副字型含290种活字，姓名缩写等仍靠手工「红字印刷」。",
+      "description_zh": "古腾堡《圣经》是源文所述1450到1455年间古腾堡为完成第一本《圣经》的印刷而努力的作品，最终由福斯特与舍弗合伙于1455年印成（彩图14）。这本书设计精美，每页设计了两个42行的分栏，两栏在栏边留出很大空白；每页排版2,500多字，共1,282页。古腾堡的一副字型包括290种活字，其中包含几种不同字体和两三个或更多字母组成的连体字；书中所有姓名缩写和其他例外元素都要靠手工印刷，这种技术称为「红字印刷」。[S1，L195]",
+      "description_en": "The Gutenberg Bible, completed in 1455 by Fust and Schöffer, sets two 42-line columns per page with wide margins, over 2,500 characters a page across 1,282 pages, using a fount of 290 sorts; initials and other exceptions were added by hand in a process called rubrication. [S1, L195]",
+      "source_context": "源文以该书说明早期活字印刷的排版规格与手工补充。",
+      "gaps": "源文未载印数、纸张与现存部数。",
+      "confidence": "high",
+      "relations_note": "源文把成书归于福斯特与舍弗的合伙公司，未归于古腾堡，未建 creator 边。",
+      "fields": [
+        {
+          "name": "date",
+          "value": "1455年问世（1450—1455年间印制）。",
+          "span": "L193",
+          "claim": "源文给出问世年份，印制期见 L189。",
+          "scope": "basic_fact",
+          "quote": "并使其于1455年问世"
+        },
+        {
+          "name": "format",
+          "value": "每页两个42行分栏，栏边留大空白，每页排版2,500多字，共1,282页。",
+          "span": "L195",
+          "claim": "源文给出版式与页数。",
+          "scope": "source_claim",
+          "quote": "每页设计了两个42行的分栏"
+        },
+        {
+          "name": "encoding",
+          "value": "一副字型含290种活字，含多种字体与连体字；姓名缩写等靠手工「红字印刷」。",
+          "span": "L195",
+          "claim": "源文说明字型构成与手工补充。",
+          "scope": "source_claim",
+          "quote": "古腾堡的一副字型包括了290种活字"
+        }
+      ]
+    },
+    {
+      "slug": "intaglio",
+      "candidate_id": "intaglio-term",
+      "type": "term",
+      "title": "凹雕术（intaglio）",
+      "name_en": "intaglio",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L199、L201",
+      "location": "第6章，印刷业，铜版段落",
+      "sentence_summary": "凹雕术是在铜版上研磨凹线、涂油烟墨水再以纸拓印的方法，与浮雕术用凸面印刷相反；它在德国莱茵兰与意大利北部独立出现，最初产品是纸牌。",
+      "description_zh": "凹雕术（intaglio）是源文所述与活字并行发展的印刷方法。1400年前后欧洲磨坊为纸张生产供应充足原料，工匠在图形和文字的金属雕版技术上已很成熟，开始在铜版基础上研磨凹线制作新式雕版，将油烟当作墨水涂抹上去，再用纸张拓下字迹；这项技术与浮雕术用凸面印刷的方法正好相反。它在德国莱茵兰和意大利北部两地独立出现，最初产品是纸牌，之后也用于书籍的细线图画。[S1，L199、L201]",
+      "description_en": "Intaglio printing incises lines into a copper plate, inks it with lampblack and pulls a print — the reverse of relief printing; it appeared independently in the Rhineland and northern Italy, first for playing cards and later for book illustrations. [S1, L199, L201]",
+      "source_context": "源文以凹雕说明文艺复兴图像复制的另一条技术线。",
+      "gaps": "源文未载具体雕版工具、压印机结构与最早纪年作品。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "intaglio",
+          "span": "L199",
+          "claim": "源文给出意大利语词形。",
+          "scope": "basic_fact",
+          "quote": "这项技术叫作“凹雕术”（intaglio）"
+        },
+        {
+          "name": "characteristics",
+          "value": "在铜版上研磨凹线 → 涂油烟墨水 → 覆纸拓印。",
+          "span": "L199",
+          "claim": "源文描述工序。",
+          "scope": "source_claim",
+          "quote": "他们开始在铜版基础上研磨凹线来制作新式雕版"
+        },
+        {
+          "name": "distinctions",
+          "value": "与浮雕术用凸面印刷的方法正好相反。",
+          "span": "L199",
+          "claim": "源文给出与凸版的分野。",
+          "scope": "source_claim",
+          "quote": "与浮雕术用凸面印刷的方法正好相反"
+        }
+      ]
+    },
+    {
+      "slug": "anton-koberger",
+      "candidate_id": "anton-koberger-person",
+      "type": "person",
+      "title": "安东·克伯格",
+      "name_en": "Anton Koberger",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L207",
+      "location": "第6章，印刷业，纽伦堡段落",
+      "sentence_summary": "克伯格（约1440/1445—1513）在纽伦堡经营15至16世纪最大的印刷商号，拥有24家出版社、雇工逾百人，1493年出版《纽伦堡纪事》。",
+      "description_zh": "安东·克伯格是源文所述位于纽伦堡的印刷出版商（约1440/1445—1513年），其公司是15世纪至16世纪最大的印刷商，拥有24家出版社，雇用工匠数目超过100人，包括排字工人、校审、印刷工、彩饰工和装订工等。[S1，L207]",
+      "description_en": "Anton Koberger (c. 1440/1445–1513) ran the largest printing house of the fifteenth and sixteenth centuries in Nuremberg, with 24 presses and over a hundred workers — compositors, correctors, printers, illuminators and binders. [S1, L207]",
+      "source_context": "源文以克伯格公司说明印刷业的规模化经营。",
+      "gaps": "源文未载公司沿革、资本与书目总量。",
+      "confidence": "high",
+      "relations_note": "与《纽伦堡纪事》为**出版**关系（源文「其出版商是……安东·克伯格公司」），不是创作关系；16 条谓词无「出版」项，属谓词缺口，故未建 creation 边，只在候选表登记为证据不足。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1440/1445—1513年",
+          "span": "L207",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "安东·克伯格（Anton Koberger，约1440/1445—1513年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "经营15—16世纪最大的印刷商号：24家出版社、工匠逾百人。",
+          "span": "L207",
+          "claim": "源文给出规模数据。",
+          "scope": "source_claim",
+          "quote": "克伯格公司拥有24家出版社，雇用工匠数目超过100人"
+        }
+      ]
+    },
+    {
+      "slug": "nuremberg-chronicle",
+      "candidate_id": "nuremberg-chronicle-work",
+      "type": "work",
+      "title": "《纽伦堡纪事》",
+      "name_en": "Nuremberg Chronicle (Liber Chronicarum)",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L207",
+      "location": "第6章，印刷业，纽伦堡段落，图 6.05",
+      "sentence_summary": "《纽伦堡纪事》1493年由克伯格公司在纽伦堡出版，六百页，是斯科德从创世纪开始的世界史叙述，用645块原创雕版组成1,800多幅木刻插图。",
+      "description_zh": "《纽伦堡纪事》是源文所述15世纪晚期最出名的插图书，1493年出版。其出版商是位于纽伦堡的安东·克伯格公司；六百页的《纽伦堡纪事》是哈特曼·斯科德对从创世纪开始的世界历史的宏伟叙述，共使用645块原创雕版组成了1,800多幅木刻插图。考虑到经济因素，在展示著名历史人物或城市风景时，工匠们制作的雕版都是可以重复利用的（图6.05）。[S1，L207]",
+      "description_en": "The Nuremberg Chronicle (1493), published by Koberger, is a six-hundred-page world history by Hartmann Schedel illustrated with over 1,800 woodcuts cut from 645 blocks, many reused for different figures and cities. [S1, L207]",
+      "source_context": "源文以它说明插图本书的规模与雕版复用。",
+      "gaps": "源文未载印数、装帧与售价。",
+      "confidence": "high",
+      "relations_note": "撰述者为斯科德（creation 边已建，direct）；出版者克伯格公司的关系**未建**——16 条谓词无「出版」项，属谓词缺口而非漏做。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《纽伦堡纪事》（Liber Chronicarium）",
+          "span": "L207",
+          "claim": "源文给出拉丁题名。",
+          "scope": "basic_fact",
+          "quote": "《纽伦堡纪事》（Liber Chronicarium）"
+        },
+        {
+          "name": "date",
+          "value": "1493年。",
+          "span": "L207",
+          "claim": "源文给出出版年。",
+          "scope": "basic_fact",
+          "quote": "1493年出版的《纽伦堡纪事》"
+        },
+        {
+          "name": "image_assets",
+          "value": "645块原创雕版组成1,800多幅木刻插图，雕版可重复利用。",
+          "span": "L207",
+          "claim": "源文给出插图规模与复用做法。",
+          "scope": "source_claim",
+          "quote": "共使用645块原创雕版组成了1,800多幅木刻插图"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "从创世纪开始的世界历史叙述。",
+          "span": "L207",
+          "claim": "源文概括内容。",
+          "scope": "source_claim",
+          "quote": "对从创世纪开始的世界历史的宏伟叙述"
+        }
+      ]
+    },
+    {
+      "slug": "hartmann-schedel",
+      "candidate_id": "hartmann-schedel-person",
+      "type": "person",
+      "title": "哈特曼·斯科德",
+      "name_en": "Hartmann Schedel",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L207",
+      "location": "第6章，印刷业，纽伦堡段落",
+      "sentence_summary": "斯科德是《纽伦堡纪事》的撰述者，该书是对从创世纪开始的世界历史的宏伟叙述。",
+      "description_zh": "哈特曼·斯科德是源文所述《纽伦堡纪事》的作者：六百页的《纽伦堡纪事》是哈特曼·斯科德对从创世纪开始的世界历史的宏伟叙述。[S1，L207]",
+      "description_en": "Hartmann Schedel is the author of the six-hundred-page Nuremberg Chronicle, a grand narrative of world history from the Creation. [S1, L207]",
+      "source_context": "源文在说明《纽伦堡纪事》时提到他。",
+      "gaps": "源文未载其生卒年、职业与其它著作。",
+      "confidence": "medium",
+      "relations_note": "斯科德→《纽伦堡纪事》可建 creation 边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "撰述《纽伦堡纪事》，叙述从创世纪开始的世界历史。",
+          "span": "L207",
+          "claim": "源文把该书归于他。",
+          "scope": "source_claim",
+          "quote": "《纽伦堡纪事》是哈特曼·斯科德（Hartmann Schedel）对从创世纪开始的世界历史的宏伟叙述"
+        }
+      ]
+    },
+    {
+      "slug": "michael-wohlgemut",
+      "candidate_id": "michael-wohlgemut-person",
+      "type": "person",
+      "title": "麦克·乌戈穆特",
+      "name_en": "Michael Wohlgemut",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L207、L209",
+      "location": "第6章，印刷业，纽伦堡段落",
+      "sentence_summary": "乌戈穆特（1434—1519）是纽伦堡祭坛用品印刷匠，受克伯格雇用来描绘插图、制作雕版并准备印刷木版；他与继子制作样本决定页面设计，角色如同今天的美术编辑。",
+      "description_zh": "麦克·乌戈穆特是源文所述纽伦堡的祭坛用品印刷匠（1434—1519年），被克伯格雇用，与其继子威尔海姆·普莱登沃夫一起描绘插图、制作雕版以及准备印刷木版。他们还要制作样本或模型，用来帮助决定最终的页面设计；作为样本的鼻祖，两人的角色如同今天杂志的美术编辑。[S1，L207、L209]",
+      "description_en": "Michael Wohlgemut (1434–1519), a Nuremberg altar-piece painter, was hired by Koberger with his stepson Wilhelm Pleydenwurff to draw, cut and prepare the woodblocks, and to make models that fixed page design — a role the source likens to a magazine art editor. [S1, L207, L209]",
+      "source_context": "源文以他说明插图生产中的分工与版面设计环节。",
+      "gaps": "源文未载其作品清单与作坊名。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边（其为受雇者，非独立创作者端点）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1434—1519年",
+          "span": "L207",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "麦克·乌戈穆特（Micheal Wohlgemut, 1434—1519年）"
+        },
+        {
+          "name": "occupation",
+          "value": "纽伦堡祭坛用品印刷匠。",
+          "span": "L207",
+          "claim": "源文标注身份。",
+          "scope": "basic_fact",
+          "quote": "一位能力强而名声小的纽伦堡祭坛用品印刷匠"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "描绘插图、制作雕版、准备印刷木版，并制作样本决定页面设计。",
+          "span": "L209",
+          "claim": "源文说明其职责。",
+          "scope": "source_claim",
+          "quote": "他们还要制作样本或模型，用来帮助决定最终的页面设计"
+        }
+      ]
+    },
+    {
+      "slug": "martin-luther",
+      "candidate_id": "martin-luther-person",
+      "type": "person",
+      "title": "马丁·路德",
+      "name_en": "Martin Luther",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L211、L215",
+      "location": "第6章，印刷业，宗教改革段落",
+      "sentence_summary": "路德是德国牧师与学者，1517年在维滕堡城堡教堂门上钉出「九十五条论纲」，其复印件被大量印刷传播；他认为绘画与文字同为反对教堂教义的媒介，并邀克拉纳赫管理印刷社。",
+      "description_zh": "马丁·路德是源文所述德国牧师和学者，宗教改革的主要人物。他质疑教堂的种种行径，领导了对权威的反抗活动；1517年他在维滕堡城堡教堂门上钉上了具有鼓动性的「九十五条论纲」，之后复印件被大量印刷并传播开来。他认为绘画和文字一样，都是反对教堂教义强有力的媒介，并邀请克拉纳赫管理积极传播新教思想的印刷社。[S1，L211、L215]",
+      "description_en": "Martin Luther, the German priest and scholar, posted the Ninety-five Theses on the Castle Church door in Wittenberg in 1517; printed copies spread widely, and he held painting to be as powerful as text against church doctrine, asking Cranach to run a press for Protestant propaganda. [S1, L211, L215]",
+      "source_context": "源文以路德说明印刷如何助推宗教改革。",
+      "gaps": "源文未载其生卒年与著作全目。",
+      "confidence": "high",
+      "relations_note": "路德→《九十五条论纲》未建 creation 边：源文用「钉上」描述张贴，非撰写；撰写关系无对应谓词可用。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "德国牧师和学者，宗教改革主要人物。",
+          "span": "L211",
+          "claim": "源文标注身份。",
+          "scope": "basic_fact",
+          "quote": "改革中一个主要人物是德国牧师和学者马丁·路德（Martin Luther）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1517年在维滕堡城堡教堂门上钉出「九十五条论纲」。",
+          "span": "L211",
+          "claim": "源文记其行动与年份。",
+          "scope": "source_claim",
+          "quote": "1517年，路德在维滕堡城堡教堂（Castle Church in Wittenberg）门上钉上了具有鼓动性的“九十五条论纲”"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "认为绘画与文字同为反对教堂教义的媒介，邀克拉纳赫管理传播新教的印刷社。",
+          "span": "L215",
+          "claim": "源文说明其对图像的态度。",
+          "scope": "source_claim",
+          "quote": "路德认为，绘画和文字一样，都是反对教堂教义强有力的媒介"
+        }
+      ]
+    },
+    {
+      "slug": "ninety-five-theses",
+      "candidate_id": "ninety-five-theses-publication",
+      "type": "publication",
+      "title": "《九十五条论纲》",
+      "name_en": "Ninety-five Theses",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L211",
+      "location": "第6章，印刷业，宗教改革段落",
+      "sentence_summary": "《九十五条论纲》是1517年路德在维滕堡城堡教堂门上钉出的鼓动性文本，经大量印刷传播，把地方事件扩大为影响深远的大争议。",
+      "description_zh": "《九十五条论纲》是源文所述1517年马丁·路德在维滕堡城堡教堂门上钉出的鼓动性文本。之后，复印件被大量印刷并传播开来，将本可能只是一次地方的事件扩大成了影响深远的大争议。[S1，L211]",
+      "description_en": "The Ninety-five Theses are the provocative text Luther posted on the Wittenberg Castle Church door in 1517; printed copies spread widely and turned a local dispute into a far-reaching controversy. [S1, L211]",
+      "source_context": "源文用它说明印刷对宗教改革的放大作用。",
+      "gaps": "源文未载文本篇幅、首印地点与印数。",
+      "confidence": "high",
+      "relations_note": "作者关系未建边（源文只写「钉上」，见马丁·路德卡）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《九十五条论纲》（Ninety-five Theses）",
+          "span": "L211",
+          "claim": "源文给出英文题名。",
+          "scope": "basic_fact",
+          "quote": "“九十五条论纲”（Ninety-five Theses）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1517年",
+          "span": "L211",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1517年，路德在维滕堡城堡教堂"
+        },
+        {
+          "name": "impact",
+          "value": "复印件被大量印刷传播，将地方事件扩大为影响深远的大争议。",
+          "span": "L211",
+          "claim": "源文给出传播效果。",
+          "scope": "interpretive_claim",
+          "quote": "将本可能只是一次地方的事件扩大成了影响深远的大争议"
+        }
+      ]
+    },
+    {
+      "slug": "lucas-cranach",
+      "candidate_id": "lucas-cranach-person",
+      "type": "person",
+      "title": "老卢卡斯·克拉纳赫",
+      "name_en": "Lucas Cranach the Elder",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L213、L215",
+      "location": "第6章，印刷业，宗教改革段落",
+      "sentence_summary": "克拉纳赫（1472—1553）任萨克森公爵宫廷画师，为路德及其家人绘肖像，1521年以路德肖像印刷品作信仰物证；在维滕堡设工坊，承接祭坛上色、木刻插图、彩色玻璃、武器与挂饰等委托。",
+      "description_zh": "老卢卡斯·克拉纳赫是源文所述曾在维滕堡任职萨克森州公爵宫廷画师的艺术家（1472—1553年）。他为路德和其家人绘制肖像画，帮助提高其公众知名度；1521年路德被召至沃姆斯回应对信仰的指控时，克拉纳赫创作的包含路德肖像的印刷品被作为其信仰的物证；1551年他制作了路德画像的木刻雕版。他在维滕堡成立工坊，与两个儿子和十多个助手完成从祭坛装饰品上色到木刻插图肖像、彩色玻璃、武器和墙上挂饰的各种委托。[S1，L213、L215]",
+      "description_en": "Lucas Cranach the Elder (1472–1553), court painter to the Dukes of Saxony at Wittenberg, portrayed Luther and his family, supplied a portrait print as evidence of Luther's faith at Worms in 1521, and ran a workshop producing altarpiece colouring, woodcut portraits, stained glass, weapons and wall decorations. [S1, L213, L215]",
+      "source_context": "源文以克拉纳赫说明图像在宗教改革传播中的作用。",
+      "gaps": "源文未载其出生地、作品总数与工坊人数（只作「十多个助手」）。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边（其为路德绘制肖像属服务关系，非 creation→publication/work 的既有端点结构）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1472—1553年",
+          "span": "L213",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Lucas Cranach the Elder, 1472—1553年"
+        },
+        {
+          "name": "occupation",
+          "value": "萨克森公爵的宫廷画师；维滕堡工坊主人。",
+          "span": "L213",
+          "claim": "源文标注职位。",
+          "scope": "basic_fact",
+          "quote": "曾在维滕堡任职萨克森州（Saxony）公爵的宫廷画师"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "为路德及其家人绘肖像；1521年以路德肖像印刷品作为其信仰的物证。",
+          "span": "L213",
+          "claim": "源文说明其与路德的关系。",
+          "scope": "source_claim",
+          "quote": "克拉纳赫创作的包含路德肖像的印刷品被作为其信仰的物证"
+        },
+        {
+          "name": "associated_institutions",
+          "value": "在维滕堡成立工坊，两个儿子与十多个助手协作。",
+          "span": "L215",
+          "claim": "源文说明工坊构成。",
+          "scope": "source_claim",
+          "quote": "克拉纳赫在维滕堡成立了一家工坊，两个儿子和十多个助手一起帮助他完成各式各样的委托任务"
+        }
+      ]
+    },
+    {
+      "slug": "albrecht-durer",
+      "candidate_id": "albrecht-durer-person",
+      "type": "person",
+      "title": "阿尔布雷特·丢勒",
+      "name_en": "Albrecht Dürer",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L316、L318",
+      "location": "第6章，印刷业，德国艺术家段落，图 6.06",
+      "sentence_summary": "丢勒（1471—1528）承接绘画与图书插图木刻雕版委托，掌握木刻、雕版、蚀刻与铜版雕刻；他也为富贵家族设计盾形纹章与纽伦堡市徽，并在1515年《度量的艺术》中提出造字体系。",
+      "description_zh": "阿尔布雷特·丢勒是源文所述德国艺术家（1471—1528年），与霍尔拜因等人都承接绘画和图书插图木刻雕版的委托任务。相比克拉纳赫，他更加多才多艺，但效率不高、产量相对较低；他熟练掌握了木刻印版、雕版、蚀刻和铜版雕刻技术。除书籍插图外，他还为富贵家族设计盾形纹章，为纽伦堡市设计市徽（图6.06）；他在1515年的《度量的艺术，圆规和尺子》中提出了将罗马字母限制在方形框中的造字体系。[S1，L316、L318]",
+      "description_en": "Albrecht Dürer (1471–1528) took commissions for paintings and book woodcuts and mastered woodcut, engraving, etching and copperplate; he also designed coats of arms and Nuremberg's city arms, and in his 1515 treatise on measurement set out a system for constructing Roman letters within a square. [S1, L316, L318]",
+      "source_context": "源文以丢勒说明德国艺术家的技术广度与理论写作。",
+      "gaps": "源文未载其具体版画作品名与作坊规模。",
+      "confidence": "high",
+      "relations_note": "丢勒→《度量的艺术》可建 creation 边（源文「他在……书籍……中提出」）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1471—1528年",
+          "span": "L316",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Albrecht Dürer, 1471—1528年"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "掌握木刻印版、雕版、蚀刻与铜版雕刻；承接绘画与图书插图木刻委托。",
+          "span": "L316",
+          "claim": "源文列举其技术范围。",
+          "scope": "source_claim",
+          "quote": "他熟练掌握了木刻印版、雕版、蚀刻和铜版雕刻技术"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为纽伦堡市设计市徽；在《度量的艺术》中提出方形框内构造罗马字母的体系。",
+          "span": "L318",
+          "claim": "源文说明其设计工作与理论。",
+          "scope": "source_claim",
+          "quote": "提出了一个将罗马字母限制在一个方形框中的造字体系"
+        }
+      ]
+    },
+    {
+      "slug": "durer-underweysung",
+      "candidate_id": "durer-underweysung-publication",
+      "type": "publication",
+      "title": "《度量的艺术，圆规和尺子》",
+      "name_en": "Underweysung der Messung mit dem Zirckel und Richtscheyt",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L318",
+      "location": "第6章，印刷业，丢勒段落",
+      "sentence_summary": "丢勒1515年的《度量的艺术，圆规和尺子》讨论比例与对称，提出将罗马字母限制在方形框中的造字体系，以及在德国手抄本基础上构造 Textura 字体的模型体系。",
+      "description_zh": "《度量的艺术，圆规和尺子》是源文所述丢勒早期讨论比例和对称性的书籍之一，1515年出版。书中提出了一个将罗马字母限制在一个方形框中的造字体系，还提出了一个在德国手抄本基础上构造 Textura 字体的模型体系。[S1，L318]",
+      "description_en": "Dürer's 1515 treatise on measurement, one of his early books on proportion and symmetry, sets out a system for constructing Roman letters inside a square and a model for building a Textura face from German manuscript models. [S1, L318]",
+      "source_context": "源文以该书说明丢勒的字体理论。",
+      "gaps": "源文未载全书卷数、出版地与拉丁译本。",
+      "confidence": "high",
+      "relations_note": "作者为丢勒，可建 creation 边。",
+      "fields": [
+        {
+          "name": "publication_year",
+          "value": "1515年",
+          "span": "L318",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "如1515年的《度量的艺术，圆规和尺子》"
+        },
+        {
+          "name": "key_concepts_introduced",
+          "value": "方形框内构造罗马字母的体系；基于德国手抄本构造 Textura 字体的模型体系。",
+          "span": "L318",
+          "claim": "源文概述书中提出的两套体系。",
+          "scope": "source_claim",
+          "quote": "还提出了一个在德国手抄本基础上构造Textura字体的模型体系"
+        }
+      ]
+    },
+    {
+      "slug": "hans-holbein",
+      "candidate_id": "hans-holbein-person",
+      "type": "person",
+      "title": "汉斯·霍尔拜因",
+      "name_en": "Hans Holbein the Younger",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L331、L333",
+      "location": "第6章，印刷业，巴塞尔段落",
+      "sentence_summary": "霍尔拜因（约1497—1543）在巴塞尔学肖像画，受弗罗本雇用做木刻插画与标题页设计，创造新的书籍装饰设计；其《死亡之舞》与《旧约全书》插图影响更大。",
+      "description_zh": "汉斯·霍尔拜因是源文所述丢勒和克拉纳赫的后辈（约1497—1543年）。职业生涯早期他在巴塞尔学习肖像绘画，并在那里担任木刻插画和书籍标题页的设计工作，受印刷匠与出版人约翰·弗罗本雇用。在巴塞尔期间，他用木刻雕版创造了一种全新的书籍装饰设计，可用于标题页、章节开头和结尾、字母缩写和印刷商商标，并把早先拉特多特等人设计的装饰性标题边框修改得更夸张。作为插画师，其《死亡之舞》系列与《旧约全书》中的作品对公众影响更大。[S1，L331、L333]",
+      "description_en": "Hans Holbein the Younger (c. 1497–1543) studied portraiture in Basel, was employed by Froben for woodcut illustration and title-page design, and created a new vocabulary of book ornament; his Dance of Death and Old Testament illustrations had the widest public impact. [S1, L331, L333]",
+      "source_context": "源文以霍尔拜因说明书籍装饰设计在巴塞尔的发展。",
+      "gaps": "源文未载其出生地、英格兰经历与作品总数。",
+      "confidence": "high",
+      "relations_note": "《死亡之舞》与霍尔拜因的 creation 关系可建（源文「其《死亡之舞》系列」）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1497—1543年",
+          "span": "L316",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "汉斯·霍尔拜因（Hans Holbein the Younger，约1497—1543年）"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "在巴塞尔学习肖像绘画，受印刷匠与出版人约翰·弗罗本雇用。",
+          "span": "L331",
+          "claim": "源文说明其学艺与雇主。",
+          "scope": "source_claim",
+          "quote": "他曾在巴塞尔学习肖像绘画"
+        },
+        {
+          "name": "major_contributions",
+          "value": "创造可用于标题页、章节首尾、字母缩写与商标的书籍装饰设计。",
+          "span": "L333",
+          "claim": "源文说明其设计贡献。",
+          "scope": "source_claim",
+          "quote": "霍尔拜因曾使用木刻雕版创造了一种全新的书籍装饰设计"
+        }
+      ]
+    },
+    {
+      "slug": "dance-of-death",
+      "candidate_id": "dance-of-death-work",
+      "type": "work",
+      "title": "《死亡之舞》",
+      "name_en": "Dance of Death",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L333",
+      "location": "第6章，印刷业，霍尔拜因段落",
+      "sentence_summary": "《死亡之舞》是霍尔拜因的木刻插图系列，与《旧约全书》插图同被视为其对公众影响最大的作品。",
+      "description_zh": "《死亡之舞》是源文所述霍尔拜因的木刻插图系列。源文指出，霍尔拜因作为插画师对公众的影响更大，特别是其《死亡之舞》系列以及《旧约全书》中的作品。[S1，L333]",
+      "description_en": "The Dance of Death is Holbein's woodcut series, named by the source together with his Old Testament illustrations as his most publicly influential work. [S1, L333]",
+      "source_context": "源文以它说明霍尔拜因插图的公众影响。",
+      "gaps": "源文未载创作年代、版数、首版地点与雕工。",
+      "confidence": "medium",
+      "relations_note": "creator 为霍尔拜因，可建 creation 边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《死亡之舞》（Dance of Death）",
+          "span": "L333",
+          "claim": "源文给出英文题名。",
+          "scope": "basic_fact",
+          "quote": "《死亡之舞》（Dance of Death）系列"
+        },
+        {
+          "name": "material_medium",
+          "value": "木刻插图系列。",
+          "span": "L333",
+          "claim": "源文说明其为木刻雕版作品。",
+          "scope": "source_claim",
+          "quote": "霍尔拜因曾使用木刻雕版创造了一种全新的书籍装饰设计"
+        },
+        {
+          "name": "academic_significance",
+          "value": "与《旧约全书》插图并列，被视为霍尔拜因对公众影响最大的作品。",
+          "span": "L333",
+          "claim": "源文给出影响评价。",
+          "scope": "interpretive_claim",
+          "quote": "霍尔拜因作为插画师对于公众的影响更大"
+        }
+      ]
+    },
+    {
+      "slug": "johann-froben",
+      "candidate_id": "johann-froben-person",
+      "type": "person",
+      "title": "约翰·弗罗本",
+      "name_en": "Johann Froben",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L331",
+      "location": "第6章，印刷业，巴塞尔段落",
+      "sentence_summary": "弗罗本（1460—1527）是推动巴塞尔成为重要出版中心的印刷匠与出版人，雇用霍尔拜因，并与伊拉兹马斯结下友谊、印行其书稿。",
+      "description_zh": "约翰·弗罗本是源文所述印刷匠和出版人（1460—1527年），为推动巴塞尔成为重要出版中心做出很多贡献。他雇用了霍尔拜因；他还与人文学者伊拉兹马斯结下友谊，后者指导了弗罗本的部分印刷工作，并把一些书稿交给他出版。弗罗本去世后，其印刷和出版企业由儿子、之后再由孙子继承。[S1，L331]",
+      "description_en": "Johann Froben (1460–1527), printer and publisher, helped make Basel a major publishing centre, employed Holbein, and was close to Erasmus, who guided some of his printing and gave him manuscripts; the firm passed to his son and then grandson. [S1, L331]",
+      "source_context": "源文以弗罗本说明巴塞尔出版业的世袭经营。",
+      "gaps": "源文未载其出版物清单与印刷所名称。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1460—1527年",
+          "span": "L331",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Johann Froben, 1460—1527年"
+        },
+        {
+          "name": "occupation",
+          "value": "印刷匠和出版人。",
+          "span": "L331",
+          "claim": "源文标注身份。",
+          "scope": "basic_fact",
+          "quote": "是一位为推动巴塞尔成为重要出版中心做出很多贡献的印刷匠和出版人"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "雇用霍尔拜因；与伊拉兹马斯结交并印行其书稿；企业由子孙继承。",
+          "span": "L331",
+          "claim": "源文说明其人际与继承关系。",
+          "scope": "source_claim",
+          "quote": "弗罗本去世之后，他的印刷和出版企业由他的儿子，之后再由他的孙子继承"
+        }
+      ]
+    },
+    {
+      "slug": "desiderius-erasmus",
+      "candidate_id": "desiderius-erasmus-person",
+      "type": "person",
+      "title": "伊拉兹马斯",
+      "name_en": "Erasmus",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L331",
+      "location": "第6章，印刷业，巴塞尔段落",
+      "sentence_summary": "伊拉兹马斯是人文学者，与弗罗本结交，指导其部分印刷工作并把书稿交给他出版。",
+      "description_zh": "伊拉兹马斯是源文所述人文学者。他与印刷匠弗罗本结下友谊，后者指导了弗罗本的部分印刷工作，其中还将自己的一些书稿交给他出版。[S1，L331]",
+      "description_en": "Erasmus is the humanist who befriended Froben, guided part of his printing and entrusted some of his manuscripts to him for publication. [S1, L331]",
+      "source_context": "源文以他说明人文主义学者与印刷商的合作。",
+      "gaps": "源文未载其生卒年、著作与在巴塞尔的具体活动。",
+      "confidence": "medium",
+      "relations_note": "其著作在源文未具名，未建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "人文学者。",
+          "span": "L331",
+          "claim": "源文标注身份。",
+          "scope": "basic_fact",
+          "quote": "弗罗本还与人文学者伊拉兹马斯（Erasmus）结下了友谊"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "与弗罗本结交，指导其部分印刷工作，并把书稿交其出版。",
+          "span": "L331",
+          "claim": "源文说明其与印刷商的关系。",
+          "scope": "source_claim",
+          "quote": "后者指导了弗罗本的部分印刷工作，其中还将自己的一些书稿交给他出版"
+        }
+      ]
+    },
+    {
+      "slug": "johann-oporinus",
+      "candidate_id": "johann-oporinus-person",
+      "type": "person",
+      "title": "约翰·欧普瑞纳斯",
+      "name_en": "Johann Oporinus",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L331",
+      "location": "第6章，印刷业，巴塞尔段落",
+      "sentence_summary": "欧普瑞纳斯（1507—1568）是巴塞尔印刷商，延续弗罗本的人文读物印刷传统，并出版了早期威尼斯印本《古兰经》的拉丁语版。",
+      "description_zh": "约翰·欧普瑞纳斯是源文所述印刷商（1507—1568年）。他跟随弗罗本的脚步，保持着在巴塞尔进行人文读物印刷的传统；其中，早期在威尼斯印刷的阿拉伯语版《古兰经》，后来由他出版了拉丁语的版本。[S1，L331]",
+      "description_en": "Johann Oporinus (1507–1568), a Basel printer, continued Froben's tradition of printing humanist texts and published a Latin version of the Qur'an first printed in Arabic in Venice. [S1, L331]",
+      "source_context": "源文以他说明巴塞尔人文印刷的延续与阿拉伯语文本的转译。",
+      "gaps": "源文未载其生卒地、师承与书目。",
+      "confidence": "medium",
+      "relations_note": "其为出版者而非作者，未建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1507—1568年",
+          "span": "L331",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Johann Oporinus, 1507—1568年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "延续巴塞尔人文读物印刷传统，出版阿拉伯语《古兰经》的拉丁语版。",
+          "span": "L331",
+          "claim": "源文说明其出版工作。",
+          "scope": "source_claim",
+          "quote": "保持着在巴塞尔进行人文读物印刷的传统"
+        }
+      ]
+    },
+    {
+      "slug": "erhard-ratdolt",
+      "candidate_id": "erhard-ratdolt-person",
+      "type": "person",
+      "title": "艾哈德·拉特多特",
+      "name_en": "Erhard Ratdolt",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L333、L454",
+      "location": "第6章，印刷业，威尼斯—奥格斯堡段落，图 6.09",
+      "sentence_summary": "拉特多特（1442—1528）是来自奥格斯堡、在威尼斯工作的印刷大师，1476年首次在书中加入标题页，为欧几里得《几何原理》设计科学图解，1486年发行第一份已知字体样表。",
+      "description_zh": "艾哈德·拉特多特是源文所述前往威尼斯的德国人之一（1442—1528年），一位来自奥格斯堡的印刷大师，为书籍设计的整体工作做出重要贡献。据称他在1476年约翰内斯·雷格蒙塔努斯著作《天文法》的设计中第一次加入标题页；他还设计并印制了第一份成功的科学图解，加入欧几里得1482年的《几何原理》；并创作了第一份已知的字体样表，于1486年回到奥格斯堡后公开发行。[S1，L454]",
+      "description_en": "Erhard Ratdolt (1442–1528), an Augsburg printing master working in Venice, is credited with first adding a title page in 1476, with the first successful scientific diagrams for Euclid's Elements in 1482, and with the first known type specimen, issued after his return to Augsburg in 1486. [S1, L454]",
+      "source_context": "源文以拉特多特说明书籍版面元素的发明。",
+      "gaps": "源文未载其出生地细节与印刷所名称；「据说」表明部分说法为传闻。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1442—1528年",
+          "span": "L333",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "艾哈德·拉特多特（Erhard Ratdolt, 1442—1528年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "据称1476年首次为书籍加入标题页；创作第一份已知的字体样表（1486年发行）。",
+          "span": "L454",
+          "claim": "源文给出两项首创（前者带「据说」）。",
+          "scope": "source_claim",
+          "quote": "据说他在1476年约翰内斯·雷格蒙塔努斯（Johanne Regionmontanus）的著作《天文法》（Calendrium）的设计中第一次加入了标题页"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "为欧几里得1482年《几何原理》设计并印制第一份成功的科学图解。",
+          "span": "L454",
+          "claim": "源文说明其科学图解工作。",
+          "scope": "source_claim",
+          "quote": "并加入到了欧几里得1482年的《几何原理》（Elementa Geometria）一书中"
+        }
+      ]
+    },
+    {
+      "slug": "albert-pfister",
+      "candidate_id": "albert-pfister-person",
+      "type": "person",
+      "title": "阿伯特·菲斯特",
+      "name_en": "Albert Pfister",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L205",
+      "location": "第6章，印刷业，木版印刷段落",
+      "sentence_summary": "菲斯特（1416—1465）是印刷匠，约1460年第一次尝试用木版印刷呈现其书，其他印刷匠随之模仿，刺激了对木刻图片的新需求。",
+      "description_zh": "阿伯特·菲斯特是源文所述印刷匠（1416—1465年）。1460年左右，他第一次尝试使用木版印刷呈现其书，其他印刷匠随之模仿；这种转变刺激了对木刻图片的新需求，之前为木刻雕版图书绘图的艺人地位也因此提高。[S1，L205]",
+      "description_en": "Albert Pfister (1416–1465) is credited with the first attempt around 1460 to present a book in woodblock printing, a move others copied, raising demand for woodcut images and the status of the artists who drew them. [S1, L205]",
+      "source_context": "源文以菲斯特说明木版印刷向活字过渡中的一步。",
+      "gaps": "源文未载其书书名与印刷地点。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1416—1465年",
+          "span": "L205",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "Albert Pfister, 1416—1465 年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "约1460年第一次尝试以木版印刷呈现其书，引发同行模仿。",
+          "span": "L205",
+          "claim": "源文记其尝试与影响。",
+          "scope": "source_claim",
+          "quote": "第一次尝试使用木版印刷呈现其书，其他印刷匠随之模仿"
+        }
+      ]
+    }
+  ]
+}

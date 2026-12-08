@@ -1,0 +1,10 @@
+# 证据表：Ideas in Exile: A History of Canadian Invention
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-brown-toronto-and-montreal-001 | units/publications/brown-toronto-and-montreal | title_original | world-design-history-ch14 | L449 | Brown, J. J. Ideas in Exile: A History of Canadian Invention. Toronto and Montreal: McClelland and Stewart, 1967. | bibliographic_fact | book_world-design-history | — |
+| evd-brown-toronto-and-montreal-002 | units/publications/brown-toronto-and-montreal | publication_type | world-design-history-ch14 | L449 | Brown, J. J. Ideas in Exile: A History of Canadian Invention. Toronto and Montreal: McClelland and Stewart, 1967. | entity_identity_only | book_world-design-history | — |
+| evd-brown-toronto-and-montreal-003 | units/publications/brown-toronto-and-montreal | chicago_citation | world-design-history-ch14 | L449 | Brown, J. J. Ideas in Exile: A History of Canadian Invention. Toronto and Montreal: McClelland and Stewart, 1967. | bibliographic_fact | book_world-design-history | — |
+| evd-brown-toronto-and-montreal-004 | units/publications/brown-toronto-and-montreal | bibliographic_boundary | world-design-history-ch14 | L449 | Brown, J. J. Ideas in Exile: A History of Canadian Invention. Toronto and Montreal: McClelland and Stewart, 1967. | entity_identity_only | book_world-design-history | — |
+| evd-brown-toronto-and-montreal-005 | units/publications/brown-toronto-and-montreal | publisher | world-design-history-ch14 | L449 | Brown, J. J. Ideas in Exile: A History of Canadian Invention. Toronto and Montreal: McClelland and Stewart, 1967. | bibliographic_fact | book_world-design-history | — |
+| evd-brown-toronto-and-montreal-006 | units/publications/brown-toronto-and-montreal | publication_year | world-design-history-ch14 | L449 | Brown, J. J. Ideas in Exile: A History of Canadian Invention. Toronto and Montreal: McClelland and Stewart, 1967. | bibliographic_fact | book_world-design-history | — |

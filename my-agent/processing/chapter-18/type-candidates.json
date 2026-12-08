@@ -1,0 +1,590 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch18/full.md",
+  "source_sha256": "911614B8A15CA866D5B49A5EF941C4085A5EE5FD53BE7D20069753818941891B",
+  "source_line_count": 810,
+  "note": "第 13 章：10 类共 29 张卡（term 29）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L216 # LE FIGARO",
+    "L461 # LACERBA",
+    "L592 # LAPREMIÈRE AVENURECÉ- LÉSTEDEM AN TYPYRINEPAR T·TZARA AVEC DES·BOIS·GRA- VÉS·ETCOLORI- ÉSPARMIANCO COLLECTION·DADA·F"
+  ],
+  "candidates": [
+    {
+      "id": "ch18-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 5,
+          "line_end": 7,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 18 章「简介」小节（源文 L5）。（来源：L5—L7；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-01.md"
+    },
+    {
+      "id": "ch18-section-02-term",
+      "label": "表现主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 表现主义",
+          "line_start": 29,
+          "line_end": 31,
+          "anchor": "## · 表现主义"
+        }
+      ],
+      "decision_note": "第 18 章「表现主义」小节（源文 L29）。（来源：L29—L31；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-02.md"
+    },
+    {
+      "id": "ch18-section-03-term",
+      "label": "立体主义和俄耳甫斯主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 立体主义和俄耳甫斯主义",
+          "line_start": 62,
+          "line_end": 64,
+          "anchor": "## · 立体主义和俄耳甫斯主义"
+        }
+      ],
+      "decision_note": "第 18 章「立体主义和俄耳甫斯主义」小节（源文 L62）。（来源：L62—L64；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-03.md"
+    },
+    {
+      "id": "ch18-section-04-term",
+      "label": "SOMMAIRE",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## SOMMAIRE",
+          "line_start": 231,
+          "line_end": 231,
+          "anchor": "## SOMMAIRE"
+        }
+      ],
+      "decision_note": "第 18 章「SOMMAIRE」小节（源文 L231）。（来源：L231—L231；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-04.md"
+    },
+    {
+      "id": "ch18-section-05-term",
+      "label": "PAGE 1.2 ST.3",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## PAGE 1.2 ST.3",
+          "line_start": 233,
+          "line_end": 235,
+          "anchor": "## PAGE 1.2 ST.3"
+        }
+      ],
+      "decision_note": "第 18 章「PAGE 1.2 ST.3」小节（源文 L233）。（来源：L233—L235；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-05.md"
+    },
+    {
+      "id": "ch18-section-06-term",
+      "label": "PAGE 4, 5 ET 8",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## PAGE 4, 5 ET 8",
+          "line_start": 247,
+          "line_end": 249,
+          "anchor": "## PAGE 4, 5 ET 8"
+        }
+      ],
+      "decision_note": "第 18 章「PAGE 4, 5 ET 8」小节（源文 L247）。（来源：L247—L249；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-06.md"
+    },
+    {
+      "id": "ch18-section-07-term",
+      "label": "Le Futurisme",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## Le Futurisme",
+          "line_start": 262,
+          "line_end": 264,
+          "anchor": "## Le Futurisme"
+        }
+      ],
+      "decision_note": "第 18 章「Le Futurisme」小节（源文 L262）。（来源：L262—L264；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-07.md"
+    },
+    {
+      "id": "ch18-section-08-term",
+      "label": "Manifesto da Futurisme",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## Manifesto da Futurisme",
+          "line_start": 268,
+          "line_end": 270,
+          "anchor": "## Manifesto da Futurisme"
+        }
+      ],
+      "decision_note": "第 18 章「Manifesto da Futurisme」小节（源文 L268）。（来源：L268—L270；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-08.md"
+    },
+    {
+      "id": "ch18-section-09-term",
+      "label": "Les Courses",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## Les Courses",
+          "line_start": 344,
+          "line_end": 346,
+          "anchor": "## Les Courses"
+        }
+      ],
+      "decision_note": "第 18 章「Les Courses」小节（源文 L344）。（来源：L344—L346；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-09.md"
+    },
+    {
+      "id": "ch18-section-10-term",
+      "label": "A Travers Paris",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## A Travers Paris",
+          "line_start": 356,
+          "line_end": 358,
+          "anchor": "## A Travers Paris"
+        }
+      ],
+      "decision_note": "第 18 章「A Travers Paris」小节（源文 L356）。（来源：L356—L358；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-10.md"
+    },
+    {
+      "id": "ch18-section-11-term",
+      "label": "[Unreadable]",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## [Unreadable]",
+          "line_start": 360,
+          "line_end": 362,
+          "anchor": "## [Unreadable]"
+        }
+      ],
+      "decision_note": "第 18 章「[Unreadable]」小节（源文 L360）。（来源：L360—L362；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-11.md"
+    },
+    {
+      "id": "ch18-section-12-term",
+      "label": "E. DE VILLIEMERANT Poulaissat",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## E. DE VILLIEMERANT Poulaissat",
+          "line_start": 368,
+          "line_end": 370,
+          "anchor": "## E. DE VILLIEMERANT Poulaissat"
+        }
+      ],
+      "decision_note": "第 18 章「E. DE VILLIEMERANT Poulaissat」小节（源文 L368）。（来源：L368—L370；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-12.md"
+    },
+    {
+      "id": "ch18-section-13-term",
+      "label": "1. 2014年1月1日",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 1. 2014年1月1日",
+          "line_start": 373,
+          "line_end": 373,
+          "anchor": "## 1. 2014年1月1日"
+        }
+      ],
+      "decision_note": "第 18 章「1. 2014年1月1日」小节（源文 L373）。（来源：L373—L373；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-13.md"
+    },
+    {
+      "id": "ch18-section-14-term",
+      "label": "ARCHITECT",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ARCHITECT",
+          "line_start": 375,
+          "line_end": 377,
+          "anchor": "## ARCHITECT"
+        }
+      ],
+      "decision_note": "第 18 章「ARCHITECT」小节（源文 L375）。（来源：L375—L377；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-14.md"
+    },
+    {
+      "id": "ch18-section-15-term",
+      "label": "www.csc.com",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## www.csc.com",
+          "line_start": 394,
+          "line_end": 396,
+          "anchor": "## www.csc.com"
+        }
+      ],
+      "decision_note": "第 18 章「www.csc.com」小节（源文 L394）。（来源：L394—L396；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-15.md"
+    },
+    {
+      "id": "ch18-section-16-term",
+      "label": "俄国的未来主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·俄国的未来主义",
+          "line_start": 504,
+          "line_end": 506,
+          "anchor": "## ·俄国的未来主义"
+        }
+      ],
+      "decision_note": "第 18 章「俄国的未来主义」小节（源文 L504）。（来源：L504—L506；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-16.md"
+    },
+    {
+      "id": "ch18-section-17-term",
+      "label": "旋涡主义画派",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·旋涡主义画派",
+          "line_start": 539,
+          "line_end": 541,
+          "anchor": "## ·旋涡主义画派"
+        }
+      ],
+      "decision_note": "第 18 章「旋涡主义画派」小节（源文 L539）。（来源：L539—L541；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-17.md"
+    },
+    {
+      "id": "ch18-section-18-term",
+      "label": "达达主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 达达主义",
+          "line_start": 571,
+          "line_end": 571,
+          "anchor": "## · 达达主义"
+        }
+      ],
+      "decision_note": "第 18 章「达达主义」小节（源文 L571）。（来源：L571—L571；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-18.md"
+    },
+    {
+      "id": "ch18-section-19-term",
+      "label": "起源于苏黎世",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 起源于苏黎世",
+          "line_start": 573,
+          "line_end": 575,
+          "anchor": "## 起源于苏黎世"
+        }
+      ],
+      "decision_note": "第 18 章「起源于苏黎世」小节（源文 L573）。（来源：L573—L575；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-19.md"
+    },
+    {
+      "id": "ch18-section-20-term",
+      "label": "纽约的杜尚与皮卡比亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 纽约的杜尚与皮卡比亚",
+          "line_start": 602,
+          "line_end": 604,
+          "anchor": "## 纽约的杜尚与皮卡比亚"
+        }
+      ],
+      "decision_note": "第 18 章「纽约的杜尚与皮卡比亚」小节（源文 L602）。（来源：L602—L604；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-20.md"
+    },
+    {
+      "id": "ch18-section-21-term",
+      "label": "苏黎世达达主义的衰落",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 苏黎世达达主义的衰落",
+          "line_start": 629,
+          "line_end": 631,
+          "anchor": "## 苏黎世达达主义的衰落"
+        }
+      ],
+      "decision_note": "第 18 章「苏黎世达达主义的衰落」小节（源文 L629）。（来源：L629—L631；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-21.md"
+    },
+    {
+      "id": "ch18-section-22-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 635,
+          "line_end": 635,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 18 章「参考文献」小节（源文 L635）。（来源：L635—L635；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-22.md"
+    },
+    {
+      "id": "ch18-section-23-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 637,
+          "line_end": 639,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 18 章「文献综述」小节（源文 L637）。（来源：L637—L639；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-23.md"
+    },
+    {
+      "id": "ch18-section-24-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 647,
+          "line_end": 647,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 18 章「著作」小节（源文 L647）。（来源：L647—L647；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-24.md"
+    },
+    {
+      "id": "ch18-section-25-term",
+      "label": "综合",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 649,
+          "line_end": 653,
+          "anchor": "## 综合"
+        }
+      ],
+      "decision_note": "第 18 章「综合」小节（源文 L649）。（来源：L649—L653；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-25.md"
+    },
+    {
+      "id": "ch18-section-26-term",
+      "label": "意大利未来主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利未来主义",
+          "line_start": 778,
+          "line_end": 780,
+          "anchor": "## 意大利未来主义"
+        }
+      ],
+      "decision_note": "第 18 章「意大利未来主义」小节（源文 L778）。（来源：L778—L780；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-26.md"
+    },
+    {
+      "id": "ch18-section-27-term",
+      "label": "俄罗斯未来主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 俄罗斯未来主义",
+          "line_start": 796,
+          "line_end": 798,
+          "anchor": "## 俄罗斯未来主义"
+        }
+      ],
+      "decision_note": "第 18 章「俄罗斯未来主义」小节（源文 L796）。（来源：L796—L798；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-27.md"
+    },
+    {
+      "id": "ch18-section-28-term",
+      "label": "旋涡主义画派",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 旋涡主义画派",
+          "line_start": 804,
+          "line_end": 806,
+          "anchor": "## 旋涡主义画派"
+        }
+      ],
+      "decision_note": "第 18 章「旋涡主义画派」小节（源文 L804）。（来源：L804—L806；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-28.md"
+    },
+    {
+      "id": "ch18-section-29-term",
+      "label": "著作章节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 808,
+          "line_end": 810,
+          "anchor": "## 著作章节"
+        }
+      ],
+      "decision_note": "第 18 章「著作章节」小节（源文 L808）。（来源：L808—L810；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch18-section-29.md"
+    }
+  ]
+}

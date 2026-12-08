@@ -1,0 +1,192 @@
+{
+  "cards": [
+    {
+      "slug": "homo-habilis",
+      "candidate_id": "homo-habilis-taxonomic-term",
+      "type": "term",
+      "title": "能人（Homo habilis）",
+      "name_en": "Homo habilis",
+      "doc_id": "world-design-history-ch1",
+      "chapter_id": "ch1",
+      "citation": "《世界设计史》第1章“史前时代”，L8",
+      "location": "第1章，简介",
+      "sentence_summary": "能人（Homo habilis）被源文称为第一个工具制造者，生存在260万—170万年前的旧石器时代早期。",
+      "description_zh": "能人（Homo habilis）是源文所称的第一个工具制造者、人类的祖先，生存在260万—170万年前的旧石器时代早期。源文用它说明工具制造与设计活动的起源，但不提供解剖学或分类学细节。[S1，L8]",
+      "description_en": "Homo habilis is described by the source as the first toolmaker and an ancestor of humans, living 2.6–1.7 million years ago in the early Paleolithic. The source uses it to frame the origin of toolmaking and design, without anatomical or taxonomic detail. [S1, L8]",
+      "source_context": "源文在全书开篇以能人作为工具制造与设计历程的起点。",
+      "gaps": "解剖学特征、分类争议、发现地与命名史未载；年代只按源文保留。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与奥杜韦文化、早期工具等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Homo habilis",
+          "span": "L8",
+          "claim": "该物种的学名为 Homo habilis。",
+          "scope": "basic_fact",
+          "quote": "被称为“能人”（Homo habilis）"
+        },
+        {
+          "name": "term_zh",
+          "value": "能人",
+          "span": "L8",
+          "claim": "该物种中文名为“能人”。",
+          "scope": "basic_fact",
+          "quote": "被称为“能人”（Homo habilis）"
+        },
+        {
+          "name": "definition",
+          "value": "源文称其为第一个工具制造者、人类的祖先，生存在260万—170万年前的旧石器时代早期。",
+          "span": "L8",
+          "claim": "源文称能人是第一个工具制造者，生存在260万—170万年前的旧石器时代早期。",
+          "scope": "source_claim",
+          "quote": "被称为“能人”（Homo habilis），这一物种生存在260万年到170万年前的旧石器时代早期"
+        },
+        {
+          "name": "historical_context",
+          "value": "作为工具制造与设计历程起点的象征。",
+          "span": "L8",
+          "claim": "源文把工具制造追溯到人类起源之前，并以能人作为设计历程的起点。",
+          "scope": "source_claim",
+          "quote": "制造人类生活所必需的工具、设备、仪器和图像是一项要追溯到人类起源之前的基本活动"
+        },
+        {
+          "name": "distinctions",
+          "value": "物种/分类学名称，不是具体人物；不能按 person 建卡。",
+          "span": "L8",
+          "claim": "能人是物种名称，不是具体自然人。",
+          "scope": "source_claim",
+          "quote": "这一物种生存在260万年到170万年前的旧石器时代早期"
+        }
+      ]
+    },
+    {
+      "slug": "oldowan",
+      "candidate_id": "oldowan-archaeological-culture",
+      "type": "term",
+      "title": "奥杜韦文化（Oldowan）",
+      "name_en": "Oldowan",
+      "doc_id": "world-design-history-ch1",
+      "chapter_id": "ch1",
+      "citation": "《世界设计史》第1章“史前时代”，L38、L40",
+      "location": "第1章，最早的工具，奥杜韦文化段落",
+      "sentence_summary": "奥杜韦文化是与能人及东非直立人等相关的石器工具制造文化，得名于坦桑尼亚奥杜韦峡谷，又称 Mode 1。",
+      "description_zh": "奥杜韦文化（Oldowan）是源文所述与能人及东非直立人等相关的石器工具制造文化，得名于坦桑尼亚奥杜韦峡谷。它又被称为 Mode 1，与阿舍利 Mode 2 等区分；东非起源后传播到南非、南亚、西南亚与欧洲。[S1，L38、L40]",
+      "description_en": "The Oldowan is a stone-tool industry associated by the source with Homo habilis and East African Homo erectus, named after Olduvai Gorge in Tanzania. Also called Mode 1, it is distinguished from Acheulean Mode 2 and other modes; it spread from East Africa to South Africa, South and Southwest Asia, and Europe. [S1, L38, L40]",
+      "source_context": "源文在介绍最早的工具类型时定义奥杜韦文化，并说明其命名、别称与传播范围。",
+      "gaps": "绝对年代、具体器物组合与遗址清单未完整给出；不能把“Mode 1”当作唯一分类。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与能人、奥杜韦峡谷、路易斯·利基等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Oldowan",
+          "span": "L38",
+          "claim": "该考古文化的原文名为 Oldowan。",
+          "scope": "basic_fact",
+          "quote": "被考古学家称为奥杜韦文化（Oldowan）"
+        },
+        {
+          "name": "term_zh",
+          "value": "奥杜韦文化",
+          "span": "L38",
+          "claim": "该文化中文名为奥杜韦文化。",
+          "scope": "basic_fact",
+          "quote": "被考古学家称为奥杜韦文化（Oldowan）"
+        },
+        {
+          "name": "definition",
+          "value": "与能人及东非直立人等相关的石器工具制造文化，得名于坦桑尼亚奥杜韦峡谷。",
+          "span": "L38",
+          "claim": "奥杜韦文化是与能人及东非直立人等相关的石器工具制造文化，得名于奥杜韦峡谷。",
+          "scope": "source_claim",
+          "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷"
+        },
+        {
+          "name": "scope_note",
+          "value": "又称 Mode 1，与阿舍利 Mode 2 等区分；东非起源后传播到南非、南亚、西南亚和欧洲。",
+          "span": "L40",
+          "claim": "奥杜韦工具又称 Mode 1，并在东非之后传播到南非、南亚、西南亚和欧洲。",
+          "scope": "source_claim",
+          "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分"
+        },
+        {
+          "name": "historical_context",
+          "value": "源文称奥杜韦样品是现存最早可辨识的工具之一。",
+          "span": "L40",
+          "claim": "源文称奥杜韦样品是现存最早可辨识的工具。",
+          "scope": "source_claim",
+          "quote": "但是奥杜韦的样品是现存最早可辨识的工具"
+        }
+      ]
+    },
+    {
+      "slug": "jomon-pottery",
+      "candidate_id": "jomon-pottery-artifact",
+      "type": "term",
+      "title": "绳文陶器（器类，图1.05为例）",
+      "name_en": "Jomon pottery",
+      "doc_id": "world-design-history-ch1",
+      "chapter_id": "ch1",
+      "citation": "《世界设计史》第1章“史前时代”，L106、L110",
+      "location": "第1章，最早的工具，绳文陶器与图1.05",
+      "sentence_summary": "绳文陶器是日本绳文时代（约公元前12000—公元前300年）的陶器；图1.05为早期陶制炊具，约公元前5000年。",
+      "description_zh": "绳文陶器是日本绳文时代（约公元前12000—公元前300年）的陶器。源文称陶器主要用于做饭和贮存，装饰常用绳子按压形成图案；图1.05所示为早期绳文陶制炊具，约公元前5000年。[S1，L106、L110]",
+      "description_en": "Jomon pottery belongs to the Jomon period in Japan (c. 12,000–300 BCE). The source says the pottery was mainly used for cooking and storage and was often decorated by pressing cords into the clay; fig. 1.05 shows an early Jomon cooking vessel dated to about 5000 BCE. [S1, L106, L110]",
+      "source_context": "源文把绳文陶器作为早期陶器的代表，并用图1.05给出一个实例。",
+      "gaps": "器型分类、制作工艺、窑炉与具体遗址信息未载；图1.05所示单件的馆藏号未载。",
+      "confidence": "medium",
+      "relations_note": "暂无正式关系；与绳文文化、图1.05陶制炊具等候选的关系待端点建卡后判读。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Jomon pottery（绳文陶器）",
+          "span": "L110",
+          "claim": "该器类与日本绳文（Jomon）时代相关。",
+          "scope": "basic_fact",
+          "quote": "日本绳文（Jomon）时代"
+        },
+        {
+          "name": "term_zh",
+          "value": "绳文陶器",
+          "span": "L110",
+          "claim": "该器类中文名为绳文陶器。",
+          "scope": "basic_fact",
+          "quote": "日本绳文（Jomon）时代"
+        },
+        {
+          "name": "definition",
+          "value": "日本绳文时代（约公元前12000—公元前300年）的陶器；图1.05为早期陶制炊具，约公元前5000年。",
+          "span": "L110",
+          "claim": "绳文陶器属于约公元前12000—公元前300年的日本绳文时代。",
+          "scope": "basic_fact",
+          "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关"
+        },
+        {
+          "name": "scope_note",
+          "value": "用于做饭和贮存；装饰常用绳子按压图案。",
+          "span": "L110",
+          "claim": "绳文陶器主要用于做饭和贮存，常用绳子按压形成装饰。",
+          "scope": "basic_fact",
+          "quote": "陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案"
+        },
+        {
+          "name": "examples",
+          "value": "图1.05 陶制炊具，早期绳文文化时期，约公元前5000年。",
+          "span": "L106",
+          "claim": "图1.05所示为早期绳文文化陶制炊具，约公元前5000年。",
+          "scope": "basic_fact",
+          "quote": "图1.05：陶制炊具，早期绳文文化时期"
+        },
+        {
+          "name": "distinctions",
+          "value": "器类/文化陶器，不是单件作品；图1.05实例身份待核。",
+          "span": "L106",
+          "claim": "图1.05只给器类、文化与年代，未给单件馆藏号。",
+          "scope": "source_claim",
+          "quote": "图1.05：陶制炊具，早期绳文文化时期，约公元前5000年"
+        }
+      ]
+    }
+  ]
+}

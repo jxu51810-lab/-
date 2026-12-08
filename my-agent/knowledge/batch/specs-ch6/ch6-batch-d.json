@@ -1,0 +1,1233 @@
+{
+  "batch": "2026-12-05-ch6-d",
+  "cards": [
+    {
+      "slug": "conrad-sweynheym",
+      "candidate_id": "conrad-sweynheym-person",
+      "type": "person",
+      "title": "康拉德·斯温海姆",
+      "name_en": "Conrad Sweynheym",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L337",
+      "location": "第6章，印刷业，意大利段（印刷）",
+      "sentence_summary": "斯温海姆（卒于1477）是曾为舍弗工作的德国印刷匠，与帕纳茨在苏比亚克本尼迪克特修道院设印刷所，后迁罗马，以罗马碑文大写与卡洛林小草书体合成罗马字体的第一个示例。",
+      "description_zh": "康拉德·斯温海姆是源文所述两位在苏比亚克本尼迪克特修道院设立印刷所的德国印刷匠之一（出生年不详—1477年），曾为美因茨的皮特·舍弗工作。他与帕纳茨不用突出的德国 Textura 字体，转而根据意大利作家的人文主义写作选择字体，把罗马碑文里的大写字母和意大利作家发现的圆形小草书体结合，形成了罗马字体的第一个示例。[S1，L337]",
+      "description_en": "Conrad Sweynheym (d. 1477), a German printer who had worked for Schöffer, set up a press with Pannartz at the Benedictine monastery of Subiaco and then moved to Rome, combining Roman inscriptional capitals with humanist minuscule to produce the first example of a Roman type. [S1, L337]",
+      "source_context": "源文以他说明罗马字体的形成过程。",
+      "gaps": "源文未载其出生地（只给「出生年不详」）与在美因茨的具体经历。",
+      "confidence": "high",
+      "relations_note": "与帕纳茨为合作者，无对应谓词，未建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "出生年不详—1477年",
+          "span": "L337",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "康拉德·斯温海姆（Conrad Sweynheym，出生年不详—1477年）"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "曾为美因茨的皮特·舍弗工作。",
+          "span": "L337",
+          "claim": "源文说明其出身。",
+          "scope": "source_claim",
+          "quote": "即曾为美因茨的皮特·舍弗工作的康拉德·斯温海姆"
+        },
+        {
+          "name": "major_contributions",
+          "value": "把罗马碑文大写与意大利作家发现的圆形小草书体结合，形成罗马字体的第一个示例。",
+          "span": "L337",
+          "claim": "源文说明其字体贡献。",
+          "scope": "source_claim",
+          "quote": "形成了罗马字体的第一个示例"
+        }
+      ]
+    },
+    {
+      "slug": "arnold-pannartz",
+      "candidate_id": "arnold-pannartz-person",
+      "type": "person",
+      "title": "阿诺德·帕纳茨",
+      "name_en": "Arnold Pannartz",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L337",
+      "location": "第6章，印刷业，意大利段（印刷）",
+      "sentence_summary": "帕纳茨（卒于1476）是主要出版拉丁文经典读物的德国印刷匠，与斯温海姆在苏比亚克设所、后迁罗马，合印西塞罗《论雄辩家》与奥古斯丁《上帝之城》。",
+      "description_zh": "阿诺德·帕纳茨是源文所述两位德国印刷匠之一（出生年不详—1476年），主要出版拉丁文公众经典读物。他与斯温海姆从1465年开始在苏比亚克印刷，后在搬到罗马之前只印了四份文章；这里最重要的两本书是西塞罗的《论雄辩家》和圣奥古斯丁的《上帝之城》。[S1，L337]",
+      "description_en": "Arnold Pannartz (d. 1476), a German printer chiefly publishing Latin classics, worked with Sweynheym at Subiaco from 1465 and then in Rome; their most important books were Cicero's De Oratore and Augustine's City of God. [S1, L337]",
+      "source_context": "源文以他与斯温海姆说明意大利印刷业的起点。",
+      "gaps": "源文未载其出生地与迁罗马后的具体书目。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "出生年不详—1476年",
+          "span": "L337",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "阿诺德·帕纳茨（Arnold Pannartz，出生年不详—1476年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "主要出版拉丁文公众经典读物。",
+          "span": "L337",
+          "claim": "源文标注其出版方向。",
+          "scope": "source_claim",
+          "quote": "以及主要出版拉丁文公众经典读物的阿诺德·帕纳茨"
+        }
+      ]
+    },
+    {
+      "slug": "subiaco-monastery",
+      "candidate_id": "subiaco-monastery-institution",
+      "type": "institution",
+      "title": "苏比亚克本尼迪克特修道院",
+      "name_en": "Benedictine monastery at Subiaco",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L337",
+      "location": "第6章，印刷业，意大利段（印刷）",
+      "sentence_summary": "苏比亚克本尼迪克特修道院位于罗马附近，是意大利设立印刷所的动力来源；红衣主教托尔克马达管理院务并接待两位德国印刷匠，1465年起印书，迁罗马前仅印四份。",
+      "description_zh": "苏比亚克本尼迪克特修道院是源文所述意大利印刷业起步的地点。意大利成为第二个设立印刷出版社的国家，其动力并非来自佛罗伦萨、威尼斯等视觉艺术发达的城市，而是来自宗教需求，即罗马附近苏比亚克的本尼迪克特修道院；红衣主教托尔克马达负责管理修道院，接待了斯温海姆与帕纳茨两位德国印刷匠。从1465年开始，在两人将出版社搬到罗马之前，苏比亚克仅印刷了四份文章。[S1，L337]",
+      "description_en": "The Benedictine monastery at Subiaco, near Rome, is the source's origin point for Italian printing: Cardinal Torquemada received the German printers Sweynheym and Pannartz there, and only four items were printed before they moved the press to Rome from 1465. [S1, L337]",
+      "source_context": "源文以它说明意大利印刷由宗教机构而非艺术城市推动。",
+      "gaps": "源文未载建院年代、院址细节与印刷设备来源。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "location",
+          "value": "罗马附近。",
+          "span": "L337",
+          "claim": "源文给出位置。",
+          "scope": "basic_fact",
+          "quote": "即罗马附近苏比亚克（Subiaco）的本尼迪克特（Benedictine）修道院"
+        },
+        {
+          "name": "functions",
+          "value": "接纳两位德国印刷匠设所印书，1465年起印，迁罗马前仅印四份。",
+          "span": "L337",
+          "claim": "源文说明其印刷活动。",
+          "scope": "source_claim",
+          "quote": "苏比亚克仅印刷了四份文章"
+        }
+      ]
+    },
+    {
+      "slug": "roman-type",
+      "candidate_id": "roman-type-term",
+      "type": "term",
+      "title": "罗马字体",
+      "name_en": "Roman type",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L337、L339",
+      "location": "第6章，印刷业，字体段落",
+      "sentence_summary": "罗马字体由罗马碑文大写与人文主义小草书体合成，斯温海姆与帕纳茨做出第一个示例；它与德国 Textura 传统并行，哥特体仍用于大学课本与法律书。",
+      "description_zh": "罗马字体是源文所述欧洲印刷字体的一大系统。斯温海姆与帕纳茨把罗马碑文里的大写字母和意大利作家发现的圆形小草书体结合起来，形成了罗马字体的第一个示例，搬到罗马后又改进为更能体现罗马字母特质的版本。与之并行，德国印刷匠与排版师继承德国抄写员的书法传统；伴随新罗马字体的使用，意大利、法国和英国的一些书籍仍使用哥特体，尤其是大学课本和法律书籍。[S1，L337、L339]",
+      "description_en": "Roman type, per the source, was formed by combining inscriptional capitals with humanist minuscule, first exemplified by Sweynheym and Pannartz and refined in Rome; it coexisted with German Textura traditions, with Gothic kept for university and law books in Italy, France and England. [S1, L337, L339]",
+      "source_context": "源文以罗马字体说明印刷字体与手抄传统的分合。",
+      "gaps": "源文未载字模规格、字号与具体字样。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "把罗马碑文大写字母与圆形小草书体结合形成的印刷字体。",
+          "span": "L337",
+          "claim": "源文说明其构成。",
+          "scope": "source_claim",
+          "quote": "将罗马碑文里的大写 字母和意大利作家发现的圆形小草书体结合起来"
+        },
+        {
+          "name": "historical_context",
+          "value": "第一个示例出自斯温海姆与帕纳茨；哥特体仍在大学课本与法律书使用。",
+          "span": "L339",
+          "claim": "源文说明并用情况。",
+          "scope": "source_claim",
+          "quote": "意大利、法国和英国的一些书籍中还使用着哥特体，特别是大学课本和法律方面的书籍"
+        }
+      ]
+    },
+    {
+      "slug": "antonio-sinibaldi",
+      "candidate_id": "antonio-sinibaldi-person",
+      "type": "person",
+      "title": "安东尼奥·辛尼巴蒂",
+      "name_en": "Antonio Sinibaldi",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L341",
+      "location": "第6章，印刷业，佛罗伦萨书法学校段落",
+      "sentence_summary": "辛尼巴蒂（1443—1528）是佛罗伦萨书法学校培养出的抄写员之一，该校因梅蒂奇家族轻视印刷而得以延续。",
+      "description_zh": "安东尼奥·辛尼巴蒂是源文所述佛罗伦萨书法学校培养出的抄写员（1443—1528年）。源文把梅蒂奇家族与藏书家忽视印刷业、更愿制造精美物件的态度，与这所学校的人才产出并置叙述。[S1，L341]",
+      "description_en": "Antonio Sinibaldi (1443–1528) is one of the scribes trained at the Florentine calligraphy school that flourished while the Medici neglected printing. [S1, L341]",
+      "source_context": "源文以他说明佛罗伦萨手抄传统的延续。",
+      "gaps": "源文未载其作品清单与供职机构。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1443—1528年",
+          "span": "L341",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "安东尼奥·辛尼巴蒂（Antonio Sinibaldi, 1443—1528年）"
+        },
+        {
+          "name": "occupation",
+          "value": "抄写员，出自佛罗伦萨书法学校。",
+          "span": "L341",
+          "claim": "源文标注身份与出身。",
+          "scope": "basic_fact",
+          "quote": "这所学校培养出了抄写员安东尼奥·辛尼巴蒂"
+        }
+      ]
+    },
+    {
+      "slug": "gherardo-del-fora",
+      "candidate_id": "gherardo-del-fora-person",
+      "type": "person",
+      "title": "吉拉多·迪·吉尔瓦尼·弗拉",
+      "name_en": "Gherardo di Giovanni del Fora",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L341",
+      "location": "第6章，印刷业，佛罗伦萨书法学校段落，彩图15",
+      "sentence_summary": "弗拉（1446—1497）是佛罗伦萨书法学校培养的艺术家，1480年前后为梅蒂奇家族创作《韵文圣诗》。",
+      "description_zh": "吉拉多·迪·吉尔瓦尼·弗拉是源文所述佛罗伦萨书法学校培养出的艺术家（1446—1497年），他在1480年前后为梅蒂奇家族创作了《韵文圣诗》（彩图15）。[S1，L341]",
+      "description_en": "Gherardo di Giovanni del Fora (1446–1497), an artist from the Florentine calligraphy school, made the Psalter-Hymnal for the Medici around 1480. [S1, L341]",
+      "source_context": "源文以他说明手抄本艺术在印刷兴起后仍被赞助。",
+      "gaps": "源文未载其其它作品与作坊。",
+      "confidence": "medium",
+      "relations_note": "弗拉→《韵文圣诗》可建 creation 边（源文「创作了」）。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1446—1497年",
+          "span": "L341",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "吉拉多·迪·吉尔瓦尼·弗拉（Gherardo di Giovanni del Fora, 1446—1497年）"
+        },
+        {
+          "name": "representative_works",
+          "value": "1480年前后为梅蒂奇家族创作的《韵文圣诗》（彩图15）。",
+          "span": "L341",
+          "claim": "源文记其代表作与年代。",
+          "scope": "source_claim",
+          "quote": "后者在1480年前后为梅蒂奇家族创作了《韵文圣诗》"
+        }
+      ]
+    },
+    {
+      "slug": "psalter-hymnal",
+      "candidate_id": "psalter-hymnal-work",
+      "type": "work",
+      "title": "《韵文圣诗》",
+      "name_en": "Psalter-Hymnal",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L341",
+      "location": "第6章，印刷业，佛罗伦萨书法学校段落，彩图15",
+      "sentence_summary": "《韵文圣诗》是1480年前后弗拉为梅蒂奇家族创作的手抄本，属佛罗伦萨书法学校传统下的精品。",
+      "description_zh": "《韵文圣诗》是源文所述吉拉多·迪·吉尔瓦尼·弗拉在1480年前后为梅蒂奇家族创作的作品（彩图15）。源文把它放在梅蒂奇家族更愿制造精美物件、不相信印刷能威胁手工精美手稿的语境中叙述。[S1，L341]",
+      "description_en": "The Psalter-Hymnal is the manuscript Gherardo di Giovanni del Fora made for the Medici around 1480, cited as an example of the luxury manuscript culture that resisted print. [S1, L341]",
+      "source_context": "源文以它说明手抄本精品与印刷的并存。",
+      "gaps": "源文未载材质、页数、尺寸与收藏地。",
+      "confidence": "medium",
+      "relations_note": "creator 为弗拉，可建 creation 边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《韵文圣诗》（Psalter-Hymnal）",
+          "span": "L341",
+          "claim": "源文给出英文题名。",
+          "scope": "basic_fact",
+          "quote": "《韵文圣诗》（Psalter-Hymnal，彩图15）"
+        },
+        {
+          "name": "date",
+          "value": "1480年前后。",
+          "span": "L341",
+          "claim": "源文给出年代。",
+          "scope": "basic_fact",
+          "quote": "后者在1480年前后为梅蒂奇家族创作了《韵文圣诗》"
+        },
+        {
+          "name": "cultural_context",
+          "value": "梅蒂奇家族更愿制造精美物件，不相信印刷业能威胁手工制作的精美手稿。",
+          "span": "L341",
+          "claim": "源文说明其产生语境。",
+          "scope": "interpretive_claim",
+          "quote": "他们更愿意去制造精美的物件，而不是将知识传播得更远"
+        }
+      ]
+    },
+    {
+      "slug": "nicolas-jenson",
+      "candidate_id": "nicolas-jenson-person",
+      "type": "person",
+      "title": "尼古拉斯·简森",
+      "name_en": "Nicolas Jenson",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L343、L385",
+      "location": "第6章，印刷业，威尼斯字体段落，图 6.07",
+      "sentence_summary": "简森（1420—1480）是法国图尔皇家造币厂前任大师，移居美因茨学印刷，在威尼斯以凸模做出影响深远的罗马字模；1470年为尤西比乌斯《福音护教论》制作的字体被一些学者视为史上最出众。",
+      "description_zh": "尼古拉斯·简森是源文所述法国人（1420—1480年），在威尼斯用自己的凸模制作出了一种影响深远的罗马字模。他原为法国图尔市皇家造币厂的前任大师，制作硬币模具经验丰富，之后移居美因茨学习印刷术，有人推测他可能在法兰克福与古腾堡有过合作。简森在1470年为尤西比乌斯《福音护教论》制作的字体被一些学者认为是有史以来最为出众的字体（图6.07），原因之一是他将字体设计构建于排版印刷的原则上，而非基于早期手抄本。[S1，L343、L385]",
+      "description_en": "Nicolas Jenson (1420–1480), formerly master of the Tours royal mint, moved to Mainz to learn printing and in Venice cut an influential Roman type with his own punches; his 1470 type for Eusebius's De Evangelica Praeparatione is called by some scholars the finest ever made, partly because it was designed on typographic rather than manuscript principles. [S1, L343, L385]",
+      "source_context": "源文以简森说明字体设计从手抄传统中独立。",
+      "gaps": "源文未载其在威尼斯的具体印刷所与书目。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1420—1480年",
+          "span": "L343",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "尼古拉斯·简森（Nicolas Jenson, 1420—1480年）"
+        },
+        {
+          "name": "education",
+          "value": "法国图尔市皇家造币厂前任大师，后移居美因茨学习印刷术。",
+          "span": "L343",
+          "claim": "源文说明其出身与转行。",
+          "scope": "source_claim",
+          "quote": "作为法国图尔市（Tours）皇家造币厂的前任大师，简森制作硬币模具的经验丰富"
+        },
+        {
+          "name": "major_contributions",
+          "value": "以凸模制作影响深远的罗马字模；1470年为《福音护教论》设计字体。",
+          "span": "L385",
+          "claim": "源文说明其字体成就。",
+          "scope": "source_claim",
+          "quote": "制作了被一些学者认为是有史以来最为出众的字体"
+        }
+      ]
+    },
+    {
+      "slug": "aldus-manutius",
+      "candidate_id": "aldus-manutius-person",
+      "type": "person",
+      "title": "阿尔都斯·马努蒂乌斯",
+      "name_en": "Aldus Manutius",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L387、L394、L452",
+      "location": "第6章，印刷业，威尼斯阿尔丁段落",
+      "sentence_summary": "阿尔都斯（1450—1515）是研究希腊的学者、威尼斯印刷大亨，1494年成立阿尔丁出版社，1502年起出版希腊罗马经典，推广罗马字体，可能是口袋书发明人。",
+      "description_zh": "阿尔都斯·马努蒂乌斯是源文所述威尼斯印刷大亨（1450—1515年），在将罗马字体作为出版业规范推广到德国之外地区的工作中投入很大努力。他是研究希腊的学者，周围聚集一群古典文学学者；1494年成立阿尔丁出版社，1502年出版亚里士多德、忒俄克里托斯、阿里斯多芬、维吉尔、茹韦纳尔、修昔底德斯与索福克勒斯等作品，同年还出版了但丁的作品。他可能是口袋书的发明人，曾印制一系列完全用斜体字印刷的口袋书。[S1，L387、L394]",
+      "description_en": "Aldus Manutius (1450–1515), a Greek scholar turned Venetian printing magnate, founded the Aldine Press in 1494, issued Greek and Roman classics from 1502 and worked hard to spread Roman type beyond Germany; he may have invented the pocket book with a series set entirely in italic. [S1, L387, L394]",
+      "source_context": "源文以阿尔都斯说明威尼斯成为意大利印刷中心。",
+      "gaps": "源文未载其生卒地、出版社规模与书目总量。",
+      "confidence": "high",
+      "relations_note": "阿尔都斯→《寻爱绮梦》为出版关系，非创作；未建 creation 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1450—1515年",
+          "span": "L387",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）"
+        },
+        {
+          "name": "occupation",
+          "value": "威尼斯印刷大亨、研究希腊的学者。",
+          "span": "L387",
+          "claim": "源文标注身份。",
+          "scope": "basic_fact",
+          "quote": "威尼斯印刷大亨阿尔都斯·马努蒂乌斯"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1494年成立阿尔丁出版社；1502年出版一系列希腊罗马名家作品，并出版但丁作品。",
+          "span": "L387",
+          "claim": "源文记其出版活动。",
+          "scope": "source_claim",
+          "quote": "他在1494年成立了阿尔丁（Aldine）出版社"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "可能是口袋书的发明人，印制一系列全用斜体字的袖珍书。",
+          "span": "L394",
+          "claim": "源文给出推测性判断。",
+          "scope": "interpretive_claim",
+          "quote": "阿尔都斯可能是口袋书的发明人"
+        }
+      ]
+    },
+    {
+      "slug": "aldine-press",
+      "candidate_id": "aldine-press-institution",
+      "type": "institution",
+      "title": "阿尔丁出版社",
+      "name_en": "Aldine Press",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L387、L450",
+      "location": "第6章，印刷业，威尼斯阿尔丁段落",
+      "sentence_summary": "阿尔丁出版社由阿尔都斯1494年成立于威尼斯，出版希腊罗马经典与《寻爱绮梦》，以「海豚与锚缠绕」图形作社徽。",
+      "description_zh": "阿尔丁出版社是源文所述阿尔都斯在1494年成立、位于威尼斯的出版社。它出版了一系列希腊和罗马著名作者的作品；阿尔都斯还伪造了奥古斯都皇帝的格言「愈急愈缓」，用圆形表示永恒、海豚表示速度、锚表示熟思，这个「海豚与锚缠绕」图形被印在书籍末页上作为出版社的徽章符号。[S1，L387、L450]",
+      "description_en": "The Aldine Press, founded by Aldus in Venice in 1494, published Greek and Roman classics and the Hypnerotomachia; its device of a dolphin entwined with an anchor, glossed as 'make haste slowly', was printed at the end of its books. [S1, L387, L450]",
+      "source_context": "源文以阿尔丁说明出版社品牌符号的早期形态。",
+      "gaps": "源文未载社址、印工数与存世书目。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1494年。",
+          "span": "L387",
+          "claim": "源文给出成立年。",
+          "scope": "basic_fact",
+          "quote": "他在1494年成立了阿尔丁（Aldine）出版社"
+        },
+        {
+          "name": "publishing_roles",
+          "value": "出版希腊罗马名家作品与《寻爱绮梦》，以海豚与锚图形作社徽。",
+          "span": "L450",
+          "claim": "源文说明出版内容与徽记。",
+          "scope": "source_claim",
+          "quote": "作为出版社的徽章符号"
+        }
+      ]
+    },
+    {
+      "slug": "francesco-griffo",
+      "candidate_id": "francesco-griffo-person",
+      "type": "person",
+      "title": "弗兰西斯科·格里夫",
+      "name_en": "Francesco Griffo",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L394、L396",
+      "location": "第6章，印刷业，斜体字段落",
+      "sentence_summary": "格里夫（1450—1518）是博洛尼亚人，斜体字设计与制作的第一人，其斜体由宫廷草体发展而来；他还为阿尔都斯设计两款罗马字体，用于《寻爱绮梦》等书。",
+      "description_zh": "弗兰西斯科·格里夫是源文所述博洛尼亚的字体设计师（1450—1518年），也是斜体字字体设计与制作的第一人，这种字体由教皇官邸或档案馆手写的尚书院草体或宫廷草体发展而来。除斜体字外，他还为阿尔都斯设计了另两款罗马字体，其中一种用于阿尔丁出版社的重要图书，如《寻爱绮梦》。[S1，L394、L396]",
+      "description_en": "Francesco Griffo (1450–1518) of Bologna was the first to design and cut italic type, derived from chancery cursive, and designed two further Roman faces for Aldus, one used in the Hypnerotomachia Poliphili. [S1, L394, L396]",
+      "source_context": "源文以格里夫说明斜体字的起源。",
+      "gaps": "源文未载其作坊、字模存世情况与与阿尔都斯分手原因。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1450—1518年",
+          "span": "L394",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "弗兰西斯科·格里夫（Francesco Griffo, 1450—1518年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "斜体字字体设计与制作的第一人。",
+          "span": "L394",
+          "claim": "源文给出首创判断。",
+          "scope": "source_claim",
+          "quote": "格里夫是斜体字字体设计与制作的第一人"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "另设计两款罗马字体，其中一款用于《寻爱绮梦》。",
+          "span": "L396",
+          "claim": "源文说明其罗马字体用途。",
+          "scope": "source_claim",
+          "quote": "除了斜体字，格里夫为阿尔都斯设计了另两 款罗马字体"
+        }
+      ]
+    },
+    {
+      "slug": "italic-type",
+      "candidate_id": "italic-type-term",
+      "type": "term",
+      "title": "斜体字",
+      "name_en": "italic type",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L394",
+      "location": "第6章，印刷业，斜体字段落",
+      "sentence_summary": "斜体字由教皇官邸或档案馆的尚书院草体（宫廷草体）发展而来，格里夫为首创者；当代斜体多作罗马字体的辅助，不作主要字体。",
+      "description_zh": "斜体字是源文所述由手写草体发展出的印刷字体：这种字体由教皇官邸或档案馆手写的尚书院草体或宫廷草体发展而来，弗兰西斯科·格里夫是设计与制作的第一人。然而，当代斜体字只会用来作为罗马字体的辅助，不会被用作印刷品的主要字体。[S1，L394]",
+      "description_en": "Italic type developed from chancery cursive and was first designed and cut by Griffo; today it serves as an auxiliary to Roman rather than a primary text face. [S1, L394]",
+      "source_context": "源文以斜体说明手写体向金属字模的转化。",
+      "gaps": "源文未载最早斜体书名、字号与字模规格。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "由尚书院草体（cancelleresca corsiva）或宫廷草体发展而来的印刷字体。",
+          "span": "L394",
+          "claim": "源文说明其来源字体。",
+          "scope": "source_claim",
+          "quote": "这种字体由教皇官邸或档案馆手写的尚书院草体（cancelleresca corsiva）或宫廷草体（chancery cursive）发展而来"
+        },
+        {
+          "name": "applications",
+          "value": "当代只作罗马字体的辅助，不作印刷品主要字体；阿尔都斯曾印全斜体口袋书。",
+          "span": "L394",
+          "claim": "源文说明其使用定位。",
+          "scope": "source_claim",
+          "quote": "当代斜体字只会用来作为罗马字体的辅助，不会被用作印刷品的主要字体"
+        }
+      ]
+    },
+    {
+      "slug": "hypnerotomachia-poliphili",
+      "candidate_id": "hypnerotomachia-poliphili-work",
+      "type": "work",
+      "title": "《寻爱绮梦》",
+      "name_en": "Hypnerotomachia Poliphili",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L396、L452",
+      "location": "第6章，印刷业，阿尔丁段落，图 6.08",
+      "sentence_summary": "《寻爱绮梦》1499年由阿尔丁出版社印行，是阿尔都斯唯一插图丰富的书；其简洁排版为插图本设定新优雅标准，木刻轮廓薄、留白充足，与《纽伦堡纪事》的拥挤排版形成对比。",
+      "description_zh": "《寻爱绮梦》是源文所述文艺复兴时期作家弗兰西斯科·克罗纳的作品（图6.08），由阿尔丁出版社印行，是阿尔都斯出版的唯一一本插图丰富的图书。它讲述普力菲罗在古代城市的游历，详实记录古城废墟与历史碑文。其简洁排版为插图本设定了一种新的优雅标准，取代了德国书卷厚重的设计：木刻印版轮廓很薄，文字与插图周围有充足留白，无图页面的标题全用大写字母，正文开头使用优雅花体字。[S1，L396、L452]",
+      "description_en": "The Hypnerotomachia Poliphili, by Francesco Colonna, was the only richly illustrated book Aldus published; its spare layout set a new standard for illustrated books — thin woodcut outlines, generous white space, all-capital headings and an elegant initial — in contrast to the crowded Nuremberg Chronicle. [S1, L396, L452]",
+      "source_context": "源文以它说明意大利书籍设计对德国样式的取代。",
+      "gaps": "源文未载开本、页数、印数与现存部数；作者名作「弗兰西斯科·克罗纳」。",
+      "confidence": "high",
+      "relations_note": "作者克罗纳未立卡，出版者为阿尔丁（机构），creation 边缺作者端点，未建。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《寻爱绮梦》（Hypnerotomachia Poliphili）",
+          "span": "L396",
+          "claim": "源文给出拉丁题名。",
+          "scope": "basic_fact",
+          "quote": "《寻爱绮梦》（Hypnerotomachia Poliphili，图6.08）"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "普力菲罗在古代城市的游历，记录古城废墟与历史碑文。",
+          "span": "L396",
+          "claim": "源文概括内容。",
+          "scope": "source_claim",
+          "quote": "这本书讲述了普力菲罗（Poliphilus）在古代城市的游历"
+        },
+        {
+          "name": "visual_features",
+          "value": "木刻轮廓薄、留白充足、无图页标题全用大写、正文起首用花体字。",
+          "span": "L452",
+          "claim": "源文描述版面特征。",
+          "scope": "source_claim",
+          "quote": "木刻印版的轮廓很薄，不同于大部分德国印刷的造型和阴影"
+        },
+        {
+          "name": "academic_significance",
+          "value": "为插图本设定新的优雅标准，取代德国书卷的厚重设计。",
+          "span": "L452",
+          "claim": "源文给出设计史评价。",
+          "scope": "interpretive_claim",
+          "quote": "《寻爱绮梦》的简洁排版为插图本设定了一种新的优雅标准"
+        }
+      ]
+    },
+    {
+      "slug": "henri-estienne",
+      "candidate_id": "henri-estienne-person",
+      "type": "person",
+      "title": "亨利·艾斯提艾尼",
+      "name_en": "Henri Estienne",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L458",
+      "location": "第6章，印刷业，法国段（印刷）",
+      "sentence_summary": "艾斯提艾尼（约1470—1520）可能是第一位重要的法国印刷匠，1503年在巴黎设印刷机构，字体从哥特体经德国字体转向罗马字体。",
+      "description_zh": "亨利·艾斯提艾尼是源文所述可能是第一位重要的法国印刷匠（约1470—1520年）。1503年，他在巴黎设立了一家印刷机构；其印刷字体从哥特体开始，经历了德国字体，最终在阿尔都斯优雅出版物的影响下采用了罗马字体。[S1，L458]",
+      "description_en": "Henri Estienne (c. 1470–1520), arguably the first important French printer, set up a press in Paris in 1503 and moved from Gothic through German faces to Roman type under Aldus's influence. [S1, L458]",
+      "source_context": "源文以他说明印刷业由意大利传入法国。",
+      "gaps": "源文未载其书目与家族印刷业沿革。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1470—1520年",
+          "span": "L458",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "亨利·艾斯提艾尼（Henri Estienne，约1470—1520年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1503年在巴黎设立印刷机构；字体从哥特体转向罗马字体。",
+          "span": "L458",
+          "claim": "源文记其设所与字体演变。",
+          "scope": "source_claim",
+          "quote": "1503年，他在巴黎设立了一家印刷机构"
+        }
+      ]
+    },
+    {
+      "slug": "geoffroy-tory",
+      "candidate_id": "geoffroy-tory-person",
+      "type": "person",
+      "title": "杰弗里·托里",
+      "name_en": "Geoffroy Tory",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L460、L462",
+      "location": "第6章，印刷业，法国段（印刷）",
+      "sentence_summary": "托里（1480—1533）是学者、印刷匠、字型设计师与雕工，曾留学意大利并为艾斯提艾尼校读；1529年《鲜花遍野》很可能促使弗朗西斯一世1530年任命他为「国王印刷匠」。",
+      "description_zh": "杰弗里·托里是源文所述比亨利·艾斯提艾尼对法国印刷业影响更大的人物（1480—1533年）：一位曾留学意大利、并为艾斯提艾尼做过校读的学者、印刷匠、字型设计师和雕工，还是一位出名的抄写员和书籍彩饰师。1529年他完成《鲜花遍野》，这很可能是促使弗朗西斯一世在1530年任命他为「国王印刷匠」的原因。[S1，L460、L462]",
+      "description_en": "Geoffroy Tory (1480–1533), scholar, printer, type designer, engraver, scribe and illuminator who had studied in Italy and corrected for Estienne, was probably made king's printer in 1530 after publishing Champ Fleury in 1529. [S1, L460, L462]",
+      "source_context": "源文以托里说明法国字体设计的本土化。",
+      "gaps": "源文未载其印刷所名称与书目。",
+      "confidence": "high",
+      "relations_note": "托里→《鲜花遍野》可建 creation 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1480—1533年",
+          "span": "L460",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "杰弗里·托里（Geoffroy Tory, 1480—1533年）"
+        },
+        {
+          "name": "occupation",
+          "value": "学者、印刷匠、字型设计师、雕工、抄写员与书籍彩饰师。",
+          "span": "L460",
+          "claim": "源文列举其多重身份。",
+          "scope": "basic_fact",
+          "quote": "一位曾留学意大利，并为艾斯提艾尼做过校读的学者、印刷匠、字型设计师和雕工"
+        },
+        {
+          "name": "awards",
+          "value": "1530年被弗朗西斯一世任命为「国王印刷匠」（源文作「很可能」）。",
+          "span": "L462",
+          "claim": "源文给出任命与其推测性质。",
+          "scope": "source_claim",
+          "quote": "这很可能是促使弗朗西斯一世在1530年任命他为“国王印刷匠”的原因"
+        }
+      ]
+    },
+    {
+      "slug": "champ-fleury",
+      "candidate_id": "champ-fleury-publication",
+      "type": "publication",
+      "title": "《鲜花遍野》",
+      "name_en": "Champ Fleury",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L462、L538",
+      "location": "第6章，印刷业，法国段（印刷），图 6.10",
+      "sentence_summary": "《鲜花遍野》1529年出版，是以字体为主题的第一份理论文本；它提出重音、撇号、变音符号等标点方案，比较字体与人体比例，并给出在10×10网格中构造23个罗马字母的方法。",
+      "description_zh": "《鲜花遍野》是源文所述托里1529年完成的重要字体创作，很可能是他获任「国王印刷匠」的原因，也是以字体为主题的第一份理论文本。它有三个目的：提出重音、撇号、变音符号与简单标点来促进法语更精确地表示语言细微差别；重新审视罗马字体的发展历史并对比研究字体与人体比例；建议对当时罗马字母表中的23个字母在10×10的网格中进行构建并给出方法。[S1，L462、L538]",
+      "description_en": "Champ Fleury (1529), the first theoretical text on type, proposed accents, apostrophes and diacritics for French, compared letterforms with human proportion, and set out a method for constructing the 23 Roman letters on a 10×10 grid. [S1, L462, L538]",
+      "source_context": "源文以它说明法国字体理论的奠基。",
+      "gaps": "源文未载出版地、篇幅与插图数。",
+      "confidence": "high",
+      "relations_note": "作者为托里，可建 creation 边。",
+      "fields": [
+        {
+          "name": "publication_year",
+          "value": "1529年。",
+          "span": "L462",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1529年，托里完成了一件重要的字体创作——《鲜花遍野》（Champ Fleury）"
+        },
+        {
+          "name": "core_arguments",
+          "value": "提出重音、撇号、变音符号等标点；比较字体与人体比例；给出10×10网格构造23个罗马字母的方法。",
+          "span": "L538",
+          "claim": "源文概括书中三项主张。",
+          "scope": "source_claim",
+          "quote": "建议对彼时罗马字母表中的23个字母在 $10 \\times 10$ 的网格中进行构建并给出了方法"
+        },
+        {
+          "name": "impact",
+          "value": "被视为以字体为主题的第一份理论文本。",
+          "span": "L462",
+          "claim": "源文给出首创判断。",
+          "scope": "interpretive_claim",
+          "quote": "《鲜花遍野》是以字体为主题的第一份理论文本"
+        }
+      ]
+    },
+    {
+      "slug": "claude-garamond",
+      "candidate_id": "claude-garamond-person",
+      "type": "person",
+      "title": "克劳德·加拉蒙蒂",
+      "name_en": "Claude Garamond",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L542、L544",
+      "location": "第6章，印刷业，法国字体段落，图 6.11",
+      "sentence_summary": "加拉蒙蒂（约1490—1561）师从托里的独立印刷匠，首份委托是「希腊皇家字体」，为19世纪前希腊字母设计奠定基调；其罗马体与斜体约1550年为罗伯特·艾斯提艾尼设计。",
+      "description_zh": "克劳德·加拉蒙蒂是源文所述师从杰弗里·托里的独立印刷匠（约1490—1561年）。他的第一份委托是被称为「希腊皇家字体」（Grec du Roi）的希腊字母表，为19世纪前的希腊字母设计奠定了基调；他更为出名的是罗马字体，特别是1550年左右为印刷商罗伯特·艾斯提艾尼设计的罗马体和斜体。他在大小写字母设计上十分注重协调，对改良雅致匀称的法国图书设计风格做出贡献（图6.11）。[S1，L542、L544]",
+      "description_en": "Claude Garamond (c. 1490–1561), an independent printer trained under Tory, cut the Greek types known as Grec du Roi, setting the standard for Greek type before the nineteenth century, and is better known for the Roman and italic he made for Robert Estienne around 1550. [S1, L542, L544]",
+      "source_context": "源文以加拉蒙蒂说明法国字体的成就与书法影响的衰落。",
+      "gaps": "源文未载其出生地、字模存世与后世复刻。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1490—1561年",
+          "span": "L542",
+          "claim": "源文括注生卒年（跨 L540/L542 断行）。",
+          "scope": "basic_fact",
+          "quote": "Garamond，约1490—1561年）"
+        },
+        {
+          "name": "education",
+          "value": "师从杰弗里·托里的独立印刷匠。",
+          "span": "L542",
+          "claim": "源文说明师承。",
+          "scope": "source_claim",
+          "quote": "是一位师从杰弗里·托里的独立印刷匠"
+        },
+        {
+          "name": "major_contributions",
+          "value": "首份委托为「希腊皇家字体」；约1550年为罗伯特·艾斯提艾尼设计罗马体与斜体。",
+          "span": "L542",
+          "claim": "源文记其主要字体工作。",
+          "scope": "source_claim",
+          "quote": "加拉蒙蒂的第一份委托是被称为“希腊皇家字体”（Grec du Roi）的希腊字母表"
+        }
+      ]
+    },
+    {
+      "slug": "romain-du-roi",
+      "candidate_id": "romain-du-roi-term",
+      "type": "term",
+      "title": "皇家罗马字体",
+      "name_en": "Romain du roi",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L582",
+      "location": "第6章，印刷业，法国皇家字体段落，图 6.12",
+      "sentence_summary": "皇家罗马字体是1692年路易十四召集学者、由加宗领导设计的字母表，用48×48网格规范每个字母以求数学和谐，字模由格朗让完成。",
+      "description_zh": "皇家罗马字体是源文所述1692年由路易十四召集一批学者、在尼古拉斯·加宗领导下为出版社设计的新字体。委员会研究出一套严格的字母设计规则，决定使用一种48×48的网格栅来规范每个字母的设计，希望以此实现数学上的和谐；字模设计由字型雕刻师菲利普·格朗让完成。[S1，L582]",
+      "description_en": "The Romain du roi is the typeface designed from 1692 by a committee under Nicolas Jaugeon for Louis XIV, using a 48×48 grid to regulate each letter for mathematical harmony, with the punches cut by Philippe Grandjean. [S1, L582]",
+      "source_context": "源文以它说明字体设计脱离书法、转向几何规范。",
+      "gaps": "源文未载委员会成员全名、完成年份与字模数量。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "以48×48网格规范字母设计、追求数学和谐的皇家字母表。",
+          "span": "L582",
+          "claim": "源文说明其设计规则。",
+          "scope": "source_claim",
+          "quote": "他们决定使用一种 $48\\times48$ 的网格栅来规范每个字母的设计"
+        },
+        {
+          "name": "proposed_by",
+          "value": "路易十四召集的学者委员会，由尼古拉斯·加宗领导；字模由菲利普·格朗让完成。",
+          "span": "L582",
+          "claim": "源文说明设计者与刻模者。",
+          "scope": "source_claim",
+          "quote": "由尼古拉斯·加宗（Nicolas Jaugeon，生卒年不详）领导"
+        },
+        {
+          "name": "historical_context",
+          "value": "1692年启动；与早期模仿书法制作的字模已大不相同。",
+          "span": "L582",
+          "claim": "源文给出时间与技术断裂。",
+          "scope": "source_claim",
+          "quote": "与早期模仿书法制作的字模已经大不相同"
+        }
+      ]
+    },
+    {
+      "slug": "philippe-grandjean",
+      "candidate_id": "philippe-grandjean-person",
+      "type": "person",
+      "title": "菲利普·格朗让",
+      "name_en": "Philippe Grandjean",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L582",
+      "location": "第6章，印刷业，法国皇家字体段落",
+      "sentence_summary": "格朗让（1666—1714）是字型雕刻师，负责把学院派栅格约束下的铜版雕版转化为皇家罗马字体的最终字模。",
+      "description_zh": "菲利普·格朗让是源文所述字型雕刻师（1666—1714年），皇家罗马字体的字模设计由他完成。他拿到的铜质雕版是在学院派栅格网约束下制作出来的；所幸他能够凭借自己的经验完成从纸质到铜版的转换，使最终形式克服了原始绘图的生硬与刻板。[S1，L582]",
+      "description_en": "Philippe Grandjean (1666–1714), the punch-cutter who made the Romain du roi, worked from copper plates laid out on the academy's grid and used his experience to overcome the stiffness of the original drawings. [S1, L582]",
+      "source_context": "源文以他说明规范设计与实际刻模之间的落差。",
+      "gaps": "源文未载其作坊、学徒与其它字体。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1666—1714年",
+          "span": "L582",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "菲利普·格朗让（Philippe Grandjean, 1666—1714年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "完成皇家罗马字体的字模设计，把栅格图纸转化为铜版字模。",
+          "span": "L582",
+          "claim": "源文说明其刻模工作。",
+          "scope": "source_claim",
+          "quote": "字模设计由字型雕刻师菲利普·格朗让（Philippe Grandjean, 1666—1714年）完成"
+        }
+      ]
+    },
+    {
+      "slug": "william-caxton",
+      "candidate_id": "william-caxton-person",
+      "type": "person",
+      "title": "威廉·卡克斯顿",
+      "name_en": "William Caxton",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L586、L604、L606",
+      "location": "第6章，印刷业，英国段（印刷），图 6.13",
+      "sentence_summary": "卡克斯顿（约1422—1491）在布鲁日印出第一本英文书《特洛伊历史回溯》并设计标题，后回威斯敏斯特设出版社，出书近一百本，包括乔叟与马洛里作品。",
+      "description_zh": "威廉·卡克斯顿是源文所述英国人（约1422—1491年）。1474年左右他在比利时布鲁日印刷了第一本英文书籍——鲁尔·勒费佛尔的法国骑士文学《特洛伊历史回溯》的英译本，并设计了标题；他与书法家兼插画师克拉德·曼森合作，选用一种叫作「bàtarde」的草体哥特字。回英国后他在威斯敏斯特设立另一家出版社，出版近一百本图书，包括乔叟的《坎特伯雷故事集》《特洛伊罗斯与克丽西达》与马洛里的《亚瑟之死》。[S1，L586—L606]",
+      "description_en": "William Caxton (c. 1422–1491) printed the first English book, his translation of the Recueil des Histoires de Troye, at Bruges around 1474 with Colard Mansion, using a bastard Gothic; back in England he set up a press at Westminster and issued nearly a hundred books including Chaucer and Malory. [S1, L586–L606]",
+      "source_context": "源文以卡克斯顿说明英国印刷的起点与其对英语规范的作用。",
+      "gaps": "源文未载其出生地、学徒经历细节与印刷总数（只作「近一百本」）。",
+      "confidence": "high",
+      "relations_note": "卡克斯顿→《坎特伯雷故事集》为出版关系，非创作，未建 creation 边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1422—1491年",
+          "span": "L586",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "威廉·卡克斯顿（William Caxton，约1422—1491年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1474年左右在布鲁日印出第一本英文书籍《特洛伊历史回溯》并设计标题。",
+          "span": "L586",
+          "claim": "源文记其首次印书。",
+          "scope": "source_claim",
+          "quote": "在比利时布鲁日（Bruges）印刷了第一本英文书籍"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "在威斯敏斯特设出版社，出书近一百本，含乔叟与马洛里作品。",
+          "span": "L606",
+          "claim": "源文说明其出版规模与书目。",
+          "scope": "source_claim",
+          "quote": "他出版的近一百本图书包括英国中世纪文学中最优秀的作品"
+        },
+        {
+          "name": "education_and_associations",
+          "value": "与书法家兼插画师克拉德·曼森合作，采用「bàtarde」草体哥特字。",
+          "span": "L604",
+          "claim": "源文说明其合作者与字体选择。",
+          "scope": "source_claim",
+          "quote": "他与一位书法家兼插画师克拉德·曼森（Colard Mansion, 1440—1484年）合作"
+        }
+      ]
+    },
+    {
+      "slug": "canterbury-tales",
+      "candidate_id": "canterbury-tales-publication",
+      "type": "publication",
+      "title": "《坎特伯雷故事集》",
+      "name_en": "Canterbury Tales",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L606",
+      "location": "第6章，印刷业，英国段（印刷）",
+      "sentence_summary": "《坎特伯雷故事集》是乔叟的作品，被卡克斯顿列入其出版的近一百本图书，属英国中世纪文学最优秀的作品之一。",
+      "description_zh": "《坎特伯雷故事集》是源文所述乔叟的作品。源文把它列为卡克斯顿出版的近一百本图书之一，并称这些书包括英国中世纪文学中最优秀的作品。[S1，L606]",
+      "description_en": "Chaucer's Canterbury Tales is listed among the nearly hundred books Caxton printed, described as part of the finest medieval English literature. [S1, L606]",
+      "source_context": "源文以它说明卡克斯顿书目中的文学成就。",
+      "gaps": "源文未载版本、印年与印数。",
+      "confidence": "medium",
+      "relations_note": "作者乔叟未立卡，creation 边缺作者端点，未建。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《坎特伯雷故事集》（Canterbury Tales）",
+          "span": "L606",
+          "claim": "源文给出英文题名。",
+          "scope": "basic_fact",
+          "quote": "乔叟的《坎特伯雷故事集》（Canterbury Tales）"
+        }
+      ]
+    },
+    {
+      "slug": "le-morte-darthur",
+      "candidate_id": "le-morte-darthur-publication",
+      "type": "publication",
+      "title": "《亚瑟之死》",
+      "name_en": "Le Morte d'Arthur",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L606",
+      "location": "第6章，印刷业，英国段（印刷）",
+      "sentence_summary": "《亚瑟之死》是托马斯·马洛里爵士的作品，属卡克斯顿出版书目中英国中世纪文学最优秀之列。",
+      "description_zh": "《亚瑟之死》是源文所述托马斯·马洛里爵士的作品，与乔叟的《坎特伯雷故事集》等一同被列为卡克斯顿出版的近一百本图书中的佳作。[S1，L606]",
+      "description_en": "Malory's Le Morte d'Arthur is listed with Chaucer among the finest works Caxton printed. [S1, L606]",
+      "source_context": "源文以它说明卡克斯顿书目的文学构成。",
+      "gaps": "源文未载版本、印年与印数。",
+      "confidence": "medium",
+      "relations_note": "作者马洛里未立卡，未建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《亚瑟之死》（Le Mort d'Arthur）",
+          "span": "L606",
+          "claim": "源文给出题名（原文如此拼写）。",
+          "scope": "basic_fact",
+          "quote": "《亚瑟之死》（Le Mort d'Arthur）"
+        }
+      ]
+    },
+    {
+      "slug": "christophe-plantin",
+      "candidate_id": "christophe-plantin-person",
+      "type": "person",
+      "title": "克里斯托弗·普拉丁",
+      "name_en": "Christophe Plantin",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L610、L612",
+      "location": "第6章，印刷业，低地国家段",
+      "sentence_summary": "普拉丁（1520—1589）是法国装订商与书商，1555年在安特卫普设印刷社，印希伯来语、拉丁语、荷兰语《圣经》，1573年完成八卷多语种《圣经》。",
+      "description_zh": "克里斯托弗·普拉丁是源文所述法国装订商、图书销售商（1520—1589年）。他于1555年在安特卫普开设印刷社，并迅速创下良好声誉；其印刷的《圣经》分为希伯来语、拉丁语和荷兰语版本，拉丁和希腊经典文献与其他作品也都完美出版。他展现了学者印刷匠如何应用高标准印刷技术实现传播知识的愿望，例如历经五年并在1573年完成的八卷多语种《圣经》。[S1，L610]",
+      "description_en": "Christophe Plantin (1520–1589), a French binder and bookseller, opened a press in Antwerp in 1555, printing Bibles in Hebrew, Latin and Dutch and classical texts, culminating in the eight-volume polyglot Bible finished in 1573. [S1, L610]",
+      "source_context": "源文以普拉丁说明低地国家印刷的技术水准。",
+      "gaps": "源文把姓拼作「Plutin」，与通行写法 Plantin 不同，属源文原样，照录并标注。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1520—1589年",
+          "span": "L610",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "克里斯托弗·普拉丁（Christophe Plutin, 1520—1589年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1555年在安特卫普开设印刷社，印希伯来语、拉丁语、荷兰语《圣经》。",
+          "span": "L610",
+          "claim": "源文记其设社与出版。",
+          "scope": "source_claim",
+          "quote": "于1555年开设了一家印刷社"
+        },
+        {
+          "name": "representative_works",
+          "value": "历经五年、1573年完成的八卷多语种《圣经》。",
+          "span": "L610",
+          "claim": "源文给出代表作与工期。",
+          "scope": "source_claim",
+          "quote": "例如历经五年并在1573年完成的八卷多语种《圣经》"
+        }
+      ]
+    },
+    {
+      "slug": "house-of-elzevir",
+      "candidate_id": "house-of-elzevir-institution",
+      "type": "institution",
+      "title": "艾尔塞维尔家族出版社",
+      "name_en": "House of Elzevir",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L614",
+      "location": "第6章，印刷业，低地国家段",
+      "sentence_summary": "艾尔塞维尔家族是普拉丁在荷兰的竞争对手，由路易斯·艾尔塞维尔1583年在莱顿出第一本书，曾为受宗教压迫的伽利略出书，并与莱顿大学紧密合作。",
+      "description_zh": "艾尔塞维尔家族是源文所述普拉丁在荷兰的竞争对手，其公司由路易斯·艾尔塞维尔（1540—1617年）成立于莱顿市，并在1583年出版了第一本图书。它曾在伽利略受到宗教压迫的时期为他出版作品，还与莱顿大学保持紧密合作，在科学书籍出版上投入很大精力；与普拉丁不同，其排版风格更偏向易读性而非设计美观。[S1，L614]",
+      "description_en": "The House of Elzevir, Plantin's Dutch rival, was founded in Leiden by Louis Elzevir (1540–1617) and issued its first book in 1583; it published Galileo during his troubles with the church, worked closely with Leiden University on scientific books, and favoured readability over display. [S1, L614]",
+      "source_context": "源文以艾尔塞维尔说明荷兰印刷的取向差异。",
+      "gaps": "源文未载家族代数、书目总量与存续时间。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1583年出版第一本图书（由路易斯·艾尔塞维尔在莱顿创立）。",
+          "span": "L614",
+          "claim": "源文给出首书年份。",
+          "scope": "basic_fact",
+          "quote": "由路易斯·艾尔塞维尔（Louis Elzevir, 1540—1617年）成立于莱顿市并在1583年出版了第一本图书"
+        },
+        {
+          "name": "publishing_roles",
+          "value": "为受宗教压迫的伽利略出版作品；与莱顿大学合作出版科学书籍；排版偏向易读性。",
+          "span": "L614",
+          "claim": "源文说明其出版取向。",
+          "scope": "source_claim",
+          "quote": "它曾在伽利略受到宗教压迫的时期为他出版作品"
+        }
+      ]
+    },
+    {
+      "slug": "jacob-cromberger",
+      "candidate_id": "jacob-cromberger-person",
+      "type": "person",
+      "title": "雅各布·克罗姆博格",
+      "name_en": "Jacob Cromberger",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L616",
+      "location": "第6章，印刷业，西班牙段",
+      "sentence_summary": "克罗姆博格（卒于1528）是活跃于西班牙的德国印刷匠，1502年在塞维利亚设社，正文用罗马体、评论用德文哥特体，并从国王处取得在墨西哥印刷的特权。",
+      "description_zh": "雅各布·克罗姆博格是源文所述活跃于西班牙的德国印刷匠（出生年不详—1528年），1502年在塞维利亚成立出版社。在其出版的一本学术书籍中，他在正文使用罗马字体、在评论中使用德文哥特体，这种组合呈现出日耳曼与南方的风格。他预见到从西班牙征服墨西哥和拉丁美洲中获利的前景，从西班牙国王处获得在墨西哥印刷的特权，其子康望管理印刷企业。[S1，L616]",
+      "description_en": "Jacob Cromberger (d. 1528), a German printer active in Spain, founded a press in Seville in 1502, mixing Roman text with German Gothic commentary, and obtained a royal privilege to print in Mexico, run by his son. [S1, L616]",
+      "source_context": "源文以他说明印刷业随殖民扩张进入美洲。",
+      "gaps": "源文未载其出生地、书目与特权条文。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "出生年不详—1528年",
+          "span": "L616",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "雅各布·克罗姆博格（Jacob Cromberger，出生年不详—1528年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1502年在塞维利亚设出版社；取得在墨西哥印刷的特权。",
+          "span": "L616",
+          "claim": "源文记其设社与特权。",
+          "scope": "source_claim",
+          "quote": "1502年他在塞维利亚（Seville）成立了一家出版社"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "学术书正文用罗马字体、评论用德文哥特体，形成日耳曼与南方混合的风格。",
+          "span": "L616",
+          "claim": "源文说明其排版特征。",
+          "scope": "source_claim",
+          "quote": "他在正文中使用了罗马字体，在评论中使用了德文哥特体"
+        }
+      ]
+    },
+    {
+      "slug": "abraham-garton",
+      "candidate_id": "abraham-garton-person",
+      "type": "person",
+      "title": "亚伯拉罕·嘉顿",
+      "name_en": "Abraham Garton",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L620",
+      "location": "第6章，印刷业，希伯来印刷段",
+      "sentence_summary": "嘉顿（生卒年不详）据说迁居意大利卡拉布里亚雷吉，1475年印出第一本标注日期的希伯来语书籍，内容是拉什对摩西五经的评论，使用西班牙系行书字体。",
+      "description_zh": "亚伯拉罕·嘉顿是源文所述印刷匠（生卒年不详），据说移居到意大利的卡拉布里亚雷吉，在1475年印刷了第一本标注日期的希伯来语书籍；此前在西班牙和罗马已出现未标日期的书籍。这本书是中世纪拉什拉比对于摩西五经的评论，嘉顿在书中运用了一种西班牙系犹太人的行书字体，看起来比德系犹太人的方形字体更为流畅。[S1，L620]",
+      "description_en": "Abraham Garton (dates unknown) is said to have moved to Reggio di Calabria and in 1475 printed the first dated Hebrew book, Rashi's commentary on the Torah, set in a Sephardi cursive that looks more flowing than Ashkenazi square type. [S1, L620]",
+      "source_context": "源文以他说明希伯来印刷的起点与字体选择。",
+      "gaps": "源文未载其生卒年与迁居原因；「据说」表明为传闻。",
+      "confidence": "low",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "1475年印刷第一本标注日期的希伯来语书籍（拉什对摩西五经的评论）。",
+          "span": "L620",
+          "claim": "源文记其印书与内容。",
+          "scope": "source_claim",
+          "quote": "他在1475年印刷了第一本标注日期的希伯来语书籍"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "使用西班牙系犹太人的行书字体，比德系方形字体更流畅。",
+          "span": "L620",
+          "claim": "源文说明其字体选择。",
+          "scope": "source_claim",
+          "quote": "嘉顿在书中运用了一种西班牙系犹太人的行书字体"
+        }
+      ]
+    },
+    {
+      "slug": "daniel-bomberg",
+      "candidate_id": "daniel-bomberg-person",
+      "type": "person",
+      "title": "丹尼尔·鲍姆博格",
+      "name_en": "Daniel Bomberg",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L622",
+      "location": "第6章，印刷业，希伯来印刷段",
+      "sentence_summary": "鲍姆博格（卒于1549）是来自安特卫普的天主教商人，约1517年在威尼斯设社，出书逾230种，含九卷希伯来语与阿拉姆语《犹太法典》，沿用松奇诺字体。",
+      "description_zh": "丹尼尔·鲍姆博格是源文所述来自安特卫普的天主教商人（出生年不详—1549年）。他于1517年左右在威尼斯成立出版社，出版了超过230种书籍，其中包括九卷希伯来语和阿拉姆语印制的《犹太法典》；他沿用了松奇诺的字体，其排版版式中的方形德系犹太字体多年之后仍颇具影响。最终，意大利的希伯来语印刷被他的出版社掌握。[S1，L622]",
+      "description_en": "Daniel Bomberg (d. 1549), a Catholic merchant from Antwerp, established a press in Venice around 1517 and issued over 230 titles, including the nine-volume Babylonian Talmud in Hebrew and Aramaic, using Soncino types whose square Ashkenazi face remained influential. [S1, L622]",
+      "source_context": "源文以他说明意大利希伯来印刷的集中化。",
+      "gaps": "源文未载其出生年、资本与出版社存续时间。",
+      "confidence": "high",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "出生年不详—1549年",
+          "span": "L622",
+          "claim": "源文括注生卒年。",
+          "scope": "basic_fact",
+          "quote": "丹尼尔·鲍姆博格（Daniel Bomberg，出生年不详—1549年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "约1517年在威尼斯设社，出版超过230种书籍，含九卷《犹太法典》。",
+          "span": "L622",
+          "claim": "源文给出规模与代表作。",
+          "scope": "source_claim",
+          "quote": "出版了超过230种书籍，其中包括九卷希伯来语和阿拉姆语印制的《犹太法典》"
+        }
+      ]
+    },
+    {
+      "slug": "soncino-press",
+      "candidate_id": "soncino-press-institution",
+      "type": "institution",
+      "title": "松奇诺印刷厂",
+      "name_en": "Soncino press",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L622",
+      "location": "第6章，印刷业，希伯来印刷段",
+      "sentence_summary": "松奇诺印刷厂由一位父亲与两个儿子在克雷蒙纳附近的松奇诺设立，出版130余本希伯来语书籍，另印拉丁语人文主义文学，其字体为鲍姆博格沿用。",
+      "description_zh": "松奇诺印刷厂是源文所述一个德国印刷匠家庭的产业：一位父亲和两个儿子迁到克雷蒙纳附近的松奇诺，并采用了松奇诺一名在那里开设了一家印刷厂，出版了130余本希伯来语书籍。其书籍大部分希伯来语内容关于宗教，拉丁语内容则包括普通的人文主义文学体裁，例如弗兰西斯科·格里夫使用活字印刷的《彼得拉克诗集》。[S1，L622]",
+      "description_en": "The Soncino press, founded by a German printing family — a father and two sons who took the name — near Cremona, issued more than 130 Hebrew books plus Latin humanist literature such as Petrarch printed with Griffo's type. [S1, L622]",
+      "source_context": "源文以松奇诺说明希伯来印刷在意大利的多点分布。",
+      "gaps": "源文未载厂址细节、存续时间与家族成员名。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "location",
+          "value": "克雷蒙纳（Cremona）附近的松奇诺。",
+          "span": "L622",
+          "claim": "源文给出所在地。",
+          "scope": "basic_fact",
+          "quote": "一位父亲和两个儿子迁到克雷蒙纳（Cremona）附近的松奇诺（Soncinos）"
+        },
+        {
+          "name": "publishing_roles",
+          "value": "出版130余本希伯来语书籍，另印拉丁语人文主义文学。",
+          "span": "L622",
+          "claim": "源文给出出版规模与内容。",
+          "scope": "source_claim",
+          "quote": "出版了130余本希伯来语书籍"
+        }
+      ]
+    },
+    {
+      "slug": "fell-types",
+      "candidate_id": "fell-types-term",
+      "type": "term",
+      "title": "菲尔字体",
+      "name_en": "Fell types",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L634",
+      "location": "第6章，印刷业，后续进展段落",
+      "sentence_summary": "菲尔字体是铸模雕刻师德克·沃斯肯斯设计的荷兰语字体，由约翰·菲尔从荷兰购入铸模后用于牛津大学出版社，提升了英国印刷标准。",
+      "description_zh": "菲尔字体是源文所述由铸模雕刻师德克·沃斯肯斯（生卒年不详）设计的荷兰语字体。英国牛津基督教堂主持牧师、牛津大学副校长、牛津主教约翰·菲尔（1625—1686年）从荷兰购买了荷兰和法国的铸模，用于牛津大学出版社的出版工作，随后英国印刷标准提升到相当高的程度；菲尔还将一家字体铸造厂收归牛津大学出版社。[S1，L634]",
+      "description_en": "Fell types are the Dutch-designed types cut by Dirk Voskens, bought with Dutch and French matrices by John Fell (1625–1686) for Oxford University Press, raising English printing standards. [S1, L634]",
+      "source_context": "源文以菲尔字体说明17世纪英国印刷质量的提升路径。",
+      "gaps": "源文未载字号数量、铸模存世与使用年限。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Fell types",
+          "span": "L634",
+          "claim": "源文给出英文名。",
+          "scope": "basic_fact",
+          "quote": "并称之为“菲尔字体”（Fell types）"
+        },
+        {
+          "name": "proposed_by",
+          "value": "铸模雕刻师德克·沃斯肯斯设计，约翰·菲尔购入并用于牛津大学出版社。",
+          "span": "L634",
+          "claim": "源文说明设计者与引入者。",
+          "scope": "source_claim",
+          "quote": "铸模雕刻师 德克·沃斯肯斯（Dirk Voskens，生卒年不详）设计了荷兰语字体"
+        }
+      ]
+    },
+    {
+      "slug": "coranto",
+      "candidate_id": "coranto-term",
+      "type": "term",
+      "title": "库朗特（新闻传单）",
+      "name_en": "coranto",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L636",
+      "location": "第6章，印刷业，报刊段落",
+      "sentence_summary": "库朗特是英国的小幅新闻传单，用于登载有报道价值的事件；英国第一份正规新闻刊物为1622年的《新闻周报》，第一份真正意义上的报纸是1666年创刊的《伦敦宪报》。",
+      "description_zh": "库朗特是源文所述英国的小幅新闻传单，用于登载有报道价值的事件。17世纪见证了报纸这类文字传播媒介的出现：最古老的正式报纸《通告——报道或新闻报》在德国沃尔芬比特尔发行，时间可能追溯到1604年；库朗特的第一个正规名称是「新闻周报」，1622年首次出现，之后在17世纪40和50年代经历书籍或传单等形式变迁并多次改名；英国第一份真正意义上的报纸是《伦敦宪报》，1666年开始发行。[S1，L636]",
+      "description_en": "The coranto was the English single-sheet news pamphlet; its first regular title was The Weekly News (1622), and England's first true newspaper was the London Gazette, launched in 1666. [S1, L636]",
+      "source_context": "源文以报刊说明信息传播的新形式与中产阶级读者的出现。",
+      "gaps": "源文未载库朗特的开本、售价与发行周期。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "coranto",
+          "span": "L636",
+          "claim": "源文给出英文名。",
+          "scope": "basic_fact",
+          "quote": "小幅新闻传单被称为“库朗特”（coranto）"
+        },
+        {
+          "name": "definition",
+          "value": "英国的小幅新闻传单，用于登载有报道价值的事件。",
+          "span": "L636",
+          "claim": "源文给出用途。",
+          "scope": "source_claim",
+          "quote": "用于登载有报道价值的事件"
+        }
+      ]
+    },
+    {
+      "slug": "london-gazette",
+      "candidate_id": "london-gazette-publication",
+      "type": "publication",
+      "title": "《伦敦宪报》",
+      "name_en": "London Gazette",
+      "doc_id": "world-design-history-ch6",
+      "chapter_id": "ch6",
+      "citation": "《世界设计史》第6章“欧洲文艺复兴与奥斯曼帝国”，L636",
+      "location": "第6章，印刷业，报刊段落",
+      "sentence_summary": "《伦敦宪报》1666年开始发行，被源文称为英国第一份真正意义上的报纸。",
+      "description_zh": "《伦敦宪报》是源文所述英国第一份真正意义上的报纸，于1666年开始发行。源文把它与更早的新闻传单、库朗特和《新闻周报》区分开来。[S1，L636]",
+      "description_en": "The London Gazette, launched in 1666, is called by the source the first genuine English newspaper, distinguished from earlier news pamphlets and corantos. [S1, L636]",
+      "source_context": "源文以它说明报纸形态的成熟。",
+      "gaps": "源文未载创办人、发行周期与版面规格。",
+      "confidence": "medium",
+      "relations_note": "无对应谓词可建边。",
+      "fields": [
+        {
+          "name": "publication_year",
+          "value": "1666年开始发行。",
+          "span": "L636",
+          "claim": "源文给出创刊年。",
+          "scope": "basic_fact",
+          "quote": "英国第一份真正意义上的报纸是《伦敦宪报》（London Gazette），于1666年开始发行"
+        },
+        {
+          "name": "impact",
+          "value": "被源文称为英国第一份真正意义上的报纸。",
+          "span": "L636",
+          "claim": "源文给出定位。",
+          "scope": "interpretive_claim",
+          "quote": "英国第一份真正意义上的报纸"
+        }
+      ]
+    }
+  ]
+}

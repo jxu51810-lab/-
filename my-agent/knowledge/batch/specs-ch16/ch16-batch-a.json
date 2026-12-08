@@ -1,0 +1,2383 @@
+{
+  "batch": "ch16-batch-a",
+  "cards": [
+    {
+      "slug": "western-economic-hegemony-19c",
+      "candidate_id": "western-economic-hegemony-19c-event",
+      "type": "event",
+      "title": "19 世纪西方列强经济霸主地位",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L8",
+      "location": "第16章，`## · 简介`",
+      "sentence_summary": "19 世纪西方列强凭制造业、运输业和商业贸易取得世界范围经济霸权；1914 年美国制造业总产值超过英德法总和。",
+      "description_zh": "19 世纪，西方列强通过制造业、运输业和商业贸易的持续发展逐渐在世界范围内取得经济霸主地位；英、德、法经济实力最强，而 19 世纪下半叶美国后来居上，截至 1914 年其制造业总产值超过英、德、法总和。",
+      "source_context": "本章总纲背景；不指涉具体设计物。",
+      "gaps": "具体统计口径源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "西方列强逐渐在世界范围内取得经济霸主地位",
+          "span": "L8",
+          "claim": "事件表述。",
+          "scope": "entity_identity_only",
+          "quote": "19世纪，西方列强通过制造业、运输业和商业贸易的持续发展，逐渐在世界范围内取得经济霸主地位"
+        },
+        {
+          "name": "result",
+          "value": "截至 1914 年，美国制造业总产值超过英国、德国和法国的总和。",
+          "span": "L8",
+          "claim": "源文给出的结果。",
+          "scope": "basic_fact",
+          "quote": "截至1914年，美国制造业总产值超过了英国、德国和法国的总和"
+        },
+        {
+          "name": "date_range",
+          "value": "19 世纪（结果时点 1914 年）。",
+          "span": "L8",
+          "claim": "源文明示。",
+          "scope": "basic_fact",
+          "quote": "19世纪，西方列强通过制造业、运输业和商业贸易的持续发展"
+        }
+      ]
+    },
+    {
+      "slug": "colonial-native-display",
+      "candidate_id": "colonial-native-display-term",
+      "type": "term",
+      "title": "殖民展会中的原住民展示",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L14",
+      "location": "第16章，`## · 简介`",
+      "sentence_summary": "19 世纪世界各大展会强化「文明的西方人」与「蒙昧的原住民」之间的拟制差异；伦敦水晶宫首届世博会拉开序幕。",
+      "description_zh": "在文明的西方人和蒙昧的原住民之间的拟制差异在 19 世纪世界各大展会中不断被强化；英国伦敦水晶宫举办的首届世界博览会即为这种畸形的展示拉开序幕，展会展出热带国度的原住民及其原来的住所，原住民身着本土服饰或几乎什么也不穿。",
+      "source_context": "本章总纲概念。",
+      "gaps": "「拟制差异」源文无英文原词。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "文明的西方人和蒙昧的原住民之间的拟制差异",
+          "span": "L14",
+          "claim": "术语表述（源文无英文原词）。",
+          "scope": "entity_identity_only",
+          "quote": "这种在文明的西方人和蒙昧的原住民之间的拟制差异在19世纪世界各大展会中不断被强化"
+        },
+        {
+          "name": "definition",
+          "value": "伦敦水晶宫首届世博会拉开序幕；展出热带国度的原住民及原来的住所，使参观者更深刻感到西方文明社会远比展会上的奇装异服好得多。",
+          "span": "L14",
+          "claim": "源文给出的展开方式。",
+          "scope": "source_claim",
+          "quote": "英国伦敦水晶宫举办的首届世界博览会即为这种畸形的展示拉开了序幕。展会展出了来自热带国度的原住民以及他们原来的住所，原住民在展览中身着本土服饰或几乎什么也不穿，这使参观者更深刻地感受到西方文明社会远比展会上看到的奇装异服要好得多"
+        },
+        {
+          "name": "historical_context",
+          "value": "展会展出来自热带国度的原住民以及他们原来的住所，原住民身着本土服饰或几乎什么也不穿。",
+          "span": "L14",
+          "claim": "展示内容。",
+          "scope": "source_claim",
+          "quote": "展会展出了来自热带国度的原住民以及他们原来的住所，原住民在展览中身着本土服饰或几乎什么也不穿"
+        }
+      ]
+    },
+    {
+      "slug": "craft-production-outside-industrial-system",
+      "candidate_id": "craft-production-outside-industrial-system-term",
+      "type": "term",
+      "title": "工业制造系统之外的生产行为",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L16",
+      "location": "第16章，`## · 简介`",
+      "sentence_summary": "殖民地与前工业化地区持续创造生活必需品，但生产行为发生在工业制造系统之外，不被西方定义的工业设计认可。",
+      "description_zh": "尽管全世界的人们持续创造家具、餐具、衣物和住所等生活必需品，但这些生产行为发生在工业制造系统之外，不能被西方社会定义的工业设计所认可。",
+      "source_context": "本章总纲概念。",
+      "gaps": "源文未给出英文原词与提出者。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "发生在工业制造系统之外、不被工业设计认可的生产行为",
+          "span": "L16",
+          "claim": "术语表述（源文无英文原词）。",
+          "scope": "entity_identity_only",
+          "quote": "但是这些生产行为发生在工业制造系统之外，不能被西方社会定义的工业设计所认可"
+        },
+        {
+          "name": "definition",
+          "value": "全世界人们持续创造家具、餐具、衣物和住所等生活必需品，但生产行为在工业制造系统之外。",
+          "span": "L16",
+          "claim": "源文给出的界定。",
+          "scope": "source_claim",
+          "quote": "尽管全世界的人们都在持续创造着诸如家具、餐具、衣物和住所一类的生活必需品，但是这些生产行为发生在工业制造系统之外，不能被西方社会定义的工业设计所认可"
+        },
+        {
+          "name": "historical_context",
+          "value": "「应把大规模生产与交流的实践归属于文明社会的筹划」的观点因本土风俗与西方工业文明的差异而得以深化。",
+          "span": "L16",
+          "claim": "观点背景。",
+          "scope": "source_claim",
+          "quote": "之前已有观点认为应把大规模生产与交流的实践归属于文明社会的筹划，而原始社会本土风俗与西方先进工业文明确实相去甚远，因此这种观点得以深化便不足为奇了"
+        }
+      ]
+    },
+    {
+      "slug": "indian-court-1851-exhibition",
+      "candidate_id": "indian-court-1851-exhibition-event",
+      "type": "event",
+      "title": "1851 年水晶宫博览会印度会场",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L20",
+      "location": "第16章，`## ·印度`",
+      "sentence_summary": "1851 年博览会皇宫展区中心为印度会场，意图使印度商品风靡英国消费市场，但原材料展示暴露英国对印度的真正兴趣。",
+      "description_zh": "亨利·科尔计划把英属殖民地展示成英国自然资源的巨型贮藏库；皇宫展区中心是印度会场，陈列大量珍奇印度产品，打算使印度商品风靡英国消费市场；但煤、宝石、香料和油等原材料的展示暗示了英国对印度的真正兴趣。",
+      "source_context": "殖民展示的典型实例。",
+      "gaps": "印度会场展品清单元目源文未列。",
+      "confidence": "medium",
+      "relations_note": "涉及人物 john-forbes-royale（关系候选）。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "水晶宫博览会殖民展区与印度会场",
+          "span": "L20",
+          "claim": "事件表述。",
+          "scope": "entity_identity_only",
+          "quote": "计划把英属殖民地展示成英国自然资源的巨型贮藏库。英国自认为是一个幅员辽阔大帝国的先驱，这一理念通过约瑟夫·帕克斯顿（Joseph Paxton）在水晶宫建筑的设计中将殖民成果居中展示而得到强化"
+        },
+        {
+          "name": "process",
+          "value": "皇宫展区的中心是印度会场，陈列大量珍奇印度产品，打算以此使印度商品风靡英国消费市场；罗耶尔负责协调各国际展览的印度展区并负责组织工作。",
+          "span": "L24",
+          "claim": "源文叙述的组织过程。",
+          "scope": "source_claim",
+          "quote": "皇宫展区的中心是印度会场，在那里陈列着大量珍奇的印度产品，打算以此使得印度商品风靡英国消费市场。约翰·福布斯·罗耶尔（John Forbes Royale, 1799—1858年）是一名东印度公司雇佣的植物学家，他负责协调各种国际展览中的印度展区，并负责整个展览的组织工作"
+        },
+        {
+          "name": "result",
+          "value": "奢侈品和手工艺品的展示没有发挥预想作用，包括煤、宝石、香料和油在内的大量原材料展示暗示了英国对印度的真正兴趣。",
+          "span": "L24",
+          "claim": "源文给出的结果。",
+          "scope": "source_claim",
+          "quote": "这些奢侈品和手工艺品的展示没有发挥预想的作用，反而是包括煤、宝石、香料和油在内的大量原材料的展示暗示了英国对印度的真正兴趣"
+        }
+      ]
+    },
+    {
+      "slug": "john-forbes-royale",
+      "candidate_id": "john-forbes-royale-person",
+      "type": "person",
+      "title": "约翰·福布斯·罗耶尔",
+      "name_en": "John Forbes Royale",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L24",
+      "location": "第16章，`## ·印度`",
+      "sentence_summary": "东印度公司雇佣的植物学家（1799—1858），负责协调各国际展览中的印度展区并负责整个展览的组织工作。",
+      "description_zh": "约翰·福布斯·罗耶尔（John Forbes Royale, 1799—1858 年）是一名东印度公司雇佣的植物学家，负责协调各种国际展览中的印度展区并负责整个展览的组织工作；1858 年去世。",
+      "source_context": "殖民展览组织者。",
+      "gaps": "其植物学著作与生平细节源文未给。",
+      "confidence": "medium",
+      "relations_note": "与 indian-court-1851-exhibition 为参与关系（关系候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "约翰·福布斯·罗耶尔（John Forbes Royale, 1799—1858年）",
+          "span": "L24",
+          "claim": "人名与生卒。",
+          "scope": "entity_identity_only",
+          "quote": "约翰·福布斯·罗耶尔（John Forbes Royale, 1799—1858年）是一名东印度公司雇佣的植物学家"
+        },
+        {
+          "name": "birth_death",
+          "value": "1799—1858 年。",
+          "span": "L24",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（John Forbes Royale, 1799—1858年）是一名东印度公司雇佣的植物学家"
+        },
+        {
+          "name": "occupation",
+          "value": "东印度公司雇佣的植物学家。",
+          "span": "L24",
+          "claim": "职业。",
+          "scope": "basic_fact",
+          "quote": "是一名东印度公司雇佣的植物学家，他负责协调各种国际展览中的印度展区"
+        },
+        {
+          "name": "major_contributions",
+          "value": "负责协调各种国际展览中的印度展区，并负责整个展览的组织工作；1858 年去世后装饰美学促进职责由亨利·科尔圈子等人接替。",
+          "span": "L24",
+          "claim": "源文叙述的贡献。",
+          "scope": "source_claim",
+          "quote": "负责协调各种国际展览中的印度展区，并负责整个展览的组织工作"
+        }
+      ]
+    },
+    {
+      "slug": "elephant-gift-queen-victoria",
+      "candidate_id": "elephant-gift-queen-victoria-work",
+      "type": "work",
+      "title": "印度当权者献给维多利亚女王的厚礼",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L24",
+      "location": "第16章，`## ·印度`",
+      "sentence_summary": "象鞍、骑乘座位和堆满金银饰品的实心大象，使英国的帝国形象得以提升。",
+      "description_zh": "印度一名当权者献给维多利亚女王一份厚礼，包括一个象鞍、一个骑乘座位和一个堆满金银饰品的实心大象，使英国的帝国形象得以提升。",
+      "source_context": "殖民语境中的礼物交换。",
+      "gaps": "献礼当权者姓名源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "献给维多利亚女王的厚礼（象鞍、骑乘座位、实心大象）",
+          "span": "L24",
+          "claim": "称谓（源文无专称）。",
+          "scope": "entity_identity_only",
+          "quote": "印度一名当权者献给了维多利亚女王一份厚礼，包括一个象鞍、一个骑乘座位和一个堆满金银饰品的实心大象"
+        },
+        {
+          "name": "design_analysis",
+          "value": "包括一个象鞍、一个骑乘座位和一个堆满金银饰品的实心大象。",
+          "span": "L24",
+          "claim": "物件构成。",
+          "scope": "source_claim",
+          "quote": "包括一个象鞍、一个骑乘座位和一个堆满金银饰品的实心大象"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "图 16.01：约瑟夫·纳什，博览会印度会场，1854 年。",
+          "span": "L31",
+          "claim": "图注。",
+          "scope": "entity_identity_only",
+          "quote": "图 16.01：约瑟夫·纳什，博览会印度会场，1854 年。"
+        }
+      ]
+    },
+    {
+      "slug": "british-annexation-bengal",
+      "candidate_id": "british-annexation-bengal-event",
+      "type": "event",
+      "title": "英国侵占孟加拉",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L26",
+      "location": "第16章，`## ·印度`",
+      "sentence_summary": "1765 年英国通过东印度公司实现对孟加拉的侵占。",
+      "description_zh": "1765 年，英国通过东印度公司实现对孟加拉的侵占。",
+      "source_context": "英国殖民印度的时间起点。",
+      "gaps": "侵占的具体过程源文未展开。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "英国通过东印度公司实现对孟加拉的侵占",
+          "span": "L26",
+          "claim": "事件表述。",
+          "scope": "entity_identity_only",
+          "quote": "1765年，英国通过东印度公司实现对孟加拉国的侵占"
+        },
+        {
+          "name": "date_range",
+          "value": "1765 年。",
+          "span": "L26",
+          "claim": "年份。",
+          "scope": "basic_fact",
+          "quote": "1765年，英国通过东印度公司实现对孟加拉国的侵占"
+        }
+      ]
+    },
+    {
+      "slug": "indian-rebellion-1857",
+      "candidate_id": "indian-rebellion-1857-event",
+      "type": "event",
+      "title": "1857 年印度兵变与 1859 年完全统治",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L33",
+      "location": "第16章，`## ·印度`",
+      "sentence_summary": "1857 年印度兵变挑战了英国侵占，但英国仍于 1859 年建立对印度次大陆的完全统治。",
+      "description_zh": "1857 年印度发生的兵变对英国的侵占造成了挑战，但英国仍然在 1859 年建立了对印度次大陆的完全统治，统治方式既包括直接干政，也包括通过独立公国的决策者实现统治。",
+      "source_context": "殖民统治方式的确立。",
+      "gaps": "兵变的起因与经过源文未展开。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "1857 年印度兵变",
+          "span": "L26",
+          "claim": "事件表述（该行在书影处截断）。",
+          "scope": "entity_identity_only",
+          "quote": "尽管印度在1857年发生的兵变给"
+        },
+        {
+          "name": "result",
+          "value": "英国仍于 1859 年建立对印度次大陆的完全统治，包括直接干政与通过独立公国的决策者实现统治。",
+          "span": "L33",
+          "claim": "源文给出的结果。",
+          "scope": "source_claim",
+          "quote": "英国的侵占造成了挑战，但是英国仍然在1859年建立了对印度次大陆的完全统治，这种统治方式既包括直接干政，也包括通过独立公国的决策者实现统治"
+        },
+        {
+          "name": "date_range",
+          "value": "1859 年（完全统治确立）。",
+          "span": "L33",
+          "claim": "年份。",
+          "scope": "basic_fact",
+          "quote": "但是英国仍然在1859年建立了对印度次大陆的完全统治"
+        }
+      ]
+    },
+    {
+      "slug": "lord-dalhousie",
+      "candidate_id": "lord-dalhousie-person",
+      "type": "person",
+      "title": "达尔豪西勋爵",
+      "name_en": "Lord Dalhousie",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L35",
+      "location": "第16章，`## ·印度`",
+      "sentence_summary": "印度总督（1848—1856 在任），英国参与印度次大陆铁路建设几乎持续其整个任期。",
+      "description_zh": "英国参与印度次大陆铁路的建设工作几乎持续了总督达尔豪西勋爵（Lord Dalhousie）的整个任期，即从 1848 年到 1856 年共八年；其交通运输的开明观点来源于罗伯特·斯蒂芬孙、布鲁诺等英国铁路先驱。",
+      "source_context": "殖民铁路推动者。",
+      "gaps": "其生卒年与完整仕途源文未给。",
+      "confidence": "medium",
+      "relations_note": "与 indian-railway-expansion 为推动关系（关系候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "总督达尔豪西勋爵（Lord Dalhousie）",
+          "span": "L35",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "总督达尔豪西勋爵（Lord Dalhousie）的整个任期"
+        },
+        {
+          "name": "period",
+          "value": "1848—1856 年，共八年。",
+          "span": "L35",
+          "claim": "任期。",
+          "scope": "basic_fact",
+          "quote": "即从1848年到1856年共八年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "交通运输的开明观点来源于罗伯特·斯蒂芬孙、艾萨姆博·垦丁·布鲁诺等英国铁路系统先驱；任内推动印度次大陆铁路建设。",
+          "span": "L35",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "达尔豪西关于交通运输的开明观点来源于罗伯特·斯蒂芬孙（Robert Stephenson）、艾萨姆博·垦丁·布鲁诺（Isambard Kingdom Brunel）以及其他英国铁路系统的先驱"
+        }
+      ]
+    },
+    {
+      "slug": "indian-railway-expansion",
+      "candidate_id": "indian-railway-expansion-event",
+      "type": "event",
+      "title": "印度铁路扩张",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L37",
+      "location": "第16章，`## ·印度`",
+      "sentence_summary": "1859 年铁轨不足 200 英里，1869 年增至 5,000 英里，19 世纪末超 25,000 英里；1865—1941 年印度自产 700 个火车头，英国同期出口约 12,000 个。",
+      "description_zh": "印度铁路业发展非常快速：1859 年左右铁轨几乎不足 200 英里，1869 年增至 5,000 英里，19 世纪末超过 25,000 英里；英国火车头制造商垄断印度市场，但印度本土铁路车间逐渐具备制造火车头的能力，1865—1941 年印度当地工厂独立生产了 700 个火车头，而英国公司同期向印度出口约 12,000 个。",
+      "source_context": "殖民基础设施与市场垄断的典型。",
+      "gaps": "各铁路公司明细源文未列。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "印度铁路业的发展",
+          "span": "L37",
+          "claim": "事件表述。",
+          "scope": "entity_identity_only",
+          "quote": "印度铁路业的发展非常快速"
+        },
+        {
+          "name": "process",
+          "value": "1859 年左右铁轨几乎不足 200 英里；1869 年增至 5,000 英里；19 世纪末超过 25,000 英里。",
+          "span": "L37",
+          "claim": "源文给出的里程数据。",
+          "scope": "basic_fact",
+          "quote": "1859年左右，地区内铁轨几乎不足200英里；到了1869年，铁轨长度增至5,000英里；到19世纪末，这一数据已经超过了25,000英里"
+        },
+        {
+          "name": "result",
+          "value": "1865—1941 年印度当地工厂独立生产 700 个火车头；英国公司同期向印度出口约 12,000 个。",
+          "span": "L37",
+          "claim": "源文给出的产量对比。",
+          "scope": "basic_fact",
+          "quote": "在1865年到1941年间，印度当地工厂独立生产了700个火车头，可能已经在一定程度上超过了由英国人做技术支持时的产量。而另一方面，英国公司同期向印度出口了约12,000个火车头"
+        }
+      ]
+    },
+    {
+      "slug": "double-decker-carriage",
+      "candidate_id": "double-decker-carriage-work",
+      "type": "work",
+      "title": "双层三等车厢",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L39",
+      "location": "第16章，`## ·印度`",
+      "sentence_summary": "孟买、巴罗达、印度中央铁路公司 1863 年建成的本土双层火车，车厢两侧可开、促成深悬挂式顶檐发展。",
+      "description_zh": "为解决三等乘客不识字的问题并缓解铁路激化的社会矛盾，促成印度本土双层火车设计研发，最终由孟买、巴罗达、印度中央铁路公司在 1863 年生产建成；车厢两侧可以完全打开以增强通风，遮阳篷保护靠近车窗的座位免受日晒，这一巧思促成印度乘客车厢较深的悬挂式顶檐的发展。",
+      "source_context": "印度本土铁路设计代表。",
+      "gaps": "设计师姓名源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "印度本土双层火车（双层三等车厢）",
+          "span": "L39",
+          "claim": "称谓。",
+          "scope": "entity_identity_only",
+          "quote": "这一问题促成了印度本土双层火车的设计研发，并最终由孟买、巴罗达、印度中央铁路公司在1863年生产建成"
+        },
+        {
+          "name": "date",
+          "value": "1863 年（孟买、巴罗达、印度中央铁路公司生产建成）。",
+          "span": "L39",
+          "claim": "年份与制造方。",
+          "scope": "basic_fact",
+          "quote": "并最终由孟买、巴罗达、印度中央铁路公司在1863年生产建成"
+        },
+        {
+          "name": "design_analysis",
+          "value": "车厢两侧都可以完全打开，一是增强通风，二是遮阳篷可以保护靠近车窗的座位免受日晒之苦；促成印度乘客车厢较深的悬挂式顶檐的发展。",
+          "span": "L39",
+          "claim": "源文给出的设计分析。",
+          "scope": "source_claim",
+          "quote": "车厢两侧都可以完全打开，一是增强通风，二是遮阳篷可以保护靠近车窗的座位免受日晒之苦"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "图 16.02：孟买、巴罗达、印度中央铁路公司，双层三等车厢，插图，约 1860 年。",
+          "span": "L57",
+          "claim": "图注。",
+          "scope": "entity_identity_only",
+          "quote": "图 16.02：孟买、巴罗达、印度中央铁路公司，双层三等车厢，插图，约 1860 年。"
+        }
+      ]
+    },
+    {
+      "slug": "railway-coach-color-coding",
+      "candidate_id": "railway-coach-color-coding-term",
+      "type": "term",
+      "title": "印度车厢等级色彩系统",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L41",
+      "location": "第16章，`## ·印度`",
+      "sentence_summary": "双层车厢主要为三等公民设计，外部涂三种不同颜色：白色一等、绿色二等、红棕色三等。",
+      "description_zh": "双层车厢主要为三等公民设计，为解决乘客不识字的问题，车厢外部涂成三种不同颜色：白色是一等公民车厢，绿色是二等公民车厢，红棕色是三等公民车厢；与之相对，一等住宿车厢往往装饰得极尽奢华。",
+      "source_context": "色彩作为社会分层标识。",
+      "gaps": "该色彩规约的制定机构源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "车厢外部三色等级涂装",
+          "span": "L41",
+          "claim": "术语表述（源文无英文原词）。",
+          "scope": "entity_identity_only",
+          "quote": "车厢的外部被涂成了三种不同的颜色"
+        },
+        {
+          "name": "definition",
+          "value": "白色是一等公民乘坐的车厢，绿色是二等公民车厢，红棕色是三等公民车厢。",
+          "span": "L41",
+          "claim": "源文给出的对应关系。",
+          "scope": "source_claim",
+          "quote": "白色是一等公民乘坐的车厢，绿色是二等公民车厢，红棕色是三等公民车厢"
+        },
+        {
+          "name": "related_terms",
+          "value": "印度快轨上富裕阶级预定的一等住宿车厢往往装饰得极尽奢华，凸显当时印度的财富及社会地位的极端化。",
+          "span": "L41",
+          "claim": "对照语境。",
+          "scope": "source_claim",
+          "quote": "印度快轨上富裕阶级预定的一等住宿车厢往往装饰得极尽奢华，突显了当时印度的财富及社会地位的极端化"
+        }
+      ]
+    },
+    {
+      "slug": "indian-de-industrialization",
+      "candidate_id": "indian-de-industrialization-term",
+      "type": "term",
+      "title": "印度「去工业化」",
+      "name_en": "de-industrialization",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L43",
+      "location": "第16章，`## ·印度`",
+      "sentence_summary": "铁路载英国廉价工业品深入内陆，手工业严重衰落，大量手工业者回归农业，农业人口比 100 年前上涨近 90%。",
+      "description_zh": "铁路把印度村落生产者与港口城市连接，加速榨取原料；英国廉价工业制品进入内陆并分送至村落，带来印度的「去工业化」，辉煌一时的手工业严重衰落，手工业社区让位，大量手工业者被迫在 19 世纪末回归农业，农业人口比 100 年之前上涨了近 90%。",
+      "source_context": "殖民经济结构的宏观结果。",
+      "gaps": "各手工业行业的具体衰落数据源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "去工业化（de-industrialization）",
+          "span": "L43",
+          "claim": "术语与英文。",
+          "scope": "entity_identity_only",
+          "quote": "这一现象带来了印度的“去工业化”（de-industrialization）"
+        },
+        {
+          "name": "definition",
+          "value": "英国廉价工业制品进入内陆城镇并分送至村落，手工业严重衰落，英国人抛售印度手工匠人制作的粗制商品并促使手工业社区让位。",
+          "span": "L43",
+          "claim": "源文给出的界定。",
+          "scope": "source_claim",
+          "quote": "曾经辉煌一时的手工业进入了严重的衰落期。英国人开始抛售印度手工匠人制作的粗制商品，并促使整个手工业社区让位"
+        },
+        {
+          "name": "historical_context",
+          "value": "大量手工业者被迫在 19 世纪末回归农业，印度农业人口比 100 年之前上涨了近 90%。",
+          "span": "L43",
+          "claim": "人口后果。",
+          "scope": "basic_fact",
+          "quote": "大量的手工业者被迫在19世纪末回归农业，越来越多的印度人口依靠土地生存，印度的农业人口比100年之前上涨了近90%"
+        }
+      ]
+    },
+    {
+      "slug": "calcutta-mechanics-institution",
+      "candidate_id": "calcutta-mechanics-institution-institution",
+      "type": "institution",
+      "title": "加尔各答力学研究所和艺术学校",
+      "name_en": "Calcutta Mechanics' Institution and School of Arts",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L67",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "1839 年佛德瑞克·柯本成立，目的是培养学生对辛勤工作的感觉并授之以逻辑推理的好习惯。",
+      "description_zh": "1839 年，佛德瑞克·柯本（Frederick Corbyn，生卒年不详）成立了加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School of Arts）；机构设立目的在于培养学生对于辛勤工作的感觉并授之以逻辑推理的好习惯；其建立是英国人试图在次大陆复制本国力学研究所的尝试。",
+      "source_context": "印度设计教育机构。",
+      "gaps": "课程设置与存续期源文未给。",
+      "confidence": "medium",
+      "relations_note": "创办人 frederick-corbyn（创办关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School of Arts）",
+          "span": "L67",
+          "claim": "机构名。",
+          "scope": "entity_identity_only",
+          "quote": "成立了加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School of Arts）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1839 年。",
+          "span": "L67",
+          "claim": "创办年份。",
+          "scope": "basic_fact",
+          "quote": "1839年，佛德瑞克·柯本（Frederick Corbyn，生卒年不详）成立了加尔各答力学研究所和艺术学校"
+        },
+        {
+          "name": "functions",
+          "value": "培养学生对于辛勤工作的感觉并授之以逻辑推理的好习惯。",
+          "span": "L67",
+          "claim": "源文给出的目的。",
+          "scope": "source_claim",
+          "quote": "机构设立的目的在于培养学生对于辛勤工作的感觉并授之以逻辑推理的好习惯"
+        }
+      ]
+    },
+    {
+      "slug": "frederick-corbyn",
+      "candidate_id": "frederick-corbyn-person",
+      "type": "person",
+      "title": "佛德瑞克·柯本",
+      "name_en": "Frederick Corbyn",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L67",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "1839 年成立加尔各答力学研究所和艺术学校的创办人，生卒年不详。",
+      "description_zh": "佛德瑞克·柯本（Frederick Corbyn，生卒年不详）于 1839 年成立了加尔各答力学研究所和艺术学校。",
+      "source_context": "印度设计教育创办人。",
+      "gaps": "生卒年、职业背景源文未给。",
+      "confidence": "medium",
+      "relations_note": "创办 calcutta-mechanics-institution（person→institution 创办不立正式边，记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "佛德瑞克·柯本（Frederick Corbyn，生卒年不详）",
+          "span": "L67",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "佛德瑞克·柯本（Frederick Corbyn，生卒年不详）成立了"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1839 年成立加尔各答力学研究所和艺术学校。",
+          "span": "L67",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "1839年，佛德瑞克·柯本（Frederick Corbyn，生卒年不详）成立了加尔各答力学研究所和艺术学校"
+        }
+      ]
+    },
+    {
+      "slug": "madras-hunter-schools",
+      "candidate_id": "madras-hunter-schools-institution",
+      "type": "institution",
+      "title": "马德拉斯亨特博士艺术学校与工业学校",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L67",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "亚历山大·亨特 1850 年创办艺术学校、次年创办工业学校；成为瓦片、砖块和赤陶土装饰物主要供应商。",
+      "description_zh": "亚历山大·亨特博士（Alexander Hunter, 1816—卒年不详）于 1850 年在马德拉斯创办一所艺术学校，次年新创立一所工业学校并自费经营；学校以手工艺教学为核心，逐渐成为马德拉斯本土工业和当地政府所需瓦片、砖块和赤陶土装饰物的主要供应商，也开设实验力学课程，1865 年那格浦尔展览后把参展机器融入工业艺术教学。",
+      "source_context": "印度设计教育机构。",
+      "gaps": "两校的正式名称源文未给。",
+      "confidence": "medium",
+      "relations_note": "创办人 alexander-hunter（创办关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "亨特博士在马德拉斯创办的艺术学校与工业学校（源文无统一专称）",
+          "span": "L67",
+          "claim": "称谓。",
+          "scope": "entity_identity_only",
+          "quote": "于1850年创办了一所艺术学校，次年，他新创立了一所工业学校"
+        },
+        {
+          "name": "founding_year",
+          "value": "1850 年（艺术学校），次年（工业学校）。",
+          "span": "L67",
+          "claim": "创办年份。",
+          "scope": "basic_fact",
+          "quote": "亚历山大·亨特博士（Alexander Hunter, 1816-卒年不详）于1850年创办了一所艺术学校，次年，他新创立了一所工业学校"
+        },
+        {
+          "name": "functions",
+          "value": "以手工艺教学为核心，成为马德拉斯本土工业和当地政府所需瓦片、砖块和赤陶土装饰物的主要供应商；开设实验力学课程，学生学会组装和修复复杂机器。",
+          "span": "L67",
+          "claim": "源文给出的职能。",
+          "scope": "source_claim",
+          "quote": "亨特博士的学校以手工艺教学为核心，并逐渐成为马德拉斯本土工业和当地政府所需瓦片、砖块和赤陶土装饰物的主要供应商"
+        }
+      ]
+    },
+    {
+      "slug": "alexander-hunter",
+      "candidate_id": "alexander-hunter-person",
+      "type": "person",
+      "title": "亚历山大·亨特",
+      "name_en": "Alexander Hunter",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L67",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "1816 年生、卒年不详；在马德拉斯创办艺术学校与工业学校并自费经营，1859 年出版《适合英国制造业需要的印度原材料》。",
+      "description_zh": "亚历山大·亨特博士（Alexander Hunter, 1816—卒年不详）于 1850 年创办艺术学校、次年创办工业学校并一直自费经营；1865 年那格浦尔展览后力劝印度政府购入参展机器融入教学；1859 年公开出版《适合英国制造业需要的印度原材料》（The Raw Products of India Suited to the Manufacturing Wants of Great Britain）。",
+      "source_context": "印度设计教育创办人。",
+      "gaps": "卒年源文未给。",
+      "confidence": "medium",
+      "relations_note": "创办 madras-hunter-schools（创办关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "亚历山大·亨特博士（Alexander Hunter, 1816-卒年不详）",
+          "span": "L67",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "亚历山大·亨特博士（Alexander Hunter, 1816-卒年不详）于1850年创办了一所艺术学校"
+        },
+        {
+          "name": "birth_death",
+          "value": "1816 年生，卒年不详。",
+          "span": "L67",
+          "claim": "生卒信息（照录）。",
+          "scope": "basic_fact",
+          "quote": "（Alexander Hunter, 1816-卒年不详）于1850年"
+        },
+        {
+          "name": "major_contributions",
+          "value": "创办两所学校并自费经营；1865 年那格浦尔展览后力劝印度政府购入参展机器融入工业艺术教学；1859 年出版《适合英国制造业需要的印度原材料》。",
+          "span": "L67",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "他一直在自费经营着这两所学校。亨特博士的学校以手工艺教学为核心，并逐渐成为马德拉斯本土工业和当地政府所需瓦片、砖块和赤陶土装饰物的主要供应商。他的学校也开设了实验力学的相关课程，通过这一课程，学生们能学会如何组装和修复复杂的机器。在1865年“那格浦尔艺术、制造和生产作品展”（Nagpore Exhibition of Arts, Manufactures, and Produce）之后，亨特博士力劝印度政府购入一些参展机器，并将其融入了工业艺术教学之中"
+        }
+      ]
+    },
+    {
+      "slug": "raw-products-of-india",
+      "candidate_id": "raw-products-of-india-publication",
+      "type": "publication",
+      "title": "《适合英国制造业需要的印度原材料》",
+      "name_en": "The Raw Products of India Suited to the Manufacturing Wants of Great Britain",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L67",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "亚历山大·亨特 1859 年公开出版的书籍。",
+      "description_zh": "1859 年，亨特博士公开出版书籍《适合英国制造业需要的印度原材料》（The Raw Products of India Suited to the Manufacturing Wants of Great Britain）。",
+      "source_context": "面向殖民经济的出版物。",
+      "gaps": "出版方与内容结构源文未给。",
+      "confidence": "medium",
+      "relations_note": "作者 alexander-hunter（作者关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《适合英国制造业需要的印度原材料》（The Raw Products of India Suited to the Manufacturing Wants of Great Britain）",
+          "span": "L67",
+          "claim": "题名。",
+          "scope": "entity_identity_only",
+          "quote": "《适合英国制造业需要的印度原材料》（The Raw Products of India Suited to the Manufacturing Wants of Great Britain）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1859 年。",
+          "span": "L67",
+          "claim": "出版年。",
+          "scope": "basic_fact",
+          "quote": "1859年，亨特博士公开出版了书籍"
+        }
+      ]
+    },
+    {
+      "slug": "sir-jj-school-of-art",
+      "candidate_id": "sir-jj-school-of-art-institution",
+      "type": "institution",
+      "title": "吉吉先生艺术与工业学校",
+      "name_en": "Sir J. J. School of Art and Industry",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L69",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "贾舍吉·吉吉拜 1857 年资助创办于孟买，殖民时期最广为人知的艺术院校之一；1873 年名称去掉「工业」。",
+      "description_zh": "孟买吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）由印度实业家贾舍吉·吉吉拜（Jamshedji Jijibhai, 1798—1859 年）资助创办于 1857 年；课程教授使用理查德·瑞德戈瑞等英国设计学校的制图教学大纲；19 世纪 70 年代初转变为培养纯艺术家的教育机构，1873 年名称中去掉「工业」一词。",
+      "source_context": "殖民设计教育机构。",
+      "gaps": "课程细目源文未列。",
+      "confidence": "medium",
+      "relations_note": "资助创办人 jamshedji-jijibhai（创办关系记谓词缺口候选）；john-lockwood-kipling 1865 年加入教学。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "孟买的吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）",
+          "span": "L69",
+          "claim": "机构名。",
+          "scope": "entity_identity_only",
+          "quote": "孟买的吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1857 年（吉吉拜资助创办）。",
+          "span": "L69",
+          "claim": "创办年份。",
+          "scope": "basic_fact",
+          "quote": "它由印度实业家贾舍吉·吉吉拜（Jamshedji Jijibhai, 1798—1859年）资助创办于1857年"
+        },
+        {
+          "name": "functions",
+          "value": "课程教授使用理查德·瑞德戈瑞和其他英国设计学校所使用的制图教学大纲。",
+          "span": "L69",
+          "claim": "源文给出的教学。",
+          "scope": "source_claim",
+          "quote": "学校关注的重点在于西方的科技，在大多数场合下课程教授使用的是理查德·瑞德戈瑞（Richard Redgrave）和其他英国设计学校所使用的制图教学大纲"
+        },
+        {
+          "name": "historical_context",
+          "value": "19 世纪 70 年代初转变为培养纯艺术家的教育机构，1873 年名称中去掉「工业」一词。",
+          "span": "L69",
+          "claim": "机构沿革。",
+          "scope": "source_claim",
+          "quote": "到了19世纪70年代初期，学校已转变为一所培养纯艺术家的教育机构，1873年学校的名称中也去掉了“工业”一词"
+        }
+      ]
+    },
+    {
+      "slug": "jamshedji-jijibhai",
+      "candidate_id": "jamshedji-jijibhai-person",
+      "type": "person",
+      "title": "贾舍吉·吉吉拜",
+      "name_en": "Jamshedji Jijibhai",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L69",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "印度实业家（1798—1859），1857 年资助创办吉吉学校；曾任水晶宫博览会印度会场筛选组成员。",
+      "description_zh": "印度实业家贾舍吉·吉吉拜（Jamshedji Jijibhai, 1798—1859 年）资助创办吉吉先生艺术与工业学校于 1857 年；他曾是英国伦敦水晶宫博览会印度会场筛选组的一员，设想创办学校以改善印度美术与工业制造、提升「本土品位」，认为向学生灌输对西方艺术的鉴赏是提高本土品位最好的方式。",
+      "source_context": "殖民地实业家与教育资助人。",
+      "gaps": "其商业版图源文未给。",
+      "confidence": "medium",
+      "relations_note": "资助创办 sir-jj-school-of-art（创办关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "贾舍吉·吉吉拜（Jamshedji Jijibhai, 1798—1859年）",
+          "span": "L69",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "印度实业家贾舍吉·吉吉拜（Jamshedji Jijibhai, 1798—1859年）资助创办于1857年"
+        },
+        {
+          "name": "birth_death",
+          "value": "1798—1859 年。",
+          "span": "L69",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（Jamshedji Jijibhai, 1798—1859年）资助创办"
+        },
+        {
+          "name": "major_contributions",
+          "value": "作为水晶宫博览会印度会场筛选组成员后，设想创办学校以改善印度美术与工业制造、提升「本土品位」。",
+          "span": "L69",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "吉吉拜曾经作为英国伦敦水晶宫博览会中印度会场筛选组的一员，对展会的备受好评记忆犹新，因此他设想创办出一所学校以改善印度美术与工业制造，提升“本土品位”"
+        }
+      ]
+    },
+    {
+      "slug": "john-lockwood-kipling",
+      "candidate_id": "john-lockwood-kipling-person",
+      "type": "person",
+      "title": "约翰·洛克伍德·吉卜林",
+      "name_en": "John Lockwood Kipling",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L71",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "英国作家吉卜林之父（1837—1911），1865 年加入吉吉学校、1880 年加入梅奥艺术学院；质疑南肯辛顿临摹教学法。",
+      "description_zh": "约翰·洛克伍德·吉卜林（John Lockwood Kipling, 1837—1911 年）1865 年加入吉吉先生学校教学；在斯坦福德郡陶器工业中心以设计师、建模师身份开始职业生涯；可能是英国首位对南肯辛顿哲学教育法提出质疑的艺术教育工作者；1880 年加入拉合尔梅奥艺术学院后让学生临摹拉合尔博物馆的亚洲展品，并建立金工、木工、珠宝、地毯设计、木刻等工作室；《印度艺术与工业周刊》创刊人和编辑。",
+      "source_context": "殖民设计教育家。",
+      "gaps": "其具体作品清单源文未列。",
+      "confidence": "medium",
+      "relations_note": "与 mayo-school-of-arts 为任职关系（记谓词缺口候选）；创刊 journal-of-indian-art。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "约翰·洛克伍德·吉卜林（John Lockwood Kipling, 1837—1911年）",
+          "span": "L71",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "他的父亲约翰·洛克伍德·吉卜林（John Lockwood Kipling, 1837—1911年）加入了吉吉先生学校的教学工作"
+        },
+        {
+          "name": "birth_death",
+          "value": "1837—1911 年。",
+          "span": "L71",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（John Lockwood Kipling, 1837—1911年）加入了吉吉先生学校"
+        },
+        {
+          "name": "occupation",
+          "value": "设计师、建模师，插图和壁画画家，艺术教育工作者。",
+          "span": "L71",
+          "claim": "源文给出的职业。",
+          "scope": "source_claim",
+          "quote": "吉卜林在斯坦福德郡的陶器工业中心以设计师、建模师的身份开始了自己的职业生涯"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1880 年加入梅奥艺术学院后让学生临摹拉合尔博物馆的亚洲展品作为新设计发展基础；建立金工、木工、珠宝、地毯设计、木刻等工作室；创刊并编辑《印度艺术与工业周刊》。",
+          "span": "L71",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "当他在1880年加入拉合尔梅奥艺术学院（Mayo School of Arts in Lahore）后，吉卜林让他的学生们临摹拉合尔博物馆的亚洲展品，这些临摹的图画后来成为新设计发展的基础"
+        }
+      ]
+    },
+    {
+      "slug": "mayo-school-of-arts",
+      "candidate_id": "mayo-school-of-arts-institution",
+      "type": "institution",
+      "title": "拉合尔梅奥艺术学院",
+      "name_en": "Mayo School of Arts in Lahore",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L71",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "吉卜林 1880 年加入后沿工艺学校路线发展，学生从本土传统和技能出发。",
+      "description_zh": "吉卜林 1880 年加入拉合尔梅奥艺术学院（Mayo School of Arts in Lahore）后，让他的学生们临摹拉合尔博物馆的亚洲展品，这些临摹图画成为新设计发展的基础；他带领学校沿工艺学校路线发展，使学生从本土传统和技能出发并对制造物品更感兴趣。",
+      "source_context": "殖民设计教育机构。",
+      "gaps": "创办年份与创办人源文未给。",
+      "confidence": "medium",
+      "relations_note": "john-lockwood-kipling、bhai-ram-singh 与之相关（记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "拉合尔梅奥艺术学院（Mayo School of Arts in Lahore）",
+          "span": "L71",
+          "claim": "机构名。",
+          "scope": "entity_identity_only",
+          "quote": "拉合尔梅奥艺术学院（Mayo School of Arts in Lahore）"
+        },
+        {
+          "name": "functions",
+          "value": "学生临摹拉合尔博物馆的亚洲展品；沿工艺学校路线发展，学生从本土传统和技能出发并对制造物品更感兴趣。",
+          "span": "L71",
+          "claim": "源文给出的教学。",
+          "scope": "source_claim",
+          "quote": "吉卜林让他的学生们临摹拉合尔博物馆的亚洲展品，这些临摹的图画后来成为新设计发展的基础。他带领梅奥学校沿着一所工艺学校的路线发展，这使得学生们从本土传统和技能出发并对制造物品更加感兴趣"
+        }
+      ]
+    },
+    {
+      "slug": "bhai-ram-singh",
+      "candidate_id": "bhai-ram-singh-person",
+      "type": "person",
+      "title": "拜·朗姆·孙",
+      "name_en": "Bhai Ram Singh",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L73",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "吉卜林杰出学生（1858—1916），英国指令下工作的第一代印度工艺匠人，后任梅奥艺术学院校长（1903—1913）。",
+      "description_zh": "拜·朗姆·孙（Bhai Ram Singh, 1858—1916 年）是吉卜林较杰出的学生之一，属于在英国指令下工作的第一代印度工艺匠人，成为成功的木雕工作者并受到奥斯本庄园官方接待处和维多利亚女王怀特岛居住地的装饰工作邀约；后成为成功的建筑师，1903—1913 年任梅奥艺术学院校长。",
+      "source_context": "殖民地设计师。",
+      "gaps": "其建筑作品清单源文未列。",
+      "confidence": "medium",
+      "relations_note": "与 mayo-school-of-arts、osborne-house-durbar-room 相关（记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "拜·朗姆·孙（Bhai Ram Singh, 1858—1916年）",
+          "span": "L73",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "拜·朗姆·孙（Bhai Ram Singh, 1858—1916年）是吉卜林较为杰出的学生之一"
+        },
+        {
+          "name": "birth_death",
+          "value": "1858—1916 年。",
+          "span": "L73",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（Bhai Ram Singh, 1858—1916年）是吉卜林"
+        },
+        {
+          "name": "major_contributions",
+          "value": "英国指令下工作的第一代印度工艺匠人；成功的木雕工作者，受奥斯本庄园官方接待处和维多利亚女王怀特岛居住地装饰工作邀约；1903—1913 年任梅奥艺术学院校长。",
+          "span": "L73",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "属于在英国指令下工作的第一代印度工艺匠人，后来成为一名非常成功的木雕工作者并且受到奥斯本庄园官方接待处和维多利亚女王在怀特岛居住地的装饰工作邀约"
+        },
+        {
+          "name": "period",
+          "value": "1903—1913 年任梅奥艺术学院校长。",
+          "span": "L73",
+          "claim": "任职期。",
+          "scope": "basic_fact",
+          "quote": "并在1903到1913年间担任梅奥艺术学院的校长"
+        }
+      ]
+    },
+    {
+      "slug": "osborne-house-durbar-room",
+      "candidate_id": "osborne-house-durbar-room-work",
+      "type": "work",
+      "title": "奥斯本庄园官方接待处装饰",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L73",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "1890—1891 年，木工应用于密集印度传统图案的华丽天花板，可能涉及石膏制作工艺。",
+      "description_zh": "拜·朗姆·孙受到奥斯本庄园官方接待处和维多利亚女王怀特岛居住地的装饰工作邀约；工程把木工应用到有着密集印度传统图案的非常华丽的天花板上，并可能涉及石膏制作工艺。",
+      "source_context": "印度工艺进入英国宫廷空间的例证。",
+      "gaps": "是否涉及石膏制作源文未确证。",
+      "confidence": "medium",
+      "relations_note": "制作者 bhai-ram-singh（创作关系候选）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "奥斯本庄园官方接待处装饰",
+          "span": "L73",
+          "claim": "称谓。",
+          "scope": "entity_identity_only",
+          "quote": "受到奥斯本庄园官方接待处和维多利亚女王在怀特岛居住地的装饰工作邀约"
+        },
+        {
+          "name": "design_analysis",
+          "value": "把木工应用到有着密集印度传统图案的非常华丽的天花板上，并可能涉及石膏制作工艺。",
+          "span": "L73",
+          "claim": "源文给出的描述。",
+          "scope": "source_claim",
+          "quote": "这一工程把木工应用到有着密集印度传统图案的非常华丽的天花板上，并可能涉及石膏制作工艺"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "图 16.03: 拜·朗姆·孙, 奥斯本庄园官方接待处, 1890—1891 年。",
+          "span": "L81",
+          "claim": "图注。",
+          "scope": "entity_identity_only",
+          "quote": "图 16.03: 拜·朗姆·孙, 奥斯本庄园官方接待处, 1890—1891 年。"
+        }
+      ]
+    },
+    {
+      "slug": "journal-of-indian-art",
+      "candidate_id": "journal-of-indian-art-publication",
+      "type": "publication",
+      "title": "《印度艺术与工业周刊》",
+      "name_en": "Journal of Indian Art and Industry",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L75",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "1886 年伦敦出版发行的印度手工艺学术研究及讨论专刊，吉卜林创刊并任编辑。",
+      "description_zh": "《印度艺术与工业周刊》（Journal of Indian Art and Industry）于 1886 年在伦敦出版发行，是印度手工艺学术研究及讨论的专刊，吉卜林是其创刊人和编辑。",
+      "source_context": "印度工艺研究的出版平台。",
+      "gaps": "刊期与停刊时间源文未给。",
+      "confidence": "medium",
+      "relations_note": "创刊人 john-lockwood-kipling（创建关系候选）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《印度艺术与工业周刊》（Journal of Indian Art and Industry）",
+          "span": "L75",
+          "claim": "题名。",
+          "scope": "entity_identity_only",
+          "quote": "《印度艺术与工业周刊》（Journal of Indian Art and Industry）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1886 年（伦敦出版发行）。",
+          "span": "L75",
+          "claim": "出版年。",
+          "scope": "basic_fact",
+          "quote": "这一杂志于1886年在伦敦出版发行"
+        },
+        {
+          "name": "contents",
+          "value": "印度手工艺学术研究及讨论的专刊。",
+          "span": "L75",
+          "claim": "内容定位。",
+          "scope": "source_claim",
+          "quote": "是印度手工艺学术研究及讨论的专刊"
+        }
+      ]
+    },
+    {
+      "slug": "george-birdwood",
+      "candidate_id": "george-birdwood-person",
+      "type": "person",
+      "title": "乔治·伯德伍德",
+      "name_en": "George Birdwood",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L84",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "爵士（1832—1917），亨利·科尔圈子成员，孟买印度工业制造博物馆馆长；《印度的工业艺术》作者，谴责「混合形式」。",
+      "description_zh": "乔治·伯德伍德（George Birdwood, 1832—1917 年）爵士是亨利·科尔交际圈成员，曾帮助南肯辛顿博物馆设计印度展区，也是 1857 年建于孟买的印度工业制造博物馆的馆长；在《印度的工业艺术》中称赞印度手工艺并将其与欧洲工业产品明确划分，强烈谴责吸收伯明翰和曼彻斯特生产工艺的「混合形式」（mongrel forms），坚决反对向印度引进大型器械。",
+      "source_context": "帝国主义工艺观念的代表人物。",
+      "gaps": "其医学与博物学履历源文未给。",
+      "confidence": "medium",
+      "relations_note": "与 industrial-arts-of-india 为创作关系（候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "乔治·伯德伍德（George Birdwood, 1832—1917年）爵士",
+          "span": "L84",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化"
+        },
+        {
+          "name": "birth_death",
+          "value": "1832—1917 年。",
+          "span": "L84",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（George Birdwood, 1832—1917年）爵士"
+        },
+        {
+          "name": "occupation",
+          "value": "印度工业制造博物馆馆长（1857 年建于孟买）、「工业艺术」领域权威。",
+          "span": "L84",
+          "claim": "职业。",
+          "scope": "source_claim",
+          "quote": "伯德伍德也是1857年建于孟买的印度工业制造博物馆的馆长"
+        },
+        {
+          "name": "critiques",
+          "value": "强烈谴责吸收伯明翰和曼彻斯特生产工艺的「混合形式」（mongrel forms），坚决反对向印度引进大型器械。",
+          "span": "L84",
+          "claim": "源文给出的观点。",
+          "scope": "source_claim",
+          "quote": "他强烈谴责一种吸收了伯明翰和曼彻斯特生产工艺的“混合形式”（mongrel forms），从而坚决反对向印度引进大型器械"
+        }
+      ]
+    },
+    {
+      "slug": "industrial-arts-of-india",
+      "candidate_id": "industrial-arts-of-india-publication",
+      "type": "publication",
+      "title": "《印度的工业艺术》",
+      "name_en": "The Industrial Arts of India",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L84",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "伯德伍德的权威著作，1880 年出版，设计制作采用大量木雕工艺。",
+      "description_zh": "伯德伍德在《印度的工业艺术》（The Industrial Arts of India）中称赞印度手工艺并将它们同欧洲工业产品明确划分；著作于 1880 年出版，其设计制作采用了大量的木雕工艺。",
+      "source_context": "殖民工艺观念的核心文本。",
+      "gaps": "出版方源文未给。",
+      "confidence": "medium",
+      "relations_note": "作者 george-birdwood（创作关系候选）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《印度的工业艺术》（The Industrial Arts of India）",
+          "span": "L84",
+          "claim": "题名。",
+          "scope": "entity_identity_only",
+          "quote": "《印度的工业艺术》（The Industrial Arts of India）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1880 年。",
+          "span": "L84",
+          "claim": "出版年。",
+          "scope": "basic_fact",
+          "quote": "这部著作于1880年出版"
+        },
+        {
+          "name": "visual_features",
+          "value": "其设计制作采用了大量的木雕工艺。",
+          "span": "L84",
+          "claim": "装帧特征。",
+          "scope": "source_claim",
+          "quote": "其设计制作采用了大量的木雕工艺"
+        }
+      ]
+    },
+    {
+      "slug": "jaipur-school-of-art",
+      "candidate_id": "jaipur-school-of-art-institution",
+      "type": "institution",
+      "title": "斋浦尔艺术学校",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L90",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "斋浦尔王公治下六年后创办的艺术学校，发展地方工业，课程含柯夫塔加莉金工、库尔加蓝陶、刺绣与钟表制造。",
+      "description_zh": "斋浦尔是没有直接由英国统治的相对独立国家；当地统治者建立的公共事业部成立六年之后创办了斋浦尔艺术学校，目的是发展地方工业、为学生（最初来自当地工匠种姓）提供就业机会；课程包括木工、装饰木雕、多种形式金工（含柯夫塔加莉）、库尔加蓝陶装饰、刺绣和钟表制造。",
+      "source_context": "本土政权主导的设计教育。",
+      "gaps": "创办确切年份源文只给「六年后」（公共事业部成立于 1860 年）。",
+      "confidence": "medium",
+      "relations_note": "创建语境涉及 madho-singh-ii（创办关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "斋浦尔艺术学校",
+          "span": "L90",
+          "claim": "机构名。",
+          "scope": "entity_identity_only",
+          "quote": "并且在六年后创办了斋浦尔艺术学校"
+        },
+        {
+          "name": "founding_year",
+          "value": "公共事业部成立（1860 年）六年之后创办。",
+          "span": "L90",
+          "claim": "创办时点（相对表述）。",
+          "scope": "basic_fact",
+          "quote": "1860年，孙成立了公共事业部，并且在六年后创办了斋浦尔艺术学校"
+        },
+        {
+          "name": "functions",
+          "value": "发展地方工业、为学生提供就业机会；课程包括木工、装饰木雕、多种形式金工、柯夫塔加莉、库尔加蓝陶装饰、刺绣和钟表制造。",
+          "span": "L90",
+          "claim": "源文给出的课程。",
+          "scope": "source_claim",
+          "quote": "学校教授的课程包括木工、装饰木雕以及从锻造工艺到精致手工在内多种形式的金工，其中较为特别的是柯夫塔加莉（koft gari）工艺，这是一种在钢铁上镶金的技术，主要用于装饰刀剑、盾牌和匕首。但是这些武器不能用于战争，而仅仅能用来做展示，因此最后它们成了旅游工艺品这一新兴市场中的主要商品"
+        },
+        {
+          "name": "historical_context",
+          "value": "陶瓷课程引入库尔加蓝陶装饰风格，库尔加是德里附近一直被认为是印度陶瓷工业中心的镇。",
+          "span": "L90",
+          "claim": "陶瓷课程背景。",
+          "scope": "source_claim",
+          "quote": "在斋浦尔学校教授的陶瓷课程中引入了库尔加的蓝陶装饰风格，库尔加是德里附近的一个镇，一直以来被认为是印度陶瓷工业的中心"
+        }
+      ]
+    },
+    {
+      "slug": "madho-singh-ii",
+      "candidate_id": "madho-singh-ii-person",
+      "type": "person",
+      "title": "沙哇依·玛德侯·辛格王公二世",
+      "name_en": "Maharaja Sawai Madho Singh II",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L90",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "斋浦尔当地统治者（1880—1922 年在位），其治下政策不由英国行政人员强制。",
+      "description_zh": "斋浦尔是一个没有直接由英国统治的相对独立国家，政策由当地统治者沙哇依·玛德侯·辛格王公二世（Maharaja Sawai Madho Singh II，1880—1922 年）建立。",
+      "source_context": "本土统治者。",
+      "gaps": "生卒年源文未给（1880—1922 为在位期表述）；「1860 年孙成立公共事业部」主语在源文中为「孙」，归属存疑，照录不取舍。",
+      "confidence": "medium",
+      "relations_note": "与 jaipur-school-of-art 为创建关系（记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "沙哇依·玛德侯·辛格王 公二世（Maharaja Sawai Madho Singh II，1880—1922年）",
+          "span": "L90",
+          "claim": "人名（源文「王 公」间有空格，照录）。",
+          "scope": "entity_identity_only",
+          "quote": "由当地统治者沙哇依·玛德侯·辛格王 公二世（Maharaja Sawai Madho Singh II，1880—1922年）建立的"
+        },
+        {
+          "name": "period",
+          "value": "1880—1922 年（源文括注，语义按在位期理解）。",
+          "span": "L90",
+          "claim": "纪年（照录）。",
+          "scope": "basic_fact",
+          "quote": "（Maharaja Sawai Madho Singh II，1880—1922年）建立的"
+        },
+        {
+          "name": "major_contributions",
+          "value": "斋浦尔的非英国统治政策由其建立。",
+          "span": "L90",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "政策不是由英国行政人员强制的，而是由当地统治者沙哇依·玛德侯·辛格王 公二世（Maharaja Sawai Madho Singh II，1880—1922年）建立的"
+        }
+      ]
+    },
+    {
+      "slug": "koftgari",
+      "candidate_id": "koftgari-procedure",
+      "type": "procedure",
+      "title": "柯夫塔加莉（钢铁镶金）工艺",
+      "name_en": "koft gari",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L90",
+      "location": "第16章，`## 印度的设计教育`",
+      "sentence_summary": "斋浦尔学校教授的钢铁镶金技术，用于装饰刀剑、盾牌和匕首；武器不用于战争，成旅游工艺品。",
+      "description_zh": "柯夫塔加莉（koft gari）工艺是一种在钢铁上镶金的技术，主要用于装饰刀剑、盾牌和匕首；这些武器不能用于战争、仅做展示，最后成了旅游工艺品新兴市场中的主要商品。",
+      "source_context": "印度传统金属装饰工艺。",
+      "gaps": "工艺流程细节源文未给。",
+      "confidence": "medium",
+      "relations_note": "由 jaipur-school-of-art 教授（记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "action_name",
+          "value": "柯夫塔加莉（koft gari）工艺",
+          "span": "L90",
+          "claim": "工艺名。",
+          "scope": "entity_identity_only",
+          "quote": "其中较为特别的是柯夫塔加莉（koft gari）工艺，这是一种在钢铁上镶金的技术"
+        },
+        {
+          "name": "definition",
+          "value": "一种在钢铁上镶金的技术，主要用于装饰刀剑、盾牌和匕首。",
+          "span": "L90",
+          "claim": "源文给出的定义。",
+          "scope": "source_claim",
+          "quote": "这是一种在钢铁上镶金的技术，主要用于装饰刀剑、盾牌和匕首"
+        },
+        {
+          "name": "outputs",
+          "value": "武器不用于战争仅做展示，最后成了旅游工艺品新兴市场中的主要商品。",
+          "span": "L90",
+          "claim": "产物与去向。",
+          "scope": "source_claim",
+          "quote": "但是这些武器不能用于战争，而仅仅能用来做展示，因此最后它们成了旅游工艺品这一新兴市场中的主要商品"
+        }
+      ]
+    },
+    {
+      "slug": "jaipur-exhibition-1883",
+      "candidate_id": "jaipur-exhibition-1883-event",
+      "type": "event",
+      "title": "斋浦尔展览（1883）",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L94",
+      "location": "第16章，`## 会展`",
+      "sentence_summary": "1883 年举办、持续两个月、约 7,000 件展品；亨得利负责；1887 年合办博物馆；提洛森指出其由当地人民主动发起。",
+      "description_zh": "为促进本土工艺发展，斋浦尔王公出资筹划斋浦尔展览，1883 年举办、持续两个月，参展展品约 7,000 件；负责人是英国医生托马斯·霍尔本·亨得利；1887 年亨得利与王公合办向公众开放的博物馆；提洛森指出这个展会和博物馆由当地人民主动发起，体现当地经济和文化发展倾向，而非听命于英国政策。",
+      "source_context": "本土主导的殖民地展览。",
+      "gaps": "展品分类细目源文列了类别未列明细。",
+      "confidence": "medium",
+      "relations_note": "涉及 thomas-holbein-hendley（参与关系候选）、madho-singh-ii（发起关系候选）。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "斋浦尔展览（1883）",
+          "span": "L94",
+          "claim": "事件表述。",
+          "scope": "entity_identity_only",
+          "quote": "斋浦尔的王公出资筹划了斋浦尔展览，展览于1883年举办，持续了两个月的时间"
+        },
+        {
+          "name": "participants",
+          "value": "负责人是英国人托马斯·霍尔本·亨得利，一名兴趣爱好远不止医药培训的医生。",
+          "span": "L94",
+          "claim": "人物。",
+          "scope": "basic_fact",
+          "quote": "展览负责人是英国人托马斯·霍尔本·亨得利（Thomas Holbein Hendley, 1847—1917年），他是一名兴趣爱好远不止医药培训的医生"
+        },
+        {
+          "name": "result",
+          "value": "约 7,000 件展品；1887 年亨得利与斋浦尔王公合办向公众开放的博物馆，持续吸引各阶级民众。",
+          "span": "L94",
+          "claim": "源文给出的结果。",
+          "scope": "source_claim",
+          "quote": "亨得利和斋浦尔王公在1887年合办了一个向公众开放的博物馆，这所博物馆持续吸引着来自社会各个阶级的相当多的民众前来参观"
+        },
+        {
+          "name": "academic_significance",
+          "value": "提洛森指出展会和博物馆由当地人民主动发起，体现当地经济和文化发展的倾向性，而非被动听命于英国政策。",
+          "span": "L94",
+          "claim": "学者评述。",
+          "scope": "source_claim",
+          "quote": "正如历史学家吉而斯·提洛森（Giles Tillotson）指出的那样，这个展会和博物馆不同于印度的其他地方，它们是由当地人民主动发起，并且体现了当地经济和文化发展的倾向性，而不是被动地听命于英国的政策"
+        }
+      ]
+    },
+    {
+      "slug": "thomas-holbein-hendley",
+      "candidate_id": "thomas-holbein-hendley-person",
+      "type": "person",
+      "title": "托马斯·霍尔本·亨得利",
+      "name_en": "Thomas Holbein Hendley",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L94",
+      "location": "第16章，`## 会展`",
+      "sentence_summary": "英国医生（1847—1917），斋浦尔展览负责人；与吉卜林、伯德伍德类似，希望保护印度手工业免受欧洲影响。",
+      "description_zh": "托马斯·霍尔本·亨得利（Thomas Holbein Hendley, 1847—1917 年）是一名兴趣爱好远不止医药培训的医生，任斋浦尔展览负责人；与吉卜林和伯德伍德相类似，想保留印度手工业的真实性、正宗性并保护它免受欧洲影响。",
+      "source_context": "殖民地展览组织者。",
+      "gaps": "其医药职业经历源文未给。",
+      "confidence": "medium",
+      "relations_note": "与 jaipur-exhibition-1883 为负责关系（候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "托马斯·霍尔本·亨得利（Thomas Holbein Hendley, 1847—1917年）",
+          "span": "L94",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "托马斯·霍尔本·亨得利（Thomas Holbein Hendley, 1847—1917年），他是一名兴趣爱好远不止医药培训的医生"
+        },
+        {
+          "name": "birth_death",
+          "value": "1847—1917 年。",
+          "span": "L94",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（Thomas Holbein Hendley, 1847—1917年），他是一名"
+        },
+        {
+          "name": "occupation",
+          "value": "医生（兴趣爱好远不止医药培训）。",
+          "span": "L94",
+          "claim": "职业。",
+          "scope": "basic_fact",
+          "quote": "他是一名兴趣爱好远不止医药培训的医生"
+        }
+      ]
+    },
+    {
+      "slug": "colonial-exhibition-london-1886",
+      "candidate_id": "colonial-exhibition-london-1886-event",
+      "type": "event",
+      "title": "殖民文化与印度文明展会（1886 伦敦）",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L96",
+      "location": "第16章，`## 会展`",
+      "sentence_summary": "1886 年伦敦召开、吸引 550 万参观者；印度展区居中心，描绘遍布奢华宫殿和乐观匠人的珍稀宝地。",
+      "description_zh": "1886 年殖民文化与印度文明展会在伦敦召开并吸引 550 万参观者；印度展区位于展会中心位置，将印度描绘成遍布奢华宫殿和乐观匠人的珍稀宝地；展会的宣传目的是创造英国人民帮助印度维护传统的和谐景象，而实际是英国为自身经济所得对印度无情开发利用。",
+      "source_context": "殖民宣传展览。",
+      "gaps": "主办方机构源文未给。",
+      "confidence": "medium",
+      "relations_note": "涉及 gwalior-gateway、john-lockwood-kipling（记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "殖民文化与印度文明展会（1886 伦敦）",
+          "span": "L96",
+          "claim": "事件表述。",
+          "scope": "entity_identity_only",
+          "quote": "相同的态度也比较容易适用于殖民文化与印度文明展会的宣传，这一展会于1886年在伦敦成功召开并且吸引了550万参观者"
+        },
+        {
+          "name": "result",
+          "value": "印度展区位于展会中心位置，将印度描绘成遍布奢华宫殿和乐观匠人的珍稀宝地。",
+          "span": "L96",
+          "claim": "展区内容。",
+          "scope": "source_claim",
+          "quote": "印度展区位于展会的中心位置，它将印度描绘成一个遍布奢华宫殿和乐观匠人的珍稀宝地，在这块宝地之上匠人们用他们的手工技巧创造了一个美好的世界"
+        },
+        {
+          "name": "cause",
+          "value": "印度匠人装饰技巧的推崇基于保护印度传统文化完整性的愿望，但也被用于殖民宣传。",
+          "span": "L96",
+          "claim": "源文给出的动机语境。",
+          "scope": "source_claim",
+          "quote": "对印度本土匠人装饰技巧的推崇是基于保护印度传统文化完整性的一种发自本心的愿望，但是相同的态度也比较容易适用于殖民文化与印度文明展会的宣传，这一展会于1886年在伦敦成功召开"
+        }
+      ]
+    },
+    {
+      "slug": "gwalior-gateway",
+      "candidate_id": "gwalior-gateway-work",
+      "type": "work",
+      "title": "瓜廖尔大门石刻",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L96",
+      "location": "第16章，`## 会展`",
+      "sentence_summary": "1886 展会标志，从印度装船运到展会并用作宫殿分会场入口；想法来自 J.B. 基思。",
+      "description_zh": "展会的标志是瓜廖尔大门石刻，从印度装船运到展会并用作展览中宫殿分会场的入口；大门的想法来自印度中心纪念馆馆长 J.B. 基思（J.B.Keith，生卒年不详），他说服瓜廖尔王公赞助该项目，坚称可帮助 2000 名穷困的印度手工业者并为印度石刻工艺打开出口市场。",
+      "source_context": "跨洲搬迁的建筑残件展示。",
+      "gaps": "基思全名与生卒年源文未给；斯皮尔指出基思混合了印度教和穆斯林不同时期的教义。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选（基思未建卡）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "瓜廖尔大门石刻",
+          "span": "L96",
+          "claim": "称谓。",
+          "scope": "entity_identity_only",
+          "quote": "展会的标志是瓜廖尔大门石刻，人们把它从印度装船运到展会，并把它用作展览中宫殿分会场的入口"
+        },
+        {
+          "name": "design_analysis",
+          "value": "用作展览中宫殿分会场的入口；斯皮尔指出基思混合了印度教和穆斯林在不同时期的教义并生成混合结果。",
+          "span": "L105",
+          "claim": "源文评述。",
+          "scope": "source_claim",
+          "quote": "他坚称这一项目一方面可以帮助2000名穷困的印度手工业者；另一方面还能为印度的石刻工艺打开出口市场"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "图 16.04: 在地毯织机工作的印度织工，殖民文化与印度文明展会，伦敦，1886 年 7 月。",
+          "span": "L102",
+          "claim": "图注。",
+          "scope": "entity_identity_only",
+          "quote": "图 16.04: 在地毯织机工作的印度织工，殖民文化与印度文明展会，伦敦，1886 年 7 月。"
+        }
+      ]
+    },
+    {
+      "slug": "ranade",
+      "candidate_id": "ranade-person",
+      "type": "person",
+      "title": "拉内德",
+      "name_en": "Justice Mahadev Govind Ranade",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L115",
+      "location": "第16章，`## 对工业化的兴趣`",
+      "sentence_summary": "印度改革者、印度国会创立者（1842—1901），1872 年浦那经济演说提出「斯瓦黛西」观念。",
+      "description_zh": "加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901 年）是印度改革者、后来印度国会的创立者；1872 年在浦那城做了一系列有关经济的演说并提出「斯瓦黛西」（swadeshi）观念；成为印度第一批工业化的支持者，呼吁国人利用外国的技术和机械直到不再需要来自国外的帮助。",
+      "source_context": "印度工业化思想先驱。",
+      "gaps": "演说结集出版信息源文未给。",
+      "confidence": "medium",
+      "relations_note": "提出 swadeshi（proposed_by 语境）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年）",
+          "span": "L115",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年），在浦那城做了一系列有关经济的演说"
+        },
+        {
+          "name": "birth_death",
+          "value": "1842—1901 年。",
+          "span": "L115",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（Justice Mahadev Govind Ranade, 1842—1901年），在浦那城"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1872 年浦那经济演说提出斯瓦黛西观念；呼吁利用外国技术机械直到不再需要外国帮助。",
+          "span": "L115",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "拉内德成为印度第一批工业化的支持者，他呼吁国人利用外国的技术和机械，直到他们不再需要来自国外的帮助"
+        }
+      ]
+    },
+    {
+      "slug": "swadeshi",
+      "candidate_id": "swadeshi-term",
+      "type": "term",
+      "title": "斯瓦黛西",
+      "name_en": "swadeshi",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L115",
+      "location": "第16章，`## 对工业化的兴趣`",
+      "sentence_summary": "拉内德 1872 年提出的观念：坚持购买本土产品，哪怕与外国商品相比更贵或质量更差。",
+      "description_zh": "拉内德在 1872 年浦那经济演说中提出「斯瓦黛西」（swadeshi）观念，即坚持购买本土产品，哪怕它们与外国商品相比更贵或者质量更差；到 19 世纪 90 年代全国报纸鼓吹快速工业化并呼吁抵制外国货，如 1881 年创建的德希提拉（Deshi Tirjat）。",
+      "source_context": "印度经济民族主义核心概念。",
+      "gaps": "概念后来的运动史（1903—1908 孟加拉抵制英货）源文只作背景提及。",
+      "confidence": "medium",
+      "relations_note": "提出者 ranade（proposed_by 语境）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "斯瓦黛西（swadeshi）",
+          "span": "L115",
+          "claim": "术语与英文。",
+          "scope": "entity_identity_only",
+          "quote": "他提出了“斯瓦黛西”（swadeshi）的观念"
+        },
+        {
+          "name": "definition",
+          "value": "坚持购买本土产品，哪怕它们与外国商品相比更贵或者质量更差。",
+          "span": "L115",
+          "claim": "源文给出的定义。",
+          "scope": "source_claim",
+          "quote": "即要坚持购买本土产品，哪怕它们与外国商品相比更贵或者质量更差"
+        },
+        {
+          "name": "historical_context",
+          "value": "19 世纪 90 年代全国报纸鼓吹快速工业化、呼吁抵制外国货与成立协会，如 1881 年创建的德希提拉（Deshi Tirjat）。",
+          "span": "L115",
+          "claim": "扩散语境。",
+          "scope": "source_claim",
+          "quote": "到了19世纪90年代，全国各地的报纸都在鼓吹快速的工业化，正如他们呼吁人们抵制外国货，呼吁对本土产品的销售，呼吁成立协会以帮助实现这些目标，如创建于1881年的德希提拉（Deshi Tirjat）"
+        }
+      ]
+    },
+    {
+      "slug": "pramathanath-bose",
+      "candidate_id": "pramathanath-bose-person",
+      "type": "person",
+      "title": "帕拉马森纳·博斯",
+      "name_en": "Pramathanath Bose",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L117",
+      "location": "第16章，`## 对工业化的兴趣`",
+      "sentence_summary": "孟加拉地质学家（1855—1935），1886 年出版小册子提出「科学工业」术语，倡议引发 1891 年工业会议与印度工业协会成立。",
+      "description_zh": "孟加拉地质学家帕拉马森纳·博斯（Pramathanath Bose, 1855—1935 年）1886 年出版小册子，呼吁孟加拉提供更好的技术教育、成立独立的科学技术研究所、建设工业发展的社会；提出「科学工业」（science-industries）术语；倡议引发 1891 年工业会议召开，印度工业协会就此成立。",
+      "source_context": "印度工业化思想先驱。",
+      "gaps": "小册子题名源文未给。",
+      "confidence": "medium",
+      "relations_note": "提出 science-industries（proposed_by 语境）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）",
+          "span": "L117",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "孟加拉地质学家帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）出版了一本小册子"
+        },
+        {
+          "name": "birth_death",
+          "value": "1855—1935 年。",
+          "span": "L117",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（Pramathanath Bose, 1855—1935年）出版了一本小册子"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1886 年小册子呼吁技术教育、科学研究所与工业发展社会；倡议引发 1891 年工业会议并促成印度工业协会成立。",
+          "span": "L117",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "博斯的倡议引发了1891年工业会议的召开，而这次会议举行的主要的影响是印度工业协会就此成立"
+        }
+      ]
+    },
+    {
+      "slug": "science-industries",
+      "candidate_id": "science-industries-term",
+      "type": "term",
+      "title": "科学工业",
+      "name_en": "science-industries",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L117",
+      "location": "第16章，`## 对工业化的兴趣`",
+      "sentence_summary": "博斯 1886 年提出的术语，涵盖纺织、制革、玻璃制造和冶金。",
+      "description_zh": "博斯在小册子中提出「科学工业」（science-industries）术语，内容涵盖纺织、制革、玻璃制造和冶金。",
+      "source_context": "印度工业化词汇。",
+      "gaps": "术语的后续传播源文未给。",
+      "confidence": "medium",
+      "relations_note": "提出者 pramathanath-bose（proposed_by 语境）。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "科学工业（science-industries）",
+          "span": "L117",
+          "claim": "术语与英文。",
+          "scope": "entity_identity_only",
+          "quote": "他提出了“科学工业”（science-industries）这一术语"
+        },
+        {
+          "name": "definition",
+          "value": "内容涵盖纺织、制革、玻璃制造和冶金。",
+          "span": "L117",
+          "claim": "源文给出的范围。",
+          "scope": "source_claim",
+          "quote": "其内容涵盖了纺织、制革、玻璃制造和冶金"
+        }
+      ]
+    },
+    {
+      "slug": "indian-industrial-association",
+      "candidate_id": "indian-industrial-association-institution",
+      "type": "institution",
+      "title": "印度工业协会",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L117",
+      "location": "第16章，`## 对工业化的兴趣`",
+      "sentence_summary": "1891 年工业会议后成立；举办公益讲座、尝试新工业流程、通过会展促进工业化；1905 年重要性减弱。",
+      "description_zh": "1891 年工业会议召开的主要影响是印度工业协会成立；协会负责举办公益讲座，尝试新的工业流程，并通过会展促进工业化进程；到 1905 年其重要性减弱，因市面上其他组织也开始讨论类似问题。",
+      "source_context": "印度工业化促进组织。",
+      "gaps": "协会成员与解散时间源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "印度工业协会",
+          "span": "L117",
+          "claim": "机构名。",
+          "scope": "entity_identity_only",
+          "quote": "印度工业协会就此成立"
+        },
+        {
+          "name": "functions",
+          "value": "举办公益讲座，尝试新的工业流程，并通过会展促进工业化进程。",
+          "span": "L117",
+          "claim": "源文给出的职能。",
+          "scope": "source_claim",
+          "quote": "协会负责举办公益讲座，尝试新的工业流程，并通过会展促进工业化进程"
+        },
+        {
+          "name": "historical_context",
+          "value": "1905 年协会重要性减弱，因其他组织开始讨论类似问题。",
+          "span": "L117",
+          "claim": "沿革。",
+          "scope": "source_claim",
+          "quote": "然而到了1905年，协会的重要性减弱了，因为市面上的其他组织也开始讨论类似的问题"
+        }
+      ]
+    },
+    {
+      "slug": "indian-national-congress",
+      "candidate_id": "indian-national-congress-institution",
+      "type": "institution",
+      "title": "印度国民大会党",
+      "name_en": "INC",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L119",
+      "location": "第16章，`## 对工业化的兴趣`",
+      "sentence_summary": "1885 年成立，促成可通过改革创新为抵抗政策提供支持的组织。",
+      "description_zh": "1885 年成立的印度国民大会党（INC）促成了一个组织的形成，可以通过改革创新为抵抗政策提供支持。",
+      "source_context": "印度民族主义政治组织。",
+      "gaps": "组织结构源文未展开。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "印度国民大会党（INC）",
+          "span": "L119",
+          "claim": "机构名。",
+          "scope": "entity_identity_only",
+          "quote": "1885年成立的印度国民大会党（INC）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1885 年。",
+          "span": "L119",
+          "claim": "成立年份。",
+          "scope": "basic_fact",
+          "quote": "1885年成立的印度国民大会党（INC）促成了一个组织的形成"
+        },
+        {
+          "name": "functions",
+          "value": "促成可通过改革创新为抵抗政策提供支持的组织。",
+          "span": "L119",
+          "claim": "源文给出的作用。",
+          "scope": "source_claim",
+          "quote": "可以通过改革创新为抵抗政策提供支持"
+        }
+      ]
+    },
+    {
+      "slug": "dadabhai-naoroji",
+      "candidate_id": "dadabhai-naoroji-person",
+      "type": "person",
+      "title": "达达拜·那鲁吉",
+      "name_en": "Dadabhai Naroji",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L119",
+      "location": "第16章，`## 对工业化的兴趣`",
+      "sentence_summary": "国会创始人（1825—1917），19 世纪 60 年代第一个提出印度贫困问题的学者。",
+      "description_zh": "达达拜·那鲁吉（Dadabhai Naroji, 1825—1917 年）是国会的创始人，也是第一个在 19 世纪 60 年代提出印度贫困问题的学者；最初呼吁英国政府负主要责任，随后成为独立运动的领袖；其经济理论在国会多种抵抗政策的缘由中影响较大。",
+      "source_context": "印度经济民族主义理论家。",
+      "gaps": "其「流失理论」的具体文本源文未给。",
+      "confidence": "medium",
+      "relations_note": "与 indian-national-congress 为创立关系（创办关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "达达拜·那鲁吉（Dadabhai Naroji, 1825—1917年）",
+          "span": "L119",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "达达拜·那鲁吉（Dadabhai Naroji, 1825—1917年）经济理论影响较大"
+        },
+        {
+          "name": "birth_death",
+          "value": "1825—1917 年。",
+          "span": "L119",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（Dadabhai Naroji, 1825—1917年）经济理论"
+        },
+        {
+          "name": "major_contributions",
+          "value": "国会创始人；19 世纪 60 年代第一个提出印度贫困问题的学者；最初呼吁英国政府负主要责任，随后成为独立运动领袖。",
+          "span": "L119",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "达达拜·那鲁吉是国会的创始人，也是第一个在19世纪60年代提出印度贫困问题的学者"
+        }
+      ]
+    },
+    {
+      "slug": "bengal-gazette",
+      "candidate_id": "bengal-gazette-publication",
+      "type": "publication",
+      "title": "《孟加拉公报》",
+      "name_en": "Bengal Gazette",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L125",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "被一些人认为是印度第一份报刊；同期还有《加尔各答公报》《马德拉斯快递》《孟买报道》等英文报刊。",
+      "description_zh": "18 世纪晚期英国人是印度报刊主要缔造者；《孟加拉公报》（Bengal Gazette）被一些人认为是印度的第一份报刊；同期的《加尔各答公报》《马德拉斯快递》《孟买报道》均用英文出版；19 世纪初期印度白话文报刊开始出现。",
+      "source_context": "印度报刊出版起点。",
+      "gaps": "创办人与年份源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《孟加拉公报》（Bengal Gazette）",
+          "span": "L125",
+          "claim": "题名。",
+          "scope": "entity_identity_only",
+          "quote": "《孟加拉公报》（Bengal Gazette）"
+        },
+        {
+          "name": "impact",
+          "value": "被一些人认为是印度的第一份报刊。",
+          "span": "L125",
+          "claim": "历史地位。",
+          "scope": "source_claim",
+          "quote": "就被一些人认为是印度的第一份报刊"
+        },
+        {
+          "name": "historical_context",
+          "value": "同期《加尔各答公报》《马德拉斯快递》《孟买报道》均用英文出版；19 世纪初期印度白话文报刊开始出现。",
+          "span": "L125",
+          "claim": "报刊语境。",
+          "scope": "source_claim",
+          "quote": "这些报刊是用英文出版的，但是19世纪初期，印度出版的白话文报刊开始出现，与英国人经营的出版物形成了相对应的土著出版物"
+        }
+      ]
+    },
+    {
+      "slug": "charles-wilkins",
+      "candidate_id": "charles-wilkins-person",
+      "type": "person",
+      "title": "查理斯·威尔肯",
+      "name_en": "Charles Wilkins",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L127",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "英国印刷商兼作家（1749—1836），监督第一个孟加拉语铅字模版的排版和铸刻；1786 年回国完成《梵语语法》。",
+      "description_zh": "查理斯·威尔肯（Charles Wilkins, 1749—1836 年）是英国印刷商兼作家、东印度公司雇员，被任命监督第一个孟加拉语铅字模版的排版和铸刻；1781 年被委任为东印度公司出版社负责人；1786 年回到英国完成《梵语语法》，设计铸刻的梵文字母表后在其家火灾中丢失。",
+      "source_context": "印度活字印刷奠基人之一。",
+      "gaps": "梵文字母表火灾细节源文未展开。",
+      "confidence": "medium",
+      "relations_note": "培训 panchanan-karmakar（师承关系候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "查理斯·威尔肯（Charles Wilkins, 1749—1836年）",
+          "span": "L127",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "查理斯·威尔肯（Charles Wilkins, 1749—1836年）去监督"
+        },
+        {
+          "name": "birth_death",
+          "value": "1749—1836 年。",
+          "span": "L127",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（Charles Wilkins, 1749—1836年）去监督"
+        },
+        {
+          "name": "occupation",
+          "value": "英国印刷商兼作家，东印度公司雇员。",
+          "span": "L127",
+          "claim": "职业。",
+          "scope": "basic_fact",
+          "quote": "孟加拉的州长任命英国的印刷商兼作家，东印度公司的雇员查理斯·威尔肯（Charles Wilkins, 1749—1836年）去监督"
+        },
+        {
+          "name": "major_contributions",
+          "value": "监督第一个孟加拉语铅字模版的排版和铸刻；1781 年任东印度公司出版社负责人；1786 年完成《梵语语法》。",
+          "span": "L129",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "1781年，威尔肯被委任为出版社负责人"
+        }
+      ]
+    },
+    {
+      "slug": "panchanan-karmakar",
+      "candidate_id": "panchanan-karmakar-person",
+      "type": "person",
+      "title": "潘产南·卡玛卡",
+      "name_en": "Panchanan Karmakar",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L127",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "印度锻造工（约 1730—1804），协助威尔肯铸孟加拉语活字；1800 年加入赛兰普米申出版社，1804 年去世后由女婿马纳哈继承。",
+      "description_zh": "潘产南·卡玛卡（Panchanan Karmakar, 约 1730—1804 年）是被威尔肯培训以协助铸字工作的印度锻造工，其祖先擅长在铜板、武器等金属物件上刻碑文和装饰；1800 年加入赛兰普·米申出版社并经营铸刻厂；1803 年为凯里《梵文语法》设计铸刻自己的梵文字母铅字；1804 年去世后由女婿马纳哈继承事业。",
+      "source_context": "印度活字铸造的核心匠人。",
+      "gaps": "马纳哈的生平源文未给。",
+      "confidence": "medium",
+      "relations_note": "与 serampore-mission-press 为受雇关系（记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "潘产南·卡玛卡（Panchanan Karmakar, 约1730—1804年）",
+          "span": "L127",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "潘产南·卡玛卡（Panchanan Karmakar, 约1730—1804年）的印度锻造工"
+        },
+        {
+          "name": "birth_death",
+          "value": "约 1730—1804 年。",
+          "span": "L127",
+          "claim": "生卒年（照录）。",
+          "scope": "basic_fact",
+          "quote": "（Panchanan Karmakar, 约1730—1804年）的印度锻造工"
+        },
+        {
+          "name": "major_contributions",
+          "value": "协助铸孟加拉语活字；1800 年加入赛兰普·米申出版社经营铸刻厂；1803 年为凯里《梵文语法》设计铸刻梵文字母铅字。",
+          "span": "L129",
+          "claim": "源文叙述。",
+          "scope": "source_claim",
+          "quote": "1803年，卡玛卡为凯里出版的《梵文语法》设计和铸刻了他自己的梵文字母铅字"
+        }
+      ]
+    },
+    {
+      "slug": "bengali-grammar",
+      "candidate_id": "bengali-grammar-work",
+      "type": "work",
+      "title": "《孟加拉语语法》",
+      "name_en": "A Grammar of the Bengali Language",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L127",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "第一部用孟加拉语印刷的书籍，哈尔海德著，1778 年面世，主体英文并含孟加拉活字手写文本。",
+      "description_zh": "第一部用孟加拉语印刷的书籍是内森尼尔·布拉西·哈尔海德（Nathaniel Brassey Halhed）的《孟加拉语语法》（A Grammar of the Bengali Language），主要用英语写，但包括用孟加拉活字版本的手写文本，1778 年面世。",
+      "source_context": "孟加拉活字印刷的开端文本。",
+      "gaps": "出版方源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选（哈尔海德未建卡）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《孟加拉语语法》（A Grammar of the Bengali Language）",
+          "span": "L127",
+          "claim": "题名。",
+          "scope": "entity_identity_only",
+          "quote": "《孟加拉语语法》（A Grammar of the Bengali Language）"
+        },
+        {
+          "name": "date",
+          "value": "1778 年面世。",
+          "span": "L127",
+          "claim": "年份。",
+          "scope": "basic_fact",
+          "quote": "它于1778年面世"
+        },
+        {
+          "name": "cultural_context",
+          "value": "这本书主要是用英语写的，但也包括了用孟加拉活字版本的手写文本。",
+          "span": "L127",
+          "claim": "语言构成（源文「活字 版本」间有空格，照录）。",
+          "scope": "source_claim",
+          "quote": "这本书主要是用英语写的，但是也包括了用孟加拉活字 版本的手写文本"
+        }
+      ]
+    },
+    {
+      "slug": "serampore-mission-press",
+      "candidate_id": "serampore-mission-press-institution",
+      "type": "institution",
+      "title": "赛兰普·米申出版社",
+      "name_en": "Serampore MissionPress",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L129",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "威廉·克里创立的浸礼会出版社；数年内可用各种语言出版并建立铸刻厂，在印度凸版印刷史上发挥核心作用。",
+      "description_zh": "赛兰普·米申出版社（Serampore MissionPress）由英国浸礼会传教士威廉·克里（William Carey, 1761—1834 年）创立，1800 年卡玛卡加入；出版社用孟加拉文出版圣经文学作品与白话文课本，数年内可用中文、波斯文、阿拉伯文、泰卢固语等出版并建立铸刻厂；在印度凸版印刷史上发挥核心作用。",
+      "source_context": "印度出版史核心机构。",
+      "gaps": "各语种出版书目源文未列。",
+      "confidence": "medium",
+      "relations_note": "创立者 william-carey；卡玛卡受雇经营铸刻厂（记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "赛兰普·米申出版社（Serampore MissionPress）",
+          "span": "L129",
+          "claim": "机构名。",
+          "scope": "entity_identity_only",
+          "quote": "赛兰普·米申出版社（Serampore MissionPress）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1800 年卡玛卡加入（创办年份源文未单独给明）。",
+          "span": "L129",
+          "claim": "时点（照录语境）。",
+          "scope": "basic_fact",
+          "quote": "1800年，卡玛卡加入了赛兰普·米申出版社"
+        },
+        {
+          "name": "functions",
+          "value": "用孟加拉文出版圣经文学作品与白话文课本；数年内可用各种语音出版书籍并建立铸刻厂（中文、波斯文、阿拉伯文、泰卢固语等）。",
+          "span": "L129",
+          "claim": "源文给出的出版范围。",
+          "scope": "source_claim",
+          "quote": "这个出版社不但用孟加拉文出版圣经文学作品。最早是凯里（Carey）翻译的《马太福音》（Book of Matthew），还出版了相当多的白话文课本"
+        },
+        {
+          "name": "historical_context",
+          "value": "在印度凸版印刷史上发挥核心作用。",
+          "span": "L131",
+          "claim": "历史地位。",
+          "scope": "source_claim",
+          "quote": "在印度凸版印刷史上，发挥了核心作用"
+        }
+      ]
+    },
+    {
+      "slug": "william-carey",
+      "candidate_id": "william-carey-person",
+      "type": "person",
+      "title": "威廉·克里",
+      "name_en": "William Carey",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L129",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "来自英国的浸礼会传教士（1761—1834），创立赛兰普·米申出版社并翻译《马太福音》。",
+      "description_zh": "威廉·克里（William Carey, 1761—1834 年）是来自英国的浸礼会传教士，创立赛兰普·米申出版社；翻译了《马太福音》（Book of Matthew）。",
+      "source_context": "传教士出版人。",
+      "gaps": "其传教履历细节源文未给。",
+      "confidence": "medium",
+      "relations_note": "创立 serampore-mission-press（创办关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "威廉·克里（William Carey, 1761—1834年）",
+          "span": "L129",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "威廉·克里（William Carey, 1761—1834年）创立"
+        },
+        {
+          "name": "birth_death",
+          "value": "1761—1834 年。",
+          "span": "L129",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（William Carey, 1761—1834年）创立"
+        },
+        {
+          "name": "occupation",
+          "value": "来自英国的浸礼会传教士。",
+          "span": "L129",
+          "claim": "职业。",
+          "scope": "basic_fact",
+          "quote": "这家出版社由一位来自英国的浸礼会传教士威廉·克里"
+        }
+      ]
+    },
+    {
+      "slug": "annada-prasad-bagchi",
+      "candidate_id": "annada-prasad-bagchi-person",
+      "type": "person",
+      "title": "安纳达·普拉萨·巴各吉",
+      "name_en": "Annada Prasad Bagchi",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L144",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "加尔各答艺术学院毕业生、教授（1849—1905），1878 年与学生成立加尔各答艺术工作室。",
+      "description_zh": "艺术家安纳达·普拉萨·巴各吉（Annada Prasad Bagchi, 1849—1905 年）是加尔各答艺术学院的毕业生、现为学校教授；1878 年同他的几名学生一起成立了加尔各答艺术工作室。",
+      "source_context": "加尔各答图像产业人物。",
+      "gaps": "其个人作品清单源文未列。",
+      "confidence": "medium",
+      "relations_note": "创建 calcutta-art-studio（创办关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "安纳达·普拉萨·巴各吉（Annada Prasad Bagchi, 1849—1905年）",
+          "span": "L144",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "艺术家安纳达·普拉萨·巴各吉（Annada Prasad Bagchi, 1849—1905年）是加尔各答艺术学院的毕业生"
+        },
+        {
+          "name": "birth_death",
+          "value": "1849—1905 年。",
+          "span": "L144",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（Annada Prasad Bagchi, 1849—1905年）是加尔各答艺术学院的毕业生"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1878 年同几名学生一起成立加尔各答艺术工作室。",
+          "span": "L162",
+          "claim": "源文叙述（该行承接上页句）。",
+          "scope": "source_claim",
+          "quote": "吉同他的几名学生一起成立了加尔各答艺术工作室"
+        }
+      ]
+    },
+    {
+      "slug": "calcutta-art-studio",
+      "candidate_id": "calcutta-art-studio-institution",
+      "type": "institution",
+      "title": "加尔各答艺术工作室",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L162",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "巴各吉 1878 年与学生成立，专注廉价的广泛受欢迎的神话主题绘画；平版印刷成流行图像主要媒介。",
+      "description_zh": "加尔各答艺术工作室由巴各吉与学生于 1878 年成立，专注于廉价的广泛受欢迎的神话主题绘画作品，主题表达印度教的神和女神，极受公众欢迎；平版印刷因其画面色彩丰富，替代木版和金属雕刻成为流行图像主要的印刷媒介。",
+      "source_context": "印度商业图像工作室。",
+      "gaps": "工作室存续期源文未给。",
+      "confidence": "medium",
+      "relations_note": "创建者 annada-prasad-bagchi（创办关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "加尔各答艺术工作室",
+          "span": "L162",
+          "claim": "机构名。",
+          "scope": "entity_identity_only",
+          "quote": "吉同他的几名学生一起成立了加尔各答艺术工作室"
+        },
+        {
+          "name": "functions",
+          "value": "专注于廉价的广泛受欢迎的神话主题绘画作品，主题表达印度教的神和女神。",
+          "span": "L162",
+          "claim": "源文给出的定位。",
+          "scope": "source_claim",
+          "quote": "专注于廉价的广泛受欢迎的神话主题绘画作品，工作室的主题表达的是印度教的神和女神"
+        },
+        {
+          "name": "historical_context",
+          "value": "平版印刷因画面色彩丰富替代木版和金属雕刻，成为流行图像主要的印刷媒介。",
+          "span": "L162",
+          "claim": "媒介背景。",
+          "scope": "source_claim",
+          "quote": "平版印刷因其画面色彩丰富，已替代了木版和金属雕刻，成为流行图像主要的印刷媒介"
+        }
+      ]
+    },
+    {
+      "slug": "raja-ravi-varma",
+      "candidate_id": "raja-ravi-varma-person",
+      "type": "person",
+      "title": "拉亚·拉维·瓦尔玛",
+      "name_en": "Raja Ravi Varma",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L164",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "神话绘画最著名艺术家（1848—1906），1894 年在孟买成立 Ravi Varma 出版社，油画式石版画复制作品销售。",
+      "description_zh": "拉亚·拉维·瓦尔玛（Raja Ravi Varma, 1848—1906 年）是神话绘画最著名的艺术家，训练有素、赢得许多国内外大奖，绘画采用欧洲历史绘画惯例描绘印度教神殿中的神和女神；1894 年在孟买成立打印工作室即 Ravi Varma 出版社，将画作为大众消费品销售，用油画式石版画（油画颜色平版印刷以模仿绘画）复制作品；外国制造商偶尔付费复制其油画做广告海报。",
+      "source_context": "印度大众图像生产的关键人物。",
+      "gaps": "获奖清单源文未列。",
+      "confidence": "medium",
+      "relations_note": "创建 ravi-varma-press（创办关系记谓词缺口候选）；作品 birth-of-shakuntala。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "拉亚·拉维·瓦尔玛（Raja Ravi Varma, 1848—1906年）",
+          "span": "L164",
+          "claim": "人名。",
+          "scope": "entity_identity_only",
+          "quote": "神话绘画最著名的艺术家是拉亚·拉维·瓦尔玛（Raja Ravi Varma, 1848—1906年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1848—1906 年。",
+          "span": "L164",
+          "claim": "生卒年。",
+          "scope": "basic_fact",
+          "quote": "（Raja Ravi Varma, 1848—1906年）"
+        },
+        {
+          "name": "occupation",
+          "value": "训练有素的画家，绘画采用欧洲历史绘画的惯例描绘印度教神殿中的神和女神。",
+          "span": "L164",
+          "claim": "职业与画风。",
+          "scope": "source_claim",
+          "quote": "作为一位训练有素的画家，瓦尔玛赢得了许多国内外大奖作品，他的绘画采用欧洲历史绘画的惯例描绘印度教神殿中的神和女神"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1894 年在孟买成立 Ravi Varma 出版社，将画作为大众消费品销售；用油画式石版画复制作品；外国制造商付费复制其油画做广告海报。",
+          "span": "L164",
+          "claim": "源文叙述（源文「孟 买」间有空格，照录）。",
+          "scope": "source_claim",
+          "quote": "1894年，他在孟 买成立了打印工作室即 Ravi Varma 出版社，并将他的画作为大众消费品予以销售"
+        }
+      ]
+    },
+    {
+      "slug": "ravi-varma-press",
+      "candidate_id": "ravi-varma-press-institution",
+      "type": "institution",
+      "title": "Ravi Varma 出版社",
+      "name_en": "Ravi Varma Press",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L164",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "瓦尔玛 1894 年在孟买成立的打印工作室，以油画式石版画复制其绘画并作为大众消费品销售。",
+      "description_zh": "1894 年瓦尔玛在孟买成立打印工作室即 Ravi Varma 出版社，将他的画作为大众消费品予以销售；用油画式石版画的方式（用油画颜色进行平版印刷以模仿绘画）复制其绘画作品。",
+      "source_context": "印度大众印刷企业。",
+      "gaps": "印刷产量与经营细节源文未给。",
+      "confidence": "medium",
+      "relations_note": "创建者 raja-ravi-varma（创办关系记谓词缺口候选）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "Ravi Varma 出版社",
+          "span": "L164",
+          "claim": "机构名。",
+          "scope": "entity_identity_only",
+          "quote": "打印工作室即 Ravi Varma 出版社"
+        },
+        {
+          "name": "founding_year",
+          "value": "1894 年（孟买）。",
+          "span": "L164",
+          "claim": "创办年份。",
+          "scope": "basic_fact",
+          "quote": "1894年，他在孟 买成立了打印工作室即 Ravi Varma 出版社"
+        },
+        {
+          "name": "functions",
+          "value": "将画作为大众消费品销售；用油画式石版画的方式复制绘画作品（用油画颜色进行平版印刷以模仿绘画）。",
+          "span": "L164",
+          "claim": "源文给出的经营方式。",
+          "scope": "source_claim",
+          "quote": "他用油画式石版画的方式复制他的绘画作品，这种方式是用油画颜色进行平版印刷以模仿绘画"
+        }
+      ]
+    },
+    {
+      "slug": "birth-of-shakuntala",
+      "candidate_id": "birth-of-shakuntala-work",
+      "type": "work",
+      "title": "《沙坤塔拉的诞生》",
+      "name_en": "Birth of Shakuntala",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L164",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "瓦尔玛约 1900 年绘画，人物来自《摩诃婆罗多》；海报版增加梅林牌婴儿食品箱、奶瓶、奶牛与门帘框架。",
+      "description_zh": "瓦尔玛的绘画《沙坤塔拉的诞生》（Birth of Shakuntala）约 1900 年，女性人物形象来自印度史诗《摩诃婆罗多》；海报版中瓦尔玛增加了一箱包装好的梅林牌婴儿食品、两个奶瓶，在沙坤塔拉妈妈的后面画了一头奶牛，并增加门帘框架凸显人物形象；其绘画还被复制到商业日历上形成固定广告格式。",
+      "source_context": "印度神话图像广告化的标志性案例。",
+      "gaps": "梅林牌婴儿食品厂商与瓦尔玛的合作细节源文未展开。",
+      "confidence": "medium",
+      "relations_note": "作者 raja-ravi-varma（创作关系候选）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《沙坤塔拉的诞生》（Birth of Shakuntala）",
+          "span": "L164",
+          "claim": "题名。",
+          "scope": "entity_identity_only",
+          "quote": "《沙坤塔拉的诞生》（Birth of Shakuntala）"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "女性人物形象来自印度史诗《摩诃婆罗多》（Mahabharata）。",
+          "span": "L164",
+          "claim": "题材。",
+          "scope": "source_claim",
+          "quote": "这幅作品中的女性人物形象来自于印度史诗《摩诃婆罗多》（Mahabharata）"
+        },
+        {
+          "name": "design_analysis",
+          "value": "海报版增加一箱梅林牌婴儿食品、两个奶瓶、沙坤塔拉妈妈后面的一头奶牛与门帘框架；其绘画复制到商业日历上已成固定广告格式。",
+          "span": "L185",
+          "claim": "源文给出的广告改造（该行承接上页句）。",
+          "scope": "source_claim",
+          "quote": "妈的后面还画了一头奶牛，并增加了门帘框架去凸显人物形象（图16.08）。比应用在海报上更甚的是，将瓦尔玛的绘画作品复制到商业日历上，并已形成了这种形式的广告的固定格式"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "图 16.07: 拉亚·拉维·瓦尔玛，《沙坤塔拉的诞生》，绘画，约 1900 年。",
+          "span": "L170",
+          "claim": "图注。",
+          "scope": "entity_identity_only",
+          "quote": "图 16.07: 拉亚·拉维·瓦尔玛，《沙坤塔拉的诞生》，绘画，约 1900 年。"
+        }
+      ]
+    },
+    {
+      "slug": "delhi-sketchbook",
+      "candidate_id": "delhi-sketchbook-publication",
+      "type": "publication",
+      "title": "《德里速写集》",
+      "name_en": "Delhi Sketchbook",
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L139",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "模仿英国木偶戏的幽默杂志之一，封面和插图视觉风格参照伦敦模式，强化英国殖民政策。",
+      "description_zh": "面向印度读者的幽默杂志如《德里速写集》（Delhi Sketchbook）、《印度潘趣》《印度喧闹》模仿英国木偶戏；封面和插图的视觉风格参照伦敦模式，漫画色彩强化英国殖民政策，不断批评诋毁印度文化、政治甚至人体特性。",
+      "source_context": "殖民讽刺出版物。",
+      "gaps": "刊期与出版方源文未给。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《德里速写集》（Delhi Sketchbook）",
+          "span": "L139",
+          "claim": "题名。",
+          "scope": "entity_identity_only",
+          "quote": "《德里速写集》（Delhi Sketchbook）（图16.05）"
+        },
+        {
+          "name": "visual_features",
+          "value": "封面和插图的视觉风格参照伦敦模式，漫画色彩强化英国殖民政策并批评诋毁印度文化、政治、人体特性。",
+          "span": "L139",
+          "claim": "风格描述。",
+          "scope": "source_claim",
+          "quote": "它们的封面和插图的视觉风格都是参照伦敦模式，这些出版物表现的漫画色彩都是在强化英国的殖民政策，不断地批评和诋毁印度文化、政治，甚至人体特性"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "图 16.05: 德里速写集, 1850—1854 年。",
+          "span": "L149",
+          "claim": "图注。",
+          "scope": "entity_identity_only",
+          "quote": "图 16.05: 德里速写集, 1850—1854 年。"
+        }
+      ]
+    },
+    {
+      "slug": "basantak",
+      "candidate_id": "basantak-publication",
+      "type": "publication",
+      "title": "Basantak",
+      "name_en": null,
+      "doc_id": "world-design-history-ch16",
+      "chapter_id": "ch16",
+      "citation": "《世界设计史》第16章，L139",
+      "location": "第16章，`## 出版和广告`",
+      "sentence_summary": "印度版本的木偶戏出版物之一（与印地木偶、奥德木偶并列），以幽默反击英国侮辱性殖民论调。",
+      "description_zh": "为回应模仿英国木偶戏的殖民讽刺出版物，出现了几部印度版本的木偶戏：印地木偶、奥德木偶和 Basantak，以幽默反击英国人侮辱性的殖民论调。",
+      "source_context": "殖民地本土反讽出版物。",
+      "gaps": "Basantak 的中文译名源文未给；其余两种未建卡。",
+      "confidence": "medium",
+      "relations_note": "无正式关系候选。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Basantak（与印地木偶、奥德木偶并列）",
+          "span": "L139",
+          "claim": "题名（源文无中文译名）。",
+          "scope": "entity_identity_only",
+          "quote": "印地木偶、奥德木偶和Basantak"
+        },
+        {
+          "name": "impact",
+          "value": "以幽默来反击英国人侮辱性的殖民论调。",
+          "span": "L139",
+          "claim": "出版意图。",
+          "scope": "source_claim",
+          "quote": "以幽默来反击英国人侮辱性的殖民论调"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "图 16.06: Basantak, 插图, 1874 年。",
+          "span": "L157",
+          "claim": "图注。",
+          "scope": "entity_identity_only",
+          "quote": "图 16.06: Basantak, 插图, 1874 年。"
+        }
+      ]
+    }
+  ]
+}

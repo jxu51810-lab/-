@@ -1,0 +1,2022 @@
+{
+  "batch": "2026-12-07-ch14",
+  "count": 252,
+  "cards": [
+    {
+      "candidate_id": "settler-colony-distinction-term",
+      "slug": "settler-colony-distinction",
+      "type": "term",
+      "ku_id": "units/terms/settler-colony-distinction",
+      "card": "knowledge/units/terms/settler-colony-distinction.md",
+      "evidence": "knowledge/evidence/terms/settler-colony-distinction.md"
+    },
+    {
+      "candidate_id": "jean-talon-person",
+      "slug": "jean-talon",
+      "type": "person",
+      "ku_id": "units/persons/jean-talon",
+      "card": "knowledge/units/persons/jean-talon.md",
+      "evidence": "knowledge/evidence/persons/jean-talon.md"
+    },
+    {
+      "candidate_id": "forges-st-maurice-institution",
+      "slug": "forges-st-maurice",
+      "type": "institution",
+      "ku_id": "units/institutions/forges-st-maurice",
+      "card": "knowledge/units/institutions/forges-st-maurice.md",
+      "evidence": "knowledge/evidence/institutions/forges-st-maurice.md"
+    },
+    {
+      "candidate_id": "canada-indigenous-crafts-culture",
+      "slug": "canada-indigenous-crafts",
+      "type": "culture",
+      "ku_id": "units/cultures/canada-indigenous-crafts",
+      "card": "knowledge/units/cultures/canada-indigenous-crafts.md",
+      "evidence": "knowledge/evidence/cultures/canada-indigenous-crafts.md"
+    },
+    {
+      "candidate_id": "french-and-indian-war-event",
+      "slug": "french-and-indian-war",
+      "type": "event",
+      "ku_id": "units/events/french-and-indian-war",
+      "card": "knowledge/units/events/french-and-indian-war.md",
+      "evidence": "knowledge/evidence/events/french-and-indian-war.md"
+    },
+    {
+      "candidate_id": "canadian-confederation-event",
+      "slug": "canadian-confederation",
+      "type": "event",
+      "ku_id": "units/events/canadian-confederation",
+      "card": "knowledge/units/events/canadian-confederation.md",
+      "evidence": "knowledge/evidence/events/canadian-confederation.md"
+    },
+    {
+      "candidate_id": "canadian-wooden-shipbuilding-term",
+      "slug": "canadian-wooden-shipbuilding",
+      "type": "term",
+      "ku_id": "units/terms/canadian-wooden-shipbuilding",
+      "card": "knowledge/units/terms/canadian-wooden-shipbuilding.md",
+      "evidence": "knowledge/evidence/terms/canadian-wooden-shipbuilding.md"
+    },
+    {
+      "candidate_id": "canadian-pacific-railway-institution",
+      "slug": "canadian-pacific-railway",
+      "type": "institution",
+      "ku_id": "units/institutions/canadian-pacific-railway",
+      "card": "knowledge/units/institutions/canadian-pacific-railway.md",
+      "evidence": "knowledge/evidence/institutions/canadian-pacific-railway.md"
+    },
+    {
+      "candidate_id": "canadian-national-railways-institution",
+      "slug": "canadian-national-railways",
+      "type": "institution",
+      "ku_id": "units/institutions/canadian-national-railways",
+      "card": "knowledge/units/institutions/canadian-national-railways.md",
+      "evidence": "knowledge/evidence/institutions/canadian-national-railways.md"
+    },
+    {
+      "candidate_id": "great-western-railway-institution",
+      "slug": "great-western-railway",
+      "type": "institution",
+      "ku_id": "units/institutions/great-western-railway",
+      "card": "knowledge/units/institutions/great-western-railway.md",
+      "evidence": "knowledge/evidence/institutions/great-western-railway.md"
+    },
+    {
+      "candidate_id": "james-goode-person",
+      "slug": "james-goode",
+      "type": "person",
+      "ku_id": "units/persons/james-goode",
+      "card": "knowledge/units/persons/james-goode.md",
+      "evidence": "knowledge/evidence/persons/james-goode.md"
+    },
+    {
+      "candidate_id": "w-a-robinson-person",
+      "slug": "w-a-robinson",
+      "type": "person",
+      "ku_id": "units/persons/w-a-robinson",
+      "card": "knowledge/units/persons/w-a-robinson.md",
+      "evidence": "knowledge/evidence/persons/w-a-robinson.md"
+    },
+    {
+      "candidate_id": "james-crossen-person",
+      "slug": "james-crossen",
+      "type": "person",
+      "ku_id": "units/persons/james-crossen",
+      "card": "knowledge/units/persons/james-crossen.md",
+      "evidence": "knowledge/evidence/persons/james-crossen.md"
+    },
+    {
+      "candidate_id": "cobourg-car-works-institution",
+      "slug": "cobourg-car-works",
+      "type": "institution",
+      "ku_id": "units/institutions/cobourg-car-works",
+      "card": "knowledge/units/institutions/cobourg-car-works.md",
+      "evidence": "knowledge/evidence/institutions/cobourg-car-works.md"
+    },
+    {
+      "candidate_id": "pullman-palace-car-company-institution",
+      "slug": "pullman-palace-car-company",
+      "type": "institution",
+      "ku_id": "units/institutions/pullman-palace-car-company",
+      "card": "knowledge/units/institutions/pullman-palace-car-company.md",
+      "evidence": "knowledge/evidence/institutions/pullman-palace-car-company.md"
+    },
+    {
+      "candidate_id": "henry-ruttan-person",
+      "slug": "henry-ruttan",
+      "type": "person",
+      "ku_id": "units/persons/henry-ruttan",
+      "card": "knowledge/units/persons/henry-ruttan.md",
+      "evidence": "knowledge/evidence/persons/henry-ruttan.md"
+    },
+    {
+      "candidate_id": "rotary-snowplow-term",
+      "slug": "rotary-snowplow",
+      "type": "term",
+      "ku_id": "units/terms/rotary-snowplow",
+      "card": "knowledge/units/terms/rotary-snowplow.md",
+      "evidence": "knowledge/evidence/terms/rotary-snowplow.md"
+    },
+    {
+      "candidate_id": "leslie-brothers-institution",
+      "slug": "leslie-brothers",
+      "type": "institution",
+      "ku_id": "units/institutions/leslie-brothers",
+      "card": "knowledge/units/institutions/leslie-brothers.md",
+      "evidence": "knowledge/evidence/institutions/leslie-brothers.md"
+    },
+    {
+      "candidate_id": "john-a-macdonald-person",
+      "slug": "john-a-macdonald",
+      "type": "person",
+      "ku_id": "units/persons/john-a-macdonald",
+      "card": "knowledge/units/persons/john-a-macdonald.md",
+      "evidence": "knowledge/evidence/persons/john-a-macdonald.md"
+    },
+    {
+      "candidate_id": "wilfrid-laurier-person",
+      "slug": "wilfrid-laurier",
+      "type": "person",
+      "ku_id": "units/persons/wilfrid-laurier",
+      "card": "knowledge/units/persons/wilfrid-laurier.md",
+      "evidence": "knowledge/evidence/persons/wilfrid-laurier.md"
+    },
+    {
+      "candidate_id": "massey-company-institution",
+      "slug": "massey-company",
+      "type": "institution",
+      "ku_id": "units/institutions/massey-company",
+      "card": "knowledge/units/institutions/massey-company.md",
+      "evidence": "knowledge/evidence/institutions/massey-company.md"
+    },
+    {
+      "candidate_id": "massey-harris-institution",
+      "slug": "massey-harris",
+      "type": "institution",
+      "ku_id": "units/institutions/massey-harris",
+      "card": "knowledge/units/institutions/massey-harris.md",
+      "evidence": "knowledge/evidence/institutions/massey-harris.md"
+    },
+    {
+      "candidate_id": "harris-open-tie-binder-work",
+      "slug": "harris-open-tie-binder",
+      "type": "work",
+      "ku_id": "units/works/harris-open-tie-binder",
+      "card": "knowledge/units/works/harris-open-tie-binder.md",
+      "evidence": "knowledge/evidence/works/harris-open-tie-binder.md"
+    },
+    {
+      "candidate_id": "paterson-wisner-institution",
+      "slug": "paterson-wisner",
+      "type": "institution",
+      "ku_id": "units/institutions/paterson-wisner",
+      "card": "knowledge/units/institutions/paterson-wisner.md",
+      "evidence": "knowledge/evidence/institutions/paterson-wisner.md"
+    },
+    {
+      "candidate_id": "samuel-mayfield-person",
+      "slug": "samuel-mayfield",
+      "type": "person",
+      "ku_id": "units/persons/samuel-mayfield",
+      "card": "knowledge/units/persons/samuel-mayfield.md",
+      "evidence": "knowledge/evidence/persons/samuel-mayfield.md"
+    },
+    {
+      "candidate_id": "edgar-manufacturing-company-institution",
+      "slug": "edgar-manufacturing-company",
+      "type": "institution",
+      "ku_id": "units/institutions/edgar-manufacturing-company",
+      "card": "knowledge/units/institutions/edgar-manufacturing-company.md",
+      "evidence": "knowledge/evidence/institutions/edgar-manufacturing-company.md"
+    },
+    {
+      "candidate_id": "canadian-cycle-and-motor-company-institution",
+      "slug": "canadian-cycle-and-motor-company",
+      "type": "institution",
+      "ku_id": "units/institutions/canadian-cycle-and-motor-company",
+      "card": "knowledge/units/institutions/canadian-cycle-and-motor-company.md",
+      "evidence": "knowledge/evidence/institutions/canadian-cycle-and-motor-company.md"
+    },
+    {
+      "candidate_id": "russell-motor-car-company-institution",
+      "slug": "russell-motor-car-company",
+      "type": "institution",
+      "ku_id": "units/institutions/russell-motor-car-company",
+      "card": "knowledge/units/institutions/russell-motor-car-company.md",
+      "evidence": "knowledge/evidence/institutions/russell-motor-car-company.md"
+    },
+    {
+      "candidate_id": "john-forbes-person",
+      "slug": "john-forbes",
+      "type": "person",
+      "ku_id": "units/persons/john-forbes",
+      "card": "knowledge/units/persons/john-forbes.md",
+      "evidence": "knowledge/evidence/persons/john-forbes.md"
+    },
+    {
+      "candidate_id": "rm-wanzer-person",
+      "slug": "rm-wanzer",
+      "type": "person",
+      "ku_id": "units/persons/rm-wanzer",
+      "card": "knowledge/units/persons/rm-wanzer.md",
+      "evidence": "knowledge/evidence/persons/rm-wanzer.md"
+    },
+    {
+      "candidate_id": "wanzer-lamp-work",
+      "slug": "wanzer-lamp",
+      "type": "work",
+      "ku_id": "units/works/wanzer-lamp",
+      "card": "knowledge/units/works/wanzer-lamp.md",
+      "evidence": "knowledge/evidence/works/wanzer-lamp.md"
+    },
+    {
+      "candidate_id": "wanzer-sewing-machine-work",
+      "slug": "wanzer-sewing-machine",
+      "type": "work",
+      "ku_id": "units/works/wanzer-sewing-machine",
+      "card": "knowledge/units/works/wanzer-sewing-machine.md",
+      "evidence": "knowledge/evidence/works/wanzer-sewing-machine.md"
+    },
+    {
+      "candidate_id": "canadian-national-exhibition-institution",
+      "slug": "canadian-national-exhibition",
+      "type": "institution",
+      "ku_id": "units/institutions/canadian-national-exhibition",
+      "card": "knowledge/units/institutions/canadian-national-exhibition.md",
+      "evidence": "knowledge/evidence/institutions/canadian-national-exhibition.md"
+    },
+    {
+      "candidate_id": "toronto-industrial-exhibition-prize-list-work",
+      "slug": "toronto-industrial-exhibition-prize-list",
+      "type": "work",
+      "ku_id": "units/works/toronto-industrial-exhibition-prize-list",
+      "card": "knowledge/units/works/toronto-industrial-exhibition-prize-list.md",
+      "evidence": "knowledge/evidence/works/toronto-industrial-exhibition-prize-list.md"
+    },
+    {
+      "candidate_id": "halifax-gazette-publication",
+      "slug": "halifax-gazette",
+      "type": "publication",
+      "ku_id": "units/publications/halifax-gazette",
+      "card": "knowledge/units/publications/halifax-gazette.md",
+      "evidence": "knowledge/evidence/publications/halifax-gazette.md"
+    },
+    {
+      "candidate_id": "quebec-gazette-publication",
+      "slug": "quebec-gazette",
+      "type": "publication",
+      "ku_id": "units/publications/quebec-gazette",
+      "card": "knowledge/units/publications/quebec-gazette.md",
+      "evidence": "knowledge/evidence/publications/quebec-gazette.md"
+    },
+    {
+      "candidate_id": "gazette-du-commerce-et-litterature-publication",
+      "slug": "gazette-du-commerce-et-litterature",
+      "type": "publication",
+      "ku_id": "units/publications/gazette-du-commerce-et-litterature",
+      "card": "knowledge/units/publications/gazette-du-commerce-et-litterature.md",
+      "evidence": "knowledge/evidence/publications/gazette-du-commerce-et-litterature.md"
+    },
+    {
+      "candidate_id": "nova-scotia-magazine-publication",
+      "slug": "nova-scotia-magazine",
+      "type": "publication",
+      "ku_id": "units/publications/nova-scotia-magazine",
+      "card": "knowledge/units/publications/nova-scotia-magazine.md",
+      "evidence": "knowledge/evidence/publications/nova-scotia-magazine.md"
+    },
+    {
+      "candidate_id": "quebec-magazine-1792-publication",
+      "slug": "quebec-magazine-1792",
+      "type": "publication",
+      "ku_id": "units/publications/quebec-magazine-1792",
+      "card": "knowledge/units/publications/quebec-magazine-1792.md",
+      "evidence": "knowledge/evidence/publications/quebec-magazine-1792.md"
+    },
+    {
+      "candidate_id": "cree-syllabic-hymn-book-publication",
+      "slug": "cree-syllabic-hymn-book",
+      "type": "publication",
+      "ku_id": "units/publications/cree-syllabic-hymn-book",
+      "card": "knowledge/units/publications/cree-syllabic-hymn-book.md",
+      "evidence": "knowledge/evidence/publications/cree-syllabic-hymn-book.md"
+    },
+    {
+      "candidate_id": "james-evans-person",
+      "slug": "james-evans",
+      "type": "person",
+      "ku_id": "units/persons/james-evans",
+      "card": "knowledge/units/persons/james-evans.md",
+      "evidence": "knowledge/evidence/persons/james-evans.md"
+    },
+    {
+      "candidate_id": "montreal-type-foundry-institution",
+      "slug": "montreal-type-foundry",
+      "type": "institution",
+      "ku_id": "units/institutions/montreal-type-foundry",
+      "card": "knowledge/units/institutions/montreal-type-foundry.md",
+      "evidence": "knowledge/evidence/institutions/montreal-type-foundry.md"
+    },
+    {
+      "candidate_id": "toronto-type-foundry-institution",
+      "slug": "toronto-type-foundry",
+      "type": "institution",
+      "ku_id": "units/institutions/toronto-type-foundry",
+      "card": "knowledge/units/institutions/toronto-type-foundry.md",
+      "evidence": "knowledge/evidence/institutions/toronto-type-foundry.md"
+    },
+    {
+      "candidate_id": "cartier-typeface-work",
+      "slug": "cartier-typeface",
+      "type": "work",
+      "ku_id": "units/works/cartier-typeface",
+      "card": "knowledge/units/works/cartier-typeface.md",
+      "evidence": "knowledge/evidence/works/cartier-typeface.md"
+    },
+    {
+      "candidate_id": "westman-and-baker-institution",
+      "slug": "westman-and-baker",
+      "type": "institution",
+      "ku_id": "units/institutions/westman-and-baker",
+      "card": "knowledge/units/institutions/westman-and-baker.md",
+      "evidence": "knowledge/evidence/institutions/westman-and-baker.md"
+    },
+    {
+      "candidate_id": "john-allanson-person",
+      "slug": "john-allanson",
+      "type": "person",
+      "ku_id": "units/persons/john-allanson",
+      "card": "knowledge/units/persons/john-allanson.md",
+      "evidence": "knowledge/evidence/persons/john-allanson.md"
+    },
+    {
+      "candidate_id": "anglo-american-magazine-publication",
+      "slug": "anglo-american-magazine",
+      "type": "publication",
+      "ku_id": "units/publications/anglo-american-magazine",
+      "card": "knowledge/units/publications/anglo-american-magazine.md",
+      "evidence": "knowledge/evidence/publications/anglo-american-magazine.md"
+    },
+    {
+      "candidate_id": "frederick-brigden-sr-person",
+      "slug": "frederick-brigden-sr",
+      "type": "person",
+      "ku_id": "units/persons/frederick-brigden-sr",
+      "card": "knowledge/units/persons/frederick-brigden-sr.md",
+      "evidence": "knowledge/evidence/persons/frederick-brigden-sr.md"
+    },
+    {
+      "candidate_id": "toronto-engraving-company-institution",
+      "slug": "toronto-engraving-company",
+      "type": "institution",
+      "ku_id": "units/institutions/toronto-engraving-company",
+      "card": "knowledge/units/institutions/toronto-engraving-company.md",
+      "evidence": "knowledge/evidence/institutions/toronto-engraving-company.md"
+    },
+    {
+      "candidate_id": "picturesque-canada-publication",
+      "slug": "picturesque-canada",
+      "type": "publication",
+      "ku_id": "units/publications/picturesque-canada",
+      "card": "knowledge/units/publications/picturesque-canada.md",
+      "evidence": "knowledge/evidence/publications/picturesque-canada.md"
+    },
+    {
+      "candidate_id": "lucius-richard-obrien-person",
+      "slug": "lucius-richard-obrien",
+      "type": "person",
+      "ku_id": "units/persons/lucius-richard-obrien",
+      "card": "knowledge/units/persons/lucius-richard-obrien.md",
+      "evidence": "knowledge/evidence/persons/lucius-richard-obrien.md"
+    },
+    {
+      "candidate_id": "toronto-lithographing-company-institution",
+      "slug": "toronto-lithographing-company",
+      "type": "institution",
+      "ku_id": "units/institutions/toronto-lithographing-company",
+      "card": "knowledge/units/institutions/toronto-lithographing-company.md",
+      "evidence": "knowledge/evidence/institutions/toronto-lithographing-company.md"
+    },
+    {
+      "candidate_id": "w-d-blatchly-person",
+      "slug": "w-d-blatchly",
+      "type": "person",
+      "ku_id": "units/persons/w-d-blatchly",
+      "card": "knowledge/units/persons/w-d-blatchly.md",
+      "evidence": "knowledge/evidence/persons/w-d-blatchly.md"
+    },
+    {
+      "candidate_id": "jd-kelly-person",
+      "slug": "jd-kelly",
+      "type": "person",
+      "ku_id": "units/persons/jd-kelly",
+      "card": "knowledge/units/persons/jd-kelly.md",
+      "evidence": "knowledge/evidence/persons/jd-kelly.md"
+    },
+    {
+      "candidate_id": "cw-jefferys-person",
+      "slug": "cw-jefferys",
+      "type": "person",
+      "ku_id": "units/persons/cw-jefferys",
+      "card": "knowledge/units/persons/cw-jefferys.md",
+      "evidence": "knowledge/evidence/persons/cw-jefferys.md"
+    },
+    {
+      "candidate_id": "jeh-mcdonald-person",
+      "slug": "jeh-mcdonald",
+      "type": "person",
+      "ku_id": "units/persons/jeh-mcdonald",
+      "card": "knowledge/units/persons/jeh-mcdonald.md",
+      "evidence": "knowledge/evidence/persons/jeh-mcdonald.md"
+    },
+    {
+      "candidate_id": "georges-edouard-desbarats-person",
+      "slug": "georges-edouard-desbarats",
+      "type": "person",
+      "ku_id": "units/persons/georges-edouard-desbarats",
+      "card": "knowledge/units/persons/georges-edouard-desbarats.md",
+      "evidence": "knowledge/evidence/persons/georges-edouard-desbarats.md"
+    },
+    {
+      "candidate_id": "william-leggo-person",
+      "slug": "william-leggo",
+      "type": "person",
+      "ku_id": "units/persons/william-leggo",
+      "card": "knowledge/units/persons/william-leggo.md",
+      "evidence": "knowledge/evidence/persons/william-leggo.md"
+    },
+    {
+      "candidate_id": "canadian-illustrated-news-publication",
+      "slug": "canadian-illustrated-news",
+      "type": "publication",
+      "ku_id": "units/publications/canadian-illustrated-news",
+      "card": "knowledge/units/publications/canadian-illustrated-news.md",
+      "evidence": "knowledge/evidence/publications/canadian-illustrated-news.md"
+    },
+    {
+      "candidate_id": "l-opinion-publique-publication",
+      "slug": "l-opinion-publique",
+      "type": "publication",
+      "ku_id": "units/publications/l-opinion-publique",
+      "card": "knowledge/units/publications/l-opinion-publique.md",
+      "evidence": "knowledge/evidence/publications/l-opinion-publique.md"
+    },
+    {
+      "candidate_id": "henri-julien-person",
+      "slug": "henri-julien",
+      "type": "person",
+      "ku_id": "units/persons/henri-julien",
+      "card": "knowledge/units/persons/henri-julien.md",
+      "evidence": "knowledge/evidence/persons/henri-julien.md"
+    },
+    {
+      "candidate_id": "dominion-illustrated-publication",
+      "slug": "dominion-illustrated",
+      "type": "publication",
+      "ku_id": "units/publications/dominion-illustrated",
+      "card": "knowledge/units/publications/dominion-illustrated.md",
+      "evidence": "knowledge/evidence/publications/dominion-illustrated.md"
+    },
+    {
+      "candidate_id": "john-bengough-person",
+      "slug": "john-bengough",
+      "type": "person",
+      "ku_id": "units/persons/john-bengough",
+      "card": "knowledge/units/persons/john-bengough.md",
+      "evidence": "knowledge/evidence/persons/john-bengough.md"
+    },
+    {
+      "candidate_id": "grip-publication",
+      "slug": "grip",
+      "type": "publication",
+      "ku_id": "units/publications/grip",
+      "card": "knowledge/units/publications/grip.md",
+      "evidence": "knowledge/evidence/publications/grip.md"
+    },
+    {
+      "candidate_id": "grip-ltd-institution",
+      "slug": "grip-ltd",
+      "type": "institution",
+      "ku_id": "units/institutions/grip-ltd",
+      "card": "knowledge/units/institutions/grip-ltd.md",
+      "evidence": "knowledge/evidence/institutions/grip-ltd.md"
+    },
+    {
+      "candidate_id": "toronto-art-students-league-institution",
+      "slug": "toronto-art-students-league",
+      "type": "institution",
+      "ku_id": "units/institutions/toronto-art-students-league",
+      "card": "knowledge/units/institutions/toronto-art-students-league.md",
+      "evidence": "knowledge/evidence/institutions/toronto-art-students-league.md"
+    },
+    {
+      "candidate_id": "a-h-howard-person",
+      "slug": "a-h-howard",
+      "type": "person",
+      "ku_id": "units/persons/a-h-howard",
+      "card": "knowledge/units/persons/a-h-howard.md",
+      "evidence": "knowledge/evidence/persons/a-h-howard.md"
+    },
+    {
+      "candidate_id": "robert-weir-crouch-person",
+      "slug": "robert-weir-crouch",
+      "type": "person",
+      "ku_id": "units/persons/robert-weir-crouch",
+      "card": "knowledge/units/persons/robert-weir-crouch.md",
+      "evidence": "knowledge/evidence/persons/robert-weir-crouch.md"
+    },
+    {
+      "candidate_id": "frederick-sproston-challener-person",
+      "slug": "frederick-sproston-challener",
+      "type": "person",
+      "ku_id": "units/persons/frederick-sproston-challener",
+      "card": "knowledge/units/persons/frederick-sproston-challener.md",
+      "evidence": "knowledge/evidence/persons/frederick-sproston-challener.md"
+    },
+    {
+      "candidate_id": "arthur-henry-hider-person",
+      "slug": "arthur-henry-hider",
+      "type": "person",
+      "ku_id": "units/persons/arthur-henry-hider",
+      "card": "knowledge/units/persons/arthur-henry-hider.md",
+      "evidence": "knowledge/evidence/persons/arthur-henry-hider.md"
+    },
+    {
+      "candidate_id": "anson-mckim-person",
+      "slug": "anson-mckim",
+      "type": "person",
+      "ku_id": "units/persons/anson-mckim",
+      "card": "knowledge/units/persons/anson-mckim.md",
+      "evidence": "knowledge/evidence/persons/anson-mckim.md"
+    },
+    {
+      "candidate_id": "a-mckim-company-institution",
+      "slug": "a-mckim-company",
+      "type": "institution",
+      "ku_id": "units/institutions/a-mckim-company",
+      "card": "knowledge/units/institutions/a-mckim-company.md",
+      "evidence": "knowledge/evidence/institutions/a-mckim-company.md"
+    },
+    {
+      "candidate_id": "william-cornelius-van-horne-person",
+      "slug": "william-cornelius-van-horne",
+      "type": "person",
+      "ku_id": "units/persons/william-cornelius-van-horne",
+      "card": "knowledge/units/persons/william-cornelius-van-horne.md",
+      "evidence": "knowledge/evidence/persons/william-cornelius-van-horne.md"
+    },
+    {
+      "candidate_id": "chateau-frontenac-institution",
+      "slug": "chateau-frontenac",
+      "type": "institution",
+      "ku_id": "units/institutions/chateau-frontenac",
+      "card": "knowledge/units/institutions/chateau-frontenac.md",
+      "evidence": "knowledge/evidence/institutions/chateau-frontenac.md"
+    },
+    {
+      "candidate_id": "banff-springs-hotel-institution",
+      "slug": "banff-springs-hotel",
+      "type": "institution",
+      "ku_id": "units/institutions/banff-springs-hotel",
+      "card": "knowledge/units/institutions/banff-springs-hotel.md",
+      "evidence": "knowledge/evidence/institutions/banff-springs-hotel.md"
+    },
+    {
+      "candidate_id": "new-highway-east-publication",
+      "slug": "new-highway-east",
+      "type": "publication",
+      "ku_id": "units/publications/new-highway-east",
+      "card": "knowledge/units/publications/new-highway-east.md",
+      "evidence": "knowledge/evidence/publications/new-highway-east.md"
+    },
+    {
+      "candidate_id": "william-notman-and-son-institution",
+      "slug": "william-notman-and-son",
+      "type": "institution",
+      "ku_id": "units/institutions/william-notman-and-son",
+      "card": "knowledge/units/institutions/william-notman-and-son.md",
+      "evidence": "knowledge/evidence/institutions/william-notman-and-son.md"
+    },
+    {
+      "candidate_id": "david-mcnicholl-person",
+      "slug": "david-mcnicholl",
+      "type": "person",
+      "ku_id": "units/persons/david-mcnicholl",
+      "card": "knowledge/units/persons/david-mcnicholl.md",
+      "evidence": "knowledge/evidence/persons/david-mcnicholl.md"
+    },
+    {
+      "candidate_id": "george-ham-person",
+      "slug": "george-ham",
+      "type": "person",
+      "ku_id": "units/persons/george-ham",
+      "card": "knowledge/units/persons/george-ham.md",
+      "evidence": "knowledge/evidence/persons/george-ham.md"
+    },
+    {
+      "candidate_id": "australian-federation-event",
+      "slug": "australian-federation",
+      "type": "event",
+      "ku_id": "units/events/australian-federation",
+      "card": "knowledge/units/events/australian-federation.md",
+      "evidence": "knowledge/evidence/events/australian-federation.md"
+    },
+    {
+      "candidate_id": "australian-manufacturing-chambers-institution",
+      "slug": "australian-manufacturing-chambers",
+      "type": "institution",
+      "ku_id": "units/institutions/australian-manufacturing-chambers",
+      "card": "knowledge/units/institutions/australian-manufacturing-chambers.md",
+      "evidence": "knowledge/evidence/institutions/australian-manufacturing-chambers.md"
+    },
+    {
+      "candidate_id": "charles-hoskins-person",
+      "slug": "charles-hoskins",
+      "type": "person",
+      "ku_id": "units/persons/charles-hoskins",
+      "card": "knowledge/units/persons/charles-hoskins.md",
+      "evidence": "knowledge/evidence/persons/charles-hoskins.md"
+    },
+    {
+      "candidate_id": "australian-aboriginal-crafts-culture",
+      "slug": "australian-aboriginal-crafts",
+      "type": "culture",
+      "ku_id": "units/cultures/australian-aboriginal-crafts",
+      "card": "knowledge/units/cultures/australian-aboriginal-crafts.md",
+      "evidence": "knowledge/evidence/cultures/australian-aboriginal-crafts.md"
+    },
+    {
+      "candidate_id": "boomerang-term",
+      "slug": "boomerang",
+      "type": "term",
+      "ku_id": "units/terms/boomerang",
+      "card": "knowledge/units/terms/boomerang.md",
+      "evidence": "knowledge/evidence/terms/boomerang.md"
+    },
+    {
+      "candidate_id": "thomas-livingstone-mitchell-person",
+      "slug": "thomas-livingstone-mitchell",
+      "type": "person",
+      "ku_id": "units/persons/thomas-livingstone-mitchell",
+      "card": "knowledge/units/persons/thomas-livingstone-mitchell.md",
+      "evidence": "knowledge/evidence/persons/thomas-livingstone-mitchell.md"
+    },
+    {
+      "candidate_id": "wheat-stripper-work",
+      "slug": "wheat-stripper",
+      "type": "work",
+      "ku_id": "units/works/wheat-stripper",
+      "card": "knowledge/units/works/wheat-stripper.md",
+      "evidence": "knowledge/evidence/works/wheat-stripper.md"
+    },
+    {
+      "candidate_id": "john-ridley-person",
+      "slug": "john-ridley",
+      "type": "person",
+      "ku_id": "units/persons/john-ridley",
+      "card": "knowledge/units/persons/john-ridley.md",
+      "evidence": "knowledge/evidence/persons/john-ridley.md"
+    },
+    {
+      "candidate_id": "coolgardie-safe-work",
+      "slug": "coolgardie-safe",
+      "type": "work",
+      "ku_id": "units/works/coolgardie-safe",
+      "card": "knowledge/units/works/coolgardie-safe.md",
+      "evidence": "knowledge/evidence/works/coolgardie-safe.md"
+    },
+    {
+      "candidate_id": "ap-mccormick-person",
+      "slug": "ap-mccormick",
+      "type": "person",
+      "ku_id": "units/persons/ap-mccormick",
+      "card": "knowledge/units/persons/ap-mccormick.md",
+      "evidence": "knowledge/evidence/persons/ap-mccormick.md"
+    },
+    {
+      "candidate_id": "james-harrison-person",
+      "slug": "james-harrison",
+      "type": "person",
+      "ku_id": "units/persons/james-harrison",
+      "card": "knowledge/units/persons/james-harrison.md",
+      "evidence": "knowledge/evidence/persons/james-harrison.md"
+    },
+    {
+      "candidate_id": "frederick-york-wolseley-person",
+      "slug": "frederick-york-wolseley",
+      "type": "person",
+      "ku_id": "units/persons/frederick-york-wolseley",
+      "card": "knowledge/units/persons/frederick-york-wolseley.md",
+      "evidence": "knowledge/evidence/persons/frederick-york-wolseley.md"
+    },
+    {
+      "candidate_id": "wolseley-shearing-machine-co-institution",
+      "slug": "wolseley-shearing-machine-co",
+      "type": "institution",
+      "ku_id": "units/institutions/wolseley-shearing-machine-co",
+      "card": "knowledge/units/institutions/wolseley-shearing-machine-co.md",
+      "evidence": "knowledge/evidence/institutions/wolseley-shearing-machine-co.md"
+    },
+    {
+      "candidate_id": "stump-jump-plough-work",
+      "slug": "stump-jump-plough",
+      "type": "work",
+      "ku_id": "units/works/stump-jump-plough",
+      "card": "knowledge/units/works/stump-jump-plough.md",
+      "evidence": "knowledge/evidence/works/stump-jump-plough.md"
+    },
+    {
+      "candidate_id": "braybrook-implements-institution",
+      "slug": "braybrook-implements",
+      "type": "institution",
+      "ku_id": "units/institutions/braybrook-implements",
+      "card": "knowledge/units/institutions/braybrook-implements.md",
+      "evidence": "knowledge/evidence/institutions/braybrook-implements.md"
+    },
+    {
+      "candidate_id": "hv-mckay-person",
+      "slug": "hv-mckay",
+      "type": "person",
+      "ku_id": "units/persons/hv-mckay",
+      "card": "knowledge/units/persons/hv-mckay.md",
+      "evidence": "knowledge/evidence/persons/hv-mckay.md"
+    },
+    {
+      "candidate_id": "furphy-water-cart-work",
+      "slug": "furphy-water-cart",
+      "type": "work",
+      "ku_id": "units/works/furphy-water-cart",
+      "card": "knowledge/units/works/furphy-water-cart.md",
+      "evidence": "knowledge/evidence/works/furphy-water-cart.md"
+    },
+    {
+      "candidate_id": "john-furphy-person",
+      "slug": "john-furphy",
+      "type": "person",
+      "ku_id": "units/persons/john-furphy",
+      "card": "knowledge/units/persons/john-furphy.md",
+      "evidence": "knowledge/evidence/persons/john-furphy.md"
+    },
+    {
+      "candidate_id": "wallach-brothers-institution",
+      "slug": "wallach-brothers",
+      "type": "institution",
+      "ku_id": "units/institutions/wallach-brothers",
+      "card": "knowledge/units/institutions/wallach-brothers.md",
+      "evidence": "knowledge/evidence/institutions/wallach-brothers.md"
+    },
+    {
+      "candidate_id": "kosmic-co-institution",
+      "slug": "kosmic-co",
+      "type": "institution",
+      "ku_id": "units/institutions/kosmic-co",
+      "card": "knowledge/units/institutions/kosmic-co.md",
+      "evidence": "knowledge/evidence/institutions/kosmic-co.md"
+    },
+    {
+      "candidate_id": "james-marshall-and-company-institution",
+      "slug": "james-marshall-and-company",
+      "type": "institution",
+      "ku_id": "units/institutions/james-marshall-and-company",
+      "card": "knowledge/units/institutions/james-marshall-and-company.md",
+      "evidence": "knowledge/evidence/institutions/james-marshall-and-company.md"
+    },
+    {
+      "candidate_id": "ann-galbally-person",
+      "slug": "ann-galbally",
+      "type": "person",
+      "ku_id": "units/persons/ann-galbally",
+      "card": "knowledge/units/persons/ann-galbally.md",
+      "evidence": "knowledge/evidence/persons/ann-galbally.md"
+    },
+    {
+      "candidate_id": "michael-bogle-person",
+      "slug": "michael-bogle",
+      "type": "person",
+      "ku_id": "units/persons/michael-bogle",
+      "card": "knowledge/units/persons/michael-bogle.md",
+      "evidence": "knowledge/evidence/persons/michael-bogle.md"
+    },
+    {
+      "candidate_id": "melbourne-arts-crafts-group-institution",
+      "slug": "melbourne-arts-crafts-group",
+      "type": "institution",
+      "ku_id": "units/institutions/melbourne-arts-crafts-group",
+      "card": "knowledge/units/institutions/melbourne-arts-crafts-group.md",
+      "evidence": "knowledge/evidence/institutions/melbourne-arts-crafts-group.md"
+    },
+    {
+      "candidate_id": "arts-and-crafts-journal-melbourne-publication",
+      "slug": "arts-and-crafts-journal-melbourne",
+      "type": "publication",
+      "ku_id": "units/publications/arts-and-crafts-journal-melbourne",
+      "card": "knowledge/units/publications/arts-and-crafts-journal-melbourne.md",
+      "evidence": "knowledge/evidence/publications/arts-and-crafts-journal-melbourne.md"
+    },
+    {
+      "candidate_id": "grace-cochrane-person",
+      "slug": "grace-cochrane",
+      "type": "person",
+      "ku_id": "units/persons/grace-cochrane",
+      "card": "knowledge/units/persons/grace-cochrane.md",
+      "evidence": "knowledge/evidence/persons/grace-cochrane.md"
+    },
+    {
+      "candidate_id": "bernard-hall-person",
+      "slug": "bernard-hall",
+      "type": "person",
+      "ku_id": "units/persons/bernard-hall",
+      "card": "knowledge/units/persons/bernard-hall.md",
+      "evidence": "knowledge/evidence/persons/bernard-hall.md"
+    },
+    {
+      "candidate_id": "guyon-purchas-person",
+      "slug": "guyon-purchas",
+      "type": "person",
+      "ku_id": "units/persons/guyon-purchas",
+      "card": "knowledge/units/persons/guyon-purchas.md",
+      "evidence": "knowledge/evidence/persons/guyon-purchas.md"
+    },
+    {
+      "candidate_id": "mashman-brothers-institution",
+      "slug": "mashman-brothers",
+      "type": "institution",
+      "ku_id": "units/institutions/mashman-brothers",
+      "card": "knowledge/units/institutions/mashman-brothers.md",
+      "evidence": "knowledge/evidence/institutions/mashman-brothers.md"
+    },
+    {
+      "candidate_id": "bendigo-pottery-institution",
+      "slug": "bendigo-pottery",
+      "type": "institution",
+      "ku_id": "units/institutions/bendigo-pottery",
+      "card": "knowledge/units/institutions/bendigo-pottery.md",
+      "evidence": "knowledge/evidence/institutions/bendigo-pottery.md"
+    },
+    {
+      "candidate_id": "joseph-ross-person",
+      "slug": "joseph-ross",
+      "type": "person",
+      "ku_id": "units/persons/joseph-ross",
+      "card": "knowledge/units/persons/joseph-ross.md",
+      "evidence": "knowledge/evidence/persons/joseph-ross.md"
+    },
+    {
+      "candidate_id": "australian-glass-company-institution",
+      "slug": "australian-glass-company",
+      "type": "institution",
+      "ku_id": "units/institutions/australian-glass-company",
+      "card": "knowledge/units/institutions/australian-glass-company.md",
+      "evidence": "knowledge/evidence/institutions/australian-glass-company.md"
+    },
+    {
+      "candidate_id": "daniel-white-and-co-institution",
+      "slug": "daniel-white-and-co",
+      "type": "institution",
+      "ku_id": "units/institutions/daniel-white-and-co",
+      "card": "knowledge/units/institutions/daniel-white-and-co.md",
+      "evidence": "knowledge/evidence/institutions/daniel-white-and-co.md"
+    },
+    {
+      "candidate_id": "duncan-and-fraser-institution",
+      "slug": "duncan-and-fraser",
+      "type": "institution",
+      "ku_id": "units/institutions/duncan-and-fraser",
+      "card": "knowledge/units/institutions/duncan-and-fraser.md",
+      "evidence": "knowledge/evidence/institutions/duncan-and-fraser.md"
+    },
+    {
+      "candidate_id": "cobb-and-co-institution",
+      "slug": "cobb-and-co",
+      "type": "institution",
+      "ku_id": "units/institutions/cobb-and-co",
+      "card": "knowledge/units/institutions/cobb-and-co.md",
+      "evidence": "knowledge/evidence/institutions/cobb-and-co.md"
+    },
+    {
+      "candidate_id": "phoenix-foundry-institution",
+      "slug": "phoenix-foundry",
+      "type": "institution",
+      "ku_id": "units/institutions/phoenix-foundry",
+      "card": "knowledge/units/institutions/phoenix-foundry.md",
+      "evidence": "knowledge/evidence/institutions/phoenix-foundry.md"
+    },
+    {
+      "candidate_id": "newport-railway-workshops-institution",
+      "slug": "newport-railway-workshops",
+      "type": "institution",
+      "ku_id": "units/institutions/newport-railway-workshops",
+      "card": "knowledge/units/institutions/newport-railway-workshops.md",
+      "evidence": "knowledge/evidence/institutions/newport-railway-workshops.md"
+    },
+    {
+      "candidate_id": "melbourne-intercolonial-exhibition-event",
+      "slug": "melbourne-intercolonial-exhibition",
+      "type": "event",
+      "ku_id": "units/events/melbourne-intercolonial-exhibition",
+      "card": "knowledge/units/events/melbourne-intercolonial-exhibition.md",
+      "evidence": "knowledge/evidence/events/melbourne-intercolonial-exhibition.md"
+    },
+    {
+      "candidate_id": "industrial-technological-museum-institution",
+      "slug": "industrial-technological-museum",
+      "type": "institution",
+      "ku_id": "units/institutions/industrial-technological-museum",
+      "card": "knowledge/units/institutions/industrial-technological-museum.md",
+      "evidence": "knowledge/evidence/institutions/industrial-technological-museum.md"
+    },
+    {
+      "candidate_id": "peter-hoffenberg-person",
+      "slug": "peter-hoffenberg",
+      "type": "person",
+      "ku_id": "units/persons/peter-hoffenberg",
+      "card": "knowledge/units/persons/peter-hoffenberg.md",
+      "evidence": "knowledge/evidence/persons/peter-hoffenberg.md"
+    },
+    {
+      "candidate_id": "sydney-international-exhibition-event",
+      "slug": "sydney-international-exhibition",
+      "type": "event",
+      "ku_id": "units/events/sydney-international-exhibition",
+      "card": "knowledge/units/events/sydney-international-exhibition.md",
+      "evidence": "knowledge/evidence/events/sydney-international-exhibition.md"
+    },
+    {
+      "candidate_id": "melbourne-centennial-exhibition-event",
+      "slug": "melbourne-centennial-exhibition",
+      "type": "event",
+      "ku_id": "units/events/melbourne-centennial-exhibition",
+      "card": "knowledge/units/events/melbourne-centennial-exhibition.md",
+      "evidence": "knowledge/evidence/events/melbourne-centennial-exhibition.md"
+    },
+    {
+      "candidate_id": "australian-mechanics-institutes-institution",
+      "slug": "australian-mechanics-institutes",
+      "type": "institution",
+      "ku_id": "units/institutions/australian-mechanics-institutes",
+      "card": "knowledge/units/institutions/australian-mechanics-institutes.md",
+      "evidence": "knowledge/evidence/institutions/australian-mechanics-institutes.md"
+    },
+    {
+      "candidate_id": "sydney-technical-college-institution",
+      "slug": "sydney-technical-college",
+      "type": "institution",
+      "ku_id": "units/institutions/sydney-technical-college",
+      "card": "knowledge/units/institutions/sydney-technical-college.md",
+      "evidence": "knowledge/evidence/institutions/sydney-technical-college.md"
+    },
+    {
+      "candidate_id": "lucien-henry-person",
+      "slug": "lucien-henry",
+      "type": "person",
+      "ku_id": "units/persons/lucien-henry",
+      "card": "knowledge/units/persons/lucien-henry.md",
+      "evidence": "knowledge/evidence/persons/lucien-henry.md"
+    },
+    {
+      "candidate_id": "australian-art-essay-henry-work",
+      "slug": "australian-art-essay-henry",
+      "type": "work",
+      "ku_id": "units/works/australian-art-essay-henry",
+      "card": "knowledge/units/works/australian-art-essay-henry.md",
+      "evidence": "knowledge/evidence/works/australian-art-essay-henry.md"
+    },
+    {
+      "candidate_id": "lucien-dechaineaux-person",
+      "slug": "lucien-dechaineaux",
+      "type": "person",
+      "ku_id": "units/persons/lucien-dechaineaux",
+      "card": "knowledge/units/persons/lucien-dechaineaux.md",
+      "evidence": "knowledge/evidence/persons/lucien-dechaineaux.md"
+    },
+    {
+      "candidate_id": "working-mens-college-melbourne-institution",
+      "slug": "working-mens-college-melbourne",
+      "type": "institution",
+      "ku_id": "units/institutions/working-mens-college-melbourne",
+      "card": "knowledge/units/institutions/working-mens-college-melbourne.md",
+      "evidence": "knowledge/evidence/institutions/working-mens-college-melbourne.md"
+    },
+    {
+      "candidate_id": "south-australian-school-of-art-institution",
+      "slug": "south-australian-school-of-art",
+      "type": "institution",
+      "ku_id": "units/institutions/south-australian-school-of-art",
+      "card": "knowledge/units/institutions/south-australian-school-of-art.md",
+      "evidence": "knowledge/evidence/institutions/south-australian-school-of-art.md"
+    },
+    {
+      "candidate_id": "harry-gill-person",
+      "slug": "harry-gill",
+      "type": "person",
+      "ku_id": "units/persons/harry-gill",
+      "card": "knowledge/units/persons/harry-gill.md",
+      "evidence": "knowledge/evidence/persons/harry-gill.md"
+    },
+    {
+      "candidate_id": "james-wr-linton-person",
+      "slug": "james-wr-linton",
+      "type": "person",
+      "ku_id": "units/persons/james-wr-linton",
+      "card": "knowledge/units/persons/james-wr-linton.md",
+      "evidence": "knowledge/evidence/persons/james-wr-linton.md"
+    },
+    {
+      "candidate_id": "joseph-augustine-clarke-person",
+      "slug": "joseph-augustine-clarke",
+      "type": "person",
+      "ku_id": "units/persons/joseph-augustine-clarke",
+      "card": "knowledge/units/persons/joseph-augustine-clarke.md",
+      "evidence": "knowledge/evidence/persons/joseph-augustine-clarke.md"
+    },
+    {
+      "candidate_id": "lewis-jarvis-harvey-person",
+      "slug": "lewis-jarvis-harvey",
+      "type": "person",
+      "ku_id": "units/persons/lewis-jarvis-harvey",
+      "card": "knowledge/units/persons/lewis-jarvis-harvey.md",
+      "evidence": "knowledge/evidence/persons/lewis-jarvis-harvey.md"
+    },
+    {
+      "candidate_id": "sydney-gazette-publication",
+      "slug": "sydney-gazette",
+      "type": "publication",
+      "ku_id": "units/publications/sydney-gazette",
+      "card": "knowledge/units/publications/sydney-gazette.md",
+      "evidence": "knowledge/evidence/publications/sydney-gazette.md"
+    },
+    {
+      "candidate_id": "the-australian-1824-publication",
+      "slug": "the-australian-1824",
+      "type": "publication",
+      "ku_id": "units/publications/the-australian-1824",
+      "card": "knowledge/units/publications/the-australian-1824.md",
+      "evidence": "knowledge/evidence/publications/the-australian-1824.md"
+    },
+    {
+      "candidate_id": "sydney-herald-publication",
+      "slug": "sydney-herald",
+      "type": "publication",
+      "ku_id": "units/publications/sydney-herald",
+      "card": "knowledge/units/publications/sydney-herald.md",
+      "evidence": "knowledge/evidence/publications/sydney-herald.md"
+    },
+    {
+      "candidate_id": "melbourne-punch-publication",
+      "slug": "melbourne-punch",
+      "type": "publication",
+      "ku_id": "units/publications/melbourne-punch",
+      "card": "knowledge/units/publications/melbourne-punch.md",
+      "evidence": "knowledge/evidence/publications/melbourne-punch.md"
+    },
+    {
+      "candidate_id": "nicholas-chevalier-person",
+      "slug": "nicholas-chevalier",
+      "type": "person",
+      "ku_id": "units/persons/nicholas-chevalier",
+      "card": "knowledge/units/persons/nicholas-chevalier.md",
+      "evidence": "knowledge/evidence/persons/nicholas-chevalier.md"
+    },
+    {
+      "candidate_id": "thomas-carrington-person",
+      "slug": "thomas-carrington",
+      "type": "person",
+      "ku_id": "units/persons/thomas-carrington",
+      "card": "knowledge/units/persons/thomas-carrington.md",
+      "evidence": "knowledge/evidence/persons/thomas-carrington.md"
+    },
+    {
+      "candidate_id": "australian-humour-magazines-publication",
+      "slug": "australian-humour-magazines",
+      "type": "publication",
+      "ku_id": "units/publications/australian-humour-magazines",
+      "card": "knowledge/units/publications/australian-humour-magazines.md",
+      "evidence": "knowledge/evidence/publications/australian-humour-magazines.md"
+    },
+    {
+      "candidate_id": "australian-journal-publication",
+      "slug": "australian-journal",
+      "type": "publication",
+      "ku_id": "units/publications/australian-journal",
+      "card": "knowledge/units/publications/australian-journal.md",
+      "evidence": "knowledge/evidence/publications/australian-journal.md"
+    },
+    {
+      "candidate_id": "george-lambert-person",
+      "slug": "george-lambert",
+      "type": "person",
+      "ku_id": "units/persons/george-lambert",
+      "card": "knowledge/units/persons/george-lambert.md",
+      "evidence": "knowledge/evidence/persons/george-lambert.md"
+    },
+    {
+      "candidate_id": "ruby-lind-person",
+      "slug": "ruby-lind",
+      "type": "person",
+      "ku_id": "units/persons/ruby-lind",
+      "card": "knowledge/units/persons/ruby-lind.md",
+      "evidence": "knowledge/evidence/persons/ruby-lind.md"
+    },
+    {
+      "candidate_id": "will-dyson-person",
+      "slug": "will-dyson",
+      "type": "person",
+      "ku_id": "units/persons/will-dyson",
+      "card": "knowledge/units/persons/will-dyson.md",
+      "evidence": "knowledge/evidence/persons/will-dyson.md"
+    },
+    {
+      "candidate_id": "illustrated-australian-news-publication",
+      "slug": "illustrated-australian-news",
+      "type": "publication",
+      "ku_id": "units/publications/illustrated-australian-news",
+      "card": "knowledge/units/publications/illustrated-australian-news.md",
+      "evidence": "knowledge/evidence/publications/illustrated-australian-news.md"
+    },
+    {
+      "candidate_id": "pictorial-australian-publication",
+      "slug": "pictorial-australian",
+      "type": "publication",
+      "ku_id": "units/publications/pictorial-australian",
+      "card": "knowledge/units/publications/pictorial-australian.md",
+      "evidence": "knowledge/evidence/publications/pictorial-australian.md"
+    },
+    {
+      "candidate_id": "the-bulletin-publication",
+      "slug": "the-bulletin",
+      "type": "publication",
+      "ku_id": "units/publications/the-bulletin",
+      "card": "knowledge/units/publications/the-bulletin.md",
+      "evidence": "knowledge/evidence/publications/the-bulletin.md"
+    },
+    {
+      "candidate_id": "jf-archibald-person",
+      "slug": "jf-archibald",
+      "type": "person",
+      "ku_id": "units/persons/jf-archibald",
+      "card": "knowledge/units/persons/jf-archibald.md",
+      "evidence": "knowledge/evidence/persons/jf-archibald.md"
+    },
+    {
+      "candidate_id": "john-haynes-person",
+      "slug": "john-haynes",
+      "type": "person",
+      "ku_id": "units/persons/john-haynes",
+      "card": "knowledge/units/persons/john-haynes.md",
+      "evidence": "knowledge/evidence/persons/john-haynes.md"
+    },
+    {
+      "candidate_id": "livingston-hopkins-person",
+      "slug": "livingston-hopkins",
+      "type": "person",
+      "ku_id": "units/persons/livingston-hopkins",
+      "card": "knowledge/units/persons/livingston-hopkins.md",
+      "evidence": "knowledge/evidence/persons/livingston-hopkins.md"
+    },
+    {
+      "candidate_id": "little-boy-from-manly-work",
+      "slug": "little-boy-from-manly",
+      "type": "work",
+      "ku_id": "units/works/little-boy-from-manly",
+      "card": "knowledge/units/works/little-boy-from-manly.md",
+      "evidence": "knowledge/evidence/works/little-boy-from-manly.md"
+    },
+    {
+      "candidate_id": "phil-may-person",
+      "slug": "phil-may",
+      "type": "person",
+      "ku_id": "units/persons/phil-may",
+      "card": "knowledge/units/persons/phil-may.md",
+      "evidence": "knowledge/evidence/persons/phil-may.md"
+    },
+    {
+      "candidate_id": "charles-troedel-person",
+      "slug": "charles-troedel",
+      "type": "person",
+      "ku_id": "units/persons/charles-troedel",
+      "card": "knowledge/units/persons/charles-troedel.md",
+      "evidence": "knowledge/evidence/persons/charles-troedel.md"
+    },
+    {
+      "candidate_id": "troedel-and-co-institution",
+      "slug": "troedel-and-co",
+      "type": "institution",
+      "ku_id": "units/institutions/troedel-and-co",
+      "card": "knowledge/units/institutions/troedel-and-co.md",
+      "evidence": "knowledge/evidence/institutions/troedel-and-co.md"
+    },
+    {
+      "candidate_id": "australian-poster-typography-term",
+      "slug": "australian-poster-typography",
+      "type": "term",
+      "ku_id": "units/terms/australian-poster-typography",
+      "card": "knowledge/units/terms/australian-poster-typography.md",
+      "evidence": "knowledge/evidence/terms/australian-poster-typography.md"
+    },
+    {
+      "candidate_id": "society-of-artists-sydney-institution",
+      "slug": "society-of-artists-sydney",
+      "type": "institution",
+      "ku_id": "units/institutions/society-of-artists-sydney",
+      "card": "knowledge/units/institutions/society-of-artists-sydney.md",
+      "evidence": "knowledge/evidence/institutions/society-of-artists-sydney.md"
+    },
+    {
+      "candidate_id": "blamire-young-person",
+      "slug": "blamire-young",
+      "type": "person",
+      "ku_id": "units/persons/blamire-young",
+      "card": "knowledge/units/persons/blamire-young.md",
+      "evidence": "knowledge/evidence/persons/blamire-young.md"
+    },
+    {
+      "candidate_id": "oak-tea-poster-work",
+      "slug": "oak-tea-poster",
+      "type": "work",
+      "ku_id": "units/works/oak-tea-poster",
+      "card": "knowledge/units/works/oak-tea-poster.md",
+      "evidence": "knowledge/evidence/works/oak-tea-poster.md"
+    },
+    {
+      "candidate_id": "australian-poster-studio-institution",
+      "slug": "australian-poster-studio",
+      "type": "institution",
+      "ku_id": "units/institutions/australian-poster-studio",
+      "card": "knowledge/units/institutions/australian-poster-studio.md",
+      "evidence": "knowledge/evidence/institutions/australian-poster-studio.md"
+    },
+    {
+      "candidate_id": "norman-lindsay-person",
+      "slug": "norman-lindsay",
+      "type": "person",
+      "ku_id": "units/persons/norman-lindsay",
+      "card": "knowledge/units/persons/norman-lindsay.md",
+      "evidence": "knowledge/evidence/persons/norman-lindsay.md"
+    },
+    {
+      "candidate_id": "lionel-lindsay-person",
+      "slug": "lionel-lindsay",
+      "type": "person",
+      "ku_id": "units/persons/lionel-lindsay",
+      "card": "knowledge/units/persons/lionel-lindsay.md",
+      "evidence": "knowledge/evidence/persons/lionel-lindsay.md"
+    },
+    {
+      "candidate_id": "harry-weston-person",
+      "slug": "harry-weston",
+      "type": "person",
+      "ku_id": "units/persons/harry-weston",
+      "card": "knowledge/units/persons/harry-weston.md",
+      "evidence": "knowledge/evidence/persons/harry-weston.md"
+    },
+    {
+      "candidate_id": "samuel-thomas-gill-person",
+      "slug": "samuel-thomas-gill",
+      "type": "person",
+      "ku_id": "units/persons/samuel-thomas-gill",
+      "card": "knowledge/units/persons/samuel-thomas-gill.md",
+      "evidence": "knowledge/evidence/persons/samuel-thomas-gill.md"
+    },
+    {
+      "candidate_id": "australian-trademark-imagery-term",
+      "slug": "australian-trademark-imagery",
+      "type": "term",
+      "ku_id": "units/terms/australian-trademark-imagery",
+      "card": "knowledge/units/terms/australian-trademark-imagery.md",
+      "evidence": "knowledge/evidence/terms/australian-trademark-imagery.md"
+    },
+    {
+      "candidate_id": "billy-tea-work",
+      "slug": "billy-tea",
+      "type": "work",
+      "ku_id": "units/works/billy-tea",
+      "card": "knowledge/units/works/billy-tea.md",
+      "evidence": "knowledge/evidence/works/billy-tea.md"
+    },
+    {
+      "candidate_id": "graziella-trademark-work",
+      "slug": "graziella-trademark",
+      "type": "work",
+      "ku_id": "units/works/graziella-trademark",
+      "card": "knowledge/units/works/graziella-trademark.md",
+      "evidence": "knowledge/evidence/works/graziella-trademark.md"
+    },
+    {
+      "candidate_id": "aboriginal-imagery-marketing-term",
+      "slug": "aboriginal-imagery-marketing",
+      "type": "term",
+      "ku_id": "units/terms/aboriginal-imagery-marketing",
+      "card": "knowledge/units/terms/aboriginal-imagery-marketing.md",
+      "evidence": "knowledge/evidence/terms/aboriginal-imagery-marketing.md"
+    },
+    {
+      "candidate_id": "maori-crafts-culture",
+      "slug": "maori-crafts",
+      "type": "culture",
+      "ku_id": "units/cultures/maori-crafts",
+      "card": "knowledge/units/cultures/maori-crafts.md",
+      "evidence": "knowledge/evidence/cultures/maori-crafts.md"
+    },
+    {
+      "candidate_id": "treaty-of-waitangi-event",
+      "slug": "treaty-of-waitangi",
+      "type": "event",
+      "ku_id": "units/events/treaty-of-waitangi",
+      "card": "knowledge/units/events/treaty-of-waitangi.md",
+      "evidence": "knowledge/evidence/events/treaty-of-waitangi.md"
+    },
+    {
+      "candidate_id": "nz-refrigerated-meat-export-procedure",
+      "slug": "nz-refrigerated-meat-export",
+      "type": "procedure",
+      "ku_id": "units/procedures/nz-refrigerated-meat-export",
+      "card": "knowledge/units/procedures/nz-refrigerated-meat-export.md",
+      "evidence": "knowledge/evidence/procedures/nz-refrigerated-meat-export.md"
+    },
+    {
+      "candidate_id": "william-davidson-person",
+      "slug": "william-davidson",
+      "type": "person",
+      "ku_id": "units/persons/william-davidson",
+      "card": "knowledge/units/persons/william-davidson.md",
+      "evidence": "knowledge/evidence/persons/william-davidson.md"
+    },
+    {
+      "candidate_id": "thomas-brydone-person",
+      "slug": "thomas-brydone",
+      "type": "person",
+      "ku_id": "units/persons/thomas-brydone",
+      "card": "knowledge/units/persons/thomas-brydone.md",
+      "evidence": "knowledge/evidence/persons/thomas-brydone.md"
+    },
+    {
+      "candidate_id": "gustaf-de-laval-person",
+      "slug": "gustaf-de-laval",
+      "type": "person",
+      "ku_id": "units/persons/gustaf-de-laval",
+      "card": "knowledge/units/persons/gustaf-de-laval.md",
+      "evidence": "knowledge/evidence/persons/gustaf-de-laval.md"
+    },
+    {
+      "candidate_id": "nz-shearing-mechanisation-term",
+      "slug": "nz-shearing-mechanisation",
+      "type": "term",
+      "ku_id": "units/terms/nz-shearing-mechanisation",
+      "card": "knowledge/units/terms/nz-shearing-mechanisation.md",
+      "evidence": "knowledge/evidence/terms/nz-shearing-mechanisation.md"
+    },
+    {
+      "candidate_id": "nz-pastoral-ideal-term",
+      "slug": "nz-pastoral-ideal",
+      "type": "term",
+      "ku_id": "units/terms/nz-pastoral-ideal",
+      "card": "knowledge/units/terms/nz-pastoral-ideal.md",
+      "evidence": "knowledge/evidence/terms/nz-pastoral-ideal.md"
+    },
+    {
+      "candidate_id": "local-industry-development-association-institution",
+      "slug": "local-industry-development-association",
+      "type": "institution",
+      "ku_id": "units/institutions/local-industry-development-association",
+      "card": "knowledge/units/institutions/local-industry-development-association.md",
+      "evidence": "knowledge/evidence/institutions/local-industry-development-association.md"
+    },
+    {
+      "candidate_id": "colonial-industrial-committee-institution",
+      "slug": "colonial-industrial-committee",
+      "type": "institution",
+      "ku_id": "units/institutions/colonial-industrial-committee",
+      "card": "knowledge/units/institutions/colonial-industrial-committee.md",
+      "evidence": "knowledge/evidence/institutions/colonial-industrial-committee.md"
+    },
+    {
+      "candidate_id": "christopher-thompson-person",
+      "slug": "christopher-thompson",
+      "type": "person",
+      "ku_id": "units/persons/christopher-thompson",
+      "card": "knowledge/units/persons/christopher-thompson.md",
+      "evidence": "knowledge/evidence/persons/christopher-thompson.md"
+    },
+    {
+      "candidate_id": "nz-pottery-industry-institution",
+      "slug": "nz-pottery-industry",
+      "type": "institution",
+      "ku_id": "units/institutions/nz-pottery-industry",
+      "card": "knowledge/units/institutions/nz-pottery-industry.md",
+      "evidence": "knowledge/evidence/institutions/nz-pottery-industry.md"
+    },
+    {
+      "candidate_id": "milton-pottery-institution",
+      "slug": "milton-pottery",
+      "type": "institution",
+      "ku_id": "units/institutions/milton-pottery",
+      "card": "knowledge/units/institutions/milton-pottery.md",
+      "evidence": "knowledge/evidence/institutions/milton-pottery.md"
+    },
+    {
+      "candidate_id": "dunedin-exhibition-1865-event",
+      "slug": "dunedin-exhibition-1865",
+      "type": "event",
+      "ku_id": "units/events/dunedin-exhibition-1865",
+      "card": "knowledge/units/events/dunedin-exhibition-1865.md",
+      "evidence": "knowledge/evidence/events/dunedin-exhibition-1865.md"
+    },
+    {
+      "candidate_id": "tonson-garlick-company-institution",
+      "slug": "tonson-garlick-company",
+      "type": "institution",
+      "ku_id": "units/institutions/tonson-garlick-company",
+      "card": "knowledge/units/institutions/tonson-garlick-company.md",
+      "evidence": "knowledge/evidence/institutions/tonson-garlick-company.md"
+    },
+    {
+      "candidate_id": "scoullar-and-chisholm-institution",
+      "slug": "scoullar-and-chisholm",
+      "type": "institution",
+      "ku_id": "units/institutions/scoullar-and-chisholm",
+      "card": "knowledge/units/institutions/scoullar-and-chisholm.md",
+      "evidence": "knowledge/evidence/institutions/scoullar-and-chisholm.md"
+    },
+    {
+      "candidate_id": "nz-south-seas-exhibition-event",
+      "slug": "nz-south-seas-exhibition",
+      "type": "event",
+      "ku_id": "units/events/nz-south-seas-exhibition",
+      "card": "knowledge/units/events/nz-south-seas-exhibition.md",
+      "evidence": "knowledge/evidence/events/nz-south-seas-exhibition.md"
+    },
+    {
+      "candidate_id": "nz-art-education-south-kensington-term",
+      "slug": "nz-art-education-south-kensington",
+      "type": "term",
+      "ku_id": "units/terms/nz-art-education-south-kensington",
+      "card": "knowledge/units/terms/nz-art-education-south-kensington.md",
+      "evidence": "knowledge/evidence/terms/nz-art-education-south-kensington.md"
+    },
+    {
+      "candidate_id": "arthur-dewhurst-riley-person",
+      "slug": "arthur-dewhurst-riley",
+      "type": "person",
+      "ku_id": "units/persons/arthur-dewhurst-riley",
+      "card": "knowledge/units/persons/arthur-dewhurst-riley.md",
+      "evidence": "knowledge/evidence/persons/arthur-dewhurst-riley.md"
+    },
+    {
+      "candidate_id": "manual-technical-education-act-event",
+      "slug": "manual-technical-education-act",
+      "type": "event",
+      "ku_id": "units/events/manual-technical-education-act",
+      "card": "knowledge/units/events/manual-technical-education-act.md",
+      "evidence": "knowledge/evidence/events/manual-technical-education-act.md"
+    },
+    {
+      "candidate_id": "nz-maori-printing-procedure",
+      "slug": "nz-maori-printing",
+      "type": "procedure",
+      "ku_id": "units/procedures/nz-maori-printing",
+      "card": "knowledge/units/procedures/nz-maori-printing.md",
+      "evidence": "knowledge/evidence/procedures/nz-maori-printing.md"
+    },
+    {
+      "candidate_id": "new-zealand-herald-publication",
+      "slug": "new-zealand-herald",
+      "type": "publication",
+      "ku_id": "units/publications/new-zealand-herald",
+      "card": "knowledge/units/publications/new-zealand-herald.md",
+      "evidence": "knowledge/evidence/publications/new-zealand-herald.md"
+    },
+    {
+      "candidate_id": "southern-cross-newspaper-publication",
+      "slug": "southern-cross-newspaper",
+      "type": "publication",
+      "ku_id": "units/publications/southern-cross-newspaper",
+      "card": "knowledge/units/publications/southern-cross-newspaper.md",
+      "evidence": "knowledge/evidence/publications/southern-cross-newspaper.md"
+    },
+    {
+      "candidate_id": "the-new-zealander-publication",
+      "slug": "the-new-zealander",
+      "type": "publication",
+      "ku_id": "units/publications/the-new-zealander",
+      "card": "knowledge/units/publications/the-new-zealander.md",
+      "evidence": "knowledge/evidence/publications/the-new-zealander.md"
+    },
+    {
+      "candidate_id": "te-karereo-niu-tireni-publication",
+      "slug": "te-karereo-niu-tireni",
+      "type": "publication",
+      "ku_id": "units/publications/te-karereo-niu-tireni",
+      "card": "knowledge/units/publications/te-karereo-niu-tireni.md",
+      "evidence": "knowledge/evidence/publications/te-karereo-niu-tireni.md"
+    },
+    {
+      "candidate_id": "te-hokioi-publication",
+      "slug": "te-hokioi",
+      "type": "publication",
+      "ku_id": "units/publications/te-hokioi",
+      "card": "knowledge/units/publications/te-hokioi.md",
+      "evidence": "knowledge/evidence/publications/te-hokioi.md"
+    },
+    {
+      "candidate_id": "nz-graphic-ladies-journal-publication",
+      "slug": "nz-graphic-ladies-journal",
+      "type": "publication",
+      "ku_id": "units/publications/nz-graphic-ladies-journal",
+      "card": "knowledge/units/publications/nz-graphic-ladies-journal.md",
+      "evidence": "knowledge/evidence/publications/nz-graphic-ladies-journal.md"
+    },
+    {
+      "candidate_id": "robert-coupland-harding-person",
+      "slug": "robert-coupland-harding",
+      "type": "person",
+      "ku_id": "units/persons/robert-coupland-harding",
+      "card": "knowledge/units/persons/robert-coupland-harding.md",
+      "evidence": "knowledge/evidence/persons/robert-coupland-harding.md"
+    },
+    {
+      "candidate_id": "hardings-nz-almanac-publication",
+      "slug": "hardings-nz-almanac",
+      "type": "publication",
+      "ku_id": "units/publications/hardings-nz-almanac",
+      "card": "knowledge/units/publications/hardings-nz-almanac.md",
+      "evidence": "knowledge/evidence/publications/hardings-nz-almanac.md"
+    },
+    {
+      "candidate_id": "typo-monthly-publication",
+      "slug": "typo-monthly",
+      "type": "publication",
+      "ku_id": "units/publications/typo-monthly",
+      "card": "knowledge/units/publications/typo-monthly.md",
+      "evidence": "knowledge/evidence/publications/typo-monthly.md"
+    },
+    {
+      "candidate_id": "nz-trademark-imagery-term",
+      "slug": "nz-trademark-imagery",
+      "type": "term",
+      "ku_id": "units/terms/nz-trademark-imagery",
+      "card": "knowledge/units/terms/nz-trademark-imagery.md",
+      "evidence": "knowledge/evidence/terms/nz-trademark-imagery.md"
+    },
+    {
+      "candidate_id": "whitcombe-and-tombs-institution",
+      "slug": "whitcombe-and-tombs",
+      "type": "institution",
+      "ku_id": "units/institutions/whitcombe-and-tombs",
+      "card": "knowledge/units/institutions/whitcombe-and-tombs.md",
+      "evidence": "knowledge/evidence/institutions/whitcombe-and-tombs.md"
+    },
+    {
+      "candidate_id": "bothwell-canada-19001945-publication",
+      "slug": "bothwell-canada-19001945",
+      "type": "publication",
+      "ku_id": "units/publications/bothwell-canada-19001945",
+      "card": "knowledge/units/publications/bothwell-canada-19001945.md",
+      "evidence": "knowledge/evidence/publications/bothwell-canada-19001945.md"
+    },
+    {
+      "candidate_id": "brown-toronto-and-montreal-publication",
+      "slug": "brown-toronto-and-montreal",
+      "type": "publication",
+      "ku_id": "units/publications/brown-toronto-and-montreal",
+      "card": "knowledge/units/publications/brown-toronto-and-montreal.md",
+      "evidence": "knowledge/evidence/publications/brown-toronto-and-montreal.md"
+    },
+    {
+      "candidate_id": "colgate-canadian-art-its-origin-publication",
+      "slug": "colgate-canadian-art-its-origin",
+      "type": "publication",
+      "ku_id": "units/publications/colgate-canadian-art-its-origin",
+      "card": "knowledge/units/publications/colgate-canadian-art-its-origin.md",
+      "evidence": "knowledge/evidence/publications/colgate-canadian-art-its-origin.md"
+    },
+    {
+      "candidate_id": "denison-harvest-triumphant-the-story-publication",
+      "slug": "denison-harvest-triumphant-the-story",
+      "type": "publication",
+      "ku_id": "units/publications/denison-harvest-triumphant-the-story",
+      "card": "knowledge/units/publications/denison-harvest-triumphant-the-story.md",
+      "evidence": "knowledge/evidence/publications/denison-harvest-triumphant-the-story.md"
+    },
+    {
+      "candidate_id": "easterbrook-j-publication",
+      "slug": "easterbrook-j",
+      "type": "publication",
+      "ku_id": "units/publications/easterbrook-j",
+      "card": "knowledge/units/publications/easterbrook-j.md",
+      "evidence": "knowledge/evidence/publications/easterbrook-j.md"
+    },
+    {
+      "candidate_id": "encyclopedia-encyclopedia-canadiana-publication",
+      "slug": "encyclopedia-encyclopedia-canadiana",
+      "type": "publication",
+      "ku_id": "units/publications/encyclopedia-encyclopedia-canadiana",
+      "card": "knowledge/units/publications/encyclopedia-encyclopedia-canadiana.md",
+      "evidence": "knowledge/evidence/publications/encyclopedia-encyclopedia-canadiana.md"
+    },
+    {
+      "candidate_id": "green-a-heritage-of-canadian-publication",
+      "slug": "green-a-heritage-of-canadian",
+      "type": "publication",
+      "ku_id": "units/publications/green-a-heritage-of-canadian",
+      "card": "knowledge/units/publications/green-a-heritage-of-canadian.md",
+      "evidence": "knowledge/evidence/publications/green-a-heritage-of-canadian.md"
+    },
+    {
+      "candidate_id": "hart-j-publication",
+      "slug": "hart-j",
+      "type": "publication",
+      "ku_id": "units/publications/hart-j",
+      "card": "knowledge/units/publications/hart-j.md",
+      "evidence": "knowledge/evidence/publications/hart-j.md"
+    },
+    {
+      "candidate_id": "marr-paterson-publication",
+      "slug": "marr-paterson",
+      "type": "publication",
+      "ku_id": "units/publications/marr-paterson",
+      "card": "knowledge/units/publications/marr-paterson.md",
+      "evidence": "knowledge/evidence/publications/marr-paterson.md"
+    },
+    {
+      "candidate_id": "naylor-carleton-library-series-207-publication",
+      "slug": "naylor-carleton-library-series-207",
+      "type": "publication",
+      "ku_id": "units/publications/naylor-carleton-library-series-207",
+      "card": "knowledge/units/publications/naylor-carleton-library-series-207.md",
+      "evidence": "knowledge/evidence/publications/naylor-carleton-library-series-207.md"
+    },
+    {
+      "candidate_id": "neufeld-toronto-publication",
+      "slug": "neufeld-toronto",
+      "type": "publication",
+      "ku_id": "units/publications/neufeld-toronto",
+      "card": "knowledge/units/publications/neufeld-toronto.md",
+      "evidence": "knowledge/evidence/publications/neufeld-toronto.md"
+    },
+    {
+      "candidate_id": "phillips-toronto-publication",
+      "slug": "phillips-toronto",
+      "type": "publication",
+      "ku_id": "units/publications/phillips-toronto",
+      "card": "knowledge/units/publications/phillips-toronto.md",
+      "evidence": "knowledge/evidence/publications/phillips-toronto.md"
+    },
+    {
+      "candidate_id": "reid-a-concise-history-of-publication",
+      "slug": "reid-a-concise-history-of",
+      "type": "publication",
+      "ku_id": "units/publications/reid-a-concise-history-of",
+      "card": "knowledge/units/publications/reid-a-concise-history-of.md",
+      "evidence": "knowledge/evidence/publications/reid-a-concise-history-of.md"
+    },
+    {
+      "candidate_id": "stacey-the-canadian-poster-book-publication",
+      "slug": "stacey-the-canadian-poster-book",
+      "type": "publication",
+      "ku_id": "units/publications/stacey-the-canadian-poster-book",
+      "card": "knowledge/units/publications/stacey-the-canadian-poster-book.md",
+      "evidence": "knowledge/evidence/publications/stacey-the-canadian-poster-book.md"
+    },
+    {
+      "candidate_id": "stevens-new-york-publication",
+      "slug": "stevens-new-york",
+      "type": "publication",
+      "ku_id": "units/publications/stevens-new-york",
+      "card": "knowledge/units/publications/stevens-new-york.md",
+      "evidence": "knowledge/evidence/publications/stevens-new-york.md"
+    },
+    {
+      "candidate_id": "bogle-design-in-australia-18801970-publication",
+      "slug": "bogle-design-in-australia-18801970",
+      "type": "publication",
+      "ku_id": "units/publications/bogle-design-in-australia-18801970",
+      "card": "knowledge/units/publications/bogle-design-in-australia-18801970.md",
+      "evidence": "knowledge/evidence/publications/bogle-design-in-australia-18801970.md"
+    },
+    {
+      "candidate_id": "bogle-designing-australia-readings-in-publication",
+      "slug": "bogle-designing-australia-readings-in",
+      "type": "publication",
+      "ku_id": "units/publications/bogle-designing-australia-readings-in",
+      "card": "knowledge/units/publications/bogle-designing-australia-readings-in.md",
+      "evidence": "knowledge/evidence/publications/bogle-designing-australia-readings-in.md"
+    },
+    {
+      "candidate_id": "boyd-australia-s-home-publication",
+      "slug": "boyd-australia-s-home",
+      "type": "publication",
+      "ku_id": "units/publications/boyd-australia-s-home",
+      "card": "knowledge/units/publications/boyd-australia-s-home.md",
+      "evidence": "knowledge/evidence/publications/boyd-australia-s-home.md"
+    },
+    {
+      "candidate_id": "caban-a-fine-line-a-publication",
+      "slug": "caban-a-fine-line-a",
+      "type": "publication",
+      "ku_id": "units/publications/caban-a-fine-line-a",
+      "card": "knowledge/units/publications/caban-a-fine-line-a.md",
+      "evidence": "knowledge/evidence/publications/caban-a-fine-line-a.md"
+    },
+    {
+      "candidate_id": "cochrane-industrialization-and-dependence-australia-publication",
+      "slug": "cochrane-industrialization-and-dependence-australia",
+      "type": "publication",
+      "ku_id": "units/publications/cochrane-industrialization-and-dependence-australia",
+      "card": "knowledge/units/publications/cochrane-industrialization-and-dependence-australia.md",
+      "evidence": "knowledge/evidence/publications/cochrane-industrialization-and-dependence-australia.md"
+    },
+    {
+      "candidate_id": "cozzolino-fysh-rutherford-publication",
+      "slug": "cozzolino-fysh-rutherford",
+      "type": "publication",
+      "ku_id": "units/publications/cozzolino-fysh-rutherford",
+      "card": "knowledge/units/publications/cozzolino-fysh-rutherford.md",
+      "evidence": "knowledge/evidence/publications/cozzolino-fysh-rutherford.md"
+    },
+    {
+      "candidate_id": "cuffley-chandeliers-and-billy-tea-publication",
+      "slug": "cuffley-chandeliers-and-billy-tea",
+      "type": "publication",
+      "ku_id": "units/publications/cuffley-chandeliers-and-billy-tea",
+      "card": "knowledge/units/publications/cuffley-chandeliers-and-billy-tea.md",
+      "evidence": "knowledge/evidence/publications/cuffley-chandeliers-and-billy-tea.md"
+    },
+    {
+      "candidate_id": "edquist-pioneers-of-modernism-the-publication",
+      "slug": "edquist-pioneers-of-modernism-the",
+      "type": "publication",
+      "ku_id": "units/publications/edquist-pioneers-of-modernism-the",
+      "card": "knowledge/units/publications/edquist-pioneers-of-modernism-the.md",
+      "evidence": "knowledge/evidence/publications/edquist-pioneers-of-modernism-the.md"
+    },
+    {
+      "candidate_id": "fitzpatrick-the-australian-people-17881945-publication",
+      "slug": "fitzpatrick-the-australian-people-17881945",
+      "type": "publication",
+      "ku_id": "units/publications/fitzpatrick-the-australian-people-17881945",
+      "card": "knowledge/units/publications/fitzpatrick-the-australian-people-17881945.md",
+      "evidence": "knowledge/evidence/publications/fitzpatrick-the-australian-people-17881945.md"
+    },
+    {
+      "candidate_id": "hall-r-publication",
+      "slug": "hall-r",
+      "type": "publication",
+      "ku_id": "units/publications/hall-r",
+      "card": "knowledge/units/publications/hall-r.md",
+      "evidence": "knowledge/evidence/publications/hall-r.md"
+    },
+    {
+      "candidate_id": "hoffenberg-an-empire-on-display-publication",
+      "slug": "hoffenberg-an-empire-on-display",
+      "type": "publication",
+      "ku_id": "units/publications/hoffenberg-an-empire-on-display",
+      "card": "knowledge/units/publications/hoffenberg-an-empire-on-display.md",
+      "evidence": "knowledge/evidence/publications/hoffenberg-an-empire-on-display.md"
+    },
+    {
+      "candidate_id": "holden-cover-up-the-art-publication",
+      "slug": "holden-cover-up-the-art",
+      "type": "publication",
+      "ku_id": "units/publications/holden-cover-up-the-art",
+      "card": "knowledge/units/publications/holden-cover-up-the-art.md",
+      "evidence": "knowledge/evidence/publications/holden-cover-up-the-art.md"
+    },
+    {
+      "candidate_id": "lane-australians-at-home-a-publication",
+      "slug": "lane-australians-at-home-a",
+      "type": "publication",
+      "ku_id": "units/publications/lane-australians-at-home-a",
+      "card": "knowledge/units/publications/lane-australians-at-home-a.md",
+      "evidence": "knowledge/evidence/publications/lane-australians-at-home-a.md"
+    },
+    {
+      "candidate_id": "lindesay-the-inked-in-image-a-publication",
+      "slug": "lindesay-the-inked-in-image-a",
+      "type": "publication",
+      "ku_id": "units/publications/lindesay-the-inked-in-image-a",
+      "card": "knowledge/units/publications/lindesay-the-inked-in-image-a.md",
+      "evidence": "knowledge/evidence/publications/lindesay-the-inked-in-image-a.md"
+    },
+    {
+      "candidate_id": "thewaywewere-oxford-auckland-new-york-publication",
+      "slug": "thewaywewere-oxford-auckland-new-york",
+      "type": "publication",
+      "ku_id": "units/publications/thewaywewere-oxford-auckland-new-york",
+      "card": "knowledge/units/publications/thewaywewere-oxford-auckland-new-york.md",
+      "evidence": "knowledge/evidence/publications/thewaywewere-oxford-auckland-new-york.md"
+    },
+    {
+      "candidate_id": "macintyre-a-concise-history-of-publication",
+      "slug": "macintyre-a-concise-history-of",
+      "type": "publication",
+      "ku_id": "units/publications/macintyre-a-concise-history-of",
+      "card": "knowledge/units/publications/macintyre-a-concise-history-of.md",
+      "evidence": "knowledge/evidence/publications/macintyre-a-concise-history-of.md"
+    },
+    {
+      "candidate_id": "menz-morris--company-pre-raphaelites-publication",
+      "slug": "menz-morris--company-pre-raphaelites",
+      "type": "publication",
+      "ku_id": "units/publications/menz-morris--company-pre-raphaelites",
+      "card": "knowledge/units/publications/menz-morris--company-pre-raphaelites.md",
+      "evidence": "knowledge/evidence/publications/menz-morris--company-pre-raphaelites.md"
+    },
+    {
+      "candidate_id": "robb-concise-dictionary-of-australian-publication",
+      "slug": "robb-concise-dictionary-of-australian",
+      "type": "publication",
+      "ku_id": "units/publications/robb-concise-dictionary-of-australian",
+      "card": "knowledge/units/publications/robb-concise-dictionary-of-australian.md",
+      "evidence": "knowledge/evidence/publications/robb-concise-dictionary-of-australian.md"
+    },
+    {
+      "candidate_id": "sayers-australian-art-publication",
+      "slug": "sayers-australian-art",
+      "type": "publication",
+      "ku_id": "units/publications/sayers-australian-art",
+      "card": "knowledge/units/publications/sayers-australian-art.md",
+      "evidence": "knowledge/evidence/publications/sayers-australian-art.md"
+    },
+    {
+      "candidate_id": "serle-from-deserts-the-prophets-publication",
+      "slug": "serle-from-deserts-the-prophets",
+      "type": "publication",
+      "ku_id": "units/publications/serle-from-deserts-the-prophets",
+      "card": "knowledge/units/publications/serle-from-deserts-the-prophets.md",
+      "evidence": "knowledge/evidence/publications/serle-from-deserts-the-prophets.md"
+    },
+    {
+      "candidate_id": "shaw-australian-encyclopedia-publication",
+      "slug": "shaw-australian-encyclopedia",
+      "type": "publication",
+      "ku_id": "units/publications/shaw-australian-encyclopedia",
+      "card": "knowledge/units/publications/shaw-australian-encyclopedia.md",
+      "evidence": "knowledge/evidence/publications/shaw-australian-encyclopedia.md"
+    },
+    {
+      "candidate_id": "wheelhouse-digging-stick-to-rotary-publication",
+      "slug": "wheelhouse-digging-stick-to-rotary",
+      "type": "publication",
+      "ku_id": "units/publications/wheelhouse-digging-stick-to-rotary",
+      "card": "knowledge/units/publications/wheelhouse-digging-stick-to-rotary.md",
+      "evidence": "knowledge/evidence/publications/wheelhouse-digging-stick-to-rotary.md"
+    },
+    {
+      "candidate_id": "wilson-wirraway-boomerang-and-the-publication",
+      "slug": "wilson-wirraway-boomerang-and-the",
+      "type": "publication",
+      "ku_id": "units/publications/wilson-wirraway-boomerang-and-the",
+      "card": "knowledge/units/publications/wilson-wirraway-boomerang-and-the.md",
+      "evidence": "knowledge/evidence/publications/wilson-wirraway-boomerang-and-the.md"
+    },
+    {
+      "candidate_id": "calhoun-the-arts-and-crafts-publication",
+      "slug": "calhoun-the-arts-and-crafts",
+      "type": "publication",
+      "ku_id": "units/publications/calhoun-the-arts-and-crafts",
+      "card": "knowledge/units/publications/calhoun-the-arts-and-crafts.md",
+      "evidence": "knowledge/evidence/publications/calhoun-the-arts-and-crafts.md"
+    },
+    {
+      "candidate_id": "jenkins-at-home-a-century-publication",
+      "slug": "jenkins-at-home-a-century",
+      "type": "publication",
+      "ku_id": "units/publications/jenkins-at-home-a-century",
+      "card": "knowledge/units/publications/jenkins-at-home-a-century.md",
+      "evidence": "knowledge/evidence/publications/jenkins-at-home-a-century.md"
+    },
+    {
+      "candidate_id": "king-the-penguin-history-of-publication",
+      "slug": "king-the-penguin-history-of",
+      "type": "publication",
+      "ku_id": "units/publications/king-the-penguin-history-of",
+      "card": "knowledge/units/publications/king-the-penguin-history-of.md",
+      "evidence": "knowledge/evidence/publications/king-the-penguin-history-of.md"
+    },
+    {
+      "candidate_id": "mclaughlin-new-zealand-encyclopedia-publication",
+      "slug": "mclaughlin-new-zealand-encyclopedia",
+      "type": "publication",
+      "ku_id": "units/publications/mclaughlin-new-zealand-encyclopedia",
+      "card": "knowledge/units/publications/mclaughlin-new-zealand-encyclopedia.md",
+      "evidence": "knowledge/evidence/publications/mclaughlin-new-zealand-encyclopedia.md"
+    },
+    {
+      "candidate_id": "mcleod-ithaca-ny-publication",
+      "slug": "mcleod-ithaca-ny",
+      "type": "publication",
+      "ku_id": "units/publications/mcleod-ithaca-ny",
+      "card": "knowledge/units/publications/mcleod-ithaca-ny.md",
+      "evidence": "knowledge/evidence/publications/mcleod-ithaca-ny.md"
+    },
+    {
+      "candidate_id": "rice-the-oxford-history-of-publication",
+      "slug": "rice-the-oxford-history-of",
+      "type": "publication",
+      "ku_id": "units/publications/rice-the-oxford-history-of",
+      "card": "knowledge/units/publications/rice-the-oxford-history-of.md",
+      "evidence": "knowledge/evidence/publications/rice-the-oxford-history-of.md"
+    },
+    {
+      "candidate_id": "sinclair-the-oxford-illustrated-history-publication",
+      "slug": "sinclair-the-oxford-illustrated-history",
+      "type": "publication",
+      "ku_id": "units/publications/sinclair-the-oxford-illustrated-history",
+      "card": "knowledge/units/publications/sinclair-the-oxford-illustrated-history.md",
+      "evidence": "knowledge/evidence/publications/sinclair-the-oxford-illustrated-history.md"
+    },
+    {
+      "candidate_id": "thompson-paste-up-a-century-publication",
+      "slug": "thompson-paste-up-a-century",
+      "type": "publication",
+      "ku_id": "units/publications/thompson-paste-up-a-century",
+      "card": "knowledge/units/publications/thompson-paste-up-a-century.md",
+      "evidence": "knowledge/evidence/publications/thompson-paste-up-a-century.md"
+    },
+    {
+      "candidate_id": "wolfe-well-made-new-zealand-publication",
+      "slug": "wolfe-well-made-new-zealand",
+      "type": "publication",
+      "ku_id": "units/publications/wolfe-well-made-new-zealand",
+      "card": "knowledge/units/publications/wolfe-well-made-new-zealand.md",
+      "evidence": "knowledge/evidence/publications/wolfe-well-made-new-zealand.md"
+    },
+    {
+      "candidate_id": "allen-colonialism-and-the-object-publication",
+      "slug": "allen-colonialism-and-the-object",
+      "type": "publication",
+      "ku_id": "units/publications/allen-colonialism-and-the-object",
+      "card": "knowledge/units/publications/allen-colonialism-and-the-object.md",
+      "evidence": "knowledge/evidence/publications/allen-colonialism-and-the-object.md"
+    },
+    {
+      "candidate_id": "davis-scarlet-hunters-pre-raphaelitism-in-publication",
+      "slug": "davis-scarlet-hunters-pre-raphaelitism-in",
+      "type": "publication",
+      "ku_id": "units/publications/davis-scarlet-hunters-pre-raphaelitism-in",
+      "card": "knowledge/units/publications/davis-scarlet-hunters-pre-raphaelitism-in.md",
+      "evidence": "knowledge/evidence/publications/davis-scarlet-hunters-pre-raphaelitism-in.md"
+    },
+    {
+      "candidate_id": "petersen-the-european-use-of-publication",
+      "slug": "petersen-the-european-use-of",
+      "type": "publication",
+      "ku_id": "units/publications/petersen-the-european-use-of",
+      "card": "knowledge/units/publications/petersen-the-european-use-of.md",
+      "evidence": "knowledge/evidence/publications/petersen-the-european-use-of.md"
+    },
+    {
+      "candidate_id": "canadianpaci-canadian-pacific-poster-art-publication",
+      "slug": "canadianpaci-canadian-pacific-poster-art",
+      "type": "publication",
+      "ku_id": "units/publications/canadianpaci-canadian-pacific-poster-art",
+      "card": "knowledge/units/publications/canadianpaci-canadian-pacific-poster-art.md",
+      "evidence": "knowledge/evidence/publications/canadianpaci-canadian-pacific-poster-art.md"
+    },
+    {
+      "candidate_id": "nonclamorsed-non-clamor-sed-amor-publication",
+      "slug": "nonclamorsed-non-clamor-sed-amor",
+      "type": "publication",
+      "ku_id": "units/publications/nonclamorsed-non-clamor-sed-amor",
+      "card": "knowledge/units/publications/nonclamorsed-non-clamor-sed-amor.md",
+      "evidence": "knowledge/evidence/publications/nonclamorsed-non-clamor-sed-amor.md"
+    },
+    {
+      "candidate_id": "jackson-the-discipline-without-a-publication",
+      "slug": "jackson-the-discipline-without-a",
+      "type": "publication",
+      "ku_id": "units/publications/jackson-the-discipline-without-a",
+      "card": "knowledge/units/publications/jackson-the-discipline-without-a.md",
+      "evidence": "knowledge/evidence/publications/jackson-the-discipline-without-a.md"
+    },
+    {
+      "candidate_id": "thompson-confronting-design-case-studies-publication",
+      "slug": "thompson-confronting-design-case-studies",
+      "type": "publication",
+      "ku_id": "units/publications/thompson-confronting-design-case-studies",
+      "card": "knowledge/units/publications/thompson-confronting-design-case-studies.md",
+      "evidence": "knowledge/evidence/publications/thompson-confronting-design-case-studies.md"
+    }
+  ]
+}

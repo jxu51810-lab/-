@@ -1,0 +1,3406 @@
+{
+  "batch": "2026-12-07-ch13",
+  "count": 425,
+  "cards": [
+    {
+      "candidate_id": "american-civil-war-event",
+      "slug": "american-civil-war",
+      "type": "event",
+      "ku_id": "units/events/american-civil-war",
+      "card": "knowledge/units/events/american-civil-war.md",
+      "evidence": "knowledge/evidence/events/american-civil-war.md"
+    },
+    {
+      "candidate_id": "homestead-act-event",
+      "slug": "homestead-act",
+      "type": "event",
+      "ku_id": "units/events/homestead-act",
+      "card": "knowledge/units/events/homestead-act.md",
+      "evidence": "knowledge/evidence/events/homestead-act.md"
+    },
+    {
+      "candidate_id": "horatio-greenough-person",
+      "slug": "horatio-greenough",
+      "type": "person",
+      "ku_id": "units/persons/horatio-greenough",
+      "card": "knowledge/units/persons/horatio-greenough.md",
+      "evidence": "knowledge/evidence/persons/horatio-greenough.md"
+    },
+    {
+      "candidate_id": "yankee-stonecutter-travels-publication",
+      "slug": "yankee-stonecutter-travels",
+      "type": "publication",
+      "ku_id": "units/publications/yankee-stonecutter-travels",
+      "card": "knowledge/units/publications/yankee-stonecutter-travels.md",
+      "evidence": "knowledge/evidence/publications/yankee-stonecutter-travels.md"
+    },
+    {
+      "candidate_id": "shakers-culture",
+      "slug": "shakers",
+      "type": "culture",
+      "ku_id": "units/cultures/shakers",
+      "card": "knowledge/units/cultures/shakers.md",
+      "evidence": "knowledge/evidence/cultures/shakers.md"
+    },
+    {
+      "candidate_id": "ann-lee-person",
+      "slug": "ann-lee",
+      "type": "person",
+      "ku_id": "units/persons/ann-lee",
+      "card": "knowledge/units/persons/ann-lee.md",
+      "evidence": "knowledge/evidence/persons/ann-lee.md"
+    },
+    {
+      "candidate_id": "tabitha-babbitt-person",
+      "slug": "tabitha-babbitt",
+      "type": "person",
+      "ku_id": "units/persons/tabitha-babbitt",
+      "card": "knowledge/units/persons/tabitha-babbitt.md",
+      "evidence": "knowledge/evidence/persons/tabitha-babbitt.md"
+    },
+    {
+      "candidate_id": "joseph-meacham-person",
+      "slug": "joseph-meacham",
+      "type": "person",
+      "ku_id": "units/persons/joseph-meacham",
+      "card": "knowledge/units/persons/joseph-meacham.md",
+      "evidence": "knowledge/evidence/persons/joseph-meacham.md"
+    },
+    {
+      "candidate_id": "way-marks-publication",
+      "slug": "way-marks",
+      "type": "publication",
+      "ku_id": "units/publications/way-marks",
+      "card": "knowledge/units/publications/way-marks.md",
+      "evidence": "knowledge/evidence/publications/way-marks.md"
+    },
+    {
+      "candidate_id": "david-rowley-person",
+      "slug": "david-rowley",
+      "type": "person",
+      "ku_id": "units/persons/david-rowley",
+      "card": "knowledge/units/persons/david-rowley.md",
+      "evidence": "knowledge/evidence/persons/david-rowley.md"
+    },
+    {
+      "candidate_id": "orren-haskins-person",
+      "slug": "orren-haskins",
+      "type": "person",
+      "ku_id": "units/persons/orren-haskins",
+      "card": "knowledge/units/persons/orren-haskins.md",
+      "evidence": "knowledge/evidence/persons/orren-haskins.md"
+    },
+    {
+      "candidate_id": "james-calver-person",
+      "slug": "james-calver",
+      "type": "person",
+      "ku_id": "units/persons/james-calver",
+      "card": "knowledge/units/persons/james-calver.md",
+      "evidence": "knowledge/evidence/persons/james-calver.md"
+    },
+    {
+      "candidate_id": "new-lebanon-shaker-community-place",
+      "slug": "new-lebanon-shaker-community",
+      "type": "place",
+      "ku_id": "units/places/new-lebanon-shaker-community",
+      "card": "knowledge/units/places/new-lebanon-shaker-community.md",
+      "evidence": "knowledge/evidence/places/new-lebanon-shaker-community.md"
+    },
+    {
+      "candidate_id": "shaker-ladder-back-chair-work",
+      "slug": "shaker-ladder-back-chair",
+      "type": "work",
+      "ku_id": "units/works/shaker-ladder-back-chair",
+      "card": "knowledge/units/works/shaker-ladder-back-chair.md",
+      "evidence": "knowledge/evidence/works/shaker-ladder-back-chair.md"
+    },
+    {
+      "candidate_id": "shaker-improved-washing-machine-work",
+      "slug": "shaker-improved-washing-machine",
+      "type": "work",
+      "ku_id": "units/works/shaker-improved-washing-machine",
+      "card": "knowledge/units/works/shaker-improved-washing-machine.md",
+      "evidence": "knowledge/evidence/works/shaker-improved-washing-machine.md"
+    },
+    {
+      "candidate_id": "new-york-crystal-palace-exhibition-event",
+      "slug": "new-york-crystal-palace-exhibition",
+      "type": "event",
+      "ku_id": "units/events/new-york-crystal-palace-exhibition",
+      "card": "knowledge/units/events/new-york-crystal-palace-exhibition.md",
+      "evidence": "knowledge/evidence/events/new-york-crystal-palace-exhibition.md"
+    },
+    {
+      "candidate_id": "joseph-whitworth-person",
+      "slug": "joseph-whitworth",
+      "type": "person",
+      "ku_id": "units/persons/joseph-whitworth",
+      "card": "knowledge/units/persons/joseph-whitworth.md",
+      "evidence": "knowledge/evidence/persons/joseph-whitworth.md"
+    },
+    {
+      "candidate_id": "george-wallis-person",
+      "slug": "george-wallis",
+      "type": "person",
+      "ku_id": "units/persons/george-wallis",
+      "card": "knowledge/units/persons/george-wallis.md",
+      "evidence": "knowledge/evidence/persons/george-wallis.md"
+    },
+    {
+      "candidate_id": "british-parliamentary-reports-1836-publication",
+      "slug": "british-parliamentary-reports-1836",
+      "type": "publication",
+      "ku_id": "units/publications/british-parliamentary-reports-1836",
+      "card": "knowledge/units/publications/british-parliamentary-reports-1836.md",
+      "evidence": "knowledge/evidence/publications/british-parliamentary-reports-1836.md"
+    },
+    {
+      "candidate_id": "paul-johnson-person",
+      "slug": "paul-johnson",
+      "type": "person",
+      "ku_id": "units/persons/paul-johnson",
+      "card": "knowledge/units/persons/paul-johnson.md",
+      "evidence": "knowledge/evidence/persons/paul-johnson.md"
+    },
+    {
+      "candidate_id": "philadelphia-centennial-exhibition-event",
+      "slug": "philadelphia-centennial-exhibition",
+      "type": "event",
+      "ku_id": "units/events/philadelphia-centennial-exhibition",
+      "card": "knowledge/units/events/philadelphia-centennial-exhibition.md",
+      "evidence": "knowledge/evidence/events/philadelphia-centennial-exhibition.md"
+    },
+    {
+      "candidate_id": "george-corliss-person",
+      "slug": "george-corliss",
+      "type": "person",
+      "ku_id": "units/persons/george-corliss",
+      "card": "knowledge/units/persons/george-corliss.md",
+      "evidence": "knowledge/evidence/persons/george-corliss.md"
+    },
+    {
+      "candidate_id": "frederic-bartholdi-person",
+      "slug": "frederic-bartholdi",
+      "type": "person",
+      "ku_id": "units/persons/frederic-bartholdi",
+      "card": "knowledge/units/persons/frederic-bartholdi.md",
+      "evidence": "knowledge/evidence/persons/frederic-bartholdi.md"
+    },
+    {
+      "candidate_id": "womens-building-1876-institution",
+      "slug": "womens-building-1876",
+      "type": "institution",
+      "ku_id": "units/institutions/womens-building-1876",
+      "card": "knowledge/units/institutions/womens-building-1876.md",
+      "evidence": "knowledge/evidence/institutions/womens-building-1876.md"
+    },
+    {
+      "candidate_id": "j-a-fay-and-co-institution",
+      "slug": "j-a-fay-and-co",
+      "type": "institution",
+      "ku_id": "units/institutions/j-a-fay-and-co",
+      "card": "knowledge/units/institutions/j-a-fay-and-co.md",
+      "evidence": "knowledge/evidence/institutions/j-a-fay-and-co.md"
+    },
+    {
+      "candidate_id": "pratt-whitney-co-institution",
+      "slug": "pratt-whitney-co",
+      "type": "institution",
+      "ku_id": "units/institutions/pratt-whitney-co",
+      "card": "knowledge/units/institutions/pratt-whitney-co.md",
+      "evidence": "knowledge/evidence/institutions/pratt-whitney-co.md"
+    },
+    {
+      "candidate_id": "icely-person",
+      "slug": "icely",
+      "type": "person",
+      "ku_id": "units/persons/icely",
+      "card": "knowledge/units/persons/icely.md",
+      "evidence": "knowledge/evidence/persons/icely.md"
+    },
+    {
+      "candidate_id": "hans-reuleux-person",
+      "slug": "hans-reuleux",
+      "type": "person",
+      "ku_id": "units/persons/hans-reuleux",
+      "card": "knowledge/units/persons/hans-reuleux.md",
+      "evidence": "knowledge/evidence/persons/hans-reuleux.md"
+    },
+    {
+      "candidate_id": "wooton-desk-company-institution",
+      "slug": "wooton-desk-company",
+      "type": "institution",
+      "ku_id": "units/institutions/wooton-desk-company",
+      "card": "knowledge/units/institutions/wooton-desk-company.md",
+      "evidence": "knowledge/evidence/institutions/wooton-desk-company.md"
+    },
+    {
+      "candidate_id": "wooton-secretary-desk-work",
+      "slug": "wooton-secretary-desk",
+      "type": "work",
+      "ku_id": "units/works/wooton-secretary-desk",
+      "card": "knowledge/units/works/wooton-secretary-desk.md",
+      "evidence": "knowledge/evidence/works/wooton-secretary-desk.md"
+    },
+    {
+      "candidate_id": "b-frank-palmer-person",
+      "slug": "b-frank-palmer",
+      "type": "person",
+      "ku_id": "units/persons/b-frank-palmer",
+      "card": "knowledge/units/persons/b-frank-palmer.md",
+      "evidence": "knowledge/evidence/persons/b-frank-palmer.md"
+    },
+    {
+      "candidate_id": "palmer-artificial-leg-work",
+      "slug": "palmer-artificial-leg",
+      "type": "work",
+      "ku_id": "units/works/palmer-artificial-leg",
+      "card": "knowledge/units/works/palmer-artificial-leg.md",
+      "evidence": "knowledge/evidence/works/palmer-artificial-leg.md"
+    },
+    {
+      "candidate_id": "ss-white-dental-manufacturing-company-institution",
+      "slug": "ss-white-dental-manufacturing-company",
+      "type": "institution",
+      "ku_id": "units/institutions/ss-white-dental-manufacturing-company",
+      "card": "knowledge/units/institutions/ss-white-dental-manufacturing-company.md",
+      "evidence": "knowledge/evidence/institutions/ss-white-dental-manufacturing-company.md"
+    },
+    {
+      "candidate_id": "baldwin-locomotive-works-institution",
+      "slug": "baldwin-locomotive-works",
+      "type": "institution",
+      "ku_id": "units/institutions/baldwin-locomotive-works",
+      "card": "knowledge/units/institutions/baldwin-locomotive-works.md",
+      "evidence": "knowledge/evidence/institutions/baldwin-locomotive-works.md"
+    },
+    {
+      "candidate_id": "george-pullman-person",
+      "slug": "george-pullman",
+      "type": "person",
+      "ku_id": "units/persons/george-pullman",
+      "card": "knowledge/units/persons/george-pullman.md",
+      "evidence": "knowledge/evidence/persons/george-pullman.md"
+    },
+    {
+      "candidate_id": "pullman-company-institution",
+      "slug": "pullman-company",
+      "type": "institution",
+      "ku_id": "units/institutions/pullman-company",
+      "card": "knowledge/units/institutions/pullman-company.md",
+      "evidence": "knowledge/evidence/institutions/pullman-company.md"
+    },
+    {
+      "candidate_id": "pullman-pioneer-car-work",
+      "slug": "pullman-pioneer-car",
+      "type": "work",
+      "ku_id": "units/works/pullman-pioneer-car",
+      "card": "knowledge/units/works/pullman-pioneer-car.md",
+      "evidence": "knowledge/evidence/works/pullman-pioneer-car.md"
+    },
+    {
+      "candidate_id": "pullman-delmonico-dining-car-work",
+      "slug": "pullman-delmonico-dining-car",
+      "type": "work",
+      "ku_id": "units/works/pullman-delmonico-dining-car",
+      "card": "knowledge/units/works/pullman-delmonico-dining-car.md",
+      "evidence": "knowledge/evidence/works/pullman-delmonico-dining-car.md"
+    },
+    {
+      "candidate_id": "emma-allison-person",
+      "slug": "emma-allison",
+      "type": "person",
+      "ku_id": "units/persons/emma-allison",
+      "card": "knowledge/units/persons/emma-allison.md",
+      "evidence": "knowledge/evidence/persons/emma-allison.md"
+    },
+    {
+      "candidate_id": "margaret-colvin-person",
+      "slug": "margaret-colvin",
+      "type": "person",
+      "ku_id": "units/persons/margaret-colvin",
+      "card": "knowledge/units/persons/margaret-colvin.md",
+      "evidence": "knowledge/evidence/persons/margaret-colvin.md"
+    },
+    {
+      "candidate_id": "triumph-rotary-washer-work",
+      "slug": "triumph-rotary-washer",
+      "type": "work",
+      "ku_id": "units/works/triumph-rotary-washer",
+      "card": "knowledge/units/works/triumph-rotary-washer.md",
+      "evidence": "knowledge/evidence/works/triumph-rotary-washer.md"
+    },
+    {
+      "candidate_id": "mary-florence-potts-person",
+      "slug": "mary-florence-potts",
+      "type": "person",
+      "ku_id": "units/persons/mary-florence-potts",
+      "card": "knowledge/units/persons/mary-florence-potts.md",
+      "evidence": "knowledge/evidence/persons/mary-florence-potts.md"
+    },
+    {
+      "candidate_id": "jane-wells-person",
+      "slug": "jane-wells",
+      "type": "person",
+      "ku_id": "units/persons/jane-wells",
+      "card": "knowledge/units/persons/jane-wells.md",
+      "evidence": "knowledge/evidence/persons/jane-wells.md"
+    },
+    {
+      "candidate_id": "elizabeth-w-stiles-person",
+      "slug": "elizabeth-w-stiles",
+      "type": "person",
+      "ku_id": "units/persons/elizabeth-w-stiles",
+      "card": "knowledge/units/persons/elizabeth-w-stiles.md",
+      "evidence": "knowledge/evidence/persons/elizabeth-w-stiles.md"
+    },
+    {
+      "candidate_id": "martha-coston-person",
+      "slug": "martha-coston",
+      "type": "person",
+      "ku_id": "units/persons/martha-coston",
+      "card": "knowledge/units/persons/martha-coston.md",
+      "evidence": "knowledge/evidence/persons/martha-coston.md"
+    },
+    {
+      "candidate_id": "robert-shields-person",
+      "slug": "robert-shields",
+      "type": "person",
+      "ku_id": "units/persons/robert-shields",
+      "card": "knowledge/units/persons/robert-shields.md",
+      "evidence": "knowledge/evidence/persons/robert-shields.md"
+    },
+    {
+      "candidate_id": "hannah-suplee-person",
+      "slug": "hannah-suplee",
+      "type": "person",
+      "ku_id": "units/persons/hannah-suplee",
+      "card": "knowledge/units/persons/hannah-suplee.md",
+      "evidence": "knowledge/evidence/persons/hannah-suplee.md"
+    },
+    {
+      "candidate_id": "cincinnati-university-school-of-design-institution",
+      "slug": "cincinnati-university-school-of-design",
+      "type": "institution",
+      "ku_id": "units/institutions/cincinnati-university-school-of-design",
+      "card": "knowledge/units/institutions/cincinnati-university-school-of-design.md",
+      "evidence": "knowledge/evidence/institutions/cincinnati-university-school-of-design.md"
+    },
+    {
+      "candidate_id": "philadelphia-school-of-design-for-women-institution",
+      "slug": "philadelphia-school-of-design-for-women",
+      "type": "institution",
+      "ku_id": "units/institutions/philadelphia-school-of-design-for-women",
+      "card": "knowledge/units/institutions/philadelphia-school-of-design-for-women.md",
+      "evidence": "knowledge/evidence/institutions/philadelphia-school-of-design-for-women.md"
+    },
+    {
+      "candidate_id": "sarah-worthington-king-peter-person",
+      "slug": "sarah-worthington-king-peter",
+      "type": "person",
+      "ku_id": "units/persons/sarah-worthington-king-peter",
+      "card": "knowledge/units/persons/sarah-worthington-king-peter.md",
+      "evidence": "knowledge/evidence/persons/sarah-worthington-king-peter.md"
+    },
+    {
+      "candidate_id": "thomas-braidwood-person",
+      "slug": "thomas-braidwood",
+      "type": "person",
+      "ku_id": "units/persons/thomas-braidwood",
+      "card": "knowledge/units/persons/thomas-braidwood.md",
+      "evidence": "knowledge/evidence/persons/thomas-braidwood.md"
+    },
+    {
+      "candidate_id": "new-england-school-of-design-for-women-institution",
+      "slug": "new-england-school-of-design-for-women",
+      "type": "institution",
+      "ku_id": "units/institutions/new-england-school-of-design-for-women",
+      "card": "knowledge/units/institutions/new-england-school-of-design-for-women.md",
+      "evidence": "knowledge/evidence/institutions/new-england-school-of-design-for-women.md"
+    },
+    {
+      "candidate_id": "w-j-whittaker-person",
+      "slug": "w-j-whittaker",
+      "type": "person",
+      "ku_id": "units/persons/w-j-whittaker",
+      "card": "knowledge/units/persons/w-j-whittaker.md",
+      "evidence": "knowledge/evidence/persons/w-j-whittaker.md"
+    },
+    {
+      "candidate_id": "maryland-institute-baltimore-institution",
+      "slug": "maryland-institute-baltimore",
+      "type": "institution",
+      "ku_id": "units/institutions/maryland-institute-baltimore",
+      "card": "knowledge/units/institutions/maryland-institute-baltimore.md",
+      "evidence": "knowledge/evidence/institutions/maryland-institute-baltimore.md"
+    },
+    {
+      "candidate_id": "new-york-school-of-design-institution",
+      "slug": "new-york-school-of-design",
+      "type": "institution",
+      "ku_id": "units/institutions/new-york-school-of-design",
+      "card": "knowledge/units/institutions/new-york-school-of-design.md",
+      "evidence": "knowledge/evidence/institutions/new-york-school-of-design.md"
+    },
+    {
+      "candidate_id": "susan-carter-person",
+      "slug": "susan-carter",
+      "type": "person",
+      "ku_id": "units/persons/susan-carter",
+      "card": "knowledge/units/persons/susan-carter.md",
+      "evidence": "knowledge/evidence/persons/susan-carter.md"
+    },
+    {
+      "candidate_id": "cooper-union-institution",
+      "slug": "cooper-union",
+      "type": "institution",
+      "ku_id": "units/institutions/cooper-union",
+      "card": "knowledge/units/institutions/cooper-union.md",
+      "evidence": "knowledge/evidence/institutions/cooper-union.md"
+    },
+    {
+      "candidate_id": "walter-smith-person",
+      "slug": "walter-smith",
+      "type": "person",
+      "ku_id": "units/persons/walter-smith",
+      "card": "knowledge/units/persons/walter-smith.md",
+      "evidence": "knowledge/evidence/persons/walter-smith.md"
+    },
+    {
+      "candidate_id": "massachusetts-normal-art-school-institution",
+      "slug": "massachusetts-normal-art-school",
+      "type": "institution",
+      "ku_id": "units/institutions/massachusetts-normal-art-school",
+      "card": "knowledge/units/institutions/massachusetts-normal-art-school.md",
+      "evidence": "knowledge/evidence/institutions/massachusetts-normal-art-school.md"
+    },
+    {
+      "candidate_id": "teachers-manual-free-hand-drawing-publication",
+      "slug": "teachers-manual-free-hand-drawing",
+      "type": "publication",
+      "ku_id": "units/publications/teachers-manual-free-hand-drawing",
+      "card": "knowledge/units/publications/teachers-manual-free-hand-drawing.md",
+      "evidence": "knowledge/evidence/publications/teachers-manual-free-hand-drawing.md"
+    },
+    {
+      "candidate_id": "popular-industrial-art-education-publication",
+      "slug": "popular-industrial-art-education",
+      "type": "publication",
+      "ku_id": "units/publications/popular-industrial-art-education",
+      "card": "knowledge/units/publications/popular-industrial-art-education.md",
+      "evidence": "knowledge/evidence/publications/popular-industrial-art-education.md"
+    },
+    {
+      "candidate_id": "emancipation-proclamation-event",
+      "slug": "emancipation-proclamation",
+      "type": "event",
+      "ku_id": "units/events/emancipation-proclamation",
+      "card": "knowledge/units/events/emancipation-proclamation.md",
+      "evidence": "knowledge/evidence/events/emancipation-proclamation.md"
+    },
+    {
+      "candidate_id": "negro-artisan-publication",
+      "slug": "negro-artisan",
+      "type": "publication",
+      "ku_id": "units/publications/negro-artisan",
+      "card": "knowledge/units/publications/negro-artisan.md",
+      "evidence": "knowledge/evidence/publications/negro-artisan.md"
+    },
+    {
+      "candidate_id": "w-e-b-dubois-person",
+      "slug": "w-e-b-dubois",
+      "type": "person",
+      "ku_id": "units/persons/w-e-b-dubois",
+      "card": "knowledge/units/persons/w-e-b-dubois.md",
+      "evidence": "knowledge/evidence/persons/w-e-b-dubois.md"
+    },
+    {
+      "candidate_id": "booker-t-washington-person",
+      "slug": "booker-t-washington",
+      "type": "person",
+      "ku_id": "units/persons/booker-t-washington",
+      "card": "knowledge/units/persons/booker-t-washington.md",
+      "evidence": "knowledge/evidence/persons/booker-t-washington.md"
+    },
+    {
+      "candidate_id": "tuskegee-normal-industrial-institute-institution",
+      "slug": "tuskegee-normal-industrial-institute",
+      "type": "institution",
+      "ku_id": "units/institutions/tuskegee-normal-industrial-institute",
+      "card": "knowledge/units/institutions/tuskegee-normal-industrial-institute.md",
+      "evidence": "knowledge/evidence/institutions/tuskegee-normal-industrial-institute.md"
+    },
+    {
+      "candidate_id": "hampton-institute-institution",
+      "slug": "hampton-institute",
+      "type": "institution",
+      "ku_id": "units/institutions/hampton-institute",
+      "card": "knowledge/units/institutions/hampton-institute.md",
+      "evidence": "knowledge/evidence/institutions/hampton-institute.md"
+    },
+    {
+      "candidate_id": "alexander-jackson-davis-person",
+      "slug": "alexander-jackson-davis",
+      "type": "person",
+      "ku_id": "units/persons/alexander-jackson-davis",
+      "card": "knowledge/units/persons/alexander-jackson-davis.md",
+      "evidence": "knowledge/evidence/persons/alexander-jackson-davis.md"
+    },
+    {
+      "candidate_id": "davis-lyndhurst-side-chair-work",
+      "slug": "davis-lyndhurst-side-chair",
+      "type": "work",
+      "ku_id": "units/works/davis-lyndhurst-side-chair",
+      "card": "knowledge/units/works/davis-lyndhurst-side-chair.md",
+      "evidence": "knowledge/evidence/works/davis-lyndhurst-side-chair.md"
+    },
+    {
+      "candidate_id": "john-henry-belter-person",
+      "slug": "john-henry-belter",
+      "type": "person",
+      "ku_id": "units/persons/john-henry-belter",
+      "card": "knowledge/units/persons/john-henry-belter.md",
+      "evidence": "knowledge/evidence/persons/john-henry-belter.md"
+    },
+    {
+      "candidate_id": "belter-laminated-rosewood-sofa-work",
+      "slug": "belter-laminated-rosewood-sofa",
+      "type": "work",
+      "ku_id": "units/works/belter-laminated-rosewood-sofa",
+      "card": "knowledge/units/works/belter-laminated-rosewood-sofa.md",
+      "evidence": "knowledge/evidence/works/belter-laminated-rosewood-sofa.md"
+    },
+    {
+      "candidate_id": "thomas-day-person",
+      "slug": "thomas-day",
+      "type": "person",
+      "ku_id": "units/persons/thomas-day",
+      "card": "knowledge/units/persons/thomas-day.md",
+      "evidence": "knowledge/evidence/persons/thomas-day.md"
+    },
+    {
+      "candidate_id": "michael-ettema-person",
+      "slug": "michael-ettema",
+      "type": "person",
+      "ku_id": "units/persons/michael-ettema",
+      "card": "knowledge/units/persons/michael-ettema.md",
+      "evidence": "knowledge/evidence/persons/michael-ettema.md"
+    },
+    {
+      "candidate_id": "household-taste-publication",
+      "slug": "household-taste",
+      "type": "publication",
+      "ku_id": "units/publications/household-taste",
+      "card": "knowledge/units/publications/household-taste.md",
+      "evidence": "knowledge/evidence/publications/household-taste.md"
+    },
+    {
+      "candidate_id": "mary-jean-smith-madigan-person",
+      "slug": "mary-jean-smith-madigan",
+      "type": "person",
+      "ku_id": "units/persons/mary-jean-smith-madigan",
+      "card": "knowledge/units/persons/mary-jean-smith-madigan.md",
+      "evidence": "knowledge/evidence/persons/mary-jean-smith-madigan.md"
+    },
+    {
+      "candidate_id": "herter-brothers-institution",
+      "slug": "herter-brothers",
+      "type": "institution",
+      "ku_id": "units/institutions/herter-brothers",
+      "card": "knowledge/units/institutions/herter-brothers.md",
+      "evidence": "knowledge/evidence/institutions/herter-brothers.md"
+    },
+    {
+      "candidate_id": "gustave-herter-person",
+      "slug": "gustave-herter",
+      "type": "person",
+      "ku_id": "units/persons/gustave-herter",
+      "card": "knowledge/units/persons/gustave-herter.md",
+      "evidence": "knowledge/evidence/persons/gustave-herter.md"
+    },
+    {
+      "candidate_id": "christian-herter-person",
+      "slug": "christian-herter",
+      "type": "person",
+      "ku_id": "units/persons/christian-herter",
+      "card": "knowledge/units/persons/christian-herter.md",
+      "evidence": "knowledge/evidence/persons/christian-herter.md"
+    },
+    {
+      "candidate_id": "alexander-sandier-person",
+      "slug": "alexander-sandier",
+      "type": "person",
+      "ku_id": "units/persons/alexander-sandier",
+      "card": "knowledge/units/persons/alexander-sandier.md",
+      "evidence": "knowledge/evidence/persons/alexander-sandier.md"
+    },
+    {
+      "candidate_id": "phoenix-manufacturing-company-institution",
+      "slug": "phoenix-manufacturing-company",
+      "type": "institution",
+      "ku_id": "units/institutions/phoenix-manufacturing-company",
+      "card": "knowledge/units/institutions/phoenix-manufacturing-company.md",
+      "evidence": "knowledge/evidence/institutions/phoenix-manufacturing-company.md"
+    },
+    {
+      "candidate_id": "william-berke-person",
+      "slug": "william-berke",
+      "type": "person",
+      "ku_id": "units/persons/william-berke",
+      "card": "knowledge/units/persons/william-berke.md",
+      "evidence": "knowledge/evidence/persons/william-berke.md"
+    },
+    {
+      "candidate_id": "grand-rapids-city-place",
+      "slug": "grand-rapids-city",
+      "type": "place",
+      "ku_id": "units/places/grand-rapids-city",
+      "card": "knowledge/units/places/grand-rapids-city.md",
+      "evidence": "knowledge/evidence/places/grand-rapids-city.md"
+    },
+    {
+      "candidate_id": "david-w-kendall-person",
+      "slug": "david-w-kendall",
+      "type": "person",
+      "ku_id": "units/persons/david-w-kendall",
+      "card": "knowledge/units/persons/david-w-kendall.md",
+      "evidence": "knowledge/evidence/persons/david-w-kendall.md"
+    },
+    {
+      "candidate_id": "mckinley-chair-work",
+      "slug": "mckinley-chair",
+      "type": "work",
+      "ku_id": "units/works/mckinley-chair",
+      "card": "knowledge/units/works/mckinley-chair.md",
+      "evidence": "knowledge/evidence/works/mckinley-chair.md"
+    },
+    {
+      "candidate_id": "a-w-hompe-person",
+      "slug": "a-w-hompe",
+      "type": "person",
+      "ku_id": "units/persons/a-w-hompe",
+      "card": "knowledge/units/persons/a-w-hompe.md",
+      "evidence": "knowledge/evidence/persons/a-w-hompe.md"
+    },
+    {
+      "candidate_id": "edgar-somes-person",
+      "slug": "edgar-somes",
+      "type": "person",
+      "ku_id": "units/persons/edgar-somes",
+      "card": "knowledge/units/persons/edgar-somes.md",
+      "evidence": "knowledge/evidence/persons/edgar-somes.md"
+    },
+    {
+      "candidate_id": "a-h-andrews-co-institution",
+      "slug": "a-h-andrews-co",
+      "type": "institution",
+      "ku_id": "units/institutions/a-h-andrews-co",
+      "card": "knowledge/units/institutions/a-h-andrews-co.md",
+      "evidence": "knowledge/evidence/institutions/a-h-andrews-co.md"
+    },
+    {
+      "candidate_id": "alfred-h-andrew-person",
+      "slug": "alfred-h-andrew",
+      "type": "person",
+      "ku_id": "units/persons/alfred-h-andrew",
+      "card": "knowledge/units/persons/alfred-h-andrew.md",
+      "evidence": "knowledge/evidence/persons/alfred-h-andrew.md"
+    },
+    {
+      "candidate_id": "ott-and-brewer-institution",
+      "slug": "ott-and-brewer",
+      "type": "institution",
+      "ku_id": "units/institutions/ott-and-brewer",
+      "card": "knowledge/units/institutions/ott-and-brewer.md",
+      "evidence": "knowledge/evidence/institutions/ott-and-brewer.md"
+    },
+    {
+      "candidate_id": "george-b-mcclellan-person",
+      "slug": "george-b-mcclellan",
+      "type": "person",
+      "ku_id": "units/persons/george-b-mcclellan",
+      "card": "knowledge/units/persons/george-b-mcclellan.md",
+      "evidence": "knowledge/evidence/persons/george-b-mcclellan.md"
+    },
+    {
+      "candidate_id": "rookwood-pottery-institution",
+      "slug": "rookwood-pottery",
+      "type": "institution",
+      "ku_id": "units/institutions/rookwood-pottery",
+      "card": "knowledge/units/institutions/rookwood-pottery.md",
+      "evidence": "knowledge/evidence/institutions/rookwood-pottery.md"
+    },
+    {
+      "candidate_id": "maria-longworth-nichols-person",
+      "slug": "maria-longworth-nichols",
+      "type": "person",
+      "ku_id": "units/persons/maria-longworth-nichols",
+      "card": "knowledge/units/persons/maria-longworth-nichols.md",
+      "evidence": "knowledge/evidence/persons/maria-longworth-nichols.md"
+    },
+    {
+      "candidate_id": "marie-louise-mclaughlin-person",
+      "slug": "marie-louise-mclaughlin",
+      "type": "person",
+      "ku_id": "units/persons/marie-louise-mclaughlin",
+      "card": "knowledge/units/persons/marie-louise-mclaughlin.md",
+      "evidence": "knowledge/evidence/persons/marie-louise-mclaughlin.md"
+    },
+    {
+      "candidate_id": "william-watts-taylor-person",
+      "slug": "william-watts-taylor",
+      "type": "person",
+      "ku_id": "units/persons/william-watts-taylor",
+      "card": "knowledge/units/persons/william-watts-taylor.md",
+      "evidence": "knowledge/evidence/persons/william-watts-taylor.md"
+    },
+    {
+      "candidate_id": "laura-fry-person",
+      "slug": "laura-fry",
+      "type": "person",
+      "ku_id": "units/persons/laura-fry",
+      "card": "knowledge/units/persons/laura-fry.md",
+      "evidence": "knowledge/evidence/persons/laura-fry.md"
+    },
+    {
+      "candidate_id": "royal-art-needlework-school-institution",
+      "slug": "royal-art-needlework-school",
+      "type": "institution",
+      "ku_id": "units/institutions/royal-art-needlework-school",
+      "card": "knowledge/units/institutions/royal-art-needlework-school.md",
+      "evidence": "knowledge/evidence/institutions/royal-art-needlework-school.md"
+    },
+    {
+      "candidate_id": "candace-wheeler-person",
+      "slug": "candace-wheeler",
+      "type": "person",
+      "ku_id": "units/persons/candace-wheeler",
+      "card": "knowledge/units/persons/candace-wheeler.md",
+      "evidence": "knowledge/evidence/persons/candace-wheeler.md"
+    },
+    {
+      "candidate_id": "decorative-art-society-institution",
+      "slug": "decorative-art-society",
+      "type": "institution",
+      "ku_id": "units/institutions/decorative-art-society",
+      "card": "knowledge/units/institutions/decorative-art-society.md",
+      "evidence": "knowledge/evidence/institutions/decorative-art-society.md"
+    },
+    {
+      "candidate_id": "associated-artists-institution",
+      "slug": "associated-artists",
+      "type": "institution",
+      "ku_id": "units/institutions/associated-artists",
+      "card": "knowledge/units/institutions/associated-artists.md",
+      "evidence": "knowledge/evidence/institutions/associated-artists.md"
+    },
+    {
+      "candidate_id": "caroline-townsend-person",
+      "slug": "caroline-townsend",
+      "type": "person",
+      "ku_id": "units/persons/caroline-townsend",
+      "card": "knowledge/units/persons/caroline-townsend.md",
+      "evidence": "knowledge/evidence/persons/caroline-townsend.md"
+    },
+    {
+      "candidate_id": "ida-f-clark-person",
+      "slug": "ida-f-clark",
+      "type": "person",
+      "ku_id": "units/persons/ida-f-clark",
+      "card": "knowledge/units/persons/ida-f-clark.md",
+      "evidence": "knowledge/evidence/persons/ida-f-clark.md"
+    },
+    {
+      "candidate_id": "the-two-paths-publication",
+      "slug": "the-two-paths",
+      "type": "publication",
+      "ku_id": "units/publications/the-two-paths",
+      "card": "knowledge/units/publications/the-two-paths.md",
+      "evidence": "knowledge/evidence/publications/the-two-paths.md"
+    },
+    {
+      "candidate_id": "boston-arts-and-crafts-society-institution",
+      "slug": "boston-arts-and-crafts-society",
+      "type": "institution",
+      "ku_id": "units/institutions/boston-arts-and-crafts-society",
+      "card": "knowledge/units/institutions/boston-arts-and-crafts-society.md",
+      "evidence": "knowledge/evidence/institutions/boston-arts-and-crafts-society.md"
+    },
+    {
+      "candidate_id": "handicraft-magazine-publication",
+      "slug": "handicraft-magazine",
+      "type": "publication",
+      "ku_id": "units/publications/handicraft-magazine",
+      "card": "knowledge/units/publications/handicraft-magazine.md",
+      "evidence": "knowledge/evidence/publications/handicraft-magazine.md"
+    },
+    {
+      "candidate_id": "hull-house-institution",
+      "slug": "hull-house",
+      "type": "institution",
+      "ku_id": "units/institutions/hull-house",
+      "card": "knowledge/units/institutions/hull-house.md",
+      "evidence": "knowledge/evidence/institutions/hull-house.md"
+    },
+    {
+      "candidate_id": "jane-addams-person",
+      "slug": "jane-addams",
+      "type": "person",
+      "ku_id": "units/persons/jane-addams",
+      "card": "knowledge/units/persons/jane-addams.md",
+      "evidence": "knowledge/evidence/persons/jane-addams.md"
+    },
+    {
+      "candidate_id": "ellen-gates-starr-person",
+      "slug": "ellen-gates-starr",
+      "type": "person",
+      "ku_id": "units/persons/ellen-gates-starr",
+      "card": "knowledge/units/persons/ellen-gates-starr.md",
+      "evidence": "knowledge/evidence/persons/ellen-gates-starr.md"
+    },
+    {
+      "candidate_id": "oscar-lovell-triggs-person",
+      "slug": "oscar-lovell-triggs",
+      "type": "person",
+      "ku_id": "units/persons/oscar-lovell-triggs",
+      "card": "knowledge/units/persons/oscar-lovell-triggs.md",
+      "evidence": "knowledge/evidence/persons/oscar-lovell-triggs.md"
+    },
+    {
+      "candidate_id": "industrial-art-league-institution",
+      "slug": "industrial-art-league",
+      "type": "institution",
+      "ku_id": "units/institutions/industrial-art-league",
+      "card": "knowledge/units/institutions/industrial-art-league.md",
+      "evidence": "knowledge/evidence/institutions/industrial-art-league.md"
+    },
+    {
+      "candidate_id": "chapters-history-arts-crafts-publication",
+      "slug": "chapters-history-arts-crafts",
+      "type": "publication",
+      "ku_id": "units/publications/chapters-history-arts-crafts",
+      "card": "knowledge/units/publications/chapters-history-arts-crafts.md",
+      "evidence": "knowledge/evidence/publications/chapters-history-arts-crafts.md"
+    },
+    {
+      "candidate_id": "craftsman-workshops-institution",
+      "slug": "craftsman-workshops",
+      "type": "institution",
+      "ku_id": "units/institutions/craftsman-workshops",
+      "card": "knowledge/units/institutions/craftsman-workshops.md",
+      "evidence": "knowledge/evidence/institutions/craftsman-workshops.md"
+    },
+    {
+      "candidate_id": "elbert-hubbard-person",
+      "slug": "elbert-hubbard",
+      "type": "person",
+      "ku_id": "units/persons/elbert-hubbard",
+      "card": "knowledge/units/persons/elbert-hubbard.md",
+      "evidence": "knowledge/evidence/persons/elbert-hubbard.md"
+    },
+    {
+      "candidate_id": "the-philistine-publication",
+      "slug": "the-philistine",
+      "type": "publication",
+      "ku_id": "units/publications/the-philistine",
+      "card": "knowledge/units/publications/the-philistine.md",
+      "evidence": "knowledge/evidence/publications/the-philistine.md"
+    },
+    {
+      "candidate_id": "dard-hunter-person",
+      "slug": "dard-hunter",
+      "type": "person",
+      "ku_id": "units/persons/dard-hunter",
+      "card": "knowledge/units/persons/dard-hunter.md",
+      "evidence": "knowledge/evidence/persons/dard-hunter.md"
+    },
+    {
+      "candidate_id": "dard-hunter-table-lamp-work",
+      "slug": "dard-hunter-table-lamp",
+      "type": "work",
+      "ku_id": "units/works/dard-hunter-table-lamp",
+      "card": "knowledge/units/works/dard-hunter-table-lamp.md",
+      "evidence": "knowledge/evidence/works/dard-hunter-table-lamp.md"
+    },
+    {
+      "candidate_id": "house-beautiful-publication",
+      "slug": "house-beautiful",
+      "type": "publication",
+      "ku_id": "units/publications/house-beautiful",
+      "card": "knowledge/units/publications/house-beautiful.md",
+      "evidence": "knowledge/evidence/publications/house-beautiful.md"
+    },
+    {
+      "candidate_id": "ladies-home-journal-publication",
+      "slug": "ladies-home-journal",
+      "type": "publication",
+      "ku_id": "units/publications/ladies-home-journal",
+      "card": "knowledge/units/publications/ladies-home-journal.md",
+      "evidence": "knowledge/evidence/publications/ladies-home-journal.md"
+    },
+    {
+      "candidate_id": "edward-bok-person",
+      "slug": "edward-bok",
+      "type": "person",
+      "ku_id": "units/persons/edward-bok",
+      "card": "knowledge/units/persons/edward-bok.md",
+      "evidence": "knowledge/evidence/persons/edward-bok.md"
+    },
+    {
+      "candidate_id": "will-bradley-person",
+      "slug": "will-bradley",
+      "type": "person",
+      "ku_id": "units/persons/will-bradley",
+      "card": "knowledge/units/persons/will-bradley.md",
+      "evidence": "knowledge/evidence/persons/will-bradley.md"
+    },
+    {
+      "candidate_id": "tobey-furniture-company-institution",
+      "slug": "tobey-furniture-company",
+      "type": "institution",
+      "ku_id": "units/institutions/tobey-furniture-company",
+      "card": "knowledge/units/institutions/tobey-furniture-company.md",
+      "evidence": "knowledge/evidence/institutions/tobey-furniture-company.md"
+    },
+    {
+      "candidate_id": "joseph-twyman-person",
+      "slug": "joseph-twyman",
+      "type": "person",
+      "ku_id": "units/persons/joseph-twyman",
+      "card": "knowledge/units/persons/joseph-twyman.md",
+      "evidence": "knowledge/evidence/persons/joseph-twyman.md"
+    },
+    {
+      "candidate_id": "frank-lloyd-wright-person",
+      "slug": "frank-lloyd-wright",
+      "type": "person",
+      "ku_id": "units/persons/frank-lloyd-wright",
+      "card": "knowledge/units/persons/frank-lloyd-wright.md",
+      "evidence": "knowledge/evidence/persons/frank-lloyd-wright.md"
+    },
+    {
+      "candidate_id": "robie-house-dining-furniture-work",
+      "slug": "robie-house-dining-furniture",
+      "type": "work",
+      "ku_id": "units/works/robie-house-dining-furniture",
+      "card": "knowledge/units/works/robie-house-dining-furniture.md",
+      "evidence": "knowledge/evidence/works/robie-house-dining-furniture.md"
+    },
+    {
+      "candidate_id": "george-niedecken-person",
+      "slug": "george-niedecken",
+      "type": "person",
+      "ku_id": "units/persons/george-niedecken",
+      "card": "knowledge/units/persons/george-niedecken.md",
+      "evidence": "knowledge/evidence/persons/george-niedecken.md"
+    },
+    {
+      "candidate_id": "niedecken-walbridge-company-institution",
+      "slug": "niedecken-walbridge-company",
+      "type": "institution",
+      "ku_id": "units/institutions/niedecken-walbridge-company",
+      "card": "knowledge/units/institutions/niedecken-walbridge-company.md",
+      "evidence": "knowledge/evidence/institutions/niedecken-walbridge-company.md"
+    },
+    {
+      "candidate_id": "glen-porter-person",
+      "slug": "glen-porter",
+      "type": "person",
+      "ku_id": "units/persons/glen-porter",
+      "card": "knowledge/units/persons/glen-porter.md",
+      "evidence": "knowledge/evidence/persons/glen-porter.md"
+    },
+    {
+      "candidate_id": "h-r-towne-person",
+      "slug": "h-r-towne",
+      "type": "person",
+      "ku_id": "units/persons/h-r-towne",
+      "card": "knowledge/units/persons/h-r-towne.md",
+      "evidence": "knowledge/evidence/persons/h-r-towne.md"
+    },
+    {
+      "candidate_id": "siegfried-giedion-person",
+      "slug": "siegfried-giedion",
+      "type": "person",
+      "ku_id": "units/persons/siegfried-giedion",
+      "card": "knowledge/units/persons/siegfried-giedion.md",
+      "evidence": "knowledge/evidence/persons/siegfried-giedion.md"
+    },
+    {
+      "candidate_id": "michael-faraday-person",
+      "slug": "michael-faraday",
+      "type": "person",
+      "ku_id": "units/persons/michael-faraday",
+      "card": "knowledge/units/persons/michael-faraday.md",
+      "evidence": "knowledge/evidence/persons/michael-faraday.md"
+    },
+    {
+      "candidate_id": "samuel-f-b-morse-person",
+      "slug": "samuel-f-b-morse",
+      "type": "person",
+      "ku_id": "units/persons/samuel-f-b-morse",
+      "card": "knowledge/units/persons/samuel-f-b-morse.md",
+      "evidence": "knowledge/evidence/persons/samuel-f-b-morse.md"
+    },
+    {
+      "candidate_id": "morse-code-term",
+      "slug": "morse-code",
+      "type": "term",
+      "ku_id": "units/terms/morse-code",
+      "card": "knowledge/units/terms/morse-code.md",
+      "evidence": "knowledge/evidence/terms/morse-code.md"
+    },
+    {
+      "candidate_id": "bell-telephone-company-institution",
+      "slug": "bell-telephone-company",
+      "type": "institution",
+      "ku_id": "units/institutions/bell-telephone-company",
+      "card": "knowledge/units/institutions/bell-telephone-company.md",
+      "evidence": "knowledge/evidence/institutions/bell-telephone-company.md"
+    },
+    {
+      "candidate_id": "thomas-alva-edison-person",
+      "slug": "thomas-alva-edison",
+      "type": "person",
+      "ku_id": "units/persons/thomas-alva-edison",
+      "card": "knowledge/units/persons/thomas-alva-edison.md",
+      "evidence": "knowledge/evidence/persons/thomas-alva-edison.md"
+    },
+    {
+      "candidate_id": "edison-lamp-1879-work",
+      "slug": "edison-lamp-1879",
+      "type": "work",
+      "ku_id": "units/works/edison-lamp-1879",
+      "card": "knowledge/units/works/edison-lamp-1879.md",
+      "evidence": "knowledge/evidence/works/edison-lamp-1879.md"
+    },
+    {
+      "candidate_id": "george-eastman-person",
+      "slug": "george-eastman",
+      "type": "person",
+      "ku_id": "units/persons/george-eastman",
+      "card": "knowledge/units/persons/george-eastman.md",
+      "evidence": "knowledge/evidence/persons/george-eastman.md"
+    },
+    {
+      "candidate_id": "eastman-kodak-company-institution",
+      "slug": "eastman-kodak-company",
+      "type": "institution",
+      "ku_id": "units/institutions/eastman-kodak-company",
+      "card": "knowledge/units/institutions/eastman-kodak-company.md",
+      "evidence": "knowledge/evidence/institutions/eastman-kodak-company.md"
+    },
+    {
+      "candidate_id": "kodak-camera-1888-work",
+      "slug": "kodak-camera-1888",
+      "type": "work",
+      "ku_id": "units/works/kodak-camera-1888",
+      "card": "knowledge/units/works/kodak-camera-1888.md",
+      "evidence": "knowledge/evidence/works/kodak-camera-1888.md"
+    },
+    {
+      "candidate_id": "brownie-camera-work",
+      "slug": "brownie-camera",
+      "type": "work",
+      "ku_id": "units/works/brownie-camera",
+      "card": "knowledge/units/works/brownie-camera.md",
+      "evidence": "knowledge/evidence/works/brownie-camera.md"
+    },
+    {
+      "candidate_id": "c-e-kenneth-mess-person",
+      "slug": "c-e-kenneth-mess",
+      "type": "person",
+      "ku_id": "units/persons/c-e-kenneth-mess",
+      "card": "knowledge/units/persons/c-e-kenneth-mess.md",
+      "evidence": "knowledge/evidence/persons/c-e-kenneth-mess.md"
+    },
+    {
+      "candidate_id": "general-electric-institution",
+      "slug": "general-electric",
+      "type": "institution",
+      "ku_id": "units/institutions/general-electric",
+      "card": "knowledge/units/institutions/general-electric.md",
+      "evidence": "knowledge/evidence/institutions/general-electric.md"
+    },
+    {
+      "candidate_id": "charles-proteus-steinmetz-person",
+      "slug": "charles-proteus-steinmetz",
+      "type": "person",
+      "ku_id": "units/persons/charles-proteus-steinmetz",
+      "card": "knowledge/units/persons/charles-proteus-steinmetz.md",
+      "evidence": "knowledge/evidence/persons/charles-proteus-steinmetz.md"
+    },
+    {
+      "candidate_id": "george-westinghouse-person",
+      "slug": "george-westinghouse",
+      "type": "person",
+      "ku_id": "units/persons/george-westinghouse",
+      "card": "knowledge/units/persons/george-westinghouse.md",
+      "evidence": "knowledge/evidence/persons/george-westinghouse.md"
+    },
+    {
+      "candidate_id": "westinghouse-electric-company-institution",
+      "slug": "westinghouse-electric-company",
+      "type": "institution",
+      "ku_id": "units/institutions/westinghouse-electric-company",
+      "card": "knowledge/units/institutions/westinghouse-electric-company.md",
+      "evidence": "knowledge/evidence/institutions/westinghouse-electric-company.md"
+    },
+    {
+      "candidate_id": "nikolai-tesla-person",
+      "slug": "nikolai-tesla",
+      "type": "person",
+      "ku_id": "units/persons/nikolai-tesla",
+      "card": "knowledge/units/persons/nikolai-tesla.md",
+      "evidence": "knowledge/evidence/persons/nikolai-tesla.md"
+    },
+    {
+      "candidate_id": "international-harvester-company-institution",
+      "slug": "international-harvester-company",
+      "type": "institution",
+      "ku_id": "units/institutions/international-harvester-company",
+      "card": "knowledge/units/institutions/international-harvester-company.md",
+      "evidence": "knowledge/evidence/institutions/international-harvester-company.md"
+    },
+    {
+      "candidate_id": "alfred-thayer-mahan-person",
+      "slug": "alfred-thayer-mahan",
+      "type": "person",
+      "ku_id": "units/persons/alfred-thayer-mahan",
+      "card": "knowledge/units/persons/alfred-thayer-mahan.md",
+      "evidence": "knowledge/evidence/persons/alfred-thayer-mahan.md"
+    },
+    {
+      "candidate_id": "ruth-schwarz-cowan-person",
+      "slug": "ruth-schwarz-cowan",
+      "type": "person",
+      "ku_id": "units/persons/ruth-schwarz-cowan",
+      "card": "knowledge/units/persons/ruth-schwarz-cowan.md",
+      "evidence": "knowledge/evidence/persons/ruth-schwarz-cowan.md"
+    },
+    {
+      "candidate_id": "cast-iron-cooking-stove-work",
+      "slug": "cast-iron-cooking-stove",
+      "type": "work",
+      "ku_id": "units/works/cast-iron-cooking-stove",
+      "card": "knowledge/units/works/cast-iron-cooking-stove.md",
+      "evidence": "knowledge/evidence/works/cast-iron-cooking-stove.md"
+    },
+    {
+      "candidate_id": "catharine-beecher-person",
+      "slug": "catharine-beecher",
+      "type": "person",
+      "ku_id": "units/persons/catharine-beecher",
+      "card": "knowledge/units/persons/catharine-beecher.md",
+      "evidence": "knowledge/evidence/persons/catharine-beecher.md"
+    },
+    {
+      "candidate_id": "harriet-beecher-stowe-person",
+      "slug": "harriet-beecher-stowe",
+      "type": "person",
+      "ku_id": "units/persons/harriet-beecher-stowe",
+      "card": "knowledge/units/persons/harriet-beecher-stowe.md",
+      "evidence": "knowledge/evidence/persons/harriet-beecher-stowe.md"
+    },
+    {
+      "candidate_id": "american-womans-home-publication",
+      "slug": "american-womans-home",
+      "type": "publication",
+      "ku_id": "units/publications/american-womans-home",
+      "card": "knowledge/units/publications/american-womans-home.md",
+      "evidence": "knowledge/evidence/publications/american-womans-home.md"
+    },
+    {
+      "candidate_id": "beecher-fuel-saving-stove-work",
+      "slug": "beecher-fuel-saving-stove",
+      "type": "work",
+      "ku_id": "units/works/beecher-fuel-saving-stove",
+      "card": "knowledge/units/works/beecher-fuel-saving-stove.md",
+      "evidence": "knowledge/evidence/works/beecher-fuel-saving-stove.md"
+    },
+    {
+      "candidate_id": "elias-howe-person",
+      "slug": "elias-howe",
+      "type": "person",
+      "ku_id": "units/persons/elias-howe",
+      "card": "knowledge/units/persons/elias-howe.md",
+      "evidence": "knowledge/evidence/persons/elias-howe.md"
+    },
+    {
+      "candidate_id": "howe-sewing-machine-work",
+      "slug": "howe-sewing-machine",
+      "type": "work",
+      "ku_id": "units/works/howe-sewing-machine",
+      "card": "knowledge/units/works/howe-sewing-machine.md",
+      "evidence": "knowledge/evidence/works/howe-sewing-machine.md"
+    },
+    {
+      "candidate_id": "wheeler-wilson-company-institution",
+      "slug": "wheeler-wilson-company",
+      "type": "institution",
+      "ku_id": "units/institutions/wheeler-wilson-company",
+      "card": "knowledge/units/institutions/wheeler-wilson-company.md",
+      "evidence": "knowledge/evidence/institutions/wheeler-wilson-company.md"
+    },
+    {
+      "candidate_id": "singer-company-institution",
+      "slug": "singer-company",
+      "type": "institution",
+      "ku_id": "units/institutions/singer-company",
+      "card": "knowledge/units/institutions/singer-company.md",
+      "evidence": "knowledge/evidence/institutions/singer-company.md"
+    },
+    {
+      "candidate_id": "golden-age-american-invention-term",
+      "slug": "golden-age-american-invention",
+      "type": "term",
+      "ku_id": "units/terms/golden-age-american-invention",
+      "card": "knowledge/units/terms/golden-age-american-invention.md",
+      "evidence": "knowledge/evidence/terms/golden-age-american-invention.md"
+    },
+    {
+      "candidate_id": "tesla-ac-motor-work",
+      "slug": "tesla-ac-motor",
+      "type": "work",
+      "ku_id": "units/works/tesla-ac-motor",
+      "card": "knowledge/units/works/tesla-ac-motor.md",
+      "evidence": "knowledge/evidence/works/tesla-ac-motor.md"
+    },
+    {
+      "candidate_id": "patent-furniture-term",
+      "slug": "patent-furniture",
+      "type": "term",
+      "ku_id": "units/terms/patent-furniture",
+      "card": "knowledge/units/terms/patent-furniture.md",
+      "evidence": "knowledge/evidence/terms/patent-furniture.md"
+    },
+    {
+      "candidate_id": "christopher-latham-sholes-person",
+      "slug": "christopher-latham-sholes",
+      "type": "person",
+      "ku_id": "units/persons/christopher-latham-sholes",
+      "card": "knowledge/units/persons/christopher-latham-sholes.md",
+      "evidence": "knowledge/evidence/persons/christopher-latham-sholes.md"
+    },
+    {
+      "candidate_id": "sholes-typewriter-work",
+      "slug": "sholes-typewriter",
+      "type": "work",
+      "ku_id": "units/works/sholes-typewriter",
+      "card": "knowledge/units/works/sholes-typewriter.md",
+      "evidence": "knowledge/evidence/works/sholes-typewriter.md"
+    },
+    {
+      "candidate_id": "qwerty-term",
+      "slug": "qwerty",
+      "type": "term",
+      "ku_id": "units/terms/qwerty",
+      "card": "knowledge/units/terms/qwerty.md",
+      "evidence": "knowledge/evidence/terms/qwerty.md"
+    },
+    {
+      "candidate_id": "e-remington-and-son-institution",
+      "slug": "e-remington-and-son",
+      "type": "institution",
+      "ku_id": "units/institutions/e-remington-and-son",
+      "card": "knowledge/units/institutions/e-remington-and-son.md",
+      "evidence": "knowledge/evidence/institutions/e-remington-and-son.md"
+    },
+    {
+      "candidate_id": "remington-no-2-typewriter-work",
+      "slug": "remington-no-2-typewriter",
+      "type": "work",
+      "ku_id": "units/works/remington-no-2-typewriter",
+      "card": "knowledge/units/works/remington-no-2-typewriter.md",
+      "evidence": "knowledge/evidence/works/remington-no-2-typewriter.md"
+    },
+    {
+      "candidate_id": "daniel-burnham-person",
+      "slug": "daniel-burnham",
+      "type": "person",
+      "ku_id": "units/persons/daniel-burnham",
+      "card": "knowledge/units/persons/daniel-burnham.md",
+      "evidence": "knowledge/evidence/persons/daniel-burnham.md"
+    },
+    {
+      "candidate_id": "worlds-columbian-exposition-1893-event",
+      "slug": "worlds-columbian-exposition-1893",
+      "type": "event",
+      "ku_id": "units/events/worlds-columbian-exposition-1893",
+      "card": "knowledge/units/events/worlds-columbian-exposition-1893.md",
+      "evidence": "knowledge/evidence/events/worlds-columbian-exposition-1893.md"
+    },
+    {
+      "candidate_id": "edison-tower-of-light-work",
+      "slug": "edison-tower-of-light",
+      "type": "work",
+      "ku_id": "units/works/edison-tower-of-light",
+      "card": "knowledge/units/works/edison-tower-of-light.md",
+      "evidence": "knowledge/evidence/works/edison-tower-of-light.md"
+    },
+    {
+      "candidate_id": "womens-building-1893-institution",
+      "slug": "womens-building-1893",
+      "type": "institution",
+      "ku_id": "units/institutions/womens-building-1893",
+      "card": "knowledge/units/institutions/womens-building-1893.md",
+      "evidence": "knowledge/evidence/institutions/womens-building-1893.md"
+    },
+    {
+      "candidate_id": "maud-howe-elliott-person",
+      "slug": "maud-howe-elliott",
+      "type": "person",
+      "ku_id": "units/persons/maud-howe-elliott",
+      "card": "knowledge/units/persons/maud-howe-elliott.md",
+      "evidence": "knowledge/evidence/persons/maud-howe-elliott.md"
+    },
+    {
+      "candidate_id": "art-and-handicraft-in-womens-building-publication",
+      "slug": "art-and-handicraft-in-womens-building",
+      "type": "publication",
+      "ku_id": "units/publications/art-and-handicraft-in-womens-building",
+      "card": "knowledge/units/publications/art-and-handicraft-in-womens-building.md",
+      "evidence": "knowledge/evidence/publications/art-and-handicraft-in-womens-building.md"
+    },
+    {
+      "candidate_id": "lawrence-godkin-person",
+      "slug": "lawrence-godkin",
+      "type": "person",
+      "ku_id": "units/persons/lawrence-godkin",
+      "card": "knowledge/units/persons/lawrence-godkin.md",
+      "evidence": "knowledge/evidence/persons/lawrence-godkin.md"
+    },
+    {
+      "candidate_id": "the-nation-publication",
+      "slug": "the-nation",
+      "type": "publication",
+      "ku_id": "units/publications/the-nation",
+      "card": "knowledge/units/publications/the-nation.md",
+      "evidence": "knowledge/evidence/publications/the-nation.md"
+    },
+    {
+      "candidate_id": "chromo-civilization-term",
+      "slug": "chromo-civilization",
+      "type": "term",
+      "ku_id": "units/terms/chromo-civilization",
+      "card": "knowledge/units/terms/chromo-civilization.md",
+      "evidence": "knowledge/evidence/terms/chromo-civilization.md"
+    },
+    {
+      "candidate_id": "ottmar-mergenthaler-person",
+      "slug": "ottmar-mergenthaler",
+      "type": "person",
+      "ku_id": "units/persons/ottmar-mergenthaler",
+      "card": "knowledge/units/persons/ottmar-mergenthaler.md",
+      "evidence": "knowledge/evidence/persons/ottmar-mergenthaler.md"
+    },
+    {
+      "candidate_id": "linotype-machine-work",
+      "slug": "linotype-machine",
+      "type": "work",
+      "ku_id": "units/works/linotype-machine",
+      "card": "knowledge/units/works/linotype-machine.md",
+      "evidence": "knowledge/evidence/works/linotype-machine.md"
+    },
+    {
+      "candidate_id": "tolbert-lanston-person",
+      "slug": "tolbert-lanston",
+      "type": "person",
+      "ku_id": "units/persons/tolbert-lanston",
+      "card": "knowledge/units/persons/tolbert-lanston.md",
+      "evidence": "knowledge/evidence/persons/tolbert-lanston.md"
+    },
+    {
+      "candidate_id": "monotype-machine-work",
+      "slug": "monotype-machine",
+      "type": "work",
+      "ku_id": "units/works/monotype-machine",
+      "card": "knowledge/units/works/monotype-machine.md",
+      "evidence": "knowledge/evidence/works/monotype-machine.md"
+    },
+    {
+      "candidate_id": "alexander-anderson-person",
+      "slug": "alexander-anderson",
+      "type": "person",
+      "ku_id": "units/persons/alexander-anderson",
+      "card": "knowledge/units/persons/alexander-anderson.md",
+      "evidence": "knowledge/evidence/persons/alexander-anderson.md"
+    },
+    {
+      "candidate_id": "montgomery-ward-institution",
+      "slug": "montgomery-ward",
+      "type": "institution",
+      "ku_id": "units/institutions/montgomery-ward",
+      "card": "knowledge/units/institutions/montgomery-ward.md",
+      "evidence": "knowledge/evidence/institutions/montgomery-ward.md"
+    },
+    {
+      "candidate_id": "sears-roebuck-institution",
+      "slug": "sears-roebuck",
+      "type": "institution",
+      "ku_id": "units/institutions/sears-roebuck",
+      "card": "knowledge/units/institutions/sears-roebuck.md",
+      "evidence": "knowledge/evidence/institutions/sears-roebuck.md"
+    },
+    {
+      "candidate_id": "steel-engraving-term",
+      "slug": "steel-engraving",
+      "type": "term",
+      "ku_id": "units/terms/steel-engraving",
+      "card": "knowledge/units/terms/steel-engraving.md",
+      "evidence": "knowledge/evidence/terms/steel-engraving.md"
+    },
+    {
+      "candidate_id": "american-bank-note-company-institution",
+      "slug": "american-bank-note-company",
+      "type": "institution",
+      "ku_id": "units/institutions/american-bank-note-company",
+      "card": "knowledge/units/institutions/american-bank-note-company.md",
+      "evidence": "knowledge/evidence/institutions/american-bank-note-company.md"
+    },
+    {
+      "candidate_id": "asher-b-durand-person",
+      "slug": "asher-b-durand",
+      "type": "person",
+      "ku_id": "units/persons/asher-b-durand",
+      "card": "knowledge/units/persons/asher-b-durand.md",
+      "evidence": "knowledge/evidence/persons/asher-b-durand.md"
+    },
+    {
+      "candidate_id": "william-croome-person",
+      "slug": "william-croome",
+      "type": "person",
+      "ku_id": "units/persons/william-croome",
+      "card": "knowledge/units/persons/william-croome.md",
+      "evidence": "knowledge/evidence/persons/william-croome.md"
+    },
+    {
+      "candidate_id": "f-o-c-darley-person",
+      "slug": "f-o-c-darley",
+      "type": "person",
+      "ku_id": "units/persons/f-o-c-darley",
+      "card": "knowledge/units/persons/f-o-c-darley.md",
+      "evidence": "knowledge/evidence/persons/f-o-c-darley.md"
+    },
+    {
+      "candidate_id": "walter-shirlaw-person",
+      "slug": "walter-shirlaw",
+      "type": "person",
+      "ku_id": "units/persons/walter-shirlaw",
+      "card": "knowledge/units/persons/walter-shirlaw.md",
+      "evidence": "knowledge/evidence/persons/walter-shirlaw.md"
+    },
+    {
+      "candidate_id": "patrick-henry-reason-person",
+      "slug": "patrick-henry-reason",
+      "type": "person",
+      "ku_id": "units/persons/patrick-henry-reason",
+      "card": "knowledge/units/persons/patrick-henry-reason.md",
+      "evidence": "knowledge/evidence/persons/patrick-henry-reason.md"
+    },
+    {
+      "candidate_id": "reason-kneeling-slave-print-work",
+      "slug": "reason-kneeling-slave-print",
+      "type": "work",
+      "ku_id": "units/works/reason-kneeling-slave-print",
+      "card": "knowledge/units/works/reason-kneeling-slave-print.md",
+      "evidence": "knowledge/evidence/works/reason-kneeling-slave-print.md"
+    },
+    {
+      "candidate_id": "richard-hoe-person",
+      "slug": "richard-hoe",
+      "type": "person",
+      "ku_id": "units/persons/richard-hoe",
+      "card": "knowledge/units/persons/richard-hoe.md",
+      "evidence": "knowledge/evidence/persons/richard-hoe.md"
+    },
+    {
+      "candidate_id": "currier-and-ives-institution",
+      "slug": "currier-and-ives",
+      "type": "institution",
+      "ku_id": "units/institutions/currier-and-ives",
+      "card": "knowledge/units/institutions/currier-and-ives.md",
+      "evidence": "knowledge/evidence/institutions/currier-and-ives.md"
+    },
+    {
+      "candidate_id": "nathaniel-currier-person",
+      "slug": "nathaniel-currier",
+      "type": "person",
+      "ku_id": "units/persons/nathaniel-currier",
+      "card": "knowledge/units/persons/nathaniel-currier.md",
+      "evidence": "knowledge/evidence/persons/nathaniel-currier.md"
+    },
+    {
+      "candidate_id": "james-ives-person",
+      "slug": "james-ives",
+      "type": "person",
+      "ku_id": "units/persons/james-ives",
+      "card": "knowledge/units/persons/james-ives.md",
+      "evidence": "knowledge/evidence/persons/james-ives.md"
+    },
+    {
+      "candidate_id": "charles-parsons-person",
+      "slug": "charles-parsons",
+      "type": "person",
+      "ku_id": "units/persons/charles-parsons",
+      "card": "knowledge/units/persons/charles-parsons.md",
+      "evidence": "knowledge/evidence/persons/charles-parsons.md"
+    },
+    {
+      "candidate_id": "fanny-palmer-person",
+      "slug": "fanny-palmer",
+      "type": "person",
+      "ku_id": "units/persons/fanny-palmer",
+      "card": "knowledge/units/persons/fanny-palmer.md",
+      "evidence": "knowledge/evidence/persons/fanny-palmer.md"
+    },
+    {
+      "candidate_id": "louis-prang-person",
+      "slug": "louis-prang",
+      "type": "person",
+      "ku_id": "units/persons/louis-prang",
+      "card": "knowledge/units/persons/louis-prang.md",
+      "evidence": "knowledge/evidence/persons/louis-prang.md"
+    },
+    {
+      "candidate_id": "l-prang-company-institution",
+      "slug": "l-prang-company",
+      "type": "institution",
+      "ku_id": "units/institutions/l-prang-company",
+      "card": "knowledge/units/institutions/l-prang-company.md",
+      "evidence": "knowledge/evidence/institutions/l-prang-company.md"
+    },
+    {
+      "candidate_id": "grafton-tyler-brown-person",
+      "slug": "grafton-tyler-brown",
+      "type": "person",
+      "ku_id": "units/persons/grafton-tyler-brown",
+      "card": "knowledge/units/persons/grafton-tyler-brown.md",
+      "evidence": "knowledge/evidence/persons/grafton-tyler-brown.md"
+    },
+    {
+      "candidate_id": "g-t-brown-company-institution",
+      "slug": "g-t-brown-company",
+      "type": "institution",
+      "ku_id": "units/institutions/g-t-brown-company",
+      "card": "knowledge/units/institutions/g-t-brown-company.md",
+      "evidence": "knowledge/evidence/institutions/g-t-brown-company.md"
+    },
+    {
+      "candidate_id": "illustrated-history-san-mateo-county-publication",
+      "slug": "illustrated-history-san-mateo-county",
+      "type": "publication",
+      "ku_id": "units/publications/illustrated-history-san-mateo-county",
+      "card": "knowledge/units/publications/illustrated-history-san-mateo-county.md",
+      "evidence": "knowledge/evidence/publications/illustrated-history-san-mateo-county.md"
+    },
+    {
+      "candidate_id": "halftone-printing-term",
+      "slug": "halftone-printing",
+      "type": "term",
+      "ku_id": "units/terms/halftone-printing",
+      "card": "knowledge/units/terms/halftone-printing.md",
+      "evidence": "knowledge/evidence/terms/halftone-printing.md"
+    },
+    {
+      "candidate_id": "john-calvin-moss-person",
+      "slug": "john-calvin-moss",
+      "type": "person",
+      "ku_id": "units/persons/john-calvin-moss",
+      "card": "knowledge/units/persons/john-calvin-moss.md",
+      "evidence": "knowledge/evidence/persons/john-calvin-moss.md"
+    },
+    {
+      "candidate_id": "fermin-gillot-person",
+      "slug": "fermin-gillot",
+      "type": "person",
+      "ku_id": "units/persons/fermin-gillot",
+      "card": "knowledge/units/persons/fermin-gillot.md",
+      "evidence": "knowledge/evidence/persons/fermin-gillot.md"
+    },
+    {
+      "candidate_id": "charles-gillot-person",
+      "slug": "charles-gillot",
+      "type": "person",
+      "ku_id": "units/persons/charles-gillot",
+      "card": "knowledge/units/persons/charles-gillot.md",
+      "evidence": "knowledge/evidence/persons/charles-gillot.md"
+    },
+    {
+      "candidate_id": "frederic-ives-person",
+      "slug": "frederic-ives",
+      "type": "person",
+      "ku_id": "units/persons/frederic-ives",
+      "card": "knowledge/units/persons/frederic-ives.md",
+      "evidence": "knowledge/evidence/persons/frederic-ives.md"
+    },
+    {
+      "candidate_id": "new-york-daily-graphic-publication",
+      "slug": "new-york-daily-graphic",
+      "type": "publication",
+      "ku_id": "units/publications/new-york-daily-graphic",
+      "card": "knowledge/units/publications/new-york-daily-graphic.md",
+      "evidence": "knowledge/evidence/publications/new-york-daily-graphic.md"
+    },
+    {
+      "candidate_id": "harper-brothers-institution",
+      "slug": "harper-brothers",
+      "type": "institution",
+      "ku_id": "units/institutions/harper-brothers",
+      "card": "knowledge/units/institutions/harper-brothers.md",
+      "evidence": "knowledge/evidence/institutions/harper-brothers.md"
+    },
+    {
+      "candidate_id": "harpers-new-monthly-publication",
+      "slug": "harpers-new-monthly",
+      "type": "publication",
+      "ku_id": "units/publications/harpers-new-monthly",
+      "card": "knowledge/units/publications/harpers-new-monthly.md",
+      "evidence": "knowledge/evidence/publications/harpers-new-monthly.md"
+    },
+    {
+      "candidate_id": "harpers-weekly-publication",
+      "slug": "harpers-weekly",
+      "type": "publication",
+      "ku_id": "units/publications/harpers-weekly",
+      "card": "knowledge/units/publications/harpers-weekly.md",
+      "evidence": "knowledge/evidence/publications/harpers-weekly.md"
+    },
+    {
+      "candidate_id": "harpers-bazar-publication",
+      "slug": "harpers-bazar",
+      "type": "publication",
+      "ku_id": "units/publications/harpers-bazar",
+      "card": "knowledge/units/publications/harpers-bazar.md",
+      "evidence": "knowledge/evidence/publications/harpers-bazar.md"
+    },
+    {
+      "candidate_id": "harpers-young-people-publication",
+      "slug": "harpers-young-people",
+      "type": "publication",
+      "ku_id": "units/publications/harpers-young-people",
+      "card": "knowledge/units/publications/harpers-young-people.md",
+      "evidence": "knowledge/evidence/publications/harpers-young-people.md"
+    },
+    {
+      "candidate_id": "edwin-austin-abbey-person",
+      "slug": "edwin-austin-abbey",
+      "type": "person",
+      "ku_id": "units/persons/edwin-austin-abbey",
+      "card": "knowledge/units/persons/edwin-austin-abbey.md",
+      "evidence": "knowledge/evidence/persons/edwin-austin-abbey.md"
+    },
+    {
+      "candidate_id": "a-w-frost-person",
+      "slug": "a-w-frost",
+      "type": "person",
+      "ku_id": "units/persons/a-w-frost",
+      "card": "knowledge/units/persons/a-w-frost.md",
+      "evidence": "knowledge/evidence/persons/a-w-frost.md"
+    },
+    {
+      "candidate_id": "e-w-kemble-person",
+      "slug": "e-w-kemble",
+      "type": "person",
+      "ku_id": "units/persons/e-w-kemble",
+      "card": "knowledge/units/persons/e-w-kemble.md",
+      "evidence": "knowledge/evidence/persons/e-w-kemble.md"
+    },
+    {
+      "candidate_id": "howard-pyle-person",
+      "slug": "howard-pyle",
+      "type": "person",
+      "ku_id": "units/persons/howard-pyle",
+      "card": "knowledge/units/persons/howard-pyle.md",
+      "evidence": "knowledge/evidence/persons/howard-pyle.md"
+    },
+    {
+      "candidate_id": "frederic-remington-person",
+      "slug": "frederic-remington",
+      "type": "person",
+      "ku_id": "units/persons/frederic-remington",
+      "card": "knowledge/units/persons/frederic-remington.md",
+      "evidence": "knowledge/evidence/persons/frederic-remington.md"
+    },
+    {
+      "candidate_id": "winslow-homer-person",
+      "slug": "winslow-homer",
+      "type": "person",
+      "ku_id": "units/persons/winslow-homer",
+      "card": "knowledge/units/persons/winslow-homer.md",
+      "evidence": "knowledge/evidence/persons/winslow-homer.md"
+    },
+    {
+      "candidate_id": "mathew-brady-person",
+      "slug": "mathew-brady",
+      "type": "person",
+      "ku_id": "units/persons/mathew-brady",
+      "card": "knowledge/units/persons/mathew-brady.md",
+      "evidence": "knowledge/evidence/persons/mathew-brady.md"
+    },
+    {
+      "candidate_id": "thomas-nast-person",
+      "slug": "thomas-nast",
+      "type": "person",
+      "ku_id": "units/persons/thomas-nast",
+      "card": "knowledge/units/persons/thomas-nast.md",
+      "evidence": "knowledge/evidence/persons/thomas-nast.md"
+    },
+    {
+      "candidate_id": "emancipation-drawing-work",
+      "slug": "emancipation-drawing",
+      "type": "work",
+      "ku_id": "units/works/emancipation-drawing",
+      "card": "knowledge/units/works/emancipation-drawing.md",
+      "evidence": "knowledge/evidence/works/emancipation-drawing.md"
+    },
+    {
+      "candidate_id": "nast-tweed-cartoon-work",
+      "slug": "nast-tweed-cartoon",
+      "type": "work",
+      "ku_id": "units/works/nast-tweed-cartoon",
+      "card": "knowledge/units/works/nast-tweed-cartoon.md",
+      "evidence": "knowledge/evidence/works/nast-tweed-cartoon.md"
+    },
+    {
+      "candidate_id": "william-boss-tweed-person",
+      "slug": "william-boss-tweed",
+      "type": "person",
+      "ku_id": "units/persons/william-boss-tweed",
+      "card": "knowledge/units/persons/william-boss-tweed.md",
+      "evidence": "knowledge/evidence/persons/william-boss-tweed.md"
+    },
+    {
+      "candidate_id": "tammany-hall-institution",
+      "slug": "tammany-hall",
+      "type": "institution",
+      "ku_id": "units/institutions/tammany-hall",
+      "card": "knowledge/units/institutions/tammany-hall.md",
+      "evidence": "knowledge/evidence/institutions/tammany-hall.md"
+    },
+    {
+      "candidate_id": "godeys-ladys-book-publication",
+      "slug": "godeys-ladys-book",
+      "type": "publication",
+      "ku_id": "units/publications/godeys-ladys-book",
+      "card": "knowledge/units/publications/godeys-ladys-book.md",
+      "evidence": "knowledge/evidence/publications/godeys-ladys-book.md"
+    },
+    {
+      "candidate_id": "grahams-magazine-publication",
+      "slug": "grahams-magazine",
+      "type": "publication",
+      "ku_id": "units/publications/grahams-magazine",
+      "card": "knowledge/units/publications/grahams-magazine.md",
+      "evidence": "knowledge/evidence/publications/grahams-magazine.md"
+    },
+    {
+      "candidate_id": "john-sartain-person",
+      "slug": "john-sartain",
+      "type": "person",
+      "ku_id": "units/persons/john-sartain",
+      "card": "knowledge/units/persons/john-sartain.md",
+      "evidence": "knowledge/evidence/persons/john-sartain.md"
+    },
+    {
+      "candidate_id": "gleasons-pictorial-publication",
+      "slug": "gleasons-pictorial",
+      "type": "publication",
+      "ku_id": "units/publications/gleasons-pictorial",
+      "card": "knowledge/units/publications/gleasons-pictorial.md",
+      "evidence": "knowledge/evidence/publications/gleasons-pictorial.md"
+    },
+    {
+      "candidate_id": "frederick-gleason-person",
+      "slug": "frederick-gleason",
+      "type": "person",
+      "ku_id": "units/persons/frederick-gleason",
+      "card": "knowledge/units/persons/frederick-gleason.md",
+      "evidence": "knowledge/evidence/persons/frederick-gleason.md"
+    },
+    {
+      "candidate_id": "frank-leslies-illustrated-newspaper-publication",
+      "slug": "frank-leslies-illustrated-newspaper",
+      "type": "publication",
+      "ku_id": "units/publications/frank-leslies-illustrated-newspaper",
+      "card": "knowledge/units/publications/frank-leslies-illustrated-newspaper.md",
+      "evidence": "knowledge/evidence/publications/frank-leslies-illustrated-newspaper.md"
+    },
+    {
+      "candidate_id": "henry-carter-person",
+      "slug": "henry-carter",
+      "type": "person",
+      "ku_id": "units/persons/henry-carter",
+      "card": "knowledge/units/persons/henry-carter.md",
+      "evidence": "knowledge/evidence/persons/henry-carter.md"
+    },
+    {
+      "candidate_id": "muckraking-term",
+      "slug": "muckraking",
+      "type": "term",
+      "ku_id": "units/terms/muckraking",
+      "card": "knowledge/units/terms/muckraking.md",
+      "evidence": "knowledge/evidence/terms/muckraking.md"
+    },
+    {
+      "candidate_id": "j-c-holland-person",
+      "slug": "j-c-holland",
+      "type": "person",
+      "ku_id": "units/persons/j-c-holland",
+      "card": "knowledge/units/persons/j-c-holland.md",
+      "evidence": "knowledge/evidence/persons/j-c-holland.md"
+    },
+    {
+      "candidate_id": "roswell-smith-person",
+      "slug": "roswell-smith",
+      "type": "person",
+      "ku_id": "units/persons/roswell-smith",
+      "card": "knowledge/units/persons/roswell-smith.md",
+      "evidence": "knowledge/evidence/persons/roswell-smith.md"
+    },
+    {
+      "candidate_id": "scribners-monthly-publication",
+      "slug": "scribners-monthly",
+      "type": "publication",
+      "ku_id": "units/publications/scribners-monthly",
+      "card": "knowledge/units/publications/scribners-monthly.md",
+      "evidence": "knowledge/evidence/publications/scribners-monthly.md"
+    },
+    {
+      "candidate_id": "charles-scribners-sons-institution",
+      "slug": "charles-scribners-sons",
+      "type": "institution",
+      "ku_id": "units/institutions/charles-scribners-sons",
+      "card": "knowledge/units/institutions/charles-scribners-sons.md",
+      "evidence": "knowledge/evidence/institutions/charles-scribners-sons.md"
+    },
+    {
+      "candidate_id": "alexander-wilson-drake-person",
+      "slug": "alexander-wilson-drake",
+      "type": "person",
+      "ku_id": "units/persons/alexander-wilson-drake",
+      "card": "knowledge/units/persons/alexander-wilson-drake.md",
+      "evidence": "knowledge/evidence/persons/alexander-wilson-drake.md"
+    },
+    {
+      "candidate_id": "the-century-magazine-publication",
+      "slug": "the-century-magazine",
+      "type": "publication",
+      "ku_id": "units/publications/the-century-magazine",
+      "card": "knowledge/units/publications/the-century-magazine.md",
+      "evidence": "knowledge/evidence/publications/the-century-magazine.md"
+    },
+    {
+      "candidate_id": "joel-chandler-harris-person",
+      "slug": "joel-chandler-harris",
+      "type": "person",
+      "ku_id": "units/persons/joel-chandler-harris",
+      "card": "knowledge/units/persons/joel-chandler-harris.md",
+      "evidence": "knowledge/evidence/persons/joel-chandler-harris.md"
+    },
+    {
+      "candidate_id": "theodore-low-de-vinne-person",
+      "slug": "theodore-low-de-vinne",
+      "type": "person",
+      "ku_id": "units/persons/theodore-low-de-vinne",
+      "card": "knowledge/units/persons/theodore-low-de-vinne.md",
+      "evidence": "knowledge/evidence/persons/theodore-low-de-vinne.md"
+    },
+    {
+      "candidate_id": "linn-boyd-benton-person",
+      "slug": "linn-boyd-benton",
+      "type": "person",
+      "ku_id": "units/persons/linn-boyd-benton",
+      "card": "knowledge/units/persons/linn-boyd-benton.md",
+      "evidence": "knowledge/evidence/persons/linn-boyd-benton.md"
+    },
+    {
+      "candidate_id": "century-dictionary-publication",
+      "slug": "century-dictionary",
+      "type": "publication",
+      "ku_id": "units/publications/century-dictionary",
+      "card": "knowledge/units/publications/century-dictionary.md",
+      "evidence": "knowledge/evidence/publications/century-dictionary.md"
+    },
+    {
+      "candidate_id": "penny-press-term",
+      "slug": "penny-press",
+      "type": "term",
+      "ku_id": "units/terms/penny-press",
+      "card": "knowledge/units/terms/penny-press.md",
+      "evidence": "knowledge/evidence/terms/penny-press.md"
+    },
+    {
+      "candidate_id": "james-gordon-bennett-person",
+      "slug": "james-gordon-bennett",
+      "type": "person",
+      "ku_id": "units/persons/james-gordon-bennett",
+      "card": "knowledge/units/persons/james-gordon-bennett.md",
+      "evidence": "knowledge/evidence/persons/james-gordon-bennett.md"
+    },
+    {
+      "candidate_id": "new-york-herald-publication",
+      "slug": "new-york-herald",
+      "type": "publication",
+      "ku_id": "units/publications/new-york-herald",
+      "card": "knowledge/units/publications/new-york-herald.md",
+      "evidence": "knowledge/evidence/publications/new-york-herald.md"
+    },
+    {
+      "candidate_id": "ethnic-press-term",
+      "slug": "ethnic-press",
+      "type": "term",
+      "ku_id": "units/terms/ethnic-press",
+      "card": "knowledge/units/terms/ethnic-press.md",
+      "evidence": "knowledge/evidence/terms/ethnic-press.md"
+    },
+    {
+      "candidate_id": "golden-hills-news-publication",
+      "slug": "golden-hills-news",
+      "type": "publication",
+      "ku_id": "units/publications/golden-hills-news",
+      "card": "knowledge/units/publications/golden-hills-news.md",
+      "evidence": "knowledge/evidence/publications/golden-hills-news.md"
+    },
+    {
+      "candidate_id": "kawkab-amrika-publication",
+      "slug": "kawkab-amrika",
+      "type": "publication",
+      "ku_id": "units/publications/kawkab-amrika",
+      "card": "knowledge/units/publications/kawkab-amrika.md",
+      "evidence": "knowledge/evidence/publications/kawkab-amrika.md"
+    },
+    {
+      "candidate_id": "ameryka-publication",
+      "slug": "ameryka",
+      "type": "publication",
+      "ku_id": "units/publications/ameryka",
+      "card": "knowledge/units/publications/ameryka.md",
+      "evidence": "knowledge/evidence/publications/ameryka.md"
+    },
+    {
+      "candidate_id": "neos-kosmos-publication",
+      "slug": "neos-kosmos",
+      "type": "publication",
+      "ku_id": "units/publications/neos-kosmos",
+      "card": "knowledge/units/publications/neos-kosmos.md",
+      "evidence": "knowledge/evidence/publications/neos-kosmos.md"
+    },
+    {
+      "candidate_id": "yiddishe-tageblat-publication",
+      "slug": "yiddishe-tageblat",
+      "type": "publication",
+      "ku_id": "units/publications/yiddishe-tageblat",
+      "card": "knowledge/units/publications/yiddishe-tageblat.md",
+      "evidence": "knowledge/evidence/publications/yiddishe-tageblat.md"
+    },
+    {
+      "candidate_id": "la-voz-de-america-publication",
+      "slug": "la-voz-de-america",
+      "type": "publication",
+      "ku_id": "units/publications/la-voz-de-america",
+      "card": "knowledge/units/publications/la-voz-de-america.md",
+      "evidence": "knowledge/evidence/publications/la-voz-de-america.md"
+    },
+    {
+      "candidate_id": "frederick-douglass-person",
+      "slug": "frederick-douglass",
+      "type": "person",
+      "ku_id": "units/persons/frederick-douglass",
+      "card": "knowledge/units/persons/frederick-douglass.md",
+      "evidence": "knowledge/evidence/persons/frederick-douglass.md"
+    },
+    {
+      "candidate_id": "north-star-publication",
+      "slug": "north-star",
+      "type": "publication",
+      "ku_id": "units/publications/north-star",
+      "card": "knowledge/units/publications/north-star.md",
+      "evidence": "knowledge/evidence/publications/north-star.md"
+    },
+    {
+      "candidate_id": "douglass-monthly-publication",
+      "slug": "douglass-monthly",
+      "type": "publication",
+      "ku_id": "units/publications/douglass-monthly",
+      "card": "knowledge/units/publications/douglass-monthly.md",
+      "evidence": "knowledge/evidence/publications/douglass-monthly.md"
+    },
+    {
+      "candidate_id": "colored-american-magazine-publication",
+      "slug": "colored-american-magazine",
+      "type": "publication",
+      "ku_id": "units/publications/colored-american-magazine",
+      "card": "knowledge/units/publications/colored-american-magazine.md",
+      "evidence": "knowledge/evidence/publications/colored-american-magazine.md"
+    },
+    {
+      "candidate_id": "j-alexandre-skeete-person",
+      "slug": "j-alexandre-skeete",
+      "type": "person",
+      "ku_id": "units/persons/j-alexandre-skeete",
+      "card": "knowledge/units/persons/j-alexandre-skeete.md",
+      "evidence": "knowledge/evidence/persons/j-alexandre-skeete.md"
+    },
+    {
+      "candidate_id": "voice-of-the-negro-publication",
+      "slug": "voice-of-the-negro",
+      "type": "publication",
+      "ku_id": "units/publications/voice-of-the-negro",
+      "card": "knowledge/units/publications/voice-of-the-negro.md",
+      "evidence": "knowledge/evidence/publications/voice-of-the-negro.md"
+    },
+    {
+      "candidate_id": "john-henry-adams-jr-person",
+      "slug": "john-henry-adams-jr",
+      "type": "person",
+      "ku_id": "units/persons/john-henry-adams-jr",
+      "card": "knowledge/units/persons/john-henry-adams-jr.md",
+      "evidence": "knowledge/evidence/persons/john-henry-adams-jr.md"
+    },
+    {
+      "candidate_id": "joseph-pulitzer-person",
+      "slug": "joseph-pulitzer",
+      "type": "person",
+      "ku_id": "units/persons/joseph-pulitzer",
+      "card": "knowledge/units/persons/joseph-pulitzer.md",
+      "evidence": "knowledge/evidence/persons/joseph-pulitzer.md"
+    },
+    {
+      "candidate_id": "new-york-world-publication",
+      "slug": "new-york-world",
+      "type": "publication",
+      "ku_id": "units/publications/new-york-world",
+      "card": "knowledge/units/publications/new-york-world.md",
+      "evidence": "knowledge/evidence/publications/new-york-world.md"
+    },
+    {
+      "candidate_id": "jackson-funeral-picture-work",
+      "slug": "jackson-funeral-picture",
+      "type": "work",
+      "ku_id": "units/works/jackson-funeral-picture",
+      "card": "knowledge/units/works/jackson-funeral-picture.md",
+      "evidence": "knowledge/evidence/works/jackson-funeral-picture.md"
+    },
+    {
+      "candidate_id": "putnam-company-institution",
+      "slug": "putnam-company",
+      "type": "institution",
+      "ku_id": "units/institutions/putnam-company",
+      "card": "knowledge/units/institutions/putnam-company.md",
+      "evidence": "knowledge/evidence/institutions/putnam-company.md"
+    },
+    {
+      "candidate_id": "appleton-company-institution",
+      "slug": "appleton-company",
+      "type": "institution",
+      "ku_id": "units/institutions/appleton-company",
+      "card": "knowledge/units/institutions/appleton-company.md",
+      "evidence": "knowledge/evidence/institutions/appleton-company.md"
+    },
+    {
+      "candidate_id": "international-copyright-law-event",
+      "slug": "international-copyright-law",
+      "type": "event",
+      "ku_id": "units/events/international-copyright-law",
+      "card": "knowledge/units/events/international-copyright-law.md",
+      "evidence": "knowledge/evidence/events/international-copyright-law.md"
+    },
+    {
+      "candidate_id": "harpers-illuminated-bible-publication",
+      "slug": "harpers-illuminated-bible",
+      "type": "publication",
+      "ku_id": "units/publications/harpers-illuminated-bible",
+      "card": "knowledge/units/publications/harpers-illuminated-bible.md",
+      "evidence": "knowledge/evidence/publications/harpers-illuminated-bible.md"
+    },
+    {
+      "candidate_id": "joseph-a-adams-person",
+      "slug": "joseph-a-adams",
+      "type": "person",
+      "ku_id": "units/persons/joseph-a-adams",
+      "card": "knowledge/units/persons/joseph-a-adams.md",
+      "evidence": "knowledge/evidence/persons/joseph-a-adams.md"
+    },
+    {
+      "candidate_id": "john-gadsby-chapman-person",
+      "slug": "john-gadsby-chapman",
+      "type": "person",
+      "ku_id": "units/persons/john-gadsby-chapman",
+      "card": "knowledge/units/persons/john-gadsby-chapman.md",
+      "evidence": "knowledge/evidence/persons/john-gadsby-chapman.md"
+    },
+    {
+      "candidate_id": "copeland-and-day-institution",
+      "slug": "copeland-and-day",
+      "type": "institution",
+      "ku_id": "units/institutions/copeland-and-day",
+      "card": "knowledge/units/institutions/copeland-and-day.md",
+      "evidence": "knowledge/evidence/institutions/copeland-and-day.md"
+    },
+    {
+      "candidate_id": "bertram-grosvenor-goodhue-person",
+      "slug": "bertram-grosvenor-goodhue",
+      "type": "person",
+      "ku_id": "units/persons/bertram-grosvenor-goodhue",
+      "card": "knowledge/units/persons/bertram-grosvenor-goodhue.md",
+      "evidence": "knowledge/evidence/persons/bertram-grosvenor-goodhue.md"
+    },
+    {
+      "candidate_id": "stone-and-kimball-institution",
+      "slug": "stone-and-kimball",
+      "type": "institution",
+      "ku_id": "units/institutions/stone-and-kimball",
+      "card": "knowledge/units/institutions/stone-and-kimball.md",
+      "evidence": "knowledge/evidence/institutions/stone-and-kimball.md"
+    },
+    {
+      "candidate_id": "herbert-stone-person",
+      "slug": "herbert-stone",
+      "type": "person",
+      "ku_id": "units/persons/herbert-stone",
+      "card": "knowledge/units/persons/herbert-stone.md",
+      "evidence": "knowledge/evidence/persons/herbert-stone.md"
+    },
+    {
+      "candidate_id": "ingalls-kimball-person",
+      "slug": "ingalls-kimball",
+      "type": "person",
+      "ku_id": "units/persons/ingalls-kimball",
+      "card": "knowledge/units/persons/ingalls-kimball.md",
+      "evidence": "knowledge/evidence/persons/ingalls-kimball.md"
+    },
+    {
+      "candidate_id": "the-chap-book-publication",
+      "slug": "the-chap-book",
+      "type": "publication",
+      "ku_id": "units/publications/the-chap-book",
+      "card": "knowledge/units/publications/the-chap-book.md",
+      "evidence": "knowledge/evidence/publications/the-chap-book.md"
+    },
+    {
+      "candidate_id": "john-sloan-person",
+      "slug": "john-sloan",
+      "type": "person",
+      "ku_id": "units/persons/john-sloan",
+      "card": "knowledge/units/persons/john-sloan.md",
+      "evidence": "knowledge/evidence/persons/john-sloan.md"
+    },
+    {
+      "candidate_id": "claude-fayette-bragdon-person",
+      "slug": "claude-fayette-bragdon",
+      "type": "person",
+      "ku_id": "units/persons/claude-fayette-bragdon",
+      "card": "knowledge/units/persons/claude-fayette-bragdon.md",
+      "evidence": "knowledge/evidence/persons/claude-fayette-bragdon.md"
+    },
+    {
+      "candidate_id": "max-beerbohm-person",
+      "slug": "max-beerbohm",
+      "type": "person",
+      "ku_id": "units/persons/max-beerbohm",
+      "card": "knowledge/units/persons/max-beerbohm.md",
+      "evidence": "knowledge/evidence/persons/max-beerbohm.md"
+    },
+    {
+      "candidate_id": "way-and-williams-institution",
+      "slug": "way-and-williams",
+      "type": "institution",
+      "ku_id": "units/institutions/way-and-williams",
+      "card": "knowledge/units/institutions/way-and-williams.md",
+      "evidence": "knowledge/evidence/institutions/way-and-williams.md"
+    },
+    {
+      "candidate_id": "j-m-bowles-person",
+      "slug": "j-m-bowles",
+      "type": "person",
+      "ku_id": "units/persons/j-m-bowles",
+      "card": "knowledge/units/persons/j-m-bowles.md",
+      "evidence": "knowledge/evidence/persons/j-m-bowles.md"
+    },
+    {
+      "candidate_id": "modern-art-magazine-publication",
+      "slug": "modern-art-magazine",
+      "type": "publication",
+      "ku_id": "units/publications/modern-art-magazine",
+      "card": "knowledge/units/publications/modern-art-magazine.md",
+      "evidence": "knowledge/evidence/publications/modern-art-magazine.md"
+    },
+    {
+      "candidate_id": "montaigne-typeface-work",
+      "slug": "montaigne-typeface",
+      "type": "work",
+      "ku_id": "units/works/montaigne-typeface",
+      "card": "knowledge/units/works/montaigne-typeface.md",
+      "evidence": "knowledge/evidence/works/montaigne-typeface.md"
+    },
+    {
+      "candidate_id": "centaur-typeface-work",
+      "slug": "centaur-typeface",
+      "type": "work",
+      "ku_id": "units/works/centaur-typeface",
+      "card": "knowledge/units/works/centaur-typeface.md",
+      "evidence": "knowledge/evidence/works/centaur-typeface.md"
+    },
+    {
+      "candidate_id": "maurice-de-guerin-person",
+      "slug": "maurice-de-guerin",
+      "type": "person",
+      "ku_id": "units/persons/maurice-de-guerin",
+      "card": "knowledge/units/persons/maurice-de-guerin.md",
+      "evidence": "knowledge/evidence/persons/maurice-de-guerin.md"
+    },
+    {
+      "candidate_id": "houghton-mifflin-company-institution",
+      "slug": "houghton-mifflin-company",
+      "type": "institution",
+      "ku_id": "units/institutions/houghton-mifflin-company",
+      "card": "knowledge/units/institutions/houghton-mifflin-company.md",
+      "evidence": "knowledge/evidence/institutions/houghton-mifflin-company.md"
+    },
+    {
+      "candidate_id": "riverside-press-institution",
+      "slug": "riverside-press",
+      "type": "institution",
+      "ku_id": "units/institutions/riverside-press",
+      "card": "knowledge/units/institutions/riverside-press.md",
+      "evidence": "knowledge/evidence/institutions/riverside-press.md"
+    },
+    {
+      "candidate_id": "altar-book-publication",
+      "slug": "altar-book",
+      "type": "publication",
+      "ku_id": "units/publications/altar-book",
+      "card": "knowledge/units/publications/altar-book.md",
+      "evidence": "knowledge/evidence/publications/altar-book.md"
+    },
+    {
+      "candidate_id": "daniel-berkeley-updike-person",
+      "slug": "daniel-berkeley-updike",
+      "type": "person",
+      "ku_id": "units/persons/daniel-berkeley-updike",
+      "card": "knowledge/units/persons/daniel-berkeley-updike.md",
+      "evidence": "knowledge/evidence/persons/daniel-berkeley-updike.md"
+    },
+    {
+      "candidate_id": "merrymount-press-institution",
+      "slug": "merrymount-press",
+      "type": "institution",
+      "ku_id": "units/institutions/merrymount-press",
+      "card": "knowledge/units/institutions/merrymount-press.md",
+      "evidence": "knowledge/evidence/institutions/merrymount-press.md"
+    },
+    {
+      "candidate_id": "merrymount-type-work",
+      "slug": "merrymount-type",
+      "type": "work",
+      "ku_id": "units/works/merrymount-type",
+      "card": "knowledge/units/works/merrymount-type.md",
+      "evidence": "knowledge/evidence/works/merrymount-type.md"
+    },
+    {
+      "candidate_id": "herbert-horne-person",
+      "slug": "herbert-horne",
+      "type": "person",
+      "ku_id": "units/persons/herbert-horne",
+      "card": "knowledge/units/persons/herbert-horne.md",
+      "evidence": "knowledge/evidence/persons/herbert-horne.md"
+    },
+    {
+      "candidate_id": "montallegro-type-work",
+      "slug": "montallegro-type",
+      "type": "work",
+      "ku_id": "units/works/montallegro-type",
+      "card": "knowledge/units/works/montallegro-type.md",
+      "evidence": "knowledge/evidence/works/montallegro-type.md"
+    },
+    {
+      "candidate_id": "the-hobby-horse-publication",
+      "slug": "the-hobby-horse",
+      "type": "publication",
+      "ku_id": "units/publications/the-hobby-horse",
+      "card": "knowledge/units/publications/the-hobby-horse.md",
+      "evidence": "knowledge/evidence/publications/the-hobby-horse.md"
+    },
+    {
+      "candidate_id": "printing-types-book-publication",
+      "slug": "printing-types-book",
+      "type": "publication",
+      "ku_id": "units/publications/printing-types-book",
+      "card": "knowledge/units/publications/printing-types-book.md",
+      "evidence": "knowledge/evidence/publications/printing-types-book.md"
+    },
+    {
+      "candidate_id": "volney-b-palmer-person",
+      "slug": "volney-b-palmer",
+      "type": "person",
+      "ku_id": "units/persons/volney-b-palmer",
+      "card": "knowledge/units/persons/volney-b-palmer.md",
+      "evidence": "knowledge/evidence/persons/volney-b-palmer.md"
+    },
+    {
+      "candidate_id": "john-l-hooper-person",
+      "slug": "john-l-hooper",
+      "type": "person",
+      "ku_id": "units/persons/john-l-hooper",
+      "card": "knowledge/units/persons/john-l-hooper.md",
+      "evidence": "knowledge/evidence/persons/john-l-hooper.md"
+    },
+    {
+      "candidate_id": "n-w-ayer-and-son-institution",
+      "slug": "n-w-ayer-and-son",
+      "type": "institution",
+      "ku_id": "units/institutions/n-w-ayer-and-son",
+      "card": "knowledge/units/institutions/n-w-ayer-and-son.md",
+      "evidence": "knowledge/evidence/institutions/n-w-ayer-and-son.md"
+    },
+    {
+      "candidate_id": "francis-wayland-ayer-person",
+      "slug": "francis-wayland-ayer",
+      "type": "person",
+      "ku_id": "units/persons/francis-wayland-ayer",
+      "card": "knowledge/units/persons/francis-wayland-ayer.md",
+      "evidence": "knowledge/evidence/persons/francis-wayland-ayer.md"
+    },
+    {
+      "candidate_id": "lithographic-poster-golden-age-term",
+      "slug": "lithographic-poster-golden-age",
+      "type": "term",
+      "ku_id": "units/terms/lithographic-poster-golden-age",
+      "card": "knowledge/units/terms/lithographic-poster-golden-age.md",
+      "evidence": "knowledge/evidence/terms/lithographic-poster-golden-age.md"
+    },
+    {
+      "candidate_id": "sarony-knapp-and-major-institution",
+      "slug": "sarony-knapp-and-major",
+      "type": "institution",
+      "ku_id": "units/institutions/sarony-knapp-and-major",
+      "card": "knowledge/units/institutions/sarony-knapp-and-major.md",
+      "evidence": "knowledge/evidence/institutions/sarony-knapp-and-major.md"
+    },
+    {
+      "candidate_id": "strobridge-lithographing-company-institution",
+      "slug": "strobridge-lithographing-company",
+      "type": "institution",
+      "ku_id": "units/institutions/strobridge-lithographing-company",
+      "card": "knowledge/units/institutions/strobridge-lithographing-company.md",
+      "evidence": "knowledge/evidence/institutions/strobridge-lithographing-company.md"
+    },
+    {
+      "candidate_id": "myers-bros-institution",
+      "slug": "myers-bros",
+      "type": "institution",
+      "ku_id": "units/institutions/myers-bros",
+      "card": "knowledge/units/institutions/myers-bros.md",
+      "evidence": "knowledge/evidence/institutions/myers-bros.md"
+    },
+    {
+      "candidate_id": "myers-reconciliation-poster-work",
+      "slug": "myers-reconciliation-poster",
+      "type": "work",
+      "ku_id": "units/works/myers-reconciliation-poster",
+      "card": "knowledge/units/works/myers-reconciliation-poster.md",
+      "evidence": "knowledge/evidence/works/myers-reconciliation-poster.md"
+    },
+    {
+      "candidate_id": "uncle-sam-farm-poster-work",
+      "slug": "uncle-sam-farm-poster",
+      "type": "work",
+      "ku_id": "units/works/uncle-sam-farm-poster",
+      "card": "knowledge/units/works/uncle-sam-farm-poster.md",
+      "evidence": "knowledge/evidence/works/uncle-sam-farm-poster.md"
+    },
+    {
+      "candidate_id": "edward-penfield-person",
+      "slug": "edward-penfield",
+      "type": "person",
+      "ku_id": "units/persons/edward-penfield",
+      "card": "knowledge/units/persons/edward-penfield.md",
+      "evidence": "knowledge/evidence/persons/edward-penfield.md"
+    },
+    {
+      "candidate_id": "will-carqueville-person",
+      "slug": "will-carqueville",
+      "type": "person",
+      "ku_id": "units/persons/will-carqueville",
+      "card": "knowledge/units/persons/will-carqueville.md",
+      "evidence": "knowledge/evidence/persons/will-carqueville.md"
+    },
+    {
+      "candidate_id": "maxfield-parrish-person",
+      "slug": "maxfield-parrish",
+      "type": "person",
+      "ku_id": "units/persons/maxfield-parrish",
+      "card": "knowledge/units/persons/maxfield-parrish.md",
+      "evidence": "knowledge/evidence/persons/maxfield-parrish.md"
+    },
+    {
+      "candidate_id": "c-allan-gilbert-person",
+      "slug": "c-allan-gilbert",
+      "type": "person",
+      "ku_id": "units/persons/c-allan-gilbert",
+      "card": "knowledge/units/persons/c-allan-gilbert.md",
+      "evidence": "knowledge/evidence/persons/c-allan-gilbert.md"
+    },
+    {
+      "candidate_id": "louis-rhead-person",
+      "slug": "louis-rhead",
+      "type": "person",
+      "ku_id": "units/persons/louis-rhead",
+      "card": "knowledge/units/persons/louis-rhead.md",
+      "evidence": "knowledge/evidence/persons/louis-rhead.md"
+    },
+    {
+      "candidate_id": "j-c-leyendecker-person",
+      "slug": "j-c-leyendecker",
+      "type": "person",
+      "ku_id": "units/persons/j-c-leyendecker",
+      "card": "knowledge/units/persons/j-c-leyendecker.md",
+      "evidence": "knowledge/evidence/persons/j-c-leyendecker.md"
+    },
+    {
+      "candidate_id": "frank-nankivell-person",
+      "slug": "frank-nankivell",
+      "type": "person",
+      "ku_id": "units/persons/frank-nankivell",
+      "card": "knowledge/units/persons/frank-nankivell.md",
+      "evidence": "knowledge/evidence/persons/frank-nankivell.md"
+    },
+    {
+      "candidate_id": "e-b-bird-person",
+      "slug": "e-b-bird",
+      "type": "person",
+      "ku_id": "units/persons/e-b-bird",
+      "card": "knowledge/units/persons/e-b-bird.md",
+      "evidence": "knowledge/evidence/persons/e-b-bird.md"
+    },
+    {
+      "candidate_id": "florence-lundborg-person",
+      "slug": "florence-lundborg",
+      "type": "person",
+      "ku_id": "units/persons/florence-lundborg",
+      "card": "knowledge/units/persons/florence-lundborg.md",
+      "evidence": "knowledge/evidence/persons/florence-lundborg.md"
+    },
+    {
+      "candidate_id": "ethel-reed-person",
+      "slug": "ethel-reed",
+      "type": "person",
+      "ku_id": "units/persons/ethel-reed",
+      "card": "knowledge/units/persons/ethel-reed.md",
+      "evidence": "knowledge/evidence/persons/ethel-reed.md"
+    },
+    {
+      "candidate_id": "john-twachtman-person",
+      "slug": "john-twachtman",
+      "type": "person",
+      "ku_id": "units/persons/john-twachtman",
+      "card": "knowledge/units/persons/john-twachtman.md",
+      "evidence": "knowledge/evidence/persons/john-twachtman.md"
+    },
+    {
+      "candidate_id": "the-echo-publication",
+      "slug": "the-echo",
+      "type": "publication",
+      "ku_id": "units/publications/the-echo",
+      "card": "knowledge/units/publications/the-echo.md",
+      "evidence": "knowledge/evidence/publications/the-echo.md"
+    },
+    {
+      "candidate_id": "the-owl-publication",
+      "slug": "the-owl",
+      "type": "publication",
+      "ku_id": "units/publications/the-owl",
+      "card": "knowledge/units/publications/the-owl.md",
+      "evidence": "knowledge/evidence/publications/the-owl.md"
+    },
+    {
+      "candidate_id": "moods-publication",
+      "slug": "moods",
+      "type": "publication",
+      "ku_id": "units/publications/moods",
+      "card": "knowledge/units/publications/moods.md",
+      "evidence": "knowledge/evidence/publications/moods.md"
+    },
+    {
+      "candidate_id": "red-letter-publication",
+      "slug": "red-letter",
+      "type": "publication",
+      "ku_id": "units/publications/red-letter",
+      "card": "knowledge/units/publications/red-letter.md",
+      "evidence": "knowledge/evidence/publications/red-letter.md"
+    },
+    {
+      "candidate_id": "the-lark-publication",
+      "slug": "the-lark",
+      "type": "publication",
+      "ku_id": "units/publications/the-lark",
+      "card": "knowledge/units/publications/the-lark.md",
+      "evidence": "knowledge/evidence/publications/the-lark.md"
+    },
+    {
+      "candidate_id": "ellen-mazur-thomson-person",
+      "slug": "ellen-mazur-thomson",
+      "type": "person",
+      "ku_id": "units/persons/ellen-mazur-thomson",
+      "card": "knowledge/units/persons/ellen-mazur-thomson.md",
+      "evidence": "knowledge/evidence/persons/ellen-mazur-thomson.md"
+    },
+    {
+      "candidate_id": "fred-goudy-person",
+      "slug": "fred-goudy",
+      "type": "person",
+      "ku_id": "units/persons/fred-goudy",
+      "card": "knowledge/units/persons/fred-goudy.md",
+      "evidence": "knowledge/evidence/persons/fred-goudy.md"
+    },
+    {
+      "candidate_id": "camelot-press-institution",
+      "slug": "camelot-press",
+      "type": "institution",
+      "ku_id": "units/institutions/camelot-press",
+      "card": "knowledge/units/institutions/camelot-press.md",
+      "evidence": "knowledge/evidence/institutions/camelot-press.md"
+    },
+    {
+      "candidate_id": "camelot-typeface-work",
+      "slug": "camelot-typeface",
+      "type": "work",
+      "ku_id": "units/works/camelot-typeface",
+      "card": "knowledge/units/works/camelot-typeface.md",
+      "evidence": "knowledge/evidence/works/camelot-typeface.md"
+    },
+    {
+      "candidate_id": "village-typeface-work",
+      "slug": "village-typeface",
+      "type": "work",
+      "ku_id": "units/works/village-typeface",
+      "card": "knowledge/units/works/village-typeface.md",
+      "evidence": "knowledge/evidence/works/village-typeface.md"
+    },
+    {
+      "candidate_id": "village-press-institution",
+      "slug": "village-press",
+      "type": "institution",
+      "ku_id": "units/institutions/village-press",
+      "card": "knowledge/units/institutions/village-press.md",
+      "evidence": "knowledge/evidence/institutions/village-press.md"
+    },
+    {
+      "candidate_id": "bertha-goudy-person",
+      "slug": "bertha-goudy",
+      "type": "person",
+      "ku_id": "units/persons/bertha-goudy",
+      "card": "knowledge/units/persons/bertha-goudy.md",
+      "evidence": "knowledge/evidence/persons/bertha-goudy.md"
+    },
+    {
+      "candidate_id": "inland-printer-publication",
+      "slug": "inland-printer",
+      "type": "publication",
+      "ku_id": "units/publications/inland-printer",
+      "card": "knowledge/units/publications/inland-printer.md",
+      "evidence": "knowledge/evidence/publications/inland-printer.md"
+    },
+    {
+      "candidate_id": "frank-holmes-school-institution",
+      "slug": "frank-holmes-school",
+      "type": "institution",
+      "ku_id": "units/institutions/frank-holmes-school",
+      "card": "knowledge/units/institutions/frank-holmes-school.md",
+      "evidence": "knowledge/evidence/institutions/frank-holmes-school.md"
+    },
+    {
+      "candidate_id": "w-a-dwiggins-person",
+      "slug": "w-a-dwiggins",
+      "type": "person",
+      "ku_id": "units/persons/w-a-dwiggins",
+      "card": "knowledge/units/persons/w-a-dwiggins.md",
+      "evidence": "knowledge/evidence/persons/w-a-dwiggins.md"
+    },
+    {
+      "candidate_id": "oswald-cooper-person",
+      "slug": "oswald-cooper",
+      "type": "person",
+      "ku_id": "units/persons/oswald-cooper",
+      "card": "knowledge/units/persons/oswald-cooper.md",
+      "evidence": "knowledge/evidence/persons/oswald-cooper.md"
+    },
+    {
+      "candidate_id": "lakeside-press-institution",
+      "slug": "lakeside-press",
+      "type": "institution",
+      "ku_id": "units/institutions/lakeside-press",
+      "card": "knowledge/units/institutions/lakeside-press.md",
+      "evidence": "knowledge/evidence/institutions/lakeside-press.md"
+    },
+    {
+      "candidate_id": "bradley-typeface-work",
+      "slug": "bradley-typeface",
+      "type": "work",
+      "ku_id": "units/works/bradley-typeface",
+      "card": "knowledge/units/works/bradley-typeface.md",
+      "evidence": "knowledge/evidence/works/bradley-typeface.md"
+    },
+    {
+      "candidate_id": "the-twins-poster-work",
+      "slug": "the-twins-poster",
+      "type": "work",
+      "ku_id": "units/works/the-twins-poster",
+      "card": "knowledge/units/works/the-twins-poster.md",
+      "evidence": "knowledge/evidence/works/the-twins-poster.md"
+    },
+    {
+      "candidate_id": "wayside-press-institution",
+      "slug": "wayside-press",
+      "type": "institution",
+      "ku_id": "units/institutions/wayside-press",
+      "card": "knowledge/units/institutions/wayside-press.md",
+      "evidence": "knowledge/evidence/institutions/wayside-press.md"
+    },
+    {
+      "candidate_id": "bradley-his-book-publication",
+      "slug": "bradley-his-book",
+      "type": "publication",
+      "ku_id": "units/publications/bradley-his-book",
+      "card": "knowledge/units/publications/bradley-his-book.md",
+      "evidence": "knowledge/evidence/publications/bradley-his-book.md"
+    },
+    {
+      "candidate_id": "strathmore-sample-book-work",
+      "slug": "strathmore-sample-book",
+      "type": "work",
+      "ku_id": "units/works/strathmore-sample-book",
+      "card": "knowledge/units/works/strathmore-sample-book.md",
+      "evidence": "knowledge/evidence/works/strathmore-sample-book.md"
+    },
+    {
+      "candidate_id": "american-chap-books-publication",
+      "slug": "american-chap-books",
+      "type": "publication",
+      "ku_id": "units/publications/american-chap-books",
+      "card": "knowledge/units/publications/american-chap-books.md",
+      "evidence": "knowledge/evidence/publications/american-chap-books.md"
+    },
+    {
+      "candidate_id": "coca-cola-script-logo-work",
+      "slug": "coca-cola-script-logo",
+      "type": "work",
+      "ku_id": "units/works/coca-cola-script-logo",
+      "card": "knowledge/units/works/coca-cola-script-logo.md",
+      "evidence": "knowledge/evidence/works/coca-cola-script-logo.md"
+    },
+    {
+      "candidate_id": "frank-robinson-person",
+      "slug": "frank-robinson",
+      "type": "person",
+      "ku_id": "units/persons/frank-robinson",
+      "card": "knowledge/units/persons/frank-robinson.md",
+      "evidence": "knowledge/evidence/persons/frank-robinson.md"
+    },
+    {
+      "candidate_id": "john-s-pemberton-person",
+      "slug": "john-s-pemberton",
+      "type": "person",
+      "ku_id": "units/persons/john-s-pemberton",
+      "card": "knowledge/units/persons/john-s-pemberton.md",
+      "evidence": "knowledge/evidence/persons/john-s-pemberton.md"
+    },
+    {
+      "candidate_id": "levi-strauss-trademark-work",
+      "slug": "levi-strauss-trademark",
+      "type": "work",
+      "ku_id": "units/works/levi-strauss-trademark",
+      "card": "knowledge/units/works/levi-strauss-trademark.md",
+      "evidence": "knowledge/evidence/works/levi-strauss-trademark.md"
+    },
+    {
+      "candidate_id": "his-masters-voice-work",
+      "slug": "his-masters-voice",
+      "type": "work",
+      "ku_id": "units/works/his-masters-voice",
+      "card": "knowledge/units/works/his-masters-voice.md",
+      "evidence": "knowledge/evidence/works/his-masters-voice.md"
+    },
+    {
+      "candidate_id": "francis-barraud-person",
+      "slug": "francis-barraud",
+      "type": "person",
+      "ku_id": "units/persons/francis-barraud",
+      "card": "knowledge/units/persons/francis-barraud.md",
+      "evidence": "knowledge/evidence/persons/francis-barraud.md"
+    },
+    {
+      "candidate_id": "national-biscuit-company-institution",
+      "slug": "national-biscuit-company",
+      "type": "institution",
+      "ku_id": "units/institutions/national-biscuit-company",
+      "card": "knowledge/units/institutions/national-biscuit-company.md",
+      "evidence": "knowledge/evidence/institutions/national-biscuit-company.md"
+    },
+    {
+      "candidate_id": "uneeda-biscuit-work",
+      "slug": "uneeda-biscuit",
+      "type": "work",
+      "ku_id": "units/works/uneeda-biscuit",
+      "card": "knowledge/units/works/uneeda-biscuit.md",
+      "evidence": "knowledge/evidence/works/uneeda-biscuit.md"
+    },
+    {
+      "candidate_id": "quaker-oats-man-work",
+      "slug": "quaker-oats-man",
+      "type": "work",
+      "ku_id": "units/works/quaker-oats-man",
+      "card": "knowledge/units/works/quaker-oats-man.md",
+      "evidence": "knowledge/evidence/works/quaker-oats-man.md"
+    },
+    {
+      "candidate_id": "fisk-tire-trademark-work",
+      "slug": "fisk-tire-trademark",
+      "type": "work",
+      "ku_id": "units/works/fisk-tire-trademark",
+      "card": "knowledge/units/works/fisk-tire-trademark.md",
+      "evidence": "knowledge/evidence/works/fisk-tire-trademark.md"
+    },
+    {
+      "candidate_id": "racial-stereotyping-trademarks-term",
+      "slug": "racial-stereotyping-trademarks",
+      "type": "term",
+      "ku_id": "units/terms/racial-stereotyping-trademarks",
+      "card": "knowledge/units/terms/racial-stereotyping-trademarks.md",
+      "evidence": "knowledge/evidence/terms/racial-stereotyping-trademarks.md"
+    },
+    {
+      "candidate_id": "gold-dust-washing-powder-work",
+      "slug": "gold-dust-washing-powder",
+      "type": "work",
+      "ku_id": "units/works/gold-dust-washing-powder",
+      "card": "knowledge/units/works/gold-dust-washing-powder.md",
+      "evidence": "knowledge/evidence/works/gold-dust-washing-powder.md"
+    },
+    {
+      "candidate_id": "aunt-jemima-term",
+      "slug": "aunt-jemima",
+      "type": "term",
+      "ku_id": "units/terms/aunt-jemima",
+      "card": "knowledge/units/terms/aunt-jemima.md",
+      "evidence": "knowledge/evidence/terms/aunt-jemima.md"
+    },
+    {
+      "candidate_id": "black-american-advertising-posters-nineteenth-publication",
+      "slug": "black-american-advertising-posters-nineteenth",
+      "type": "publication",
+      "ku_id": "units/publications/black-american-advertising-posters-nineteenth",
+      "card": "knowledge/units/publications/black-american-advertising-posters-nineteenth.md",
+      "evidence": "knowledge/evidence/publications/black-american-advertising-posters-nineteenth.md"
+    },
+    {
+      "candidate_id": "blumenthal-the-printed-book-america-publication",
+      "slug": "blumenthal-the-printed-book-america",
+      "type": "publication",
+      "ku_id": "units/publications/blumenthal-the-printed-book-america",
+      "card": "knowledge/units/publications/blumenthal-the-printed-book-america.md",
+      "evidence": "knowledge/evidence/publications/blumenthal-the-printed-book-america.md"
+    },
+    {
+      "candidate_id": "boris-art-labor-publication",
+      "slug": "boris-art-labor",
+      "type": "publication",
+      "ku_id": "units/publications/boris-art-labor",
+      "card": "knowledge/units/publications/boris-art-labor.md",
+      "evidence": "knowledge/evidence/publications/boris-art-labor.md"
+    },
+    {
+      "candidate_id": "brinkley-the-unfinished-nation-publication",
+      "slug": "brinkley-the-unfinished-nation",
+      "type": "publication",
+      "ku_id": "units/publications/brinkley-the-unfinished-nation",
+      "card": "knowledge/units/publications/brinkley-the-unfinished-nation.md",
+      "evidence": "knowledge/evidence/publications/brinkley-the-unfinished-nation.md"
+    },
+    {
+      "candidate_id": "bullock-the-african-american-periodical-press-publication",
+      "slug": "bullock-the-african-american-periodical-press",
+      "type": "publication",
+      "ku_id": "units/publications/bullock-the-african-american-periodical-press",
+      "card": "knowledge/units/publications/bullock-the-african-american-periodical-press.md",
+      "evidence": "knowledge/evidence/publications/bullock-the-african-american-periodical-press.md"
+    },
+    {
+      "candidate_id": "burg-chicago-s-white-city-publication",
+      "slug": "burg-chicago-s-white-city",
+      "type": "publication",
+      "ku_id": "units/publications/burg-chicago-s-white-city",
+      "card": "knowledge/units/publications/burg-chicago-s-white-city.md",
+      "evidence": "knowledge/evidence/publications/burg-chicago-s-white-city.md"
+    },
+    {
+      "candidate_id": "lexingtonuni--publication",
+      "slug": "lexingtonuni-",
+      "type": "publication",
+      "ku_id": "units/publications/lexingtonuni-",
+      "card": "knowledge/units/publications/lexingtonuni-.md",
+      "evidence": "knowledge/evidence/publications/lexingtonuni-.md"
+    },
+    {
+      "candidate_id": "byrn-the-progress-invention-nineteenth-publication",
+      "slug": "byrn-the-progress-invention-nineteenth",
+      "type": "publication",
+      "ku_id": "units/publications/byrn-the-progress-invention-nineteenth",
+      "card": "knowledge/units/publications/byrn-the-progress-invention-nineteenth.md",
+      "evidence": "knowledge/evidence/publications/byrn-the-progress-invention-nineteenth.md"
+    },
+    {
+      "candidate_id": "callen-women-arts-crafts-movement-publication",
+      "slug": "callen-women-arts-crafts-movement",
+      "type": "publication",
+      "ku_id": "units/publications/callen-women-arts-crafts-movement",
+      "card": "knowledge/units/publications/callen-women-arts-crafts-movement.md",
+      "evidence": "knowledge/evidence/publications/callen-women-arts-crafts-movement.md"
+    },
+    {
+      "candidate_id": "carter-twentieth-century-type-designers-publication",
+      "slug": "carter-twentieth-century-type-designers",
+      "type": "publication",
+      "ku_id": "units/publications/carter-twentieth-century-type-designers",
+      "card": "knowledge/units/publications/carter-twentieth-century-type-designers.md",
+      "evidence": "knowledge/evidence/publications/carter-twentieth-century-type-designers.md"
+    },
+    {
+      "candidate_id": "chalmers-graeme-women-nineteenth-century-art-publication",
+      "slug": "chalmers-graeme-women-nineteenth-century-art",
+      "type": "publication",
+      "ku_id": "units/publications/chalmers-graeme-women-nineteenth-century-art",
+      "card": "knowledge/units/publications/chalmers-graeme-women-nineteenth-century-art.md",
+      "evidence": "knowledge/evidence/publications/chalmers-graeme-women-nineteenth-century-art.md"
+    },
+    {
+      "candidate_id": "athcenturygo-reston-va-publication",
+      "slug": "athcenturygo-reston-va",
+      "type": "publication",
+      "ku_id": "units/publications/athcenturygo-reston-va",
+      "card": "knowledge/units/publications/athcenturygo-reston-va.md",
+      "evidence": "knowledge/evidence/publications/athcenturygo-reston-va.md"
+    },
+    {
+      "candidate_id": "chappell-a-short-history-printed-publication",
+      "slug": "chappell-a-short-history-printed",
+      "type": "publication",
+      "ku_id": "units/publications/chappell-a-short-history-printed",
+      "card": "knowledge/units/publications/chappell-a-short-history-printed.md",
+      "evidence": "knowledge/evidence/publications/chappell-a-short-history-printed.md"
+    },
+    {
+      "candidate_id": "clark-the-arts-crafts-movement-publication",
+      "slug": "clark-the-arts-crafts-movement",
+      "type": "publication",
+      "ku_id": "units/publications/clark-the-arts-crafts-movement",
+      "card": "knowledge/units/publications/clark-the-arts-crafts-movement.md",
+      "evidence": "knowledge/evidence/publications/clark-the-arts-crafts-movement.md"
+    },
+    {
+      "candidate_id": "clark-history-manufactures-united-states-publication",
+      "slug": "clark-history-manufactures-united-states",
+      "type": "publication",
+      "ku_id": "units/publications/clark-history-manufactures-united-states",
+      "card": "knowledge/units/publications/clark-history-manufactures-united-states.md",
+      "evidence": "knowledge/evidence/publications/clark-history-manufactures-united-states.md"
+    },
+    {
+      "candidate_id": "cowan-new-york-oxford-publication",
+      "slug": "cowan-new-york-oxford",
+      "type": "publication",
+      "ku_id": "units/publications/cowan-new-york-oxford",
+      "card": "knowledge/units/publications/cowan-new-york-oxford.md",
+      "evidence": "knowledge/evidence/publications/cowan-new-york-oxford.md"
+    },
+    {
+      "candidate_id": "cummings-the-arts-crafts-movement-publication",
+      "slug": "cummings-the-arts-crafts-movement",
+      "type": "publication",
+      "ku_id": "units/publications/cummings-the-arts-crafts-movement",
+      "card": "knowledge/units/publications/cummings-the-arts-crafts-movement.md",
+      "evidence": "knowledge/evidence/publications/cummings-the-arts-crafts-movement.md"
+    },
+    {
+      "candidate_id": "darling-chicago-furniture-publication",
+      "slug": "darling-chicago-furniture",
+      "type": "publication",
+      "ku_id": "units/publications/darling-chicago-furniture",
+      "card": "knowledge/units/publications/darling-chicago-furniture.md",
+      "evidence": "knowledge/evidence/publications/darling-chicago-furniture.md"
+    },
+    {
+      "candidate_id": "w-norton-publication",
+      "slug": "w-norton",
+      "type": "publication",
+      "ku_id": "units/publications/w-norton",
+      "card": "knowledge/units/publications/w-norton.md",
+      "evidence": "knowledge/evidence/publications/w-norton.md"
+    },
+    {
+      "candidate_id": "day-book-typography-18151965-europe-publication",
+      "slug": "day-book-typography-18151965-europe",
+      "type": "publication",
+      "ku_id": "units/publications/day-book-typography-18151965-europe",
+      "card": "knowledge/units/publications/day-book-typography-18151965-europe.md",
+      "evidence": "knowledge/evidence/publications/day-book-typography-18151965-europe.md"
+    },
+    {
+      "candidate_id": "dubois-e-b-ed-negro-publication",
+      "slug": "dubois-e-b-ed-negro",
+      "type": "publication",
+      "ku_id": "units/publications/dubois-e-b-ed-negro",
+      "card": "knowledge/units/publications/dubois-e-b-ed-negro.md",
+      "evidence": "knowledge/evidence/publications/dubois-e-b-ed-negro.md"
+    },
+    {
+      "candidate_id": "edwards-victorian-furniture-publication",
+      "slug": "edwards-victorian-furniture",
+      "type": "publication",
+      "ku_id": "units/publications/edwards-victorian-furniture",
+      "card": "knowledge/units/publications/edwards-victorian-furniture.md",
+      "evidence": "knowledge/evidence/publications/edwards-victorian-furniture.md"
+    },
+    {
+      "candidate_id": "elliott-art-handicraft-woman-s-publication",
+      "slug": "elliott-art-handicraft-woman-s",
+      "type": "publication",
+      "ku_id": "units/publications/elliott-art-handicraft-woman-s",
+      "card": "knowledge/units/publications/elliott-art-handicraft-woman-s.md",
+      "evidence": "knowledge/evidence/publications/elliott-art-handicraft-woman-s.md"
+    },
+    {
+      "candidate_id": "emmet-jeuck-catalogues-counters-publication",
+      "slug": "emmet-jeuck-catalogues-counters",
+      "type": "publication",
+      "ku_id": "units/publications/emmet-jeuck-catalogues-counters",
+      "card": "knowledge/units/publications/emmet-jeuck-catalogues-counters.md",
+      "evidence": "knowledge/evidence/publications/emmet-jeuck-catalogues-counters.md"
+    },
+    {
+      "candidate_id": "fox-the-mirror-makers-publication",
+      "slug": "fox-the-mirror-makers",
+      "type": "publication",
+      "ku_id": "units/publications/fox-the-mirror-makers",
+      "card": "knowledge/units/publications/fox-the-mirror-makers.md",
+      "evidence": "knowledge/evidence/publications/fox-the-mirror-makers.md"
+    },
+    {
+      "candidate_id": "gere-nineteenth-century-design-publication",
+      "slug": "gere-nineteenth-century-design",
+      "type": "publication",
+      "ku_id": "units/publications/gere-nineteenth-century-design",
+      "card": "knowledge/units/publications/gere-nineteenth-century-design.md",
+      "evidence": "knowledge/evidence/publications/gere-nineteenth-century-design.md"
+    },
+    {
+      "candidate_id": "giberti-designing-centennial-publication",
+      "slug": "giberti-designing-centennial",
+      "type": "publication",
+      "ku_id": "units/publications/giberti-designing-centennial",
+      "card": "knowledge/units/publications/giberti-designing-centennial.md",
+      "evidence": "knowledge/evidence/publications/giberti-designing-centennial.md"
+    },
+    {
+      "candidate_id": "giedion-mechanization-takes-command-publication",
+      "slug": "giedion-mechanization-takes-command",
+      "type": "publication",
+      "ku_id": "units/publications/giedion-mechanization-takes-command",
+      "card": "knowledge/units/publications/giedion-mechanization-takes-command.md",
+      "evidence": "knowledge/evidence/publications/giedion-mechanization-takes-command.md"
+    },
+    {
+      "candidate_id": "thegreatindu--publication",
+      "slug": "thegreatindu-",
+      "type": "publication",
+      "ku_id": "units/publications/thegreatindu-",
+      "card": "knowledge/units/publications/thegreatindu-.md",
+      "evidence": "knowledge/evidence/publications/thegreatindu-.md"
+    },
+    {
+      "candidate_id": "hartford-b-burr-hyde--publication",
+      "slug": "hartford-b-burr-hyde-",
+      "type": "publication",
+      "ku_id": "units/publications/hartford-b-burr-hyde-",
+      "card": "knowledge/units/publications/hartford-b-burr-hyde-.md",
+      "evidence": "knowledge/evidence/publications/hartford-b-burr-hyde-.md"
+    },
+    {
+      "candidate_id": "habakkuk-j-american-british-technology-publication",
+      "slug": "habakkuk-j-american-british-technology",
+      "type": "publication",
+      "ku_id": "units/publications/habakkuk-j-american-british-technology",
+      "card": "knowledge/units/publications/habakkuk-j-american-british-technology.md",
+      "evidence": "knowledge/evidence/publications/habakkuk-j-american-british-technology.md"
+    },
+    {
+      "candidate_id": "hanks-the-decorative-designs-frank-publication",
+      "slug": "hanks-the-decorative-designs-frank",
+      "type": "publication",
+      "ku_id": "units/publications/hanks-the-decorative-designs-frank",
+      "card": "knowledge/units/publications/hanks-the-decorative-designs-frank.md",
+      "evidence": "knowledge/evidence/publications/hanks-the-decorative-designs-frank.md"
+    },
+    {
+      "candidate_id": "hornung-and-fridolf-johnson-200-publication",
+      "slug": "hornung-and-fridolf-johnson-200",
+      "type": "publication",
+      "ku_id": "units/publications/hornung-and-fridolf-johnson-200",
+      "card": "knowledge/units/publications/hornung-and-fridolf-johnson-200.md",
+      "evidence": "knowledge/evidence/publications/hornung-and-fridolf-johnson-200.md"
+    },
+    {
+      "candidate_id": "hounshell-from-american-system-mass-publication",
+      "slug": "hounshell-from-american-system-mass",
+      "type": "publication",
+      "ku_id": "units/publications/hounshell-from-american-system-mass",
+      "card": "knowledge/units/publications/hounshell-from-american-system-mass.md",
+      "evidence": "knowledge/evidence/publications/hounshell-from-american-system-mass.md"
+    },
+    {
+      "candidate_id": "inpursuitofb-new-york-publication",
+      "slug": "inpursuitofb-new-york",
+      "type": "publication",
+      "ku_id": "units/publications/inpursuitofb-new-york",
+      "card": "knowledge/units/publications/inpursuitofb-new-york.md",
+      "evidence": "knowledge/evidence/publications/inpursuitofb-new-york.md"
+    },
+    {
+      "candidate_id": "johnson-a-history-american-people-publication",
+      "slug": "johnson-a-history-american-people",
+      "type": "publication",
+      "ku_id": "units/publications/johnson-a-history-american-people",
+      "card": "knowledge/units/publications/johnson-a-history-american-people.md",
+      "evidence": "knowledge/evidence/publications/johnson-a-history-american-people.md"
+    },
+    {
+      "candidate_id": "kaplan-boston-publication",
+      "slug": "kaplan-boston",
+      "type": "publication",
+      "ku_id": "units/publications/kaplan-boston",
+      "card": "knowledge/units/publications/kaplan-boston.md",
+      "evidence": "knowledge/evidence/publications/kaplan-boston.md"
+    },
+    {
+      "candidate_id": "luciesmith-furniture-publication",
+      "slug": "luciesmith-furniture",
+      "type": "publication",
+      "ku_id": "units/publications/luciesmith-furniture",
+      "card": "knowledge/units/publications/luciesmith-furniture.md",
+      "evidence": "knowledge/evidence/publications/luciesmith-furniture.md"
+    },
+    {
+      "candidate_id": "maass-the-glorious-enterprise-publication",
+      "slug": "maass-the-glorious-enterprise",
+      "type": "publication",
+      "ku_id": "units/publications/maass-the-glorious-enterprise",
+      "card": "knowledge/units/publications/maass-the-glorious-enterprise.md",
+      "evidence": "knowledge/evidence/publications/maass-the-glorious-enterprise.md"
+    },
+    {
+      "candidate_id": "macdonald-the-history-philosophy-publication",
+      "slug": "macdonald-the-history-philosophy",
+      "type": "publication",
+      "ku_id": "units/publications/macdonald-the-history-philosophy",
+      "card": "knowledge/units/publications/macdonald-the-history-philosophy.md",
+      "evidence": "knowledge/evidence/publications/macdonald-the-history-philosophy.md"
+    },
+    {
+      "candidate_id": "ofarteducati-new-york-publication",
+      "slug": "ofarteducati-new-york",
+      "type": "publication",
+      "ku_id": "units/publications/ofarteducati-new-york",
+      "card": "knowledge/units/publications/ofarteducati-new-york.md",
+      "evidence": "knowledge/evidence/publications/ofarteducati-new-york.md"
+    },
+    {
+      "candidate_id": "marek-arts-crafts-furniture-design-publication",
+      "slug": "marek-arts-crafts-furniture-design",
+      "type": "publication",
+      "ku_id": "units/publications/marek-arts-crafts-furniture-design",
+      "card": "knowledge/units/publications/marek-arts-crafts-furniture-design.md",
+      "evidence": "knowledge/evidence/publications/marek-arts-crafts-furniture-design.md"
+    },
+    {
+      "candidate_id": "margolin-american-poster-renaissance-publication",
+      "slug": "margolin-american-poster-renaissance",
+      "type": "publication",
+      "ku_id": "units/publications/margolin-american-poster-renaissance",
+      "card": "knowledge/units/publications/margolin-american-poster-renaissance.md",
+      "evidence": "knowledge/evidence/publications/margolin-american-poster-renaissance.md"
+    },
+    {
+      "candidate_id": "margolin-the-promise-product-publication",
+      "slug": "margolin-the-promise-product",
+      "type": "publication",
+      "ku_id": "units/publications/margolin-the-promise-product",
+      "card": "knowledge/units/publications/margolin-the-promise-product.md",
+      "evidence": "knowledge/evidence/publications/margolin-the-promise-product.md"
+    },
+    {
+      "candidate_id": "marzio-the-democratic-art-publication",
+      "slug": "marzio-the-democratic-art",
+      "type": "publication",
+      "ku_id": "units/publications/marzio-the-democratic-art",
+      "card": "knowledge/units/publications/marzio-the-democratic-art.md",
+      "evidence": "knowledge/evidence/publications/marzio-the-democratic-art.md"
+    },
+    {
+      "candidate_id": "meggs-a-history-graphic-design-publication",
+      "slug": "meggs-a-history-graphic-design",
+      "type": "publication",
+      "ku_id": "units/publications/meggs-a-history-graphic-design",
+      "card": "knowledge/units/publications/meggs-a-history-graphic-design.md",
+      "evidence": "knowledge/evidence/publications/meggs-a-history-graphic-design.md"
+    },
+    {
+      "candidate_id": "meikle-design-usa-oxford-publication",
+      "slug": "meikle-design-usa-oxford",
+      "type": "publication",
+      "ku_id": "units/publications/meikle-design-usa-oxford",
+      "card": "knowledge/units/publications/meikle-design-usa-oxford.md",
+      "evidence": "knowledge/evidence/publications/meikle-design-usa-oxford.md"
+    },
+    {
+      "candidate_id": "miller-the-ethnic-press-united-publication",
+      "slug": "miller-the-ethnic-press-united",
+      "type": "publication",
+      "ku_id": "units/publications/miller-the-ethnic-press-united",
+      "card": "knowledge/units/publications/miller-the-ethnic-press-united.md",
+      "evidence": "knowledge/evidence/publications/miller-the-ethnic-press-united.md"
+    },
+    {
+      "candidate_id": "morgan-symbols-america-new-york-publication",
+      "slug": "morgan-symbols-america-new-york",
+      "type": "publication",
+      "ku_id": "units/publications/morgan-symbols-america-new-york",
+      "card": "knowledge/units/publications/morgan-symbols-america-new-york.md",
+      "evidence": "knowledge/evidence/publications/morgan-symbols-america-new-york.md"
+    },
+    {
+      "candidate_id": "peck-candace-wheeler-publication",
+      "slug": "peck-candace-wheeler",
+      "type": "publication",
+      "ku_id": "units/publications/peck-candace-wheeler",
+      "card": "knowledge/units/publications/peck-candace-wheeler.md",
+      "evidence": "knowledge/evidence/publications/peck-candace-wheeler.md"
+    },
+    {
+      "candidate_id": "porter-arlington-heights-il-publication",
+      "slug": "porter-arlington-heights-il",
+      "type": "publication",
+      "ku_id": "units/publications/porter-arlington-heights-il",
+      "card": "knowledge/units/publications/porter-arlington-heights-il.md",
+      "evidence": "knowledge/evidence/publications/porter-arlington-heights-il.md"
+    },
+    {
+      "candidate_id": "post-1876-publication",
+      "slug": "post-1876",
+      "type": "publication",
+      "ku_id": "units/publications/post-1876",
+      "card": "knowledge/units/publications/post-1876.md",
+      "evidence": "knowledge/evidence/publications/post-1876.md"
+    },
+    {
+      "candidate_id": "pursell-technology-america-publication",
+      "slug": "pursell-technology-america",
+      "type": "publication",
+      "ku_id": "units/publications/pursell-technology-america",
+      "card": "knowledge/units/publications/pursell-technology-america.md",
+      "evidence": "knowledge/evidence/publications/pursell-technology-america.md"
+    },
+    {
+      "candidate_id": "quimby-g-polly-earl-eds-publication",
+      "slug": "quimby-g-polly-earl-eds",
+      "type": "publication",
+      "ku_id": "units/publications/quimby-g-polly-earl-eds",
+      "card": "knowledge/units/publications/quimby-g-polly-earl-eds.md",
+      "evidence": "knowledge/evidence/publications/quimby-g-polly-earl-eds.md"
+    },
+    {
+      "candidate_id": "rose-and-emily-mason-shaker-publication",
+      "slug": "rose-and-emily-mason-shaker",
+      "type": "publication",
+      "ku_id": "units/publications/rose-and-emily-mason-shaker",
+      "card": "knowledge/units/publications/rose-and-emily-mason-shaker.md",
+      "evidence": "knowledge/evidence/publications/rose-and-emily-mason-shaker.md"
+    },
+    {
+      "candidate_id": "rosenberg-american-system-manufactures-publication",
+      "slug": "rosenberg-american-system-manufactures",
+      "type": "publication",
+      "ku_id": "units/publications/rosenberg-american-system-manufactures",
+      "card": "knowledge/units/publications/rosenberg-american-system-manufactures.md",
+      "evidence": "knowledge/evidence/publications/rosenberg-american-system-manufactures.md"
+    },
+    {
+      "candidate_id": "sanders-the-craftsman-publication",
+      "slug": "sanders-the-craftsman",
+      "type": "publication",
+      "ku_id": "units/publications/sanders-the-craftsman",
+      "card": "knowledge/units/publications/sanders-the-craftsman.md",
+      "evidence": "knowledge/evidence/publications/sanders-the-craftsman.md"
+    },
+    {
+      "candidate_id": "schwartz-stanek-douglas-k-true-publication",
+      "slug": "schwartz-stanek-douglas-k-true",
+      "type": "publication",
+      "ku_id": "units/publications/schwartz-stanek-douglas-k-true",
+      "card": "knowledge/units/publications/schwartz-stanek-douglas-k-true.md",
+      "evidence": "knowledge/evidence/publications/schwartz-stanek-douglas-k-true.md"
+    },
+    {
+      "candidate_id": "shea-the-american-shakers-their-publication",
+      "slug": "shea-the-american-shakers-their",
+      "type": "publication",
+      "ku_id": "units/publications/shea-the-american-shakers-their",
+      "card": "knowledge/units/publications/shea-the-american-shakers-their.md",
+      "evidence": "knowledge/evidence/publications/shea-the-american-shakers-their.md"
+    },
+    {
+      "candidate_id": "singer-j-holmyard-r-hall-publication",
+      "slug": "singer-j-holmyard-r-hall",
+      "type": "publication",
+      "ku_id": "units/publications/singer-j-holmyard-r-hall",
+      "card": "knowledge/units/publications/singer-j-holmyard-r-hall.md",
+      "evidence": "knowledge/evidence/publications/singer-j-holmyard-r-hall.md"
+    },
+    {
+      "candidate_id": "sprigg-shaker-design-new-york-publication",
+      "slug": "sprigg-shaker-design-new-york",
+      "type": "publication",
+      "ku_id": "units/publications/sprigg-shaker-design-new-york",
+      "card": "knowledge/units/publications/sprigg-shaker-design-new-york.md",
+      "evidence": "knowledge/evidence/publications/sprigg-shaker-design-new-york.md"
+    },
+    {
+      "candidate_id": "stanley-mothers-daughters-invention-publication",
+      "slug": "stanley-mothers-daughters-invention",
+      "type": "publication",
+      "ku_id": "units/publications/stanley-mothers-daughters-invention",
+      "card": "knowledge/units/publications/stanley-mothers-daughters-invention.md",
+      "evidence": "knowledge/evidence/publications/stanley-mothers-daughters-invention.md"
+    },
+    {
+      "candidate_id": "tenyearswome-chicago-publication",
+      "slug": "tenyearswome-chicago",
+      "type": "publication",
+      "ku_id": "units/publications/tenyearswome-chicago",
+      "card": "knowledge/units/publications/tenyearswome-chicago.md",
+      "evidence": "knowledge/evidence/publications/tenyearswome-chicago.md"
+    },
+    {
+      "candidate_id": "thomson-the-origins-graphic-design-publication",
+      "slug": "thomson-the-origins-graphic-design",
+      "type": "publication",
+      "ku_id": "units/publications/thomson-the-origins-graphic-design",
+      "card": "knowledge/units/publications/thomson-the-origins-graphic-design.md",
+      "evidence": "knowledge/evidence/publications/thomson-the-origins-graphic-design.md"
+    },
+    {
+      "candidate_id": "thompson-american-book-design-william-publication",
+      "slug": "thompson-american-book-design-william",
+      "type": "publication",
+      "ku_id": "units/publications/thompson-american-book-design-william",
+      "card": "knowledge/units/publications/thompson-american-book-design-william.md",
+      "evidence": "knowledge/evidence/publications/thompson-american-book-design-william.md"
+    },
+    {
+      "candidate_id": "triggs-chapters-history-arts-crafts-publication",
+      "slug": "triggs-chapters-history-arts-crafts",
+      "type": "publication",
+      "ku_id": "units/publications/triggs-chapters-history-arts-crafts",
+      "card": "knowledge/units/publications/triggs-chapters-history-arts-crafts.md",
+      "evidence": "knowledge/evidence/publications/triggs-chapters-history-arts-crafts.md"
+    },
+    {
+      "candidate_id": "tryon-household-manufactures-united-states-publication",
+      "slug": "tryon-household-manufactures-united-states",
+      "type": "publication",
+      "ku_id": "units/publications/tryon-household-manufactures-united-states",
+      "card": "knowledge/units/publications/tryon-household-manufactures-united-states.md",
+      "evidence": "knowledge/evidence/publications/tryon-household-manufactures-united-states.md"
+    },
+    {
+      "candidate_id": "weitenkampf-american-graphic-art-new-publication",
+      "slug": "weitenkampf-american-graphic-art-new",
+      "type": "publication",
+      "ku_id": "units/publications/weitenkampf-american-graphic-art-new",
+      "card": "knowledge/units/publications/weitenkampf-american-graphic-art-new.md",
+      "evidence": "knowledge/evidence/publications/weitenkampf-american-graphic-art-new.md"
+    },
+    {
+      "candidate_id": "wood-magazines-united-states-3rd-publication",
+      "slug": "wood-magazines-united-states-3rd",
+      "type": "publication",
+      "ku_id": "units/publications/wood-magazines-united-states-3rd",
+      "card": "knowledge/units/publications/wood-magazines-united-states-3rd.md",
+      "evidence": "knowledge/evidence/publications/wood-magazines-united-states-3rd.md"
+    },
+    {
+      "candidate_id": "company--publication",
+      "slug": "company-",
+      "type": "publication",
+      "ku_id": "units/publications/company-",
+      "card": "knowledge/units/publications/company-.md",
+      "evidence": "knowledge/evidence/publications/company-.md"
+    },
+    {
+      "candidate_id": "ames--publication",
+      "slug": "ames-",
+      "type": "publication",
+      "ku_id": "units/publications/ames-",
+      "card": "knowledge/units/publications/ames-.md",
+      "evidence": "knowledge/evidence/publications/ames-.md"
+    },
+    {
+      "candidate_id": "bienenstock-i-a-history-american-publication",
+      "slug": "bienenstock-i-a-history-american",
+      "type": "publication",
+      "ku_id": "units/publications/bienenstock-i-a-history-american",
+      "card": "knowledge/units/publications/bienenstock-i-a-history-american.md",
+      "evidence": "knowledge/evidence/publications/bienenstock-i-a-history-american.md"
+    },
+    {
+      "candidate_id": "ettema-23-summerautumn-1981-publication",
+      "slug": "ettema-23-summerautumn-1981",
+      "type": "publication",
+      "ku_id": "units/publications/ettema-23-summerautumn-1981",
+      "card": "knowledge/units/publications/ettema-23-summerautumn-1981.md",
+      "evidence": "knowledge/evidence/publications/ettema-23-summerautumn-1981.md"
+    },
+    {
+      "candidate_id": "jones-2-1995-publication",
+      "slug": "jones-2-1995",
+      "type": "publication",
+      "ku_id": "units/publications/jones-2-1995",
+      "card": "knowledge/units/publications/jones-2-1995.md",
+      "evidence": "knowledge/evidence/publications/jones-2-1995.md"
+    },
+    {
+      "candidate_id": "madigan--publication",
+      "slug": "madigan-",
+      "type": "publication",
+      "ku_id": "units/publications/madigan-",
+      "card": "knowledge/units/publications/madigan-.md",
+      "evidence": "knowledge/evidence/publications/madigan-.md"
+    },
+    {
+      "candidate_id": "prown-4-winter-1998-publication",
+      "slug": "prown-4-winter-1998",
+      "type": "publication",
+      "ku_id": "units/publications/prown-4-winter-1998",
+      "card": "knowledge/units/publications/prown-4-winter-1998.md",
+      "evidence": "knowledge/evidence/publications/prown-4-winter-1998.md"
+    },
+    {
+      "candidate_id": "richmond-ma-thesis-art-history-publication",
+      "slug": "richmond-ma-thesis-art-history",
+      "type": "publication",
+      "ku_id": "units/publications/richmond-ma-thesis-art-history",
+      "card": "knowledge/units/publications/richmond-ma-thesis-art-history.md",
+      "evidence": "knowledge/evidence/publications/richmond-ma-thesis-art-history.md"
+    }
+  ]
+}

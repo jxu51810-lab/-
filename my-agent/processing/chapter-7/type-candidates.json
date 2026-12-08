@@ -1,0 +1,3063 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch7/full.md",
+  "source_sha256": "1D442012E2822C6F047A802F88F1C7323B431085DC39214E62FD6F33512AB2CD",
+  "source_line_count": 640,
+  "note": "本清单由 .tools/build_ch7_candidates.mjs 从 knowledge/batch/specs-ch7/*.json 派生；section 按最近的上位 ## 标题回算（1 级标题的书影排字与 L103 `## 11070` 页码假标题不构成小节边界），anchor 取该卡首条 ≤120 字符引文（build_ch7 已逐字校验）。",
+  "non_section_headings": [
+    "## 11070"
+  ],
+  "candidates": [
+    {
+      "id": "benin-kingdom-polity",
+      "label": "贝宁王国",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "territory",
+        "active_period",
+        "rulers",
+        "governing_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 18,
+          "line_end": 20,
+          "anchor": "埃多语（Edo-speaking）王国贝宁"
+        }
+      ],
+      "decision_note": "埃多语族贝宁王国位于今尼日利亚南部，西非政治影响可追溯至10世纪并延续到19世纪；其首要政治人物称奥巴，工匠被编入行会并为奥巴服务。",
+      "drafted_card": "knowledge/units/polities/benin-kingdom.md"
+    },
+    {
+      "id": "oba-term",
+      "label": "奥巴",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 18,
+          "line_end": 20,
+          "anchor": "被称为奥巴（Oba）"
+        }
+      ],
+      "decision_note": "奥巴是贝宁王国的首要政治人物称号，掌握国家政权、经济和臣民，并占有工匠制造的几乎全部工艺品。",
+      "drafted_card": "knowledge/units/terms/oba.md"
+    },
+    {
+      "id": "benin-craft-guilds-term",
+      "label": "贝宁工匠行会",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 20,
+          "line_end": 20,
+          "anchor": "众多贝宁工匠的首要任务是为奥巴和他的扈从们制造工艺品"
+        }
+      ],
+      "decision_note": "贝宁工匠按象牙、木、黄铜、青铜、织、皮、绣等工种编入行会，驻地集中在宫殿东侧，为奥巴及其扈从制造工艺品。",
+      "drafted_card": "knowledge/units/terms/benin-craft-guilds.md"
+    },
+    {
+      "id": "kongo-kingdom-polity",
+      "label": "刚果王国",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "active_period",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 16,
+          "line_end": 22,
+          "anchor": "葡萄牙人在1472年率先来到刚果王国，但直到1553年才开始在非洲进行贸易"
+        }
+      ],
+      "decision_note": "葡萄牙人1472年率先来到刚果王国，但到1553年才开始在非洲贸易；葡萄牙人到访之前，刚果已出现赤土陶器。",
+      "drafted_card": "knowledge/units/polities/kongo-kingdom.md"
+    },
+    {
+      "id": "asante-kingdom-polity",
+      "label": "阿桑特王国",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "active_period",
+        "territory",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 37,
+          "line_end": 37,
+          "anchor": "17 世纪的阿桑特王国"
+        }
+      ],
+      "decision_note": "17世纪阿桑特王国控制今加纳中南部大部分地区，是西非工艺品生产中心，首都库马西划有专门的工艺作坊区。",
+      "drafted_card": "knowledge/units/polities/asante-kingdom.md"
+    },
+    {
+      "id": "kumasi-place",
+      "label": "库马西",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "place_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 37,
+          "line_end": 37,
+          "anchor": "首都库马西（Kumasi）被分成若干城区"
+        }
+      ],
+      "decision_note": "库马西是阿桑特王国首都，被分为若干城区，其中部分为专门的工艺作坊区，穆斯林商人带来了新的装饰样式。",
+      "drafted_card": "knowledge/units/places/kumasi.md"
+    },
+    {
+      "id": "asante-brass-weights-term",
+      "label": "阿桑特黄铜砝码",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "historical_context",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 28,
+          "line_end": 37,
+          "anchor": "图 7.01：阿桑特砝码，加纳，18 至 19 世纪晚期。"
+        }
+      ],
+      "decision_note": "阿桑特黄铜砝码最初为方形或长方形、单面刻几何图案，18世纪起出现器物造型与谚语中动物人物的造型，使用者按社会地位挑选成套砝码。",
+      "drafted_card": "knowledge/units/terms/asante-brass-weights.md"
+    },
+    {
+      "id": "african-headrest-term",
+      "label": "非洲头枕",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 39,
+          "line_end": 39,
+          "anchor": "头枕是非洲历史上一件非常流行的家具，它枕面不高，带有一定的弧度以支撑头部"
+        }
+      ],
+      "decision_note": "头枕是非洲历史悠久的家具，枕面不高、带弧度以承头，最早可追溯到11世纪，兼具宗教政治功能与保护发型的实用性。",
+      "drafted_card": "knowledge/units/terms/african-headrest.md"
+    },
+    {
+      "id": "elbow-chair-term",
+      "label": "肘椅",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "historical_context",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 54,
+          "line_end": 54,
+          "anchor": "叫作“肘椅”（elbow chair）的坐具"
+        }
+      ],
+      "decision_note": "1481年葡萄牙人把「肘椅」引入加纳，非洲人立即视其为名望与权力的象征并大量仿造，它可能是阿桑特埃斯皮孟座椅的雏形。",
+      "drafted_card": "knowledge/units/terms/elbow-chair.md"
+    },
+    {
+      "id": "asipim-term",
+      "label": "埃斯皮孟座椅",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 45,
+          "line_end": 54,
+          "anchor": "阿桑特王国特有的埃斯皮孟座椅（asipim）"
+        }
+      ],
+      "decision_note": "埃斯皮孟是阿桑特王国特有的座椅，名称含「坚固的构造」与「稳定的政权」两层含义，图 7.02 所示为19世纪晚期至20世纪初的皇家座椅。",
+      "drafted_card": "knowledge/units/terms/asipim.md"
+    },
+    {
+      "id": "aztec-empire-polity",
+      "label": "阿兹特克",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_zh",
+        "active_period",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 58,
+          "line_end": 58,
+          "anchor": "起源于原被称作“墨西卡”（Mexica），现作“墨西哥”的玛雅（Maya）和阿兹特克（Aztecs）"
+        }
+      ],
+      "decision_note": "阿兹特克使用纳瓦特尔语，14至16世纪统治墨西哥中部大部分地区，1519年科尔蒂斯抵达，1521年首都特诺奇提特兰沦陷后被西班牙人征服。",
+      "drafted_card": "knowledge/units/polities/aztec-empire.md"
+    },
+    {
+      "id": "inca-empire-polity",
+      "label": "印加",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "active_period",
+        "territory",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 58,
+          "line_end": 60,
+          "anchor": "12世纪，印加在现今隶属秘鲁的库斯科（Cuzco）建都"
+        }
+      ],
+      "decision_note": "印加12世纪在库斯科建都，15世纪发展为超过1,200万人口的帝国，1533年被皮萨罗征服。",
+      "drafted_card": "knowledge/units/polities/inca-empire.md"
+    },
+    {
+      "id": "tenochtitlan-place",
+      "label": "特诺奇提特兰",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 58,
+          "line_end": 166,
+          "anchor": "特诺奇提特兰城（Tenochtitlan，即后来的墨西哥城）"
+        }
+      ],
+      "decision_note": "特诺奇提特兰是阿兹特克首都，1521年沦陷后成为墨西哥城；18年前仍是阿兹特克首都的地方，1539年后成了新大陆第一家印刷企业的所在地。",
+      "drafted_card": "knowledge/units/places/tenochtitlan.md"
+    },
+    {
+      "id": "cuzco-place",
+      "label": "库斯科",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "country",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 60,
+          "line_end": 60,
+          "anchor": "在现今隶属秘鲁的库斯科（Cuzco）建都"
+        }
+      ],
+      "decision_note": "库斯科位于今秘鲁，是印加12世纪所建都城。",
+      "drafted_card": "knowledge/units/places/cuzco.md"
+    },
+    {
+      "id": "hernan-cortes-person",
+      "label": "荷南·科尔蒂斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 58,
+          "line_end": 58,
+          "anchor": "西班牙将领荷南·科尔蒂斯（Hernán Cortés）"
+        }
+      ],
+      "decision_note": "科尔蒂斯是1519年率军抵达墨西哥的西班牙将领，其军队导致阿兹特克于1521年被征服。",
+      "drafted_card": "knowledge/units/persons/hernan-cortes.md"
+    },
+    {
+      "id": "francisco-pizarro-person",
+      "label": "弗朗西斯科·皮萨罗",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 60,
+          "line_end": 60,
+          "anchor": "另一位西班牙探险家弗朗西斯科·皮萨罗（Francisco Pizarro）"
+        }
+      ],
+      "decision_note": "皮萨罗是1533年征服印加的西班牙探险家。",
+      "drafted_card": "knowledge/units/persons/francisco-pizarro.md"
+    },
+    {
+      "id": "sun-stone-work",
+      "label": "太阳石",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "dimensions",
+        "mass",
+        "visual_features",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 64,
+          "line_end": 64,
+          "anchor": "即现今为人所知的太阳石（the Sun Stone）"
+        }
+      ],
+      "decision_note": "太阳石是1479年刻成的圆形玄武岩石盘，直径12英尺、重约24吨，中心为太阳神托纳蒂乌的脸，四周刻月份与日期符号，用途未定，最可能用于宗教活动。",
+      "drafted_card": "knowledge/units/works/sun-stone.md"
+    },
+    {
+      "id": "aztec-pottery-term",
+      "label": "阿兹特克陶器",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 66,
+          "line_end": 66,
+          "anchor": "阿兹特克人最早的日常用具由黏土制成"
+        }
+      ],
+      "decision_note": "阿兹特克日常用具多为黏土制，家庭普遍有水罐与煮食陶锅，富裕人家另有盘碗高脚杯与可可壶；制陶不使用轮制，靠学徒制培养专家。",
+      "drafted_card": "knowledge/units/terms/aztec-pottery.md"
+    },
+    {
+      "id": "urpu-term",
+      "label": "乌尔普罐",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 68,
+          "line_end": 68,
+          "anchor": "Urpu是一种印加特有的陶器形式"
+        }
+      ],
+      "decision_note": "Urpu是印加特有的陶罐，器身大而圆、长颈、低把手，用于生产运输玉米啤酒Chicba，底部尖突以便插入地面保持稳定。",
+      "drafted_card": "knowledge/units/terms/urpu.md"
+    },
+    {
+      "id": "paccha-term",
+      "label": "帕查灌洒器",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "applications",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 68,
+          "line_end": 68,
+          "anchor": "Paccba是另一种印加的陶制品"
+        }
+      ],
+      "decision_note": "帕查是印加种植祭祀用的灌洒陶器，把玉米啤酒浇进土地祈求丰收；钩形部分、微型容器与玉米棒造型组合，象征种植、丰收与酿酒的循环。",
+      "drafted_card": "knowledge/units/terms/paccha.md"
+    },
+    {
+      "id": "icipalli-term",
+      "label": "伊西帕利高背椅",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 68,
+          "line_end": 68,
+          "anchor": "叫作Icipalli的高背椅"
+        }
+      ],
+      "decision_note": "Icipalli 是阿兹特克制作的高背椅，用作皇帝蒙特苏马二世的宝座。",
+      "drafted_card": "knowledge/units/terms/icipalli.md"
+    },
+    {
+      "id": "quipu-term",
+      "label": "基普结绳",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "characteristics",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 70,
+          "line_end": 70,
+          "anchor": "一种叫作Quipu的 结绳记事的记录工具"
+        }
+      ],
+      "decision_note": "基普是印加用美洲驼或羊驼毛、棉纱捻织的彩色结绳记录工具，绳结数代表事项数，颜色可能承载非数值信息，由结绳官编织解码。",
+      "drafted_card": "knowledge/units/terms/quipu.md"
+    },
+    {
+      "id": "quipucamayoc-term",
+      "label": "结绳官",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 70,
+          "line_end": 70,
+          "anchor": "他们被称为“结绳官”（Quipucamayocs）"
+        }
+      ],
+      "decision_note": "结绳官是印加编织与解读基普的专职专家，记录经济产出并对全国人口进行统计。",
+      "drafted_card": "knowledge/units/terms/quipucamayoc.md"
+    },
+    {
+      "id": "maya-codex-term",
+      "label": "玛雅古抄本",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 土著人的手稿和手抄本",
+          "line_start": 84,
+          "line_end": 84,
+          "anchor": "如今我们称之为古抄本（Codices，图7.04）"
+        }
+      ],
+      "decision_note": "古抄本是玛雅人最早创造的带插画折叠书，用于记录社会；抄写员在 Huan 纸上绘插图与象形文字，大部分被征服者与教士销毁。",
+      "drafted_card": "knowledge/units/terms/maya-codex.md"
+    },
+    {
+      "id": "huan-paper-term",
+      "label": "Huan 纸",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 土著人的手稿和手抄本",
+          "line_start": 84,
+          "line_end": 84,
+          "anchor": "玛雅人开始制造一种叫作Huan的纸张"
+        }
+      ],
+      "decision_note": "Huan 是玛雅人约公元5世纪开始制造的纸张，抄写员在其上绘插图与象形文字，有学者认为它比罗马纸耐用、比莎草纸更适合书写。",
+      "drafted_card": "knowledge/units/terms/huan-paper.md"
+    },
+    {
+      "id": "bernardino-de-sahagun-person",
+      "label": "贝尔纳迪奥·德·萨哈贡",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 土著人的手稿和手抄本",
+          "line_start": 94,
+          "line_end": 94,
+          "anchor": "Bernardino de Sahagun, 1499—1590 年"
+        }
+      ],
+      "decision_note": "萨哈贡（1499—1590）是方济会修士，用45年整理原生墨西哥文化，写成12章的《新西班牙风物通志》，全书以西班牙语与纳瓦特尔语手写并含2,000余幅本地艺术家绘制的版画。",
+      "drafted_card": "knowledge/units/persons/bernardino-de-sahagun.md"
+    },
+    {
+      "id": "historia-general-de-nueva-espana-work",
+      "label": "新西班牙风物通志",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "format",
+        "cultural_context",
+        "image_assets"
+      ],
+      "evidence": [
+        {
+          "section": "## 土著人的手稿和手抄本",
+          "line_start": 94,
+          "line_end": 132,
+          "anchor": "《新西班牙风物通志》（La Historia General de las Cosas de Nueva España）"
+        }
+      ],
+      "decision_note": "《新西班牙风物通志》是萨哈贡用45年写成的12章著作，记录阿兹特克礼仪、经济、文化与自然，西班牙语与纳瓦特尔语双语手写，含2,000余幅本地艺术家版画。",
+      "drafted_card": "knowledge/units/works/historia-general-de-nueva-espana.md"
+    },
+    {
+      "id": "felipe-guaman-poma-person",
+      "label": "菲利佩·古阿曼·波马·德·阿亚拉",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 土著人的手稿和手抄本",
+          "line_start": 162,
+          "line_end": 162,
+          "anchor": "Guamán Poma de Ayala，约1535—约1616年）"
+        }
+      ],
+      "decision_note": "古阿曼·波马（约1535—约1616）是土生土长的秘鲁人，以西班牙语写作1,200页《新历史与好政府》，含近400幅全页插图，强烈批判西班牙人对殖民地人民的虐待。",
+      "drafted_card": "knowledge/units/persons/felipe-guaman-poma.md"
+    },
+    {
+      "id": "nueva-coronica-y-buen-gobierno-work",
+      "label": "新历史与好政府",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "visual_features"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 76,
+          "line_end": 162,
+          "anchor": "《新历史与好政府》（El primer nueva corónicay buen gobierno）"
+        }
+      ],
+      "decision_note": "《新历史与好政府》是古阿曼·波马以西班牙语（部分盖丘亚语）写成的编年史，约1587年成书，含近400幅全页插图，图7.03 的基普图即出自此书。",
+      "drafted_card": "knowledge/units/works/nueva-coronica-y-buen-gobierno.md"
+    },
+    {
+      "id": "colonial-craft-guilds-latin-america-term",
+      "label": "西属美洲殖民地手工艺行会",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拉丁美洲",
+          "line_start": 80,
+          "line_end": 80,
+          "anchor": "殖民地的西班牙手工艺行会吸收这些当地的工匠，但他们没有机会升任主事"
+        }
+      ],
+      "decision_note": "西属美洲殖民地行会吸收土著、非洲与混血工匠，但这些工匠没有机会升任主事；殖民公司买来非洲奴隶训练后再由其在工坊培训印第安学徒。",
+      "drafted_card": "knowledge/units/terms/colonial-craft-guilds-latin-america.md"
+    },
+    {
+      "id": "juan-cromberger-person",
+      "label": "胡安·克伦伯格",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "nationality",
+        "major_contributions",
+        "birth_death"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 166,
+          "line_end": 166,
+          "anchor": "塞维利亚的印刷商胡安·克伦伯格（Juan Cromberger）"
+        }
+      ],
+      "decision_note": "克伦伯格是塞维利亚印刷商，1538年在墨西哥成立新大陆第一家印刷企业，与改名为胡安·帕布洛的佩奥利签约经营，1540年去世。",
+      "drafted_card": "knowledge/units/persons/juan-cromberger.md"
+    },
+    {
+      "id": "juan-pablos-person",
+      "label": "胡安·帕布洛",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 166,
+          "line_end": 166,
+          "anchor": "之后改名为胡安·帕布洛（Juan Pablos）的乔瓦尼·佩奥利（Giovanni Paoli）"
+        }
+      ],
+      "decision_note": "帕布洛原名乔瓦尼·佩奥利，1539年末抵墨西哥，建立卡萨·德·胡安·克伦伯格出版公司，次年发行新大陆第一部书《成人手艺指南》。",
+      "drafted_card": "knowledge/units/persons/juan-pablos.md"
+    },
+    {
+      "id": "casa-de-juan-cromberger-institution",
+      "label": "卡萨·德·胡安·克伦伯格",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "location",
+        "active_period"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 166,
+          "line_end": 166,
+          "anchor": "名为卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger，详见第六章）的出版公司"
+        }
+      ],
+      "decision_note": "卡萨·德·胡安·克伦伯格是1539年末在墨西哥城建立的出版公司，新大陆第一家印刷企业，1545年前一直沿用克伦伯格之名。",
+      "drafted_card": "knowledge/units/institutions/casa-de-juan-cromberger.md"
+    },
+    {
+      "id": "manual-de-adultos-publication",
+      "label": "成人手艺指南",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_place",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 166,
+          "line_end": 166,
+          "anchor": "《成人手艺指南》（Manual de Adultos，图7.06）"
+        }
+      ],
+      "decision_note": "《成人手艺指南》是卡萨·德·胡安·克伦伯格在1539年末之后发行的第一部书，也是新大陆最早印制的书籍之一。",
+      "drafted_card": "knowledge/units/publications/manual-de-adultos.md"
+    },
+    {
+      "id": "antonio-de-espinosa-person",
+      "label": "安东尼奥·德·埃斯皮诺萨",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 168,
+          "line_end": 168,
+          "anchor": "Antonio de Espinosa, 生年不详—1630 年"
+        }
+      ],
+      "decision_note": "埃斯皮诺萨（卒于1630年）是塞维利亚铸字工，为帕布洛设计新字样，是墨西哥真正制造铅字的第一人，后自营出版社并在设计与发行量上超过原公司。",
+      "drafted_card": "knowledge/units/persons/antonio-de-espinosa.md"
+    },
+    {
+      "id": "alonso-de-molina-person",
+      "label": "阿隆索·德·莫利纳",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 168,
+          "line_end": 168,
+          "anchor": "阿隆索·德·莫利纳（Alonso de Molina）1571 年的《西墨双语词典》"
+        }
+      ],
+      "decision_note": "莫利纳是1571年《西墨双语词典》的作者，该书标题首字母用罗马字体、正文用哥特体，可能受德国字体设计启发。",
+      "drafted_card": "knowledge/units/persons/alonso-de-molina.md"
+    },
+    {
+      "id": "vocabulario-lengua-castellana-mexicano-publication",
+      "label": "西墨双语词典",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_type"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 168,
+          "line_end": 168,
+          "anchor": "《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano）"
+        }
+      ],
+      "decision_note": "《西墨双语词典》是莫利纳1571年所著双语词典，埃斯皮诺萨为其排版，标题首字母用罗马体、正文用哥特体。",
+      "drafted_card": "knowledge/units/publications/vocabulario-lengua-castellana-mexicano.md"
+    },
+    {
+      "id": "pedro-ocharte-person",
+      "label": "佩德罗·欧恰特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 168,
+          "line_end": 168,
+          "anchor": "Pedro Ocharte，生年不详—1592 年"
+        }
+      ],
+      "decision_note": "欧恰特（卒于1592年）是帕布洛的女婿，1549年前后从法国到墨西哥，1563—1592年间出版宗教与世俗书籍，其子梅尔吉奥继承出版事业。",
+      "drafted_card": "knowledge/units/persons/pedro-ocharte.md"
+    },
+    {
+      "id": "antonio-ricardo-person",
+      "label": "安东尼奥·里卡多",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "birthplace",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 170,
+          "line_end": 170,
+          "anchor": "Antonio Ricardo, 1532—约1605/1606年"
+        }
+      ],
+      "decision_note": "里卡多（1532—约1605/1606）是意大利都灵印刷商，1584年在利马成立南美洲第一家出版社，此前在墨西哥城与欧恰特共事。",
+      "drafted_card": "knowledge/units/persons/antonio-ricardo.md"
+    },
+    {
+      "id": "jesuit-press-paraguay-institution",
+      "label": "耶稣会巴拉圭印刷所",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "founding_year",
+        "location",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 172,
+          "line_end": 172,
+          "anchor": "1705年前后，他们在巴拉圭成立了一家出版社，设备完全由手工制造"
+        }
+      ],
+      "decision_note": "耶稣会约1705年在巴拉圭成立出版社，设备完全手工制造，瓜拉尼印第安人在神父指导下建木版印刷厂，用木刻活字与雕版印书。",
+      "drafted_card": "knowledge/units/institutions/jesuit-press-paraguay.md"
+    },
+    {
+      "id": "antonio-izidoro-da-fonseca-person",
+      "label": "安东尼奥·伊西多尔·达·丰塞卡",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 174,
+          "line_end": 174,
+          "anchor": "Antônio Izidoro da Fonseca, 1728—约1760年"
+        }
+      ],
+      "decision_note": "丰塞卡（1728—约1760）是葡萄牙印刷商，1747年在里约热内卢成立印刷社，为巴西第一个有据可查的出版机构。",
+      "drafted_card": "knowledge/units/persons/antonio-izidoro-da-fonseca.md"
+    },
+    {
+      "id": "carlos-habre-person",
+      "label": "卡洛斯·哈布雷",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birthplace",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 174,
+          "line_end": 174,
+          "anchor": "生于佛兰德（Flemish，今比利时西部地区）"
+        }
+      ],
+      "decision_note": "哈布雷是古巴第一位可考的印刷商，生于佛兰德，其第一份见载出版物为1723年《药物的海关费率》，印刷厂字体采用法国而非西班牙风格。",
+      "drafted_card": "knowledge/units/persons/carlos-habre.md"
+    },
+    {
+      "id": "gazeta-de-la-habana-publication",
+      "label": "哈瓦那公报",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_type"
+      ],
+      "evidence": [
+        {
+          "section": "## 美洲的印刷业",
+          "line_start": 176,
+          "line_end": 176,
+          "anchor": "《哈瓦那公报》（Gazeta de la Habana）"
+        }
+      ],
+      "decision_note": "《哈瓦那公报》是1764年古巴发行的第一本期刊读物；第一份新闻报纸《哈瓦那期刊报》直到1790年才出现。",
+      "drafted_card": "knowledge/units/publications/gazeta-de-la-habana.md"
+    },
+    {
+      "id": "birchbark-canoe-term",
+      "label": "桦树皮独木舟",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "examples",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 第一代美国人",
+          "line_start": 182,
+          "line_end": 182,
+          "anchor": "还能将其紧密地包裹在木质船架外面制作独木舟"
+        }
+      ],
+      "decision_note": "桦树皮独木舟是东北海岸土著以柔韧防水的桦树皮包覆木质船架、用根须缝合、树脂堵缝制成的船，典型长约15英尺，可运货、载猎人与渔夫。",
+      "drafted_card": "knowledge/units/terms/birchbark-canoe.md"
+    },
+    {
+      "id": "algonquin-culture",
+      "label": "阿尔冈昆人",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 第一代美国人",
+          "line_start": 182,
+          "line_end": 281,
+          "anchor": "东北部的阿尔冈昆（Algonquin）印第安人最先使用独木舟"
+        }
+      ],
+      "decision_note": "阿尔冈昆人是东北海岸最先使用桦树皮独木舟的土著群体；美国最早的《圣经》即用阿尔冈昆语印成，以便向印第安人传教。",
+      "drafted_card": "knowledge/units/cultures/algonquin.md"
+    },
+    {
+      "id": "tipi-term",
+      "label": "圆锥形帐篷",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 第一代美国人",
+          "line_start": 184,
+          "line_end": 203,
+          "anchor": "帐篷由三四根长杆组成骨架，再用一些杆子搭好，外面蒙上防水的兽皮"
+        }
+      ],
+      "decision_note": "圆锥形帐篷是游牧平原印第安人发明的可携带住所，三四根长杆为骨架、外蒙防水兽皮，顶部开口利于排烟，迁徙时可折叠用马匹运输。",
+      "drafted_card": "knowledge/units/terms/tipi.md"
+    },
+    {
+      "id": "tlingit-culture",
+      "label": "特林吉特人",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## 第一代美国人",
+          "line_start": 206,
+          "line_end": 206,
+          "anchor": "像特林吉特（Tlingit）这样的部落擅长织工和木雕技术"
+        }
+      ],
+      "decision_note": "特林吉特是西北方的部落，擅长织工与木雕，长排房屋、图腾柱和仪式面具上有精密复杂的象征图形。",
+      "drafted_card": "knowledge/units/cultures/tlingit.md"
+    },
+    {
+      "id": "jamestown-place",
+      "label": "詹姆斯敦",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "country",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国殖民者的到来",
+          "line_start": 212,
+          "line_end": 212,
+          "anchor": "聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)"
+        }
+      ],
+      "decision_note": "詹姆斯敦是1607年第一批英国殖民者在今弗吉尼亚州的聚居地，南方殖民地由此以种植园形式栽种烟草与棉花。",
+      "drafted_card": "knowledge/units/places/jamestown.md"
+    },
+    {
+      "id": "walter-raleigh-person",
+      "label": "瓦尔特·罗里",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国殖民者的到来",
+          "line_start": 212,
+          "line_end": 212,
+          "anchor": "瓦尔特·罗里爵士（Sir Walter Raleigh）曾试图在洛亚诺克岛（Roanoke Island，位于今北卡罗来纳州）上建立一块英国殖民地，但没有成功"
+        }
+      ],
+      "decision_note": "罗里爵士曾在洛亚诺克岛试图建立英国殖民地但未成功，事在1607年詹姆斯敦之前。",
+      "drafted_card": "knowledge/units/persons/walter-raleigh.md"
+    },
+    {
+      "id": "marcus-jernigan-person",
+      "label": "马库斯·杰尼根",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国殖民者的到来",
+          "line_start": 214,
+          "line_end": 214,
+          "anchor": "马库斯·杰尼根（Marcus Jernigan）将掌握工匠技艺的黑人奴隶及其白人主人的关系分成了四种类型"
+        }
+      ],
+      "decision_note": "杰尼根把掌握工匠技艺的黑人奴隶与其白人主人的关系分为四种：为主人制造、师徒束缚、出借取酬、获自由后自找工作。",
+      "drafted_card": "knowledge/units/persons/marcus-jernigan.md"
+    },
+    {
+      "id": "new-england-puritans-culture",
+      "label": "新英格兰清教徒",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "temporal_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国殖民者的到来",
+          "line_start": 216,
+          "line_end": 216,
+          "anchor": "他们把一种拒绝奢靡享受、提倡勤俭节制的生活方式带到了美洲大陆"
+        }
+      ],
+      "decision_note": "清教徒因不满英国圣公会而出走，把拒绝奢靡、提倡勤俭的生活方式带到美洲；1635年逾两万名移民抵新英格兰，多为希望改良英国国教的清教徒。",
+      "drafted_card": "knowledge/units/cultures/new-england-puritans.md"
+    },
+    {
+      "id": "american-felling-axe-term",
+      "label": "殖民地改良斧",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国殖民者的到来",
+          "line_start": 218,
+          "line_end": 224,
+          "anchor": "欧洲的短柄斧，前端和钝头末端都增加了重量，这样挥舞起来更顺手、更精确"
+        }
+      ],
+      "decision_note": "殖民地改良斧在短柄斧前端与钝头末端增加重量以便挥舞更准，有时加第二面刃省去磨斧时间，斧柄加长加弯并重新塑形以省力。",
+      "drafted_card": "knowledge/units/terms/american-felling-axe.md"
+    },
+    {
+      "id": "american-cradle-scythe-term",
+      "label": "殖民地长柄镰刀",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "characteristics",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国殖民者的到来",
+          "line_start": 220,
+          "line_end": 220,
+          "anchor": "新英格兰的农民也把欧洲较短的镰刀加长、加弯，这样能在农田中站得稍直，工作更久也不会疲惫"
+        }
+      ],
+      "decision_note": "新英格兰农民效仿斧的改良，把欧洲较短的镰刀加长加弯，使农民能站得稍直、工作更久，刈痕更整齐、收割面更大。",
+      "drafted_card": "knowledge/units/terms/american-cradle-scythe.md"
+    },
+    {
+      "id": "william-and-mary-style-term",
+      "label": "威廉—玛丽风格",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "theoretical_lineage",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国殖民者的到来",
+          "line_start": 228,
+          "line_end": 236,
+          "anchor": "1700年，新任皇家总督向殖民地引进了装饰华丽堂皇的巴洛克风格家具"
+        }
+      ],
+      "decision_note": "威廉—玛丽风格是1700年由新任皇家总督引入殖民地的巴洛克家具风格，受意大利与荷兰影响，遵循英国家具工匠格利特·杰森的设计思想，代表富裕殖民者与英国皇室品位。",
+      "drafted_card": "knowledge/units/terms/william-and-mary-style.md"
+    },
+    {
+      "id": "queen-anne-style-term",
+      "label": "安妮女王风格",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国殖民者的到来",
+          "line_start": 230,
+          "line_end": 230,
+          "anchor": "这种风格更关注形制而不是装饰"
+        }
+      ],
+      "decision_note": "安妮女王风格更重形制而非装饰，桌腿落脚弧度借鉴希腊罗马，曲线造型灵感来自四足动物腿部，并被用于保暖锅等器物与后来的炉子冰箱。",
+      "drafted_card": "knowledge/units/terms/queen-anne-style.md"
+    },
+    {
+      "id": "windsor-chair-term",
+      "label": "温莎椅",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 英国殖民者的到来",
+          "line_start": 230,
+          "line_end": 244,
+          "anchor": "细轴靠背的温莎(Windsor)椅(图7.10)"
+        }
+      ],
+      "decision_note": "温莎椅原为英国乡下使用的细轴靠背椅，在殖民地极受欢迎，1725年前后自费城开始大量仿制，进入各阶层家庭、酒馆旅店与户外场合，最终被认定为美国殖民地风格。",
+      "drafted_card": "knowledge/units/terms/windsor-chair.md"
+    },
+    {
+      "id": "stephen-day-person",
+      "label": "史蒂芬·戴",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 250,
+          "line_end": 250,
+          "anchor": "Stephen Day，约 1594—1698 年"
+        }
+      ],
+      "decision_note": "戴（约1594—1698）是英国锁匠，在坎布里奇成立印刷厂，1640年印出殖民地第一本书《海湾圣诗》。",
+      "drafted_card": "knowledge/units/persons/stephen-day.md"
+    },
+    {
+      "id": "cambridge-press-institution",
+      "label": "坎布里奇印刷厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "location",
+        "active_period"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 250,
+          "line_end": 250,
+          "anchor": "在马萨诸塞州的坎布里奇（Cambridge）成立了坎布里奇印刷厂"
+        }
+      ],
+      "decision_note": "坎布里奇印刷厂由史蒂芬·戴在马萨诸塞州坎布里奇成立，1640年印出殖民地第一本书《海湾圣诗》。",
+      "drafted_card": "knowledge/units/institutions/cambridge-press.md"
+    },
+    {
+      "id": "bay-psalm-book-publication",
+      "label": "海湾圣诗",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 250,
+          "line_end": 276,
+          "anchor": "《海湾圣诗》，标题页，1640 年"
+        }
+      ],
+      "decision_note": "《海湾圣诗》是1640年由坎布里奇印刷厂印出的殖民地第一本书，书名页作《THE WHOLE BOOKE OF PSALMES》。",
+      "drafted_card": "knowledge/units/publications/bay-psalm-book.md"
+    },
+    {
+      "id": "william-caslon-person",
+      "label": "威廉·卡斯隆",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 279,
+          "line_end": 279,
+          "anchor": "英国雕刻师威廉·卡斯隆"
+        }
+      ],
+      "decision_note": "卡斯隆是英国雕刻师，其设计的卡斯隆体是殖民地使用最多的字体，直到18世纪仍主导殖民地印刷字体，并最终用于《独立宣言》。",
+      "drafted_card": "knowledge/units/persons/william-caslon.md"
+    },
+    {
+      "id": "caslon-type-term",
+      "label": "卡斯隆体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "historical_context",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 279,
+          "line_end": 371,
+          "anchor": "使用最多的字体是英国雕刻师威廉·卡斯隆设计的卡斯隆体"
+        }
+      ],
+      "decision_note": "卡斯隆体是英国雕刻师卡斯隆设计的字体，主导殖民地印刷直到18世纪并用于《独立宣言》；富兰克林虽赞赏巴斯克维尔体，多数印品仍用卡斯隆体，巩固了其主导地位。",
+      "drafted_card": "knowledge/units/terms/caslon-type.md"
+    },
+    {
+      "id": "benjamin-harris-person",
+      "label": "本杰明·哈里斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 285,
+          "line_end": 285,
+          "anchor": "Benjamin Harris, 1673—1716年"
+        }
+      ],
+      "decision_note": "哈里斯（1673—1716）1690年发行殖民地首份报纸《国内外公共事件报》，因无出版许可证出版一期即被查封，本人被关押。",
+      "drafted_card": "knowledge/units/persons/benjamin-harris.md"
+    },
+    {
+      "id": "publick-occurrences-publication",
+      "label": "国内外公共事件报",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "pages",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 285,
+          "line_end": 285,
+          "anchor": "《国内外公共事件报》（Publik Occurrences Both Foreign and Domestik）"
+        }
+      ],
+      "decision_note": "《国内外公共事件报》是1690年哈里斯发行的殖民地首份报纸，由活页单张扩为四页并留空白页供读者发表意见，因无许可证一期即被查封。",
+      "drafted_card": "knowledge/units/publications/publick-occurrences.md"
+    },
+    {
+      "id": "john-campbell-person",
+      "label": "约翰·坎贝尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 287,
+          "line_end": 287,
+          "anchor": "John Campbell，生年不详—1732年"
+        }
+      ],
+      "decision_note": "坎贝尔（卒于1732年）是波士顿书商兼邮政局长，1704年发行殖民地第一份稳定发行的报纸《波士顿新闻通报》。",
+      "drafted_card": "knowledge/units/persons/john-campbell.md"
+    },
+    {
+      "id": "boston-news-letter-publication",
+      "label": "波士顿新闻通报",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_type"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 287,
+          "line_end": 287,
+          "anchor": "《波士顿新闻通报》（Boston News-Letter）"
+        }
+      ],
+      "decision_note": "《波士顿新闻通报》是1704年坎贝尔发行的殖民地第一份稳定发行报纸，单页双面印刷，1776年前多次改名；其后的报纸版面采用双侧分栏、报头大号字置顶。",
+      "drafted_card": "knowledge/units/publications/boston-news-letter.md"
+    },
+    {
+      "id": "william-bradford-person",
+      "label": "威廉·布拉德福特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 369,
+          "line_end": 369,
+          "anchor": "英国印刷商威廉·布拉德福特（1663—1752年）"
+        }
+      ],
+      "decision_note": "布拉德福特（1663—1752）是英国印刷商，1725年创立纽约第一份报纸《纽约公报》。",
+      "drafted_card": "knowledge/units/persons/william-bradford.md"
+    },
+    {
+      "id": "new-york-gazette-publication",
+      "label": "纽约公报",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 369,
+          "line_end": 369,
+          "anchor": "《纽约公报》（New York Gazette）"
+        }
+      ],
+      "decision_note": "《纽约公报》是纽约的第一份报纸，1725年由英国印刷商布拉德福特创立。",
+      "drafted_card": "knowledge/units/publications/new-york-gazette.md"
+    },
+    {
+      "id": "benjamin-franklin-person",
+      "label": "本杰明·富兰克林",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 371,
+          "line_end": 371,
+          "anchor": "Benjamin Franklin, 1706—1790年"
+        }
+      ],
+      "decision_note": "富兰克林（1706—1790）除发明家、科学家、外交家外还是印刷商，1729年在费城设印刷厂并收购报纸改名《宾夕法尼亚公报》，革新版式与广告编排，1754年创作政治漫画《加入或灭亡》。",
+      "drafted_card": "knowledge/units/persons/benjamin-franklin.md"
+    },
+    {
+      "id": "pennsylvania-gazette-publication",
+      "label": "宾夕法尼亚公报",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_place",
+        "publication_year",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 371,
+          "line_end": 371,
+          "anchor": "将其改名为《宾夕法尼亚公报》（Pennsylvania Gazette）"
+        }
+      ],
+      "decision_note": "《宾夕法尼亚公报》是富兰克林1729年收购并改名的费城报纸，成为其版式与广告革新的载体，1754年刊载政治漫画《加入或灭亡》。",
+      "drafted_card": "knowledge/units/publications/pennsylvania-gazette.md"
+    },
+    {
+      "id": "join-or-die-work",
+      "label": "加入或灭亡",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "visual_features",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 371,
+          "line_end": 371,
+          "anchor": "政治漫画《加入或灭亡》（Join or Die）"
+        }
+      ],
+      "decision_note": "《加入或灭亡》是富兰克林1754年创作、刊于《宾夕法尼亚公报》的木刻政治漫画，蛇身被切成碎块象征各殖民地，告诫团结是反抗英国的关键，可能是美国首份政治漫画。",
+      "drafted_card": "knowledge/units/works/join-or-die.md"
+    },
+    {
+      "id": "declaration-of-independence-publication",
+      "label": "独立宣言",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publisher",
+        "publication_type"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 279,
+          "line_end": 365,
+          "anchor": "《独立宣言》（Declaration of Independence）"
+        }
+      ],
+      "decision_note": "《独立宣言》1776年7月4日由约翰·当列普印制，其字体为殖民地长期主导的卡斯隆体。",
+      "drafted_card": "knowledge/units/publications/declaration-of-independence.md"
+    },
+    {
+      "id": "john-dunlap-person",
+      "label": "约翰·当列普",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 美国殖民地的书籍与报纸",
+          "line_start": 365,
+          "line_end": 365,
+          "anchor": "约翰·当列普（John Dunlap）印制"
+        }
+      ],
+      "decision_note": "当列普是1776年7月4日印制《独立宣言》的印刷商。",
+      "drafted_card": "knowledge/units/persons/john-dunlap.md"
+    },
+    {
+      "id": "mughal-empire-polity",
+      "label": "莫卧儿王朝",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "active_period",
+        "rulers",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 392,
+          "line_end": 394,
+          "anchor": "莫卧儿王朝（1556—1707年）"
+        }
+      ],
+      "decision_note": "莫卧儿王朝（1556—1707）时期手工艺百花齐放，阿克巴设宫廷画室与各类工坊，贾汉吉与沙贾汗续设工坊；沙贾汗时代宫廷浮华，泰姬陵即其趣味体现。",
+      "drafted_card": "knowledge/units/polities/mughal-empire.md"
+    },
+    {
+      "id": "akbar-person",
+      "label": "阿克巴",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 392,
+          "line_end": 394,
+          "anchor": "第一代皇帝阿克巴（Akbar）"
+        }
+      ],
+      "decision_note": "阿克巴是莫卧儿第一代皇帝，为画师修建画室并聘两位波斯宫廷艺术家管理，推动波斯细密画转为莫卧儿风格；并设纺织、木器、珠宝、武器、金属与玉器工坊。",
+      "drafted_card": "knowledge/units/persons/akbar.md"
+    },
+    {
+      "id": "jahangir-person",
+      "label": "贾汉吉",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 394,
+          "line_end": 394,
+          "anchor": "阿克巴及其继承者贾汉吉（Jahangir）"
+        }
+      ],
+      "decision_note": "贾汉吉是阿克巴的继承者之一，与沙贾汗一同为纺织品、木器、珠宝、武器、金属器与玉器设立专门工坊。",
+      "drafted_card": "knowledge/units/persons/jahangir.md"
+    },
+    {
+      "id": "shah-jahan-person",
+      "label": "沙贾汗",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "period",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 394,
+          "line_end": 394,
+          "anchor": "在沙贾汗统治时代（1628—1658年）"
+        }
+      ],
+      "decision_note": "沙贾汗（1628—1658在位）使莫卧儿宫廷成为浮华之处，偏爱黄金珠宝甚于细密画与书法，1632至1648年间为第三任妻子修建泰姬陵。",
+      "drafted_card": "knowledge/units/persons/shah-jahan.md"
+    },
+    {
+      "id": "hamzanama-work",
+      "label": "艾穆孜纳玛",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "depicted_subject",
+        "format",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 392,
+          "line_end": 392,
+          "anchor": "插图手抄本《艾穆孜纳玛》（Hamzanama）"
+        }
+      ],
+      "decision_note": "《艾穆孜纳玛》是阿克巴工坊最雄心勃勃的插图手抄本，讲哈姆扎的冒险故事，含1,400幅图画，全书耗时15年完成。",
+      "drafted_card": "knowledge/units/works/hamzanama.md"
+    },
+    {
+      "id": "muhammad-husain-al-kashmiri-person",
+      "label": "穆罕默德·胡赛因·阿克什米尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 392,
+          "line_end": 392,
+          "anchor": "Muhammad Husain al-Kashmiri, 1560—1611年"
+        }
+      ],
+      "decision_note": "阿克什米尔（1560—1611）是阿克巴宫廷最负盛名的书法家之一，有时被与纳斯塔利体的传奇创造者米尔·阿里并称。",
+      "drafted_card": "knowledge/units/persons/muhammad-husain-al-kashmiri.md"
+    },
+    {
+      "id": "mir-ali-person",
+      "label": "米尔·阿里",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 392,
+          "line_end": 392,
+          "anchor": "米尔·阿里（Mir Ali，出生年不详—1446年）"
+        }
+      ],
+      "decision_note": "米尔·阿里（卒于1446年）被源文称为纳斯塔利字体的传奇创造者。",
+      "drafted_card": "knowledge/units/persons/mir-ali.md"
+    },
+    {
+      "id": "nastaliq-term",
+      "label": "纳斯塔利体",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "proposed_by"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 392,
+          "line_end": 392,
+          "anchor": "纳斯塔利字体（nastaliq script）"
+        }
+      ],
+      "decision_note": "纳斯塔利体是源文所述书法字体，其传奇创造者为米尔·阿里，莫卧儿宫廷书法家常被与其并称。",
+      "drafted_card": "knowledge/units/terms/nastaliq.md"
+    },
+    {
+      "id": "jamdani-term",
+      "label": "坚达尼",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "historical_context",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 390,
+          "line_end": 394,
+          "anchor": "穆斯林服饰坚达尼(jamdani)"
+        }
+      ],
+      "decision_note": "坚达尼是源文所述穆斯林服饰织物，伊斯兰教传入后成为印度工艺新灵感的体现之一，莫卧儿时期其花纹更精致、波斯风格更浓。",
+      "drafted_card": "knowledge/units/terms/jamdani.md"
+    },
+    {
+      "id": "taj-mahal-work",
+      "label": "泰姬陵",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "visual_features",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 394,
+          "line_end": 404,
+          "anchor": "图 7.14：泰姬陵，印度北方邦阿格拉（Agra），1632—1653 年。"
+        }
+      ],
+      "decision_note": "泰姬陵是沙贾汗1632至1648年间为第三任妻子在阿格拉修建的陵墓，白色大理石嵌宝石、圆形穹顶、四座尖塔，装饰以书法、植物与抽象图案为主。",
+      "drafted_card": "knowledge/units/works/taj-mahal.md"
+    },
+    {
+      "id": "indo-european-furniture-term",
+      "label": "印欧风格家具",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "theoretical_lineage",
+        "examples",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 406,
+          "line_end": 418,
+          "anchor": "在这种交汇下，一种新的印欧风格开始显现，而后又反过来影响了欧洲"
+        }
+      ],
+      "decision_note": "印欧风格家具是欧洲商人带原型让印度工匠仿制后形成的新样式，最初受葡萄牙与荷兰影响、18世纪转向英国，后又反过来影响欧洲。",
+      "drafted_card": "knowledge/units/terms/indo-european-furniture.md"
+    },
+    {
+      "id": "chippendale-person",
+      "label": "齐本德尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "nationality"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 418,
+          "line_end": 418,
+          "anchor": "在英国本土还是能找到原为齐本德尔（Chippendale）和谢拉顿（Sheraton）设计的全套象牙家具复制品"
+        }
+      ],
+      "decision_note": "齐本德尔是英国家具设计者，其设计的全套象牙家具在印度被复制，既出口欧洲也售给印度权贵。",
+      "drafted_card": "knowledge/units/persons/chippendale.md"
+    },
+    {
+      "id": "sheraton-person",
+      "label": "谢拉顿",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "nationality"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 418,
+          "line_end": 418,
+          "anchor": "原为齐本德尔（Chippendale）和谢拉顿（Sheraton）设计的全套象牙家具复制品"
+        }
+      ],
+      "decision_note": "谢拉顿是英国家具设计者，其与齐本德尔设计的全套象牙家具在印度被复制并双向销售。",
+      "drafted_card": "knowledge/units/persons/sheraton.md"
+    },
+    {
+      "id": "surat-place",
+      "label": "苏拉特",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "place_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 420,
+          "line_end": 420,
+          "anchor": "古吉拉特邦的经济中心——港口城市苏拉特（Surat）成了造船中心"
+        }
+      ],
+      "decision_note": "苏拉特是古吉拉特邦的港口城市与经济中心，受东印度公司决定在印度造船的刺激成为造船中心，印度制造船只自此处出海运白棉布至非洲、中东与东南亚。",
+      "drafted_card": "knowledge/units/places/surat.md"
+    },
+    {
+      "id": "irfan-habib-person",
+      "label": "伊尔凡·哈比卜",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 420,
+          "line_end": 551,
+          "anchor": "正如伊尔凡·哈比卜（Irfan Habib）所记载的那样"
+        }
+      ],
+      "decision_note": "哈比卜是源文所引历史学者，记载印度在导航技术与铁质材料质量上发展滞后、仍依赖英国零件与技术设备，因而无法与英国竞争；著《中世纪（公元650至1750年）印度的科技》。",
+      "drafted_card": "knowledge/units/persons/irfan-habib.md"
+    },
+    {
+      "id": "calico-term",
+      "label": "白棉布",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "applications",
+        "historical_context",
+        "source_interpretation"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 422,
+          "line_end": 424,
+          "anchor": "一种名叫calico的（得名自印度城市卡利卡特）国产白棉布"
+        }
+      ],
+      "decision_note": "calico 是得名自印度城市卡利卡特的国产白棉布，用于壁挂、床单与礼服，在英国流行到威胁羊毛业，导致1720与1721年两项禁进口法案，反而促成英国本土白棉布业取代羊毛。",
+      "drafted_card": "knowledge/units/terms/calico.md"
+    },
+    {
+      "id": "goa-press-institution",
+      "label": "果阿印刷厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "location",
+        "functions",
+        "active_period",
+        "publishing_roles"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 426,
+          "line_end": 426,
+          "anchor": "成立在果阿，一座临近东南海岸的葡萄牙殖民城市"
+        }
+      ],
+      "decision_note": "果阿印刷厂是印度第一家出版社，位于葡属果阿，1556年印出最早的宗教宣传册，初用罗马活字，1679年出版葡文与泰米尔语字典，后引入印度第一套泰米尔金属活字。",
+      "drafted_card": "knowledge/units/institutions/goa-press.md"
+    },
+    {
+      "id": "tamil-metal-type-term",
+      "label": "泰米尔金属活字",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·印度",
+          "line_start": 426,
+          "line_end": 426,
+          "anchor": "这是印度语中的第一套金属活字"
+        }
+      ],
+      "decision_note": "泰米尔金属活字由三名德国哈雷来的印刷匠制作并带到果阿，是印度语中的第一套金属活字，随即用于宗教读物印刷。",
+      "drafted_card": "knowledge/units/terms/tamil-metal-type.md"
+    },
+    {
+      "id": "ming-dynasty-polity",
+      "label": "明代",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "active_period",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 中国：明代和清代",
+          "line_start": 430,
+          "line_end": 430,
+          "anchor": "明代（1368—1644年）"
+        }
+      ],
+      "decision_note": "明代（1368—1644）装饰艺术尤受君王支持，官窑陶瓷多服务宫廷、少入贸易，工匠摒弃宋代单色瓷，形成后世所称「青花」风格。",
+      "drafted_card": "knowledge/units/polities/ming-dynasty.md"
+    },
+    {
+      "id": "qing-dynasty-polity",
+      "label": "清代",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "active_period",
+        "historical_context",
+        "governing_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 中国：明代和清代",
+          "line_start": 432,
+          "line_end": 453,
+          "anchor": "1644年清朝建立之后"
+        }
+      ],
+      "decision_note": "清代1644年建立后青花瓷广泛流行于欧洲，陶瓷工匠建成精细生产流水线，较明代更易控制流程；为皇宫供家具的工坊由内务府管理。",
+      "drafted_card": "knowledge/units/polities/qing-dynasty.md"
+    },
+    {
+      "id": "blue-and-white-porcelain-term",
+      "label": "青花瓷",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "historical_context",
+        "characteristics",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## · 中国：明代和清代",
+          "line_start": 430,
+          "line_end": 444,
+          "anchor": "这也最终形成了为后世西方所知的“青花”风格"
+        }
+      ],
+      "decision_note": "青花是明代形成的釉下蓝彩装饰风格，蓝色颜料多来自波斯、发明受波斯陶瓷影响，清代后广泛流行于欧洲，装饰模块化并销往亚洲与近东。",
+      "drafted_card": "knowledge/units/terms/blue-and-white-porcelain.md"
+    },
+    {
+      "id": "jingdezhen-place",
+      "label": "景德镇",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "administrative_context",
+        "historical_context",
+        "associated_persons"
+      ],
+      "evidence": [
+        {
+          "section": "## · 中国：明代和清代",
+          "line_start": 434,
+          "line_end": 434,
+          "anchor": "位于江西省东北部的景德镇"
+        }
+      ],
+      "decision_note": "景德镇位于江西省东北部，是当时中国最大的瓷器生产地，产量巨大并使瓷器在世界通称「china」；18世纪早期耶稣会传教士记载一件瓷器用工多达70人。",
+      "drafted_card": "knowledge/units/places/jingdezhen.md"
+    },
+    {
+      "id": "neiwufu-institution",
+      "label": "内务府",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 中国：明代和清代",
+          "line_start": 453,
+          "line_end": 453,
+          "anchor": "清代为皇宫供应家具的工坊由内务府管理"
+        }
+      ],
+      "decision_note": "内务府是清代管理为皇宫供应家具的工坊的机构，源文称其作用与法国路易十四时期的哥白林厂类似。",
+      "drafted_card": "knowledge/units/institutions/neiwufu.md"
+    },
+    {
+      "id": "guanmao-chair-term",
+      "label": "官帽椅",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "characteristics",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## · 中国：明代和清代",
+          "line_start": 449,
+          "line_end": 455,
+          "anchor": "明清时代家具的杰出代表作是一种“官帽椅”"
+        }
+      ],
+      "decision_note": "官帽椅是明清家具代表作，靠背上沿的水平横杆形似明代官员帽子的两翼，故名；有水平木座、竖直椅脚、略弧靠背与扶手，另有靠背为圆曲面的变体。",
+      "drafted_card": "knowledge/units/terms/guanmao-chair.md"
+    },
+    {
+      "id": "li-yu-person",
+      "label": "李渔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 中国：明代和清代",
+          "line_start": 460,
+          "line_end": 462,
+          "anchor": "李渔（1611—1680年）"
+        }
+      ],
+      "decision_note": "李渔（1611—1680）辞官后研究生活美学，在《闲情偶寄》中主张自然为美之源、装饰应常变、简朴而原创，并设想书桌与椅合成的「暖椅」。",
+      "drafted_card": "knowledge/units/persons/li-yu.md"
+    },
+    {
+      "id": "xianqing-ouji-publication",
+      "label": "闲情偶寄",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "core_arguments",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## · 中国：明代和清代",
+          "line_start": 460,
+          "line_end": 462,
+          "anchor": "在作品《闲情偶寄》中"
+        }
+      ],
+      "decision_note": "《闲情偶寄》是李渔论室内装饰与生活美学的著作，主张自然为美之源、陈设常变、简朴原创，并载「暖椅」的设计与一段自述器用合一的原文。",
+      "drafted_card": "knowledge/units/publications/xianqing-ouji.md"
+    },
+    {
+      "id": "warm-chair-term",
+      "label": "暖椅",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "definition",
+        "characteristics",
+        "source_interpretation"
+      ],
+      "evidence": [
+        {
+          "section": "## · 中国：明代和清代",
+          "line_start": 462,
+          "line_end": 462,
+          "anchor": "他设想了一种由书桌和椅子组合成的“暖椅”，书桌下面有火盆或者可以放置炭火的金属盘"
+        }
+      ],
+      "decision_note": "暖椅是李渔设想的书桌与椅子组合，桌下置火盆或炭盘以少量炭火取暖，桌侧小门便于添炭，亦可施于床铺，椅上加两横杆即成轿。",
+      "drafted_card": "knowledge/units/terms/warm-chair.md"
+    },
+    {
+      "id": "ashikaga-takauji-person",
+      "label": "足利尊氏",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本：镰仓时代到江户时代早期",
+          "line_start": 468,
+          "line_end": 468,
+          "anchor": "将军在1338年开启了新的幕府时代——室町（Muromachi）时代"
+        }
+      ],
+      "decision_note": "足利尊氏1338年开启室町幕府，皇室地位最终消失，镰仓时代形成的封建制度影响扩大，技艺与金属加工随之流出京都。",
+      "drafted_card": "knowledge/units/persons/ashikaga-takauji.md"
+    },
+    {
+      "id": "muromachi-shogunate-polity",
+      "label": "室町幕府",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "active_period",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本：镰仓时代到江户时代早期",
+          "line_start": 468,
+          "line_end": 468,
+          "anchor": "室町（Muromachi）时代"
+        }
+      ],
+      "decision_note": "室町幕府由足利尊氏1338年开启，皇室地位最终消失、封建制度影响扩大；1338年以后濑户陶工转向生产茶碗盘碟等日用器物。",
+      "drafted_card": "knowledge/units/polities/muromachi-shogunate.md"
+    },
+    {
+      "id": "za-term",
+      "label": "座",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context",
+        "distinctions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本：镰仓时代到江户时代早期",
+          "line_start": 470,
+          "line_end": 470,
+          "anchor": "（译者注：座，英文音“za”，中文意“同业组合”）"
+        }
+      ],
+      "decision_note": "「座」是日本商人与手艺人成立的行会，多由寺院发起、名门望族提供保护，14世纪成为强势力，与欧洲行会不同处在于不易取得官方认证。",
+      "drafted_card": "knowledge/units/terms/za.md"
+    },
+    {
+      "id": "sengoku-period-term",
+      "label": "战国时代",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "scope_note",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本：镰仓时代到江户时代早期",
+          "line_start": 472,
+          "line_end": 482,
+          "anchor": "被称为战国时代（Sengoku）"
+        }
+      ],
+      "decision_note": "战国时代指15世纪中叶到16世纪晚期社会动荡、战争频繁的时期，诸侯争霸、组建近海海军，刀剑也由艺术性太刀转为更实用的打刀。",
+      "drafted_card": "knowledge/units/terms/sengoku-period.md"
+    },
+    {
+      "id": "oda-nobunaga-person",
+      "label": "织田信长",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope",
+        "influences"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本：镰仓时代到江户时代早期",
+          "line_start": 472,
+          "line_end": 484,
+          "anchor": "Oda Nobunaga, 1534—1582年"
+        }
+      ],
+      "decision_note": "织田信长（1534—1582）是掌控大部分国土并开启统一进程的大名，重整经济、推行自由市场取代行会，1576年下令造六艘铁甲安宅船，并率先把火绳枪用于战争。",
+      "drafted_card": "knowledge/units/persons/oda-nobunaga.md"
+    },
+    {
+      "id": "toyotomi-hideyoshi-person",
+      "label": "丰臣秀吉",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本：镰仓时代到江户时代早期",
+          "line_start": 472,
+          "line_end": 505,
+          "anchor": "Toyotomi Hideyoshi, 约1537—1598年"
+        }
+      ],
+      "decision_note": "丰臣秀吉（约1537—1598）是织田信长的继位人，1590年完成统一；他抢夺朝鲜印刷部门带回活字印刷术，战利品献给后阳成天皇。",
+      "drafted_card": "knowledge/units/persons/toyotomi-hideyoshi.md"
+    },
+    {
+      "id": "tokugawa-ieyasu-person",
+      "label": "德川家康",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本：镰仓时代到江户时代早期",
+          "line_start": 472,
+          "line_end": 507,
+          "anchor": "德川家康（Tokugawa Ieyasu）成立了德川幕府统治日本"
+        }
+      ],
+      "decision_note": "德川家康成立德川幕府统治日本，1603年开启幕府时代；他热衷印刷，1600年前拥有十万片木制雕版，1599至1606年间印制大批以中文著作为主的书籍。",
+      "drafted_card": "knowledge/units/persons/tokugawa-ieyasu.md"
+    },
+    {
+      "id": "atakebune-term",
+      "label": "安宅船",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本：镰仓时代到江户时代早期",
+          "line_start": 474,
+          "line_end": 474,
+          "anchor": "最大的船只叫作“安宅船”（Atakebune）"
+        }
+      ],
+      "decision_note": "安宅船是战国时代最大的战船，1576年织田信长造六艘铁甲安宅船（tekkosen），装火炮与大口径步枪后击败木船，吨位巨大只能靠划桨驱动。",
+      "drafted_card": "knowledge/units/terms/atakebune.md"
+    },
+    {
+      "id": "red-seal-ship-term",
+      "label": "朱印船",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## · 日本：镰仓时代到江户时代早期",
+          "line_start": 476,
+          "line_end": 476,
+          "anchor": "带有武装的朱印（Red Seal）船"
+        }
+      ],
+      "decision_note": "朱印船是经德川幕府授予朱印、可经营海外贸易的武装商船，比葡萄牙克拉克商船稍小，结合西方、日本与中国的船舶设计。",
+      "drafted_card": "knowledge/units/terms/red-seal-ship.md"
+    },
+    {
+      "id": "uchigatana-term",
+      "label": "打刀",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "related_terms"
+      ],
+      "evidence": [
+        {
+          "section": "## 宝剑与火枪",
+          "line_start": 482,
+          "line_end": 482,
+          "anchor": "采用一种新样式的剑“打刀”（uchigatana）"
+        }
+      ],
+      "decision_note": "打刀是战国时代武士采用的新样式刀，比骑兵用的太刀更短，起初质量不佳后渐改善，最终取代太刀成为「大小对刀」的两把之一。",
+      "drafted_card": "knowledge/units/terms/uchigatana.md"
+    },
+    {
+      "id": "tachi-term",
+      "label": "太刀",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 宝剑与火枪",
+          "line_start": 482,
+          "line_end": 482,
+          "anchor": "为骑兵设计的长利刃太刀（tachi）"
+        }
+      ],
+      "decision_note": "太刀是为骑兵设计的长利刃刀，镰仓时代被视为日本铸剑黄金期，战国时代被更实用的打刀取代。",
+      "drafted_card": "knowledge/units/terms/tachi.md"
+    },
+    {
+      "id": "daisho-term",
+      "label": "大小对刀",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 宝剑与火枪",
+          "line_start": 482,
+          "line_end": 482,
+          "anchor": "被称之为“大小对刀”（daisho）"
+        }
+      ],
+      "decision_note": "大小对刀是一长一短两把打刀组成的佩刀组合，最终取代太刀成为武士的标配。",
+      "drafted_card": "knowledge/units/terms/daisho.md"
+    },
+    {
+      "id": "japanese-matchlock-term",
+      "label": "火绳枪",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "historical_context",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## 宝剑与火枪",
+          "line_start": 484,
+          "line_end": 484,
+          "anchor": "步枪（又称火绳枪）被引入日本"
+        }
+      ],
+      "decision_note": "火绳枪1543年由葡萄牙船只偶然带入日本，1550年起日本工厂大规模生产，织田信长率先用于战争，后又用于侵朝战争。",
+      "drafted_card": "knowledge/units/terms/japanese-matchlock.md"
+    },
+    {
+      "id": "kato-shirozaemon-person",
+      "label": "加藤景正",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 陶瓷",
+          "line_start": 488,
+          "line_end": 488,
+          "anchor": "Kato Shirozaemon，生卒年不详，亦称Toshiro"
+        }
+      ],
+      "decision_note": "加藤景正（亦称 Toshiro）约1227年赴中国学陶瓷，数年后返日在濑户设厂，该地不久出现200多座窑炉。",
+      "drafted_card": "knowledge/units/persons/kato-shirozaemon.md"
+    },
+    {
+      "id": "seto-place",
+      "label": "濑户",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "historical_context",
+        "associated_persons",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 陶瓷",
+          "line_start": 488,
+          "line_end": 488,
+          "anchor": "不久，这一地区出现了200多座窑炉，烧制了大量陶器"
+        }
+      ],
+      "decision_note": "濑户是加藤景正设厂之地，不久出现200多座窑炉；1338年后当地陶工转向日用器物，濑户与另五城并称「古代日本的陶艺六都」。",
+      "drafted_card": "knowledge/units/places/seto.md"
+    },
+    {
+      "id": "sen-rikyu-person",
+      "label": "千利休",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "associated_institutions"
+      ],
+      "evidence": [
+        {
+          "section": "## 陶瓷",
+          "line_start": 490,
+          "line_end": 492,
+          "anchor": "Sen Rikyu，约1521—1591年"
+        }
+      ],
+      "decision_note": "千利休（约1521—1591）是16世纪茶道大师，先后服务于织田信长与丰臣秀吉，改良茶道美学并构想独立茶室，创极简、不对称的器具风格。",
+      "drafted_card": "knowledge/units/persons/sen-rikyu.md"
+    },
+    {
+      "id": "raku-ware-term",
+      "label": "乐烧",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 陶瓷",
+          "line_start": 492,
+          "line_end": 492,
+          "anchor": "名曰“乐烧”器（Raku ware）"
+        }
+      ],
+      "decision_note": "乐烧是朝次郎以红或黑陶土手造、样式粗犷的茶碗，高温烧至通红后取出露天或入容器冷却，形成带铅的光泽，其技法流传后世。",
+      "drafted_card": "knowledge/units/terms/raku-ware.md"
+    },
+    {
+      "id": "chojiro-person",
+      "label": "朝次郎",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 陶瓷",
+          "line_start": 492,
+          "line_end": 492,
+          "anchor": "Chojiro, 1516—约1592年"
+        }
+      ],
+      "decision_note": "朝次郎（1516—约1592）是制瓦师，受千利休之请制作手造茶碗，创乐烧烧制技术。",
+      "drafted_card": "knowledge/units/persons/chojiro.md"
+    },
+    {
+      "id": "mon-term",
+      "label": "家纹",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 陶瓷",
+          "line_start": 494,
+          "line_end": 494,
+          "anchor": "家纹（mon，亦作“kamon”“monsho”）"
+        }
+      ],
+      "decision_note": "家纹是日本家族或部落的单色纹饰，类似欧洲纹章盾，最古可溯至1100年前后，用于区分器物与身份，德川家为蜀葵、皇室为菊花，15世纪一本家纹书收250余种。",
+      "drafted_card": "knowledge/units/terms/mon.md"
+    },
+    {
+      "id": "jesuit-press-nagasaki-institution",
+      "label": "长崎耶稣会印刷所",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "founding_year",
+        "location",
+        "publishing_roles",
+        "active_period"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷与书法",
+          "line_start": 503,
+          "line_end": 505,
+          "anchor": "1590年，耶稣会在长崎（Nagasaki）获得了一块封地"
+        }
+      ],
+      "decision_note": "长崎耶稣会印刷所1590年随封地设立，从欧洲带来印刷机并刻出日语铅字，出版传教读物、《平家物语》部分章节、汉日字典与罗德格斯的日语词典及语法。",
+      "drafted_card": "knowledge/units/institutions/jesuit-press-nagasaki.md"
+    },
+    {
+      "id": "heike-monogatari-work",
+      "label": "平家物语",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷与书法",
+          "line_start": 503,
+          "line_end": 503,
+          "anchor": "《平家物语》（Heike monogatari）"
+        }
+      ],
+      "decision_note": "《平家物语》是日本文学作品，其部分章节由长崎耶稣会印刷所出版，为源文所称「第一份日本文学作品」的印本。",
+      "drafted_card": "knowledge/units/works/heike-monogatari.md"
+    },
+    {
+      "id": "honami-koetsu-person",
+      "label": "本阿弥光悦",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷与书法",
+          "line_start": 509,
+          "line_end": 509,
+          "anchor": "Koetsu, 1558—1637年"
+        }
+      ],
+      "decision_note": "本阿弥光悦（1558—1637）是书法家、茶道陶艺创始人与漆器制作师，与角仓素庵合办出版物，很可能以书法技艺制作印刷雕版并负责艺术指导。",
+      "drafted_card": "knowledge/units/persons/honami-koetsu.md"
+    },
+    {
+      "id": "suminokura-soan-person",
+      "label": "角仓素庵",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷与书法",
+          "line_start": 509,
+          "line_end": 509,
+          "anchor": "Simunokura Soan, 1571—1632年"
+        }
+      ],
+      "decision_note": "角仓素庵（1571—1632）是来自商业圈的知识分子，与本阿弥光悦联合成立出版物，书籍按印刷地京都左贺区命名。",
+      "drafted_card": "knowledge/units/persons/suminokura-soan.md"
+    },
+    {
+      "id": "ise-monogatari-work",
+      "label": "伊势物语",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷与书法",
+          "line_start": 509,
+          "line_end": 530,
+          "anchor": "如《伊势物语》（Ise monogatari，图7.19）"
+        }
+      ],
+      "decision_note": "《伊势物语》是1608年本阿弥光悦与角仓素庵刊行的活字印本，用纸昂贵、彩色印刷并加云母，被视为活字印刷能做出高水平美学作品的例证。",
+      "drafted_card": "knowledge/units/works/ise-monogatari.md"
+    },
+    {
+      "id": "ukiyo-e-term",
+      "label": "浮世绘",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "historical_context",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷与书法",
+          "line_start": 527,
+          "line_end": 527,
+          "anchor": "人们称之为“浮世绘”（ukiyo-e）"
+        }
+      ],
+      "decision_note": "浮世绘是18世纪中叶彩色木雕印刷的黄金时期产物，题材为城市生活、室内绘画与艺妓肖像，代表艺术家有葛饰北斋、安藤广重与东洲斋写乐。",
+      "drafted_card": "knowledge/units/terms/ukiyo-e.md"
+    },
+    {
+      "id": "hokusai-person",
+      "label": "葛饰北斋",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷与书法",
+          "line_start": 527,
+          "line_end": 527,
+          "anchor": "葛饰北斋（Hokusai）"
+        }
+      ],
+      "decision_note": "葛饰北斋是浮世绘代表艺术家之一，作品描绘所处时代的城市生活、室内绘画与艺妓肖像。",
+      "drafted_card": "knowledge/units/persons/hokusai.md"
+    },
+    {
+      "id": "hiroshige-person",
+      "label": "安藤广重",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷与书法",
+          "line_start": 527,
+          "line_end": 527,
+          "anchor": "安藤广重（Hiroshige）"
+        }
+      ],
+      "decision_note": "安藤广重是浮世绘代表艺术家之一，作品描绘所处时代的城市生活与人物肖像。",
+      "drafted_card": "knowledge/units/persons/hiroshige.md"
+    },
+    {
+      "id": "sharaku-person",
+      "label": "东洲斋写乐",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷与书法",
+          "line_start": 527,
+          "line_end": 527,
+          "anchor": "东洲斋写乐（Sharaku）"
+        }
+      ],
+      "decision_note": "东洲斋写乐是浮世绘代表艺术家之一，与葛饰北斋、安藤广重并列。",
+      "drafted_card": "knowledge/units/persons/sharaku.md"
+    },
+    {
+      "id": "matthew-perry-person",
+      "label": "马休·佩里",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 日本的贸易",
+          "line_start": 537,
+          "line_end": 537,
+          "anchor": "美国船队长官马休·佩里（Matthew Perry）"
+        }
+      ],
+      "decision_note": "佩里是美国船队长官，1853年率四艘船抵日并签订《神奈川条约》，日本由此重新对外开放，锁国政策1854年正式结束。",
+      "drafted_card": "knowledge/units/persons/matthew-perry.md"
+    },
+    {
+      "id": "convention-of-kanagawa-publication",
+      "label": "神奈川条约",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 日本的贸易",
+          "line_start": 537,
+          "line_end": 537,
+          "anchor": "《神 奈川条约》（Convention of Kanagawa）"
+        }
+      ],
+      "decision_note": "《神奈川条约》是1853年佩里与日本签订的条约，使日本对外国重新开放，锁国政策于1854年正式结束。",
+      "drafted_card": "knowledge/units/publications/convention-of-kanagawa.md"
+    },
+    {
+      "id": "korean-metal-type-term",
+      "label": "朝鲜金属活字",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "historical_context",
+        "source_interpretation"
+      ],
+      "evidence": [
+        {
+          "section": "## ·朝鲜",
+          "line_start": 541,
+          "line_end": 543,
+          "anchor": "朝鲜采用了金属材料制作活字进行弥补"
+        }
+      ],
+      "decision_note": "朝鲜金属活字始于13世纪早期，因缺少硬木而以金属替代，并凭铜钟、雕像与造币的经验在技术上占优；朝鲜活字印刷早于德国。",
+      "drafted_card": "knowledge/units/terms/korean-metal-type.md"
+    },
+    {
+      "id": "jikji-work",
+      "label": "佛教先贤与庄园大师选讲",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·朝鲜",
+          "line_start": 543,
+          "line_end": 543,
+          "anchor": "《佛教先贤与庄园大师选讲》（Selected Teaching of Buddhist Sages and Soen Masters）"
+        }
+      ],
+      "decision_note": "《佛教先贤与庄园大师选讲》是1377年以金属活字印刷的现存最早朝鲜图书，多数当地印本已毁。",
+      "drafted_card": "knowledge/units/works/jikji.md"
+    },
+    {
+      "id": "korean-printing-office-institution",
+      "label": "朝鲜印刷处",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·朝鲜",
+          "line_start": 543,
+          "line_end": 543,
+          "anchor": "朝鲜国王设立印刷处(Printing Office)"
+        }
+      ],
+      "decision_note": "朝鲜印刷处是1392年由朝鲜国王设立的机构，专门制作活字与印刷图书；其后设备被丰臣秀吉夺走。",
+      "drafted_card": "knowledge/units/institutions/korean-printing-office.md"
+    },
+    {
+      "id": "sejong-the-great-person",
+      "label": "世宗大王",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·朝鲜",
+          "line_start": 545,
+          "line_end": 545,
+          "anchor": "1418年至1450年间的统治者世宗大王（Sejong the Great）"
+        }
+      ],
+      "decision_note": "世宗大王是1418至1450年间的朝鲜统治者，为识字率召集学者简化文字，1446年推行谚文字母。",
+      "drafted_card": "knowledge/units/persons/sejong-the-great.md"
+    },
+    {
+      "id": "hangul-term",
+      "label": "谚文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "characteristics",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·朝鲜",
+          "line_start": 545,
+          "line_end": 545,
+          "anchor": "“朝鲜语字母表书写符”（Hangul）"
+        }
+      ],
+      "decision_note": "谚文是1446年推行的朝鲜拼音字母，不以线性书写而以字块集合形成音节，后进入大众文化，在妇女与通俗小说作家中使用更多。",
+      "drafted_card": "knowledge/units/terms/hangul.md"
+    },
+    {
+      "id": "african-furniture-household-objects-publication",
+      "label": "非洲家具与室内饰物",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《非洲家具与室内饰物》（African Furniture and Household Objects）"
+        }
+      ],
+      "decision_note": "西贝尔《非洲家具与室内饰物》对家具风格有出色论述，但未把风格与历史时期对应起来。",
+      "drafted_card": "knowledge/units/publications/african-furniture-household-objects.md"
+    },
+    {
+      "id": "art-of-the-andes-publication",
+      "label": "安第斯艺术——从查文到印加",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《安第斯艺术——从查文到印加》（Art of the Andes from Chavin to Inca）"
+        }
+      ],
+      "decision_note": "丽贝卡·斯通·米勒《安第斯艺术——从查文到印加》论述西班牙征服之前拉丁美洲的工艺与材料文明。",
+      "drafted_card": "knowledge/units/publications/art-of-the-andes.md"
+    },
+    {
+      "id": "grafica-e-identidad-nacional-publication",
+      "label": "图形与国家风格",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《图形与国家风格》（Gráfica e Identidad Nacional）"
+        }
+      ],
+      "decision_note": "贝穆德斯《图形与国家风格》与奥斯瓦尔德《美洲出版印刷》一同介绍拉丁美洲早期印刷业的相关问题。",
+      "drafted_card": "knowledge/units/publications/grafica-e-identidad-nacional.md"
+    },
+    {
+      "id": "printing-in-the-americas-publication",
+      "label": "美洲出版印刷",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《美洲出版印刷》（Printing in the Americas）"
+        }
+      ],
+      "decision_note": "奥斯瓦尔德《美洲出版印刷》介绍拉丁美洲早期印刷业的相关问题。",
+      "drafted_card": "knowledge/units/publications/printing-in-the-americas.md"
+    },
+    {
+      "id": "modern-negro-art-publication",
+      "label": "现代黑人艺术",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《现代黑人艺术》（Modern Negro Art）"
+        }
+      ],
+      "decision_note": "波特《现代黑人艺术》介绍美国黑人艺术家，描述非洲奴隶在美国南方手工艺文化中的角色。",
+      "drafted_card": "knowledge/units/publications/modern-negro-art.md"
+    },
+    {
+      "id": "american-design-ethic-publication",
+      "label": "美国设计伦理",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《美国设计伦理》（American Design Ethic）"
+        }
+      ],
+      "decision_note": "普罗斯《美国设计伦理》介绍美洲殖民地期间的手工艺发展。",
+      "drafted_card": "knowledge/units/publications/american-design-ethic.md"
+    },
+    {
+      "id": "first-hundred-years-printing-british-north-america-publication",
+      "label": "英属北美印刷业的第一个百年：印刷商与收藏家",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《英属北美印刷业的第一个百年：印刷商与收藏家》（The First Hundred Years of Printing in British North America: Printers and Collectors）"
+        }
+      ],
+      "decision_note": "瑞瑟的网络文章《英属北美印刷业的第一个百年：印刷商与收藏家》为美国印刷业情况提供有用材料。",
+      "drafted_card": "knowledge/units/publications/first-hundred-years-printing-british-north-america.md"
+    },
+    {
+      "id": "art-history-stokstad-publication",
+      "label": "艺术史",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《艺术史》（Art History）"
+        }
+      ],
+      "decision_note": "斯托克斯塔德《艺术史》介绍莫卧儿王朝的手工艺和应用艺术。",
+      "drafted_card": "knowledge/units/publications/art-history-stokstad.md"
+    },
+    {
+      "id": "history-of-printing-publishing-india-publication",
+      "label": "印度印刷与出版史：一个文化觉醒的故事",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《印度印刷与出版史：一个文化觉醒的故事》（History of Printing and Publishing in India: A Story of Cultural Re-Awakening）"
+        }
+      ],
+      "decision_note": "柯沙文《印度印刷与出版史：一个文化觉醒的故事》与普里奥尔卡《印度出版社》一同描述果阿地区的印刷业活动。",
+      "drafted_card": "knowledge/units/publications/history-of-printing-publishing-india.md"
+    },
+    {
+      "id": "the-printing-press-in-india-publication",
+      "label": "印度出版社",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《印度出版社》（The Printing Press in India）"
+        }
+      ],
+      "decision_note": "普里奥尔卡《印度出版社》描述果阿地区的印刷业活动，与柯沙文的印度印刷出版史并列。",
+      "drafted_card": "knowledge/units/publications/the-printing-press-in-india.md"
+    },
+    {
+      "id": "friends-of-the-house-publication",
+      "label": "住房的好伙伴：来自中国乡镇的家具",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《住房的好伙伴：来自中国乡镇的家具》（Friends of the House: Furniture from China's Towns and Villages）"
+        }
+      ],
+      "decision_note": "波林纳与汉德勒《住房的好伙伴：来自中国乡镇的家具》与中国传统工艺一书提供中国家具的研究材料，后者兼及装饰艺术。",
+      "drafted_card": "knowledge/units/publications/friends-of-the-house.md"
+    },
+    {
+      "id": "the-book-in-japan-publication",
+      "label": "日本图书：从初始到十九世纪的文化史",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "《日本图书：从初始到十九世纪的文化史》（The Book in Japan: A Cultural History from the Beginnings to the Nineteenth Century）"
+        }
+      ],
+      "decision_note": "科尼克基《日本图书：从初始到十九世纪的文化史》涉及日本图书文化；其本人也是源文引用的日本印刷研究者。",
+      "drafted_card": "knowledge/units/publications/the-book-in-japan.md"
+    },
+    {
+      "id": "jesuit-press-in-japan-publication",
+      "label": "耶稣会出版社在日本",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "volume_issue",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 551,
+          "line_end": 551,
+          "anchor": "文章《耶稣会出版社在日本》（The Jesuit Press in Japan）"
+        }
+      ],
+      "decision_note": "罗兰《耶稣会出版社在日本》刊于《日本纪念馆》1957年4—6月刊，对日本耶稣会印刷的描述比源文正文更详细。",
+      "drafted_card": "knowledge/units/publications/jesuit-press-in-japan.md"
+    }
+  ]
+}

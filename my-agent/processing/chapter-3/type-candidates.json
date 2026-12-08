@@ -1,0 +1,1069 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch3/full.md",
+  "source_sha256": "ABEC005118F376D5258CF4A2CCCA340EC5253E268B12ECA2A936917D33FAD62A",
+  "source_line_count": 253,
+  "candidates": [
+    {
+      "id": "polykleitos-person",
+      "label": "波留克列特斯（Polykleitos）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 10,
+          "line_end": 10,
+          "anchor": "波留克列特斯（Polykleitos）"
+        }
+      ],
+      "decision_note": "源文在希腊艺术例证中两次提及，且明确说执矛人由他设计；按用户要求先建卡，OCR/年代问题另见转录审阅。",
+      "drafted_card": "knowledge/units/persons/polykleitos.md"
+    },
+    {
+      "id": "pericles-person",
+      "label": "伯里克利（Pericles）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 14,
+          "line_end": 14,
+          "anchor": "伯里克利（Pericles）"
+        }
+      ],
+      "decision_note": "源文只给出一句统治时期雅典文化繁荣的时间参照，足以建低置信度人物卡；生平不补。",
+      "drafted_card": "knowledge/units/persons/pericles.md"
+    },
+    {
+      "id": "exekias-person",
+      "label": "埃克塞基亚斯（Exekias）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 26,
+          "line_end": 26,
+          "anchor": "埃克塞基亚斯（Exekias）"
+        }
+      ],
+      "decision_note": "源文明确说埃克塞基亚斯既是陶艺家也是画家，并说明署名惯例；可建低置信度人物卡。",
+      "drafted_card": "knowledge/units/persons/exekias.md"
+    },
+    {
+      "id": "philon-person",
+      "label": "菲隆（Philon）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "菲隆（Philon，约公元前280—公元前220年）"
+        }
+      ],
+      "decision_note": "源文给出名字、活动时期、发明家身份，并在拜占庭一节给出《力学纲要》；材料足够建卡。",
+      "drafted_card": "knowledge/units/persons/philon.md"
+    },
+    {
+      "id": "archimedes-person",
+      "label": "阿基米德（Archimedes）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "阿基米德（Archimedes，公元前287—公元前212年）"
+        }
+      ],
+      "decision_note": "源文给出名字、活动时期、数学家身份与机械原理贡献；可建卡。",
+      "drafted_card": "knowledge/units/persons/archimedes.md"
+    },
+    {
+      "id": "hero-of-alexandria-person",
+      "label": "亚历山大的希罗（Hero）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "亚历山大的希罗（Hero，约10-70年）"
+        }
+      ],
+      "decision_note": "源文给出名字、活动时期、理论家/实验者身份与四部著作；可建卡。",
+      "drafted_card": "knowledge/units/persons/hero-of-alexandria.md"
+    },
+    {
+      "id": "spear-bearer-work",
+      "label": "执矛人（Spear Bearer）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "creator",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 10,
+          "line_end": 10,
+          "anchor": "执矛人（Spear Bearer）"
+        }
+      ],
+      "decision_note": "源文明确给出设计者与比例描述，但材质、尺寸、年代、馆藏未载；建低置信度作品卡。",
+      "drafted_card": "knowledge/units/works/spear-bearer.md"
+    },
+    {
+      "id": "aeolipile-work",
+      "label": "汽转球（aeolipile）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "creator",
+        "date",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "汽转球（aeolipile，也被称为希罗引擎）"
+        }
+      ],
+      "decision_note": "源文给出装置结构、希罗归属与图3.03 的1世纪标注；图注是示意图，不是出土实物。",
+      "drafted_card": "knowledge/units/works/aeolipile.md"
+    },
+    {
+      "id": "portland-vase-work",
+      "label": "波特兰花瓶（Portland Vase）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "material_medium",
+        "date",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 罗马工艺品及工程建造",
+          "line_start": 103,
+          "line_end": 103,
+          "anchor": "波特兰花瓶（Portland Vase）"
+        }
+      ],
+      "decision_note": "源文有材质、图像与年代描述；正文与图注年代冲突，已写入 conflicts/边界，建卡但保留冲突。",
+      "drafted_card": "knowledge/units/works/portland-vase.md"
+    },
+    {
+      "id": "banausoi-term",
+      "label": "手工匠人（banausoi）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 6,
+          "line_end": 6,
+          "anchor": "banausoi"
+        }
+      ],
+      "decision_note": "源文给出原文、中译、定义与职业范围；术语卡材料充分，但词源与接受史不补。",
+      "drafted_card": "knowledge/units/terms/banausoi.md"
+    },
+    {
+      "id": "kylix-term",
+      "label": "基里克斯（kylix）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 26,
+          "line_end": 26,
+          "anchor": "基里克斯（kylix）"
+        }
+      ],
+      "decision_note": "源文给出器型定义与图3.01 实例；尺寸、容量与演变不补。",
+      "drafted_card": "knowledge/units/terms/kylix.md"
+    },
+    {
+      "id": "klismos-term",
+      "label": "克里斯莫斯椅（kismos）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 43,
+          "line_end": 43,
+          "anchor": "克里斯莫斯椅（kismos）"
+        }
+      ],
+      "decision_note": "源文拼作 kismos，给出椅形、比例与使用语境；通行拼写 klismos 未在源文出现，已在卡内注明。",
+      "drafted_card": "knowledge/units/terms/klismos.md"
+    },
+    {
+      "id": "etruscans-culture",
+      "label": "伊特鲁亚人（Etruscans）",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "term_zh",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 14,
+          "line_end": 14,
+          "anchor": "伊特鲁亚人（Etruscans）"
+        }
+      ],
+      "decision_note": "源文给出族群名、文字传播角色与早期罗马统治者身份；年代、地域与社会结构不补。",
+      "drafted_card": "knowledge/units/cultures/etruscans.md"
+    },
+    {
+      "id": "roman-empire-polity",
+      "label": "罗马帝国（Roman Empire）",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "name_zh",
+        "polity_type",
+        "territory",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 14,
+          "line_end": 14,
+          "anchor": "罗马帝国"
+        }
+      ],
+      "decision_note": "源文给出扩张范围、法律体系、政府机构与行政结构；建 polity 卡，皇帝序列与行省制度不补。",
+      "drafted_card": "knowledge/units/polities/roman-empire.md"
+    },
+    {
+      "id": "hallstatt-culture",
+      "label": "哈尔斯塔特文化（Hallstatt）",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "term_zh",
+        "definition",
+        "characteristics",
+        "geographic_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 欧洲铁器时代及大迁徙时期",
+          "line_start": 154,
+          "line_end": 154,
+          "anchor": "哈尔斯塔特（Hallstatt）"
+        }
+      ],
+      "decision_note": "源文给出遗址位置、葬俗与器物特征；年代上限、分布与社会结构不补。",
+      "drafted_card": "knowledge/units/cultures/hallstatt-culture.md"
+    },
+    {
+      "id": "la-tene-culture",
+      "label": "拉坦诺文化（La Tène）",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "term_zh",
+        "temporal_scope",
+        "geographic_scope",
+        "characteristics",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## · 欧洲铁器时代及大迁徙时期",
+          "line_start": 156,
+          "line_end": 156,
+          "anchor": "拉坦诺（La Tène）文化"
+        }
+      ],
+      "decision_note": "源文给出年代、分布、族群归属与古讷斯楚普大锅例证；类型学与社会结构不补。",
+      "drafted_card": "knowledge/units/cultures/la-tene-culture.md"
+    },
+    {
+      "id": "pneumatics-publication",
+      "label": "《气体力学》（Pneumatics）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "author",
+        "publication_type",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "《气体力学》（Pneumatics）"
+        }
+      ],
+      "decision_note": "源文只列书名并把作者归为希罗；内容不补，建低置信度出版物卡。",
+      "drafted_card": "knowledge/units/publications/pneumatics.md"
+    },
+    {
+      "id": "euphronios-person",
+      "label": "欧弗洛尼奥斯（Euphronios）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 26,
+          "line_end": 26,
+          "anchor": "欧弗洛尼奥斯（Euphronios）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/persons/euphronios.md"
+    },
+    {
+      "id": "amasis-person",
+      "label": "阿玛西斯（Amasis）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 34,
+          "line_end": 34,
+          "anchor": "阿玛西斯（Amasis）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/persons/amasis.md"
+    },
+    {
+      "id": "ctesibius-person",
+      "label": "特西比乌斯（Ctesibius）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "特西比乌斯（Ctesibius，公元前285—公元前222年）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/persons/ctesibius.md"
+    },
+    {
+      "id": "byzas-person",
+      "label": "拜占斯（Byzas）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拜占庭",
+          "line_start": 166,
+          "line_end": 166,
+          "anchor": "拜占斯”（Byzas）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/persons/byzas.md"
+    },
+    {
+      "id": "constantine-person",
+      "label": "康斯坦丁大帝（Constantine）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拜占庭",
+          "line_start": 166,
+          "line_end": 166,
+          "anchor": "康斯坦丁（Constantine）大帝"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/persons/constantine.md"
+    },
+    {
+      "id": "crosby-garrett-helmet-work",
+      "label": "克罗斯比·加勒特头盔（Crosby Garret Helmet）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "material_medium",
+        "date",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 罗马工艺品及工程建造",
+          "line_start": 95,
+          "line_end": 95,
+          "anchor": "克罗斯比·加勒特头盔（Crosby Garret Helmet）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/works/crosby-garrett-helmet.md"
+    },
+    {
+      "id": "gundestrup-cauldron-work",
+      "label": "古讷斯楚普大锅（Gundestrup Cauldron）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "material_medium",
+        "date",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 欧洲铁器时代及大迁徙时期",
+          "line_start": 156,
+          "line_end": 156,
+          "anchor": "古讷斯楚普大锅（Gundestrup Cauldron）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/works/gundestrup-cauldron.md"
+    },
+    {
+      "id": "parthenon-work",
+      "label": "帕特农神庙（Parthenon）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "visual_features",
+        "cultural_context",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 10,
+          "line_end": 10,
+          "anchor": "帕特农神庙（Parthenon）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/works/parthenon.md"
+    },
+    {
+      "id": "libelli-term",
+      "label": "罗马海报（libelli）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context",
+        "scope_note"
+      ],
+      "evidence": [
+        {
+          "section": "## · 罗马标识、海报及字体",
+          "line_start": 120,
+          "line_end": 120,
+          "anchor": "被称为 libelli 的罗马海报"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/terms/libelli.md"
+    },
+    {
+      "id": "ordinator-term",
+      "label": "造字师（ordinator）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 罗马标识、海报及字体",
+          "line_start": 122,
+          "line_end": 122,
+          "anchor": "造字师”（ordinator）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/terms/ordinator.md"
+    },
+    {
+      "id": "capitalis-quadrata-term",
+      "label": "方形大写字体（capitalis quadrata）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ],
+      "evidence": [
+        {
+          "section": "## · 罗马标识、海报及字体",
+          "line_start": 150,
+          "line_end": 150,
+          "anchor": "方形大写字体（capitalis quadrata）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/terms/capitalis-quadrata.md"
+    },
+    {
+      "id": "capitalis-rustica-term",
+      "label": "简写大写字体（capitalis rustica）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## · 罗马标识、海报及字体",
+          "line_start": 150,
+          "line_end": 150,
+          "anchor": "简写大写字体（capitalis rustica，图3.07）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/terms/capitalis-rustica.md"
+    },
+    {
+      "id": "trireme-term",
+      "label": "三排桨座战船（trireme）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 75,
+          "line_end": 75,
+          "anchor": "三排桨座战船(trireme)"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/terms/trireme.md"
+    },
+    {
+      "id": "sella-curulis-term",
+      "label": "克尔利斯椅（sella curulis）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 罗马工艺品及工程建造",
+          "line_start": 101,
+          "line_end": 101,
+          "anchor": "克尔利斯椅（sella curulis）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/terms/sella-curulis.md"
+    },
+    {
+      "id": "rome-place",
+      "label": "罗马（Rome）",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "historical_context",
+        "administrative_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 14,
+          "line_end": 14,
+          "anchor": "首都罗马"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/places/rome.md"
+    },
+    {
+      "id": "athens-place",
+      "label": "雅典（Athens）",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "historical_context",
+        "spatial_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 14,
+          "line_end": 14,
+          "anchor": "雅典伯里克利（Pericles）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/places/athens.md"
+    },
+    {
+      "id": "byzantium-place",
+      "label": "拜占庭（Byzantium）",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "historical_names",
+        "place_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拜占庭",
+          "line_start": 166,
+          "line_end": 166,
+          "anchor": "只有拜占庭达到了能同希腊和罗马相匹敌的发展水平"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/places/byzantium.md"
+    },
+    {
+      "id": "constantinople-place",
+      "label": "君士坦丁堡（Constantinople）",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "historical_names",
+        "historical_context",
+        "spatial_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拜占庭",
+          "line_start": 166,
+          "line_end": 166,
+          "anchor": "这座城市更名为君士坦丁堡"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/places/constantinople.md"
+    },
+    {
+      "id": "sassanid-empire-polity",
+      "label": "波斯萨珊王朝（Sassanid Empire）",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "name_zh",
+        "polity_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拜占庭",
+          "line_start": 168,
+          "line_end": 168,
+          "anchor": "波斯萨珊王朝（Sassanid Empire）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/polities/sassanid-empire.md"
+    },
+    {
+      "id": "dioptra-publication",
+      "label": "《折光仪》（Dioptra）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "author",
+        "publication_type",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "《折光仪》（Dioptra）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/publications/dioptra.md"
+    },
+    {
+      "id": "belopoica-publication",
+      "label": "《弹弩》（Belopoica）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "author",
+        "publication_type",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "《弹弩》（Belopoica）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/publications/belopoica.md"
+    },
+    {
+      "id": "mechanics-publication",
+      "label": "《力学》（Mechanics）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "author",
+        "publication_type",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 59,
+          "line_end": 59,
+          "anchor": "《力学》（Mechanics）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/publications/mechanics.md"
+    },
+    {
+      "id": "mechanike-syntaxis-publication",
+      "label": "《力学纲要》（Mechanike Syntaxis）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "author",
+        "publication_type",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## ·拜占庭",
+          "line_start": 170,
+          "line_end": 170,
+          "anchor": "《力学纲要》（Mechanike Syntaxis）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/publications/mechanike-syntaxis.md"
+    },
+    {
+      "id": "celts-culture",
+      "label": "凯尔特人（Celts）",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "term_zh",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 欧洲铁器时代及大迁徙时期",
+          "line_start": 156,
+          "line_end": 156,
+          "anchor": "凯尔特人（Celts）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/cultures/celts.md"
+    },
+    {
+      "id": "gauls-culture",
+      "label": "高卢人（Gauls）",
+      "type_candidate": "culture",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "term_zh",
+        "definition",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 欧洲铁器时代及大迁徙时期",
+          "line_start": 156,
+          "line_end": 156,
+          "anchor": "高卢人（Gauls）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/cultures/gauls.md"
+    },
+    {
+      "id": "phidias-person",
+      "label": "菲狄亚斯（Phidias）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 18,
+          "line_end": 18,
+          "anchor": "菲狄亚斯（Phidias）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/persons/phidias.md"
+    },
+    {
+      "id": "plutarch-person",
+      "label": "普鲁塔克（Plutarch）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 18,
+          "line_end": 18,
+          "anchor": "普鲁塔克（Plutarch）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/persons/plutarch.md"
+    },
+    {
+      "id": "romulus-augustus-person",
+      "label": "罗慕路斯·奥古斯都（Romulus Augustus）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 20,
+          "line_end": 20,
+          "anchor": "罗慕路斯·奥古斯都（Romulus Augustus）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/persons/romulus-augustus.md"
+    },
+    {
+      "id": "herculaneum-place",
+      "label": "赫库兰尼姆（Herculaneum）",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 罗马标识、海报及字体",
+          "line_start": 116,
+          "line_end": 116,
+          "anchor": "赫库兰尼姆（Herculaneum）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/places/herculaneum.md"
+    },
+    {
+      "id": "pompeii-place",
+      "label": "庞贝（Pompeii）",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "historical_context",
+        "related_events"
+      ],
+      "evidence": [
+        {
+          "section": "## · 罗马标识、海报及字体",
+          "line_start": 116,
+          "line_end": 116,
+          "anchor": "庞贝（Pompeii）"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/places/pompeii.md"
+    },
+    {
+      "id": "hegeso-stele-work",
+      "label": "赫格索石碑（Hegeso stele）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "format",
+        "date",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 希腊手工艺品及发明",
+          "line_start": 53,
+          "line_end": 53,
+          "anchor": "赫格索（Hegeso）石碑"
+        }
+      ],
+      "decision_note": "按用户要求续建；源文为未校对 MinerU 版；只记录原文直陈。",
+      "drafted_card": "knowledge/units/works/hegeso-stele.md"
+    }
+  ]
+}

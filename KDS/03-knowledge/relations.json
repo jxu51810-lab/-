@@ -1,0 +1,123 @@
+{
+  "edges": [
+    {
+      "edge_id": "edge-d2ff7b30c8415796",
+      "subject": "units/cultures/mousterian",
+      "predicate": "derived_from",
+      "object": "units/cultures/acheulean",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L75"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-019c0aba230ca2e4",
+      "subject": "units/cultures/acheulean",
+      "predicate": "preceded_by",
+      "object": "units/cultures/oldowan",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L42"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-b6a084a0bb6b677c",
+      "subject": "units/procedures/levallois-technique",
+      "predicate": "technique_of",
+      "object": "units/cultures/mousterian",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L75"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-edc322f5c5c66b47",
+      "subject": "units/persons/louis-leakey",
+      "predicate": "discovered",
+      "object": "units/cultures/oldowan",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L38"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-c8f64f3139b142af",
+      "subject": "units/persons/daniel-wilson",
+      "predicate": "based_on",
+      "object": "units/terms/three-age-system",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L81"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-f9274e4f472cb41f",
+      "subject": "units/persons/daniel-wilson",
+      "predicate": "emulated",
+      "object": "units/persons/thomsen",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L81"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-df8888933f2014a5",
+      "subject": "units/persons/thomsen",
+      "predicate": "formulated",
+      "object": "units/terms/three-age-system",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L81"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-e3478e54233f0ab3",
+      "subject": "units/works/langdale-greenstone-axe",
+      "predicate": "produced_at",
+      "object": "units/places/langdale-pike",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L89"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    },
+    {
+      "edge_id": "edge-40de9620302d0d8f",
+      "subject": "units/places/langdale-pike",
+      "predicate": "material_for",
+      "object": "units/works/langdale-greenstone-axe",
+      "tier": "C_source_driven",
+      "provenance": "source_driven",
+      "source_spans": [
+        "S1 L98"
+      ],
+      "verdict": "supported",
+      "reviewed": true
+    }
+  ],
+  "pending": [],
+  "rejected": []
+}

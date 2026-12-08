@@ -1,0 +1,12 @@
+# 证据表：Boston
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-kaplan-boston-001 | units/publications/kaplan-boston | title_original | world-design-history-ch13 | L1234 | Kaplan, Wendy, "The Art That is Life": The Arts & Crafts Movement in America, 1875—1920. Boston: Little Brown, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-kaplan-boston-002 | units/publications/kaplan-boston | author | world-design-history-ch13 | L1234 | Kaplan, Wendy, "The Art That is Life": The Arts & Crafts Movement in America, 1875—1920. Boston: Little Brown, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-kaplan-boston-003 | units/publications/kaplan-boston | publication_year | world-design-history-ch13 | L1234 | Kaplan, Wendy, "The Art That is Life": The Arts & Crafts Movement in America, 1875—1920. Boston: Little Brown, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-kaplan-boston-004 | units/publications/kaplan-boston | publisher | world-design-history-ch13 | L1234 | Kaplan, Wendy, "The Art That is Life": The Arts & Crafts Movement in America, 1875—1920. Boston: Little Brown, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-kaplan-boston-005 | units/publications/kaplan-boston | publication_place | world-design-history-ch13 | L1234 | Kaplan, Wendy, "The Art That is Life": The Arts & Crafts Movement in America, 1875—1920. Boston: Little Brown, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-kaplan-boston-006 | units/publications/kaplan-boston | publication_type | world-design-history-ch13 | L1234 | Kaplan, Wendy, "The Art That is Life": The Arts & Crafts Movement in America, 1875—1920. Boston: Little Brown, 1987. | entity_identity_only | book_world-design-history | — |
+| evd-kaplan-boston-007 | units/publications/kaplan-boston | chicago_citation | world-design-history-ch13 | L1234 | Kaplan, Wendy, "The Art That is Life": The Arts & Crafts Movement in America, 1875—1920. Boston: Little Brown, 1987. | bibliographic_fact | book_world-design-history | — |
+| evd-kaplan-boston-008 | units/publications/kaplan-boston | bibliographic_boundary | world-design-history-ch13 | L1234 | Kaplan, Wendy, "The Art That is Life": The Arts & Crafts Movement in America, 1875—1920. Boston: Little Brown, 1987. | entity_identity_only | book_world-design-history | — |

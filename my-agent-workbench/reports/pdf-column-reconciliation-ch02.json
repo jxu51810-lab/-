@@ -1,0 +1,412 @@
+{
+  "doc_id": "2026-mineru-ch02-early-civilizations",
+  "pdf": {
+    "path": "E:\\本地知识库\\世界设计史\\世界设计史I_章节切分\\6第2章早期文明.pdf",
+    "pages": 20
+  },
+  "mineru": {
+    "path": "02-sources\\2026-mineru-ch02-early-civilizations\\original.md",
+    "norm_chars": 19799,
+    "lines": 368
+  },
+  "params": {
+    "kgram": 12,
+    "min_run_chars": 25
+  },
+  "summary": {
+    "columns_checked": 38,
+    "gaps_found": 1,
+    "pdf_norm_chars": 17847,
+    "missing_norm_chars": 64,
+    "coverage_ratio": 0.9964
+  },
+  "gaps": [
+    {
+      "pdf_page": 2,
+      "pdf_column": "right",
+      "char_offset_in_column": 0,
+      "missing_chars": 64,
+      "missing_text": "匠成为一种独特的劳动者类型并且能够将手工艺制造作为全职工作c职业工匠的出现也带来了新的培训和生产方式从而使工艺融入更大的经济体中",
+      "pdf_blocks_spanned": [
+        {
+          "y": 38.8,
+          "text_head": "匠成为一种独特的劳动者类型，并且能够将手工"
+        },
+        {
+          "y": 54.9,
+          "text_head": "艺制造作为全职工作c职业工匠的出现也带来了"
+        },
+        {
+          "y": 74.4,
+          "text_head": "新的培训和生产方式，从而使工艺融入更大的经"
+        },
+        {
+          "y": 92.8,
+          "text_head": "济体中。"
+        }
+      ],
+      "anchor": {
+        "next_context_starts_at_line": 13,
+        "next_context_snippet": "明出现才正式明确了社会分工这一时期工归于文明概念下的生活方式首次出现于底"
+      }
+    }
+  ],
+  "layout_map": [
+    {
+      "page": 1,
+      "page_height": 689.0,
+      "left": null,
+      "right": {
+        "y_min": 302.5,
+        "y_max": 302.5,
+        "blocks": 1,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 2,
+      "page_height": 690.2,
+      "left": {
+        "y_min": 139.9,
+        "y_max": 599.0,
+        "blocks": 23,
+        "mid_column_short_blocks": [
+          {
+            "y": 399.1,
+            "text": "-美索不达米亚"
+          }
+        ]
+      },
+      "right": {
+        "y_min": 38.8,
+        "y_max": 647.2,
+        "blocks": 22,
+        "mid_column_short_blocks": []
+      },
+      "hint": "栏中部出现孤立短标题块（left@399.1「-美索不达米亚」）：该页可能是分块换栏，阅读序不一定是「左栏读完读右栏」，需人工确认"
+    },
+    {
+      "page": 3,
+      "page_height": 690.2,
+      "left": {
+        "y_min": 37.2,
+        "y_max": 596.7,
+        "blocks": 32,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 37.0,
+        "y_max": 648.2,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 4,
+      "page_height": 690.7,
+      "left": {
+        "y_min": 39.9,
+        "y_max": 595.4,
+        "blocks": 18,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 40.3,
+        "y_max": 648.1,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 5,
+      "page_height": 690.0,
+      "left": {
+        "y_min": 36.4,
+        "y_max": 589.9,
+        "blocks": 20,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 36.0,
+        "y_max": 647.9,
+        "blocks": 19,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 6,
+      "page_height": 689.5,
+      "left": {
+        "y_min": 254.5,
+        "y_max": 599.0,
+        "blocks": 20,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 38.8,
+        "y_max": 647.9,
+        "blocks": 31,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 7,
+      "page_height": 687.9,
+      "left": {
+        "y_min": 35.2,
+        "y_max": 590.3,
+        "blocks": 22,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 35.5,
+        "y_max": 645.7,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 8,
+      "page_height": 688.3,
+      "left": {
+        "y_min": 377.1,
+        "y_max": 598.7,
+        "blocks": 13,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 417.9,
+        "y_max": 646.2,
+        "blocks": 10,
+        "mid_column_short_blocks": [
+          {
+            "y": 447.3,
+            "text": "-埃及 34"
+          }
+        ]
+      },
+      "hint": "栏中部出现孤立短标题块（right@447.3「-埃及 34」）：该页可能是分块换栏，阅读序不一定是「左栏读完读右栏」，需人工确认"
+    },
+    {
+      "page": 9,
+      "page_height": 691.0,
+      "left": {
+        "y_min": 33.6,
+        "y_max": 592.8,
+        "blocks": 32,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 33.1,
+        "y_max": 644.1,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 10,
+      "page_height": 691.0,
+      "left": {
+        "y_min": 36.3,
+        "y_max": 595.1,
+        "blocks": 32,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 35.1,
+        "y_max": 644.0,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 11,
+      "page_height": 692.4,
+      "left": {
+        "y_min": 34.7,
+        "y_max": 590.8,
+        "blocks": 18,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 33.6,
+        "y_max": 646.5,
+        "blocks": 32,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 12,
+      "page_height": 692.4,
+      "left": {
+        "y_min": 36.7,
+        "y_max": 597.3,
+        "blocks": 30,
+        "mid_column_short_blocks": [
+          {
+            "y": 541.3,
+            "text": "•印度河流域文明"
+          }
+        ]
+      },
+      "right": {
+        "y_min": 36.7,
+        "y_max": 645.9,
+        "blocks": 23,
+        "mid_column_short_blocks": []
+      },
+      "hint": "栏中部出现孤立短标题块（left@541.3「•印度河流域文明」）：该页可能是分块换栏，阅读序不一定是「左栏读完读右栏」，需人工确认"
+    },
+    {
+      "page": 13,
+      "page_height": 687.9,
+      "left": {
+        "y_min": 36.7,
+        "y_max": 591.5,
+        "blocks": 15,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 30.3,
+        "y_max": 647.0,
+        "blocks": 14,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 14,
+      "page_height": 688.8,
+      "left": {
+        "y_min": 39.8,
+        "y_max": 598.8,
+        "blocks": 30,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 39.3,
+        "y_max": 647.3,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 15,
+      "page_height": 689.0,
+      "left": {
+        "y_min": 36.0,
+        "y_max": 594.7,
+        "blocks": 32,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 35.5,
+        "y_max": 646.5,
+        "blocks": 20,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 16,
+      "page_height": 690.0,
+      "left": {
+        "y_min": 39.4,
+        "y_max": 598.8,
+        "blocks": 32,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 39.6,
+        "y_max": 647.4,
+        "blocks": 33,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 17,
+      "page_height": 687.3,
+      "left": {
+        "y_min": 386.4,
+        "y_max": 592.6,
+        "blocks": 10,
+        "mid_column_short_blocks": [
+          {
+            "y": 503.9,
+            "text": "中国汉字"
+          }
+        ]
+      },
+      "right": {
+        "y_min": 29.3,
+        "y_max": 645.5,
+        "blocks": 31,
+        "mid_column_short_blocks": []
+      },
+      "hint": "栏中部出现孤立短标题块（left@503.9「中国汉字」）：该页可能是分块换栏，阅读序不一定是「左栏读完读右栏」，需人工确认"
+    },
+    {
+      "page": 18,
+      "page_height": 689.0,
+      "left": {
+        "y_min": 37.9,
+        "y_max": 597.3,
+        "blocks": 32,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 38.6,
+        "y_max": 645.3,
+        "blocks": 31,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 19,
+      "page_height": 690.7,
+      "left": {
+        "y_min": 36.7,
+        "y_max": 595.9,
+        "blocks": 31,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 35.1,
+        "y_max": 648.7,
+        "blocks": 31,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    },
+    {
+      "page": 20,
+      "page_height": 691.5,
+      "left": {
+        "y_min": 39.1,
+        "y_max": 180.1,
+        "blocks": 8,
+        "mid_column_short_blocks": []
+      },
+      "right": {
+        "y_min": 40.7,
+        "y_max": 648.8,
+        "blocks": 9,
+        "mid_column_short_blocks": []
+      },
+      "hint": null
+    }
+  ],
+  "boundary_note": "只读核对结果，不含知识元、claim、relation 或语义裁决。missing_text 为 PDF 原件归一化后的逐字片段，未改写、未润色。anchor 由字符偏移动算，仅供人工定位，不构成自动修复。图注、版权行、页眉页码已剔除，不参与检测。注意：gaps 只覆盖「文本丢失」；「错位/缝合」不在此列，须结合 layout_map 中 hint 非空的页人工复核。"
+}

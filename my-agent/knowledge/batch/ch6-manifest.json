@@ -1,0 +1,958 @@
+{
+  "batch": "2026-12-05-ch6",
+  "count": 119,
+  "cards": [
+    {
+      "candidate_id": "francis-bacon-person",
+      "slug": "francis-bacon",
+      "type": "person",
+      "ku_id": "units/persons/francis-bacon",
+      "card": "knowledge/units/persons/francis-bacon.md",
+      "evidence": "knowledge/evidence/persons/francis-bacon.md"
+    },
+    {
+      "candidate_id": "galileo-galilei-person",
+      "slug": "galileo-galilei",
+      "type": "person",
+      "ku_id": "units/persons/galileo-galilei",
+      "card": "knowledge/units/persons/galileo-galilei.md",
+      "evidence": "knowledge/evidence/persons/galileo-galilei.md"
+    },
+    {
+      "candidate_id": "ramelli-diverse-machines-publication",
+      "slug": "ramelli-diverse-machines",
+      "type": "publication",
+      "ku_id": "units/publications/ramelli-diverse-machines",
+      "card": "knowledge/units/publications/ramelli-diverse-machines.md",
+      "evidence": "knowledge/evidence/publications/ramelli-diverse-machines.md"
+    },
+    {
+      "candidate_id": "zonca-theater-of-machines-publication",
+      "slug": "zonca-theater-of-machines",
+      "type": "publication",
+      "ku_id": "units/publications/zonca-theater-of-machines",
+      "card": "knowledge/units/publications/zonca-theater-of-machines.md",
+      "evidence": "knowledge/evidence/publications/zonca-theater-of-machines.md"
+    },
+    {
+      "candidate_id": "william-petty-person",
+      "slug": "william-petty",
+      "type": "person",
+      "ku_id": "units/persons/william-petty",
+      "card": "knowledge/units/persons/william-petty.md",
+      "evidence": "knowledge/evidence/persons/william-petty.md"
+    },
+    {
+      "candidate_id": "bottega-term",
+      "slug": "bottega",
+      "type": "term",
+      "ku_id": "units/terms/bottega",
+      "card": "knowledge/units/terms/bottega.md",
+      "evidence": "knowledge/evidence/terms/bottega.md"
+    },
+    {
+      "candidate_id": "disegno-term",
+      "slug": "disegno",
+      "type": "term",
+      "ku_id": "units/terms/disegno",
+      "card": "knowledge/units/terms/disegno.md",
+      "evidence": "knowledge/evidence/terms/disegno.md"
+    },
+    {
+      "candidate_id": "giorgio-vasari-person",
+      "slug": "giorgio-vasari",
+      "type": "person",
+      "ku_id": "units/persons/giorgio-vasari",
+      "card": "knowledge/units/persons/giorgio-vasari.md",
+      "evidence": "knowledge/evidence/persons/giorgio-vasari.md"
+    },
+    {
+      "candidate_id": "leon-battista-alberti-person",
+      "slug": "leon-battista-alberti",
+      "type": "person",
+      "ku_id": "units/persons/leon-battista-alberti",
+      "card": "knowledge/units/persons/leon-battista-alberti.md",
+      "evidence": "knowledge/evidence/persons/leon-battista-alberti.md"
+    },
+    {
+      "candidate_id": "alberti-on-the-art-of-building-publication",
+      "slug": "alberti-on-the-art-of-building",
+      "type": "publication",
+      "ku_id": "units/publications/alberti-on-the-art-of-building",
+      "card": "knowledge/units/publications/alberti-on-the-art-of-building.md",
+      "evidence": "knowledge/evidence/publications/alberti-on-the-art-of-building.md"
+    },
+    {
+      "candidate_id": "francesco-de-hollanda-person",
+      "slug": "francesco-de-hollanda",
+      "type": "person",
+      "ku_id": "units/persons/francesco-de-hollanda",
+      "card": "knowledge/units/persons/francesco-de-hollanda.md",
+      "evidence": "knowledge/evidence/persons/francesco-de-hollanda.md"
+    },
+    {
+      "candidate_id": "andrea-del-verrocchio-person",
+      "slug": "andrea-del-verrocchio",
+      "type": "person",
+      "ku_id": "units/persons/andrea-del-verrocchio",
+      "card": "knowledge/units/persons/andrea-del-verrocchio.md",
+      "evidence": "knowledge/evidence/persons/andrea-del-verrocchio.md"
+    },
+    {
+      "candidate_id": "verrocchio-lamp-work",
+      "slug": "verrocchio-lamp",
+      "type": "work",
+      "ku_id": "units/works/verrocchio-lamp",
+      "card": "knowledge/units/works/verrocchio-lamp.md",
+      "evidence": "knowledge/evidence/works/verrocchio-lamp.md"
+    },
+    {
+      "candidate_id": "leonardo-da-vinci-person",
+      "slug": "leonardo-da-vinci",
+      "type": "person",
+      "ku_id": "units/persons/leonardo-da-vinci",
+      "card": "knowledge/units/persons/leonardo-da-vinci.md",
+      "evidence": "knowledge/evidence/persons/leonardo-da-vinci.md"
+    },
+    {
+      "candidate_id": "cassone-term",
+      "slug": "cassone",
+      "type": "term",
+      "ku_id": "units/terms/cassone",
+      "card": "knowledge/units/terms/cassone.md",
+      "evidence": "knowledge/evidence/terms/cassone.md"
+    },
+    {
+      "candidate_id": "murano-glass-term",
+      "slug": "murano-glass",
+      "type": "term",
+      "ku_id": "units/terms/murano-glass",
+      "card": "knowledge/units/terms/murano-glass.md",
+      "evidence": "knowledge/evidence/terms/murano-glass.md"
+    },
+    {
+      "candidate_id": "venetian-arsenal-institution",
+      "slug": "venetian-arsenal",
+      "type": "institution",
+      "ku_id": "units/institutions/venetian-arsenal",
+      "card": "knowledge/units/institutions/venetian-arsenal.md",
+      "evidence": "knowledge/evidence/institutions/venetian-arsenal.md"
+    },
+    {
+      "candidate_id": "caravel-term",
+      "slug": "caravel",
+      "type": "term",
+      "ku_id": "units/terms/caravel",
+      "card": "knowledge/units/terms/caravel.md",
+      "evidence": "knowledge/evidence/terms/caravel.md"
+    },
+    {
+      "candidate_id": "carrack-term",
+      "slug": "carrack",
+      "type": "term",
+      "ku_id": "units/terms/carrack",
+      "card": "knowledge/units/terms/carrack.md",
+      "evidence": "knowledge/evidence/terms/carrack.md"
+    },
+    {
+      "candidate_id": "henry-the-navigator-person",
+      "slug": "henry-the-navigator",
+      "type": "person",
+      "ku_id": "units/persons/henry-the-navigator",
+      "card": "knowledge/units/persons/henry-the-navigator.md",
+      "evidence": "knowledge/evidence/persons/henry-the-navigator.md"
+    },
+    {
+      "candidate_id": "christopher-columbus-person",
+      "slug": "christopher-columbus",
+      "type": "person",
+      "ku_id": "units/persons/christopher-columbus",
+      "card": "knowledge/units/persons/christopher-columbus.md",
+      "evidence": "knowledge/evidence/persons/christopher-columbus.md"
+    },
+    {
+      "candidate_id": "vargueno-term",
+      "slug": "vargueno",
+      "type": "term",
+      "ku_id": "units/terms/vargueno",
+      "card": "knowledge/units/terms/vargueno.md",
+      "evidence": "knowledge/evidence/terms/vargueno.md"
+    },
+    {
+      "candidate_id": "sillon-frailero-term",
+      "slug": "sillon-frailero",
+      "type": "term",
+      "ku_id": "units/terms/sillon-frailero",
+      "card": "knowledge/units/terms/sillon-frailero.md",
+      "evidence": "knowledge/evidence/terms/sillon-frailero.md"
+    },
+    {
+      "candidate_id": "dutch-east-india-company-institution",
+      "slug": "dutch-east-india-company",
+      "type": "institution",
+      "ku_id": "units/institutions/dutch-east-india-company",
+      "card": "knowledge/units/institutions/dutch-east-india-company.md",
+      "evidence": "knowledge/evidence/institutions/dutch-east-india-company.md"
+    },
+    {
+      "candidate_id": "fluitschip-term",
+      "slug": "fluitschip",
+      "type": "term",
+      "ku_id": "units/terms/fluitschip",
+      "card": "knowledge/units/terms/fluitschip.md",
+      "evidence": "knowledge/evidence/terms/fluitschip.md"
+    },
+    {
+      "candidate_id": "francis-i-person",
+      "slug": "francis-i",
+      "type": "person",
+      "ku_id": "units/persons/francis-i",
+      "card": "knowledge/units/persons/francis-i.md",
+      "evidence": "knowledge/evidence/persons/francis-i.md"
+    },
+    {
+      "candidate_id": "benvenuto-cellini-person",
+      "slug": "benvenuto-cellini",
+      "type": "person",
+      "ku_id": "units/persons/benvenuto-cellini",
+      "card": "knowledge/units/persons/benvenuto-cellini.md",
+      "evidence": "knowledge/evidence/persons/benvenuto-cellini.md"
+    },
+    {
+      "candidate_id": "cellini-salt-cellar-work",
+      "slug": "cellini-salt-cellar",
+      "type": "work",
+      "ku_id": "units/works/cellini-salt-cellar",
+      "card": "knowledge/units/works/cellini-salt-cellar.md",
+      "evidence": "knowledge/evidence/works/cellini-salt-cellar.md"
+    },
+    {
+      "candidate_id": "jean-baptiste-colbert-person",
+      "slug": "jean-baptiste-colbert",
+      "type": "person",
+      "ku_id": "units/persons/jean-baptiste-colbert",
+      "card": "knowledge/units/persons/jean-baptiste-colbert.md",
+      "evidence": "knowledge/evidence/persons/jean-baptiste-colbert.md"
+    },
+    {
+      "candidate_id": "gobelins-institution",
+      "slug": "gobelins",
+      "type": "institution",
+      "ku_id": "units/institutions/gobelins",
+      "card": "knowledge/units/institutions/gobelins.md",
+      "evidence": "knowledge/evidence/institutions/gobelins.md"
+    },
+    {
+      "candidate_id": "charles-le-brun-person",
+      "slug": "charles-le-brun",
+      "type": "person",
+      "ku_id": "units/persons/charles-le-brun",
+      "card": "knowledge/units/persons/charles-le-brun.md",
+      "evidence": "knowledge/evidence/persons/charles-le-brun.md"
+    },
+    {
+      "candidate_id": "andre-charles-boulle-person",
+      "slug": "andre-charles-boulle",
+      "type": "person",
+      "ku_id": "units/persons/andre-charles-boulle",
+      "card": "knowledge/units/persons/andre-charles-boulle.md",
+      "evidence": "knowledge/evidence/persons/andre-charles-boulle.md"
+    },
+    {
+      "candidate_id": "boulle-style-term",
+      "slug": "boulle-style",
+      "type": "term",
+      "ku_id": "units/terms/boulle-style",
+      "card": "knowledge/units/terms/boulle-style.md",
+      "evidence": "knowledge/evidence/terms/boulle-style.md"
+    },
+    {
+      "candidate_id": "english-east-india-company-institution",
+      "slug": "english-east-india-company",
+      "type": "institution",
+      "ku_id": "units/institutions/english-east-india-company",
+      "card": "knowledge/units/institutions/english-east-india-company.md",
+      "evidence": "knowledge/evidence/institutions/english-east-india-company.md"
+    },
+    {
+      "candidate_id": "nonesuch-chest-term",
+      "slug": "nonesuch-chest",
+      "type": "term",
+      "ku_id": "units/terms/nonesuch-chest",
+      "card": "knowledge/units/terms/nonesuch-chest.md",
+      "evidence": "knowledge/evidence/terms/nonesuch-chest.md"
+    },
+    {
+      "candidate_id": "tallboy-term",
+      "slug": "tallboy",
+      "type": "term",
+      "ku_id": "units/terms/tallboy",
+      "card": "knowledge/units/terms/tallboy.md",
+      "evidence": "knowledge/evidence/terms/tallboy.md"
+    },
+    {
+      "candidate_id": "gerrit-jensen-person",
+      "slug": "gerrit-jensen",
+      "type": "person",
+      "ku_id": "units/persons/gerrit-jensen",
+      "card": "knowledge/units/persons/gerrit-jensen.md",
+      "evidence": "knowledge/evidence/persons/gerrit-jensen.md"
+    },
+    {
+      "candidate_id": "johann-gutenberg-person",
+      "slug": "johann-gutenberg",
+      "type": "person",
+      "ku_id": "units/persons/johann-gutenberg",
+      "card": "knowledge/units/persons/johann-gutenberg.md",
+      "evidence": "knowledge/evidence/persons/johann-gutenberg.md"
+    },
+    {
+      "candidate_id": "metal-movable-type-procedure",
+      "slug": "metal-movable-type",
+      "type": "procedure",
+      "ku_id": "units/procedures/metal-movable-type",
+      "card": "knowledge/units/procedures/metal-movable-type.md",
+      "evidence": "knowledge/evidence/procedures/metal-movable-type.md"
+    },
+    {
+      "candidate_id": "peter-schoffer-person",
+      "slug": "peter-schoffer",
+      "type": "person",
+      "ku_id": "units/persons/peter-schoffer",
+      "card": "knowledge/units/persons/peter-schoffer.md",
+      "evidence": "knowledge/evidence/persons/peter-schoffer.md"
+    },
+    {
+      "candidate_id": "johann-fust-person",
+      "slug": "johann-fust",
+      "type": "person",
+      "ku_id": "units/persons/johann-fust",
+      "card": "knowledge/units/persons/johann-fust.md",
+      "evidence": "knowledge/evidence/persons/johann-fust.md"
+    },
+    {
+      "candidate_id": "gutenberg-bible-work",
+      "slug": "gutenberg-bible",
+      "type": "work",
+      "ku_id": "units/works/gutenberg-bible",
+      "card": "knowledge/units/works/gutenberg-bible.md",
+      "evidence": "knowledge/evidence/works/gutenberg-bible.md"
+    },
+    {
+      "candidate_id": "intaglio-term",
+      "slug": "intaglio",
+      "type": "term",
+      "ku_id": "units/terms/intaglio",
+      "card": "knowledge/units/terms/intaglio.md",
+      "evidence": "knowledge/evidence/terms/intaglio.md"
+    },
+    {
+      "candidate_id": "anton-koberger-person",
+      "slug": "anton-koberger",
+      "type": "person",
+      "ku_id": "units/persons/anton-koberger",
+      "card": "knowledge/units/persons/anton-koberger.md",
+      "evidence": "knowledge/evidence/persons/anton-koberger.md"
+    },
+    {
+      "candidate_id": "nuremberg-chronicle-work",
+      "slug": "nuremberg-chronicle",
+      "type": "work",
+      "ku_id": "units/works/nuremberg-chronicle",
+      "card": "knowledge/units/works/nuremberg-chronicle.md",
+      "evidence": "knowledge/evidence/works/nuremberg-chronicle.md"
+    },
+    {
+      "candidate_id": "hartmann-schedel-person",
+      "slug": "hartmann-schedel",
+      "type": "person",
+      "ku_id": "units/persons/hartmann-schedel",
+      "card": "knowledge/units/persons/hartmann-schedel.md",
+      "evidence": "knowledge/evidence/persons/hartmann-schedel.md"
+    },
+    {
+      "candidate_id": "michael-wohlgemut-person",
+      "slug": "michael-wohlgemut",
+      "type": "person",
+      "ku_id": "units/persons/michael-wohlgemut",
+      "card": "knowledge/units/persons/michael-wohlgemut.md",
+      "evidence": "knowledge/evidence/persons/michael-wohlgemut.md"
+    },
+    {
+      "candidate_id": "martin-luther-person",
+      "slug": "martin-luther",
+      "type": "person",
+      "ku_id": "units/persons/martin-luther",
+      "card": "knowledge/units/persons/martin-luther.md",
+      "evidence": "knowledge/evidence/persons/martin-luther.md"
+    },
+    {
+      "candidate_id": "ninety-five-theses-publication",
+      "slug": "ninety-five-theses",
+      "type": "publication",
+      "ku_id": "units/publications/ninety-five-theses",
+      "card": "knowledge/units/publications/ninety-five-theses.md",
+      "evidence": "knowledge/evidence/publications/ninety-five-theses.md"
+    },
+    {
+      "candidate_id": "lucas-cranach-person",
+      "slug": "lucas-cranach",
+      "type": "person",
+      "ku_id": "units/persons/lucas-cranach",
+      "card": "knowledge/units/persons/lucas-cranach.md",
+      "evidence": "knowledge/evidence/persons/lucas-cranach.md"
+    },
+    {
+      "candidate_id": "albrecht-durer-person",
+      "slug": "albrecht-durer",
+      "type": "person",
+      "ku_id": "units/persons/albrecht-durer",
+      "card": "knowledge/units/persons/albrecht-durer.md",
+      "evidence": "knowledge/evidence/persons/albrecht-durer.md"
+    },
+    {
+      "candidate_id": "durer-underweysung-publication",
+      "slug": "durer-underweysung",
+      "type": "publication",
+      "ku_id": "units/publications/durer-underweysung",
+      "card": "knowledge/units/publications/durer-underweysung.md",
+      "evidence": "knowledge/evidence/publications/durer-underweysung.md"
+    },
+    {
+      "candidate_id": "hans-holbein-person",
+      "slug": "hans-holbein",
+      "type": "person",
+      "ku_id": "units/persons/hans-holbein",
+      "card": "knowledge/units/persons/hans-holbein.md",
+      "evidence": "knowledge/evidence/persons/hans-holbein.md"
+    },
+    {
+      "candidate_id": "dance-of-death-work",
+      "slug": "dance-of-death",
+      "type": "work",
+      "ku_id": "units/works/dance-of-death",
+      "card": "knowledge/units/works/dance-of-death.md",
+      "evidence": "knowledge/evidence/works/dance-of-death.md"
+    },
+    {
+      "candidate_id": "johann-froben-person",
+      "slug": "johann-froben",
+      "type": "person",
+      "ku_id": "units/persons/johann-froben",
+      "card": "knowledge/units/persons/johann-froben.md",
+      "evidence": "knowledge/evidence/persons/johann-froben.md"
+    },
+    {
+      "candidate_id": "desiderius-erasmus-person",
+      "slug": "desiderius-erasmus",
+      "type": "person",
+      "ku_id": "units/persons/desiderius-erasmus",
+      "card": "knowledge/units/persons/desiderius-erasmus.md",
+      "evidence": "knowledge/evidence/persons/desiderius-erasmus.md"
+    },
+    {
+      "candidate_id": "johann-oporinus-person",
+      "slug": "johann-oporinus",
+      "type": "person",
+      "ku_id": "units/persons/johann-oporinus",
+      "card": "knowledge/units/persons/johann-oporinus.md",
+      "evidence": "knowledge/evidence/persons/johann-oporinus.md"
+    },
+    {
+      "candidate_id": "erhard-ratdolt-person",
+      "slug": "erhard-ratdolt",
+      "type": "person",
+      "ku_id": "units/persons/erhard-ratdolt",
+      "card": "knowledge/units/persons/erhard-ratdolt.md",
+      "evidence": "knowledge/evidence/persons/erhard-ratdolt.md"
+    },
+    {
+      "candidate_id": "albert-pfister-person",
+      "slug": "albert-pfister",
+      "type": "person",
+      "ku_id": "units/persons/albert-pfister",
+      "card": "knowledge/units/persons/albert-pfister.md",
+      "evidence": "knowledge/evidence/persons/albert-pfister.md"
+    },
+    {
+      "candidate_id": "conrad-sweynheym-person",
+      "slug": "conrad-sweynheym",
+      "type": "person",
+      "ku_id": "units/persons/conrad-sweynheym",
+      "card": "knowledge/units/persons/conrad-sweynheym.md",
+      "evidence": "knowledge/evidence/persons/conrad-sweynheym.md"
+    },
+    {
+      "candidate_id": "arnold-pannartz-person",
+      "slug": "arnold-pannartz",
+      "type": "person",
+      "ku_id": "units/persons/arnold-pannartz",
+      "card": "knowledge/units/persons/arnold-pannartz.md",
+      "evidence": "knowledge/evidence/persons/arnold-pannartz.md"
+    },
+    {
+      "candidate_id": "subiaco-monastery-institution",
+      "slug": "subiaco-monastery",
+      "type": "institution",
+      "ku_id": "units/institutions/subiaco-monastery",
+      "card": "knowledge/units/institutions/subiaco-monastery.md",
+      "evidence": "knowledge/evidence/institutions/subiaco-monastery.md"
+    },
+    {
+      "candidate_id": "roman-type-term",
+      "slug": "roman-type",
+      "type": "term",
+      "ku_id": "units/terms/roman-type",
+      "card": "knowledge/units/terms/roman-type.md",
+      "evidence": "knowledge/evidence/terms/roman-type.md"
+    },
+    {
+      "candidate_id": "antonio-sinibaldi-person",
+      "slug": "antonio-sinibaldi",
+      "type": "person",
+      "ku_id": "units/persons/antonio-sinibaldi",
+      "card": "knowledge/units/persons/antonio-sinibaldi.md",
+      "evidence": "knowledge/evidence/persons/antonio-sinibaldi.md"
+    },
+    {
+      "candidate_id": "gherardo-del-fora-person",
+      "slug": "gherardo-del-fora",
+      "type": "person",
+      "ku_id": "units/persons/gherardo-del-fora",
+      "card": "knowledge/units/persons/gherardo-del-fora.md",
+      "evidence": "knowledge/evidence/persons/gherardo-del-fora.md"
+    },
+    {
+      "candidate_id": "psalter-hymnal-work",
+      "slug": "psalter-hymnal",
+      "type": "work",
+      "ku_id": "units/works/psalter-hymnal",
+      "card": "knowledge/units/works/psalter-hymnal.md",
+      "evidence": "knowledge/evidence/works/psalter-hymnal.md"
+    },
+    {
+      "candidate_id": "nicolas-jenson-person",
+      "slug": "nicolas-jenson",
+      "type": "person",
+      "ku_id": "units/persons/nicolas-jenson",
+      "card": "knowledge/units/persons/nicolas-jenson.md",
+      "evidence": "knowledge/evidence/persons/nicolas-jenson.md"
+    },
+    {
+      "candidate_id": "aldus-manutius-person",
+      "slug": "aldus-manutius",
+      "type": "person",
+      "ku_id": "units/persons/aldus-manutius",
+      "card": "knowledge/units/persons/aldus-manutius.md",
+      "evidence": "knowledge/evidence/persons/aldus-manutius.md"
+    },
+    {
+      "candidate_id": "aldine-press-institution",
+      "slug": "aldine-press",
+      "type": "institution",
+      "ku_id": "units/institutions/aldine-press",
+      "card": "knowledge/units/institutions/aldine-press.md",
+      "evidence": "knowledge/evidence/institutions/aldine-press.md"
+    },
+    {
+      "candidate_id": "francesco-griffo-person",
+      "slug": "francesco-griffo",
+      "type": "person",
+      "ku_id": "units/persons/francesco-griffo",
+      "card": "knowledge/units/persons/francesco-griffo.md",
+      "evidence": "knowledge/evidence/persons/francesco-griffo.md"
+    },
+    {
+      "candidate_id": "italic-type-term",
+      "slug": "italic-type",
+      "type": "term",
+      "ku_id": "units/terms/italic-type",
+      "card": "knowledge/units/terms/italic-type.md",
+      "evidence": "knowledge/evidence/terms/italic-type.md"
+    },
+    {
+      "candidate_id": "hypnerotomachia-poliphili-work",
+      "slug": "hypnerotomachia-poliphili",
+      "type": "work",
+      "ku_id": "units/works/hypnerotomachia-poliphili",
+      "card": "knowledge/units/works/hypnerotomachia-poliphili.md",
+      "evidence": "knowledge/evidence/works/hypnerotomachia-poliphili.md"
+    },
+    {
+      "candidate_id": "henri-estienne-person",
+      "slug": "henri-estienne",
+      "type": "person",
+      "ku_id": "units/persons/henri-estienne",
+      "card": "knowledge/units/persons/henri-estienne.md",
+      "evidence": "knowledge/evidence/persons/henri-estienne.md"
+    },
+    {
+      "candidate_id": "geoffroy-tory-person",
+      "slug": "geoffroy-tory",
+      "type": "person",
+      "ku_id": "units/persons/geoffroy-tory",
+      "card": "knowledge/units/persons/geoffroy-tory.md",
+      "evidence": "knowledge/evidence/persons/geoffroy-tory.md"
+    },
+    {
+      "candidate_id": "champ-fleury-publication",
+      "slug": "champ-fleury",
+      "type": "publication",
+      "ku_id": "units/publications/champ-fleury",
+      "card": "knowledge/units/publications/champ-fleury.md",
+      "evidence": "knowledge/evidence/publications/champ-fleury.md"
+    },
+    {
+      "candidate_id": "claude-garamond-person",
+      "slug": "claude-garamond",
+      "type": "person",
+      "ku_id": "units/persons/claude-garamond",
+      "card": "knowledge/units/persons/claude-garamond.md",
+      "evidence": "knowledge/evidence/persons/claude-garamond.md"
+    },
+    {
+      "candidate_id": "romain-du-roi-term",
+      "slug": "romain-du-roi",
+      "type": "term",
+      "ku_id": "units/terms/romain-du-roi",
+      "card": "knowledge/units/terms/romain-du-roi.md",
+      "evidence": "knowledge/evidence/terms/romain-du-roi.md"
+    },
+    {
+      "candidate_id": "philippe-grandjean-person",
+      "slug": "philippe-grandjean",
+      "type": "person",
+      "ku_id": "units/persons/philippe-grandjean",
+      "card": "knowledge/units/persons/philippe-grandjean.md",
+      "evidence": "knowledge/evidence/persons/philippe-grandjean.md"
+    },
+    {
+      "candidate_id": "william-caxton-person",
+      "slug": "william-caxton",
+      "type": "person",
+      "ku_id": "units/persons/william-caxton",
+      "card": "knowledge/units/persons/william-caxton.md",
+      "evidence": "knowledge/evidence/persons/william-caxton.md"
+    },
+    {
+      "candidate_id": "canterbury-tales-publication",
+      "slug": "canterbury-tales",
+      "type": "publication",
+      "ku_id": "units/publications/canterbury-tales",
+      "card": "knowledge/units/publications/canterbury-tales.md",
+      "evidence": "knowledge/evidence/publications/canterbury-tales.md"
+    },
+    {
+      "candidate_id": "le-morte-darthur-publication",
+      "slug": "le-morte-darthur",
+      "type": "publication",
+      "ku_id": "units/publications/le-morte-darthur",
+      "card": "knowledge/units/publications/le-morte-darthur.md",
+      "evidence": "knowledge/evidence/publications/le-morte-darthur.md"
+    },
+    {
+      "candidate_id": "christophe-plantin-person",
+      "slug": "christophe-plantin",
+      "type": "person",
+      "ku_id": "units/persons/christophe-plantin",
+      "card": "knowledge/units/persons/christophe-plantin.md",
+      "evidence": "knowledge/evidence/persons/christophe-plantin.md"
+    },
+    {
+      "candidate_id": "house-of-elzevir-institution",
+      "slug": "house-of-elzevir",
+      "type": "institution",
+      "ku_id": "units/institutions/house-of-elzevir",
+      "card": "knowledge/units/institutions/house-of-elzevir.md",
+      "evidence": "knowledge/evidence/institutions/house-of-elzevir.md"
+    },
+    {
+      "candidate_id": "jacob-cromberger-person",
+      "slug": "jacob-cromberger",
+      "type": "person",
+      "ku_id": "units/persons/jacob-cromberger",
+      "card": "knowledge/units/persons/jacob-cromberger.md",
+      "evidence": "knowledge/evidence/persons/jacob-cromberger.md"
+    },
+    {
+      "candidate_id": "abraham-garton-person",
+      "slug": "abraham-garton",
+      "type": "person",
+      "ku_id": "units/persons/abraham-garton",
+      "card": "knowledge/units/persons/abraham-garton.md",
+      "evidence": "knowledge/evidence/persons/abraham-garton.md"
+    },
+    {
+      "candidate_id": "daniel-bomberg-person",
+      "slug": "daniel-bomberg",
+      "type": "person",
+      "ku_id": "units/persons/daniel-bomberg",
+      "card": "knowledge/units/persons/daniel-bomberg.md",
+      "evidence": "knowledge/evidence/persons/daniel-bomberg.md"
+    },
+    {
+      "candidate_id": "soncino-press-institution",
+      "slug": "soncino-press",
+      "type": "institution",
+      "ku_id": "units/institutions/soncino-press",
+      "card": "knowledge/units/institutions/soncino-press.md",
+      "evidence": "knowledge/evidence/institutions/soncino-press.md"
+    },
+    {
+      "candidate_id": "fell-types-term",
+      "slug": "fell-types",
+      "type": "term",
+      "ku_id": "units/terms/fell-types",
+      "card": "knowledge/units/terms/fell-types.md",
+      "evidence": "knowledge/evidence/terms/fell-types.md"
+    },
+    {
+      "candidate_id": "coranto-term",
+      "slug": "coranto",
+      "type": "term",
+      "ku_id": "units/terms/coranto",
+      "card": "knowledge/units/terms/coranto.md",
+      "evidence": "knowledge/evidence/terms/coranto.md"
+    },
+    {
+      "candidate_id": "london-gazette-publication",
+      "slug": "london-gazette",
+      "type": "publication",
+      "ku_id": "units/publications/london-gazette",
+      "card": "knowledge/units/publications/london-gazette.md",
+      "evidence": "knowledge/evidence/publications/london-gazette.md"
+    },
+    {
+      "candidate_id": "ottoman-empire-polity",
+      "slug": "ottoman-empire",
+      "type": "polity",
+      "ku_id": "units/polities/ottoman-empire",
+      "card": "knowledge/units/polities/ottoman-empire.md",
+      "evidence": "knowledge/evidence/polities/ottoman-empire.md"
+    },
+    {
+      "candidate_id": "mehmed-ii-person",
+      "slug": "mehmed-ii",
+      "type": "person",
+      "ku_id": "units/persons/mehmed-ii",
+      "card": "knowledge/units/persons/mehmed-ii.md",
+      "evidence": "knowledge/evidence/persons/mehmed-ii.md"
+    },
+    {
+      "candidate_id": "topkapi-palace-work",
+      "slug": "topkapi-palace",
+      "type": "work",
+      "ku_id": "units/works/topkapi-palace",
+      "card": "knowledge/units/works/topkapi-palace.md",
+      "evidence": "knowledge/evidence/works/topkapi-palace.md"
+    },
+    {
+      "candidate_id": "suleiman-the-magnificent-person",
+      "slug": "suleiman-the-magnificent",
+      "type": "person",
+      "ku_id": "units/persons/suleiman-the-magnificent",
+      "card": "knowledge/units/persons/suleiman-the-magnificent.md",
+      "evidence": "knowledge/evidence/persons/suleiman-the-magnificent.md"
+    },
+    {
+      "candidate_id": "ehl-i-hiref-institution",
+      "slug": "ehl-i-hiref",
+      "type": "institution",
+      "ku_id": "units/institutions/ehl-i-hiref",
+      "card": "knowledge/units/institutions/ehl-i-hiref.md",
+      "evidence": "knowledge/evidence/institutions/ehl-i-hiref.md"
+    },
+    {
+      "candidate_id": "saz-style-term",
+      "slug": "saz-style",
+      "type": "term",
+      "ku_id": "units/terms/saz-style",
+      "card": "knowledge/units/terms/saz-style.md",
+      "evidence": "knowledge/evidence/terms/saz-style.md"
+    },
+    {
+      "candidate_id": "sah-kulu-person",
+      "slug": "sah-kulu",
+      "type": "person",
+      "ku_id": "units/persons/sah-kulu",
+      "card": "knowledge/units/persons/sah-kulu.md",
+      "evidence": "knowledge/evidence/persons/sah-kulu.md"
+    },
+    {
+      "candidate_id": "kara-memi-person",
+      "slug": "kara-memi",
+      "type": "person",
+      "ku_id": "units/persons/kara-memi",
+      "card": "knowledge/units/persons/kara-memi.md",
+      "evidence": "knowledge/evidence/persons/kara-memi.md"
+    },
+    {
+      "candidate_id": "iznik-tiles-term",
+      "slug": "iznik-tiles",
+      "type": "term",
+      "ku_id": "units/terms/iznik-tiles",
+      "card": "knowledge/units/terms/iznik-tiles.md",
+      "evidence": "knowledge/evidence/terms/iznik-tiles.md"
+    },
+    {
+      "candidate_id": "murassa-term",
+      "slug": "murassa",
+      "type": "term",
+      "ku_id": "units/terms/murassa",
+      "card": "knowledge/units/terms/murassa.md",
+      "evidence": "knowledge/evidence/terms/murassa.md"
+    },
+    {
+      "candidate_id": "brazier-term",
+      "slug": "brazier",
+      "type": "term",
+      "ku_id": "units/terms/brazier",
+      "card": "knowledge/units/terms/brazier.md",
+      "evidence": "knowledge/evidence/terms/brazier.md"
+    },
+    {
+      "candidate_id": "yatagan-work",
+      "slug": "yatagan",
+      "type": "work",
+      "ku_id": "units/works/yatagan",
+      "card": "knowledge/units/works/yatagan.md",
+      "evidence": "knowledge/evidence/works/yatagan.md"
+    },
+    {
+      "candidate_id": "orban-person",
+      "slug": "orban",
+      "type": "person",
+      "ku_id": "units/persons/orban",
+      "card": "knowledge/units/persons/orban.md",
+      "evidence": "knowledge/evidence/persons/orban.md"
+    },
+    {
+      "candidate_id": "great-turkish-bombard-work",
+      "slug": "great-turkish-bombard",
+      "type": "work",
+      "ku_id": "units/works/great-turkish-bombard",
+      "card": "knowledge/units/works/great-turkish-bombard.md",
+      "evidence": "knowledge/evidence/works/great-turkish-bombard.md"
+    },
+    {
+      "candidate_id": "tophane-foundry-institution",
+      "slug": "tophane-foundry",
+      "type": "institution",
+      "ku_id": "units/institutions/tophane-foundry",
+      "card": "knowledge/units/institutions/tophane-foundry.md",
+      "evidence": "knowledge/evidence/institutions/tophane-foundry.md"
+    },
+    {
+      "candidate_id": "light-galley-term",
+      "slug": "light-galley",
+      "type": "term",
+      "ku_id": "units/terms/light-galley",
+      "card": "knowledge/units/terms/light-galley.md",
+      "evidence": "knowledge/evidence/terms/light-galley.md"
+    },
+    {
+      "candidate_id": "naval-engineers-school-institution",
+      "slug": "naval-engineers-school",
+      "type": "institution",
+      "ku_id": "units/institutions/naval-engineers-school",
+      "card": "knowledge/units/institutions/naval-engineers-school.md",
+      "evidence": "knowledge/evidence/institutions/naval-engineers-school.md"
+    },
+    {
+      "candidate_id": "diwani-script-term",
+      "slug": "diwani-script",
+      "type": "term",
+      "ku_id": "units/terms/diwani-script",
+      "card": "knowledge/units/terms/diwani-script.md",
+      "evidence": "knowledge/evidence/terms/diwani-script.md"
+    },
+    {
+      "candidate_id": "husam-rumi-person",
+      "slug": "husam-rumi",
+      "type": "person",
+      "ku_id": "units/persons/husam-rumi",
+      "card": "knowledge/units/persons/husam-rumi.md",
+      "evidence": "knowledge/evidence/persons/husam-rumi.md"
+    },
+    {
+      "candidate_id": "tughra-term",
+      "slug": "tughra",
+      "type": "term",
+      "ku_id": "units/terms/tughra",
+      "card": "knowledge/units/terms/tughra.md",
+      "evidence": "knowledge/evidence/terms/tughra.md"
+    },
+    {
+      "candidate_id": "nakkas-osman-person",
+      "slug": "nakkas-osman",
+      "type": "person",
+      "ku_id": "units/persons/nakkas-osman",
+      "card": "knowledge/units/persons/nakkas-osman.md",
+      "evidence": "knowledge/evidence/persons/nakkas-osman.md"
+    },
+    {
+      "candidate_id": "ibrahim-muteferrika-person",
+      "slug": "ibrahim-muteferrika",
+      "type": "person",
+      "ku_id": "units/persons/ibrahim-muteferrika",
+      "card": "knowledge/units/persons/ibrahim-muteferrika.md",
+      "evidence": "knowledge/evidence/persons/ibrahim-muteferrika.md"
+    },
+    {
+      "candidate_id": "muteferrika-press-institution",
+      "slug": "muteferrika-press",
+      "type": "institution",
+      "ku_id": "units/institutions/muteferrika-press",
+      "card": "knowledge/units/institutions/muteferrika-press.md",
+      "evidence": "knowledge/evidence/institutions/muteferrika-press.md"
+    },
+    {
+      "candidate_id": "gregorio-de-gregori-person",
+      "slug": "gregorio-de-gregori",
+      "type": "person",
+      "ku_id": "units/persons/gregorio-de-gregori",
+      "card": "knowledge/units/persons/gregorio-de-gregori.md",
+      "evidence": "knowledge/evidence/persons/gregorio-de-gregori.md"
+    },
+    {
+      "candidate_id": "kitab-salat-al-sawai-publication",
+      "slug": "kitab-salat-al-sawai",
+      "type": "publication",
+      "ku_id": "units/publications/kitab-salat-al-sawai",
+      "card": "knowledge/units/publications/kitab-salat-al-sawai.md",
+      "evidence": "knowledge/evidence/publications/kitab-salat-al-sawai.md"
+    },
+    {
+      "candidate_id": "medici-press-institution",
+      "slug": "medici-press",
+      "type": "institution",
+      "ku_id": "units/institutions/medici-press",
+      "card": "knowledge/units/institutions/medici-press.md",
+      "evidence": "knowledge/evidence/institutions/medici-press.md"
+    },
+    {
+      "candidate_id": "giovan-battista-raimondi-person",
+      "slug": "giovan-battista-raimondi",
+      "type": "person",
+      "ku_id": "units/persons/giovan-battista-raimondi",
+      "card": "knowledge/units/persons/giovan-battista-raimondi.md",
+      "evidence": "knowledge/evidence/persons/giovan-battista-raimondi.md"
+    },
+    {
+      "candidate_id": "alphabetum-arabicum-publication",
+      "slug": "alphabetum-arabicum",
+      "type": "publication",
+      "ku_id": "units/publications/alphabetum-arabicum",
+      "card": "knowledge/units/publications/alphabetum-arabicum.md",
+      "evidence": "knowledge/evidence/publications/alphabetum-arabicum.md"
+    },
+    {
+      "candidate_id": "abd-allah-zakhir-person",
+      "slug": "abd-allah-zakhir",
+      "type": "person",
+      "ku_id": "units/persons/abd-allah-zakhir",
+      "card": "knowledge/units/persons/abd-allah-zakhir.md",
+      "evidence": "knowledge/evidence/persons/abd-allah-zakhir.md"
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+{
+  "batch": "ch13-k",
+  "cards": [
+    {
+      "slug": "penny-press",
+      "candidate_id": "penny-press-term",
+      "type": "term",
+      "title": "分币报纸",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L629",
+      "location": "第13章，`## · 阅读民族 · 报纸`第一段",
+      "sentence_summary": "19 世纪 30 年代鼎盛的廉价报纸；出版商比杂志更重视图像。",
+      "description_zh": "分币报纸在 19 世纪 30 年代处于鼎盛时期。认识到画面对于增加销售量的作用，报纸出版商和编辑一开始就比杂志出版商更加重视图像。",
+      "source_context": "「分币报纸」源文未给英文（通称 penny press，不录）。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "19 世纪 30 年代鼎盛的廉价报纸",
+          "span": "L629",
+          "claim": "源文给出定义与年代。",
+          "scope": "source_claim",
+          "quote": "分币报纸在19世纪30年代处于鼎盛时期，在这些廉价的报纸中"
+        }
+      ]
+    },
+    {
+      "slug": "james-gordon-bennett",
+      "candidate_id": "james-gordon-bennett-person",
+      "type": "person",
+      "title": "詹姆斯·戈登·贝内特",
+      "name_en": "James Gordon Bennett",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L631",
+      "location": "第13章，`## · 阅读民族 · 报纸`第一段（跨页接 L629）",
+      "sentence_summary": "《纽约先驱报》创办者；第一个将新闻图画作为报道的一部分。",
+      "description_zh": "詹姆斯·戈登·贝内特(James Gordon Bennett)：分币报纸《纽约先驱报》的主办者。他试图使报纸卓尔不群，能报道当天任何地点发生的新闻，并以足量的木版插画强调这种编辑策略——第一个将新闻图画作为报道的一部分。",
+      "source_context": "版面切裂：「詹姆斯·戈登·贝内特(James 」在 L629 行尾、「Gordon Bennett）」在 L631 行首，照录。",
+      "gaps": "源文未给生卒年。",
+      "confidence": "high",
+      "relations_note": "new-york-herald 另卡（person→publication founded 语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "第一个将新闻图画作为其报道的一部分；以足量木版插画强调报道当天任何地点新闻的编辑策略",
+          "span": "L631",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "第一个将新闻图画作为其报道的一部分"
+        }
+      ]
+    },
+    {
+      "slug": "new-york-herald",
+      "candidate_id": "new-york-herald-publication",
+      "type": "publication",
+      "title": "纽约先驱报",
+      "name_en": "New York Herald",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L631",
+      "location": "第13章，`## · 阅读民族 · 报纸`第一段",
+      "sentence_summary": "贝内特的分币报纸；第一个将新闻图画作为报道的一部分；发展「图画故事」，1845 年刊发第一版全页日报图画。",
+      "description_zh": "《纽约先驱报》（New York Herald）：詹姆斯·戈登·贝内特的报纸，第一个将新闻图画作为其报道的一部分；贝内特以足量的木版插画强调其编辑策略。报纸发展了「图画故」（源文句子在 L631 行尾被书影区切断，后文缺损照录）。",
+      "source_context": "约瑟夫·普利策《纽约世界报》80 年代重启图片印刷（另卡）；1845 年全页图画（另卡）。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "james-gordon-bennett、penny-press 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《纽约先驱报》（New York Herald）",
+          "span": "L631",
+          "claim": "源文刊名与英文（跨页切裂：「贝内特(James」在 L629 尾）。",
+          "scope": "entity_identity_only",
+          "quote": "Gordon Bennett）的《纽约先驱报》（New York Herald）"
+        },
+        {
+          "name": "impact",
+          "value": "第一个将新闻图画作为其报道的一部分；以足量的木版插画强调编辑策略",
+          "span": "L631",
+          "claim": "源文给出地位。",
+          "scope": "source_claim",
+          "quote": "第一个将新闻图画作为其报道的一部分"
+        },
+        {
+          "name": "historical_context",
+          "value": "发展了「图画故事」；1845 年刊发第一版全页日报图画（描绘安德鲁·杰克逊总统的葬礼）；开启描绘在世新闻人物先例；约 1850 年后不再印图片；1850 年至 80 年代全国首要日报新闻图像很少",
+          "span": "L631",
+          "claim": "源文给出演变。",
+          "scope": "source_claim",
+          "quote": "报纸发展了“图画故事”并且在1845年刊发了第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼"
+        }
+      ]
+    },
+    {
+      "slug": "ethnic-press",
+      "candidate_id": "ethnic-press-term",
+      "type": "term",
+      "title": "种群报纸与期刊",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L633",
+      "location": "第13章，`## · 阅读民族 · 报纸`第二段起",
+      "sentence_summary": "锁定特定民族群落的出版物，19 世纪后期因移民潮蓬勃发展；19 世纪共 130 种西班牙语报纸。",
+      "description_zh": "除面向大范围读者的报纸杂志外，出版物也锁定特定的民族群落，19 世纪后期因来自欧洲、中国及世界其他地区的大规模移民潮而蓬勃发展；另一受众是 1863 年随奴隶制终结获得自由的大量黑人。西班牙语新闻随美国对墨西哥北部的侵占在新吞并领土延续，19 世纪总共有 130 种西班牙语报纸；纽约的波多黎各语出版物主要目的是宣扬独立、摆脱西班牙统治。",
+      "source_context": "「种群报纸」源文未给英文；各具体报纸另卡。",
+      "gaps": "「1863 年奴隶制终结」与《解放奴隶宣言》（1863）对应，源文行文照录。",
+      "confidence": "high",
+      "relations_note": "golden-hills-news、kawkab-amrika、la-voz-de-america、north-star 等另卡；不建边。",
+      "fields": [
+        {
+          "name": "definition",
+          "value": "锁定特定民族群落的报纸与期刊；19 世纪后期因移民潮蓬勃发展",
+          "span": "L633",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "出版物也会锁定特定的民族群落，它们在19世纪后期开始蓬勃发展"
+        },
+        {
+          "name": "historical_context",
+          "value": "19 世纪总共有 130 种西班牙语报纸；波多黎各语出版物主要目的是宣扬独立、摆脱西班牙统治",
+          "span": "L827",
+          "claim": "源文给出规模与用途。",
+          "scope": "source_claim",
+          "quote": "而在19世纪，总共有130种西班牙语报纸"
+        },
+        {
+          "name": "scope_note",
+          "value": "受众包括欧洲、中国及世界其他地区移民；1863 年获得自由的黑人；因国土吞并和移民定居的墨西哥人；争取从西班牙独立时流居纽约的波多黎各人",
+          "span": "L633",
+          "claim": "源文给出受众构成。",
+          "scope": "source_claim",
+          "quote": "还有墨西哥人，他们由于国土吞并和移民来到美国定居"
+        }
+      ]
+    },
+    {
+      "slug": "golden-hills-news",
+      "candidate_id": "golden-hills-news-publication",
+      "type": "publication",
+      "title": "金山新闻",
+      "name_en": "Golden Hills News",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L635",
+      "location": "第13章，`## · 阅读民族 · 报纸`第三段",
+      "sentence_summary": "中文报纸；50 年代早期文字以毛笔书写后平版印刷复制，后改金属活字。",
+      "description_zh": "中文报纸《金山新闻》（Golden Hills News）：在 50 年代早期，文字部分用毛笔书写而成，而后以平版印刷复制；后来的中文报纸都采用金属活字印刷。",
+      "source_context": "种群报纸的低成本生产例证。",
+      "gaps": "出版地（旧金山）源文未明示（「金山」为通称，不补）。",
+      "confidence": "high",
+      "relations_note": "ethnic-press、lithography 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《金山新闻》（Golden Hills News）",
+          "span": "L635",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "中文报纸《金山新闻》（Golden Hills News）的文字部分是用毛笔书写而成的"
+        },
+        {
+          "name": "technical_specification",
+          "value": "50 年代早期文字毛笔书写后以平版印刷复制；后来的中文报纸改用金属活字印刷",
+          "span": "L635",
+          "claim": "源文给出工艺。",
+          "scope": "source_claim",
+          "quote": "在50年代早期，中文报纸《金山新闻》（Golden Hills News）的文字部分是用毛笔书写而成的"
+        }
+      ]
+    },
+    {
+      "slug": "kawkab-amrika",
+      "candidate_id": "kawkab-amrika-publication",
+      "type": "publication",
+      "title": "美国之星",
+      "name_en": "Kawkab Amrika",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L635",
+      "location": "第13章，`## · 阅读民族 · 报纸`第三段（跨页接 L825）",
+      "sentence_summary": "第一份阿拉伯文报纸，1892 年出现；以阿拉伯字体印刷（字体需从禁运的奥斯曼苏丹处获得）。",
+      "description_zh": "第一份阿拉伯文报纸《美国之星》（Kawkab Amrika）出现在 1892 年，以阿拉伯字体印刷；出版商只能从奥斯曼土耳其帝国苏丹阿卜杜勒·哈米德二世（Sultan AbdulHamid II）那里弄到字体——这位苏丹早先已下令禁运这些字体。",
+      "source_context": "跨页切裂：《美国之星》（Kawkab Amrika），」在 L635 行尾、「出现在1892年」在 L825 行首，照录；苏丹一句提及不立卡，登记于本卡。",
+      "gaps": "「AbdulHamid II」连写照录。",
+      "confidence": "high",
+      "relations_note": "ethnic-press 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《美国之星》（Kawkab Amrika）",
+          "span": "L635",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "第一份阿拉伯文报纸名为《美国之星》（Kawkab Amrika）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1892 年出现",
+          "span": "L825",
+          "claim": "源文给出年份（跨页续行）。",
+          "scope": "basic_fact",
+          "quote": "出现在1892年"
+        },
+        {
+          "name": "technical_specification",
+          "value": "以阿拉伯字体印刷；字体因苏丹禁运只能从奥斯曼帝国获得",
+          "span": "L825",
+          "claim": "源文给出工艺与 sourcing。",
+          "scope": "source_claim",
+          "quote": "这份报纸以阿拉伯字体印刷，出版商们只有从奥斯曼土耳其帝国苏丹阿卜杜勒·哈米德二世（Sultan AbdulHamid II）那里才能弄得到"
+        }
+      ]
+    },
+    {
+      "slug": "ameryka",
+      "candidate_id": "ameryka-publication",
+      "type": "publication",
+      "title": "美国（乌克兰语报纸）",
+      "name_en": "Ameryka",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L825",
+      "location": "第13章，`## · 阅读民族 · 报纸`第三段",
+      "sentence_summary": "乌克兰语报纸；非罗马字体从海外进口。",
+      "description_zh": "乌克兰语的《美国》(Ameryka)：19 世纪不得不从海外进口非罗马字体的报纸之一。",
+      "source_context": "与希腊语《新世界》、犹太语《犹太每日新闻》并列提及。",
+      "gaps": "出版信息未给。",
+      "confidence": "high",
+      "relations_note": "ethnic-press 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《美国》（Ameryka，乌克兰语）",
+          "span": "L825",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "如乌克兰语的《美国》（Ameryka）、希腊语的《新世界》（Neos Kosmos）和犹太语的《犹太每日新闻》（Yiddishe Tageblat）"
+        }
+      ]
+    },
+    {
+      "slug": "neos-kosmos",
+      "candidate_id": "neos-kosmos-publication",
+      "type": "publication",
+      "title": "新世界（希腊语报纸）",
+      "name_en": "Neos Kosmos",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L825",
+      "location": "第13章，`## · 阅读民族 · 报纸`第三段",
+      "sentence_summary": "希腊语报纸；非罗马字体从海外进口。",
+      "description_zh": "希腊语的《新世界》(Neos Kosmos)：19 世纪不得不从海外进口非罗马字体的报纸之一。",
+      "source_context": "与《美国》（Ameryka）、《犹太每日新闻》并列提及。",
+      "gaps": "出版信息未给。",
+      "confidence": "high",
+      "relations_note": "ethnic-press 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《新世界》（Neos Kosmos，希腊语）",
+          "span": "L825",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "如乌克兰语的《美国》（Ameryka）、希腊语的《新世界》（Neos Kosmos）和犹太语的《犹太每日新闻》（Yiddishe Tageblat）"
+        }
+      ]
+    },
+    {
+      "slug": "yiddishe-tageblat",
+      "candidate_id": "yiddishe-tageblat-publication",
+      "type": "publication",
+      "title": "犹太每日新闻",
+      "name_en": "Yiddishe Tageblat",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L825",
+      "location": "第13章，`## · 阅读民族 · 报纸`第三段",
+      "sentence_summary": "犹太语报纸；非罗马字体从海外进口。",
+      "description_zh": "犹太语的《犹太每日新闻》（Yiddishe Tageblat）：19 世纪不得不从海外进口非罗马字体的报纸之一。",
+      "source_context": "与《美国》（Ameryka）、《新世界》并列提及。",
+      "gaps": "出版信息未给。",
+      "confidence": "high",
+      "relations_note": "ethnic-press 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《犹太每日新闻》（Yiddishe Tageblat，犹太语）",
+          "span": "L825",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "如乌克兰语的《美国》（Ameryka）、希腊语的《新世界》（Neos Kosmos）和犹太语的《犹太每日新闻》（Yiddishe Tageblat）"
+        }
+      ]
+    },
+    {
+      "slug": "la-voz-de-america",
+      "candidate_id": "la-voz-de-america-publication",
+      "type": "publication",
+      "title": "美国之声",
+      "name_en": "La Voz de America",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L827",
+      "location": "第13章，`## · 阅读民族 · 报纸`第四段",
+      "sentence_summary": "1865 年创建的波多黎各语报刊中的重要例子；宣扬独立、摆脱西班牙统治。",
+      "description_zh": "《美国之声》（La Voz de America）：创建于 1865 年，是波多黎各语报刊中的重要例子；波多黎各语出版物的主要目的就是宣扬独立、摆脱西班牙统治。",
+      "source_context": "种群报纸一例。",
+      "gaps": "出版地未给。",
+      "confidence": "high",
+      "relations_note": "ethnic-press 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《美国之声》（La Voz de America）",
+          "span": "L827",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "创建于1865年的《美国之声》（La Voz de America）是重要的例子"
+        },
+        {
+          "name": "publication_year",
+          "value": "1865 年创建",
+          "span": "L827",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "在各种波多黎各语的报刊中，创建于1865年的《美国之声》（La Voz de America）是重要的例子"
+        }
+      ]
+    },
+    {
+      "slug": "frederick-douglass",
+      "candidate_id": "frederick-douglass-person",
+      "type": "person",
+      "title": "弗雷德里克·道格拉斯",
+      "name_en": "Frederick Douglass",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L827",
+      "location": "第13章，`## · 阅读民族 · 报纸`第四段",
+      "sentence_summary": "（1818—1895）前奴隶、黑人解放代言人；战后重建前后黑人出版翘楚，1847 年起一系列出版事业。",
+      "description_zh": "弗雷德里克·道格拉斯（1818—1895年）：以前是奴隶，也是黑人解放的代言人；战后重建前后的一段时期里的黑人出版翘楚，开启了一系列始于 1847 年的出版事业——以周报《北极星》起家，1858 年创办《道格拉斯月刊》。",
+      "source_context": "north-star、douglass-monthly 另卡。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "north-star、douglass-monthly 另卡（person→publication founded 语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1818—1895年",
+          "span": "L827",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "名叫弗雷德里克·道格拉斯（Frederick Douglass, 1818—1895年），他以前是奴隶"
+        },
+        {
+          "name": "occupation",
+          "value": "前奴隶；黑人解放的代言人；黑人出版翘楚",
+          "span": "L827",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "他以前是奴隶，也是黑人解放的代言人"
+        },
+        {
+          "name": "major_contributions",
+          "value": "开启始于 1847 年的一系列出版事业：以《北极星》周报起家，1858 年创办《道格拉斯月刊》",
+          "span": "L827",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "此人开启了一系列始于1847年的出版事业"
+        }
+      ]
+    },
+    {
+      "slug": "north-star",
+      "candidate_id": "north-star-publication",
+      "type": "publication",
+      "title": "北极星",
+      "name_en": "North Star",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L827",
+      "location": "第13章，`## · 阅读民族 · 报纸`第四段",
+      "sentence_summary": "道格拉斯 1847 年起家的周报。",
+      "description_zh": "《北极星》(North Star)：道格拉斯以之起家的周报（1847 年起）。",
+      "source_context": "frederick-douglass 另卡。",
+      "gaps": "停刊信息未给。",
+      "confidence": "high",
+      "relations_note": "frederick-douglass、douglass-monthly 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《北极星》(North Star)",
+          "span": "L827",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "他以一份名为《北极星》（North Star）的周报起家"
+        },
+        {
+          "name": "publication_type",
+          "value": "周报",
+          "span": "L827",
+          "claim": "源文给出类型。",
+          "scope": "basic_fact",
+          "quote": "他以一份名为《北极星》（North Star）的周报起家"
+        }
+      ]
+    },
+    {
+      "slug": "douglass-monthly",
+      "candidate_id": "douglass-monthly-publication",
+      "type": "publication",
+      "title": "道格拉斯月刊",
+      "name_en": "Douglass' Monthly",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L827",
+      "location": "第13章，`## · 阅读民族 · 报纸`第四段",
+      "sentence_summary": "道格拉斯 1858 年创办；强烈反对奴隶制的刊物。",
+      "description_zh": "《道格拉斯月刊》(Douglass' Monthly)：道格拉斯 1858 年创办的强烈反对奴隶制的刊物。",
+      "source_context": "frederick-douglass 另卡。",
+      "gaps": "停刊信息未给。",
+      "confidence": "high",
+      "relations_note": "frederick-douglass、north-star 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《道格拉斯月刊》(Douglass' Monthly)",
+          "span": "L827",
+          "claim": "源文刊名与英文（撇号照录）。",
+          "scope": "entity_identity_only",
+          "quote": "继而在1858年创办了《道格拉斯月刊》（Douglass' Monthly）"
+        },
+        {
+          "name": "publication_year",
+          "value": "1858 年创办",
+          "span": "L827",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "继而在1858年创办了《道格拉斯月刊》（Douglass' Monthly）"
+        },
+        {
+          "name": "contents",
+          "value": "强烈反对奴隶制的刊物",
+          "span": "L827",
+          "claim": "源文给出立场。",
+          "scope": "source_claim",
+          "quote": "这是一家强烈反对奴隶制的刊物"
+        }
+      ]
+    },
+    {
+      "slug": "colored-american-magazine",
+      "candidate_id": "colored-american-magazine-publication",
+      "type": "publication",
+      "title": "有色美国人杂志",
+      "name_en": "The Colored American Magazine",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L827",
+      "location": "第13章，`## · 阅读民族 · 报纸`第四段",
+      "sentence_summary": "1900—1909 年带插图月刊；「种族」刊物，宣扬黑人成就、刊登黑人作家写作。",
+      "description_zh": "《有色美国人杂志》（The Colored American Magazine, 1900—1909年）：20 世纪早期几家「种族」刊物之一，宣扬黑人在艺术和科学方面的成就，也刊登黑人作家的写作；一种带插图的月刊，艺术总监为斯基特。",
+      "source_context": "j-alexandre-skeete 另卡。",
+      "gaps": "「1900-1909年」连字符照录。",
+      "confidence": "high",
+      "relations_note": "j-alexandre-skeete、voice-of-the-negro 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《有色美国人杂志》（The Colored American Magazine）",
+          "span": "L827",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "《有色美国人杂志》（The Colored American Magazine, 1900—1909年）是一种带插图的月刊"
+        },
+        {
+          "name": "publication_year",
+          "value": "1900—1909 年",
+          "span": "L827",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "《有色美国人杂志》（The Colored American Magazine, 1900—1909年）是一种带插图的月刊"
+        },
+        {
+          "name": "contents",
+          "value": "「种族」刊物：宣扬黑人在艺术和科学方面的成就，刊登黑人作家的写作",
+          "span": "L827",
+          "claim": "源文给出特色。",
+          "scope": "source_claim",
+          "quote": "几家“种族”刊物宣扬了黑人在艺术和科学方面的成就，同时也刊登黑人作家的写作"
+        }
+      ]
+    },
+    {
+      "slug": "j-alexandre-skeete",
+      "candidate_id": "j-alexandre-skeete-person",
+      "type": "person",
+      "title": "J.亚历山大斯基特",
+      "name_en": "J. Alexandre Skeete",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L827",
+      "location": "第13章，`## · 阅读民族 · 报纸`第四段",
+      "sentence_summary": "（1874—卒年不详）祖籍英属圭亚那（源文作「应属圭亚那」）；《有色美国人杂志》艺术总监。",
+      "description_zh": "J.亚历山大斯基特（J. Alexandre Skeete, 1874-卒年不详）：祖籍应属圭亚那（源文如此，按上下文为英属圭亚那，照录不改动），曾在波士顿和国外学习绘画；《有色美国人杂志》的艺术总监。",
+      "source_context": "colored-american-magazine 另卡。",
+      "gaps": "卒年不详照录；「1874-卒年不详」连字符照录。",
+      "confidence": "high",
+      "relations_note": "colored-american-magazine 另卡（art_director 语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1874-卒年不详",
+          "span": "L827",
+          "claim": "源文给出出生年（卒年不详照录）。",
+          "scope": "basic_fact",
+          "quote": "其艺术总监J.亚历山大斯基特（J. Alexandre Skeete, 1874-卒年不详）祖籍为应属圭亚那"
+        },
+        {
+          "name": "occupation",
+          "value": "《有色美国人杂志》艺术总监；画家（波士顿及国外学绘画）",
+          "span": "L827",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "其艺术总监J.亚历山大斯基特（J. Alexandre Skeete, 1874-卒年不详）祖籍为应属圭亚那，他曾在波士顿和国外学习绘画"
+        }
+      ]
+    },
+    {
+      "slug": "voice-of-the-negro",
+      "candidate_id": "voice-of-the-negro-publication",
+      "type": "publication",
+      "title": "黑人之声",
+      "name_en": "Voice of the Negro",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L827",
+      "location": "第13章，`## · 阅读民族 · 报纸`第四段",
+      "sentence_summary": "1904—1908 年间的「种族」刊物；刊登亚当斯作品，资金由白人出版商提供。",
+      "description_zh": "《黑人 之声》（Voice of the Negro）：出现在 1904 至 1908 年之间的刊物，刊登黑人艺术家、插画家、卡通画家、散文家和诗人小约翰·亨利·亚当斯的作品，尽管其资金是由一位白人出版商提供的。",
+      "source_context": "john-henry-adams-jr 另卡；「黑人 之声」空格照录。",
+      "gaps": "白人出版商未具名。",
+      "confidence": "high",
+      "relations_note": "john-henry-adams-jr、colored-american-magazine 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《黑人 之声》（Voice of the Negro）",
+          "span": "L827",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "《黑人 之声》（Voice of the Negro）是一个出现在1904至1908年之间的刊物"
+        },
+        {
+          "name": "publication_year",
+          "value": "1904—1908 年",
+          "span": "L827",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "《黑人 之声》（Voice of the Negro）是一个出现在1904至1908年之间的刊物"
+        },
+        {
+          "name": "historical_context",
+          "value": "资金由一位白人出版商提供",
+          "span": "L827",
+          "claim": "源文给出资金来源。",
+          "scope": "source_claim",
+          "quote": "尽管其资金是由一位白人出版商提供的"
+        }
+      ]
+    },
+    {
+      "slug": "john-henry-adams-jr",
+      "candidate_id": "john-henry-adams-jr-person",
+      "type": "person",
+      "title": "小约翰·亨利·亚当斯",
+      "name_en": "John Henry Adams Jr.",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L827",
+      "location": "第13章，`## · 阅读民族 · 报纸`第四段",
+      "sentence_summary": "（1880—卒年不详）黑人艺术家、插画家、卡通画家、散文家和诗人；力图营造积极的黑人形象。",
+      "description_zh": "小约翰·亨利·亚当斯（1880-卒年不详）：黑人艺术家、插画家、卡通画家、散文家和诗人，《黑人之声》刊其作品。他在艺术和商业之间往来游刃有余，必要时能从纯艺术转至卡通——这种灵活度在其白人同行中鲜见。在所有写作和绘画中，他力图营造积极的黑人形象，以对抗充斥媒体（乐谱封面、剧院广告、肥皂包装）的过多消极形象。",
+      "source_context": "voice-of-the-negro 另卡。",
+      "gaps": "卒年不详照录。",
+      "confidence": "high",
+      "relations_note": "voice-of-the-negro 另卡（contribution 语义）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1880-卒年不详",
+          "span": "L827",
+          "claim": "源文给出出生年（卒年不详照录）。",
+          "scope": "basic_fact",
+          "quote": "诗人小约翰·亨利·亚当斯（John Henry Adams Jr., 1880-卒年不详）的作品"
+        },
+        {
+          "name": "occupation",
+          "value": "黑人艺术家、插画家、卡通画家、散文家和诗人",
+          "span": "L827",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "它刊登了黑人艺术家、插画家、卡通画家、散文家和诗人小约翰·亨利·亚当斯（John Henry Adams Jr., 1880-卒年不详）的作品"
+        },
+        {
+          "name": "critiques",
+          "value": "在艺术与商业间游刃有余；营造积极的黑人形象以对抗媒体中的消极形象",
+          "span": "L827",
+          "claim": "源文给出主张。",
+          "scope": "source_claim",
+          "quote": "亚当斯在艺术和商业之间往来，游刃有余"
+        }
+      ]
+    },
+    {
+      "slug": "joseph-pulitzer",
+      "candidate_id": "joseph-pulitzer-person",
+      "type": "person",
+      "title": "约瑟夫·普利策",
+      "name_en": "Joseph Pulitzer",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L631",
+      "location": "第13章，`## · 阅读民族 · 报纸`第一段",
+      "sentence_summary": "《纽约世界报》主办者；80 年代重启图片印刷以增加发行量，公众为之震惊。",
+      "description_zh": "约瑟夫·普利策（Joseph Pulitzer）的《纽约世界报》（New York World）在 80 年代重启图片印刷以增加发行量时，公众都为之震惊、觉得新奇。",
+      "source_context": "new-york-world 另卡。",
+      "gaps": "源文未给生卒年。",
+      "confidence": "high",
+      "relations_note": "new-york-world 另卡（person→publication 关联语义）；不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "80 年代在《纽约世界报》重启图片印刷以增加发行量",
+          "span": "L631",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "当约瑟夫·普利策（Joseph Pulitzer）的《纽约世界报》（New York World）在80年代重启图片印刷以增加发行量时"
+        }
+      ]
+    },
+    {
+      "slug": "new-york-world",
+      "candidate_id": "new-york-world-publication",
+      "type": "publication",
+      "title": "纽约世界报",
+      "name_en": "New York World",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L631",
+      "location": "第13章，`## · 阅读民族 · 报纸`第一段",
+      "sentence_summary": "普利策的报纸；80 年代重启图片印刷以增加发行量，公众震惊觉得新奇。",
+      "description_zh": "《纽约世界报》（New York World）：普利策的报纸。1850 年至 80 年代全国首要日报刊载新闻图像都很少、图片新闻留给周刊；该报在 80 年代重启图片印刷以增加发行量，公众为之震惊、觉得新奇。",
+      "source_context": "joseph-pulitzer、new-york-herald 另卡。",
+      "gaps": "创刊年份未给。",
+      "confidence": "high",
+      "relations_note": "joseph-pulitzer、new-york-herald 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《纽约世界报》（New York World）",
+          "span": "L631",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "当约瑟夫·普利策（Joseph Pulitzer）的《纽约世界报》（New York World）在80年代重启图片印刷以增加发行量时"
+        },
+        {
+          "name": "historical_context",
+          "value": "80 年代重启图片印刷以增加发行量；公众震惊、觉得新奇",
+          "span": "L631",
+          "claim": "源文给出举措与反响。",
+          "scope": "source_claim",
+          "quote": "在80年代重启图片印刷以增加发行量时，公众都为之震惊，觉得新奇"
+        }
+      ]
+    },
+    {
+      "slug": "jackson-funeral-picture",
+      "candidate_id": "jackson-funeral-picture-work",
+      "type": "work",
+      "title": "杰克逊总统葬礼全页日报图画",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L631",
+      "location": "第13章，`## · 阅读民族 · 报纸`第一段",
+      "sentence_summary": "《先驱报》1845 年刊发的第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼。",
+      "description_zh": "《纽约先驱报》1845 年刊发的第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼——日报图画史上的「第一」。",
+      "source_context": "new-york-herald 另卡；安德鲁·杰克逊本人仅以被描绘对象提及，不立卡。",
+      "gaps": "源文未给作品正式标题与作者。",
+      "confidence": "high",
+      "relations_note": "new-york-herald 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "描绘安德鲁·杰克逊总统葬礼的全页日报图画（源文无正式标题）",
+          "span": "L631",
+          "claim": "以内容指称。",
+          "scope": "entity_identity_only",
+          "quote": "在1845年刊发了第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼"
+        },
+        {
+          "name": "date",
+          "value": "1845 年刊发",
+          "span": "L631",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "报纸发展了“图画故事”并且在1845年刊发了第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼"
+        },
+        {
+          "name": "academic_significance",
+          "value": "第一版全页日报图画",
+          "span": "L631",
+          "claim": "源文给出地位。",
+          "scope": "source_claim",
+          "quote": "在1845年刊发了第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼"
+        }
+      ]
+    }
+  ]
+}

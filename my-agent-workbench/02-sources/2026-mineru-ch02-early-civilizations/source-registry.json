@@ -1,0 +1,402 @@
+{
+  "doc_id": "2026-mineru-ch02-early-civilizations",
+  "registered_at": "2026-12-01",
+  "register_basis": "COPYS ingest v4.3 / Register 阶段；02-sources 只追加、不改写、不删除。本章为第 2 个真实来源（S2），S1 及其处理包不受影响。",
+  "source_origin": {
+    "absolute_path": "E:\\知识库\\MinerU_markdown_6第2章早期文明_2127740409940889600.md",
+    "filename": "MinerU_markdown_6第2章早期文明_2127740409940889600.md",
+    "producer": "MinerU markdown 转写（据文件名与图片 CDN 路径判定）",
+    "snapshot_path": "02-sources/2026-mineru-ch02-early-civilizations/original.md",
+    "read_only": true,
+    "source_file_modified": false,
+    "snapshot_byte_identical_to_origin": true,
+    "verification": "cmp 逐字节一致；sha256 双向核对"
+  },
+  "identity": {
+    "chapter_title_in_text": "第2章 早期文明",
+    "chapter_date_range_in_text": "(公元前 7000—公元前 900)",
+    "book_title": "pending_source",
+    "author": "pending_source",
+    "publication_year": "pending_source",
+    "volume_or_part": "pending_source",
+    "isbn": "pending_source",
+    "page_numbers": "pending_source",
+    "language": "zh-CN，含英文专名、书名、书目条目与图注版权行",
+    "doc_id_year_basis": "2026 取自 MinerU 输出日期（图片 CDN 路径含 2026-12-01），不是出版年；出版年仍 pending_source",
+    "note": "文件名前缀 6 与 I 卷章节切分序号对应，已核实 E:/知识库/世界设计史/世界设计史I_章节切分/6第2章早期文明.pdf 存在；尾部数字 2127740409940889600 为 MinerU 批次标识，含义未在来源内说明，不做推断"
+  },
+  "fingerprint": {
+    "fingerprint_mode": "text_crlf_to_lf_v1",
+    "raw_sha256": "74f0d1a9b1307207751c8116a0ee5ec8e86ec09990cf4691c0293525c66d8496",
+    "canonical_sha256": "74f0d1a9b1307207751c8116a0ee5ec8e86ec09990cf4691c0293525c66d8496",
+    "raw_equals_canonical": true,
+    "has_crlf": false,
+    "has_bom": false,
+    "trailing_newline": false,
+    "byte_count": 55634,
+    "line_count_splitlines": 368,
+    "line_count_wc_l": 367,
+    "note": "wc -l=367 因末行无换行符；校验器与本工作流统一按 splitlines()=368 计"
+  },
+  "structure": {
+    "h1_count": 0,
+    "h2_count": 14,
+    "h2_with_bullet_prefix": 9,
+    "h2_without_bullet_prefix": 5,
+    "h2_headings": [
+      {
+        "line": 5,
+        "text": "## · 简介"
+      },
+      {
+        "line": 9,
+        "text": "## · 美索不达米亚"
+      },
+      {
+        "line": 93,
+        "text": "## ·腓尼基"
+      },
+      {
+        "line": 126,
+        "text": "## ·埃及"
+      },
+      {
+        "line": 167,
+        "text": "## · 爱琴海文明"
+      },
+      {
+        "line": 179,
+        "text": "## ·印度河流域文明"
+      },
+      {
+        "line": 212,
+        "text": "## ·中国"
+      },
+      {
+        "line": 264,
+        "text": "## 中国汉字"
+      },
+      {
+        "line": 268,
+        "text": "## · 其他早期文化"
+      },
+      {
+        "line": 286,
+        "text": "## · 参考文献"
+      },
+      {
+        "line": 288,
+        "text": "## 文献综述"
+      },
+      {
+        "line": 294,
+        "text": "## 著作"
+      },
+      {
+        "line": 338,
+        "text": "## 论文"
+      },
+      {
+        "line": 360,
+        "text": "## 网络资料"
+      }
+    ],
+    "image_asset_lines": [
+      17,
+      43,
+      67,
+      78,
+      108,
+      115,
+      158,
+      187,
+      202,
+      234,
+      256
+    ],
+    "image_asset_count": 11,
+    "figure_caption_lines": [
+      21,
+      46,
+      71,
+      82,
+      98,
+      119,
+      162,
+      191,
+      206,
+      238,
+      260
+    ],
+    "figure_caption_count": 11,
+    "rights_lines": [
+      22,
+      47,
+      75,
+      86,
+      99,
+      119,
+      165,
+      195,
+      207,
+      239,
+      261
+    ],
+    "rights_line_count": 11,
+    "rights_note": "L119 图注与版权信息同处一行；其余 10 处为独立版权行",
+    "bibliography_entry_lines": [
+      298,
+      304,
+      310,
+      316,
+      322,
+      328,
+      334,
+      342,
+      348,
+      354,
+      362,
+      366
+    ],
+    "bibliography_entry_continuation_lines": [
+      358,
+      364,
+      368
+    ],
+    "bibliography_entries": 12,
+    "bibliography_note": "著作 7 条 + 论文 3 条 + 网络资料 2 条；Beale 条目跨 L354/L358 被空行拆断；L364 与 L368 为重复/孤立的 accessed 括注行",
+    "heading_markdown_note": "9 个小节标题带「·」前缀，5 个不带（中国汉字/文献综述/著作/论文/网络资料）；其中『## 中国汉字』(L264) 夹在『## ·中国』(L212) 与『## · 其他早期文化』(L268) 之间，层级与归属需语义裁决，本登记按原文行如实记录，不重排。章标题『第2章 早期文明』是纯文本行而非 h1"
+  },
+  "quality_findings": [
+    {
+      "id": "QF-01",
+      "kind": "cross_page_sentence_break",
+      "lines": [
+        11,
+        41,
+        113,
+        171,
+        272
+      ],
+      "evidence": "L11 以『这一时期工』结束、L13 另起『归于「文明」概念下的生活方式…』；L41『由于要负责文字的记』被 L43 图片 + L46 图注切断，L49 才接『录，抄写员们…』；L113『而不仅仅是创造单一』被 L115 图片 + L119 图注切断，L122 才接『的物体或物体类型。』；L171『以埃及人或黎凡特人（Levantine）为原型创造』与 L173『的精细神兽图像。』断开；L272『可追溯至公元前』与 L274『4000 到公元前 1000 年』断开",
+      "impact": "5 处论述未闭合，不得当作完整陈述抽取为 semantic unit 或 claim；插图插入造成的断句与纯跨页断句形态不同，需分别登记",
+      "required_action": "needs_precise_source_file：回 PDF 原页核对跨页文本与插图位置",
+      "reconciliation": {
+        "status": "partially_reconciled",
+        "evidence_ref": "02-sources/2026-mineru-ch02-early-civilizations/pdf-reconciliation.json",
+        "finding_kind": "cross_column_text_loss",
+        "reclassified_kind": "layout_wrap_no_loss",
+        "gap": "5 处登记：仅 L11 为真实丢段（67 字符）；L41/L113/L171/L272 为图文混排、页脚、跨页导致的物理断句，文字完整",
+        "action_taken": "L11 已给出逐字补文；其余 4 处拼接句经零插入校验通过，不计为来源缺陷",
+        "chars_lost": 67,
+        "per_item": {
+          "L11": "真实丢段，已补文 67 字符",
+          "L41": "图 2.02 图版切断，无丢字",
+          "L113": "图 2.06 图版切断，无丢字",
+          "L171": "页脚切断 + 跨页，无丢字",
+          "L272": "页脚切断 + 跨页，无丢字"
+        }
+      }
+    },
+    {
+      "id": "QF-02",
+      "kind": "bibliography_line_break",
+      "lines": [
+        290,
+        292,
+        354,
+        358
+      ],
+      "evidence": "L290 文献综述末『…Development of』与 L292『Bronze Use』及右引号括注断开；L354『Beale, Thomas Wight, 「Bevelled Rim Bowls』与 L358『and Their Implications … (October 1978).』被空行拆为两条",
+      "impact": "同一书名/同一书目条目被拆行，消歧前不得当作两个对象，也不得静默合并",
+      "required_action": "needs_precise_source_file；按行如实登记，不合并改写 02-sources",
+      "reconciliation": {
+        "status": "reclassified",
+        "evidence_ref": "02-sources/2026-mineru-ch02-early-civilizations/pdf-reconciliation.json",
+        "finding_kind": "bibliography_line_break",
+        "reclassified_kind": "layout_wrap_no_loss",
+        "gap": "2 处书目断行：L290 同页跨栏、L354 跨页",
+        "action_taken": "两处均为西文书目条目被栏线/页脚切断，拼接后条目完整，不计为来源缺陷",
+        "chars_lost": 0,
+        "per_item": {
+          "L290": "同页跨栏，无丢字",
+          "L354": "跨页，无丢字"
+        }
+      }
+    },
+    {
+      "id": "QF-03",
+      "kind": "heading_level_inconsistency",
+      "lines": [
+        264,
+        288,
+        294,
+        338,
+        360
+      ],
+      "evidence": "14 个 h2 中 5 个不带「·」前缀；『## 中国汉字』(L264) 位于中国节 (L212) 与其他早期文化节 (L268) 之间，且与另外 4 个书目分节标题同级；『## ·腓尼基』『## ·埃及』『## ·印度河流域文明』『## ·中国』的「·」后无空格，与其他带空格标题不统一",
+      "impact": "标题层级与小节归属不能靠 markdown 级别推断；Map 阶段按原文行如实登记，不按语义重排",
+      "required_action": "由 Agent 语义阅读判定，本登记不裁决"
+    },
+    {
+      "id": "QF-04",
+      "kind": "external_image_assets",
+      "lines": [
+        17,
+        43,
+        67,
+        78,
+        108,
+        115,
+        158,
+        187,
+        202,
+        234,
+        256
+      ],
+      "evidence": "11 个图片均为 https://cdn-mineru.openxlab.org.cn/... 外链，本地无图片本体",
+      "impact": "图注与版权信息可登记，但图片内容未离线核验，不得升级为视觉证据",
+      "required_action": "image_assets_not_verified：待本地资产或原件核对",
+      "reconciliation": {
+        "status": "reconciled",
+        "evidence_ref": "02-sources/2026-mineru-ch02-early-civilizations/image-reconciliation.json",
+        "finding_kind": "external_image_assets",
+        "reclassified_kind": null,
+        "gap": "11 个外链图片，本地无本体；已全部取回并入库",
+        "action_taken": "11 张全部 HTTP 200 / image/jpeg 取回，存于 02-sources/2026-mineru-ch02-early-civilizations/external-assets/；11 张与 PDF 内嵌插图一一对应（MAD 6.78–33.07，次优 ≥47.29，无一对撞）",
+        "assets_verified": 11,
+        "assets_matched_to_pdf": 11,
+        "page_render_assets": 0
+      }
+    },
+    {
+      "id": "QF-05",
+      "kind": "caption_image_misalignment",
+      "lines": [
+        98,
+        108,
+        111,
+        113,
+        115,
+        119,
+        122
+      ],
+      "evidence": "图 2.05 图注在 L98，对应图片却在 L108，中间隔着 L102/L104 两段正文，且 L111 正文再次写『（图2.05）』；L119 图注『图 2.06』与版权信息同处一行；L113→L122 的正文被 L115 图片和 L119 图注切断",
+      "impact": "图注—图片—正文的对应关系不能按视觉相邻顺序猜测",
+      "required_action": "body_caption_link 由 semantic unit 显式记录；待 PDF 原件核对",
+      "reconciliation": {
+        "status": "reconciled",
+        "evidence_ref": "02-sources/2026-mineru-ch02-early-civilizations/image-reconciliation.json",
+        "finding_kind": "caption_image_misalignment",
+        "reclassified_kind": "layout_wrap_no_loss",
+        "gap": "图2.05 图注（L98）位于其图片（L108）之前 10 行；图2.06 图注与版权同行（L119）；L113→L122 正文被图片切断",
+        "action_taken": "按 PDF 坐标确定归属：图2.05→p7（图片下缘 y=569，图注 y=579）；图2.04→p6；图2.06 图注 y=377 与版权 y=389 拆为两段。L113→L122 属排版切断、文字完整，与 QF-01 的 L113 同源",
+        "caption_owner_resolved": [
+          "图2.04→p6",
+          "图2.05→p7",
+          "图2.06→p8"
+        ]
+      }
+    },
+    {
+      "id": "QF-06",
+      "kind": "caption_rights_interleaving",
+      "lines": [
+        22,
+        47,
+        75,
+        86,
+        99,
+        119,
+        165,
+        195,
+        207,
+        239,
+        261
+      ],
+      "evidence": "11 处版权行与 11 个图注、11 个外链图片交替出现；L22、L47 等为独立版权行，L119 与图注同行；L98 图注之后 L99 为独立版权行但图片在 L108",
+      "impact": "正文—图注—版权关联需按行跨度显式登记",
+      "required_action": "body_caption_link 由 semantic unit 显式记录",
+      "reconciliation": {
+        "status": "reconciled",
+        "evidence_ref": "02-sources/2026-mineru-ch02-early-civilizations/image-reconciliation.json",
+        "finding_kind": "caption_rights_interleaving",
+        "reclassified_kind": "layout_wrap_no_loss",
+        "gap": "11 条版权行与 11 条图注、11 个外链图片交替；L119 图注与版权同行",
+        "action_taken": "11 组图注—版权—图片已按 PDF 页码逐组配对（p2/p4/p5/p6/p7/p8/p11/p12/p13/p15/p17）；图注文本 11 条比对：7 条逐字一致、4 条差异经原图目视裁定，快照均正确",
+        "captions_checked": 11,
+        "captions_identical": 7
+      }
+    },
+    {
+      "id": "QF-07",
+      "kind": "duplicate_orphan_lines",
+      "lines": [
+        364,
+        368
+      ],
+      "evidence": "L362 的 Barbieri-Low 条目已含 URL，L364 另起一行『( accessed September 20, 2011 ) .』；L366 的 Stig-Sørensen 条目已含『(accessed October 3, 2011).』，L368 又重复一行『( accessed October 3, 2011 ).』",
+      "impact": "孤立/重复括注行不是独立知识陈述，且同一日期两种写法，消歧前不得静默统一或删除",
+      "required_action": "按行如实登记；由 Agent 语义裁决归属"
+    },
+    {
+      "id": "QF-08",
+      "kind": "transliteration_and_ocr_variant",
+      "lines": [
+        220,
+        222,
+        224,
+        284,
+        290,
+        316
+      ],
+      "evidence": "同一学者 Sarah Allan 在 L220/L222/L224 作『莎拉·艾兰』、L290 作『莎拉·艾伦』；同一书名在 L290 作『Furniture: A Consice History』、L316 作『Furniture: A Concise History』；L284 作『瓮棺（Umfield）文化』，英文形式未在来源内二次出现以核对",
+      "impact": "同一对象多种写法，消歧前不得静默统一，也不得据其中一条伪造规范化值",
+      "required_action": "记录为潜在重复/异文，交由语义裁决；Umfield 一项仅登记『来源内未二次出现』，不推断正确拼法"
+    }
+  ],
+  "cross_chapter_references": [
+    {
+      "line": 270,
+      "observed_quote": "正如第一章所提到的那样",
+      "target_chapter": "pending_semantic_adjudication",
+      "note": "原文显式回指『第一章』；本登记只记录该回指句存在，不推断所指具体段落、不建立 relation、不做跨章去重裁决"
+    }
+  ],
+  "supplement_pdf": {
+    "absolute_path": "E:/知识库/世界设计史/世界设计史I_章节切分/6第2章早期文明.pdf",
+    "exists": true,
+    "byte_count": 4704982,
+    "body_verified": false,
+    "note": "文件名前缀 6 与 MinerU 文件名前缀 6 对应；PDF 正文尚未核对，仅登记为可补齐路径，不改写 02-sources 快照"
+  },
+  "citation": "pending_source",
+  "citation_note": "书名、作者、出版年、页码均未知，不得伪造 Chicago 17th 条目；L298–L368 出现的是本书作者引用的他人著作，不是本书自身的出版信息。第 2 章虽给出 12 条较完整书目项，仍不能据此反推本书出版信息。",
+  "pending_source_fields": [
+    "book_title",
+    "author",
+    "publication_year",
+    "volume_or_part",
+    "isbn",
+    "page_numbers",
+    "citation",
+    "image_assets_local",
+    "Domain",
+    "Dimension",
+    "Theme",
+    "Topic",
+    "cross_chapter_reference_target"
+  ],
+  "boundary_note": "本登记只记录真实可核验事实与缺陷；不含任何知识元实例、claim、relation 或领域取值。",
+  "reconciliation_index": {
+    "checked_against": "PDF 原件（PyMuPDF block 模式提取 + 300dpi 区域渲染目视核验）",
+    "evidence_files": [
+      "02-sources/2026-mineru-ch02-early-civilizations/pdf-reconciliation.json"
+    ],
+    "covered_qf_ids": [
+      "QF-01",
+      "QF-02"
+    ],
+    "note": "原始 kind / evidence / impact / required_action 全部保留，未删改。reconciliation.status 取值：reconciled（已闭合）/ partially_reconciled（部分闭合）/ reclassified（重分类，原登记不成立）/ confirmed（确认，无需补文）。"
+  }
+}

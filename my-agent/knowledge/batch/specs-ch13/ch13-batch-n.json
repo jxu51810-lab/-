@@ -1,0 +1,619 @@
+{
+  "batch": "ch13-n",
+  "cards": [
+    {
+      "slug": "ellen-mazur-thomson",
+      "candidate_id": "ellen-mazur-thomson-person",
+      "type": "person",
+      "title": "艾伦·马祖尔·汤姆森",
+      "name_en": "Ellen Mazur Thomson",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L930",
+      "location": "第13章，`## · 职业平面设计`第一段",
+      "sentence_summary": "指出 19 世纪末商业画家受雇于五个行业。",
+      "description_zh": "如艾伦·马祖尔·汤姆森所说：19 世纪末，商业画家受雇于五个行业——印刷，书籍报刊出版，平版印刷和招贴，广告代理以及商业艺术工作室。",
+      "source_context": "其论点构成本节框架。",
+      "gaps": "源文未给生卒年与著作。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "指出 19 世纪末商业画家受雇的五个行业",
+          "span": "L930",
+          "claim": "源文给出论点。",
+          "scope": "source_claim",
+          "quote": "19世纪末，商业画家受雇于 五个行业：印刷，书籍报刊出版，平版印刷和招贴，广告代理以及商业艺术工作室"
+        }
+      ]
+    },
+    {
+      "slug": "fred-goudy",
+      "candidate_id": "fred-goudy-person",
+      "type": "person",
+      "title": "弗莱德·高迪",
+      "name_en": "Fred Goudy",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L930",
+      "location": "第13章，`## · 职业平面设计`第一至四段（另见 L939—L953；图 13.26）",
+      "sentence_summary": "（1865—1947）多产字体设计师，一生 122 种字体；卡美洛/魏乐志印刷所创办者；莫里斯式字体风格。",
+      "description_zh": "弗莱德·高迪（1865—1947年）：多产字体设计师，漫长设计生涯共创作 122 种字体；也是多才的商业艺术家和版画家。与罗杰斯一样受凯姆斯科特印刷所及英国私人印刷所影响（1890 年到芝加哥后在麦克勒格盖尔书店见到这些书）。1894 年与人合伙开办宣传册印刷所（后更名卡美洛印刷所），为《小伙子》排版一年，第一种字体即以卡美洛命名（1896 年卖给波士顿迪金森铸字厂）。1903 年设计魏乐志字体，与妻子贝莎共同掌管魏乐志印刷所；1890 年代为斯通印刷《小伙子》、为企业设计专属字体、为《尹兰德印刷》《美丽之家》设计封面。1900 年加盟弗兰克·霍姆斯插图学校教字体设计；1904 年迁欣厄姆再迁纽约；1908 年火灾后复兴魏乐志印刷所，主要以字体设计谋生。",
+      "source_context": "camelot-press、camelot-typeface、village-typeface、village-press、bertha-goudy 另卡；「高迪」源文作 Fred Goudy（通译 Goudy）照录。",
+      "gaps": "「与人合伙」的合伙人未具名。",
+      "confidence": "high",
+      "relations_note": "camelot-press、village-press 另卡（person→institution founded 语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1865—1947年",
+          "span": "L930",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "像弗莱德·高迪（Fred Goudy, 1865—1947年）和威尔·布拉德利（Will Bradley, 1868—1962年）一类的独立设计师们"
+        },
+        {
+          "name": "occupation",
+          "value": "字体设计师、商业艺术家、版画家、印刷商",
+          "span": "L939",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "高迪是一位多产的字体设计师"
+        },
+        {
+          "name": "major_contributions",
+          "value": "一生创作 122 种字体；创卡美洛与魏乐志字体；与人合伙创办宣传册印刷所（卡美洛）并与贝莎创建魏乐志印刷所",
+          "span": "L939",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "在漫长的设计生涯中，他一共创作了122种字体"
+        }
+      ]
+    },
+    {
+      "slug": "camelot-press",
+      "candidate_id": "camelot-press-institution",
+      "type": "institution",
+      "title": "卡美洛印刷所",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L939",
+      "location": "第13章，`## · 职业平面设计`第二段",
+      "sentence_summary": "高迪 1894 年与人合伙开办的宣传册印刷所更名而来；高迪为《小伙子》排版一年。",
+      "description_zh": "高迪 1894 年与人合伙开办了宣传册印刷所（目的为印刷广告宣传册），赫伯特·斯通给了他为《小伙子》杂志排版的差事；在公司更名为卡美洛印刷所之后，他做这个做了一年。",
+      "source_context": "「卡美洛」成为高迪第一种字体的名称（camelot-typeface 另卡）；前身宣传册印刷所无专名，登记于本卡。",
+      "gaps": "源文未给英文（Camelot Press 为通称不录）。",
+      "confidence": "high",
+      "relations_note": "fred-goudy、the-chap-book 复用 L 批卡（排版服务语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "functions",
+          "value": "宣传册印刷；为《小伙子》杂志排版（高迪操持一年）",
+          "span": "L939",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "1894年，他与人合伙开办了宣传册印刷所"
+        }
+      ]
+    },
+    {
+      "slug": "camelot-typeface",
+      "candidate_id": "camelot-typeface-work",
+      "type": "work",
+      "title": "卡美洛字体",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L939",
+      "location": "第13章，`## · 职业平面设计`第二段",
+      "sentence_summary": "高迪第一种字体，以卡美洛印刷所命名；1896 年卖给波士顿迪金森铸字厂。",
+      "description_zh": "卡美洛字体：高迪的第一种字体，他把「卡美洛」这个名称用在了自己的第一种字体上；1896 年将该字体卖给波士顿迪金森铸字厂。这是一种别样的字体，算不上魏乐志字体的前身。",
+      "source_context": "迪金森铸字厂一句提及不立卡，登记于本卡。",
+      "gaps": "源文未给英文。",
+      "confidence": "high",
+      "relations_note": "fred-goudy 另卡（person→work creation 语义，CC-01 不进内容层）；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "卡美洛（字体）",
+          "span": "L939",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "他把卡美洛这个名称用在了他的第一种字体上"
+        },
+        {
+          "name": "date",
+          "value": "1896 年卖给波士顿迪金森铸字厂",
+          "span": "L939",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1896年他将该字体卖给了波士顿迪金森铸字厂"
+        }
+      ]
+    },
+    {
+      "slug": "village-typeface",
+      "candidate_id": "village-typeface-work",
+      "type": "work",
+      "title": "魏乐志字体",
+      "name_en": "Village font",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L939",
+      "location": "第13章，`## · 职业平面设计`第二段",
+      "sentence_summary": "高迪 1903 年设计的字体；很大程度上归功于莫里斯的戈尔登字体；与魏乐志印刷所建立紧密相关。",
+      "description_zh": "魏乐志字体（Village font）：高迪 1903 年设计的字体，在很大程度上归功于莫里斯的戈尔登字体（复用 ch4 卡之莫里斯，戈尔登字体一句提及登记于本卡）；高迪设计魏乐志字体与魏乐志印刷所的建立紧密相关。",
+      "source_context": "「Village font」为源文英文（通称 Village type）照录。",
+      "gaps": "「戈尔登字体」英文未给。",
+      "confidence": "high",
+      "relations_note": "fred-goudy、village-press 另卡；william-morris 复用 ch4 卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "魏乐志（Village font）",
+          "span": "L939",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "算不上他在1903年设计的魏乐志字体（Village font）的前身"
+        },
+        {
+          "name": "date",
+          "value": "1903 年设计",
+          "span": "L939",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "算不上他在1903年设计的魏乐志字体（Village font）的前身"
+        },
+        {
+          "name": "technical_specification",
+          "value": "很大程度上归功于莫里斯的戈尔登字体",
+          "span": "L939",
+          "claim": "源文给出依据。",
+          "scope": "source_claim",
+          "quote": "而那种字体在很大程度上归功于莫里斯的戈尔登字体"
+        }
+      ]
+    },
+    {
+      "slug": "village-press",
+      "candidate_id": "village-press-institution",
+      "type": "institution",
+      "title": "魏乐志印刷所",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L939",
+      "location": "第13章，`## · 职业平面设计`第二、三段（另见 L945/L953）",
+      "sentence_summary": "高迪与妻子贝莎共同掌管的印刷所；1904 年迁欣厄姆再迁纽约；1908 年火灾毁后复兴。",
+      "description_zh": "魏乐志印刷所：高迪设计魏乐志字体与其建立紧密相关；他与妻子贝莎共同掌管，贝莎一直充当合作伙伴。1904 年读到波士顿工艺美术社团杂志《手工艺》上「魏乐志手工艺」一文后，出于对工艺美术理想的信仰迁至马萨诸塞州欣厄姆；因无法生存又迁至工作机会更多的纽约。1908 年火灾毁掉魏乐志印刷，夫妇继续事业并使之复兴。",
+      "source_context": "bertha-goudy 另卡；《手工艺》杂志（ch12 the-craftsman 复用语境）一句提及不立卡。",
+      "gaps": "源文未给英文（Village Press 为通称不录）。",
+      "confidence": "high",
+      "relations_note": "fred-goudy、bertha-goudy 另卡（person→institution founded 语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "functions",
+          "value": "高迪夫妇共同掌管的印刷所；出版书籍均使用高迪的魏乐志字体",
+          "span": "L939",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "高迪设计魏乐志字体与魏乐志印刷所的建立是紧密相关的"
+        },
+        {
+          "name": "historical_context",
+          "value": "1904 年迁欣厄姆、再迁纽约；1908 年火灾后复兴",
+          "span": "L945",
+          "claim": "源文给出演变。",
+          "scope": "source_claim",
+          "quote": "他们对工艺美术理想的信仰引领他们将魏乐志印刷所迁至马萨诸塞州的欣厄姆"
+        }
+      ]
+    },
+    {
+      "slug": "bertha-goudy",
+      "candidate_id": "bertha-goudy-person",
+      "type": "person",
+      "title": "贝莎·高迪",
+      "name_en": "Bertha",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L939",
+      "location": "第13章，`## · 职业平面设计`第二段（图 13.26）",
+      "sentence_summary": "（1869—1935）高迪之妻兼合作伙伴；专攻排版，几乎印刷所所有书籍都用魏乐志字体；也做书籍装订。",
+      "description_zh": "贝莎（1869—1935年）：高迪之妻，在其共同事业中一直充当合作伙伴；专攻排版，几乎在印刷所出版的所有书籍中使用高迪的魏乐志字体。像艾伦·盖茨·斯塔尔一样也做书籍装订，但更喜欢排版；倾向于洁净平正的版面（图 13.26）。威尔·兰塞姆评论她「从一开始，她就表现出一种页面构图的天赋」。",
+      "source_context": "威尔·兰塞姆一句提及（含评论）不立卡，登记于本卡；en 源文只给「Bertha」。",
+      "gaps": "姓（Goudy）源文未明示，仅以贝莎行文。",
+      "confidence": "high",
+      "relations_note": "village-press、fred-goudy 另卡（kinship 夫妻 + partnership 语义）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1869—1935年",
+          "span": "L939",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "他与妻子贝莎（Bertha, 1869—1935年）共同掌管这家企业"
+        },
+        {
+          "name": "occupation",
+          "value": "排版师、书籍装订者（魏乐志印刷所合作者）",
+          "span": "L939",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "贝莎专攻排版，几乎在印刷所出版的所有书籍中，她都使用高迪的魏乐志字体"
+        }
+      ]
+    },
+    {
+      "slug": "inland-printer",
+      "candidate_id": "inland-printer-publication",
+      "type": "publication",
+      "title": "尹兰德印刷",
+      "name_en": "Inland Printer",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L943",
+      "location": "第13章，`## · 职业平面设计`第三段（另见 L957）",
+      "sentence_summary": "印刷业期刊；1894 年邀布拉德利设计永久性封面，后每月更换，1894—1896 年印了 12 套封面。",
+      "description_zh": "《尹兰德印刷》(Inland Printer)：印刷业期刊；高迪曾为其设计封面。1894 年邀请布拉德利设计永久性封面，布拉德利说服出版商每月更换封面——1894 至 1896 年之间印刷了他设计的 12 套封面。",
+      "source_context": "「尹兰德」译名照录（通译 Inland）。",
+      "gaps": "出版信息未给。",
+      "confidence": "high",
+      "relations_note": "will-bradley 复用 F 批卡、bradley-typeface 另卡（commission 语义，候选边，inferred_attributive）；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《尹兰德印刷》(Inland Printer)",
+          "span": "L943",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "为《尹兰德印刷》（Inland Printer）和《美丽之家》（House Beautiful）设计封面"
+        },
+        {
+          "name": "contents",
+          "value": "印刷业期刊；1894—1896 年刊布拉德利 12 套封面",
+          "span": "L957",
+          "claim": "源文给出特色。",
+          "scope": "source_claim",
+          "quote": "这使得该杂志在1894至1896年之间印刷了他设计的12套封面"
+        }
+      ]
+    },
+    {
+      "slug": "frank-holmes-school",
+      "candidate_id": "frank-holmes-school-institution",
+      "type": "institution",
+      "title": "弗兰克·霍姆斯插图学校",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L943",
+      "location": "第13章，`## · 职业平面设计`第三段",
+      "sentence_summary": "高迪 1900 年加盟的插图学校（任字体设计教师）；学生有威金斯、库珀。",
+      "description_zh": "弗兰克·霍姆斯插图学校：1900 年高迪作为字体设计教师加盟；他在那儿遇到了有才华的学生 W.A.威金斯（W.A.Dwiggins）和奥斯瓦尔德·库珀（Oswald Cooper），他们后来都以高迪为榜样，成为优秀的排字师、字体设计师和排版艺术家。",
+      "source_context": "w-a-dwiggins、oswald-cooper 另卡。",
+      "gaps": "源文未给英文校名。",
+      "confidence": "high",
+      "relations_note": "fred-goudy 另卡（employment 语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "functions",
+          "value": "插图学校；高迪 1900 年任字体设计教师",
+          "span": "L943",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "在1900年，他作为字体设计教师加盟弗兰克·霍姆斯插图学校"
+        }
+      ]
+    },
+    {
+      "slug": "w-a-dwiggins",
+      "candidate_id": "w-a-dwiggins-person",
+      "type": "person",
+      "title": "W.A.威金斯",
+      "name_en": "W.A.Dwiggins",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L943",
+      "location": "第13章，`## · 职业平面设计`第三段",
+      "sentence_summary": "高迪在弗兰克·霍姆斯插图学校的学生；后来成为优秀的排字师、字体设计师和排版艺术家。",
+      "description_zh": "W.A.威金斯（W.A.Dwiggins）：高迪在弗兰克·霍姆斯插图学校遇到的有才华的学生之一，后来以高迪为榜样，成为优秀的排字师、字体设计师和排版艺术家。",
+      "source_context": "英文名「W.A.Dwiggins」连写照录。",
+      "gaps": "名未全拼，生卒年未给。",
+      "confidence": "high",
+      "relations_note": "fred-goudy 另卡（mentorship 语义，候选边）；不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "以高迪为榜样成为优秀的排字师、字体设计师和排版艺术家",
+          "span": "L943",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "他们后来都以高迪为榜样，成为优秀的排字师，字体设计师和排版艺术家"
+        }
+      ]
+    },
+    {
+      "slug": "oswald-cooper",
+      "candidate_id": "oswald-cooper-person",
+      "type": "person",
+      "title": "奥斯瓦尔德·库珀",
+      "name_en": "Oswald Cooper",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L943",
+      "location": "第13章，`## · 职业平面设计`第三段",
+      "sentence_summary": "高迪的学生；后来成为优秀的排字师、字体设计师和排版艺术家。",
+      "description_zh": "奥斯瓦尔德·库珀（Oswald Cooper）：高迪在弗兰克·霍姆斯插图学校遇到的有才华的学生之一，后来以高迪为榜样，成为优秀的排字师、字体设计师和排版艺术家。",
+      "source_context": "frank-holmes-school 另卡。",
+      "gaps": "生卒年未给。",
+      "confidence": "high",
+      "relations_note": "fred-goudy 另卡（mentorship 语义，候选边）；不建边。",
+      "fields": [
+        {
+          "name": "major_contributions",
+          "value": "以高迪为榜样成为优秀的排字师、字体设计师和排版艺术家",
+          "span": "L943",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "他们后来都以高迪为榜样，成为优秀的排字师，字体设计师和排版艺术家"
+        }
+      ]
+    },
+    {
+      "slug": "lakeside-press",
+      "candidate_id": "lakeside-press-institution",
+      "type": "institution",
+      "title": "湖畔印刷所",
+      "name_en": "Lakeside Press",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L932",
+      "location": "第13章，`## · 职业平面设计`第二段",
+      "sentence_summary": "支撑 1890 年代芝加哥活跃设计群体的主要印刷需求方之一。",
+      "description_zh": "湖畔印刷所（Lakeside Press）：1890 年代早期芝加哥活跃设计群体的支撑因素之一——一些主要印刷上的需求来源。",
+      "source_context": "与小型出版商（斯通和金博尔）、工艺美术兴趣、商贸文化并提。",
+      "gaps": "创办信息未给。",
+      "confidence": "high",
+      "relations_note": "stone-and-kimball 复用 L 批卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "湖畔印刷所",
+          "span": "L932",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "得益于一些主要的印刷上的需求，如湖畔印刷所（Lakeside Press）"
+        }
+      ]
+    },
+    {
+      "slug": "bradley-typeface",
+      "candidate_id": "bradley-typeface-work",
+      "type": "work",
+      "title": "布拉德利体",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L957",
+      "location": "第13章，`## · 职业平面设计`第五段（图 13.27）",
+      "sentence_summary": "布拉德利为《尹兰德印刷》1894 年 12 月封面设计的字体；美国铸字厂买下专利并以布拉德利体发行。",
+      "description_zh": "布拉德利体：布拉德利 1894 年 12 月《尹兰德印刷》封面上的字体——启示一半来自女性面孔、一半来自德国黑体字。一直在搜寻新字体创意的美国铸字厂买下其字体专利权，并以布拉德利体为名发行（图 13.27：选自《印刷字体样本》的布拉德利字体，美国字体创建者，1897 年）。",
+      "source_context": "「美国铸字厂」与图注「美国字体创建者（公司）」两称谓并列照录（疑同指 American Type Founders，不取舍）。",
+      "gaps": "「德国黑体字」未给英文。",
+      "confidence": "high",
+      "relations_note": "will-bradley 复用 F 批卡、inland-printer 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "布拉德利体",
+          "span": "L957",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "并以布拉德利体为名发行这种字体"
+        },
+        {
+          "name": "date",
+          "value": "1894 年 12 月（封面字体）；1897 年（字体样本图注）",
+          "span": "L950",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "图 13.27: 威尔·布拉德利，选自《印刷字体样本》的布拉德利字体，美国字体创建者，1897 年。"
+        },
+        {
+          "name": "technical_specification",
+          "value": "启示一半来自女性面孔、一半来自德国黑体字；与封面比亚兹莱式女性结合",
+          "span": "L957",
+          "claim": "源文给出设计。",
+          "scope": "source_claim",
+          "quote": "而这种字体的启示一半来自女性面孔，一半来自德国黑体字"
+        }
+      ]
+    },
+    {
+      "slug": "the-twins-poster",
+      "candidate_id": "the-twins-poster-work",
+      "type": "work",
+      "title": "「双妹」招贴",
+      "name_en": "The Twins",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L959",
+      "location": "第13章，`## · 职业平面设计`第六段（彩图 49）",
+      "sentence_summary": "布拉德利为斯通和金博尔《小伙子》系列招贴之一：曲线飞扬的两名女性，布拉德利称「双妹」。",
+      "description_zh": "布拉德利从斯通和金博尔接到的一系列宣传《小伙子》杂志的招贴：主题富于变化，有曲线飞扬的两名女性——布拉德利称其为「双妹」（The Twins）——也有黑白相间的飞马。每幅招贴画不同字样并与画面融为一体；插图与字体珠联璧合、视觉重量均等（同系列含为汤姆·霍尔小说《心若号角》(Hearts Are Trumps) 做的广告，彩图 49）。",
+      "source_context": "汤姆·霍尔及《心若号角》一句提及不立卡，登记于本卡；stone-and-kimball、the-chap-book 复用 L 批卡。",
+      "gaps": "「双妹」招贴无单幅正式标题，以系列与专名并记。",
+      "confidence": "high",
+      "relations_note": "will-bradley 复用 F 批卡、stone-and-kimball 复用 L 批卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "「双妹」（The Twins，系列招贴）",
+          "span": "L959",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "布拉德利称其为“双妹”（The Twins）"
+        },
+        {
+          "name": "academic_significance",
+          "value": "插图与字体珠联璧合、两者视觉重量均等，在同行中独树一帜",
+          "span": "L959",
+          "claim": "源文给出评价。",
+          "scope": "source_claim",
+          "quote": "他给予两者均等的视觉重量，以优美的描线平衡了大体积的字样"
+        }
+      ]
+    },
+    {
+      "slug": "wayside-press",
+      "candidate_id": "wayside-press-institution",
+      "type": "institution",
+      "title": "韦赛德印刷所",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L961",
+      "location": "第13章，`## · 职业平面设计`第七段",
+      "sentence_summary": "布拉德利 1895 年（离开芝加哥一年后）在斯普林菲尔德创立；1898 年财政困境。",
+      "description_zh": "韦赛德印刷所：布拉德利 1894 年离开芝加哥前往马萨诸塞州斯普林菲尔德，一年以后创立——或许受威廉·莫里斯的凯姆斯科特印刷所的启发。主要出版物为文学和艺术期刊《布拉德利：他的书》；1898 年陷入财政困境，布拉德利由此进入纽约艺术指导和设计师生涯的新阶段。",
+      "source_context": "kelmscott-press、william-morris 复用 ch4 卡；bradley-his-book 另卡。",
+      "gaps": "源文未给英文（Wayside Press 为通称不录）；「创立」处无空格、「财政困境」处「印 刷所」空格，照录。",
+      "confidence": "high",
+      "relations_note": "bradley-his-book 另卡（person→institution founded 语义，谓词缺口）；不建边。",
+      "fields": [
+        {
+          "name": "founding_year",
+          "value": "1895 年（离开芝加哥一年后，斯普林菲尔德）",
+          "span": "L961",
+          "claim": "源文给出相对时间与地点。",
+          "scope": "basic_fact",
+          "quote": "一年以后，他创立了韦赛德印刷所，这或许是受了威廉·莫里斯的凯姆斯科特印刷所的启发"
+        },
+        {
+          "name": "historical_context",
+          "value": "1898 年财政困境；布拉德利转入纽约更商业化的艺术指导与设计师生涯",
+          "span": "L961",
+          "claim": "源文给出演变。",
+          "scope": "source_claim",
+          "quote": "1898年，韦赛德印 刷所处于财政困境"
+        }
+      ]
+    },
+    {
+      "slug": "bradley-his-book",
+      "candidate_id": "bradley-his-book-publication",
+      "type": "publication",
+      "title": "布拉德利：他的书",
+      "name_en": "Bradley: His Book",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L961",
+      "location": "第13章，`## · 职业平面设计`第七段",
+      "sentence_summary": "韦赛德印刷所主要出版物（文学和艺术期刊）；布拉德利身兼编辑、设计、插图，有时撰文。",
+      "description_zh": "《布拉德利：他的书》(Bradley: His Book)：韦赛德印刷所主要的出版物（文学和艺术期刊）；布拉德利为这本刊物做了一切——编辑、设计、插图，有时甚至会为其撰文。",
+      "source_context": "wayside-press 复用（本章另卡）。",
+      "gaps": "刊期未给。",
+      "confidence": "high",
+      "relations_note": "wayside-press、will-bradley 复用 F 批卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《布拉德利：他的书》(Bradley: His Book)",
+          "span": "L961",
+          "claim": "源文刊名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "印刷所主要的出版物是文学和艺术期刊《布拉德利：他的书》(Bradley: His Book)"
+        },
+        {
+          "name": "publication_type",
+          "value": "文学和艺术期刊",
+          "span": "L961",
+          "claim": "源文给出类型。",
+          "scope": "basic_fact",
+          "quote": "印刷所主要的出版物是文学和艺术期刊《布拉德利：他的书》(Bradley: His Book)"
+        },
+        {
+          "name": "contents",
+          "value": "布拉德利身兼编辑、设计、插图，有时撰文",
+          "span": "L961",
+          "claim": "源文给出特色。",
+          "scope": "source_claim",
+          "quote": "布拉德利为这本刊物做了一切：编辑、设计、插图，有时甚至会为其撰文"
+        }
+      ]
+    },
+    {
+      "slug": "strathmore-sample-book",
+      "candidate_id": "strathmore-sample-book-work",
+      "type": "work",
+      "title": "斯特拉斯莫尔纸业样书",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L961",
+      "location": "第13章，`## · 职业平面设计`第七段",
+      "sentence_summary": "布拉德利为斯特拉斯莫尔纸业有限公司设计的样书；回到北美殖民地样式（卡斯隆字体+早期小册子装饰）。",
+      "description_zh": "布拉德利在马萨诸塞时为斯特拉斯莫尔纸业有限公司设计的一本样书：回到北美殖民地样式——选用卡斯隆字体（复用 ch7 卡）以及早期的小册子装饰（他以前在波士顿公立图书馆的殖民地印刷收藏中研习过这种风格）。",
+      "source_context": "波士顿公立图书馆一句提及不立卡，登记于本卡；caslon-type 复用 ch7 卡。",
+      "gaps": "样书年份未给。",
+      "confidence": "high",
+      "relations_note": "will-bradley 复用 F 批卡；caslon-type 复用 ch7 卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "斯特拉斯莫尔纸业样书（源文无正式标题）",
+          "span": "L961",
+          "claim": "以委托方与性质指称。",
+          "scope": "entity_identity_only",
+          "quote": "他为斯特拉斯莫尔纸业有限公司设计了一本样书"
+        },
+        {
+          "name": "technical_specification",
+          "value": "选用卡斯隆字体与早期小册子装饰；北美殖民地样式",
+          "span": "L961",
+          "claim": "源文给出风格。",
+          "scope": "source_claim",
+          "quote": "这本书选用了卡斯隆字体以及早期的小册子装饰"
+        }
+      ]
+    },
+    {
+      "slug": "american-chap-books",
+      "candidate_id": "american-chap-books-publication",
+      "type": "publication",
+      "title": "美国小册子",
+      "name_en": "American Chap Books",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L961",
+      "location": "第13章，`## · 职业平面设计`第七段",
+      "sentence_summary": "布拉德利为美国字体创建者公司设计的系列，展示其字体、装饰与插图。",
+      "description_zh": "《美国小册子》(American Chap Books)：布拉德利为美国字体创建者公司设计的一系列书，为展示他为其设计的字体、装饰以及插图；体现他仍对北美殖民地样式的兴趣。",
+      "source_context": "「美国字体创建者公司」与 L957「美国铸字厂」两称谓照录。",
+      "gaps": "出版年份未给。",
+      "confidence": "high",
+      "relations_note": "will-bradley 复用 F 批卡（commission 语义，候选边，inferred_attributive）；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《美国小册子》(American Chap Books)",
+          "span": "L961",
+          "claim": "源文书名与英文。",
+          "scope": "entity_identity_only",
+          "quote": "这体现在他为美国字体创建者公司设计的一系列《美国小册子》（American Chap Books）上"
+        },
+        {
+          "name": "contents",
+          "value": "展示布拉德利设计的字体、装饰与插图；北美殖民地样式",
+          "span": "L961",
+          "claim": "源文给出特色。",
+          "scope": "source_claim",
+          "quote": "这套书正是为了展示他为其设计的字体、装饰以及插图"
+        }
+      ]
+    }
+  ]
+}

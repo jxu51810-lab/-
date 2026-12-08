@@ -1,0 +1,150 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch1/full.md",
+  "source_sha256": "8256B655BFAEACC66F72B4C054F89B8C3E2EFDD7DC990745335432585AB54EB9",
+  "source_line_count": 145,
+  "note": "第 13 章：10 类共 7 张卡（term 7）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [],
+  "candidates": [
+    {
+      "id": "ch1-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 6,
+          "line_end": 8,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 1 章「简介」小节（源文 L6）。（来源：L6—L8；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch1-section-01.md"
+    },
+    {
+      "id": "ch1-section-02-term",
+      "label": "语言的发端",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·语言的发端",
+          "line_start": 20,
+          "line_end": 22,
+          "anchor": "## ·语言的发端"
+        }
+      ],
+      "decision_note": "第 1 章「语言的发端」小节（源文 L20）。（来源：L20—L22；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch1-section-02.md"
+    },
+    {
+      "id": "ch1-section-03-term",
+      "label": "石器时代的迁徙",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 石器时代的迁徙",
+          "line_start": 28,
+          "line_end": 30,
+          "anchor": "## · 石器时代的迁徙"
+        }
+      ],
+      "decision_note": "第 1 章「石器时代的迁徙」小节（源文 L28）。（来源：L28—L30；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch1-section-03.md"
+    },
+    {
+      "id": "ch1-section-04-term",
+      "label": "最早的工具",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 最早的工具",
+          "line_start": 34,
+          "line_end": 36,
+          "anchor": "## · 最早的工具"
+        }
+      ],
+      "decision_note": "第 1 章「最早的工具」小节（源文 L34）。（来源：L34—L36；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch1-section-04.md"
+    },
+    {
+      "id": "ch1-section-05-term",
+      "label": "洞穴和岩石绘画",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·洞穴和岩石绘画",
+          "line_start": 112,
+          "line_end": 114,
+          "anchor": "## ·洞穴和岩石绘画"
+        }
+      ],
+      "decision_note": "第 1 章「洞穴和岩石绘画」小节（源文 L112）。（来源：L112—L114；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch1-section-05.md"
+    },
+    {
+      "id": "ch1-section-06-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 122,
+          "line_end": 122,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 1 章「参考文献」小节（源文 L122）。（来源：L122—L122；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch1-section-06.md"
+    },
+    {
+      "id": "ch1-section-07-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 124,
+          "line_end": 126,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 1 章「文献综述」小节（源文 L124）。（来源：L124—L126；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch1-section-07.md"
+    }
+  ]
+}

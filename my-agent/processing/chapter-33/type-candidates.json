@@ -1,0 +1,488 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch33/full.md",
+  "source_sha256": "45D96ECEADA64C504F978782E8E1868356B9CD2D3C0C5F31ED5F890017BD81C4",
+  "source_line_count": 1090,
+  "note": "第 13 章：10 类共 24 张卡（term 24）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [],
+  "candidates": [
+    {
+      "id": "ch33-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 6,
+          "line_end": 8,
+          "anchor": "## · 简介"
+        }
+      ],
+      "decision_note": "第 33 章「简介」小节（源文 L6）。（来源：L6—L8；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-01.md"
+    },
+    {
+      "id": "ch33-section-02-term",
+      "label": "东非与西非：从手工业到制造业",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·东非与西非：从手工业到制造业",
+          "line_start": 36,
+          "line_end": 36,
+          "anchor": "## ·东非与西非：从手工业到制造业"
+        }
+      ],
+      "decision_note": "第 33 章「东非与西非：从手工业到制造业」小节（源文 L36）。（来源：L36—L36；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-02.md"
+    },
+    {
+      "id": "ch33-section-03-term",
+      "label": "手工业的实践",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工业的实践",
+          "line_start": 38,
+          "line_end": 40,
+          "anchor": "## 手工业的实践"
+        }
+      ],
+      "decision_note": "第 33 章「手工业的实践」小节（源文 L38）。（来源：L38—L40；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-03.md"
+    },
+    {
+      "id": "ch33-section-04-term",
+      "label": "手工艺学校",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺学校",
+          "line_start": 91,
+          "line_end": 93,
+          "anchor": "## 手工艺学校"
+        }
+      ],
+      "decision_note": "第 33 章「手工艺学校」小节（源文 L91）。（来源：L91—L93；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-04.md"
+    },
+    {
+      "id": "ch33-section-05-term",
+      "label": "制造业的努力",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 制造业的努力",
+          "line_start": 121,
+          "line_end": 123,
+          "anchor": "## 制造业的努力"
+        }
+      ],
+      "decision_note": "第 33 章「制造业的努力」小节（源文 L121）。（来源：L121—L123；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-05.md"
+    },
+    {
+      "id": "ch33-section-06-term",
+      "label": "法属北非：工艺品和商业",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 法属北非：工艺品和商业",
+          "line_start": 155,
+          "line_end": 157,
+          "anchor": "## · 法属北非：工艺品和商业"
+        }
+      ],
+      "decision_note": "第 33 章「法属北非：工艺品和商业」小节（源文 L155）。（来源：L155—L157；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-06.md"
+    },
+    {
+      "id": "ch33-section-07-term",
+      "label": "意大利属北非：殖民者和殖民化",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·意大利属北非：殖民者和殖民化",
+          "line_start": 191,
+          "line_end": 193,
+          "anchor": "## ·意大利属北非：殖民者和殖民化"
+        }
+      ],
+      "decision_note": "第 33 章「意大利属北非：殖民者和殖民化」小节（源文 L191）。（来源：L191—L193；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-07.md"
+    },
+    {
+      "id": "ch33-section-08-term",
+      "label": "南非",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 704 · 南非",
+          "line_start": 242,
+          "line_end": 244,
+          "anchor": "## 704 · 南非"
+        }
+      ],
+      "decision_note": "第 33 章「南非」小节（源文 L242）。（来源：L242—L244；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-08.md"
+    },
+    {
+      "id": "ch33-section-09-term",
+      "label": "脚本和音节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 脚本和音节",
+          "line_start": 305,
+          "line_end": 307,
+          "anchor": "## 脚本和音节"
+        }
+      ],
+      "decision_note": "第 33 章「脚本和音节」小节（源文 L305）。（来源：L305—L307；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-09.md"
+    },
+    {
+      "id": "ch33-section-10-term",
+      "label": "报纸和杂志",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 报纸和杂志",
+          "line_start": 341,
+          "line_end": 343,
+          "anchor": "## 报纸和杂志"
+        }
+      ],
+      "decision_note": "第 33 章「报纸和杂志」小节（源文 L341）。（来源：L341—L343；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-10.md"
+    },
+    {
+      "id": "ch33-section-11-term",
+      "label": "广告、标志和包装",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 广告、标志和包装",
+          "line_start": 371,
+          "line_end": 373,
+          "anchor": "## 广告、标志和包装"
+        }
+      ],
+      "decision_note": "第 33 章「广告、标志和包装」小节（源文 L371）。（来源：L371—L373；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-11.md"
+    },
+    {
+      "id": "ch33-section-12-term",
+      "label": "旅游图形",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 旅游图形",
+          "line_start": 387,
+          "line_end": 389,
+          "anchor": "## 旅游图形"
+        }
+      ],
+      "decision_note": "第 33 章「旅游图形」小节（源文 L387）。（来源：L387—L389；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-12.md"
+    },
+    {
+      "id": "ch33-section-13-term",
+      "label": "欧洲广告中的非洲人形象",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 欧洲广告中的非洲人形象",
+          "line_start": 445,
+          "line_end": 447,
+          "anchor": "## 欧洲广告中的非洲人形象"
+        }
+      ],
+      "decision_note": "第 33 章「欧洲广告中的非洲人形象」小节（源文 L445）。（来源：L445—L447；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-13.md"
+    },
+    {
+      "id": "ch33-section-14-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 467,
+          "line_end": 467,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 33 章「参考文献」小节（源文 L467）。（来源：L467—L467；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-14.md"
+    },
+    {
+      "id": "ch33-section-15-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 469,
+          "line_end": 471,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 33 章「文献综述」小节（源文 L469）。（来源：L469—L471；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-15.md"
+    },
+    {
+      "id": "ch33-section-16-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 485,
+          "line_end": 485,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 33 章「著作」小节（源文 L485）。（来源：L485—L485；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-16.md"
+    },
+    {
+      "id": "ch33-section-17-term",
+      "label": "综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 综述",
+          "line_start": 487,
+          "line_end": 491,
+          "anchor": "## 综述"
+        }
+      ],
+      "decision_note": "第 33 章「综述」小节（源文 L487）。（来源：L487—L491；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-17.md"
+    },
+    {
+      "id": "ch33-section-18-term",
+      "label": "英属非洲",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 英属非洲",
+          "line_start": 732,
+          "line_end": 736,
+          "anchor": "## 英属非洲"
+        }
+      ],
+      "decision_note": "第 33 章「英属非洲」小节（源文 L732）。（来源：L732—L736；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-18.md"
+    },
+    {
+      "id": "ch33-section-19-term",
+      "label": "法属非洲",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 法属非洲",
+          "line_start": 835,
+          "line_end": 839,
+          "anchor": "## 法属非洲"
+        }
+      ],
+      "decision_note": "第 33 章「法属非洲」小节（源文 L835）。（来源：L835—L839；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-19.md"
+    },
+    {
+      "id": "ch33-section-20-term",
+      "label": "意大利属非洲",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利属非洲",
+          "line_start": 885,
+          "line_end": 889,
+          "anchor": "## 意大利属非洲"
+        }
+      ],
+      "decision_note": "第 33 章「意大利属非洲」小节（源文 L885）。（来源：L885—L889；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-20.md"
+    },
+    {
+      "id": "ch33-section-21-term",
+      "label": "葡萄牙属非洲",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 葡萄牙属非洲",
+          "line_start": 936,
+          "line_end": 940,
+          "anchor": "## 葡萄牙属非洲"
+        }
+      ],
+      "decision_note": "第 33 章「葡萄牙属非洲」小节（源文 L936）。（来源：L936—L940；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-21.md"
+    },
+    {
+      "id": "ch33-section-22-term",
+      "label": "南非",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 南非",
+          "line_start": 944,
+          "line_end": 948,
+          "anchor": "## 南非"
+        }
+      ],
+      "decision_note": "第 33 章「南非」小节（源文 L944）。（来源：L944—L948；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-22.md"
+    },
+    {
+      "id": "ch33-section-23-term",
+      "label": "著作章节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 988,
+          "line_end": 990,
+          "anchor": "## 著作章节"
+        }
+      ],
+      "decision_note": "第 33 章「著作章节」小节（源文 L988）。（来源：L988—L990；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-23.md"
+    },
+    {
+      "id": "ch33-section-24-term",
+      "label": "文章",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文章",
+          "line_start": 1012,
+          "line_end": 1016,
+          "anchor": "## 文章"
+        }
+      ],
+      "decision_note": "第 33 章「文章」小节（源文 L1012）。（来源：L1012—L1016；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch33-section-24.md"
+    }
+  ]
+}

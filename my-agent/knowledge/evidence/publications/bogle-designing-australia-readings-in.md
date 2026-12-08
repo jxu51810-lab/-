@@ -1,0 +1,9 @@
+# 证据表：Designing Australia: Readings in the History of Design
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-bogle-designing-australia-readings-in-001 | units/publications/bogle-designing-australia-readings-in | title_original | world-design-history-ch14 | L542 | Bogle, Michael, ed. Designing Australia: Readings in the History of Design. Annandale, NSW: Pluto Press Australia, 2002. | bibliographic_fact | book_world-design-history | — |
+| evd-bogle-designing-australia-readings-in-002 | units/publications/bogle-designing-australia-readings-in | publication_type | world-design-history-ch14 | L542 | Bogle, Michael, ed. Designing Australia: Readings in the History of Design. Annandale, NSW: Pluto Press Australia, 2002. | entity_identity_only | book_world-design-history | — |
+| evd-bogle-designing-australia-readings-in-003 | units/publications/bogle-designing-australia-readings-in | chicago_citation | world-design-history-ch14 | L542 | Bogle, Michael, ed. Designing Australia: Readings in the History of Design. Annandale, NSW: Pluto Press Australia, 2002. | bibliographic_fact | book_world-design-history | — |
+| evd-bogle-designing-australia-readings-in-004 | units/publications/bogle-designing-australia-readings-in | bibliographic_boundary | world-design-history-ch14 | L542 | Bogle, Michael, ed. Designing Australia: Readings in the History of Design. Annandale, NSW: Pluto Press Australia, 2002. | entity_identity_only | book_world-design-history | — |
+| evd-bogle-designing-australia-readings-in-005 | units/publications/bogle-designing-australia-readings-in | publisher | world-design-history-ch14 | L542 | Bogle, Michael, ed. Designing Australia: Readings in the History of Design. Annandale, NSW: Pluto Press Australia, 2002. | bibliographic_fact | book_world-design-history | — |

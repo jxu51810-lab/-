@@ -1,0 +1,1421 @@
+{
+  "batch": "ch13-b",
+  "cards": [
+    {
+      "slug": "new-york-crystal-palace-exhibition",
+      "candidate_id": "new-york-crystal-palace-exhibition-event",
+      "type": "event",
+      "title": "纽约水晶宫博览会",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L50",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`开头",
+      "sentence_summary": "追随伦敦水晶宫博览会，美国在纽约建起了自己的样板；英国派惠特沃斯与瓦利斯两位观察员评估美国技术与设计水准。",
+      "description_zh": "追随伦敦水晶宫博览会的脚步，美国急匆匆地在纽约建起了自己的样板。这个展览引起英国政府的注意，他们派了两位观察员——约瑟夫·惠特沃斯与乔治·瓦利斯——前来评估美国的技术和设计水准。",
+      "source_context": "两人的报告构成源文对本章美国制造业与品位判断的核心材料。",
+      "gaps": "源文未给该展年份与正式名称（英文未给）；「纽约水晶宫」为叙述用语。",
+      "confidence": "high",
+      "relations_note": "观察员 joseph-whitworth、george-wallis 另卡；伦敦 crystal-palace-exhibition-1851 为 ch9 卡复用；不建边。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "纽约水晶宫（博览会）",
+          "span": "L52",
+          "claim": "源文叙述用语。",
+          "scope": "entity_identity_only",
+          "quote": "追随伦敦水晶宫博览会的脚步，美国急匆匆地在纽约建起了自己的样板"
+        },
+        {
+          "name": "participants",
+          "value": "英国政府派了两位观察员：约瑟夫·惠特沃斯（英国一流的机床制造家）与乔治·瓦利斯（伯明翰公立艺术和设计学校的校长），前来评估美国的技术和设计水准",
+          "span": "L52",
+          "claim": "源文给出参与者与目的。",
+          "scope": "basic_fact",
+          "quote": "这个展览引起英国政府的注意，他们派了两位观察员，前来评估美国的技术和设计水准"
+        },
+        {
+          "name": "outputs",
+          "value": "惠特沃斯负责技术方面的报告；瓦利斯也对美国制造业做出考察报告（两份报告的结论见两人卡）",
+          "span": "L52",
+          "claim": "源文给出报告分工。",
+          "scope": "source_claim",
+          "quote": "惠特沃斯负责技术方面的报告"
+        }
+      ]
+    },
+    {
+      "slug": "joseph-whitworth",
+      "candidate_id": "joseph-whitworth-person",
+      "type": "person",
+      "title": "约瑟夫·惠特沃斯",
+      "name_en": "Joseph Whitworth",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L52",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`第一段",
+      "sentence_summary": "英国一流的机床制造家；1853 年访美观察员，确信美国机械发明文化会使它最终超越英国。",
+      "description_zh": "才华横溢的工程师约瑟夫·惠特沃斯——英国一流的机床制造家。他在纽约水晶宫考察后负责技术报告，惊叹美国人在制造机器上的老练圆熟；他确信美国的机械发明文化会使它最终超越英国，并特别注意到美国军火工业在整体生产流程设计上的出类拔萃。",
+      "source_context": "另见 L58 与保罗·约翰逊引用其「省工机械」的先见（L66）。",
+      "gaps": "源文未给生卒年。",
+      "confidence": "high",
+      "relations_note": "与新 york 水晶宫博览会、george-wallis 同场；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "工程师、英国一流的机床制造家",
+          "span": "L52",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "其中一位是才华横溢的工程师约瑟夫·惠特沃斯（Joseph Whitworth）——英国一流的机床制造家"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "负责技术方面的报告：惊叹美国人在制造机器上的老练圆熟；确信美国对机器的接纳最终会使它成为世界首要经济体",
+          "span": "L52",
+          "claim": "源文概括其报告立场。",
+          "scope": "source_claim",
+          "quote": "惠特沃斯负责技术方面的报告，让他感到惊叹的是美国人在制造机器上的老练圆熟"
+        },
+        {
+          "name": "key_publications",
+          "value": "技术方面的报告（纽约水晶宫考察后提交英国政府；内含上述判断原话）",
+          "span": "L52",
+          "claim": "源文引用其报告原话，报告为其主要产出。",
+          "scope": "source_claim",
+          "quote": "机器的巧夺天工，在这个国家已经司空见惯，而许多的头脑和手臂，都在开足马力工作着。（英国）国内必须以此为榜样，否则不管酬劳是否有差异，恐怕不久以后美国的生产商们就要成为出口商了，不但要向其他国家出口，还要向英国出口"
+        },
+        {
+          "name": "major_contributions",
+          "value": "特别注意到美国军火工业：机械使用落后于英国，但在整体的生产流程的设计上出类拔萃；把这看作是对于英国的一个巨大的威胁",
+          "span": "L52",
+          "claim": "源文给出军火工业观察。",
+          "scope": "source_claim",
+          "quote": "他注意到美国的军火商在机械使用方面落后于英国，但在整体的生产流程的设计上出类拔萃。他把这看作是对于英国的一个巨大的威胁"
+        },
+        {
+          "name": "influences",
+          "value": "确信美国的机械发明文化会使它最终超越英国；看到了机械发明在生产制造中的潜能，并认识到忽略它会导致的经济后果",
+          "span": "L58",
+          "claim": "源文给出两报告对比中的立场。",
+          "scope": "source_claim",
+          "quote": "惠特沃斯确信美国的机械发明文化会使它最终超越英国"
+        }
+      ]
+    },
+    {
+      "slug": "george-wallis",
+      "candidate_id": "george-wallis-person",
+      "type": "person",
+      "title": "乔治·瓦利斯",
+      "name_en": "George Wallis",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L52",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`第一段起（另见 L145、L173、L226）",
+      "sentence_summary": "伯明翰公立艺术和设计学校校长；1853 年访美观察员，批评美国趣味仍是欧洲范例的翻版。",
+      "description_zh": "乔治·瓦利斯——伯明翰公立艺术和设计学校的校长。作为纽约水晶宫的英国观察员，他批评美国趣味仍旧是欧洲范例的翻版，认为美国制造业的成功至少部分归功于欧洲移民工人；他把设计看作是艺术形式的赋予。",
+      "source_context": "另在 1853 年报告（L145）、家具报告（L173）与陶瓷批评（L226）中被本章反复引用。",
+      "gaps": "源文未给生卒年；「伯明翰 公立」处源文有版面空格。",
+      "confidence": "high",
+      "relations_note": "与新 york 水晶宫博览会、joseph-whitworth 同场；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "伯明翰公立艺术和设计学校的校长",
+          "span": "L52",
+          "claim": "源文给出身份（「伯明翰 公立」版面空格照录）。",
+          "scope": "entity_identity_only",
+          "quote": "另一位是乔治·瓦利斯（George Wallis）——伯明翰 公立艺术和设计学校的校长"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "批评美国品位：美国趣味仍旧是欧洲范例的翻版；考察了纺织、制衣、家具、铁器、陶瓷和玻璃等许多产业后认为美国品位乏善可陈",
+          "span": "L54",
+          "claim": "源文概括其批评。",
+          "scope": "source_claim",
+          "quote": "他发现美国趣味仍旧是欧洲范例的翻版"
+        },
+        {
+          "name": "major_contributions",
+          "value": "在考察了纺织、制衣、家具、铁器、陶瓷和玻璃等许多产业之后，觉得美国品位乏善可陈；将美国品位的进步描述为对欧洲时尚与欧洲风格的青睐",
+          "span": "L54",
+          "claim": "源文给出产业考察结论。",
+          "scope": "source_claim",
+          "quote": "在考察了纺织、制衣、家具、铁器、陶瓷和玻璃等许多产业之后，瓦利斯觉得美国品位乏善可陈"
+        },
+        {
+          "name": "influences",
+          "value": "与惠特沃斯相反：认为美国制造业的成功至少在一定程度上归功于移民到这片土地上的欧洲工人；没有看到美国整合分散生产行为的力量，因为他将设计看作是艺术形式的赋予",
+          "span": "L58",
+          "claim": "源文给出两报告对比中的立场。",
+          "scope": "source_claim",
+          "quote": "而瓦利斯则自得地认为，美国制造业所获得的成功至少在一定程度上归功于移民到这片土地上的欧洲工人"
+        }
+      ]
+    },
+    {
+      "slug": "british-parliamentary-reports-1836",
+      "candidate_id": "british-parliamentary-reports-1836-publication",
+      "type": "publication",
+      "title": "《1836年英国议会报告》",
+      "name_en": "British Parliamentary Reports of 1836",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L60",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`第四段",
+      "sentence_summary": "1836 年英国议会报告；「设计是艺术形式的赋予」概念自此发布以来一直为亨利·科尔所推崇。",
+      "description_zh": "《1836年英国议会报告》。「将设计看作是艺术形式的赋予」这种概念自从其发布以来就一直为亨利·科尔（Henry Cole）所推崇；科尔没能将机械发明与艺术形式整合到一个更大的设计概念之中。",
+      "source_context": "源文以此解释瓦利斯为何未能看到美国系统整合生产的力量。",
+      "gaps": "无作者、出版社与内容细节。",
+      "confidence": "high",
+      "relations_note": "亨利·科尔为 ch9 卡复用，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "British Parliamentary Reports of 1836",
+          "span": "L60",
+          "claim": "源文给出英文名。",
+          "scope": "entity_identity_only",
+          "quote": "这种概念自从《1836年英国议会报告》（British Parliamentary Reports of 1836）发布以来就一直为亨利·科尔（Henry Cole）所推崇"
+        },
+        {
+          "name": "publication_year",
+          "value": "1836",
+          "span": "L60",
+          "claim": "源文给出年份。",
+          "scope": "bibliographic_fact",
+          "quote": "自从《1836年英国议会报告》（British Parliamentary Reports of 1836）发布以来"
+        },
+        {
+          "name": "impact",
+          "value": "「设计是艺术形式的赋予」的概念自其发布以来一直为亨利·科尔所推崇",
+          "span": "L60",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "这种概念自从《1836年英国议会报告》（British Parliamentary Reports of 1836）发布以来就一直为亨利·科尔（Henry Cole）所推崇"
+        }
+      ]
+    },
+    {
+      "slug": "paul-johnson",
+      "candidate_id": "paul-johnson-person",
+      "type": "person",
+      "title": "保罗·约翰逊",
+      "name_en": "Paul Johnson",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L66",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`第五段",
+      "sentence_summary": "历史学家；给出美国制造业和工业化快速扩张的几个令人信服的原因（专利法、省工机械、标准化、广阔市场）。",
+      "description_zh": "历史学家保罗·约翰逊给出了几个令人信服的原因，说明美国制造业和工业化的快速扩张：自由专利法；对省工机械的重视；标准化机械和部件生产系统；市场的广阔促进规模化生产货品的分销。",
+      "source_context": "另见参考文献 L1102 附近的著作 A History of the American People（史料层另卡）。",
+      "gaps": "源文未给生卒年；其著作条目在史料层 P 批另卡。",
+      "confidence": "high",
+      "relations_note": "著作见史料层；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "历史学家",
+          "span": "L66",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "历史学家保罗·约翰逊（Paul Johnson）给出了几个令人信服的原因"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "给出美国制造业和工业化快速扩张的几个令人信服的原因：自由专利法、对省工机械的重视、标准化机械和部件生产系统、广阔市场",
+          "span": "L66",
+          "claim": "源文概括其论点。",
+          "scope": "source_claim",
+          "quote": "历史学家保罗·约翰逊（Paul Johnson）给出了几个令人信服的原因，说明美国制造业和工业化的快速扩张"
+        },
+        {
+          "name": "major_contributions",
+          "value": "指出1790至1860年期间专利局批准了36,000项专利，这一数字在1860至1890期间增长到了12倍，即440,000项；标准化机械和部件生产系统加之农业的工业化与能源充足使规模化生产效率大幅提高",
+          "span": "L66",
+          "claim": "源文给出具体数据。",
+          "scope": "source_claim",
+          "quote": "在1790至1860年期间，专利局批准了36,000项专利，这一数字在1860至1890期间增长到了12倍，即440,000项"
+        }
+      ]
+    },
+    {
+      "slug": "philadelphia-centennial-exhibition",
+      "candidate_id": "philadelphia-centennial-exhibition-event",
+      "type": "event",
+      "title": "费城百年博览会",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L68",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`第六段起",
+      "sentence_summary": "1876 年为纪念美国独立一百周年而策划的大规模产品交易会；13,720 个参展者；美国开始炫耀其制造业。",
+      "description_zh": "1876 年的费城百年博览会，美国开始炫耀其制造业。它是为纪念美国独立一百周年而策划的大规模产品交易会，吸引了国内外 13,720 个参展者；改变了其他工业国先前将美国看作二流国家的认知。展会象征物是世界上最大的蒸汽机——科利斯蒸汽机；设有艺术、农业、制造业等专门展厅与妇女馆。",
+      "source_context": "本章多条线索的交汇点：震颤派展出、妇女馆与女发明家、索耐特与科恩进入美国市场、帕尔默假肢、S.S.怀特牙科设备、马车、火车头、铂尔曼车厢等。",
+      "gaps": "源文未给英文正式名（Centennial Exhibition 见史料层著作题名）；展期起止日期未给。",
+      "confidence": "high",
+      "relations_note": "george-corliss、womens-building-1876、wooton-desk-company、corliss-steam-engine 复用 ch11 卡、b-frank-palmer、ss-white、george-pullman 等另卡；震颤派展出（shaker-improved-washing-machine）；不建边。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "费城百年博览会",
+          "span": "L68",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "在 1876 年的费城百年博览会上，美国开始炫耀其制造业"
+        },
+        {
+          "name": "date_range",
+          "value": "1876年（纪念美国独立一百周年）",
+          "span": "L68",
+          "claim": "源文给出年份与纪念缘由。",
+          "scope": "basic_fact",
+          "quote": "百年博览会是为纪念美国独立一百周年而策划的"
+        },
+        {
+          "name": "participants",
+          "value": "吸引了国内外 13,720 个参展者",
+          "span": "L68",
+          "claim": "源文给出规模。",
+          "scope": "basic_fact",
+          "quote": "是一场大规模的产品交易会，吸引了国内外 13,720 个参展者"
+        },
+        {
+          "name": "result",
+          "value": "至少它改变了其他工业国先前将美国看作是一个二流国家的认知，美国以其不同凡响的技术发明能力让它们对该国刮目相看",
+          "span": "L68",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "至少它改变了其他工业国先前将美国看作是一个二流国家的认知"
+        },
+        {
+          "name": "outputs",
+          "value": "科利斯蒸汽机（展会象征物）；艺术、农业、制造业等专门展厅与妇女馆；美国木材加工与金属加工机器；非同寻常的家具（伍顿秘书办公桌）；医疗与牙科器械；几百架马车；20多个火车头",
+          "span": "L70",
+          "claim": "源文概括展品。",
+          "scope": "source_claim",
+          "quote": "展会的象征物是世界上最大的蒸汽机——庞大的科利斯蒸汽机"
+        },
+        {
+          "name": "process",
+          "value": "琳琅满目的展品遍布于许多专门的展厅之中，分别为艺术、农业、制造业以及其他主题；其中还有妇女馆",
+          "span": "L74",
+          "claim": "源文给出布局。",
+          "scope": "source_claim",
+          "quote": "琳琅满目的展品遍布于许多专门的展厅之中，分别为艺术、农业、制造业以及其他主题"
+        }
+      ]
+    },
+    {
+      "slug": "george-corliss",
+      "candidate_id": "george-corliss-person",
+      "type": "person",
+      "title": "乔治·科利斯",
+      "name_en": "George Corliss",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L72",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`第七段",
+      "sentence_summary": "科利斯蒸汽机的设计者（1817—1888）；曾为改进詹姆斯·瓦特的早期发明做出巨大贡献。",
+      "description_zh": "乔治·科利斯（1817—1888），设计了 1876 年费城百年博览会的象征物——世界上最大的蒸汽机（科利斯蒸汽机）；他曾经为改进詹姆斯·瓦特的早期发明做出巨大贡献。",
+      "source_context": "人名跨行切裂：L70 尾「（George」、L72 头「Corliss, 1817—1888年）设计」。",
+      "gaps": "人名跨行切裂照录。",
+      "confidence": "high",
+      "relations_note": "其蒸汽机 corliss-steam-engine 另卡；詹姆斯·瓦特为 ch8 卡复用；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1817—1888年",
+          "span": "L72",
+          "claim": "源文给出生卒年（与 L70「（George」跨行切裂）。",
+          "scope": "basic_fact",
+          "quote": "Corliss, 1817—1888年）设计"
+        },
+        {
+          "name": "occupation",
+          "value": "工程师（蒸汽机设计者）",
+          "span": "L70",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "庞大的科利斯蒸汽机，由乔治·科利斯（George"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "设计了世界上最大的蒸汽机；曾经为改进詹姆斯·瓦特的早期发明做出巨大贡献",
+          "span": "L72",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "他曾经为改进詹姆斯·瓦特（James Watt）的早期发明（图13.02）做出巨大贡献"
+        }
+      ]
+    },
+    {
+      "slug": "frederic-bartholdi",
+      "candidate_id": "frederic-bartholdi-person",
+      "type": "person",
+      "title": "弗雷德里克·巴特勒迪",
+      "name_en": "Frederic Bartholdi",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L72",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`第七段",
+      "sentence_summary": "自由女神像的创造者；称赞科利斯蒸汽机「具有人体的美和优雅」。",
+      "description_zh": "自由女神像的创造者弗雷德里克·巴特勒迪。他说科利斯蒸汽机「整架机器的构造非常和谐，乃至于它具有了人体的美和优雅」。",
+      "source_context": "仅以对科利斯蒸汽机的评价出现于本章。",
+      "gaps": "源文英文写作「FredericBartholdi」连写无空格（版面/OCR），照录；未给生卒年。",
+      "confidence": "high",
+      "relations_note": "与 corliss-steam-engine 的评价性关联；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "自由女神像的创造者（雕塑家）",
+          "span": "L72",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "至少在自由女神像的创造者弗雷德里克·巴特勒迪（FredericBartholdi）眼里是这样的"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "对科利斯蒸汽机的审美评价：「整架机器的构造非常和谐，乃至于它具有了人体的美和优雅」",
+          "span": "L72",
+          "claim": "源文引用其评价。",
+          "scope": "source_claim",
+          "quote": "整架机器的构造非常和谐，乃至于它具有了人体的美和优雅"
+        }
+      ]
+    },
+    {
+      "slug": "womens-building-1876",
+      "candidate_id": "womens-building-1876-institution",
+      "type": "institution",
+      "title": "妇女馆（1876 年费城百年博览会）",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L74",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（L74、L127—L131）",
+      "sentence_summary": "国际展会中首度出现、完全为展示女性成就而设立的展馆；馆员清一色女性，以 75 位女性机械师和发明家的展品为主导。",
+      "description_zh": "1876 年百年博览会设立的妇女馆，是国际展会中首度出现且完全为展示女性成就而设立的展馆。妇女馆的馆员是清一色的女性；以 75 位女性机械师和发明家的展品为主导，这些女性都以其发明获得过专利。",
+      "source_context": "与 1893 年哥伦比亚博览会的妇女馆（由坎迪斯·惠勒规划设计，H 批另卡）相区别。",
+      "gaps": "无英文名；展馆建筑信息源文未给。",
+      "confidence": "high",
+      "relations_note": "emma-allison、margaret-colvin、mary-florence-potts、jane-wells、elizabeth-w-stiles、martha-coston 等参展者另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "妇女馆",
+          "span": "L74",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "其中还有妇女馆，这是在国际展会中首度出现且完全为展示女性成就而设立的展馆"
+        },
+        {
+          "name": "founding_year",
+          "value": "1876",
+          "span": "L127",
+          "claim": "源文给出年份语境。",
+          "scope": "basic_fact",
+          "quote": "博览会中增设妇女馆的目的就在于让公众知晓到这些内容广泛的活动"
+        },
+        {
+          "name": "functions",
+          "value": "完全为展示女性成就而设立的展馆（国际展会中首度出现）；让公众知晓女性广泛的活动",
+          "span": "L74",
+          "claim": "源文给出职能。",
+          "scope": "source_claim",
+          "quote": "其中还有妇女馆，这是在国际展会中首度出现且完全为展示女性成就而设立的展馆"
+        },
+        {
+          "name": "associated_persons",
+          "value": "馆员清一色女性；75 位女性机械师和发明家的展品为主导，其中三分之一在生产自己的产品并到博览会促销",
+          "span": "L127",
+          "claim": "源文给出人员构成。",
+          "scope": "source_claim",
+          "quote": "妇女馆的馆员是清一色的女性"
+        },
+        {
+          "name": "academic_significance",
+          "value": "有关妇女的展览数量与比重较之于先前的世博会都要大得多",
+          "span": "L127",
+          "claim": "源文给出比重评价。",
+          "scope": "source_claim",
+          "quote": "在本届博览会中，有关妇女的展览数量与比重较之于先前的世博会都要大得多"
+        }
+      ]
+    },
+    {
+      "slug": "j-a-fay-and-co",
+      "candidate_id": "j-a-fay-and-co-institution",
+      "type": "institution",
+      "title": "J.A.费伊有限公司",
+      "name_en": "J.A. Fay and Co.",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L74",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`第八段",
+      "sentence_summary": "在百年博览会展示足以完成任何可以想见的木材加工技巧的机器的制造商。",
+      "description_zh": "J.A.费伊有限公司，百年博览会上展示木材加工机器的制造商：展示了足以完成任何可以想见的木材加工技巧的机器。到了百年展的时代，美国在木材加工机械方面已处于世界领先地位。",
+      "source_context": "与普拉特惠特尼（金属加工）并列。",
+      "gaps": "源文英文写作「J.A.Fay and Co.」（句点后无空格）照录；未给厂址与存续期。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "J.A.费伊有限公司",
+          "span": "L74",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "一些制造商，如J.A.费伊有限公司（J.A.Fay and Co.），展示了足以完成任何可以想见的木材加工技巧的机器"
+        },
+        {
+          "name": "products",
+          "value": "木材加工机器（足以完成任何可以想见的木材加工技巧）",
+          "span": "L74",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "展示了足以完成任何可以想见的木材加工技巧的机器"
+        }
+      ]
+    },
+    {
+      "slug": "pratt-whitney-co",
+      "candidate_id": "pratt-whitney-co-institution",
+      "type": "institution",
+      "title": "普拉特惠特尼有限公司",
+      "name_en": "Pratt & Whitney Co.",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L74",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`第八段",
+      "sentence_summary": "百年博览会展出铣床、多轴钻机、动力剪切机及专用工具；评判者在其机器中注意到「一种思维和修复的能力」。",
+      "description_zh": "普拉特惠特尼有限公司，百年博览会展出一系列引人注目的金属加工工具：铣床、多轴钻机、动力剪切机以及制造缝纫机、枪械和弹壳的专用工具。评判者在其机器中注意到「一种思维和修复的能力」。",
+      "source_context": "与 J.A.费伊（木材加工）并列，同属百年博览会机械厅的美国展品。",
+      "gaps": "未给厂址；「普拉特惠特尼」与后来的普惠飞机公司非同一实体，源文未说明沿革。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "普拉特惠特尼有限公司",
+          "span": "L74",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "例如普拉特惠特尼有限公司（Pratt & Whitney Co.）展出的各式工具"
+        },
+        {
+          "name": "products",
+          "value": "各式金属加工工具：铣床、多轴钻机、动力剪切机以及制造缝纫机、枪械和弹壳的专用工具",
+          "span": "L74",
+          "claim": "源文给出产品清单。",
+          "scope": "source_claim",
+          "quote": "包括铣床、多轴钻机、动力剪切机以及制造缝纫机、枪械和弹壳的专用工具"
+        },
+        {
+          "name": "academic_significance",
+          "value": "评判者在其机器中注意到「一种思维和修复的能力」，把它们当作人类来评述",
+          "span": "L74",
+          "claim": "源文给出当时评价。",
+          "scope": "source_claim",
+          "quote": "评判者们还是在普拉特惠特尼的机器中注意到“一种思维和修复的能力”"
+        }
+      ]
+    },
+    {
+      "slug": "icely",
+      "candidate_id": "icely-person",
+      "type": "person",
+      "title": "艾斯利",
+      "name_en": "Icely",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L84",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（机器装饰段）",
+      "sentence_summary": "瑞士工程师；批评美国机器装饰（风景画、金箔、镍镀）是不成熟和品位低劣的表达。",
+      "description_zh": "一位名为艾斯利（Icely）的瑞士工程师。他注意到许多美国机器都饰有风景画、张扬的金箔以及镍镀，认为此等装饰是一种美国式的不成熟和品位低劣的表达。",
+      "source_context": "与汉斯·若雷克的相反观点并列。",
+      "gaps": "源文仅给姓（Icely），未给名与生卒年。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "瑞士工程师",
+          "span": "L84",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "一位名为艾斯利（Icely）的瑞士工程师注意到"
+        },
+        {
+          "name": "critiques",
+          "value": "注意到许多美国机器都饰有风景画、张扬的金箔以及镍镀；认为此等装饰是一种美国式的不成熟和品位低劣的表达",
+          "span": "L84",
+          "claim": "源文给出其批评。",
+          "scope": "source_claim",
+          "quote": "他认为此等装饰是一种美国式的不成熟和品位低劣的表达"
+        }
+      ]
+    },
+    {
+      "slug": "hans-reuleux",
+      "candidate_id": "hans-reuleux-person",
+      "type": "person",
+      "title": "汉斯·若雷克",
+      "name_en": "Hans Reuleux",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L84",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（机器装饰段）",
+      "sentence_summary": "德国总警监；与艾斯利相反，认为美国生产商可以装饰机器是因为已解决功能性问题。",
+      "description_zh": "欧洲评论家、德国总警监汉斯·若雷克。对于若雷克而言，美国生产商们可以装饰它们的机器，是因为它们已经解决了功能性问题，他认为这一点在德国仍然是缺位的。",
+      "source_context": "与艾斯利的批评相对照。",
+      "gaps": "源文写作「汉斯·若雷克（Hans Reuleux）」照录（史称 Franz Reuleaux，源文未给，不代改）。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "欧洲评论家、德国总警监",
+          "span": "L84",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "而另一位欧洲评论家，德国总警监汉斯·若雷克（Hans Reuleux）则持相反的看法"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "认为美国生产商们可以装饰它们的机器，是因为它们已经解决了功能性问题，他认为这一点在德国仍然是缺位的",
+          "span": "L84",
+          "claim": "源文给出观点。",
+          "scope": "source_claim",
+          "quote": "对于若雷克而言，美国生产商们可以装饰它们的机器，是因为它们已经解决了功能性问题，他认为这一点在德国仍然是缺位的"
+        }
+      ]
+    },
+    {
+      "slug": "wooton-desk-company",
+      "candidate_id": "wooton-desk-company-institution",
+      "type": "institution",
+      "title": "伍顿桌椅公司",
+      "name_en": "Wooton Desk Company",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L86",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（家具段）",
+      "sentence_summary": "印第安纳波利斯的家具公司；百年博览会展出非同寻常的秘书办公桌（图13.03）。",
+      "description_zh": "印第安纳波利斯伍顿桌椅公司，百年博览会上展出了一件非同寻常的家具——秘书办公桌（图13.03）。",
+      "source_context": "源文以该桌说明「制造商对于设计的理解是支离破碎的」。",
+      "gaps": "源文未给创办年份与存续期；源文英文为「Wooton Desk Company of Indianapolis」。",
+      "confidence": "high",
+      "relations_note": "其产品 wooton-secretary-desk 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "伍顿桌椅公司（Wooton Desk Company of Indianapolis）",
+          "span": "L86",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "是一张由印第安纳波利斯伍顿桌椅公司（Wooton Desk Company of Indianapolis）所生产的秘书办公桌（图13.03）"
+        },
+        {
+          "name": "location",
+          "value": "印第安纳波利斯",
+          "span": "L86",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "印第安纳波利斯伍顿桌椅公司"
+        },
+        {
+          "name": "products",
+          "value": "秘书办公桌（百年博览会展出，图13.03）",
+          "span": "L86",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "是一张由印第安纳波利斯伍顿桌椅公司（Wooton Desk Company of Indianapolis）所生产的秘书办公桌（图13.03）"
+        }
+      ]
+    },
+    {
+      "slug": "wooton-secretary-desk",
+      "candidate_id": "wooton-secretary-desk-work",
+      "type": "work",
+      "title": "伍顿秘书办公桌",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L86",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（家具段，图13.03）",
+      "sentence_summary": "合起来像笨重的哥特式餐柜，打开展示隔间、抽屉、搁架与文件柜；外观与组构缺少连贯。",
+      "description_zh": "伍顿桌椅公司的秘书办公桌（图13.03）：合起来像一件笨重的哥特式餐柜，打开时展示出许多隔间、抽屉、搁架以及文件柜，可以充当高效的归档系统。桌子的衍生外观与独具匠心的内置组构之间缺少连贯。",
+      "source_context": "源文以此说明百年博览会上美国制造商对设计的支离破碎的理解。",
+      "gaps": "creator 属 CC-01 受监视字段（生产者 wooton-desk-company 另卡，语义归关系层但 object 为机构、creation range 不符，预计记谓词缺口）；无英文名。",
+      "confidence": "high",
+      "relations_note": "生产者 wooton-desk-company；institution→work 的制作语义不属 creation（domain=person），关系层记缺口。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "秘书办公桌",
+          "span": "L86",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "是一张由印第安纳波利斯伍顿桌椅公司（Wooton Desk Company of Indianapolis）所生产的秘书办公桌（图13.03）"
+        },
+        {
+          "name": "visual_features",
+          "value": "合起来像一件笨重的哥特式餐柜，打开时展示出许多隔间、抽屉、搁架以及文件柜，可以充当高效的归档系统",
+          "span": "L86",
+          "claim": "源文给出形态。",
+          "scope": "source_claim",
+          "quote": "合起来的时候，它看起来就像一件笨重的哥特式餐柜，但打开时，它会展示出许多隔间、抽屉、搁架以及文件柜，可以充当高效的归档系统"
+        },
+        {
+          "name": "critiques",
+          "value": "桌子的衍生外观与它独具匠心的内置组构之间缺少连贯，说明制造商对于设计的理解是支离破碎的",
+          "span": "L86",
+          "claim": "源文给出批评。",
+          "scope": "source_claim",
+          "quote": "桌子的衍生外观与它独具匠心的内置组构之间缺少连贯，这说明制造商对于设计的理解是支离破碎的"
+        },
+        {
+          "name": "date",
+          "value": "1876 年（百年博览会展出）",
+          "span": "L94",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "图 13.03: 伍顿秘书办公桌，1876 年。"
+        },
+        {
+          "name": "image_assets",
+          "value": "图 13.03（版权：Smithsonian Libraries）",
+          "span": "L95",
+          "claim": "图注版权信息。",
+          "scope": "entity_identity_only",
+          "quote": "版权信息：Smithsonian Libraries"
+        }
+      ]
+    },
+    {
+      "slug": "b-frank-palmer",
+      "candidate_id": "b-frank-palmer-person",
+      "type": "person",
+      "title": "B.弗兰克·帕尔默",
+      "name_en": "B. Frank Palmer",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L88",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（医疗器械段）",
+      "sentence_summary": "费城假肢开发者（生年不详—1870）；1846 年为人造腿申请专利，政府提供给致残士兵的假肢一半由其公司生产。",
+      "description_zh": "费城的 B.弗兰克·帕尔默（生年不详—1870 年），所开发的假肢在百年博览会独占鳌头。1846 年为一只人造腿申请专利，1849 年再度申请并不断改进，引入活动的残余肢体的「安全槽」。内战时他在假肢设计领域声名赫赫，政府提供给致残士兵的假肢中有一半由他的公司生产。",
+      "source_context": "源文指出他和其他医疗发明家「并不是我们今天所说的设计师」，而是发明家兼企业家。",
+      "gaps": "生年不详（源文原样）；英文写作「B. FrankPalmer」连写、中文「弗兰 克」版面空格，均照录。",
+      "confidence": "high",
+      "relations_note": "其假肢 palmer-artificial-leg 另卡；creation 边在关系层处理。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "生年不详—1870年",
+          "span": "L88",
+          "claim": "源文给出生年不详与卒年。",
+          "scope": "basic_fact",
+          "quote": "费城的B.弗兰 克·帕尔默（B. FrankPalmer，生年不详—1870年）所开发的假肢独占鳌头"
+        },
+        {
+          "name": "occupation",
+          "value": "假肢开发者（发明家兼企业家），费城",
+          "span": "L88",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "假肢展品中，费城的B.弗兰 克·帕尔默（B. FrankPalmer，生年不详—1870年）所开发的假肢独占鳌头"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1846年为一只人造腿申请专利；1849年再度申请专利并不断改进，引入了一个活动的残余肢体的「安全槽」",
+          "span": "L88",
+          "claim": "源文给出发明历程。",
+          "scope": "source_claim",
+          "quote": "他于1849年再度为其申请专利，并不断在设计上进行改进，引入了一个活动的残余肢体的“安全槽”"
+        },
+        {
+          "name": "business_practice",
+          "value": "内战时在假肢设计领域声名赫赫，政府提供给致残士兵的假肢中有一半都由他的公司所生产；建立了工厂和销售组织",
+          "span": "L88",
+          "claim": "源文给出产销事实。",
+          "scope": "source_claim",
+          "quote": "以至于政府提供给致残士兵的假肢中有一半都由他的公司所生产"
+        }
+      ]
+    },
+    {
+      "slug": "palmer-artificial-leg",
+      "candidate_id": "palmer-artificial-leg-work",
+      "type": "work",
+      "title": "帕尔默假腿（人造腿）",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L88",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（医疗器械段，图13.04）",
+      "sentence_summary": "1846 年申请专利的人造腿，以形似人腿而备受关注；内战刺激了假肢修复的广泛需求。",
+      "description_zh": "帕尔默 1846 年为其申请专利的人造腿（图13.04），以形似人腿而备受关注。内战刺激了对于假肢修复的广泛需求，这场战争遗留了成千上万的残肢伤兵。",
+      "source_context": "百年博览会假肢展品中帕尔默所开发的假肢独占鳌头。",
+      "gaps": "无英文名；「假腿专利」为图注表述。",
+      "confidence": "high",
+      "relations_note": "creation 边 b-frank-palmer → palmer-artificial-leg 在关系层处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "人造腿（假腿专利）",
+          "span": "L88",
+          "claim": "正文与图注用语。",
+          "scope": "entity_identity_only",
+          "quote": "在1846年，帕尔默为一只人造腿申请了专利"
+        },
+        {
+          "name": "date",
+          "value": "1846年（申请专利）；1849年再度申请",
+          "span": "L88",
+          "claim": "源文给出专利年份。",
+          "scope": "basic_fact",
+          "quote": "在1846年，帕尔默为一只人造腿申请了专利"
+        },
+        {
+          "name": "visual_features",
+          "value": "以形似人腿而备受关注；引入了一个活动的残余肢体的「安全槽」",
+          "span": "L88",
+          "claim": "源文给出特征。",
+          "scope": "source_claim",
+          "quote": "这件假肢（图13.04）以其形似人腿而备受关注"
+        },
+        {
+          "name": "image_assets",
+          "value": "图 13.04: 弗兰克·帕尔默，假腿专利，1846 年。",
+          "span": "L110",
+          "claim": "图注。",
+          "scope": "entity_identity_only",
+          "quote": "图 13.04: 弗兰克·帕尔默，假腿专利，1846 年。"
+        }
+      ]
+    },
+    {
+      "slug": "ss-white-dental-manufacturing-company",
+      "candidate_id": "ss-white-dental-manufacturing-company-institution",
+      "type": "institution",
+      "title": "S.S.怀特牙科设备生产制造公司",
+      "name_en": "S.S. White Dental Manufacturing Company",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L98",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（牙科器械段）",
+      "sentence_summary": "费城牙科设备领衔参展商，号称世界最大牙科设备生产商；展出假牙、牙科器械、牙科手术椅与「口腔科电动机」。",
+      "description_zh": "S.S.怀特牙科设备生产制造公司，厂址在费城，号称世界最大牙科设备生产商。百年博览会上展示假牙、牙科器械、牙科手术椅以及被称为「口腔科电动机」的设备。",
+      "source_context": "源文指出怀特等发明家不是设计师而是发明家兼企业家，建立了工厂和销售组织。",
+      "gaps": "「牙 科手术椅」处源文有版面空格；未给创办年份。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "S.S.怀特牙科设备生产制造公司",
+          "span": "L98",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "牙科设备的领衔参展商是S.S.怀特牙科设备生产制造公司（S.S. White Dental Manufacturing Company），厂址也在费城"
+        },
+        {
+          "name": "location",
+          "value": "费城",
+          "span": "L98",
+          "claim": "源文给出厂址。",
+          "scope": "basic_fact",
+          "quote": "厂址也在费城"
+        },
+        {
+          "name": "products",
+          "value": "假牙、牙科器械、牙科手术椅以及被称为「口腔科电动机」的设备（可发动各种牙钻和抛光装置）",
+          "span": "L98",
+          "claim": "源文给出产品清单。",
+          "scope": "source_claim",
+          "quote": "怀特公司展示了假牙、牙科器械、牙 科手术椅以及被称为“口腔科电动机”的设备，该设备可以发动各种牙钻和抛光装置"
+        },
+        {
+          "name": "business_practice",
+          "value": "号称世界最大牙科设备生产商；建立了工厂和销售组织以生产和分销其发明创造",
+          "span": "L98",
+          "claim": "源文给出规模与产销方式。",
+          "scope": "source_claim",
+          "quote": "怀特的公司号称世界最大牙科设备生产商"
+        }
+      ]
+    },
+    {
+      "slug": "baldwin-locomotive-works",
+      "candidate_id": "baldwin-locomotive-works-institution",
+      "type": "institution",
+      "title": "鲍德温机车厂",
+      "name_en": "Baldwin Locomotive Works",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L113",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（火车头段）",
+      "sentence_summary": "百年博览会展出「1876」号火车机车的制造商；至 19 世纪末生产大型机车。",
+      "description_zh": "百年博览会展出 20 多个火车头，包括「1876」——由鲍德温机车厂制造的火车机车。至 19 世纪末，鲍德温之类的制造商生产的大型机车与铂尔曼公司制造的各种车厢合璧，形成一个铁路客运系统。",
+      "source_context": "源文 L125 再提鲍德温公司。",
+      "gaps": "源文未给厂址与创办年份。",
+      "confidence": "high",
+      "relations_note": "与 pullman-company 的车厢形成客运系统合璧；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "鲍德温机车厂",
+          "span": "L113",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "这是一台由鲍德温机车厂(Baldwin Locomotive Works)制造的火车机车"
+        },
+        {
+          "name": "products",
+          "value": "火车机车（百年博览会展出「1876」号；至19世纪末生产大型机车）",
+          "span": "L113",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "共有20多个火车头展出，包括“1876”，这是一台由鲍德温机车厂(Baldwin Locomotive Works)制造的火车机车"
+        }
+      ]
+    },
+    {
+      "slug": "george-pullman",
+      "candidate_id": "george-pullman-person",
+      "type": "person",
+      "title": "乔治·铂尔曼",
+      "name_en": "George Pullman",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L113",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（铁路段）",
+      "sentence_summary": "铂尔曼车厢首位设计师（1831—1897）；1863 年起在芝加哥生产卧铺车厢，抓折叠机械家具与豪华欧式室内装饰两个关键。",
+      "description_zh": "乔治·铂尔曼（1831—1897），轨道运输显著创新（源文称「有轨电车」）的首位设计师，在百年博览会展示了几辆。1863 年开始在芝加哥生产卧铺车厢；抓住两个关键：折叠成不同形状的机械家具的开发，以及豪华的欧式室内装饰。",
+      "source_context": "源文术语混乱：「轨道运输最为显著的创新还是体现在有轨电车的设计上。这种车辆的首位设计师是……铂尔曼」，随后叙述的却是卧铺车厢与餐车——gaps 照录。",
+      "gaps": "「有轨电车」与「卧铺车厢」术语混用照录。",
+      "confidence": "high",
+      "relations_note": "pullman-company、pullman-pioneer-car、pullman-delmonico-dining-car 另卡；creation 边在关系层处理。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1831—1897年",
+          "span": "L113",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "这种车辆的首位设计师是乔治·铂尔曼（George Pullman, 1831—1897年）"
+        },
+        {
+          "name": "occupation",
+          "value": "车厢设计师（「这种车辆的首位设计师」）、制造商",
+          "span": "L113",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "这种车辆的首位设计师是乔治·铂尔曼（George Pullman, 1831—1897年）"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "1863年开始在芝加哥生产卧铺车厢；抓住两个关键：折叠成不同形状的机械家具的开发与豪华的欧式室内装饰；对舒适与服务的重视使其车厢脱颖而出",
+          "span": "L113",
+          "claim": "源文给出贡献。",
+          "scope": "source_claim",
+          "quote": "铂尔曼于1863年开始在芝加哥生产卧铺车厢"
+        },
+        {
+          "name": "major_contributions",
+          "value": "他抓住了两个关键：其一是可以折叠成不同形状的机械家具的开发；其二是豪华的欧式室内装饰，让人一看就想到富贵之家",
+          "span": "L113",
+          "claim": "源文给出两个关键。",
+          "scope": "source_claim",
+          "quote": "他抓住了两个关键：其一是可以折叠成不同形状的机械家具的开发；其二是豪华的欧式室内装饰，让人一看就想到富贵之家"
+        }
+      ]
+    },
+    {
+      "slug": "pullman-company",
+      "candidate_id": "pullman-company-institution",
+      "type": "institution",
+      "title": "铂尔曼公司",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L117",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（铁路段）",
+      "sentence_summary": "1879 年已生产卧铺、起居、餐车及豪华酒店式四类车厢；10 年后收购所有主要竞争者进入二等卧铺市场。",
+      "description_zh": "铂尔曼公司到 1879 年已在生产四类车厢：卧铺、起居、餐车以及豪华酒店式车厢。10 年后铂尔曼响应铁路旅行的民主化潮流，收购所有主要竞争者，进入二等卧铺车厢市场。",
+      "source_context": "与鲍德温等机车制造商的机车合璧形成铁路客运系统。",
+      "gaps": "源文未给公司正式名与创办年份（铂尔曼 1863 年开始生产卧铺车厢见 george-pullman 卡）。",
+      "confidence": "high",
+      "relations_note": "george-pullman 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "铂尔曼公司",
+          "span": "L117",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "到了1879年，铂尔曼公司已在生产四类车厢了"
+        },
+        {
+          "name": "products",
+          "value": "四类车厢：卧铺、起居、餐车以及豪华酒店式车厢",
+          "span": "L117",
+          "claim": "源文给出产品。",
+          "scope": "source_claim",
+          "quote": "铂尔曼公司已在生产四类车厢了：卧铺、起居、餐车以及豪华酒店式车厢"
+        },
+        {
+          "name": "business_practice",
+          "value": "10年之后收购了所有的主要竞争者，进入二等卧铺车厢市场",
+          "span": "L125",
+          "claim": "源文给出经营动作。",
+          "scope": "source_claim",
+          "quote": "他收购了所有的主要竞争者，进入二等卧铺车厢市场"
+        }
+      ]
+    },
+    {
+      "slug": "pullman-pioneer-car",
+      "candidate_id": "pullman-pioneer-car-work",
+      "type": "work",
+      "title": "「先锋号」车厢",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L113",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（铁路段）",
+      "sentence_summary": "铂尔曼的华贵车厢：车垫、枝状吊灯、落地镜、黑胡桃木内壁，两端厕所镶大理石水盆。",
+      "description_zh": "铂尔曼不断改进车厢后，一列名为「先锋号」的车厢破茧而出：华贵的车垫、枝状吊灯、落地镜以及黑胡桃木内壁；两端的厕所都有镶嵌大理石水盆。",
+      "source_context": "体现铂尔曼「豪华的欧式室内装饰」路线。",
+      "gaps": "无英文名、无图注。",
+      "confidence": "high",
+      "relations_note": "creation 边 george-pullman → pullman-pioneer-car 在关系层处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "先锋号",
+          "span": "L113",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "随后，一列名为“先锋号”的车厢破茧而出"
+        },
+        {
+          "name": "visual_features",
+          "value": "华贵的车垫、枝状吊灯、落地镜以及黑胡桃木内壁；两端的厕所都有镶嵌大理石水盆",
+          "span": "L113",
+          "claim": "源文给出内饰。",
+          "scope": "source_claim",
+          "quote": "它有着华贵的车垫、枝状吊灯、落地镜以及黑胡桃木内壁；两端的厕所都有镶嵌大理石水盆"
+        },
+        {
+          "name": "cultural_context",
+          "value": "体现铂尔曼对舒适与服务的重视以及豪华欧式室内装饰路线",
+          "span": "L113",
+          "claim": "源文给出语境。",
+          "scope": "source_claim",
+          "quote": "尽管其他公司也制造卧铺车厢，铂尔曼对于舒适与服务的重视使得他设计生产的车厢脱颖而出"
+        }
+      ]
+    },
+    {
+      "slug": "pullman-delmonico-dining-car",
+      "candidate_id": "pullman-delmonico-dining-car-work",
+      "type": "work",
+      "title": "德尔莫尼科餐车车厢",
+      "name_en": "Delmonico",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L115",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（铁路段）",
+      "sentence_summary": "铂尔曼第一列餐车车厢（1868 年上市），取名纽约著名餐馆德尔莫尼科；此后十年大多数铁路使用类似餐车。",
+      "description_zh": "铂尔曼的第一列餐车车厢于 1868 年上市，取名德尔莫尼科（Delmonico），这是纽约一家著名餐馆的名字。车厢里有摩洛哥皮椅、华贵的车垫以及优质的老龄服务；其后是一间精巧紧凑的餐车厨房，由铂尔曼的设计团队构思设计。",
+      "source_context": "图 13.05 为铂尔曼餐车车厢招贴。",
+      "gaps": "「优质的老龄服务」疑为「老练服务」之误排，源文原样照录。",
+      "confidence": "high",
+      "relations_note": "creation 边 george-pullman → 本卡在关系层处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "德尔莫尼科（Delmonico）",
+          "span": "L115",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "铂尔曼的第一列餐车车厢于1868年上市，取名德尔莫尼科（Delmonico），这是纽约一家著名餐馆的名字"
+        },
+        {
+          "name": "date",
+          "value": "1868年上市",
+          "span": "L115",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "铂尔曼的第一列餐车车厢于1868年上市"
+        },
+        {
+          "name": "visual_features",
+          "value": "摩洛哥皮椅、华贵的车垫；其后是一间精巧紧凑的餐车厨房，其空间效能巧夺天工",
+          "span": "L115",
+          "claim": "源文给出内饰。",
+          "scope": "source_claim",
+          "quote": "车厢里的摩洛哥皮椅、华贵的车垫以及优质的老龄服务营造出一种丰裕的氛围"
+        },
+        {
+          "name": "academic_significance",
+          "value": "此后十年之内，大多数铁路上都使用着类似的餐车（图13.05）",
+          "span": "L115",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "此后十年之内，大多数铁路上都使用着类似的餐车（图13.05）"
+        }
+      ]
+    },
+    {
+      "slug": "emma-allison",
+      "candidate_id": "emma-allison-person",
+      "type": "person",
+      "title": "艾玛·埃里森",
+      "name_en": "Emma Allison",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L127",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（妇女馆段）",
+      "sentence_summary": "在妇女馆操纵蒸汽机的女性（约 1845—1914），蒸汽机可发动六台织布机和一台印刷机。",
+      "description_zh": "艾玛·埃里森（约 1845—1914），在百年博览会妇女馆操纵了一架蒸汽机，可以发动六台织布机和一台印刷机。有人为她的安全担心，她回应道蒸汽机比小孩好管多了。",
+      "source_context": "妇女馆展示女性成就的代表例子之一。",
+      "gaps": "出生年约 1845（源文「约1845—1914年」），卒年不详之外信息缺失。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "约1845—1914年",
+          "span": "L127",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "艾玛·埃里森（Emma Allison，约1845—1914年）操纵了一架蒸汽机"
+        },
+        {
+          "name": "occupation",
+          "value": "蒸汽机操纵者（妇女馆参展者）",
+          "span": "L127",
+          "claim": "源文给出事迹。",
+          "scope": "entity_identity_only",
+          "quote": "艾玛·埃里森（Emma Allison，约1845—1914年）操纵了一架蒸汽机，它可以发动六台织布机和一台印刷机"
+        },
+        {
+          "name": "major_contributions",
+          "value": "操纵了一架蒸汽机，它可以发动六台织布机和一台印刷机",
+          "span": "L127",
+          "claim": "源文给出事迹。",
+          "scope": "source_claim",
+          "quote": "操纵了一架蒸汽机，它可以发动六台织布机和一台印刷机"
+        }
+      ]
+    },
+    {
+      "slug": "margaret-colvin",
+      "candidate_id": "margaret-colvin-person",
+      "type": "person",
+      "title": "玛格丽特·科尔文",
+      "name_en": "Margaret Colvin",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L129",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（妇女发明家段）",
+      "sentence_summary": "展出特赖姆夫旋转式洗衣机（Triumph Rotary Washer）的女发明家。",
+      "description_zh": "玛格丽特·科尔文（生卒年不详），展出她用来洗衣的机器——特赖姆夫旋转式洗衣机（Triumph Rotary Washer）。",
+      "source_context": "妇女馆 75 位女发明家之一。",
+      "gaps": "生卒年不详（源文原样）。",
+      "confidence": "high",
+      "relations_note": "其洗衣机 triumph-rotary-washer 另卡；creation 边在关系层处理。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "女发明家",
+          "span": "L129",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "玛格丽特·科尔文（Margaret Colvin，生卒年不详）展出了她用来洗衣的机器"
+        },
+        {
+          "name": "major_contributions",
+          "value": "展出了她用来洗衣的机器，名为特赖姆夫旋转式洗衣机（Triumph Rotary Washer）",
+          "span": "L129",
+          "claim": "源文给出发明。",
+          "scope": "source_claim",
+          "quote": "展出了她用来洗衣的机器，名为特赖姆夫旋转式洗衣机（Triumph Rotary Washer）"
+        }
+      ]
+    },
+    {
+      "slug": "triumph-rotary-washer",
+      "candidate_id": "triumph-rotary-washer-work",
+      "type": "work",
+      "title": "特赖姆夫旋转式洗衣机",
+      "name_en": "Triumph Rotary Washer",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L129",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（妇女发明家段）",
+      "sentence_summary": "玛格丽特·科尔文展出的洗衣机器。",
+      "description_zh": "玛格丽特·科尔文展出的洗衣机器，名为特赖姆夫旋转式洗衣机（Triumph Rotary Washer）。",
+      "source_context": "妇女馆的居家发明之一。",
+      "gaps": "无图注与形制细节。",
+      "confidence": "high",
+      "relations_note": "creation 边 margaret-colvin → 本卡在关系层处理。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "特赖姆夫旋转式洗衣机（Triumph Rotary Washer）",
+          "span": "L129",
+          "claim": "源文名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "名为特赖姆夫旋转式洗衣机（Triumph Rotary Washer）"
+        },
+        {
+          "name": "depicted_subject",
+          "value": "用来洗衣的机器",
+          "span": "L129",
+          "claim": "源文给出用途。",
+          "scope": "source_claim",
+          "quote": "展出了她用来洗衣的机器，名为特赖姆夫旋转式洗衣机（Triumph Rotary Washer）"
+        }
+      ]
+    },
+    {
+      "slug": "mary-florence-potts",
+      "candidate_id": "mary-florence-potts-person",
+      "type": "person",
+      "title": "玛丽·佛罗伦萨·波茨",
+      "name_en": "Mary Florence Potts",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L129",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（妇女发明家段）",
+      "sentence_summary": "发明可长时间使用、无须重新加热、带可拆卸木质手柄熨斗的女发明家（1851—卒年不详）。",
+      "description_zh": "玛丽·佛罗伦萨·波茨（1851—卒年不详），发明了一种熨斗：可以使用很长时间，无须重新加热，装有可拆卸木质手柄，手柄过热时可以自动冷却。",
+      "source_context": "妇女馆 75 位女发明家之一。",
+      "gaps": "卒年不详（源文原样）；「自动冷 却」处源文有版面空格。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1851—卒年不详",
+          "span": "L129",
+          "claim": "源文给出生年与卒年不详。",
+          "scope": "basic_fact",
+          "quote": "玛丽·佛罗伦萨·波茨（Mary Florence Potts, 1851-卒年不详）发明了一种熨斗"
+        },
+        {
+          "name": "occupation",
+          "value": "女发明家",
+          "span": "L129",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "玛丽·佛罗伦萨·波茨（Mary Florence Potts, 1851-卒年不详）发明了一种熨斗"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发明了一种熨斗：可以使用很长时间，无须重新加热，装有可拆卸木质手柄，手柄过热时可以自动冷却",
+          "span": "L129",
+          "claim": "源文给出发明。",
+          "scope": "source_claim",
+          "quote": "发明了一种熨斗，可以使用很长时间，无须重新加热，装有可拆卸木质手柄，手柄过热时可以自动冷 却"
+        }
+      ]
+    },
+    {
+      "slug": "jane-wells",
+      "candidate_id": "jane-wells-person",
+      "type": "person",
+      "title": "简·威尔斯",
+      "name_en": "Jane Wells",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L129",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（妇女发明家段）",
+      "sentence_summary": "为一种婴儿床申请专利的女发明家；西方制造公司正在芝加哥生产这种婴儿床。",
+      "description_zh": "简·威尔斯（生卒年不详），为一种婴儿床申请了专利，而西方制造公司也正在芝加哥生产这种婴儿床。",
+      "source_context": "妇女馆 75 位女发明家之一。",
+      "gaps": "生卒年不详（源文原样）。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "女发明家",
+          "span": "L129",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "简·威尔斯（Jane Wells，生卒年不详）为一种婴儿床申请了专利"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为一种婴儿床申请了专利；西方制造公司正在芝加哥生产这种婴儿床",
+          "span": "L129",
+          "claim": "源文给出发明与生产。",
+          "scope": "source_claim",
+          "quote": "简·威尔斯（Jane Wells，生卒年不详）为一种婴儿床申请了专利，而西方制造公司也正在芝加哥生产这种婴儿床"
+        }
+      ]
+    },
+    {
+      "slug": "elizabeth-w-stiles",
+      "candidate_id": "elizabeth-w-stiles-person",
+      "type": "person",
+      "title": "伊丽莎白·W.斯泰尔斯",
+      "name_en": "Elizabeth W. Stiles",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L129",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（妇女发明家段）",
+      "sentence_summary": "设计书桌和书架组合（白天供几人使用、晚上折叠）及轮转式墨水瓶架的女发明家。",
+      "description_zh": "伊丽莎白·W.斯泰尔斯（生卒年不详），设计的书桌和书架组合在白天可供几个人使用，晚上可折叠起来；还设计了一种轮转式墨水瓶架，在桌子的折叠板升降时使墨水不泄漏。",
+      "source_context": "妇女馆 75 位女发明家之一。",
+      "gaps": "生卒年不详（源文原样）。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "女发明家（设计师）",
+          "span": "L129",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "伊丽莎白·W.斯泰尔斯（Elizabeth W. Stiles，生卒年不详）设计的书桌和书架组合也很有意思"
+        },
+        {
+          "name": "major_contributions",
+          "value": "设计的书桌和书架组合白天可供几个人使用，晚上可以折叠起来；还设计了一种轮转式墨水瓶架，在桌子的折叠板升高或降低时使墨水不发生泄漏",
+          "span": "L129",
+          "claim": "源文给出设计。",
+          "scope": "source_claim",
+          "quote": "斯泰尔斯还设计了一种轮转式墨水瓶架，在桌子的折叠板升高或降低时可以使墨水装在里面不发生泄漏"
+        }
+      ]
+    },
+    {
+      "slug": "martha-coston",
+      "candidate_id": "martha-coston-person",
+      "type": "person",
+      "title": "玛莎·科斯顿",
+      "name_en": "Martha Coston",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L131",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（妇女发明家段）",
+      "sentence_summary": "三色烟火信号发明者（1826—1904）；美国政府内战期间购买其专利权并签约生产海军闪光信号灯。",
+      "description_zh": "妇女发明家中的佼佼者玛莎·科斯顿（1826—1904），发明三色烟火信号。美国政府在内战期间购买了专利权，而后和她签约生产海军闪光信号灯；她还获得海外专利，至少向五个欧洲国家出售专利权。",
+      "source_context": "妇女馆 75 位女发明家之一。",
+      "gaps": "无。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1826—1904年",
+          "span": "L131",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "其中的佼佼者是玛莎·科斯顿（Martha Coston, 1826—1904年）的三色烟火信号"
+        },
+        {
+          "name": "occupation",
+          "value": "女发明家",
+          "span": "L131",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "其中的佼佼者是玛莎·科斯顿（Martha Coston, 1826—1904年）的三色烟火信号"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发明三色烟火信号；美国政府在内战期间购买了专利权并签约生产海军闪光信号灯",
+          "span": "L131",
+          "claim": "源文给出发明与交易。",
+          "scope": "source_claim",
+          "quote": "美国政府在内战期间购买了专利权，而后和她签约，生产海军闪光信号灯"
+        },
+        {
+          "name": "business_practice",
+          "value": "获得海外专利，并且至少向五个欧洲国家出售其专利权",
+          "span": "L131",
+          "claim": "源文给出商业活动。",
+          "scope": "source_claim",
+          "quote": "科斯顿还获得了海外专利，并且至少向五个欧洲国家出售其专利权"
+        }
+      ]
+    },
+    {
+      "slug": "robert-shields",
+      "candidate_id": "robert-shields-person",
+      "type": "person",
+      "title": "罗伯特·希尔兹",
+      "name_en": "Robert Shields",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L131",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（妇女发明家段）",
+      "sentence_summary": "发明糖块切割测量仪的女发明家（源文作「她们」语境下的发明者），好几家大工厂安装了这种仪器。",
+      "description_zh": "罗伯特·希尔兹（生卒年不详），发明了一种糖块切割测量仪，好几家大工厂都安装了这种仪器。",
+      "source_context": "源文此段论女性发明家解决生产问题（「她们还解决了一些生产上的问题」），希尔兹名字与代词指涉的关系源文含糊，照录。",
+      "gaps": "源文代词指涉含糊（女性发明家段落中的罗伯特·希尔兹），照录不取舍；生卒年不详。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "发明家",
+          "span": "L131",
+          "claim": "源文给出事迹。",
+          "scope": "entity_identity_only",
+          "quote": "罗伯特·希尔兹（Robert Shields，生卒年不详）发明了一种糖块切割测量仪"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发明了一种糖块切割测量仪，好几家大工厂都安装了这种仪器",
+          "span": "L131",
+          "claim": "源文给出发明与应用。",
+          "scope": "source_claim",
+          "quote": "发明了一种糖块切割测量仪，好几家大工厂都安装了这种仪器"
+        }
+      ]
+    },
+    {
+      "slug": "hannah-suplee",
+      "candidate_id": "hannah-suplee-person",
+      "type": "person",
+      "title": "汉娜·苏普利",
+      "name_en": "Hannah Suplee",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L131",
+      "location": "第13章，`## · 纽约水晶宫和费城百年博览会`（妇女发明家段）",
+      "sentence_summary": "发明明目缝纫机专用针（帮助视力差的人穿针）的女发明家。",
+      "description_zh": "汉娜·苏普利（生卒年不详），发明了明目缝纫机专用针，能帮助视力差的人把线穿过针眼。",
+      "source_context": "妇女馆服装生产机械类专利之一。",
+      "gaps": "生卒年不详（源文原样）。",
+      "confidence": "high",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "女发明家",
+          "span": "L131",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "其中之一是汉娜·苏普利（Hannah Suplee，生卒年不详）的明目缝纫机专用针"
+        },
+        {
+          "name": "major_contributions",
+          "value": "发明明目缝纫机专用针，能帮助视力差的人把线穿过针眼",
+          "span": "L131",
+          "claim": "源文给出发明。",
+          "scope": "source_claim",
+          "quote": "能帮助视力差的人把线穿过针眼"
+        }
+      ]
+    }
+  ]
+}

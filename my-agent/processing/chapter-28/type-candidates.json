@@ -1,0 +1,748 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch28/full.md",
+  "source_sha256": "4E35A88462A7818406CD22BE4A4981AF1786F6CDD843A69A0E36DB1DE02FAF5D",
+  "source_line_count": 2090,
+  "note": "第 13 章：10 类共 37 张卡（term 37）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L789 # \"COME TOUR THE FUTURE...."
+  ],
+  "candidates": [
+    {
+      "id": "ch28-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 6,
+          "line_end": 8,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 28 章「简介」小节（源文 L6）。（来源：L6—L8；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-01.md"
+    },
+    {
+      "id": "ch28-section-02-term",
+      "label": "大萧条和新政",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·大萧条和新政",
+          "line_start": 44,
+          "line_end": 46,
+          "anchor": "## ·大萧条和新政"
+        }
+      ],
+      "decision_note": "第 28 章「大萧条和新政」小节（源文 L44）。（来源：L44—L46；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-02.md"
+    },
+    {
+      "id": "ch28-section-03-term",
+      "label": "设计推广",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·设计推广",
+          "line_start": 50,
+          "line_end": 52,
+          "anchor": "## ·设计推广"
+        }
+      ],
+      "decision_note": "第 28 章「设计推广」小节（源文 L50）。（来源：L50—L52；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-03.md"
+    },
+    {
+      "id": "ch28-section-04-term",
+      "label": "现代设计：第一波",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 现代设计：第一波",
+          "line_start": 68,
+          "line_end": 70,
+          "anchor": "## · 现代设计：第一波"
+        }
+      ],
+      "decision_note": "第 28 章「现代设计：第一波」小节（源文 L68）。（来源：L68—L70；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-04.md"
+    },
+    {
+      "id": "ch28-section-05-term",
+      "label": "现代艺术博物馆的“现代主义”设计批评",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 现代艺术博物馆的“现代主义”设计批评",
+          "line_start": 149,
+          "line_end": 151,
+          "anchor": "## · 现代艺术博物馆的“现代主义”设计批评"
+        }
+      ],
+      "decision_note": "第 28 章「现代艺术博物馆的“现代主义”设计批评」小节（源文 L149）。（来源：L149—L151；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-05.md"
+    },
+    {
+      "id": "ch28-section-06-term",
+      "label": "大批量制造产品的现代设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 大批量制造产品的现代设计",
+          "line_start": 192,
+          "line_end": 194,
+          "anchor": "## · 大批量制造产品的现代设计"
+        }
+      ],
+      "decision_note": "第 28 章「大批量制造产品的现代设计」小节（源文 L192）。（来源：L192—L194；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-06.md"
+    },
+    {
+      "id": "ch28-section-07-term",
+      "label": "其他应用艺术：家居用品和纺织品",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 其他应用艺术：家居用品和纺织品",
+          "line_start": 230,
+          "line_end": 232,
+          "anchor": "## · 其他应用艺术：家居用品和纺织品"
+        }
+      ],
+      "decision_note": "第 28 章「其他应用艺术：家居用品和纺织品」小节（源文 L230）。（来源：L230—L232；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-07.md"
+    },
+    {
+      "id": "ch28-section-08-term",
+      "label": "美国工业设计的起源",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 美国工业设计的起源",
+          "line_start": 275,
+          "line_end": 277,
+          "anchor": "## · 美国工业设计的起源"
+        }
+      ],
+      "decision_note": "第 28 章「美国工业设计的起源」小节（源文 L275）。（来源：L275—L277；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-08.md"
+    },
+    {
+      "id": "ch28-section-09-term",
+      "label": "工业设计实践",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·工业设计实践",
+          "line_start": 289,
+          "line_end": 291,
+          "anchor": "## ·工业设计实践"
+        }
+      ],
+      "decision_note": "第 28 章「工业设计实践」小节（源文 L289）。（来源：L289—L291；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-09.md"
+    },
+    {
+      "id": "ch28-section-10-term",
+      "label": "纽约之外的工业设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 纽约之外的工业设计",
+          "line_start": 373,
+          "line_end": 375,
+          "anchor": "## · 纽约之外的工业设计"
+        }
+      ],
+      "decision_note": "第 28 章「纽约之外的工业设计」小节（源文 L373）。（来源：L373—L375；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-10.md"
+    },
+    {
+      "id": "ch28-section-11-term",
+      "label": "R. 巴克敏斯特·富勒：一个特立独行的设计师",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · R. 巴克敏斯特·富勒：一个特立独行的设计师",
+          "line_start": 401,
+          "line_end": 403,
+          "anchor": "## · R. 巴克敏斯特·富勒：一个特立独行的设计师"
+        }
+      ],
+      "decision_note": "第 28 章「R. 巴克敏斯特·富勒：一个特立独行的设计师」小节（源文 L401）。（来源：L401—L403；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-11.md"
+    },
+    {
+      "id": "ch28-section-12-term",
+      "label": "女性和有色人种设计师",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 女性和有色人种设计师",
+          "line_start": 430,
+          "line_end": 432,
+          "anchor": "## · 女性和有色人种设计师"
+        }
+      ],
+      "decision_note": "第 28 章「女性和有色人种设计师」小节（源文 L430）。（来源：L430—L432；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-12.md"
+    },
+    {
+      "id": "ch28-section-13-term",
+      "label": "设计职业的成长",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·设计职业的成长",
+          "line_start": 450,
+          "line_end": 452,
+          "anchor": "## ·设计职业的成长"
+        }
+      ],
+      "decision_note": "第 28 章「设计职业的成长」小节（源文 L450）。（来源：L450—L452；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-13.md"
+    },
+    {
+      "id": "ch28-section-14-term",
+      "label": "交通工具设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 交通工具设计",
+          "line_start": 460,
+          "line_end": 460,
+          "anchor": "## · 交通工具设计"
+        }
+      ],
+      "decision_note": "第 28 章「交通工具设计」小节（源文 L460）。（来源：L460—L460；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-14.md"
+    },
+    {
+      "id": "ch28-section-15-term",
+      "label": "汽车",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 汽车",
+          "line_start": 462,
+          "line_end": 464,
+          "anchor": "## 汽车"
+        }
+      ],
+      "decision_note": "第 28 章「汽车」小节（源文 L462）。（来源：L462—L464；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-15.md"
+    },
+    {
+      "id": "ch28-section-16-term",
+      "label": "火车",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 火车",
+          "line_start": 569,
+          "line_end": 571,
+          "anchor": "## 火车"
+        }
+      ],
+      "decision_note": "第 28 章「火车」小节（源文 L569）。（来源：L569—L571；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-16.md"
+    },
+    {
+      "id": "ch28-section-17-term",
+      "label": "飞机",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 飞机",
+          "line_start": 638,
+          "line_end": 640,
+          "anchor": "## 飞机"
+        }
+      ],
+      "decision_note": "第 28 章「飞机」小节（源文 L638）。（来源：L638—L640；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-17.md"
+    },
+    {
+      "id": "ch28-section-18-term",
+      "label": "其他交通模式",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 其他交通模式",
+          "line_start": 675,
+          "line_end": 677,
+          "anchor": "## 其他交通模式"
+        }
+      ],
+      "decision_note": "第 28 章「其他交通模式」小节（源文 L675）。（来源：L675—L677；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-18.md"
+    },
+    {
+      "id": "ch28-section-19-term",
+      "label": "设计教育",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 设计教育",
+          "line_start": 687,
+          "line_end": 687,
+          "anchor": "## · 设计教育"
+        }
+      ],
+      "decision_note": "第 28 章「设计教育」小节（源文 L687）。（来源：L687—L687；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-19.md"
+    },
+    {
+      "id": "ch28-section-20-term",
+      "label": "设计学校",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 设计学校",
+          "line_start": 689,
+          "line_end": 691,
+          "anchor": "## 设计学校"
+        }
+      ],
+      "decision_note": "第 28 章「设计学校」小节（源文 L689）。（来源：L689—L691；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-20.md"
+    },
+    {
+      "id": "ch28-section-21-term",
+      "label": "世界博览会",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 世界博览会",
+          "line_start": 729,
+          "line_end": 729,
+          "anchor": "## · 世界博览会"
+        }
+      ],
+      "decision_note": "第 28 章「世界博览会」小节（源文 L729）。（来源：L729—L729；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-21.md"
+    },
+    {
+      "id": "ch28-section-22-term",
+      "label": "1933—1934 世纪进程展",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 1933—1934 世纪进程展",
+          "line_start": 731,
+          "line_end": 733,
+          "anchor": "## 1933—1934 世纪进程展"
+        }
+      ],
+      "decision_note": "第 28 章「1933—1934 世纪进程展」小节（源文 L731）。（来源：L731—L733；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-22.md"
+    },
+    {
+      "id": "ch28-section-23-term",
+      "label": "纽约世博会 1939—1940",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 纽约世博会 1939—1940",
+          "line_start": 762,
+          "line_end": 764,
+          "anchor": "## 纽约世博会 1939—1940"
+        }
+      ],
+      "decision_note": "第 28 章「纽约世博会 1939—1940」小节（源文 L762）。（来源：L762—L764；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-23.md"
+    },
+    {
+      "id": "ch28-section-24-term",
+      "label": "广告、杂志和书籍",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·广告、杂志和书籍",
+          "line_start": 809,
+          "line_end": 813,
+          "anchor": "## ·广告、杂志和书籍"
+        }
+      ],
+      "decision_note": "第 28 章「广告、杂志和书籍」小节（源文 L809）。（来源：L809—L813；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-24.md"
+    },
+    {
+      "id": "ch28-section-25-term",
+      "label": "杂志和报纸",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志和报纸",
+          "line_start": 892,
+          "line_end": 894,
+          "anchor": "## 杂志和报纸"
+        }
+      ],
+      "decision_note": "第 28 章「杂志和报纸」小节（源文 L892）。（来源：L892—L894；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-25.md"
+    },
+    {
+      "id": "ch28-section-26-term",
+      "label": "书籍",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 书籍",
+          "line_start": 945,
+          "line_end": 947,
+          "anchor": "## 书籍"
+        }
+      ],
+      "decision_note": "第 28 章「书籍」小节（源文 L945）。（来源：L945—L947；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-26.md"
+    },
+    {
+      "id": "ch28-section-27-term",
+      "label": "印刷和平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 印刷和平面设计",
+          "line_start": 976,
+          "line_end": 976,
+          "anchor": "## · 印刷和平面设计"
+        }
+      ],
+      "decision_note": "第 28 章「印刷和平面设计」小节（源文 L976）。（来源：L976—L976；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-27.md"
+    },
+    {
+      "id": "ch28-section-28-term",
+      "label": "印刷设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷设计",
+          "line_start": 978,
+          "line_end": 980,
+          "anchor": "## 印刷设计"
+        }
+      ],
+      "decision_note": "第 28 章「印刷设计」小节（源文 L978）。（来源：L978—L980；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-28.md"
+    },
+    {
+      "id": "ch28-section-29-term",
+      "label": "BURN DRAMATIC FINISHING",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## BURN DRAMATIC FINISHING",
+          "line_start": 1002,
+          "line_end": 1005,
+          "anchor": "## BURN DRAMATIC FINISHING"
+        }
+      ],
+      "decision_note": "第 28 章「BURN DRAMATIC FINISHING」小节（源文 L1002）。（来源：L1002—L1005；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-29.md"
+    },
+    {
+      "id": "ch28-section-30-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 1060,
+          "line_end": 1062,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 28 章「平面设计」小节（源文 L1060）。（来源：L1060—L1062；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-30.md"
+    },
+    {
+      "id": "ch28-section-31-term",
+      "label": "美国政府项目",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 美国政府项目",
+          "line_start": 1086,
+          "line_end": 1088,
+          "anchor": "## · 美国政府项目"
+        }
+      ],
+      "decision_note": "第 28 章「美国政府项目」小节（源文 L1086）。（来源：L1086—L1088；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-31.md"
+    },
+    {
+      "id": "ch28-section-32-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 1096,
+          "line_end": 1096,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 28 章「参考文献」小节（源文 L1096）。（来源：L1096—L1096；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-32.md"
+    },
+    {
+      "id": "ch28-section-33-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 1098,
+          "line_end": 1100,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 28 章「文献综述」小节（源文 L1098）。（来源：L1098—L1100；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-33.md"
+    },
+    {
+      "id": "ch28-section-34-term",
+      "label": "图书",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 图书",
+          "line_start": 1136,
+          "line_end": 1140,
+          "anchor": "## 图书"
+        }
+      ],
+      "decision_note": "第 28 章「图书」小节（源文 L1136）。（来源：L1136—L1140；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-34.md"
+    },
+    {
+      "id": "ch28-section-35-term",
+      "label": "著作章节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 2062,
+          "line_end": 2064,
+          "anchor": "## 著作章节"
+        }
+      ],
+      "decision_note": "第 28 章「著作章节」小节（源文 L2062）。（来源：L2062—L2064；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-35.md"
+    },
+    {
+      "id": "ch28-section-36-term",
+      "label": "文章",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文章",
+          "line_start": 2072,
+          "line_end": 2074,
+          "anchor": "## 文章"
+        }
+      ],
+      "decision_note": "第 28 章「文章」小节（源文 L2072）。（来源：L2072—L2074；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-36.md"
+    },
+    {
+      "id": "ch28-section-37-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 2086,
+          "line_end": 2088,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 28 章「论文」小节（源文 L2086）。（来源：L2086—L2088；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch28-section-37.md"
+    }
+  ]
+}

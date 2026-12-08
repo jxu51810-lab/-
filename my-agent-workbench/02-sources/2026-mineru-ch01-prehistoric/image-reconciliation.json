@@ -1,0 +1,227 @@
+{
+  "doc_id": "2026-mineru-ch01-prehistoric",
+  "reconciliation_kind": "external_image_assets",
+  "verified_at": "2026-12-03",
+  "verified_by": "agent",
+  "source_pdf": "世界设计史/世界设计史I_章节切分/5第1章史前时代.pdf",
+  "method": {
+    "download": "逐张 curl 取回，记录 HTTP 状态、Content-Type、字节数与 sha256",
+    "identity_check": "与 PDF 内嵌图像做 64x64 灰度缩略图平均绝对差（MAD）比对，并取次优候选计算区分度",
+    "caption_check": "按 PDF 版面坐标取图片下方同栏图注块，与快照图注做标点归一化逐字比对",
+    "visual_confirm": "对存疑图注以 400–800 dpi 渲染原图目视核验"
+  },
+  "summary": {
+    "assets_total": 6,
+    "downloaded_ok": 6,
+    "caption_checked": 5,
+    "caption_identical": 2,
+    "caption_diff": 3,
+    "matched_to_pdf": 5,
+    "page_render": 1
+  },
+  "assets": [
+    {
+      "asset_id": "page-01-chapter-opener",
+      "markdown_line": 1,
+      "local_path": "02-sources/2026-mineru-ch01-prehistoric/external-assets/page-01-chapter-opener.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/f7bb42aa-b76e-4b90-a5f5-f586da8c5893/eb95230e8e1f6e976c56709d18be52d378fa24a99eb7ab61555fba2197c7634b.jpg",
+      "http": "200|image/jpeg|38846",
+      "sha256": "sha256:66a5b2d732806a4573e81e9b3904d1806fdc188c4515aeec90e838548ca13bae",
+      "width": 1048,
+      "height": 1579,
+      "bytes": 38846,
+      "pdf_match": {
+        "page": 1,
+        "xref": null,
+        "note": "章首页整版渲染块：与 PDF 第 1 页深色内容区裁剪比对 MAD=1.55，非独立插图资产"
+      }
+    },
+    {
+      "asset_id": "fig1-01",
+      "markdown_line": 52,
+      "local_path": "02-sources/2026-mineru-ch01-prehistoric/external-assets/fig1-01.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/f7bb42aa-b76e-4b90-a5f5-f586da8c5893/c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg",
+      "http": "200|image/jpeg|62909",
+      "sha256": "sha256:92e3dcb9abe7f4e1646c880dcd7374f37d3b8f585fd8b251564b6bdf9120b201",
+      "width": 923,
+      "height": 748,
+      "bytes": 62909,
+      "pdf_match": {
+        "page": 5,
+        "xref": 11780,
+        "width": 1389,
+        "height": 1126,
+        "similarity_mad": 6.76,
+        "runner_up_mad": 44.18,
+        "runner_up_page": 15,
+        "aspect_ratio_cdn": 1.234,
+        "aspect_ratio_pdf": 1.2336
+      }
+    },
+    {
+      "asset_id": "fig1-02",
+      "markdown_line": 60,
+      "local_path": "02-sources/2026-mineru-ch01-prehistoric/external-assets/fig1-02.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/f7bb42aa-b76e-4b90-a5f5-f586da8c5893/b56b17399b9d1cc8265926975bc72b1b0a6121424357c8170859813fb7ebd598.jpg",
+      "http": "200|image/jpeg|68920",
+      "sha256": "sha256:f63cad0f4f7ddf1889b5d3215559fb7c0a08227faf321bddd71d003d3da327df",
+      "width": 920,
+      "height": 512,
+      "bytes": 68920,
+      "pdf_match": {
+        "page": 5,
+        "xref": 11781,
+        "width": 1388,
+        "height": 774,
+        "similarity_mad": 10.85,
+        "runner_up_mad": 49.44,
+        "runner_up_page": 6,
+        "aspect_ratio_cdn": 1.7969,
+        "aspect_ratio_pdf": 1.7933
+      }
+    },
+    {
+      "asset_id": "fig1-03",
+      "markdown_line": 67,
+      "local_path": "02-sources/2026-mineru-ch01-prehistoric/external-assets/fig1-03.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/f7bb42aa-b76e-4b90-a5f5-f586da8c5893/5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg",
+      "http": "200|image/jpeg|30035",
+      "sha256": "sha256:1f5ce8c8318d714d2ba5dd54bd52d0d704afeab19457268dadbaa35e4dde8419",
+      "width": 634,
+      "height": 343,
+      "bytes": 30035,
+      "pdf_match": {
+        "page": 6,
+        "xref": 11788,
+        "width": 954,
+        "height": 515,
+        "similarity_mad": 13.98,
+        "runner_up_mad": 50.73,
+        "runner_up_page": 5,
+        "aspect_ratio_cdn": 1.8484,
+        "aspect_ratio_pdf": 1.8524
+      }
+    },
+    {
+      "asset_id": "fig1-04",
+      "markdown_line": 85,
+      "local_path": "02-sources/2026-mineru-ch01-prehistoric/external-assets/fig1-04.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/f7bb42aa-b76e-4b90-a5f5-f586da8c5893/37bc99d435ca44ebff064542ff9a0729bebfc9c852c01d8978abca5ba07dcefa.jpg",
+      "http": "200|image/jpeg|44350",
+      "sha256": "sha256:0acb36b887761fd37ef07de376d4c2292107857f94340504cc2b49ce3e7dcafe",
+      "width": 615,
+      "height": 404,
+      "bytes": 44350,
+      "pdf_match": {
+        "page": 7,
+        "xref": 11795,
+        "width": 917,
+        "height": 600,
+        "similarity_mad": 18.58,
+        "runner_up_mad": 102.59,
+        "runner_up_page": 8,
+        "aspect_ratio_cdn": 1.5223,
+        "aspect_ratio_pdf": 1.5283
+      }
+    },
+    {
+      "asset_id": "fig1-05",
+      "markdown_line": 102,
+      "local_path": "02-sources/2026-mineru-ch01-prehistoric/external-assets/fig1-05.jpg",
+      "url": "https://cdn-mineru.openxlab.org.cn/result/2026-12-01/f7bb42aa-b76e-4b90-a5f5-f586da8c5893/74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg",
+      "http": "200|image/jpeg|129524",
+      "sha256": "sha256:a51cfe6bacba515892dd115185e089290bde58640274b25ae8c27f7f5fba1808",
+      "width": 635,
+      "height": 587,
+      "bytes": 129524,
+      "pdf_match": {
+        "page": 8,
+        "xref": 11802,
+        "width": 952,
+        "height": 886,
+        "similarity_mad": 6.79,
+        "runner_up_mad": 60.34,
+        "runner_up_page": 13,
+        "aspect_ratio_cdn": 1.0818,
+        "aspect_ratio_pdf": 1.0745
+      }
+    }
+  ],
+  "captions": [
+    {
+      "asset_id": "fig1-01",
+      "figure_line": 56,
+      "snapshot_caption": "图1.01：玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚。",
+      "pdf_page": 5,
+      "pdf_caption": "图1.01；玛卡龚杜雷(Melka Kunture)出土的奥杜韦文化砍斫器，埃塞俄比亚。",
+      "verdict": "pdf_textlayer_variant",
+      "discrepancy_note": "快照「Kunrure」；PDF 文本层「Kunture」；800dpi 原图目视为「Kunnure」。三者不一致，快照为 n→r 转写错，书原文拼写为 Kunnure（真实考古遗址名通常作 Kunture，属原书拼写，不擅改）。",
+      "book_image_reading": {
+        "book_image": "MELKA KUNNURE"
+      }
+    },
+    {
+      "asset_id": "fig1-02",
+      "figure_line": 64,
+      "snapshot_caption": "图1.02：阿舍利手斧，公元前500,000至公元前300,000年间。",
+      "pdf_page": 5,
+      "pdf_caption": "图1.02:阿舍利手斧，公元前500,000至公元前300,000年间。",
+      "verdict": "identical",
+      "discrepancy_note": "标点归一化后逐字一致。",
+      "book_image_reading": null
+    },
+    {
+      "asset_id": "fig1-03",
+      "figure_line": 71,
+      "snapshot_caption": "图1.03：奥瑞纳Mode4工具，公元前37,000至公元前28,000年间。",
+      "pdf_page": 6,
+      "pdf_caption": "Z 1.03:奥瑞纳Mode4工具，公元前37,000至公元前28,000年间。",
+      "verdict": "pdf_textlayer_error",
+      "discrepancy_note": "PDF 文本层把「图」识为「Z」（Z 1.03）；快照「图1.03」正确，400dpi 原图目视确认为「图 1.03」。",
+      "book_image_reading": {
+        "book_image": "图 1.03"
+      }
+    },
+    {
+      "asset_id": "fig1-04",
+      "figure_line": 89,
+      "snapshot_caption": "图 1.04：绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。新石器时代，公元前 3500—公元前 2100 年。",
+      "pdf_page": 7,
+      "pdf_caption": "图1.04:緑岩斧，兰代尔派克(Langdale Pike)斧头工场产品。新石器时代，公元前3500-公元前2100年。",
+      "verdict": "pdf_textlayer_error",
+      "discrepancy_note": "PDF 文本层「緑岩斧」（日文异体）；快照「绿岩斧」正确，800dpi 原图目视为「绿」（糸部）。",
+      "book_image_reading": {
+        "book_image": "绿岩斧"
+      }
+    },
+    {
+      "asset_id": "fig1-05",
+      "figure_line": 106,
+      "snapshot_caption": "图1.05：陶制炊具，早期绳文文化时期，约公元前5000年。",
+      "pdf_page": 8,
+      "pdf_caption": "图1.05：陶制炊具，早期绳文文化时期，约公元前5000年。",
+      "verdict": "identical",
+      "discrepancy_note": "标点归一化后逐字一致。",
+      "book_image_reading": null
+    }
+  ],
+  "layout_findings": [
+    {
+      "finding_id": "LF-01",
+      "kind": "orphan_rights_line",
+      "snapshot_line": 49,
+      "detail": "L49 为孤立版权行「版权信息：Didier Descouens/Wikimedia Commons」，其上无对应图注；图1.02 的图注（L64）之后没有相邻版权行。原件 p5 中图1.01 与图1.02 各有独立版权行，快照把其中一条前置到正文之间。",
+      "impact": "图注—版权—图片的行跨度关联不能按视觉相邻推断；两条版权文本完全相同，无法凭文本判定归属，只能凭 PDF 坐标。",
+      "resolution": "已按 PDF 坐标确定：p5 图1.01（y=321）与图1.02（y=579）各带一条 Didier Descouens 版权行；L49 的孤立行归属图1.02。"
+    }
+  ],
+  "gate_effect": {
+    "R2": {
+      "before": "blocked：QF-05 的 6 个图片本体为外链，未离线核验，图注与版权不得升级为视觉证据",
+      "after": "已核验：6 张全部取回并入库（HTTP 200 / JPEG），其中 5 张与 PDF 内嵌插图逐一对应（MAD 6.76–18.58，次优 ≥44.18），1 张为章首页整版渲染块（与 p1 深色内容区裁剪 MAD=1.55）。5 条图注逐条比对，2 条逐字一致、3 条差异经原图目视裁定（1 条快照转写错、2 条 PDF 文本层错）。",
+      "remaining_issue": "无阻断项。图注与版权的行跨度关联仍须在 Semantic Unit 阶段显式登记，不因 R2 关闭而免除。",
+      "note": "R2 关闭表示「图片内容与图注归属已核实」，不等于图片可作为设计史论证的视觉证据——后者需在语义单元中显式挂接。"
+    }
+  },
+  "boundary_note": "只做核对，不产出知识元、claim 或语义裁决。图片本体按 CDN 原样保存，未做增强、裁剪或重编码（除重命名）。图注以快照与 PDF 文本层逐字比对，差异处以原图目视结果为准并同时记录三方读法，不静默取一。原书拼写（如 Melka Kunnure）按原样登记，不以「应为 Kunture」为由改写。"
+}

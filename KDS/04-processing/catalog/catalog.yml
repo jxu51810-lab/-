@@ -1,0 +1,206 @@
+# 分类账（逐对象 admit / pending / reject）
+# source_span: 手册 §8.2（L489–L502）、§11 第 3 步检查点（L619）
+# 基准：wdh-ch01（《世界设计史》第 1 章），全文 145 行
+
+version: 1
+source: wdh-ch01
+reviewed_by: agent
+reviewed_at: 2026-12-03
+
+# ── admit：过准入四问，已建卡 ──────────────────────────────
+admit:
+  - object: 奥杜韦文化
+    span: L38–L40
+    role: subject
+    type: culture
+    ku: units/cultures/oldowan
+    reason: 来源给出命名、得名地、分布、别称、原料与制作工序，断言充分
+  - object: 阿舍利文化
+    span: L42–L46
+    role: subject
+    type: culture
+    ku: units/cultures/acheulean
+    reason: 来源给出命名、器形分类、两面器特征、工具组合与用途争论
+  - object: 莫斯特文化
+    span: L75
+    role: subject
+    type: culture
+    ku: units/cultures/mousterian
+    reason: 来源给出 Mode 3 定位、源流、工艺与关联人群
+  - object: 奥瑞纳文化
+    span: L77
+    role: subject
+    type: culture
+    ku: units/cultures/aurignacian
+    reason: 来源给出年代地域、代表性工具、命名地与制造者
+  - object: 绳文文化
+    span: L106、L110
+    role: subject
+    type: culture
+    ku: units/cultures/jomon
+    reason: 来源给出年代跨度、陶器地位、功能、装饰与工艺性质判断
+  - object: 勒瓦卢瓦技术
+    span: L75
+    role: subject
+    type: procedure
+    ku: units/procedures/levallois-technique
+    reason: 可重复、有角色与步骤特征，来源给出工序描述与关联人群
+  - object: 候姆皋弓
+    span: L79
+    role: subject
+    type: work
+    ku: units/works/holmgaard-bow
+    reason: 单品可指认，来源给出出土地、年代、地位与制作要求
+  - object: 兰代尔绿岩斧
+    span: L89、L98
+    role: subject
+    type: work
+    ku: units/works/langdale-greenstone-axe
+    reason: 图注给出器物、产地与年代，正文给出材质与工艺
+  - object: 拉斯科洞窟
+    span: L116、L118
+    role: subject
+    type: place
+    ku: units/places/lascaux
+    reason: 地理实体，来源给出位置、年代、图像内容与学术关注度
+  - object: 阿尔塔米拉洞窟
+    span: L116、L118
+    role: subject
+    type: place
+    ku: units/places/altamira
+    reason: 地理实体，来源给出位置、年代与图像内容
+  - object: 兰代尔派克
+    span: L89、L98
+    role: subject
+    type: place
+    ku: units/places/langdale-pike
+    reason: 地理实体，来源给出工场性质、原料与产品
+  - object: 阿杰尔高原
+    span: L126
+    role: subject
+    type: place
+    ku: units/places/tassili-n-ajjer
+    reason: 来源给出位置、年代、图像题材与畜牧语境
+  - object: 三时代体系
+    span: L16、L81、L83
+    role: subject
+    type: term
+    ku: units/terms/three-age-system
+    reason: 可下定义，来源给出定义、提出者、目的、构成与使用限制
+  - object: 托姆森
+    span: L81
+    role: actor
+    type: person
+    ku: units/persons/thomsen
+    reason: 单个自然人，来源给出生卒、国籍、身份与体系归属
+  - object: 丹尼尔·威尔逊
+    span: L81
+    role: actor
+    type: person
+    ku: units/persons/daniel-wilson
+    reason: 单个自然人，来源给出生卒、活动地、方法、发表与影响
+  - object: 路易斯·利基
+    span: L38
+    role: actor
+    type: person
+    ku: units/persons/louis-leakey
+    reason: 单个自然人，来源给出身份与发现行为
+  - object: 克里斯托弗·斯特林格
+    span: L30
+    role: actor
+    type: person
+    ku: units/persons/christopher-stringer
+    reason: 单个自然人，来源给出其名下理论与支持度
+  - object: 米尔福德·沃尔波夫
+    span: L30
+    role: actor
+    type: person
+    ku: units/persons/milford-wolpoff
+    reason: 单个自然人，来源给出其对抗理论的内容
+  - object: 马雷克·科恩
+    span: L46
+    role: actor
+    type: person
+    ku: units/persons/marek-kohn
+    reason: 单个自然人，来源给出其手斧象征目的的主张与论据
+  - object: 史蒂芬·米森
+    span: L46
+    role: actor
+    type: person
+    ku: units/persons/steven-mithen
+    reason: 单个自然人，来源给出其共同主张与论据
+
+# ── pending：有断言但身份/类型/范围未定 ────────────────────
+pending:
+  - object: 能人（Homo habilis）
+    span: L8
+    role: subject
+    type: null
+    reason: 生物学分类单元，15 类无对应类型（非人物、非文化）；且非「单个自然人」→ 入 Other 池，待类型演化裁决
+  - object: 智人（Homo sapiens）
+    span: L18、L75
+    role: context
+    type: null
+    reason: 同上，物种层面对象
+  - object: 穴居人
+    span: L75
+    role: context
+    type: null
+    reason: 原文称其为「现代人或智人的一个亚种群」，属分类单元而非个体
+  - object: 石器时代 / 旧石器时代 / 中石器时代 / 新石器时代
+    span: L83
+    role: context
+    type: term
+    reason: 可下定义，但本章将其作为三时代体系的内部划分叙述；是否单独立卡待与 three-age-system 的粒度关系裁决
+  - object: 手斧 / 扁斧 / 镰刀 / 陶罐
+    span: L42、L98、L100、L110
+    role: subject
+    type: work
+    reason: 均为器物类别而非可指认单品；本章未给出具体藏品，待定是否按「类」建卡
+  - object: 礼堂洞穴（Auditorium Cave）
+    span: L114
+    role: subject
+    type: place
+    reason: 原文地名夹带英文与邦名（「中央邦礼堂洞穴（Auditorium Cave state of Madhya Pradesh）」），写法可疑，未核
+  - object: 瓦隆蓬达尔克 / 佩什摩尔 / 哥姆洞穴 / 卡斯蒂约
+    span: L116
+    role: mention_only
+    type: place
+    reason: 仅作拉斯科、阿尔塔米拉的并列地点出现，无独立陈述
+  - object: 丹麦国家博物馆
+    span: L81
+    role: context
+    type: institution
+    reason: 仅作为威尔逊模仿排列方式的场所出现，未给出机构沿革或职能，范围未定
+  - object: 奥杜韦峡谷 / 坦桑尼亚 / 撒哈拉沙漠 / 英国湖区
+    span: L38、L126、L98
+    role: context
+    type: place
+    reason: 作为得名地或原料产地出现，未构成独立地理实体的实质陈述
+
+# ── reject：角色不可建卡，或断言与端点皆无 ──────────────────
+reject:
+  - object: 克莱夫·庞廷（Clive Ponting）
+    span: L130
+    role: apparatus
+    reason: 书目作者，属学术装置
+  - object: J. M. 罗伯茨（J. M. Roberts）
+    span: L130
+    role: apparatus
+    reason: 书目作者，属学术装置
+  - object: 胡哈·安那尔（Hugh Honour）
+    span: L130
+    role: apparatus
+    reason: 书目作者，属学术装置
+  - object: 约翰·弗莱明（John Fleming）
+    span: L130
+    role: apparatus
+    reason: 书目作者，属学术装置
+  - object: 玛丽琳·斯托克斯塔德（Marilyn Stokstad）
+    span: L130
+    role: apparatus
+    reason: 书目作者，属学术装置
+  - object: 刘易斯·芒福德（Lewis Mumford）
+    span: L16
+    role: apparatus
+    reason: 仅被引述其对文明/文化的界定，属学术装置引用，非本章研究对象

@@ -1,0 +1,722 @@
+{
+  "batch": "ch13-a",
+  "cards": [
+    {
+      "slug": "american-civil-war",
+      "candidate_id": "american-civil-war-event",
+      "type": "event",
+      "title": "内战",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L9",
+      "location": "第13章，`## ·简介`第一段",
+      "sentence_summary": "南方 1860 年退出联邦并发动内战，北方 1865 年取胜；是本章工业与设计叙述的背景事件。",
+      "description_zh": "美国内战。南北方因奴隶制问题高度紧张，南方以农业种植园经济为基础，北方为小农场与制造业；1860 年南方退出联邦并发动内战，历经艰苦斗争，北方于 1865 年取得胜利。",
+      "source_context": "源文用作 19 世纪后半美国工业化叙述的历史背景（省工机械、假肢需求、南方重建等）。",
+      "gaps": "源文未用「美国内战」全称，无正式起讫年份（仅 1860 退出联邦、1865 取胜两处年份）；无英文事件名。",
+      "confidence": "high",
+      "relations_note": "与假肢（帕尔默公司产能）、南方染织业、《奴隶解放宣言》等卡有背景关联；不建边。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "内战",
+          "span": "L9",
+          "claim": "源文使用的名称。",
+          "scope": "entity_identity_only",
+          "quote": "这成为南方在1860年退出联邦以及发动内战的主要原因"
+        },
+        {
+          "name": "date_range",
+          "value": "南方1860年退出联邦并发动内战，北方1865年取得胜利",
+          "span": "L9",
+          "claim": "源文给出年份与结果。",
+          "scope": "basic_fact",
+          "quote": "这成为南方在1860年退出联邦以及发动内战的主要原因。历经艰苦的斗争，北方最终于1865年取得胜利"
+        },
+        {
+          "name": "cause",
+          "value": "南北方因奴隶制引起的纷争高度紧张；南方经济基础是依赖奴隶劳动的大型种植园，北方小型农场与制造业并存",
+          "span": "L9",
+          "claim": "源文给出原因。",
+          "scope": "basic_fact",
+          "quote": "南、北方的关系仍旧高度紧张，这在很大程度上是由于奴隶制而引起的纷争"
+        }
+      ]
+    },
+    {
+      "slug": "homestead-act",
+      "candidate_id": "homestead-act-event",
+      "type": "event",
+      "title": "《移居法》",
+      "name_en": "HomesteadAct",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L13",
+      "location": "第13章，`## ·简介`第三段",
+      "sentence_summary": "1862 年通过的《移居法》鼓励大量开拓者向西迁移，在以微薄资金从政府购得的大片土地上耕作。",
+      "description_zh": "1862 年通过的《移居法》，鼓励大量开拓者向西迁移，在以微薄的资金从政府购得的大片土地上耕作。",
+      "source_context": "与铁路扩张并列，作为美国形成全国性市场的背景。",
+      "gaps": "源文英文写作「HomesteadAct」无空格（版面/OCR），照录不代补。",
+      "confidence": "high",
+      "relations_note": "与铁路扩张共同促成全国性市场；不建边。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "《移居法》（HomesteadAct）",
+          "span": "L13",
+          "claim": "源文给出的名称与英文。",
+          "scope": "entity_identity_only",
+          "quote": "1862年《移居法》（HomesteadAct）的通过"
+        },
+        {
+          "name": "date_range",
+          "value": "1862年",
+          "span": "L13",
+          "claim": "源文给出通过年份。",
+          "scope": "basic_fact",
+          "quote": "1862年《移居法》（HomesteadAct）的通过又鼓励了大量的开拓者向西迁移"
+        },
+        {
+          "name": "result",
+          "value": "鼓励大量开拓者向西迁移，在以微薄的资金从政府购得的大片土地上耕作",
+          "span": "L13",
+          "claim": "源文给出效果。",
+          "scope": "source_claim",
+          "quote": "又鼓励了大量的开拓者向西迁移，在以微薄的资金从政府购得的大片土地上耕作"
+        }
+      ]
+    },
+    {
+      "slug": "horatio-greenough",
+      "candidate_id": "horatio-greenough-person",
+      "type": "person",
+      "title": "霍拉肖·格里诺",
+      "name_en": "Horatio Greenough",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L23",
+      "location": "第13章，`## ·简介`第五段",
+      "sentence_summary": "雕塑家；提出将简洁视作美国设计美学根基的早期论点，批判古典与哥特样式复兴，为实用与功能的建筑辩护。",
+      "description_zh": "雕塑家霍拉肖·格里诺（1805—1852），提出一个早期论点，将简洁视作美国设计美学的根基。在其主要关于建筑的著述中批判古典样式与哥特样式的复兴，为一种基于实用与功能的建筑做出辩护。",
+      "source_context": "源文以他为「美国风格」理论论述的代表人物。",
+      "gaps": "人名跨行切裂：L21 尾为「霍拉肖·格里诺」，L23 头接「（Horatio Greenough, 1805—1852 年）」。",
+      "confidence": "high",
+      "relations_note": "其文集 yankee-stonecutter-travels 另卡；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1805—1852 年",
+          "span": "L23",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "（Horatio Greenough, 1805—1852 年）提出了一个早期论点"
+        },
+        {
+          "name": "occupation",
+          "value": "雕塑家",
+          "span": "L21",
+          "claim": "源文给出职业。",
+          "scope": "entity_identity_only",
+          "quote": "雕塑家霍拉肖·格里诺"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "提出将简洁视作美国设计美学根基的早期论点；批判古典样式与哥特样式的复兴，为基于实用与功能的建筑做出辩护",
+          "span": "L23",
+          "claim": "源文概括其论点。",
+          "scope": "source_claim",
+          "quote": "将简洁视作美国设计美学的根基。在其主要关于建筑的著述中，格里诺批判古典样式与哥特样式的复兴，为一种基于实用与功能的建筑做出辩护"
+        },
+        {
+          "name": "major_contributions",
+          "value": "在一篇写于1831年的论文中，将造船描述为建筑师的范例（船只的设计与功能完美地融合）；在之后的一篇文章中面向自然，将进化适应的法则看作对设计很有用处的隐喻",
+          "span": "L23",
+          "claim": "源文给出两项具体论点。",
+          "scope": "source_claim",
+          "quote": "在一篇写于 1831 年的论文中，他将造船描述为建筑师的范例，因为船只的设计与功能完美地融合"
+        }
+      ]
+    },
+    {
+      "slug": "yankee-stonecutter-travels",
+      "candidate_id": "yankee-stonecutter-travels-publication",
+      "type": "publication",
+      "title": "《一个美国佬石匠的旅行、观察与经历》",
+      "name_en": "The Travels, Observations, and Experience of a Yankee Stonecutter",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L23",
+      "location": "第13章，`## ·简介`第五段",
+      "sentence_summary": "格里诺 1852 年出版的文集，充分表达其设计观点；一个世纪后以《形式与功能》之名再版。",
+      "description_zh": "霍拉肖·格里诺出版于 1852 年的文集《一个美国佬石匠的旅行、观察与经历》，格里诺在其中充分地表达了他的观点（简洁为美国设计美学之根基等）。",
+      "source_context": "源文说这本书在一个世纪之后再次出版，时名为《形式与功能》（Form and Function）。",
+      "gaps": "重版年未给（仅「一个世纪之后」）；重版本名《形式与功能》并入 impact 不另立卡。",
+      "confidence": "high",
+      "relations_note": "作者 horatio-greenough 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "The Travels, Observations, and Experience of a Yankee Stonecutter",
+          "span": "L23",
+          "claim": "源文给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "一部名为《一个美国佬石匠的旅行、观察与经历》（The Travels, Observations, and Experience of a Yankee Stonecutter）的文集"
+        },
+        {
+          "name": "author",
+          "value": "霍拉肖·格里诺（Horatio Greenough）",
+          "span": "L23",
+          "claim": "源文明确作者。",
+          "scope": "basic_fact",
+          "quote": "格里诺充分地表达了他的观点"
+        },
+        {
+          "name": "publication_year",
+          "value": "1852",
+          "span": "L23",
+          "claim": "源文给出出版年。",
+          "scope": "bibliographic_fact",
+          "quote": "在出版于 1852 年"
+        },
+        {
+          "name": "publication_type",
+          "value": "文集",
+          "span": "L23",
+          "claim": "源文给出体裁。",
+          "scope": "entity_identity_only",
+          "quote": "的文集中"
+        },
+        {
+          "name": "impact",
+          "value": "这本书在一个世纪之后再次出版，时名为《形式与功能》（Form and Function）",
+          "span": "L23",
+          "claim": "源文给出后世影响。",
+          "scope": "source_claim",
+          "quote": "这本书在一个世纪之后再次出版，时名为《形式与功能》（Form and Function）"
+        }
+      ]
+    },
+    {
+      "slug": "shakers",
+      "candidate_id": "shakers-culture",
+      "type": "culture",
+      "title": "震颤派",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L27",
+      "location": "第13章，`## ·震颤派`全节",
+      "sentence_summary": "由安·李创建的宗教群体；以简朴家具与大量发明著称，设计处于其精神信仰的中枢。",
+      "description_zh": "震颤派是由安·李创建的宗教群体，发展高峰期 1820—1850 年。以简朴家具著称，实际上是那个时代领先的发明家；持守「设计的目的是满足生活最基本的需求」的信念，力图避免过度与奢华，相信美是一种使用的功能并由此拒绝过度装饰；在小范围内接受工业并采用机器，只要这些东西能提高工作效率。",
+      "source_context": "源文称其简约美学在所设计的所有产品中都有体现，是 19 世纪美国住宅设计中「适合工业时代机械产品的风格」的例外。",
+      "gaps": "源文未给英文 Shakers 名称，故 name_en 留空；18 个定居点未逐一列出。",
+      "confidence": "high",
+      "relations_note": "ann-lee、tabitha-babbitt、joseph-meacham、david-rowley、orren-haskins、james-calver、new-lebanon-shaker-community 等另卡；1876 年费城展出见 shaker-improved-washing-machine；不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "震颤派",
+          "span": "L27",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "震颤派是一个宗教群体"
+        },
+        {
+          "name": "definition",
+          "value": "宗教群体，由一位名为安·李的英国妇女创建",
+          "span": "L27",
+          "claim": "源文给出定义。",
+          "scope": "basic_fact",
+          "quote": "震颤派是一个宗教群体，由一位名为安·李（Ann Lee）的英国妇女创建"
+        },
+        {
+          "name": "temporal_scope",
+          "value": "发展高峰期1820—1850年；群体盛及1850年左右后成员衰减",
+          "span": "L27",
+          "claim": "源文给出时段。",
+          "scope": "basic_fact",
+          "quote": "简洁是19世纪震颤派设计的基调，尤其是在其发展高峰期（1820—1850年）"
+        },
+        {
+          "name": "geographic_scope",
+          "value": "至1840年，已有4,000至6,000名男子、妇女和孩子生活在遍及缅因州和肯塔基州的18个定居点",
+          "span": "L27",
+          "claim": "源文给出规模与分布。",
+          "scope": "basic_fact",
+          "quote": "至1840年，已有4,000至6,000名男子、妇女和孩子生活在遍及缅因州和肯塔基州的18个定居点了"
+        },
+        {
+          "name": "characteristics",
+          "value": "以简朴家具著称；实际上是那个时代领先的发明家；持守设计的目的是满足生活最基本的需求这一信念",
+          "span": "L29",
+          "claim": "源文给出设计特征与信条。",
+          "scope": "source_claim",
+          "quote": "震颤派以其简朴的家具著称，他们实际上是那个时代领先的发明家。震颤派成员持守设计的目的是满足生活最基本的需求这一信念"
+        },
+        {
+          "name": "examples",
+          "value": "晒衣夹、水能驱动的冷却风扇、豌豆脱壳机、肥料撒施机、金属笔、苹果削皮器和挖核器",
+          "span": "L29",
+          "claim": "源文列举发明（「肥料撒施机、 金属笔」处源文有版面空格，此处引文保留）。",
+          "scope": "source_claim",
+          "quote": "发明出各式各样的工具和机械，包括常见的晒衣夹、水能驱动的冷却风扇、豌豆脱壳机、肥料撒施机、 金属笔、苹果削皮器和挖核器"
+        },
+        {
+          "name": "historical_context",
+          "value": "1850年左右后成员衰减：禁欲主义使群体无法通过新生儿实现人口再生；工业化与西部扩张减少了吸引力；至内战结束严重减员",
+          "span": "L46",
+          "claim": "源文给出衰败原因。",
+          "scope": "source_claim",
+          "quote": "减少的原因之一是禁欲主义，这是震颤派基本教义之一。禁欲主义使得群体无法通过新生儿实现人口再生"
+        },
+        {
+          "name": "distinctions",
+          "value": "如英国工艺美术运动的设计师们一样推崇手工艺者而非专业技工，但在小范围内接受工业并采用机器",
+          "span": "L33",
+          "claim": "源文给出与工艺美术运动的异同。",
+          "scope": "source_claim",
+          "quote": "正如英国工艺美术运动的设计师们一样，他们推崇手工艺者，而非专业的技工，但他们在小范围内接受工业并采用机器"
+        }
+      ]
+    },
+    {
+      "slug": "ann-lee",
+      "candidate_id": "ann-lee-person",
+      "type": "person",
+      "title": "安·李",
+      "name_en": "Ann Lee",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L27",
+      "location": "第13章，`## ·震颤派`第一段",
+      "sentence_summary": "震颤派创建者；1774 年带一小群追随者从英国来到纽约，在美国组织自给自足的宗教团体。",
+      "description_zh": "震颤派创建者安·李，英国妇女，1774 年带着一小群追随者来到纽约。她成长在英国工业城市之一的曼彻斯特，无法接受快速工业化带来的恶劣生活环境。在美国，她组织了一些小规模的自给自足的宗教团体。",
+      "source_context": "源文另记她在震颤派成员中倡导避免过度与奢华。",
+      "gaps": "源文未给生卒年。",
+      "confidence": "high",
+      "relations_note": "shakers 卡记其创建语义；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "震颤派创建者（英国妇女）",
+          "span": "L27",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "震颤派是一个宗教群体，由一位名为安·李（Ann Lee）的英国妇女创建"
+        },
+        {
+          "name": "birthplace",
+          "value": "英国曼彻斯特",
+          "span": "L27",
+          "claim": "源文给出成长地。",
+          "scope": "basic_fact",
+          "quote": "李成长在英国工业城市之一的曼彻斯特"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "1774年带着一小群追随者来到纽约；在美国组织了一些小规模的自给自足的宗教团体",
+          "span": "L27",
+          "claim": "源文给出主要事迹。",
+          "scope": "source_claim",
+          "quote": "她在1774年带着一小群追随者来到纽约"
+        },
+        {
+          "name": "influences",
+          "value": "其倡导使震颤派成员力图避免过度与奢华，相信美是一种使用的功能并由此拒绝过度装饰",
+          "span": "L33",
+          "claim": "源文给出影响。",
+          "scope": "source_claim",
+          "quote": "在安·李的倡导下，震颤派成员力图避免过度与奢华，他们相信美是一种使用的功能并由此拒绝过度装饰"
+        }
+      ]
+    },
+    {
+      "slug": "tabitha-babbitt",
+      "candidate_id": "tabitha-babbitt-person",
+      "type": "person",
+      "title": "塔比瑟·巴比特",
+      "name_en": "Tabitha Babbitt",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L29",
+      "location": "第13章，`## ·震颤派`第二段",
+      "sentence_summary": "震颤派妇女；1810 年发明第一把环形锯，设计创意源自她的手纺车。",
+      "description_zh": "震颤派妇女塔比瑟·巴比特（1779—1853），第一把环形锯的发明者（1810 年）。设计创意源自她的手纺车；她认识到水能驱动的环形锯锯起木料来会比人操作的手锯更为迅速，而她的发明也促生了其他机器，例如刨床。",
+      "source_context": "源文以她为例说明震颤派男女分车间工作都展现出创造精神。",
+      "gaps": "源文未给出生卒年之外的生平细节。",
+      "confidence": "high",
+      "relations_note": "属震颤派群体（shakers）；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1779—1853年",
+          "span": "L29",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "第一把环形锯是由一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的"
+        },
+        {
+          "name": "occupation",
+          "value": "震颤派成员（妇女）",
+          "span": "L29",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "第一把环形锯是由一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1810年发明第一把环形锯，设计创意源自她的手纺车；认识到水能驱动的环形锯锯木比手锯更迅速；其发明促生了刨床等其他机器",
+          "span": "L29",
+          "claim": "源文给出主要发明。",
+          "scope": "source_claim",
+          "quote": "这一设计创意源自于她的手纺车。巴比特认识到水能驱动的环形锯锯起木料来会比人操作的手锯更为迅速，而她的发明也促生了其他机器，例如刨床"
+        }
+      ]
+    },
+    {
+      "slug": "joseph-meacham",
+      "candidate_id": "joseph-meacham-person",
+      "type": "person",
+      "title": "约瑟夫·米查姆",
+      "name_en": "Joseph Meacham",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L33",
+      "location": "第13章，`## ·震颤派`第四段",
+      "sentence_summary": "震颤派重要人物之一；在《路标》（约 1790）中写明「诚恳而精良、朴实有度」的设计原则。",
+      "description_zh": "震颤派的重要人物之一，教徒约瑟夫·米查姆。在他的著作《路标》（Way-Marks）（1790 年左右）中写明设计应「力求诚恳而精良，但也要朴实有度——既不张扬也不粗陋」。",
+      "source_context": "源文以此说明设计处于震颤派精神信仰的中枢。",
+      "gaps": "源文未给生卒年。",
+      "confidence": "high",
+      "relations_note": "著作 way-marks 另卡；不建边。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "震颤派的重要人物之一，教徒",
+          "span": "L33",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "震颤派的重要人物之一，教徒约瑟夫·米查姆（Joseph Meacham）在他的著作《路标》"
+        },
+        {
+          "name": "key_publications",
+          "value": "《路标》（Way-Marks）（1790年左右）",
+          "span": "L33",
+          "claim": "源文给出著作。",
+          "scope": "bibliographic_fact",
+          "quote": "在他的著作《路标》（Way-Marks）（1790年左右）中写道"
+        }
+      ]
+    },
+    {
+      "slug": "way-marks",
+      "candidate_id": "way-marks-publication",
+      "type": "publication",
+      "title": "《路标》",
+      "name_en": "Way-Marks",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L33",
+      "location": "第13章，`## ·震颤派`第四段",
+      "sentence_summary": "约瑟夫·米查姆约 1790 年的著作；记「诚恳而精良、朴实有度」的震颤派设计原则。",
+      "description_zh": "震颤派教徒约瑟夫·米查姆的著作《路标》（Way-Marks）（1790 年左右）。其中写道：「我们在教会中从事的(所有)工作、制作的所有物品，都应该力求诚恳而精良，但也要朴实有度——既不张扬也不粗陋。」",
+      "source_context": "源文引此句说明震颤派的设计信条。",
+      "gaps": "源文未给出版社与出版地；引文内「(所有)」为源文原样（半角括号），照录。",
+      "confidence": "high",
+      "relations_note": "作者 joseph-meacham 另卡；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Way-Marks",
+          "span": "L33",
+          "claim": "源文给出英文书名。",
+          "scope": "entity_identity_only",
+          "quote": "在他的著作《路标》（Way-Marks）（1790年左右）中写道"
+        },
+        {
+          "name": "author",
+          "value": "约瑟夫·米查姆（Joseph Meacham）",
+          "span": "L33",
+          "claim": "源文明确作者。",
+          "scope": "basic_fact",
+          "quote": "教徒约瑟夫·米查姆（Joseph Meacham）在他的著作《路标》"
+        },
+        {
+          "name": "publication_year",
+          "value": "1790年左右",
+          "span": "L33",
+          "claim": "源文给出约年。",
+          "scope": "bibliographic_fact",
+          "quote": "《路标》（Way-Marks）（1790年左右）"
+        },
+        {
+          "name": "publication_type",
+          "value": "著作",
+          "span": "L33",
+          "claim": "源文称「著作」。",
+          "scope": "entity_identity_only",
+          "quote": "在他的著作《路标》（Way-Marks）"
+        },
+        {
+          "name": "contents",
+          "value": "「我们在教会中从事的(所有)工作、制作的所有物品，都应该力求诚恳而精良，但也要朴实有度——既不张扬也不粗陋。」",
+          "span": "L33",
+          "claim": "源文直接引用原文。",
+          "scope": "source_claim",
+          "quote": "我们在教会中从事的(所有)工作、制作的所有物品，都应该力求诚恳而精良，但也要朴实有度——既不张扬也不粗陋"
+        }
+      ]
+    },
+    {
+      "slug": "david-rowley",
+      "candidate_id": "david-rowley-person",
+      "type": "person",
+      "title": "大卫·罗利",
+      "name_en": "David Rowley",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L44",
+      "location": "第13章，`## ·震颤派`第五段（图13.01 前后）",
+      "sentence_summary": "纽约新黎巴嫩震颤派群落首要的家具制作者，以多产著称。",
+      "description_zh": "新黎巴嫩震颤派群落首要的家具制作者大卫·罗利（1779—1855），他以多产而著称，其中的成员还包括奥伦·哈斯金斯和杰姆斯·卡尔沃。",
+      "source_context": "与图 13.01 震颤派座椅同段出现。",
+      "gaps": "源文未给独立作品清单；「其中的成员」的群体指涉（罗利领导的工作群体）源文表述含糊，照录。",
+      "confidence": "high",
+      "relations_note": "罗利、哈斯金斯、卡尔沃三人为同一制作群体成员；群体与 shakers、new-lebanon-shaker-community 关联；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1779—1855 年",
+          "span": "L44",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "是大卫·罗利（David Rowley, 1779—1855 年），他以多产而著称"
+        },
+        {
+          "name": "occupation",
+          "value": "新黎巴嫩震颤派群落首要的家具制作者",
+          "span": "L37",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "纽约的新黎巴嫩震颤派群落是家具制作的中心，而那里首要的家具制作者"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "以多产著称；其成员还包括奥伦·哈斯金斯和杰姆斯·卡尔沃",
+          "span": "L44",
+          "claim": "源文给出评价与群体成员。",
+          "scope": "source_claim",
+          "quote": "是大卫·罗利（David Rowley, 1779—1855 年），他以多产而著称，其中的成员还包括奥伦·哈斯金斯（Orren Haskins, 1815—1892 年）和杰姆斯·卡尔沃（JamesCalver, 1839—1913 年）"
+        }
+      ]
+    },
+    {
+      "slug": "orren-haskins",
+      "candidate_id": "orren-haskins-person",
+      "type": "person",
+      "title": "奥伦·哈斯金斯",
+      "name_en": "Orren Haskins",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L44",
+      "location": "第13章，`## ·震颤派`第五段",
+      "sentence_summary": "震颤派家具制作者，大卫·罗利群体的成员之一。",
+      "description_zh": "震颤派家具制作者奥伦·哈斯金斯（1815—1892），大卫·罗利以多产著称的制作群体成员之一。",
+      "source_context": "与罗利、卡尔沃同句出现。",
+      "gaps": "源文仅一句提及，未给独立作品。",
+      "confidence": "medium",
+      "relations_note": "同罗利群体；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1815—1892 年",
+          "span": "L44",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "其中的成员还包括奥伦·哈斯金斯（Orren Haskins, 1815—1892 年）和杰姆斯·卡尔沃"
+        },
+        {
+          "name": "occupation",
+          "value": "震颤派家具制作者（大卫·罗利群体成员）",
+          "span": "L44",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "其中的成员还包括奥伦·哈斯金斯（Orren Haskins, 1815—1892 年）"
+        }
+      ]
+    },
+    {
+      "slug": "james-calver",
+      "candidate_id": "james-calver-person",
+      "type": "person",
+      "title": "杰姆斯·卡尔沃",
+      "name_en": "James Calver",
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L44",
+      "location": "第13章，`## ·震颤派`第五段",
+      "sentence_summary": "震颤派家具制作者，大卫·罗利群体的成员之一。",
+      "description_zh": "震颤派家具制作者杰姆斯·卡尔沃（1839—1913），大卫·罗利制作群体成员之一。",
+      "source_context": "与罗利、哈斯金斯同句出现。",
+      "gaps": "源文英文写作「JamesCalver」连写无空格（版面/OCR），照录不代补。",
+      "confidence": "medium",
+      "relations_note": "同罗利群体；不建边。",
+      "fields": [
+        {
+          "name": "birth_death",
+          "value": "1839—1913 年",
+          "span": "L44",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "杰姆斯·卡尔沃（JamesCalver, 1839—1913 年）"
+        },
+        {
+          "name": "occupation",
+          "value": "震颤派家具制作者（大卫·罗利群体成员）",
+          "span": "L44",
+          "claim": "源文给出身份。",
+          "scope": "entity_identity_only",
+          "quote": "其中的成员还包括奥伦·哈斯金斯（Orren Haskins, 1815—1892 年）和杰姆斯·卡尔沃（JamesCalver, 1839—1913 年）"
+        }
+      ]
+    },
+    {
+      "slug": "new-lebanon-shaker-community",
+      "candidate_id": "new-lebanon-shaker-community-place",
+      "type": "place",
+      "title": "新黎巴嫩震颤派群落",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L37",
+      "location": "第13章，`## ·震颤派`第五段",
+      "sentence_summary": "纽约的新黎巴嫩震颤派群落，是震颤派家具制作的中心。",
+      "description_zh": "纽约的新黎巴嫩震颤派群落是震颤派家具制作的中心，那里有首要的家具制作者大卫·罗利。",
+      "source_context": "与图 13.01 梯式靠背椅同段出现。",
+      "gaps": "源文未给坐标与沿革；「新黎巴嫩」英文地名源文未给。",
+      "confidence": "high",
+      "relations_note": "属震颤派群体聚落；david-rowley 在此制作家具；不建边。",
+      "fields": [
+        {
+          "name": "modern_name",
+          "value": "新黎巴嫩（纽约）",
+          "span": "L37",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "纽约的新黎巴嫩震颤派群落是家具制作的中心"
+        },
+        {
+          "name": "place_type",
+          "value": "震颤派群落（聚落）",
+          "span": "L37",
+          "claim": "源文给出性质。",
+          "scope": "entity_identity_only",
+          "quote": "纽约的新黎巴嫩震颤派群落是家具制作的中心"
+        },
+        {
+          "name": "historical_context",
+          "value": "是震颤派家具制作的中心，有首要的家具制作者大卫·罗利",
+          "span": "L37",
+          "claim": "源文给出地位。",
+          "scope": "source_claim",
+          "quote": "纽约的新黎巴嫩震颤派群落是家具制作的中心，而那里首要的家具制作者"
+        }
+      ]
+    },
+    {
+      "slug": "shaker-ladder-back-chair",
+      "candidate_id": "shaker-ladder-back-chair-work",
+      "type": "work",
+      "title": "震颤派梯式靠背椅",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L37",
+      "location": "第13章，`## ·震颤派`第五段（图13.01）",
+      "sentence_summary": "震颤派家具最著名的例子；木钉支撑的圆腿、编织坐垫、微曲的支撑椅背板条。",
+      "description_zh": "或许震颤派家具最为著名的例子是梯式靠背椅或板条靠背椅，它由一些部件组成：木钉支撑的圆腿、编织坐垫以及微曲的支撑椅背板条（图13.01）。震颤派制造了各种形态的梯式靠背椅，包括一种摇椅和缩小版的儿童椅。",
+      "source_context": "纽约新黎巴嫩群落是家具制作中心。",
+      "gaps": "图注署「佚名」（版权 Alfred Eisenstaedt/Time & Life Pictures/Getty Images）：creator 属 CC-01 受监视字段，佚名无端点，不进内容层也不建边；源文未给制作年份。",
+      "confidence": "high",
+      "relations_note": "creator=佚名，无端点；制作群体 david-rowley 等另卡但不建边（无从判定具体座椅归属）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "梯式靠背椅（板条靠背椅）",
+          "span": "L37",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "或许震颤派家具最为著名的例子是梯式靠背椅或板条靠背椅"
+        },
+        {
+          "name": "visual_features",
+          "value": "木钉支撑的圆腿、编织坐垫以及微曲的支撑椅背板条",
+          "span": "L37",
+          "claim": "源文给出构造特征。",
+          "scope": "source_claim",
+          "quote": "它由一些部件组成：木钉支撑的圆腿、编织坐垫以及微曲的支撑椅背板条（图13.01）"
+        },
+        {
+          "name": "cultural_context",
+          "value": "震颤派以简约为信条在制造的家具中的体现；震颤派制造了各种形态，包括摇椅和缩小版的儿童椅",
+          "span": "L37",
+          "claim": "源文给出语境与变体。",
+          "scope": "source_claim",
+          "quote": "震颤派制造了各种形态的梯式靠背椅，包括一种摇椅和缩小版的儿童椅"
+        },
+        {
+          "name": "image_assets",
+          "value": "图13.01：佚名，震颤派座椅（版权：Alfred Eisenstaedt/Time & Life Pictures/Getty Images）",
+          "span": "L42",
+          "claim": "图注与版权信息。",
+          "scope": "entity_identity_only",
+          "quote": "图13.01：佚名，震颤派座椅。"
+        }
+      ]
+    },
+    {
+      "slug": "shaker-improved-washing-machine",
+      "candidate_id": "shaker-improved-washing-machine-work",
+      "type": "work",
+      "title": "震颤派改良型洗衣机",
+      "name_en": null,
+      "doc_id": "world-design-history-ch13",
+      "chapter_id": "ch13",
+      "citation": "《世界设计史》第13章，L48",
+      "location": "第13章，`## ·震颤派`末段",
+      "sentence_summary": "1876 年费城百年博览会上震颤派展出的家具与专利发明之一，获博览会金奖。",
+      "description_zh": "1876 年费城百年博览会上，震颤派以家具和获得专利的发明吸引了人们的目光，其设计的「改良型洗衣机」获博览会金奖。",
+      "source_context": "源文另设想：若震颤派更有野心，本可在 1851 年水晶宫博览会与柯尔特左轮手枪、麦考密克收割机交相辉映。",
+      "gaps": "无图注、无图像资产；「改良型洗衣机」英文源文未给。",
+      "confidence": "high",
+      "relations_note": "展出地 philadelphia-centennial-exhibition（B 批立卡）；不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "改良型洗衣机",
+          "span": "L48",
+          "claim": "源文名称。",
+          "scope": "entity_identity_only",
+          "quote": "其设计的“改良型洗衣机”获博览会金奖"
+        },
+        {
+          "name": "date",
+          "value": "1876 年（费城百年博览会）",
+          "span": "L48",
+          "claim": "源文给出展出年份与场合。",
+          "scope": "basic_fact",
+          "quote": "1876年，他们在费城百年博览会上的确以家具和获得专利的发明吸引了人们的目光"
+        },
+        {
+          "name": "critiques",
+          "value": "获博览会金奖",
+          "span": "L48",
+          "claim": "源文给出奖项。",
+          "scope": "source_claim",
+          "quote": "其设计的“改良型洗衣机”获博览会金奖"
+        }
+      ]
+    }
+  ]
+}

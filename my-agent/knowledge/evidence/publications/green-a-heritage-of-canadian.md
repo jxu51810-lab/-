@@ -1,0 +1,10 @@
+# 证据表：A Heritage of Canadian Handicrafts
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-green-a-heritage-of-canadian-001 | units/publications/green-a-heritage-of-canadian | title_original | world-design-history-ch14 | L479 | Green, Henry Gordon, ed. A Heritage of Canadian Handicrafts. Toronto and Montreal: McClelland and Stewart Limited, 1967. | bibliographic_fact | book_world-design-history | — |
+| evd-green-a-heritage-of-canadian-002 | units/publications/green-a-heritage-of-canadian | publication_type | world-design-history-ch14 | L479 | Green, Henry Gordon, ed. A Heritage of Canadian Handicrafts. Toronto and Montreal: McClelland and Stewart Limited, 1967. | entity_identity_only | book_world-design-history | — |
+| evd-green-a-heritage-of-canadian-003 | units/publications/green-a-heritage-of-canadian | chicago_citation | world-design-history-ch14 | L479 | Green, Henry Gordon, ed. A Heritage of Canadian Handicrafts. Toronto and Montreal: McClelland and Stewart Limited, 1967. | bibliographic_fact | book_world-design-history | — |
+| evd-green-a-heritage-of-canadian-004 | units/publications/green-a-heritage-of-canadian | bibliographic_boundary | world-design-history-ch14 | L479 | Green, Henry Gordon, ed. A Heritage of Canadian Handicrafts. Toronto and Montreal: McClelland and Stewart Limited, 1967. | entity_identity_only | book_world-design-history | — |
+| evd-green-a-heritage-of-canadian-005 | units/publications/green-a-heritage-of-canadian | publisher | world-design-history-ch14 | L479 | Green, Henry Gordon, ed. A Heritage of Canadian Handicrafts. Toronto and Montreal: McClelland and Stewart Limited, 1967. | bibliographic_fact | book_world-design-history | — |
+| evd-green-a-heritage-of-canadian-006 | units/publications/green-a-heritage-of-canadian | publication_year | world-design-history-ch14 | L479 | Green, Henry Gordon, ed. A Heritage of Canadian Handicrafts. Toronto and Montreal: McClelland and Stewart Limited, 1967. | bibliographic_fact | book_world-design-history | — |

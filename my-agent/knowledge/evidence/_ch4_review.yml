@@ -1,0 +1,2305 @@
+# 证据行级判读（第4章批量 2026-12-04）
+
+evd-vikings-001:
+  claim_ids: [claim-vikings-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "维京人的原文名为 Vikings。"
+
+evd-vikings-002:
+  claim_ids: [claim-vikings-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“维京人”。"
+
+evd-vikings-003:
+  claim_ids: [claim-vikings-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把维京人的袭击定在公元800至1000年间。"
+
+evd-vikings-004:
+  claim_ids: [claim-vikings-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以征服目的、造船业中心地位与船队规模刻画维京人。"
+
+evd-vikings-005:
+  claim_ids: [claim-vikings-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文对维京人的叙述限于入侵与造船。"
+
+evd-viking-longship-001:
+  claim_ids: [claim-viking-longship-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“战船”称维京人的船只。"
+
+evd-viking-longship-002:
+  claim_ids: [claim-viking-longship-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以帆、桨与船首形态界定该船。"
+
+evd-viking-longship-003:
+  claim_ids: [claim-viking-longship-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载船身有复杂抽象装饰雕刻。"
+
+evd-viking-longship-004:
+  claim_ids: [claim-viking-longship-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把维京战船与罗马三排桨座战船相类比。"
+
+evd-viking-longship-005:
+  claim_ids: [claim-viking-longship-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文推测造船是维京手工艺人的首要任务。"
+
+evd-manorial-estate-001:
+  claim_ids: [claim-manorial-estate-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“大型庄园”称封建领主的农业组织单位。"
+
+evd-manorial-estate-002:
+  claim_ids: [claim-manorial-estate-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以领主所有权与农业经济中心界定庄园。"
+
+evd-manorial-estate-003:
+  claim_ids: [claim-manorial-estate-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载庄园内农民以劳役与实物缴纳换取庇护。"
+
+evd-manorial-estate-004:
+  claim_ids: [claim-manorial-estate-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把庄园置于罗马权力结构崩解后的秩序重建中。"
+
+evd-benedictine-order-001:
+  claim_ids: [claim-benedictine-order-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "本笃会的原文名为 Benedictine order。"
+
+evd-benedictine-order-002:
+  claim_ids: [claim-benedictine-order-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“本笃会”。"
+
+evd-benedictine-order-003:
+  claim_ids: [claim-benedictine-order-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把本笃会归入“修道会”。"
+
+evd-benedictine-order-004:
+  claim_ids: [claim-benedictine-order-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以劳作与冥想、诵读的兼容性描述本笃会取向。"
+
+evd-benedictine-order-005:
+  claim_ids: [claim-benedictine-order-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给本笃会的地域信息。"
+
+evd-cistercian-order-001:
+  claim_ids: [claim-cistercian-order-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "西多会的原文名为 Cistercian order。"
+
+evd-cistercian-order-002:
+  claim_ids: [claim-cistercian-order-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“西多会”。"
+
+evd-cistercian-order-003:
+  claim_ids: [claim-cistercian-order-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把西多会归入“修道会”。"
+
+evd-cistercian-order-004:
+  claim_ids: [claim-cistercian-order-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把西多会采用机械装置组合定在12世纪。"
+
+evd-cistercian-order-005:
+  claim_ids: [claim-cistercian-order-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以采用机械装置组合说明西多会的声望来源。"
+
+evd-scriptorium-001:
+  claim_ids: [claim-scriptorium-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "缮写室的原文名为 scriptorium，源文括注作 scriptoria。"
+
+evd-scriptorium-002:
+  claim_ids: [claim-scriptorium-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文另称其为“写作室”。"
+
+evd-scriptorium-003:
+  claim_ids: [claim-scriptorium-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“特殊工坊”界定缮写室。"
+
+evd-scriptorium-004:
+  claim_ids: [claim-scriptorium-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出缮写室内部的三类工种。"
+
+evd-scriptorium-005:
+  claim_ids: [claim-scriptorium-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载缮写室在需求增长后雇佣非专业工匠。"
+
+evd-lewis-mumford-001:
+  claim_ids: [claim-lewis-mumford-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "刘易斯·芒福德的原文名为 Lewis Mumford。"
+
+evd-lewis-mumford-002:
+  claim_ids: [claim-lewis-mumford-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把时钟意义与时间量化的论断归于芒福德。"
+
+evd-lewis-mumford-003:
+  claim_ids: [claim-lewis-mumford-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其著《技术与文明》。"
+
+evd-lewis-mumford-004:
+  claim_ids: [claim-lewis-mumford-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给芒福德的生平信息。"
+
+evd-technics-and-civilization-001:
+  claim_ids: [claim-technics-and-civilization-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以中译《技术与文明》称该书；原文题名为通行译名回填，源文未直接给出。"
+
+evd-technics-and-civilization-002:
+  claim_ids: [claim-technics-and-civilization-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“一书”称该出版物。"
+
+evd-technics-and-civilization-003:
+  claim_ids: [claim-technics-and-civilization-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概述该书关于时钟与时间量化的内容。"
+
+evd-technics-and-civilization-004:
+  claim_ids: [claim-technics-and-civilization-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给该书的书目信息。"
+
+evd-henri-pirenne-001:
+  claim_ids: [claim-henri-pirenne-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "亨利·皮雷纳的原文名为 Henri Pirenne。"
+
+evd-henri-pirenne-002:
+  claim_ids: [claim-henri-pirenne-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该判断归于皮雷纳。"
+
+evd-henri-pirenne-003:
+  claim_ids: [claim-henri-pirenne-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文文献综述列出皮雷纳的这两本书。"
+
+evd-henri-pirenne-004:
+  claim_ids: [claim-henri-pirenne-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给皮雷纳的生平信息。"
+
+evd-heavy-plough-001:
+  claim_ids: [claim-heavy-plough-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“重轮犁”。"
+
+evd-heavy-plough-002:
+  claim_ids: [claim-heavy-plough-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以开垦厚实土壤的能力界定重轮犁。"
+
+evd-heavy-plough-003:
+  claim_ids: [claim-heavy-plough-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载重轮犁的牵引方式及其变化。"
+
+evd-heavy-plough-004:
+  claim_ids: [claim-heavy-plough-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把重轮犁置于轮作制等农业创新之中。"
+
+evd-heavy-plough-005:
+  claim_ids: [claim-heavy-plough-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以铁制刀刃与地中海耕犁的木齿相对照。"
+
+evd-horse-collar-001:
+  claim_ids: [claim-horse-collar-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给英文名；horse collar 为通行英文名回填。"
+
+evd-horse-collar-002:
+  claim_ids: [claim-horse-collar-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“颈圈”。"
+
+evd-horse-collar-003:
+  claim_ids: [claim-horse-collar-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以不扼喉、不影响呼吸界定颈圈。"
+
+evd-horse-collar-004:
+  claim_ids: [claim-horse-collar-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出颈圈对拖力的具体效果。"
+
+evd-horse-collar-005:
+  claim_ids: [claim-horse-collar-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载颈圈的起源地与传入欧洲的时间。"
+
+evd-horseshoe-001:
+  claim_ids: [claim-horseshoe-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“马蹄铁”。"
+
+evd-horseshoe-002:
+  claim_ids: [claim-horseshoe-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“钉于马蹄上的承重铁片”界定马蹄铁。"
+
+evd-horseshoe-003:
+  claim_ids: [claim-horseshoe-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载马蹄铁的功能。"
+
+evd-horseshoe-004:
+  claim_ids: [claim-horseshoe-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出马蹄铁被广泛使用的时间。"
+
+evd-stirrup-001:
+  claim_ids: [claim-stirrup-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“马镫”。"
+
+evd-stirrup-002:
+  claim_ids: [claim-stirrup-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以形状、位置与固定脚部的功能界定马镫。"
+
+evd-stirrup-003:
+  claim_ids: [claim-stirrup-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载马镫对骑手姿态的作用。"
+
+evd-stirrup-004:
+  claim_ids: [claim-stirrup-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以推测语气给出马镫的传入方向。"
+
+evd-lynn-white-001:
+  claim_ids: [claim-lynn-white-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "小林恩·怀特的原文名为 Lynn White Jr.。"
+
+evd-lynn-white-002:
+  claim_ids: [claim-lynn-white-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为历史学家。"
+
+evd-lynn-white-003:
+  claim_ids: [claim-lynn-white-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该判断归于怀特。"
+
+evd-lynn-white-004:
+  claim_ids: [claim-lynn-white-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文文献综述称该书是研究中世纪欧洲的标准文本。"
+
+evd-chain-mail-001:
+  claim_ids: [claim-chain-mail-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“锁子甲”。"
+
+evd-chain-mail-002:
+  claim_ids: [claim-chain-mail-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以铁环相连的网格曲面界定锁子甲。"
+
+evd-chain-mail-003:
+  claim_ids: [claim-chain-mail-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出锁子甲的归属与更替时间。"
+
+evd-plate-armour-001:
+  claim_ids: [claim-plate-armour-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“板甲”“装甲板”称之。"
+
+evd-plate-armour-002:
+  claim_ids: [claim-plate-armour-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以金属板链接的整体界定板甲。"
+
+evd-plate-armour-003:
+  claim_ids: [claim-plate-armour-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载板甲的制作者与用途。"
+
+evd-plate-armour-004:
+  claim_ids: [claim-plate-armour-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以火器普及解释板甲的退役。"
+
+evd-konrad-keyser-001:
+  claim_ids: [claim-konrad-keyser-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "康拉德·凯泽的原文名为 Konrad Keyser。"
+
+evd-konrad-keyser-002:
+  claim_ids: [claim-konrad-keyser-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该著作归于凯泽并概述其内容。"
+
+evd-konrad-keyser-003:
+  claim_ids: [claim-konrad-keyser-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出其著作《战争防御工事》。"
+
+evd-konrad-keyser-004:
+  claim_ids: [claim-konrad-keyser-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给凯泽的生平信息。"
+
+evd-bellifortis-001:
+  claim_ids: [claim-bellifortis-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "该书的原文题名为 Bellifortis。"
+
+evd-bellifortis-002:
+  claim_ids: [claim-bellifortis-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“手册”“论著”称该书。"
+
+evd-bellifortis-003:
+  claim_ids: [claim-bellifortis-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该书出版定在15世纪，未给具体年份。"
+
+evd-bellifortis-004:
+  claim_ids: [claim-bellifortis-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概述该书内容。"
+
+evd-bellifortis-005:
+  claim_ids: [claim-bellifortis-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称1540年的枪支分类系统补充了该书的标准化概念。"
+
+evd-craft-guild-001:
+  claim_ids: [claim-craft-guild-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“手工业行会”称该组织。"
+
+evd-craft-guild-002:
+  claim_ids: [claim-craft-guild-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把行会界定为工业生产中心与基础经营单元。"
+
+evd-craft-guild-003:
+  claim_ids: [claim-craft-guild-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出行会的管控、立规与身份赋予三项职能。"
+
+evd-craft-guild-004:
+  claim_ids: [claim-craft-guild-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出行会体系确立与伦敦职业群体数量的时间点。"
+
+evd-craft-guild-005:
+  claim_ids: [claim-craft-guild-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文对行会作出正负两面的评价。"
+
+evd-catherine-of-aragon-001:
+  claim_ids: [claim-catherine-of-aragon-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "凯萨琳的原文名为 Catherine of Aragon。"
+
+evd-catherine-of-aragon-002:
+  claim_ids: [claim-catherine-of-aragon-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注其为亨利八世的第一位王后。"
+
+evd-catherine-of-aragon-003:
+  claim_ids: [claim-catherine-of-aragon-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载其传授刺绣与花边工艺。"
+
+evd-catherine-of-aragon-004:
+  claim_ids: [claim-catherine-of-aragon-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文仅以她为例说明贵妇参与刺绣。"
+
+evd-treadle-loom-001:
+  claim_ids: [claim-treadle-loom-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“踏板梭织机”。"
+
+evd-treadle-loom-002:
+  claim_ids: [claim-treadle-loom-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“取代简单的纺织机”说明其位置。"
+
+evd-treadle-loom-003:
+  claim_ids: [claim-treadle-loom-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出采用地区与传播时间。"
+
+evd-treadle-loom-004:
+  claim_ids: [claim-treadle-loom-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载机械化与行会秩序的冲突。"
+
+evd-spinning-wheel-001:
+  claim_ids: [claim-spinning-wheel-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“纺轮”。"
+
+evd-spinning-wheel-002:
+  claim_ids: [claim-spinning-wheel-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以被取代的旧工具说明纺轮的位置。"
+
+evd-spinning-wheel-003:
+  claim_ids: [claim-spinning-wheel-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述被取代工具的构造。"
+
+evd-dagobert-001:
+  claim_ids: [claim-dagobert-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "达戈贝特的原文名为 Dagobert。"
+
+evd-dagobert-002:
+  claim_ids: [claim-dagobert-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为墨洛温王朝国王。"
+
+evd-dagobert-003:
+  claim_ids: [claim-dagobert-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把他系于墨洛温王朝。"
+
+evd-dagobert-004:
+  claim_ids: [claim-dagobert-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把折叠椅与X形凳子的启发关系归于他。"
+
+evd-dagobert-005:
+  claim_ids: [claim-dagobert-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给达戈贝特的生平信息。"
+
+evd-dagobert-folding-chair-001:
+  claim_ids: [claim-dagobert-folding-chair-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给该椅的专名，只以“铁质折叠椅（图4.01）”指称。"
+
+evd-dagobert-folding-chair-002:
+  claim_ids: [claim-dagobert-folding-chair-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为铁质。"
+
+evd-dagobert-folding-chair-003:
+  claim_ids: [claim-dagobert-folding-chair-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称该物件可追溯至7世纪。"
+
+evd-dagobert-folding-chair-004:
+  claim_ids: [claim-dagobert-folding-chair-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述该椅的纹饰与椅腿造型。"
+
+evd-dagobert-folding-chair-005:
+  claim_ids: [claim-dagobert-folding-chair-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该椅读作罗马与埃及座椅传统之间的过渡。"
+
+evd-dagobert-folding-chair-006:
+  claim_ids: [claim-dagobert-folding-chair-006]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给该椅的技术与收藏信息。"
+
+evd-coffer-001:
+  claim_ids: [claim-coffer-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“床头柜”。"
+
+evd-coffer-002:
+  claim_ids: [claim-coffer-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以可移动与储运功能界定床头柜。"
+
+evd-coffer-003:
+  claim_ids: [claim-coffer-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文按类型差异描述床头柜的构造与材料。"
+
+evd-coffer-004:
+  claim_ids: [claim-coffer-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以装饰的有无区分床头柜与橱柜。"
+
+evd-coffer-005:
+  claim_ids: [claim-coffer-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文图注给出该实例的年代与收藏地。"
+
+evd-edward-lucie-smith-001:
+  claim_ids: [claim-edward-lucie-smith-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "史密斯的原文名为 Edward Lucie-Smith。"
+
+evd-edward-lucie-smith-002:
+  claim_ids: [claim-edward-lucie-smith-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把这两项判断归于史密斯。"
+
+evd-edward-lucie-smith-003:
+  claim_ids: [claim-edward-lucie-smith-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文文献综述列出该书并称其广泛描述中世纪家具。"
+
+evd-edward-lucie-smith-004:
+  claim_ids: [claim-edward-lucie-smith-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给史密斯的生平信息。"
+
+evd-furniture-a-concise-history-001:
+  claim_ids: [claim-furniture-a-concise-history-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "该书的原文题名为 Furniture: A Concise History。"
+
+evd-furniture-a-concise-history-002:
+  claim_ids: [claim-furniture-a-concise-history-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概括该书对中世纪家具的覆盖。"
+
+evd-furniture-a-concise-history-003:
+  claim_ids: [claim-furniture-a-concise-history-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文书目列出该书的出版地与出版社及年份。"
+
+evd-armytage-001:
+  claim_ids: [claim-armytage-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "阿米蒂奇的原文名为 W. H. G. Armytage。"
+
+evd-armytage-002:
+  claim_ids: [claim-armytage-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该判断归于阿米蒂奇。"
+
+evd-armytage-003:
+  claim_ids: [claim-armytage-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文文献综述列出该书并称其阐述中世纪工程学。"
+
+evd-armytage-004:
+  claim_ids: [claim-armytage-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给阿米蒂奇的生平信息。"
+
+evd-a-social-history-of-engineering-001:
+  claim_ids: [claim-a-social-history-of-engineering-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "该书的原文题名为 A Social History of Engineering。"
+
+evd-a-social-history-of-engineering-002:
+  claim_ids: [claim-a-social-history-of-engineering-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概括该书内容为阐述中世纪工程学。"
+
+evd-a-social-history-of-engineering-003:
+  claim_ids: [claim-a-social-history-of-engineering-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文书目给出该书的出版信息。"
+
+evd-trebuchet-001:
+  claim_ids: [claim-trebuchet-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“抛石机”。"
+
+evd-trebuchet-002:
+  claim_ids: [claim-trebuchet-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以类比与用途界定抛石机。"
+
+evd-trebuchet-003:
+  claim_ids: [claim-trebuchet-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出抛石机的两个时间地点坐标。"
+
+evd-trebuchet-004:
+  claim_ids: [claim-trebuchet-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述其发射物与动力方式的演变。"
+
+evd-trebuchet-005:
+  claim_ids: [claim-trebuchet-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以发射方式区分抛石机与弩炮及其变种。"
+
+evd-ballista-001:
+  claim_ids: [claim-ballista-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“弩炮”。"
+
+evd-ballista-002:
+  claim_ids: [claim-ballista-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以容器形态与投掷方式界定弩炮。"
+
+evd-ballista-003:
+  claim_ids: [claim-ballista-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以投掷物数量区分弩炮与投石机。"
+
+evd-adam-lucas-001:
+  claim_ids: [claim-adam-lucas-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "卢卡斯的原文名为 Adam Lucas。"
+
+evd-adam-lucas-002:
+  claim_ids: [claim-adam-lucas-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称卢卡斯等为学者。"
+
+evd-adam-lucas-003:
+  claim_ids: [claim-adam-lucas-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把上述质疑与统计归于卢卡斯。"
+
+evd-adam-lucas-004:
+  claim_ids: [claim-adam-lucas-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文文献综述列出其论文题目与刊物。"
+
+evd-adam-lucas-005:
+  claim_ids: [claim-adam-lucas-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给卢卡斯的生平信息。"
+
+evd-medieval-watermill-001:
+  claim_ids: [claim-medieval-watermill-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“水磨”，另作“水力磨坊”。"
+
+evd-medieval-watermill-002:
+  claim_ids: [claim-medieval-watermill-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以动力来源界定水磨。"
+
+evd-medieval-watermill-003:
+  claim_ids: [claim-medieval-watermill-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出中世纪对水磨的技术改进。"
+
+evd-medieval-watermill-004:
+  claim_ids: [claim-medieval-watermill-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出水磨的工业用途与产品种类。"
+
+evd-medieval-watermill-005:
+  claim_ids: [claim-medieval-watermill-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文在伊斯兰工程一节给出水磨传入地中海的时间。"
+
+evd-jean-gimpel-001:
+  claim_ids: [claim-jean-gimpel-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "佩尔的原文名为 Jean Gimpel。"
+
+evd-jean-gimpel-002:
+  claim_ids: [claim-jean-gimpel-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为历史学家。"
+
+evd-jean-gimpel-003:
+  claim_ids: [claim-jean-gimpel-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把上述判断归于佩尔。"
+
+evd-jean-gimpel-004:
+  claim_ids: [claim-jean-gimpel-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文文献综述列出其两本书。"
+
+evd-jean-gimpel-005:
+  claim_ids: [claim-jean-gimpel-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给佩尔的生平信息。"
+
+evd-the-medieval-machine-001:
+  claim_ids: [claim-the-medieval-machine-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "该书的原文题名如源文括注。"
+
+evd-the-medieval-machine-002:
+  claim_ids: [claim-the-medieval-machine-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明该书提供环境状况。"
+
+evd-the-medieval-machine-003:
+  claim_ids: [claim-the-medieval-machine-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文书目给出该书的版次与出版信息。"
+
+evd-the-cathedral-builders-001:
+  claim_ids: [claim-the-cathedral-builders-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "该书的原文题名为 The Cathedral Builders。"
+
+evd-the-cathedral-builders-002:
+  claim_ids: [claim-the-cathedral-builders-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明该书关于大教堂组织方式的内容。"
+
+evd-the-cathedral-builders-003:
+  claim_ids: [claim-the-cathedral-builders-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文书目给出该书的出版信息。"
+
+evd-villard-de-honnecourt-001:
+  claim_ids: [claim-villard-de-honnecourt-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "维拉尔的原文名为 Villard de Honnecourt。"
+
+evd-villard-de-honnecourt-002:
+  claim_ids: [claim-villard-de-honnecourt-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注其生卒为约1200—1250年。"
+
+evd-villard-de-honnecourt-003:
+  claim_ids: [claim-villard-de-honnecourt-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为艺术家。"
+
+evd-villard-de-honnecourt-004:
+  claim_ids: [claim-villard-de-honnecourt-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概述其绘画集内容与技术设想。"
+
+evd-villard-de-honnecourt-005:
+  claim_ids: [claim-villard-de-honnecourt-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以其绘画集为代表作。"
+
+evd-villard-de-honnecourt-006:
+  claim_ids: [claim-villard-de-honnecourt-006]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文特别声明其非时代典型。"
+
+evd-roger-bacon-001:
+  claim_ids: [claim-roger-bacon-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "培根的原文名为 Roger Bacon。"
+
+evd-roger-bacon-002:
+  claim_ids: [claim-roger-bacon-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注其生卒。"
+
+evd-roger-bacon-003:
+  claim_ids: [claim-roger-bacon-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为英国哲学家和方济会修士。"
+
+evd-roger-bacon-004:
+  claim_ids: [claim-roger-bacon-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出其论著中的预见与配方。"
+
+evd-roger-bacon-005:
+  claim_ids: [claim-roger-bacon-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称该论著于1250年发表。"
+
+evd-roger-bacon-006:
+  claim_ids: [claim-roger-bacon-006]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文对培根的知识来源保留争议。"
+
+evd-epistola-de-secretis-001:
+  claim_ids: [claim-epistola-de-secretis-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "该论著的原文题名如源文括注。"
+
+evd-epistola-de-secretis-002:
+  claim_ids: [claim-epistola-de-secretis-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出发表年份。"
+
+evd-epistola-de-secretis-003:
+  claim_ids: [claim-epistola-de-secretis-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文概述论著内容。"
+
+evd-epistola-de-secretis-004:
+  claim_ids: [claim-epistola-de-secretis-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给该论著的书目与技术细节。"
+
+evd-robert-grosseteste-001:
+  claim_ids: [claim-robert-grosseteste-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "格罗斯泰斯特的原文名为 Robert Grosseteste。"
+
+evd-robert-grosseteste-002:
+  claim_ids: [claim-robert-grosseteste-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注其生卒。"
+
+evd-robert-grosseteste-003:
+  claim_ids: [claim-robert-grosseteste-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为中世纪作家。"
+
+evd-robert-grosseteste-004:
+  claim_ids: [claim-robert-grosseteste-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把光学系统讨论的首创归于他。"
+
+evd-robert-grosseteste-005:
+  claim_ids: [claim-robert-grosseteste-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以师生关系连接培根与他。"
+
+evd-spectacles-001:
+  claim_ids: [claim-spectacles-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“眼镜”。"
+
+evd-spectacles-002:
+  claim_ids: [claim-spectacles-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以光学基础与镜架结构界定眼镜。"
+
+evd-spectacles-003:
+  claim_ids: [claim-spectacles-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文强调镜架结构是发明核心。"
+
+evd-spectacles-004:
+  claim_ids: [claim-spectacles-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出眼镜流行的时间地点与首张图像年代。"
+
+evd-spectacles-005:
+  claim_ids: [claim-spectacles-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把眼镜置于消费品市场化的脉络中。"
+
+evd-gothic-cathedral-001:
+  claim_ids: [claim-gothic-cathedral-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "哥特式的原文名为 Gothic。"
+
+evd-gothic-cathedral-002:
+  claim_ids: [claim-gothic-cathedral-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“哥特式教堂”。"
+
+evd-gothic-cathedral-003:
+  claim_ids: [claim-gothic-cathedral-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以三项形制特征界定哥特式教堂。"
+
+evd-gothic-cathedral-004:
+  claim_ids: [claim-gothic-cathedral-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出该风格的兴盛时段与别称。"
+
+evd-gothic-cathedral-005:
+  claim_ids: [claim-gothic-cathedral-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出这一时期建造的三座大教堂。"
+
+evd-notre-dame-de-paris-001:
+  claim_ids: [claim-notre-dame-de-paris-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注其原文名为 Notre-Dame de Paris。"
+
+evd-notre-dame-de-paris-002:
+  claim_ids: [claim-notre-dame-de-paris-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以该时期的起讫概括其建造时间，未给具体年份。"
+
+evd-notre-dame-de-paris-003:
+  claim_ids: [claim-notre-dame-de-paris-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把它归入哥特式教堂。"
+
+evd-notre-dame-de-paris-004:
+  claim_ids: [claim-notre-dame-de-paris-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文对该教堂只有列举性提及。"
+
+evd-chartres-cathedral-001:
+  claim_ids: [claim-chartres-cathedral-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注其原文名为 Chartres。"
+
+evd-chartres-cathedral-002:
+  claim_ids: [claim-chartres-cathedral-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以该时期的起讫概括其建造时间。"
+
+evd-chartres-cathedral-003:
+  claim_ids: [claim-chartres-cathedral-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把它归入哥特式教堂。"
+
+evd-chartres-cathedral-004:
+  claim_ids: [claim-chartres-cathedral-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文对该教堂只有列举性提及。"
+
+evd-rouen-cathedral-001:
+  claim_ids: [claim-rouen-cathedral-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注其原文名为 Rouen。"
+
+evd-rouen-cathedral-002:
+  claim_ids: [claim-rouen-cathedral-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以该时期的起讫概括其建造时间。"
+
+evd-rouen-cathedral-003:
+  claim_ids: [claim-rouen-cathedral-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把它归入哥特式教堂。"
+
+evd-rouen-cathedral-004:
+  claim_ids: [claim-rouen-cathedral-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文对该教堂只有列举性提及。"
+
+evd-pugin-001:
+  claim_ids: [claim-pugin-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "普金的原文名为 A. W. N. Pugin。"
+
+evd-pugin-002:
+  claim_ids: [claim-pugin-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把其列入“建筑师及设计师”。"
+
+evd-pugin-003:
+  claim_ids: [claim-pugin-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把他列为受大教堂启发的后世设计者。"
+
+evd-pugin-004:
+  claim_ids: [claim-pugin-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文对普金只有列举性提及。"
+
+evd-william-morris-001:
+  claim_ids: [claim-william-morris-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "莫里斯的原文名被插图断行切开，分见 L101 与 L103。"
+
+evd-william-morris-002:
+  claim_ids: [claim-william-morris-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为工艺美术设计师。"
+
+evd-william-morris-003:
+  claim_ids: [claim-william-morris-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把大教堂与泥金写本两条影响线都连到莫里斯。"
+
+evd-william-morris-004:
+  claim_ids: [claim-william-morris-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称莫里斯主管该出版社。"
+
+evd-william-morris-005:
+  claim_ids: [claim-william-morris-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给莫里斯的生平与作品信息。"
+
+evd-walter-gropius-001:
+  claim_ids: [claim-walter-gropius-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "格罗皮乌斯的原文名为 Walter Gropius。"
+
+evd-walter-gropius-002:
+  claim_ids: [claim-walter-gropius-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为德国包豪斯的第一位代表人物。"
+
+evd-walter-gropius-003:
+  claim_ids: [claim-walter-gropius-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该宣言中的判断归于格罗皮乌斯。"
+
+evd-walter-gropius-004:
+  claim_ids: [claim-walter-gropius-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给格罗皮乌斯的生平信息。"
+
+evd-bauhaus-001:
+  claim_ids: [claim-bauhaus-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“包豪斯”。"
+
+evd-bauhaus-002:
+  claim_ids: [claim-bauhaus-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“包豪斯”称该机构。"
+
+evd-bauhaus-003:
+  claim_ids: [claim-bauhaus-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“学院宣言”暗示其学院性质。"
+
+evd-bauhaus-004:
+  claim_ids: [claim-bauhaus-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为德国包豪斯。"
+
+evd-bauhaus-005:
+  claim_ids: [claim-bauhaus-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把格罗皮乌斯系于包豪斯。"
+
+evd-villard-sketchbook-001:
+  claim_ids: [claim-villard-sketchbook-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给该绘画集的专名。"
+
+evd-villard-sketchbook-002:
+  claim_ids: [claim-villard-sketchbook-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为13世纪的绘画集。"
+
+evd-villard-sketchbook-003:
+  claim_ids: [claim-villard-sketchbook-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列举绘画集的内容范围。"
+
+evd-villard-sketchbook-004:
+  claim_ids: [claim-villard-sketchbook-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明该绘画集在图纸保存史上的位置。"
+
+evd-villard-sketchbook-005:
+  claim_ids: [claim-villard-sketchbook-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给该绘画集的物质与技术信息。"
+
+evd-illuminated-manuscript-001:
+  claim_ids: [claim-illuminated-manuscript-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“精装插图本”称之，后文作“泥金手抄本”。"
+
+evd-illuminated-manuscript-002:
+  claim_ids: [claim-illuminated-manuscript-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以书法与插图界定该类书籍。"
+
+evd-illuminated-manuscript-003:
+  claim_ids: [claim-illuminated-manuscript-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其制作场所与分工。"
+
+evd-illuminated-manuscript-004:
+  claim_ids: [claim-illuminated-manuscript-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出产量增长的时间与原因。"
+
+evd-illuminated-manuscript-005:
+  claim_ids: [claim-illuminated-manuscript-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出该传统的代表作品。"
+
+evd-manuscript-production-001:
+  claim_ids: [claim-manuscript-production-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文所述活动为在缮写室中制作书籍。"
+
+evd-manuscript-production-002:
+  claim_ids: [claim-manuscript-production-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出三类工种及其职责。"
+
+evd-manuscript-production-003:
+  claim_ids: [claim-manuscript-production-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文按工种而非时序描述流程。"
+
+evd-manuscript-production-004:
+  claim_ids: [claim-manuscript-production-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以福音书为这类制作的成品。"
+
+evd-manuscript-production-005:
+  claim_ids: [claim-manuscript-production-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文指出字体统一是书写的效率约束。"
+
+evd-manuscript-production-006:
+  claim_ids: [claim-manuscript-production-006]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载制作规模扩大后的人力变化。"
+
+evd-book-of-kells-001:
+  claim_ids: [claim-book-of-kells-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文只作《凯尔经》，未括注原文名；Book of Kells 为通行英文名回填。"
+
+evd-book-of-kells-002:
+  claim_ids: [claim-book-of-kells-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以推测语气给出8世纪。"
+
+evd-book-of-kells-003:
+  claim_ids: [claim-book-of-kells-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为福音书。"
+
+evd-book-of-kells-004:
+  claim_ids: [claim-book-of-kells-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述该页的字体与装饰。"
+
+evd-book-of-kells-005:
+  claim_ids: [claim-book-of-kells-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文只给递藏线索，未给现藏与技术信息。"
+
+evd-books-of-hours-001:
+  claim_ids: [claim-books-of-hours-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注其原文名为 Books of Hours。"
+
+evd-books-of-hours-002:
+  claim_ids: [claim-books-of-hours-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“祈祷书”。"
+
+evd-books-of-hours-003:
+  claim_ids: [claim-books-of-hours-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以内容界定祈祷书。"
+
+evd-books-of-hours-004:
+  claim_ids: [claim-books-of-hours-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出流行时段与生产组织的变化。"
+
+evd-tres-riches-heures-001:
+  claim_ids: [claim-tres-riches-heures-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注其原文题名。"
+
+evd-tres-riches-heures-002:
+  claim_ids: [claim-tres-riches-heures-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文正文与图注给出两个不同年代。"
+
+evd-tres-riches-heures-003:
+  claim_ids: [claim-tres-riches-heures-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "图注标明其为泥金手抄本。"
+
+evd-tres-riches-heures-004:
+  claim_ids: [claim-tres-riches-heures-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文描述该书的版面与插画组织。"
+
+evd-tres-riches-heures-005:
+  claim_ids: [claim-tres-riches-heures-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出该书在书籍史上的位置。"
+
+evd-tres-riches-heures-006:
+  claim_ids: [claim-tres-riches-heures-006]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载其未完成状态并留下年代矛盾。"
+
+evd-duc-du-berry-001:
+  claim_ids: [claim-duc-du-berry-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "其原文称谓为 Duc du Berry。"
+
+evd-duc-du-berry-002:
+  claim_ids: [claim-duc-du-berry-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把他系于法国。"
+
+evd-duc-du-berry-003:
+  claim_ids: [claim-duc-du-berry-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把其活动定在15世纪早期。"
+
+evd-duc-du-berry-004:
+  claim_ids: [claim-duc-du-berry-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载其书写室与招募行为。"
+
+evd-duc-du-berry-005:
+  claim_ids: [claim-duc-du-berry-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给其生平信息。"
+
+evd-limbourg-brothers-001:
+  claim_ids: [claim-limbourg-brothers-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "其原文名为 Limbourgs。"
+
+evd-limbourg-brothers-002:
+  claim_ids: [claim-limbourg-brothers-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“林堡家（Limbourgs）的三兄弟”指称。"
+
+evd-limbourg-brothers-003:
+  claim_ids: [claim-limbourg-brothers-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其来自荷兰。"
+
+evd-limbourg-brothers-004:
+  claim_ids: [claim-limbourg-brothers-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为三兄弟。"
+
+evd-limbourg-brothers-005:
+  claim_ids: [claim-limbourg-brothers-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把该书的创作与未完成系于三人。"
+
+evd-limbourg-brothers-006:
+  claim_ids: [claim-limbourg-brothers-006]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给三人各自的资料。"
+
+evd-kelmscott-press-001:
+  claim_ids: [claim-kelmscott-press-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "其原文名为 Kelmscott Press。"
+
+evd-kelmscott-press-002:
+  claim_ids: [claim-kelmscott-press-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“凯姆斯科特出版社”。"
+
+evd-kelmscott-press-003:
+  claim_ids: [claim-kelmscott-press-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为出版社。"
+
+evd-kelmscott-press-004:
+  claim_ids: [claim-kelmscott-press-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把其取材的时间定在19世纪晚期。"
+
+evd-kelmscott-press-005:
+  claim_ids: [claim-kelmscott-press-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称莫里斯主管该社。"
+
+evd-uncial-001:
+  claim_ids: [claim-uncial-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“安色尔字体”。"
+
+evd-uncial-002:
+  claim_ids: [claim-uncial-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以大写字母与书写适用性界定安色尔字体。"
+
+evd-uncial-003:
+  claim_ids: [claim-uncial-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把发明归于希腊人。"
+
+evd-uncial-004:
+  claim_ids: [claim-uncial-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出其出现时段。"
+
+evd-uncial-005:
+  claim_ids: [claim-uncial-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以对比说明其优势。"
+
+evd-carolingian-minuscule-001:
+  claim_ids: [claim-carolingian-minuscule-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文括注作 miniscule，通行拼写为 minuscule。"
+
+evd-carolingian-minuscule-002:
+  claim_ids: [claim-carolingian-minuscule-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“卡洛林王朝的小草书体”。"
+
+evd-carolingian-minuscule-003:
+  claim_ids: [claim-carolingian-minuscule-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“小写字母鼻祖”与创造者界定该书体。"
+
+evd-carolingian-minuscule-004:
+  claim_ids: [claim-carolingian-minuscule-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文列出该书体的三项字形特征。"
+
+evd-carolingian-minuscule-005:
+  claim_ids: [claim-carolingian-minuscule-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文给出改革动机与后续命运。"
+
+evd-carolingian-minuscule-006:
+  claim_ids: [claim-carolingian-minuscule-006]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把创制系于查理曼的支持。"
+
+evd-charlemagne-001:
+  claim_ids: [claim-charlemagne-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "查理曼的原文名为 Charlemagne。"
+
+evd-charlemagne-002:
+  claim_ids: [claim-charlemagne-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文称其为法兰克国王。"
+
+evd-charlemagne-003:
+  claim_ids: [claim-charlemagne-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以该时段概括其统一过程，未给具体在位年。"
+
+evd-charlemagne-004:
+  claim_ids: [claim-charlemagne-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把他的政治统一与字体推动并列。"
+
+evd-charlemagne-005:
+  claim_ids: [claim-charlemagne-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文未给查理曼的生平年表。"
+
+evd-heraldry-001:
+  claim_ids: [claim-heraldry-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文的中文名为“纹章和徽章”。"
+
+evd-heraldry-002:
+  claim_ids: [claim-heraldry-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以家族等级代表功能界定纹章与徽章。"
+
+evd-heraldry-003:
+  claim_ids: [claim-heraldry-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明其载体与身份标记功能。"
+
+evd-heraldry-004:
+  claim_ids: [claim-heraldry-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文记载徽章用途的机构化扩展。"
+
+evd-heraldry-005:
+  claim_ids: [claim-heraldry-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文把纹章置于公共标志传统的延长线上。"
+
+evd-inn-sign-001:
+  claim_ids: [claim-inn-sign-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以“标志”“客栈取名”叙述其用途。"
+
+evd-inn-sign-002:
+  claim_ids: [claim-inn-sign-002]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文以制作方式与安装方式界定招牌。"
+
+evd-inn-sign-003:
+  claim_ids: [claim-inn-sign-003]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文举出三个招牌名称。"
+
+evd-inn-sign-004:
+  claim_ids: [claim-inn-sign-004]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文说明招牌的贵族来源与绘制者规模。"
+
+evd-inn-sign-005:
+  claim_ids: [claim-inn-sign-005]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: "源文指出招牌语义与原意的脱离。"

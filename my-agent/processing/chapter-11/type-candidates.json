@@ -1,0 +1,4834 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch11/full.md",
+  "source_sha256": "DA6916F4A74A614C365D9BD4C5E1A2CC7E77BE0811F8E3F3DC0FC63AFB226C20",
+  "source_line_count": 544,
+  "note": "第 11 章：10 类共 222 张卡（person 80 / institution 56 / publication 44 / work 19 / event 12 / term 8 / place 2 / polity 1）。27 条 `##` 标题全为真小节（无重名，non_section_headings 为空）；书影排字落在 `#` 层（L341 爱立信公司电报地址页），一条从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L341 # L. M. ERICSSON & CO., Telegraphic Address: \"MIKKOFOR, STOCKHOLM.\" STOCKHOLM."
+  ],
+  "candidates": [
+    {
+      "id": "napoleon-iii-person",
+      "label": "拿破仑三世",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions",
+        "contribution_scope",
+        "critiques",
+        "family",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 14,
+          "line_end": 34,
+          "anchor": "1852年，拿破仑三世被正式宣布为第二共和国皇帝"
+        }
+      ],
+      "decision_note": "1852 年被宣布为第二共和国皇帝、统治至 1870 年；推动公共建设、铁路与巴黎重建，并主导 1855 / 1867 年世界博览会。（来源：L14—L34；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/napoleon-iii.md"
+    },
+    {
+      "id": "leon-de-laborde-person",
+      "label": "里奥·德·拉贝德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "critiques",
+        "research_boundary",
+        "influenced_by"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 16,
+          "line_end": 26,
+          "anchor": "（Léon de Laborde）"
+        }
+      ],
+      "decision_note": "水晶宫展览批评家，1856 年著《关于艺术与产业的联合》，主张应用艺术与工业生产结合并提出一整套国家设计政策。（来源：L16—L26；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/leon-de-laborde.md"
+    },
+    {
+      "id": "de-lunion-des-arts-et-de-lindustrie-publication",
+      "label": "《关于艺术与产业的联合》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "publication_year",
+        "core_arguments",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 16,
+          "line_end": 16,
+          "anchor": "（De l'Union des Arts et de l'Industrie）"
+        }
+      ],
+      "decision_note": "拉贝德 1856 年出版的著作，探讨应用艺术对产业发展的贡献，主张把装饰艺术与工业生产联合起来。（来源：L16—L16；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/de-lunion-des-arts-et-de-lindustrie.md"
+    },
+    {
+      "id": "exposition-universelle-1855-event",
+      "label": "1855 年法国世界博览会",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "location",
+        "participant_roles",
+        "result",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 16,
+          "line_end": 16,
+          "anchor": "法国1855年组织了该国的第一次世界博览会"
+        }
+      ],
+      "decision_note": "法国第一次世界博览会，在拿破仑三世指导下组织，以强调艺术特色与宣示法国作为文明力量为特征。（来源：L16—L16；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/exposition-universelle-1855.md"
+    },
+    {
+      "id": "haussmann-person",
+      "label": "巴恩·乔治－欧仁·奥斯曼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 26,
+          "line_end": 26,
+          "anchor": "（Baron George-Eugène Hausmann, 1809—1891年）"
+        }
+      ],
+      "decision_note": "负责拿破仑三世时期巴黎城现代化的官员（1809—1891），以宽阔林荫大道系统隔离社会阶层并便于阻止民间骚乱。（来源：L26—L26；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/haussmann.md"
+    },
+    {
+      "id": "palais-garnier-work",
+      "label": "查尔斯·加尼叶歌剧院",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "cultural_context",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 26,
+          "line_end": 26,
+          "anchor": "（Charles Garnier's Opera）"
+        }
+      ],
+      "decision_note": "源文把加尼叶歌剧院列为奥斯曼现代化巴黎的标志建筑，未给建筑年代、规模与设计细节。（来源：L26—L26；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/palais-garnier.md"
+    },
+    {
+      "id": "bon-marche-institution",
+      "label": "蓬马歇百货商店",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "name_zh",
+        "institution_type",
+        "functions",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 28,
+          "line_end": 28,
+          "anchor": "如蓬马歇（Bon Marché）"
+        }
+      ],
+      "decision_note": "巴黎大型百货商场，以钢铁和玻璃构建现代化室内，通过音乐会与展览把文化与商业融合，促成中产阶级生活方式。（来源：L28—L28；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/bon-marche.md"
+    },
+    {
+      "id": "printemps-institution",
+      "label": "普兰当百货公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "products",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 28,
+          "line_end": 32,
+          "anchor": "普兰当（Printemps）"
+        }
+      ],
+      "decision_note": "巴黎百货公司，其 1880 年左右产品目录中的长榻与脚凳体现中产阶级对过往样式与现代舒适兼具的偏好，并出现东方风格家具。（来源：L28—L32；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/printemps.md"
+    },
+    {
+      "id": "louvre-department-store-institution",
+      "label": "罗浮宫百货商店",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 28,
+          "line_end": 28,
+          "anchor": "罗浮宫（Louvre）"
+        }
+      ],
+      "decision_note": "与蓬马歇、普兰当并列开业的巴黎大型百货商场之一，源文只点名，未给单独信息。（来源：L28—L28；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/louvre-department-store.md"
+    },
+    {
+      "id": "louis-charles-boileau-person",
+      "label": "路易斯－查尔斯·布洛瓦",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 28,
+          "line_end": 28,
+          "anchor": "（Louis-Charles Boileau, 1837—1914年）"
+        }
+      ],
+      "decision_note": "建筑师（1837—1914），与古斯塔夫·埃菲尔合作设计以钢铁和玻璃构建现代化室内的蓬马歇百货商店。（来源：L28—L28；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/louis-charles-boileau.md"
+    },
+    {
+      "id": "gustave-eiffel-person",
+      "label": "古斯塔夫·埃菲尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "aliases",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 28,
+          "line_end": 36,
+          "anchor": "（Gustave Eifel, 1832—1923年）"
+        }
+      ],
+      "decision_note": "工程师（1832—1923），参与蓬马歇百货商店设计，并构想 1889 年博览会的高耸铁塔。（来源：L28—L36；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/gustave-eiffel.md"
+    },
+    {
+      "id": "eiffel-tower-work",
+      "label": "埃菲尔铁塔",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "material_medium",
+        "dimensions",
+        "cultural_context",
+        "design_analysis"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 36,
+          "line_end": 42,
+          "anchor": "古斯塔夫·埃菲尔，埃菲尔铁塔，1889 年"
+        }
+      ],
+      "decision_note": "1889 年博览会象征性建筑，由 15,000 个铁制构件现场组装、高 984 英尺，保持世界最高建筑记录 40 年。（来源：L36—L42；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/eiffel-tower.md"
+    },
+    {
+      "id": "exposition-universelle-1867-event",
+      "label": "1867 年巴黎世界博览会",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "outputs",
+        "academic_significance",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 30,
+          "line_end": 30,
+          "anchor": "在 1867 年的世界博览会中"
+        }
+      ],
+      "decision_note": "把焦点从对风格的质疑转向设计的社会目的：展示廉价住房、家具、厨具、工具、衣物与书籍的新设计及示范性房屋。（来源：L30—L30；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/exposition-universelle-1867.md"
+    },
+    {
+      "id": "edwin-chadwick-person",
+      "label": "埃德温·查德威克",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 30,
+          "line_end": 30,
+          "anchor": "（Edwin Chadwick）"
+        }
+      ],
+      "decision_note": "英国改革家，在一篇报告中称赞 1867 年博览会的示范性房屋为「伟大的人民群众住房改善中非常重要的进步」。（来源：L30—L30；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/edwin-chadwick.md"
+    },
+    {
+      "id": "exposition-universelle-1878-event",
+      "label": "1878 年巴黎世界展览",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "cause",
+        "outputs",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 34,
+          "line_end": 34,
+          "anchor": "第三共和国的领导人策划了另一场将于1878年举办的世界展览"
+        }
+      ],
+      "decision_note": "第三共和国领导人为修复普法战争战败与巴黎公社暴动对民族骄傲的伤害而策划，以建筑、装饰艺术、美术品与机器画廊恢复法国自信。（来源：L34—L34；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/exposition-universelle-1878.md"
+    },
+    {
+      "id": "galerie-des-machines-1878-work",
+      "label": "1878 年博览会机器画廊",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "material_medium",
+        "visual_features",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 34,
+          "line_end": 36,
+          "anchor": "（Galerie des Machines）"
+        }
+      ],
+      "decision_note": "1878 年巴黎世界展览中巨大的铁与玻璃建筑，内有无数排蒸汽机、发电机以及第一个水力电梯。（来源：L34—L36；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/galerie-des-machines-1878.md"
+    },
+    {
+      "id": "exposition-universelle-1889-event",
+      "label": "1889 年巴黎世界博览会",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "cause",
+        "outputs",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 36,
+          "line_end": 36,
+          "anchor": "在为庆祝法国大革命一百周年而举办的1889年博览会上"
+        }
+      ],
+      "decision_note": "为庆祝法国大革命一百周年举办，以埃菲尔铁塔与机械馆两大象征性建筑展示法国技术实力的提升。（来源：L36—L36；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/exposition-universelle-1889.md"
+    },
+    {
+      "id": "galerie-des-machines-1889-work",
+      "label": "1889 年博览会机械馆",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "instance_boundary",
+        "cultural_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 36,
+          "line_end": 36,
+          "anchor": "巨大的机械馆（Galerie des Machines）"
+        }
+      ],
+      "decision_note": "1889 年博览会两大象征性建筑之一，由建筑师费尔南德·杜特与工程师维克多·康泰明合作设计。（来源：L36—L36；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/galerie-des-machines-1889.md"
+    },
+    {
+      "id": "ferdinand-dutert-person",
+      "label": "费尔南德·杜特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 36,
+          "line_end": 36,
+          "anchor": "（Ferdinand Dutert, 1845—1906年）"
+        }
+      ],
+      "decision_note": "建筑师（1845—1906），与工程师维克多·康泰明合作设计 1889 年博览会的巨大机械馆。（来源：L36—L36；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ferdinand-dutert.md"
+    },
+    {
+      "id": "victor-contamin-person",
+      "label": "维克多·康泰明",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 36,
+          "line_end": 36,
+          "anchor": "（Victor Contamin, 1840—1895年）"
+        }
+      ],
+      "decision_note": "工程师（1840—1895），与建筑师费尔南德·杜特合作设计 1889 年博览会的巨大机械馆。（来源：L36—L36；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/victor-contamin.md"
+    },
+    {
+      "id": "schneider-et-cie-institution",
+      "label": "施耐德公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "institution_type",
+        "products",
+        "business_practice",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 46,
+          "line_end": 58,
+          "anchor": "施耐德公司（Schneider et Cie）"
+        }
+      ],
+      "decision_note": "1836 年由阿道夫与欧仁·施耐德兄弟创办的法国多元化工业公司，从蒸汽机车、铁轨、船舶到军备与发电设备，并以标准化生产工序和系统化设计著称。（来源：L46—L58；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/schneider-et-cie.md"
+    },
+    {
+      "id": "adolphe-schneider-person",
+      "label": "阿道夫·施耐德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 46,
+          "line_end": 50,
+          "anchor": "由阿道夫（Adolphe）"
+        }
+      ],
+      "decision_note": "施耐德公司共同创办人之一，源文只在此处点名，未给生卒年与职责分工。（来源：L46—L50；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/adolphe-schneider.md"
+    },
+    {
+      "id": "eugene-schneider-person",
+      "label": "欧仁·施耐德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 46,
+          "line_end": 52,
+          "anchor": "（Eugène Schneider）"
+        }
+      ],
+      "decision_note": "施耐德公司共同创办人，公司初期阶段领导者，注重质量，约 1850 年创办监督产品质量与考证新产品建议的实验室。（来源：L46—L52；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/eugene-schneider.md"
+    },
+    {
+      "id": "le-creusot-place",
+      "label": "乐魁索",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "associated_works"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 48,
+          "line_end": 58,
+          "anchor": "（Le Creusot）"
+        }
+      ],
+      "decision_note": "施耐德兄弟购买铸造厂并设主要工作室与办公室的地点，两台科里斯蒸汽机为其提供照明动力。（来源：L48—L58；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/places/le-creusot.md"
+    },
+    {
+      "id": "corliss-steam-engine-work",
+      "label": "科里斯蒸汽机",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "instance_boundary",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 58,
+          "line_end": 58,
+          "anchor": "两个巨大的科里斯蒸汽机"
+        }
+      ],
+      "decision_note": "1876 年费城百年博览会首次展出的大型发动机，施耐德公司以其两台巨大样机在 1889 年博览会获金牌并为乐魁索厂区供能。（来源：L58—L58；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/corliss-steam-engine.md"
+    },
+    {
+      "id": "colbert-person",
+      "label": "柯尔贝尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "period",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 26,
+          "line_end": 26,
+          "anchor": "柯尔贝尔（Colbert）"
+        }
+      ],
+      "decision_note": "路易十四时代法国已试图落实雄心勃勃工业计划的人物，源文以他对照拉贝德：他接近权力，拉贝德没有。（来源：L26—L26；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/colbert.md"
+    },
+    {
+      "id": "jean-leon-gerome-person",
+      "label": "让－莱恩·杰罗姆",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 32,
+          "line_end": 32,
+          "anchor": "（Jean-Léon Gérôme）"
+        }
+      ],
+      "decision_note": "东方主义画家，源文以其沙龙绘画说明中产阶级家具趣味中的「奇幻东方奢侈品」参照。（来源：L32—L32；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/jean-leon-gerome.md"
+    },
+    {
+      "id": "eugenie-empress-person",
+      "label": "欧仁皇后",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 简介",
+          "line_start": 32,
+          "line_end": 32,
+          "anchor": "他的妻子欧仁皇后"
+        }
+      ],
+      "decision_note": "拿破仑三世之妻，支持复制路易十五与路易十六时期家具的怀旧趣味。（来源：L32—L32；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/eugenie-empress.md"
+    },
+    {
+      "id": "magasin-pittoresque-publication",
+      "label": "《如画杂志》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "contents",
+        "core_arguments",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 64,
+          "line_end": 64,
+          "anchor": "（Magasin Pittoresque）"
+        }
+      ],
+      "decision_note": "法国最早的月刊，由艾多德·查顿创办；最初插图取自伦敦杂志的英文版，第二年后改与法国艺术家合作。（来源：L64—L64；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/magasin-pittoresque.md"
+    },
+    {
+      "id": "edouard-charton-person",
+      "label": "艾多德·查顿",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 64,
+          "line_end": 66,
+          "anchor": "（Édouard Charton, 1807—1890年）"
+        }
+      ],
+      "decision_note": "法国画报创办人与出版者（1807—1890），创办《如画杂志》，1860 年开始出版《世界旅行》。（来源：L64—L66；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/edouard-charton.md"
+    },
+    {
+      "id": "le-magazin-universel-publication",
+      "label": "《环球杂志》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 64,
+          "line_end": 64,
+          "anchor": "（Le Magazin Universel）"
+        }
+      ],
+      "decision_note": "与《如画杂志》同时期出现的法国画报之一，源文只在并列清单中点名。（来源：L64—L64；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/le-magazin-universel.md"
+    },
+    {
+      "id": "musee-des-familles-publication",
+      "label": "《家庭博物馆》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 64,
+          "line_end": 64,
+          "anchor": "（Musée des Familles）"
+        }
+      ],
+      "decision_note": "与《如画杂志》同时期出现的法国画报之一，源文只在并列清单中点名。（来源：L64—L64；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/musee-des-familles.md"
+    },
+    {
+      "id": "lillustration-publication",
+      "label": "《插图》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_type",
+        "related_ku"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 66,
+          "line_end": 66,
+          "anchor": "（L'Illustration）"
+        }
+      ],
+      "decision_note": "1843 年始刊的法国画报，被《画报》《世界画报》《巴黎画报》《插图年代》等众多刊物追随。（来源：L66—L66；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/lillustration.md"
+    },
+    {
+      "id": "tour-du-monde-publication",
+      "label": "《世界旅行》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_type",
+        "contents"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 66,
+          "line_end": 66,
+          "anchor": "（Tour du Monde）"
+        }
+      ],
+      "decision_note": "艾多德·查顿 1860 年开始出版的新式旅行画报，由法国最知名艺术家刻版。（来源：L66—L66；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/tour-du-monde.md"
+    },
+    {
+      "id": "gil-blas-publication",
+      "label": "《吉尔·布拉斯》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "core_arguments",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 68,
+          "line_end": 68,
+          "anchor": "（Gil Blas）"
+        }
+      ],
+      "decision_note": "源文称其为「首部以复杂插图为特色的书籍」，有让·吉吉斯所画的 600 幅插图；源文把书名与 Lazarillo de Tormes 混写。（来源：L68—L68；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/gil-blas.md"
+    },
+    {
+      "id": "jean-gigoux-person",
+      "label": "让·吉吉斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "education_and_associations"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 68,
+          "line_end": 68,
+          "anchor": "（Jean Gigoux, 1806—1894年）"
+        }
+      ],
+      "decision_note": "插图师（1806—1894），为《吉尔·布拉斯》画 600 幅插图，因给《如画杂志》画插图首次获得公众关注。（来源：L68—L68；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/jean-gigoux.md"
+    },
+    {
+      "id": "don-quichotte-1836-publication",
+      "label": "《堂·吉诃德》1836 年插图版",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "core_arguments",
+        "impact",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 68,
+          "line_end": 78,
+          "anchor": "（Don Quichotte）"
+        }
+      ],
+      "decision_note": "1836 年出版、由托尼·约翰诺绘制接近 800 幅插图的塞万提斯小说版本；并有同年的石版海报。（来源：L68—L78；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/don-quichotte-1836.md"
+    },
+    {
+      "id": "tony-johannot-person",
+      "label": "托尼·约翰诺",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 68,
+          "line_end": 78,
+          "anchor": "（Tony Johannot, 1803—1852年）"
+        }
+      ],
+      "decision_note": "法国最受欢迎的插图师（1803—1852），为《堂·吉诃德》1836 年版绘接近 800 幅插图并作同题石版海报。（来源：L68—L78；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/tony-johannot.md"
+    },
+    {
+      "id": "jj-grandville-person",
+      "label": "J.J.格兰维尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "representative_works"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 68,
+          "line_end": 68,
+          "anchor": "（J.J. Grandville, 1803—1847年）"
+        }
+      ],
+      "decision_note": "插图师（1803—1847），为《格列佛游记》与《拉封丹寓言》做木版画插图。（来源：L68—L68；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/jj-grandville.md"
+    },
+    {
+      "id": "paul-gavarni-person",
+      "label": "保罗·加瓦尔尼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 68,
+          "line_end": 68,
+          "anchor": "（Paul Gavarni, 1804—1866年）"
+        }
+      ],
+      "decision_note": "插图师（1804—1866），其木版插图为经典版作品增色。（来源：L68—L68；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/paul-gavarni.md"
+    },
+    {
+      "id": "imprimerie-chaix-institution",
+      "label": "柴思公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "business_practice",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 84,
+          "line_end": 84,
+          "anchor": "（Imprimerie Chaix）"
+        }
+      ],
+      "decision_note": "收购谢雷特石印企业的巴黎印刷商，吸引众多客户，其海报字体常由他人在画面留空处后加。（来源：L84—L84；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/imprimerie-chaix.md"
+    },
+    {
+      "id": "eugene-rimmel-person",
+      "label": "尤金·雷米尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 82,
+          "line_end": 82,
+          "anchor": "赞助人香水制造商尤金·雷米尔"
+        }
+      ],
+      "decision_note": "香水制造商，1866 年支持谢雷特在巴黎建立自己的石印业务。（来源：L82—L82；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/eugene-rimmel.md"
+    },
+    {
+      "id": "henri-gray-person",
+      "label": "亨利·盖瑞（亨利·鲍朗格）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "aliases",
+        "birth_death",
+        "occupation"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 84,
+          "line_end": 84,
+          "anchor": "（Henri Gray, 1858—1924年）"
+        }
+      ],
+      "decision_note": "为柴思公司设计海报的艺术家（1858—1924），源文同时给出「亨利·鲍朗格」与「亨利·盖瑞」两名。（来源：L84—L84；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/henri-gray.md"
+    },
+    {
+      "id": "les-affiches-illustres-publication",
+      "label": "《插图海报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_type",
+        "impact",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 86,
+          "line_end": 86,
+          "anchor": "（Les Afches Illustrés）"
+        }
+      ],
+      "decision_note": "批评家欧内斯特·马德隆 1886 年出版的关于现代海报的书，激起 19 世纪 90 年代从法国到美国的海报收藏风潮。（来源：L86—L86；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/les-affiches-illustres.md"
+    },
+    {
+      "id": "ernest-maindron-person",
+      "label": "欧内斯特·马德隆",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 86,
+          "line_end": 86,
+          "anchor": "（Ernest Maindron）"
+        }
+      ],
+      "decision_note": "法国批评家，1884 年在《美术报》发表法国第一篇关于海报的评论文章，1886 年出版《插图海报》。（来源：L86—L86；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ernest-maindron.md"
+    },
+    {
+      "id": "cherettes-term",
+      "label": "「可人儿」（chérettes）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 88,
+          "line_end": 113,
+          "anchor": "（chérettes）"
+        }
+      ],
+      "decision_note": "对谢雷特笔下活生生的女性形象的称呼，被读作「美好年代」热情的代表，也与 19 世纪法国父权社会的性别观看结构相关。（来源：L88—L113；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/cherettes.md"
+    },
+    {
+      "id": "toulouse-lautrec-person",
+      "label": "亨利·德·图拉索·劳特累克",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 94,
+          "line_end": 94,
+          "anchor": "（Pierre Bonnard Henri de Toulouse-Lautrec, 1864—1901年）"
+        }
+      ],
+      "decision_note": "为美术家绘制海报创造条件的画家（1864—1901），1891 年为红磨坊画第一张海报，一生海报刚超过 30 张。（来源：L94—L94；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/toulouse-lautrec.md"
+    },
+    {
+      "id": "moulin-rouge-poster-work",
+      "label": "《红磨坊》海报",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "depicted_subject",
+        "design_analysis",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 94,
+          "line_end": 100,
+          "anchor": "1891年为《红磨坊》所画的"
+        }
+      ],
+      "decision_note": "劳特累克 1891 年为蒙马特尔红磨坊夜总会所画的第一张海报，以拉·古留与「无骨人瓦伦汀」为招牌。（来源：L94—L100；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/moulin-rouge-poster.md"
+    },
+    {
+      "id": "theophile-alexandre-steinlen-person",
+      "label": "泰奥菲勒－亚历山大·斯泰因勒",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "aliases",
+        "birth_death",
+        "occupation",
+        "major_contributions",
+        "influenced_by"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 94,
+          "line_end": 104,
+          "anchor": "（Théophile-Alexandre Steinlen, 1859—1901年）"
+        }
+      ],
+      "decision_note": "从瑞士来到巴黎的社会主义者海报艺术家（1859—1901），选择主题有社会原因，画劳动者到富人的巴黎社会横截面。（来源：L94—L104；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/theophile-alexandre-steinlen.md"
+    },
+    {
+      "id": "guillot-brothers-milk-poster-work",
+      "label": "吉略特兄弟公司消毒牛奶海报",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "date",
+        "depicted_subject",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 104,
+          "line_end": 110,
+          "anchor": "为吉略特兄弟公司消毒牛奶的海报"
+        }
+      ],
+      "decision_note": "斯泰因勒以小女儿柯莱特为模特、并画三只乞奶的猫的消毒牛奶海报；年代在正文与图注中分别为 1894 与 1895 年。（来源：L104—L110；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/guillot-brothers-milk-poster.md"
+    },
+    {
+      "id": "charles-verneau-person",
+      "label": "查尔斯·沃尼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 104,
+          "line_end": 104,
+          "anchor": "（Charles Verneau）"
+        }
+      ],
+      "decision_note": "石版画印刷商，斯泰因勒为其所画海报描绘巴黎社会各阶层的横截面。（来源：L104—L104；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/charles-verneau.md"
+    },
+    {
+      "id": "alfonse-mucha-person",
+      "label": "阿方斯·穆查",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "name_original",
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 期刊、书籍和招贴",
+          "line_start": 94,
+          "line_end": 104,
+          "anchor": "（Alfonse Mucha）"
+        }
+      ],
+      "decision_note": "与新艺术运动关系紧密的海报艺术家，源文只把他列为谢雷特之后的重要海报艺术家之一。（来源：L94—L104；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/alfonse-mucha.md"
+    },
+    {
+      "id": "deutscher-zollverein-institution",
+      "label": "德意志关税同盟",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions",
+        "historical_context",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 117,
+          "line_end": 117,
+          "anchor": "组成了德意志关税同盟（Deutscher Zollverein or Customs Union）"
+        }
+      ],
+      "decision_note": "1834 年由德意志联邦大部分州（除奥地利等）为经济合作组建的关税同盟，成员曾在水晶宫展出而存货寥寥。（来源：L117—L117；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/deutscher-zollverein.md"
+    },
+    {
+      "id": "august-borsig-person",
+      "label": "奥古斯都·博西格",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 117,
+          "line_end": 117,
+          "anchor": "奥古斯都·博西格（August Borsig）的机车厂"
+        }
+      ],
+      "decision_note": "机车厂创办者；其企业到 1858 年已生产 1,000 辆火车机车，是德国统一前最成功的企业之一。（来源：L117—L117；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/august-borsig.md"
+    },
+    {
+      "id": "borsig-locomotive-works-institution",
+      "label": "博西格机车厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "institution_type",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 117,
+          "line_end": 117,
+          "anchor": "奥古斯都·博西格（August Borsig）的机车厂"
+        }
+      ],
+      "decision_note": "统一前德国最成功的企业之一；到 1858 年累计生产 1,000 辆火车机车。（来源：L117—L117；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/borsig-locomotive-works.md"
+    },
+    {
+      "id": "kunstgewerbe-term",
+      "label": "实用艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "historical_context",
+        "applications"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 119,
+          "line_end": 119,
+          "anchor": "（Kunstgewerbe）这个术语"
+        }
+      ],
+      "decision_note": "19 世纪 60 年代在德国关于如何在世界市场有效竞争的讨论中被广泛使用的术语。（来源：L119—L119；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/kunstgewerbe.md"
+    },
+    {
+      "id": "grunderzeit-term",
+      "label": "创建期",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 121,
+          "line_end": 121,
+          "anchor": "“创建期”（Gründerzeit）"
+        }
+      ],
+      "decision_note": "普法战争胜利后德国的经济繁荣期，也是大量新公司成立的时期。（来源：L121—L121；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/grunderzeit.md"
+    },
+    {
+      "id": "bayerischer-kunstgewerbeverein-institution",
+      "label": "巴伐利亚应用艺术协会",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 121,
+          "line_end": 121,
+          "anchor": "巴伐利亚应用艺术协会（Bayerischer Kunstgewerbeverein）"
+        }
+      ],
+      "decision_note": "1876 年组织「德国艺术与工业博览会」以改善德国应用艺术状况的应用艺术协会。（来源：L121—L121；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/bayerischer-kunstgewerbeverein.md"
+    },
+    {
+      "id": "deutsche-kunst-kunstindustrie-ausstellung-1876-event",
+      "label": "德国艺术与工业博览会（1876）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "cause",
+        "result",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 121,
+          "line_end": 121,
+          "anchor": "“德国艺术与工业博览会”（Die Deutsche Kunst und Kunstindustrie-Ausstellu"
+        }
+      ],
+      "decision_note": "1876 年巴伐利亚应用艺术协会组织的博览会；历史板块为评估民族风格收集德国过去物品，观察者援引森佩尔理论断言文艺复兴提供了良好基础。（来源：L121—L121；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/die-deutsche-kunst-und-kunstindustrie-ausstellung-1876.md"
+    },
+    {
+      "id": "philadelphia-centennial-1876-event",
+      "label": "费城百年纪念博览会（1876）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 121,
+          "line_end": 121,
+          "anchor": "费城百年纪念博览会"
+        }
+      ],
+      "decision_note": "1876 年博览会；德国板块表现糟糕，加强了德国仍需方法引入世界市场的观点。（来源：L121—L121；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/philadelphia-centennial-exhibition-1876.md"
+    },
+    {
+      "id": "deutsche-kunstgewerbeverein-1886-institution",
+      "label": "德国应用艺术协会",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 123,
+          "line_end": 123,
+          "anchor": "“德国应用艺术协会”（Deutsche Kunstgewerbeverein）"
+        }
+      ],
+      "decision_note": "到 1886 年拥有 41 个成员协会的全国应用艺术协会网络，倡议源于与 1876 年博览会相配合的大会。（来源：L123—L123；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/deutsche-kunstgewerbeverein-1886.md"
+    },
+    {
+      "id": "julius-lessing-person",
+      "label": "尤利乌斯·莱辛",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "contribution_scope",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 125,
+          "line_end": 197,
+          "anchor": "如柏林的艺术史学家尤利乌斯·莱辛（Julius Lessing, 1843—1908年）"
+        }
+      ],
+      "decision_note": "柏林艺术史学家、德国应用艺术博物馆负责人；施瓦茨记其反对历史经典对现代设计的作用，主张注意现代工业生产流程。（来源：L125—L197；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/julius-lessing.md"
+    },
+    {
+      "id": "justus-brinckmann-person",
+      "label": "贾斯特斯·布里克曼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 125,
+          "line_end": 125,
+          "anchor": "和汉堡的贾斯特斯·布里克曼（Justus Brinckmann, 1843—1915年）"
+        }
+      ],
+      "decision_note": "汉堡的应用艺术博物馆负责人，与莱辛同为德国应用艺术全国讨论中的重要人物。（来源：L125—L125；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/justus-brinckmann.md"
+    },
+    {
+      "id": "mitchell-schwarzer-person",
+      "label": "米切尔·施瓦茨",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 125,
+          "line_end": 125,
+          "anchor": "艺术史学者米歇尔·施瓦茨（Mitchell Schwarzer）"
+        }
+      ],
+      "decision_note": "现代艺术史学者；源文借其记述莱辛与埃特尔伯格在历史与产业问题上的对立。（来源：L125—L125；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/mitchell-schwarzer.md"
+    },
+    {
+      "id": "kunstgewerbeblatt-publication",
+      "label": "《应用艺术文丛》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 125,
+          "line_end": 125,
+          "anchor": "《应用艺术文丛》（Kunstgewerbeblatt）"
+        }
+      ],
+      "decision_note": "扩大应用艺术博物馆影响的杂志之一；编辑大部分出身于博物馆工作人员。（来源：L125—L125；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/kunstgewerbeblatt.md"
+    },
+    {
+      "id": "kunst-und-gewerbe-publication",
+      "label": "《艺术与工业》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 125,
+          "line_end": 125,
+          "anchor": "《艺术与工业》（Kunst und Gewerbe）"
+        }
+      ],
+      "decision_note": "与《应用艺术文丛》并列、扩大应用艺术博物馆影响的杂志；编辑大部分出身于博物馆工作人员。（来源：L125—L125；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/kunst-und-gewerbe.md"
+    },
+    {
+      "id": "john-heskett-person",
+      "label": "约翰·海斯科特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 129,
+          "line_end": 129,
+          "anchor": "历史学者约翰·海斯科特（John Heskett）"
+        }
+      ],
+      "decision_note": "历史学者；注意到许多德国产品类别在技术进步与寻求适宜视觉风格之间存在巨大分歧，并引家具业为例。（来源：L129—L129；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/john-heskett.md"
+    },
+    {
+      "id": "siemens-halske-institution",
+      "label": "西门子－哈尔斯克公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "products",
+        "business_practice",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 131,
+          "line_end": 141,
+          "anchor": "西门子-哈尔斯 克（Siemens & Halske）公司"
+        }
+      ],
+      "decision_note": "1847 年成立的电机小厂；生产电话机（日产达 200 部）、建德国第一个电话局、造第一辆有轨电车、装第一批电力路灯。（来源：L131—L141；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/siemens-halske.md"
+    },
+    {
+      "id": "werner-siemens-person",
+      "label": "维纳·西门子",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 131,
+          "line_end": 131,
+          "anchor": "工程师及创办人之一，维纳·西门子（Werner Siemens, 1816—1892年）"
+        }
+      ],
+      "decision_note": "工程师、西门子－哈尔斯克创办人之一；1866 年发明发电机，开启廉价电力时代。（来源：L131—L131；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/werner-siemens.md"
+    },
+    {
+      "id": "alexander-graham-bell-person",
+      "label": "亚历山大·格雷厄姆·贝尔",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 131,
+          "line_end": 131,
+          "anchor": "以亚历山大·格雷厄姆·贝尔（Alexander Graham Bell）发明的电话机原型为基础"
+        }
+      ],
+      "decision_note": "电话机发明者；西门子－哈尔斯克以其电话机原型为基础在德国生产电话机。（来源：L131—L131；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/alexander-graham-bell.md"
+    },
+    {
+      "id": "friedrich-krupp-person",
+      "label": "弗里德里克·克虏伯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "family"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 143,
+          "line_end": 143,
+          "anchor": "在弗里德里克·克虏伯（Friedrich Krupp）去世之后"
+        }
+      ],
+      "decision_note": "克虏伯公司创办世代的前辈；去世后其子阿尔弗雷德继续钢铁生意。（来源：L143—L143；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/friedrich-krupp.md"
+    },
+    {
+      "id": "alfred-krupp-person",
+      "label": "阿尔弗雷德·克虏伯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions",
+        "contribution_scope",
+        "business_practice",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 143,
+          "line_end": 149,
+          "anchor": "在这一年，阿尔弗雷德开始生产武器装备"
+        }
+      ],
+      "decision_note": "接掌钢铁生意后转向武器装备；无缝钢火车车轮使其进入欧洲工业家前列，并在威廉二世时代开启造船项目。（来源：L143—L149；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/alfred-krupp.md"
+    },
+    {
+      "id": "krupp-institution",
+      "label": "克虏伯公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions",
+        "products",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 143,
+          "line_end": 147,
+          "anchor": "克虏伯公司始于1812年的一家钢铁厂"
+        }
+      ],
+      "decision_note": "始于 1812 年的钢铁厂，19 世纪末成为世界最大武器装备制造商之一；产品涵盖加农炮、无缝钢车轮、钢轴与造船。（来源：L143—L147；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/krupp.md"
+    },
+    {
+      "id": "essen-place",
+      "label": "埃森",
+      "type_candidate": "place",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "modern_name",
+        "place_type",
+        "associated_works"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 143,
+          "line_end": 143,
+          "anchor": "开设于埃 森（Essen）的工厂"
+        }
+      ],
+      "decision_note": "克虏伯工厂所在地；其工厂生产钢弹簧和机器零件。（来源：L143—L143；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/places/essen.md"
+    },
+    {
+      "id": "vickers-institution",
+      "label": "威克士公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 143,
+          "line_end": 143,
+          "anchor": "威克士公司（Vickers）"
+        }
+      ],
+      "decision_note": "英国领先的武器装备制造商，与克虏伯公司展开竞争。（来源：L143—L143；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/vickers.md"
+    },
+    {
+      "id": "armstrong-company-institution",
+      "label": "阿姆斯特朗公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 143,
+          "line_end": 143,
+          "anchor": "阿姆斯特朗公司（Armstrong）"
+        }
+      ],
+      "decision_note": "英国领先的武器装备制造商，与克虏伯公司展开竞争；普鲁士倾向购买后两者的重型大炮。（来源：L143—L143；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/armstrong-company.md"
+    },
+    {
+      "id": "kiel-shipyard-institution",
+      "label": "基尔造船厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 149,
+          "line_end": 149,
+          "anchor": "购买基尔造船厂（Kiel shipyard）"
+        }
+      ],
+      "decision_note": "1896 年被克虏伯购买的造船厂，成为公司船舶建造项目的起点。（来源：L149—L149；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/kiel-shipyard.md"
+    },
+    {
+      "id": "wilhelm-i-person",
+      "label": "威廉一世",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 149,
+          "line_end": 149,
+          "anchor": "在与威廉一世（Kaiser Wilhelm I）和德国政府的辩论中"
+        }
+      ],
+      "decision_note": "德国皇帝；与克虏伯就武器研发部门的规模进行过辩论。（来源：L149—L149；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/wilhelm-i.md"
+    },
+    {
+      "id": "wilhelm-ii-person",
+      "label": "威廉二世",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 149,
+          "line_end": 149,
+          "anchor": "当威廉二世1888年登上王位后"
+        }
+      ],
+      "decision_note": "1888 年登位；想建与英国比拟的海军，并强力支持德国远洋客轮与英国争夺霸权。（来源：L149—L149；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/wilhelm-ii.md"
+    },
+    {
+      "id": "fritz-krupp-person",
+      "label": "弗里茨·克虏伯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "family",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 149,
+          "line_end": 149,
+          "anchor": "这促使阿尔弗雷德的儿子弗里茨（Fritz）将船舶建造列入了公司产品的名单"
+        }
+      ],
+      "decision_note": "阿尔弗雷德之子；源文记威廉二世的海军雄心促使他将船舶建造列入公司产品名单。（来源：L149—L149；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/fritz-krupp.md"
+    },
+    {
+      "id": "hamburg-amerika-line-institution",
+      "label": "汉堡－美国公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 151,
+          "line_end": 151,
+          "anchor": "汉堡－美国公司（Hamburg-Amerika Line）"
+        }
+      ],
+      "decision_note": "德国两个主要跨大西洋船舶公司之一；此时未显示建造大型客船的兴趣。（来源：L151—L151；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/hamburg-amerika-line.md"
+    },
+    {
+      "id": "north-german-lloyd-institution",
+      "label": "北部德国劳埃德公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 151,
+          "line_end": 153,
+          "anchor": "北部德国劳埃德公司（North German Lloyd）"
+        }
+      ],
+      "decision_note": "预订德国第一艘大型远洋客轮「威廉大王号」的船公司；波佩 1881—1907 年任其客轮首席室内设计师。（来源：L151—L153；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/north-german-lloyd.md"
+    },
+    {
+      "id": "vulcan-shipyards-institution",
+      "label": "伏尔甘船厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 151,
+          "line_end": 151,
+          "anchor": "伏尔甘船厂（Vulcan Shipyards）"
+        }
+      ],
+      "decision_note": "什切青的船厂；承建德国第一艘大型远洋客轮「威廉大王号」。（来源：L151—L151；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/vulcan-shipyards.md"
+    },
+    {
+      "id": "kaiser-wilhelm-der-grosse-work",
+      "label": "威廉大王号",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "format",
+        "visual_features",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 151,
+          "line_end": 155,
+          "anchor": "被命名为威廉大王号（Kaiser Wilhelm der Grosse）"
+        }
+      ],
+      "decision_note": "1897 年下水的德国第一艘大型远洋客轮，当时世界最大最长；四个大烟囱与波佩「不莱梅的巴洛克」室内设计为特色。（来源：L151—L155；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/kaiser-wilhelm-der-grosse.md"
+    },
+    {
+      "id": "great-eastern-work",
+      "label": "大东方号",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "format",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 151,
+          "line_end": 151,
+          "anchor": "布鲁塞尔的大东方号（Great Eastern）"
+        }
+      ],
+      "decision_note": "源文称「布鲁塞尔的大东方号」，作为威廉大王号尺寸的对照；在德国船舶建成时已退役。（来源：L151—L151；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/great-eastern.md"
+    },
+    {
+      "id": "johann-poppe-person",
+      "label": "约翰·波佩",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 153,
+          "line_end": 155,
+          "anchor": "由著名建筑师约翰·波佩（Johann Poppe, 1837—1915年）所做的室内设计"
+        }
+      ],
+      "decision_note": "建筑师；北部德国劳埃德 1881—1907 年客轮首席室内设计师，「不莱梅的巴洛克」风格的创造者。（来源：L153—L155；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/johann-poppe.md"
+    },
+    {
+      "id": "nwdeutsche-gewerbe-industrieausstellung-1890-event",
+      "label": "西北德国贸易与工艺博览会（1890）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 153,
+          "line_end": 153,
+          "anchor": "西北德国贸易与工艺博览会（Nordwestdeutsche Gewerbe und Industrieausstellu"
+        }
+      ],
+      "decision_note": "当时德国最大的工业博览会；波佩为其设计场馆建筑。（来源：L153—L153；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/nordwestdeutsche-gewerbe-und-industrieausstellung-1890.md"
+    },
+    {
+      "id": "bremen-baroque-term",
+      "label": "不莱梅的巴洛克",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "term_zh",
+        "characteristics",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## ·德国",
+          "line_start": 155,
+          "line_end": 155,
+          "anchor": "（Bremen Baroque）"
+        }
+      ],
+      "decision_note": "波佩室内设计风格的称谓：充满丰富装饰的巨大台柱、镀金栏杆和大型雕塑；后被视作浮夸华丽。（来源：L155—L155；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/bremen-baroque.md"
+    },
+    {
+      "id": "austro-hungarian-empire-polity",
+      "label": "奥匈帝国（双元帝国）",
+      "type_candidate": "polity",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "active_period",
+        "territory",
+        "historical_context",
+        "rulers"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥匈帝国",
+          "line_start": 159,
+          "line_end": 161,
+          "anchor": "二者的联盟被称作双元帝国（Dual Monarchy）或奥匈帝国（Austro-Hungarian Empire）"
+        }
+      ],
+      "decision_note": "1867 年奥地利与匈牙利地位平等的联盟；多民族、工业化薄弱，1867 年后对外政策转向亚洲。（来源：L159—L161；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/polities/austro-hungarian-empire.md"
+    },
+    {
+      "id": "franz-josef-person",
+      "label": "弗兰茨·约瑟夫皇帝",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥匈帝国",
+          "line_start": 159,
+          "line_end": 159,
+          "anchor": "弗兰茨·约瑟夫皇帝（Emperor Franz Josef）"
+        }
+      ],
+      "decision_note": "奥地利皇帝；奥普战争失利后希望巩固东方多民族帝国，1867 年与匈牙利结成双元帝国。（来源：L159—L159；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/franz-josef.md"
+    },
+    {
+      "id": "michael-thonet-person",
+      "label": "迈克尔·索耐特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions",
+        "contribution_scope",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 165,
+          "line_end": 172,
+          "anchor": "作为受训于德国“莱茵之舞”（Bopped-am-Rheine）风格的传统细木工"
+        }
+      ],
+      "decision_note": "曲木家具的创造者：1830 年起弯木成弧，1842 年把椅子构件从 10 个减到 5 个，1852 年获弯木专利并创办格布鲁德·索耐特公司。（来源：L165—L172；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/michael-thonet.md"
+    },
+    {
+      "id": "gebruder-thonet-institution",
+      "label": "格布鲁德·索耐特公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions",
+        "business_practice",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 172,
+          "line_end": 184,
+          "anchor": "以他儿子的名字命名为“格布鲁德·索耐特”（Gebrüder Thonet）"
+        }
+      ],
+      "decision_note": "1853 年创办的曲木家具公司；1857 年开设首个无工匠工厂，1860 年年产 5 万件，最大市场是咖啡馆与饭店。（来源：L172—L184；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/gebruder-thonet.md"
+    },
+    {
+      "id": "thonet-chair-no-14-work",
+      "label": "第 14 号椅",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "technical_specification",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 186,
+          "line_end": 186,
+          "anchor": "第14号椅（图11.08）"
+        }
+      ],
+      "decision_note": "1859 年推出、最能代表索耐特设计战略的椅子：6 块弯曲木板、10 个螺丝钉、2 个垫圈；到 1890 年售出约 4,000 万把。（来源：L186—L186；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/thonet-chair-no-14.md"
+    },
+    {
+      "id": "metternich-person",
+      "label": "美特涅亲王",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 172,
+          "line_end": 172,
+          "anchor": "奥地利总理美特涅亲王（Prince Metternich）"
+        }
+      ],
+      "decision_note": "奥地利总理；在 1841 年科布伦茨展览上注意到索耐特的家具，鼓励其在维也纳开设工作室。（来源：L172—L172；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/metternich.md"
+    },
+    {
+      "id": "jacob-bentwood-company-institution",
+      "label": "贾科布公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 188,
+          "line_end": 188,
+          "anchor": "贾科布公司（Jacob）"
+        }
+      ],
+      "decision_note": "索耐特专利过期后拷贝其设计并在国内外市场有竞争力销售的维也纳曲木家具公司之一。（来源：L188—L188；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/jacob-bentwood-company.md"
+    },
+    {
+      "id": "joseph-kohn-company-institution",
+      "label": "约瑟夫·科恩公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 188,
+          "line_end": 188,
+          "anchor": "约瑟夫·科恩（Joseph Kohn）"
+        }
+      ],
+      "decision_note": "索耐特专利过期后拷贝其设计并销售的维也纳曲木家具公司之一。（来源：L188—L188；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/joseph-kohn-company.md"
+    },
+    {
+      "id": "original-austrian-bentwood-furniture-company-institution",
+      "label": "奥地利原创曲木家具公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 188,
+          "line_end": 188,
+          "anchor": "以及奥地利原创曲木家具公司（Original Austrian Bentwood Furniture Company）"
+        }
+      ],
+      "decision_note": "索耐特专利过期后拷贝其设计的维也纳曲木家具公司之一；1893 年全欧有超过 50 家曲木家具公司。（来源：L188—L188；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/original-austrian-bentwood-furniture-company.md"
+    },
+    {
+      "id": "vienna-world-exposition-1873-event",
+      "label": "维也纳世界博览会（1873）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "location",
+        "cause",
+        "result"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 193,
+          "line_end": 193,
+          "anchor": "1873年 在维也纳举办一次世界博览会"
+        }
+      ],
+      "decision_note": "奥地利为与工业化国家竞争并连接亚洲而办的世博会；近东中东与亚洲国家广泛参与，恰逢环城大道建设。（来源：L193—L193；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/vienna-world-exposition-1873.md"
+    },
+    {
+      "id": "austrian-museum-art-industry-institution",
+      "label": "艺术与工业博物馆",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 195,
+          "line_end": 195,
+          "anchor": "和艺术与工业博物馆（Österreichischen Museum für Kunst und Industrie）"
+        }
+      ],
+      "decision_note": "环城大道上的奥地利艺术与工业博物馆；埃特尔伯格设计并任首任负责人，四年后附属建成应用艺术学校。（来源：L195—L195；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/austrian-museum-of-art-and-industry.md"
+    },
+    {
+      "id": "rudolf-eitelberger-person",
+      "label": "鲁道夫·埃特尔伯格",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 195,
+          "line_end": 197,
+          "anchor": "后者的建筑师是鲁道夫·埃特尔伯格（Rudolf Eitelberger），欧洲第一批艺术史教授之一"
+        }
+      ],
+      "decision_note": "欧洲第一批艺术史教授之一；艺术与工业博物馆建筑师与首任负责人，主张以历史美术典范滋养现代工业艺术。（来源：L195—L197；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/rudolf-eitelberger.md"
+    },
+    {
+      "id": "kunstgewerbeschule-vienna-institution",
+      "label": "维也纳应用艺术学校",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 195,
+          "line_end": 195,
+          "anchor": "应用艺术学校（Kunstgewerbeschule）作为它的附属建成"
+        }
+      ],
+      "decision_note": "艺术与工业博物馆建成四年后作为附属建成的应用艺术学校；英国设计学校为其指引来源。（来源：L195—L195；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/kunstgewerbeschule-vienna.md"
+    },
+    {
+      "id": "j-l-lobmeyr-institution",
+      "label": "J. & L. 罗伯麦公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "institution_type",
+        "business_practice",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 199,
+          "line_end": 201,
+          "anchor": "是J. & L. 罗伯麦（J. & L. Lobmeyr）公司"
+        }
+      ],
+      "decision_note": "1823 年成立的玻璃制造厂；采纳埃特尔伯格哲学，为王室供货并出口枝形吊灯，生产雕花玻璃器。（来源：L199—L201；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/j-l-lobmeyr.md"
+    },
+    {
+      "id": "josef-lobmeyr-elder-person",
+      "label": "约瑟夫·罗伯麦（老）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "family",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 199,
+          "line_end": 199,
+          "anchor": "一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr, 1792—1855年）于1823年成立的玻璃制造厂"
+        }
+      ],
+      "decision_note": "天才玻璃设计师；1823 年创办罗伯麦玻璃制造厂，与儿子路德维格同为王室工作。（来源：L199—L199；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/josef-lobmeyr-1792.md"
+    },
+    {
+      "id": "ludwig-lobmeyr-person",
+      "label": "路德维格·罗伯麦",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "family",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 199,
+          "line_end": 199,
+          "anchor": "他和同样是设计师的儿子路德维格（Ludwig, 1829—1917年）为帝国的王室工作"
+        }
+      ],
+      "decision_note": "罗伯麦长子、设计师；兄长（同名约瑟夫）死后成为公司负责人，继续为公司设计玻璃器。（来源：L199—L199；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ludwig-lobmeyr.md"
+    },
+    {
+      "id": "josef-lobmeyr-younger-person",
+      "label": "约瑟夫·罗伯麦（小）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "family",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 199,
+          "line_end": 199,
+          "anchor": "在1855年成为企业的负责人"
+        }
+      ],
+      "decision_note": "罗伯麦次子（与父亲同名）；1855 年成为企业负责人，开始将枝形吊灯出口至土耳其、埃及、印度和美国。（来源：L199—L199；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/josef-lobmeyr-1828.md"
+    },
+    {
+      "id": "emperor-ferdinand-person",
+      "label": "费迪南皇帝",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 199,
+          "line_end": 199,
+          "anchor": "费迪南皇帝（Emperor Ferdinand）"
+        }
+      ],
+      "decision_note": "奥地利皇帝；1835 年罗伯麦父子为其生产了一个巨大的餐桌。（来源：L199—L199；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/emperor-ferdinand.md"
+    },
+    {
+      "id": "teophilus-hansen-person",
+      "label": "西奥菲勒斯·汉森",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "representative_works",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 201,
+          "line_end": 201,
+          "anchor": "有丹麦建筑师西奥菲勒斯·汉森（Teophilus Hansen, 1813—1891 年）"
+        }
+      ],
+      "decision_note": "丹麦建筑师、奥地利议会大厅设计者；维也纳新文艺复兴历史主义风格（又称维也纳风格）的杰出代表，为罗伯麦工作。（来源：L201—L201；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/teophilus-hansen.md"
+    },
+    {
+      "id": "friedrich-von-schmidt-person",
+      "label": "弗里德里克·凡·施密特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 201,
+          "line_end": 201,
+          "anchor": "建筑师弗里德里克·凡·施密特（Friedrich von Schmidt, 1825—1891 年）"
+        }
+      ],
+      "decision_note": "建筑师；用哥特复兴风格设计了一些维也纳建筑，为罗伯麦公司工作。（来源：L201—L201；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/friedrich-von-schmidt.md"
+    },
+    {
+      "id": "josef-von-storck-person",
+      "label": "约瑟夫·凡·施多尔克",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 201,
+          "line_end": 201,
+          "anchor": "约瑟夫·凡·施多尔克（Josef von Storck, 1830—1902 年）"
+        }
+      ],
+      "decision_note": "建筑师；遵循埃特尔伯格形式思想（Kunstgewerbereform），试图将历史形式灵感与现代情感结合。（来源：L201—L201；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/josef-von-storck.md"
+    },
+    {
+      "id": "vienna-style-term",
+      "label": "维也纳风格",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_zh",
+        "definition",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 201,
+          "line_end": 201,
+          "anchor": "这种风格又被称作维也纳风格"
+        }
+      ],
+      "decision_note": "维也纳新文艺复兴历史主义风格的别称；见于大型建筑外形、室内细节与罗伯麦玻璃器。（来源：L201—L201；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/vienna-style.md"
+    },
+    {
+      "id": "lobmeyr-cut-glass-decanter-1867-work",
+      "label": "罗伯麦切割和雕刻装饰瓶塞的玻璃水瓶",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "format",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 207,
+          "line_end": 207,
+          "anchor": "切割和雕刻装饰瓶塞的玻璃水瓶，1867 年"
+        }
+      ],
+      "decision_note": "罗伯麦 1867 年（维也纳）切割和雕刻装饰瓶塞的玻璃水瓶（图 11.09，V&A 收藏）。（来源：L207—L207；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/lobmeyr-cut-glass-decanter-1867.md"
+    },
+    {
+      "id": "budapest-museum-applied-art-institution",
+      "label": "布达佩斯应用艺术博物馆",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 214,
+          "line_end": 216,
+          "anchor": "布达佩斯应用艺术博物馆（Budapest Museum of Applied Art）成立"
+        }
+      ],
+      "decision_note": "1872 年在肯辛顿博物馆、德国诸馆、米兰皇家工业博物馆、维也纳应用艺术博物馆之后成立的应用艺术博物馆。（来源：L214—L216；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/budapest-museum-of-applied-art.md"
+    },
+    {
+      "id": "hungarian-school-arts-crafts-institution",
+      "label": "国家艺术与手工艺学院（匈牙利）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 214,
+          "line_end": 214,
+          "anchor": "国家艺术与手工艺学院（National School of Arts and Crafts）（后为应用艺术学院"
+        }
+      ],
+      "decision_note": "1880 年成立（后为应用艺术学院）；课程尽量融入英国艺术与手工艺运动精神，试图创造现代匈牙利风格。（来源：L214—L214；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/hungarian-school-of-arts-and-crafts.md"
+    },
+    {
+      "id": "josef-baron-eotvos-person",
+      "label": "约塞夫·巴郎·爱奥特沃斯·瓦萨罗斯纳莫尼",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 216,
+          "line_end": 216,
+          "anchor": "很有影响力的人物是著名作家和政治家约塞夫·巴郎·爱奥特沃斯·瓦萨罗斯纳莫尼"
+        }
+      ],
+      "decision_note": "著名作家和政治家；1865 年主张匈牙利改革艺术教育，1885 年协会成立中主张工艺发展出美感工业才能繁荣。（来源：L216—L216；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/josef-baron-eotvos.md"
+    },
+    {
+      "id": "hungarian-applied-arts-society-institution",
+      "label": "匈牙利应用艺术协会",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 216,
+          "line_end": 216,
+          "anchor": "匈牙利应用艺术协会（Hungarian Applied Arts Society）的成立"
+        }
+      ],
+      "decision_note": "1885 年成立的应用艺术协会；成立当年创办协会杂志《工业中的艺术》。（来源：L216—L216；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/hungarian-applied-arts-society.md"
+    },
+    {
+      "id": "muveszi-ipar-publication",
+      "label": "《工业中的艺术》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "publication_year",
+        "contents",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 216,
+          "line_end": 216,
+          "anchor": "《工业中的艺术》（Müvészi Ipar）"
+        }
+      ],
+      "decision_note": "匈牙利应用艺术协会 1885 年创办的杂志；持续 9 年后被《匈牙利应用艺术》取代。（来源：L216—L216；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/muveszi-ipar.md"
+    },
+    {
+      "id": "magyar-iparmuveszet-publication",
+      "label": "《匈牙利应用艺术》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 216,
+          "line_end": 216,
+          "anchor": "《匈牙利应用艺术》（Magyar Iparművészvet）"
+        }
+      ],
+      "decision_note": "1897 年创办、延续到 1944 年的出版物；取代《工业中的艺术》。（来源：L216—L216；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/magyar-iparmuveszet.md"
+    },
+    {
+      "id": "ganz-company-institution",
+      "label": "岗茨公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "institution_type",
+        "products",
+        "business_practice",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 218,
+          "line_end": 220,
+          "anchor": "一家重要的电气公司岗茨公司（Ganz & Company）"
+        }
+      ],
+      "decision_note": "匈牙利重要电气公司；产品从电熨斗到打蜡机，1883 年为布达佩斯国家大剧院造匈牙利第一个交流电照明系统。（来源：L218—L220；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/ganz-company.md"
+    },
+    {
+      "id": "karoly-zipernowsky-person",
+      "label": "卡洛里·齐博洛夫斯基",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions",
+        "critiques",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 218,
+          "line_end": 222,
+          "anchor": "一位约1878年加入到公司并开创电力部门的电气工程师"
+        }
+      ],
+      "decision_note": "电气工程师；约 1878 年加入岗茨开创电力部门，与戴瑞、布莱希发明长距离配电变压器，1890 年获电力发热工序专利。（来源：L218—L222；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/karoly-zipernowsky.md"
+    },
+    {
+      "id": "miksa-dery-person",
+      "label": "米科萨·戴瑞",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 220,
+          "line_end": 220,
+          "anchor": "另外两位电器工程师米科萨·戴瑞（Miksa Déry, 1854—1938年）"
+        }
+      ],
+      "decision_note": "电气工程师；约 1885 年与齐博洛夫斯基、布莱希一起发明长距离配电变压器。（来源：L220—L220；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/miksa-dery.md"
+    },
+    {
+      "id": "otto-blathy-person",
+      "label": "奥托·布莱希",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 220,
+          "line_end": 220,
+          "anchor": "和奥托·布莱希（Ottó Bláthy, 1860—1931年）一起"
+        }
+      ],
+      "decision_note": "电器工程师；约 1885 年与齐博洛夫斯基、戴瑞一起发明长距离配电变压器。（来源：L220—L220；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/otto-blathy.md"
+    },
+    {
+      "id": "kalman-kando-person",
+      "label": "卡曼·坎多",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 222,
+          "line_end": 222,
+          "anchor": "但在工程师卡曼·坎多（Kálmán Kándo, 1869—1931年）的指导下"
+        }
+      ],
+      "decision_note": "工程师；在其指导下岗茨公司 1902 年为维尔提那拉运输公司设计意大利第一条电力铁路。（来源：L222—L222；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/kalman-kando.md"
+    },
+    {
+      "id": "emil-ritter-von-skoda-person",
+      "label": "艾米·瑞特·凡·斯柯达",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 捷克王室领地",
+          "line_start": 226,
+          "line_end": 226,
+          "anchor": "斯柯达是一名德国工程师和工业家"
+        }
+      ],
+      "decision_note": "德国工程师和工业家；将比尔森一个小机器厂转变为主要军备生产企业，1899 年合并为斯柯达厂。（来源：L226—L226；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/emil-ritter-von-skoda.md"
+    },
+    {
+      "id": "skoda-works-institution",
+      "label": "斯柯达厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "location",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥匈帝国",
+          "line_start": 161,
+          "line_end": 226,
+          "anchor": "并将它们合并为斯柯达厂（Škoda Works）"
+        }
+      ],
+      "decision_note": "比尔森的军备生产企业；捷克除少量例外几乎无工业化时的支柱企业，「一战」「二战」期间为主要武器生产商之一。（来源：L161—L226；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/skoda-works.md"
+    },
+    {
+      "id": "skoda-machine-gun-1893-work",
+      "label": "斯柯达机枪",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 捷克王室领地",
+          "line_start": 226,
+          "line_end": 232,
+          "anchor": "图 11.10：斯柯达机枪，1893 年"
+        }
+      ],
+      "decision_note": "斯柯达 1893 年机枪（图 11.10）。（来源：L226—L232；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/skoda-machine-gun-1893.md"
+    },
+    {
+      "id": "ignac-sustala-person",
+      "label": "伊格奈克·苏斯塔拉",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 捷克王室领地",
+          "line_start": 236,
+          "line_end": 236,
+          "anchor": "是由伊格奈克·苏斯塔拉（Ignác Šustala, 1822—1891年）在1850年创办，制造四轮马车和车厢"
+        }
+      ],
+      "decision_note": "苏斯塔拉公司创办者（1850 年）；制造四轮马车和车厢，公司后产中欧第一辆汽车「总裁」。（来源：L236—L236；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ignac-sustala.md"
+    },
+    {
+      "id": "sustala-and-company-institution",
+      "label": "苏斯塔拉公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "products",
+        "aliases"
+      ],
+      "evidence": [
+        {
+          "section": "## 捷克王室领地",
+          "line_start": 236,
+          "line_end": 238,
+          "anchor": "制造出“总裁”的苏斯塔拉公司（Šustala and Company）"
+        }
+      ],
+      "decision_note": "1850 年创办的四轮马车与车厢制造商；1898 年产出中欧第一辆汽车「总裁」，后改名尼斯多夫马车制造厂。（来源：L236—L238；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/sustala-and-company.md"
+    },
+    {
+      "id": "prasident-car-work",
+      "label": "「总裁」汽车",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "format",
+        "material_medium",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 捷克王室领地",
+          "line_start": 236,
+          "line_end": 236,
+          "anchor": "第一台汽车，“总裁”（Präsident）"
+        }
+      ],
+      "decision_note": "1898 年中欧第一辆汽车；受本茨辉腾汽车启发，木制车体源于木马车厢经验，钢架与马车车轮。（来源：L236—L236；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/prasident-car.md"
+    },
+    {
+      "id": "hans-ledwinka-person",
+      "label": "汉斯·路德维卡",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 捷克王室领地",
+          "line_start": 238,
+          "line_end": 238,
+          "anchor": "包括奥地利人汉斯·路德维卡（Austrian Hans Ledwinka, 1878—1967年）"
+        }
+      ],
+      "decision_note": "奥地利设计师；在「总裁」项目中起步，后为泰脱拉 77 及泰脱拉公司其他车型的首席设计师。（来源：L238—L238；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/hans-ledwinka.md"
+    },
+    {
+      "id": "edmund-rumpler-person",
+      "label": "艾德蒙·路普乐",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "nationality",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 捷克王室领地",
+          "line_start": 238,
+          "line_end": 238,
+          "anchor": "艾德蒙·路普乐（Edmund Rumpler, 1872—1940年）"
+        }
+      ],
+      "decision_note": "奥地利设计师；参与修正版「总裁」，后在德国为阿德勒公司设计流线型「药滴车」。（来源：L238—L238；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/edmund-rumpler.md"
+    },
+    {
+      "id": "nesseldorfer-wagenbau-institution",
+      "label": "尼斯多夫马车制造厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 捷克王室领地",
+          "line_start": 238,
+          "line_end": 238,
+          "anchor": "这促使公司将名字改为尼斯多夫马车制造厂（Nesseldorfer Wagenbau-Fabrikgesellschaft"
+        }
+      ],
+      "decision_note": "苏斯塔拉公司经有轨汽车项目后的改名；第一辆「总裁」被制造时公司正用这个名字，「一战」后再改名泰脱拉。（来源：L238—L238；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/nesseldorfer-wagenbau.md"
+    },
+    {
+      "id": "ansaldo-institution",
+      "label": "安萨尔多厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "location",
+        "products",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 250,
+          "line_end": 250,
+          "anchor": "安萨尔多（Ansaldo）厂生产了大部分"
+        }
+      ],
+      "decision_note": "桑佩多纳的安萨尔多厂；意大利机车两大供货商之一，生产了大部分机车（图 11.11）。（来源：L250—L250；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/ansaldo.md"
+    },
+    {
+      "id": "franco-tosi-company-institution",
+      "label": "佛朗哥·托西公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 250,
+          "line_end": 250,
+          "anchor": "成立于1881年的佛朗哥·托西公司（Franco Tosi & Co.）"
+        }
+      ],
+      "decision_note": "1881 年成立的新机车厂家之一；发展出生产蒸汽机车、锅炉和铁路设备的新技术。（来源：L250—L250；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/franco-tosi-company.md"
+    },
+    {
+      "id": "ernesto-breda-company-institution",
+      "label": "恩斯托·布雷达公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 250,
+          "line_end": 250,
+          "anchor": "成立于1886年的恩斯托·布雷达公司（Ernesto Breda & Co.）"
+        }
+      ],
+      "decision_note": "1886 年成立的新机车厂家之一；发展出生产蒸汽机车、锅炉和铁路设备的新技术。（来源：L250—L250；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/ernesto-breda-company.md"
+    },
+    {
+      "id": "ansaldo-locomotive-1880-work",
+      "label": "安萨尔多火车头",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 256,
+          "line_end": 256,
+          "anchor": "安萨尔多火车头，1880 年"
+        }
+      ],
+      "decision_note": "安萨尔多 1880 年火车头（图 11.11）。（来源：L256—L256；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/ansaldo-locomotive-1880.md"
+    },
+    {
+      "id": "societa-incorragiamento-milano-institution",
+      "label": "米兰艺术与手工艺激励协会",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 262,
+          "line_end": 262,
+          "anchor": "“米兰艺术与手工艺激励协会”（Società d’Incorragiamento per le Arti e Mesti"
+        }
+      ],
+      "decision_note": "1851 年由一群米兰制造商成立；提供高级技术培训，推动高等技术研究院（后来的米兰理工大学）成立。（来源：L262—L262；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/societa-incorragiamento-milano.md"
+    },
+    {
+      "id": "politecnico-di-milano-institution",
+      "label": "米兰理工大学",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 262,
+          "line_end": 262,
+          "anchor": "它最终成为米兰理工大学（Politecnico di Milano）"
+        }
+      ],
+      "decision_note": "由「高等技术研究院」最终发展而来的大学；布雷拉宫工业展览（1830 年起永久化）为其早期创始活动。（来源：L262—L262；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/politecnico-di-milano.md"
+    },
+    {
+      "id": "royal-industrial-museum-turin-institution",
+      "label": "皇家工业博物馆（都灵）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "location",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 264,
+          "line_end": 264,
+          "anchor": "1862年，皇家工业博物馆（Royal Industrial Museum）在都灵建立"
+        }
+      ],
+      "decision_note": "1862 年在都灵建立；展各国工业产品并办工程与艺术主题讲座（工业装饰为艺术侧主题）。（来源：L264—L264；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/royal-industrial-museum-turin.md"
+    },
+    {
+      "id": "pirelli-company-institution",
+      "label": "倍特力公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 266,
+          "line_end": 266,
+          "anchor": "倍特力公司（Pirelli Company），成立于1872年"
+        }
+      ],
+      "decision_note": "1872 年成立；与美国固特异公司相似，生产橡胶产品。（来源：L266—L266；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/pirelli-company.md"
+    },
+    {
+      "id": "ignacio-porro-person",
+      "label": "伊格纳西奥·保罗",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 266,
+          "line_end": 266,
+          "anchor": "它是由一位发明棱镜双筒望远镜的前军官伊格纳西奥·保罗（Ignacio Porro, 1801—1875年）约于1865年"
+        }
+      ],
+      "decision_note": "发明棱镜双筒望远镜的前军官；约 1865 年创建拉·奥菲那·菲乐特柯尼卡公司。（来源：L266—L266；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ignacio-porro.md"
+    },
+    {
+      "id": "angelo-salmoiraghi-person",
+      "label": "安吉拉·萨马拉奇",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 266,
+          "line_end": 266,
+          "anchor": "公司被他的一个学生安吉拉·萨马拉奇（Angelo Salmoiraghi, 1848—1939年）接管"
+        }
+      ],
+      "decision_note": "保罗的学生；1870 年接管公司并改名为奥菲那·萨马拉奇，发展为光学与精密仪器行业主要生产商。（来源：L266—L266；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/angelo-salmoiraghi.md"
+    },
+    {
+      "id": "ofcina-salmoiraghi-institution",
+      "label": "奥菲那·萨马拉奇",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 266,
+          "line_end": 266,
+          "anchor": "他将公司的名字改为奥菲那·萨马拉奇（Ofcina Salmoiraghi）"
+        }
+      ],
+      "decision_note": "拉·奥菲那·菲乐特柯尼卡公司 1870 年被接管后的新名；光学与精密仪器行业主要生产商。（来源：L266—L266；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/ofcina-salmoiraghi.md"
+    },
+    {
+      "id": "eugenio-cassina-person",
+      "label": "尤金诺·卡西诺",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 268,
+          "line_end": 268,
+          "anchor": "尤金诺·卡西诺（Eugenio Cassina，生卒年不详）建立起了针对有轨车厢家具设计的业务"
+        }
+      ],
+      "decision_note": "先建有轨车厢家具设计业务，后把公司转变为意大利主要的家庭和办公室家具生产企业。（来源：L268—L268；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/eugenio-cassina.md"
+    },
+    {
+      "id": "milan-national-exhibition-1881-event",
+      "label": "米兰国家展（1881）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "location",
+        "result",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化的开始",
+          "line_start": 270,
+          "line_end": 270,
+          "anchor": "以及展览如1881年的米兰国家展的推动"
+        }
+      ],
+      "decision_note": "1881 年米兰国家展；为提升手工艺水平纳入工业产品系统的努力之一，展品仍以高度装饰与矫揉造作物为主。（来源：L270—L270；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/milan-national-exhibition-1881.md"
+    },
+    {
+      "id": "lillustrazione-italiana-publication",
+      "label": "《意大利图画》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "aliases",
+        "publication_year",
+        "contents",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志设计",
+          "line_start": 274,
+          "line_end": 278,
+          "anchor": "《意大利图画》（L'Illustrazione Italiana）"
+        }
+      ],
+      "decision_note": "特乌斯 1873 年在米兰创办的画报周刊；初名《新世界图画》，发行两年后改名；以中产阶级为读者。（来源：L274—L278；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/lillustrazione-italiana.md"
+    },
+    {
+      "id": "emilio-treves-person",
+      "label": "艾米利·特乌斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志设计",
+          "line_start": 276,
+          "line_end": 278,
+          "anchor": "特乌斯是一个出版商、编辑以及记者"
+        }
+      ],
+      "decision_note": "出版商、编辑、记者；1863 年成立出版公司，1873 年创办《意大利图画》并任首席编辑。（来源：L276—L278；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/emilio-treves.md"
+    },
+    {
+      "id": "luigi-bompard-person",
+      "label": "伦基·伯庞德",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志设计",
+          "line_start": 278,
+          "line_end": 278,
+          "anchor": "一位绘画和海报艺术家"
+        }
+      ],
+      "decision_note": "绘画和海报艺术家；受英国《工作室》、德国《青年》杂志影响发展出讽刺风格绘画，在《意大利图画》发表作品。（来源：L278—L278；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/luigi-bompard.md"
+    },
+    {
+      "id": "pietro-scoppetta-person",
+      "label": "彼得罗·科佩特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志设计",
+          "line_start": 278,
+          "line_end": 278,
+          "anchor": "印象派画家彼得罗·科佩特（Pietro Scoppetta, 1863—1920年）"
+        }
+      ],
+      "decision_note": "印象派画家；在《意大利图画》发表作品。（来源：L278—L278；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/pietro-scoppetta.md"
+    },
+    {
+      "id": "ettore-ximenes-person",
+      "label": "埃托雷·希梅内斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志设计",
+          "line_start": 278,
+          "line_end": 278,
+          "anchor": "作为一位雕塑家而不是插画家更加广为人知"
+        }
+      ],
+      "decision_note": "雕塑家；作为雕塑家比插画家更广为人知，在《意大利图画》发表作品。（来源：L278—L278；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ettore-ximenes.md"
+    },
+    {
+      "id": "la-tribuna-illustrata-publication",
+      "label": "《论坛画报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志设计",
+          "line_start": 280,
+          "line_end": 280,
+          "anchor": "《论坛画报》（La Tribuna Illustrata）"
+        }
+      ],
+      "decision_note": "1890 年作为《论坛》报副刊在罗马出版的周刊；封面彩色平版印刷与插图众多为特色。（来源：L280—L280；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/la-tribuna-illustrata.md"
+    },
+    {
+      "id": "aleardo-terzi-person",
+      "label": "阿雷多·特兹",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志设计",
+          "line_start": 280,
+          "line_end": 280,
+          "anchor": "他最初是著名的米兰海报公司“办公室图画记录”（Officine Graphiche Ricordi）的海报设计师"
+        }
+      ],
+      "decision_note": "最初是米兰海报公司「办公室图画记录」的海报设计师；《论坛画报》供稿人，后同贝尔特拉姆一样出身该公司。（来源：L280—L280；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/aleardo-terzi.md"
+    },
+    {
+      "id": "basilio-cascella-person",
+      "label": "毕沙罗·卡斯切拉",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志设计",
+          "line_start": 280,
+          "line_end": 280,
+          "anchor": "一位19世纪现实主义画家"
+        }
+      ],
+      "decision_note": "19 世纪现实主义画家；成立插图出版公司「阿布鲁奇图画」和「南意大利图画」。（来源：L280—L280；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/basilio-cascella.md"
+    },
+    {
+      "id": "la-domenica-del-corriere-publication",
+      "label": "《星期天邮报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "publication_year"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志设计",
+          "line_start": 282,
+          "line_end": 282,
+          "anchor": "《星期天邮报》（La Domenica del Corriere）"
+        }
+      ],
+      "decision_note": "1899 年创刊、发行 90 年的《夜晚邮报》周日副刊；以戏剧性封面插图著称，40 多年主要由贝尔特拉姆绘制。（来源：L282—L282；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/la-domenica-del-corriere.md"
+    },
+    {
+      "id": "achille-beltrame-person",
+      "label": "阿奇·贝尔特拉姆",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 杂志设计",
+          "line_start": 282,
+          "line_end": 282,
+          "anchor": "这些插图在40多年里主要是由画家阿奇·贝尔特拉姆（Achille Beltrame, 1871—1945年）绘制"
+        }
+      ],
+      "decision_note": "画家；《星期天邮报》戏剧性封面插图 40 多年的主要绘制者，与特兹同样出身「办公室图画记录」。（来源：L282—L282；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/achille-beltrame.md"
+    },
+    {
+      "id": "viking-revival-style-term",
+      "label": "维京复兴风格（老北欧式／龙风格）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "historical_context",
+        "examples"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 288,
+          "line_end": 288,
+          "anchor": "被称作维京复兴风格、老北欧式或者龙风格（Viking Revival, Old Nordic, or Dragon st"
+        }
+      ],
+      "decision_note": "斯堪的纳维亚本土化历史主义风格；植根北欧浪漫主义文学，约 1850 年首次出现于装饰艺术。（来源：L288—L288；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/viking-revival-style.md"
+    },
+    {
+      "id": "karelia-style-term",
+      "label": "卡雷利亚风格",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition",
+        "characteristics"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 288,
+          "line_end": 288,
+          "anchor": "被称作卡雷利亚风格（Karelia）"
+        }
+      ],
+      "decision_note": "芬兰的本土化历史主义风格；以芬兰东部卡雷利亚的广阔荒野得名，图案取自卡雷利亚文化的古老风格模式。（来源：L288—L288；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/karelia-style.md"
+    },
+    {
+      "id": "kensavik-pine-chair-1900-work",
+      "label": "维京或龙风格雕绘松木椅",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "material_medium",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 294,
+          "line_end": 294,
+          "anchor": "维京或龙风格雕绘松木椅，挪威，1900 年"
+        }
+      ],
+      "decision_note": "拉斯·肯萨维可 1900 年（挪威）维京或龙风格雕绘松木椅（图 11.12）。（来源：L294—L294；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/kensavik-carved-pine-chair-1900.md"
+    },
+    {
+      "id": "nordic-exhibition-1888-event",
+      "label": "北欧工业、农业和艺术博览会（1888）",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "location",
+        "associated_works",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 298,
+          "line_end": 298,
+          "anchor": "“北欧工业、农业和艺术博览会”（Nordic Industrial, Agricultural and Art Exhi"
+        }
+      ],
+      "decision_note": "1888 年哥本哈根世界性展览；厄若普设计主场馆融合铁玻璃与老北欧风格，展品仍大量运用历史性装饰。（来源：L298—L298；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/nordic-industrial-agricultural-art-exhibition-1888.md"
+    },
+    {
+      "id": "martin-nyrop-person",
+      "label": "马丁·厄若普",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 298,
+          "line_end": 298,
+          "anchor": "由丹麦设计师马丁·厄若普（Martin Nyrop, 1849—1921年）设计"
+        }
+      ],
+      "decision_note": "丹麦设计师；1888 年北欧博览会主场馆设计者，将铁和玻璃与现代元素同老北欧风格融合。（来源：L298—L298；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/martin-nyrop.md"
+    },
+    {
+      "id": "malling-hansen-person",
+      "label": "马林·汉森",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 300,
+          "line_end": 300,
+          "anchor": "由一位名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年）开发"
+        }
+      ],
+      "decision_note": "牧师；开发「写作球」（Skrivekugle），通常被认为是最早的打字机。（来源：L300—L300；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/malling-hansen.md"
+    },
+    {
+      "id": "skrivekugle-work",
+      "label": "写作球",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "format",
+        "technical_specification",
+        "critiques"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 300,
+          "line_end": 300,
+          "anchor": "“写作球”（Skrivekugle）"
+        }
+      ],
+      "decision_note": "最早版本始于 1870 年的打字机；黄铜制造、凸起字体机械插入杆，广泛出口，用到 1910 年。（来源：L300—L300；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/skrivekugle.md"
+    },
+    {
+      "id": "hagafors-chair-factory-institution",
+      "label": "哈格夫斯制椅厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 314,
+          "line_end": 314,
+          "anchor": "哈格夫斯制椅厂（Hagafors Chair Factory）"
+        }
+      ],
+      "decision_note": "被一些人认为是瑞典最古老的制椅厂；以温莎椅为基础生产伯奇伍德纺锤背椅，但该椅实际由奈舍制椅厂生产。（来源：L314—L314；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/hagafors-chair-factory.md"
+    },
+    {
+      "id": "nassjo-chair-factory-institution",
+      "label": "奈舍制椅厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "products",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 314,
+          "line_end": 316,
+          "anchor": "奈舍制椅厂（Nässjö Chair Factory）生产的"
+        }
+      ],
+      "decision_note": "后来成为斯堪的纳维亚最大的纺锤背椅生产商；产品先出口挪威丹麦，20 世纪中叶以「爱贝克斯椅」出口英国。（来源：L314—L316；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/nassjo-chair-factory.md"
+    },
+    {
+      "id": "fritz-hansen-company-institution",
+      "label": "弗里茨·汉森公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "business_practice"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 316,
+          "line_end": 316,
+          "anchor": "有一家弗里茨·汉森的公司（Fritz Hansen & Co.）"
+        }
+      ],
+      "decision_note": "1872 年成立的丹麦家具工厂；优先采用批量化生产，与知名建筑师设计师建立广泛合作。（来源：L316—L316；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/fritz-hansen-company.md"
+    },
+    {
+      "id": "kosta-institution",
+      "label": "科斯塔玻璃公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "products",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 318,
+          "line_end": 318,
+          "anchor": "瑞典玻璃公司科斯塔（Kosta）"
+        }
+      ],
+      "decision_note": "1838 年起生产刻花玻璃的瑞典玻璃公司；几百名雇员的大公司，斯莫兰省玻璃产业群的代表。（来源：L318—L318；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/kosta.md"
+    },
+    {
+      "id": "reijmyre-glassworks-institution",
+      "label": "瑞米瑞玻璃厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 318,
+          "line_end": 318,
+          "anchor": "瑞典的瑞米瑞玻璃厂（Reijmyre Glassworks）"
+        }
+      ],
+      "decision_note": "瑞典的早期玻璃工厂之一（源文仅点名）。（来源：L318—L318；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/reijmyre-glassworks.md"
+    },
+    {
+      "id": "hadeland-glassworks-institution",
+      "label": "哈德兰玻璃厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "research_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 318,
+          "line_end": 318,
+          "anchor": "挪威的哈德兰玻璃厂（Hadeland Glassworks）"
+        }
+      ],
+      "decision_note": "挪威的早期玻璃工厂之一（源文仅点名）。（来源：L318—L318；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/hadeland-glassworks.md"
+    },
+    {
+      "id": "iittala-institution",
+      "label": "李塔拉",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 318,
+          "line_end": 318,
+          "anchor": "成立于1881年的芬兰公司李塔拉（Iittala）"
+        }
+      ],
+      "decision_note": "1881 年成立的芬兰玻璃公司；建立起强大声誉并延续至今。（来源：L318—L318；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/iittala.md"
+    },
+    {
+      "id": "orrefors-institution",
+      "label": "欧瑞诗",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 318,
+          "line_end": 318,
+          "anchor": "瑞典公司欧瑞诗（Orrefors）成立于1898年"
+        }
+      ],
+      "decision_note": "1898 年成立的瑞典玻璃公司；最终成为该国玻璃工厂中的主导企业。（来源：L318—L318；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/orrefors.md"
+    },
+    {
+      "id": "rorstrand-institution",
+      "label": "罗斯兰厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "location",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 320,
+          "line_end": 320,
+          "anchor": "早期瓷器厂罗斯兰厂（Rörstrand）1726年在斯德哥尔摩附近成立"
+        }
+      ],
+      "decision_note": "1726 年成立于斯德哥尔摩附近的早期瓷器厂；与塞夫勒、梅森竞争，并与古斯塔夫斯贝尔在 1860—1900 年快速发展。（来源：L320—L320；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/rorstrand.md"
+    },
+    {
+      "id": "royal-porcelain-copenhagen-institution",
+      "label": "皇家瓷器厂（哥本哈根）",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "location"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 320,
+          "line_end": 320,
+          "anchor": "皇家瓷器厂（Den Kongelige Porcelaensfabrik）1775年成立于哥本哈根"
+        }
+      ],
+      "decision_note": "1775 年成立于哥本哈根的早期瓷器厂；与塞夫勒、梅森竞争。（来源：L320—L320；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/royal-porcelain-factory-copenhagen.md"
+    },
+    {
+      "id": "gustavsberg-porcelain-institution",
+      "label": "古斯塔夫斯贝尔瓷器厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 320,
+          "line_end": 320,
+          "anchor": "瑞典的古斯塔夫斯贝尔瓷器厂（Gustavsberg Porcelain Factory）"
+        }
+      ],
+      "decision_note": "19 世纪远超创办期的著名陶瓷厂；1860—1900 年快速发展，900~1,000 名雇员，瑞典最大工业企业之一。（来源：L320—L320；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/gustavsberg-porcelain-factory.md"
+    },
+    {
+      "id": "bing-grondahl-institution",
+      "label": "宾-格兰达公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 320,
+          "line_end": 320,
+          "anchor": "1853年成立于丹麦的宾-格兰达公司（Bing & Grøndahl）"
+        }
+      ],
+      "decision_note": "1853 年成立于丹麦的著名陶瓷厂。（来源：L320—L320；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/bing-grondahl.md"
+    },
+    {
+      "id": "arabia-porcelain-institution",
+      "label": "阿拉比瓷器厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "historical_context",
+        "products"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 320,
+          "line_end": 320,
+          "anchor": "阿拉比瓷器厂（Arabia）于1874年成立"
+        }
+      ],
+      "decision_note": "1874 年成立的罗斯兰子公司；最初为俄罗斯市场前哨，后创 own 特色（强烈颜色装饰花瓶系列）。（来源：L320—L320；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/arabia-porcelain-factory.md"
+    },
+    {
+      "id": "arabia-vase-1902-work",
+      "label": "阿拉比陶花瓶",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "material_medium",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 328,
+          "line_end": 328,
+          "anchor": "陶花瓶，赫尔辛基，1902 年"
+        }
+      ],
+      "decision_note": "阿拉比 1902 年（赫尔辛基）陶花瓶（图 11.14）。（来源：L328—L328；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/arabia-decorative-vase-1902.md"
+    },
+    {
+      "id": "fiskars-institution",
+      "label": "菲斯卡厂",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "products",
+        "business_practice",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 322,
+          "line_end": 322,
+          "anchor": "其中之一是菲斯卡厂（Fiskars）"
+        }
+      ],
+      "decision_note": "芬兰铁器工厂；1832 年建芬兰第一家餐具厂，1837 年机器工作室造出芬兰第一台蒸汽机，犁具超百万副。（来源：L322—L322；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/fiskars.md"
+    },
+    {
+      "id": "lars-magnus-ericsson-person",
+      "label": "拉斯·马格纳斯·爱立信",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "birth_death",
+        "nationality",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 332,
+          "line_end": 334,
+          "anchor": "爱立信是一位自力更生的设计师"
+        }
+      ],
+      "decision_note": "自力更生的设计师；1878 年起生产通讯设备，改进贝尔与西门子电话机，解决技术与形式两方面问题。（来源：L332—L334；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/lars-magnus-ericsson.md"
+    },
+    {
+      "id": "lm-ericsson-company-institution",
+      "label": "爱立信公司",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "products",
+        "business_practice",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 332,
+          "line_end": 341,
+          "anchor": "L. M. ERICSSON & CO., Telegraphic Address: \"MIKKOFOR, STOCKH"
+        }
+      ],
+      "decision_note": "1878 年起生产通讯设备；90 年代中期约 500 名雇员，斯堪的纳维亚电话机主要供货商，产品被高度模仿。（来源：L332—L341；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/lm-ericsson-company.md"
+    },
+    {
+      "id": "ericsson-telephone-1893-work",
+      "label": "爱立信电话机（广告传单）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "instance_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## · 斯堪的纳维亚",
+          "line_start": 357,
+          "line_end": 357,
+          "anchor": "图11.15：爱立信电话机，广告传单，1893年"
+        }
+      ],
+      "decision_note": "爱立信电话机广告传单，1893 年（图 11.15；同页书影 L341—L355）。（来源：L357—L357；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/ericsson-telephone-1893.md"
+    },
+    {
+      "id": "philiki-etaireia-institution",
+      "label": "友谊社",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## ·希腊",
+          "line_start": 364,
+          "line_end": 364,
+          "anchor": "“友谊社”（Philiki Etaireía）所策动的"
+        }
+      ],
+      "decision_note": "1821 年策动希腊独立战争的组织；由一群希腊人创建，以协调反抗土耳其的武装起义。（来源：L364—L364；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/philiki-etaireia.md"
+    },
+    {
+      "id": "otto-von-wittelsbach-person",
+      "label": "奥托·凡·维特尔斯巴赫（奥森国王）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "family",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·希腊",
+          "line_start": 366,
+          "line_end": 366,
+          "anchor": "他在希腊被称作奥森国王（King Othon）"
+        }
+      ],
+      "decision_note": "巴伐利亚国王路德维希的年幼之子；被欧洲列强任命为希腊统治者，称奥森国王；1844 年政变后制定宪法。（来源：L366—L366；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/otto-von-wittelsbach.md"
+    },
+    {
+      "id": "ioannis-kolettis-person",
+      "label": "伊奥尼斯·科勒提斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·希腊",
+          "line_start": 368,
+          "line_end": 368,
+          "anchor": "总理伊奥尼斯·科勒提斯（Ioannis Koléttis）公布了他的高见"
+        }
+      ],
+      "decision_note": "总理；在 1844 年宪法前的辩论中公布「高见」（Megali Idéa）。（来源：L368—L368；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ioannis-kolettis.md"
+    },
+    {
+      "id": "megali-idea-term",
+      "label": "高见（伟大理想）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·希腊",
+          "line_start": 368,
+          "line_end": 368,
+          "anchor": "公布了他的高见（Megali Idéa）"
+        }
+      ],
+      "decision_note": "科勒提斯公布的领土与文化纲领：合并奥斯曼统治下的希腊人地区，以军事手段与广泛文化宣传灌输身份认同。（来源：L368—L368；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/megali-idea.md"
+    },
+    {
+      "id": "kharilaos-trikoupis-person",
+      "label": "卡里拉斯·特科皮斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## ·希腊",
+          "line_start": 370,
+          "line_end": 370,
+          "anchor": "现代化政党以卡里拉斯·特科皮斯（Kharilaos Trikoúpis）为党首"
+        }
+      ],
+      "decision_note": "现代化政党党首；试图广泛促进民族经济和工业化发展，1895 年退休前未获多少成功。（来源：L370—L370；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/kharilaos-trikoupis.md"
+    },
+    {
+      "id": "artemis-yagou-person",
+      "label": "阿特密斯·雅格",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化尝试",
+          "line_start": 374,
+          "line_end": 374,
+          "anchor": "阿特密斯·雅格（Artemis Yagou）认为"
+        }
+      ],
+      "decision_note": "现代设计史学者；认为希腊工业 19 世纪 60 年代后期才起飞，并指出希腊馆突出的是原材料和手工艺产品。（来源：L374—L374；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/artemis-yagou.md"
+    },
+    {
+      "id": "athens-school-of-arts-institution",
+      "label": "雅典艺术学院",
+      "type_candidate": "institution",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "official_name",
+        "founding_year",
+        "functions",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化尝试",
+          "line_start": 378,
+          "line_end": 384,
+          "anchor": "一个艺术学院在雅典建立起来"
+        }
+      ],
+      "decision_note": "1837 年奥森第一统治时期建立；工艺、工业技艺、美术三系；英国政府其后赠多卷本展品目录作木版画素材。（来源：L378—L384；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/institutions/athens-school-of-arts.md"
+    },
+    {
+      "id": "greek-pavilion-1851-event",
+      "label": "1851 年水晶宫希腊馆",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "process",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化尝试",
+          "line_start": 380,
+          "line_end": 382,
+          "anchor": "1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion）"
+        }
+      ],
+      "decision_note": "1851 年伦敦水晶宫展览的希腊场馆；突出原材料和手工艺产品，阿加森格罗斯教会木雕获金牌。（来源：L380—L382；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/greek-pavilion-1851.md"
+    },
+    {
+      "id": "reverend-agathangelos-person",
+      "label": "莱沃伦德·阿加森格罗斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化尝试",
+          "line_start": 380,
+          "line_end": 380,
+          "anchor": "艺术学院教授莱沃伦德·阿加森格罗斯（Reverend Agathangelos，生卒年不详）"
+        }
+      ],
+      "decision_note": "艺术学院教授；其 1851 年希腊馆教会木雕获金牌。（来源：L380—L380；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/reverend-agathangelos.md"
+    },
+    {
+      "id": "olympia-national-exhibitions-event",
+      "label": "奥林匹亚国家展览",
+      "type_candidate": "event",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "event_original",
+        "date",
+        "location",
+        "cause"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业化尝试",
+          "line_start": 386,
+          "line_end": 386,
+          "anchor": "被称作奥林匹亚的国家展览的组织"
+        }
+      ],
+      "decision_note": "水晶宫的显著影响之一：推销希腊本国工业、农业与畜牧产品的国家展览；1859 年首届，至 1888 年共五届。（来源：L386—L386；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/events/olympia-national-exhibitions.md"
+    },
+    {
+      "id": "ambroise-firmin-didot-person",
+      "label": "阿姆布罗伊斯·费曼·迪多特",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "major_contributions",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、报纸和广告",
+          "line_start": 392,
+          "line_end": 392,
+          "anchor": "许多杰出的印刷工人，尤其是约翰·巴斯克维尔（John Baskerville）、吉姆巴提斯塔·波多尼（Giambatti"
+        }
+      ],
+      "decision_note": "参与设计希腊字体的印刷工人；1805 年字体主导希腊一个世纪，训练希腊印刷工并捐献印刷机。（来源：L392—L392；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/ambroise-firmin-didot.md"
+    },
+    {
+      "id": "didot-greek-typeface-1805-work",
+      "label": "迪多特希腊字体（1805）",
+      "type_candidate": "work",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "year",
+        "format",
+        "visual_features",
+        "academic_significance"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、报纸和广告",
+          "line_start": 392,
+          "line_end": 392,
+          "anchor": "迪多特完成于1805年的字体"
+        }
+      ],
+      "decision_note": "1805 年完成的希腊字体；至少一个世纪里希腊使用最广泛；传达结实开阔感，为手写体与理性主义的中和。（来源：L392—L392；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/works/didot-greek-typeface-1805.md"
+    },
+    {
+      "id": "gerry-leonidas-person",
+      "label": "杰瑞·列奥尼达（列奥尼达斯）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、报纸和广告",
+          "line_start": 392,
+          "line_end": 392,
+          "anchor": "如杰瑞·列奥尼达（Gerry Leonidas）所指出的"
+        }
+      ],
+      "decision_note": "现代字体设计学者；评述迪多特希腊字体的风格特征；综述段另作「盖里·列奥尼达斯」。（来源：L392—L392；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/gerry-leonidas.md"
+    },
+    {
+      "id": "ephemeris-publication",
+      "label": "《新闻》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "publication_year",
+        "publication_place"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、报纸和广告",
+          "line_start": 394,
+          "line_end": 394,
+          "anchor": "《新闻》（Ephemeris）"
+        }
+      ],
+      "decision_note": "第一份希腊文报纸，1790 年出现；出版于维也纳而非多数希腊人生活的奥斯曼帝国。（来源：L394—L394；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/ephemeris.md"
+    },
+    {
+      "id": "hermes-the-scholar-publication",
+      "label": "《学者赫尔墨斯》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "core_arguments"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、报纸和广告",
+          "line_start": 394,
+          "line_end": 394,
+          "anchor": "《学者赫尔墨斯》（Hermes the Scholar）"
+        }
+      ],
+      "decision_note": "同样在国外印刷的文艺杂志；表达希腊启蒙运动思想，试图将欧洲启蒙价值观转译到希腊世界。（来源：L394—L394；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/hermes-the-scholar.md"
+    },
+    {
+      "id": "salpinx-hellenike-publication",
+      "label": "《希腊号角》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_type"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、报纸和广告",
+          "line_start": 396,
+          "line_end": 414,
+          "anchor": "（Salpinx Hellenike），首次发行于1821年"
+        }
+      ],
+      "decision_note": "独立战争后新国家出现的第一份报纸，首次发行于 1821 年。（来源：L396—L414；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/salpinx-hellenike.md"
+    },
+    {
+      "id": "hellenikos-tachydromos-publication",
+      "label": "《希腊邮报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "contents",
+        "historical_context"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、报纸和广告",
+          "line_start": 414,
+          "line_end": 414,
+          "anchor": "《希腊邮报》（Hellenikos Tachydromos）起初在1836年是一周两期"
+        }
+      ],
+      "decision_note": "1836 年起一周两期的双语报纸；包含一些最早的报纸广告（多为简单宣告）。（来源：L414—L414；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/hellenikos-tachydromos.md"
+    },
+    {
+      "id": "maria-nicholas-person",
+      "label": "玛利亚·尼古拉斯（托马斯）",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、报纸和广告",
+          "line_start": 414,
+          "line_end": 424,
+          "anchor": "玛利亚·托马斯（Maria Tomas）的艺术硕士论文"
+        }
+      ],
+      "decision_note": "现代学者；展示希腊报纸广告受维多利亚风格影响；综述作「玛利亚·托马斯（Maria Tomas）」，书目作「Nicholas, Maria A.」。（来源：L414—L424；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/maria-nicholas.md"
+    },
+    {
+      "id": "auge-newspaper-publication",
+      "label": "《黎明》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "impact"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、报纸和广告",
+          "line_start": 416,
+          "line_end": 416,
+          "anchor": "1864年的《黎明》（Auge）"
+        }
+      ],
+      "decision_note": "1864 年的报纸；希腊第一份印刷插图广告的报纸，推动插图运用迅速增长。（来源：L416—L416；字段 3 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/auge-newspaper.md"
+    },
+    {
+      "id": "klimis-mastoridis-person",
+      "label": "克里米斯·马斯特里迪斯",
+      "type_candidate": "person",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "occupation",
+        "contribution_scope"
+      ],
+      "evidence": [
+        {
+          "section": "## 印刷、报纸和广告",
+          "line_start": 416,
+          "line_end": 416,
+          "anchor": "如克里米斯·马斯特里迪斯（Klimis Mastoridis）所写的"
+        }
+      ],
+      "decision_note": "现代学者；记述 19 世纪后期希腊印刷商对木刻技术的广泛吸收与广告差异化元素。（来源：L416—L416；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/persons/klimis-mastoridis.md"
+    },
+    {
+      "id": "emergence-of-industrial-societies-cipolla-publication",
+      "label": "《工业社会的涌现：第二部分》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "editor",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 一般书籍",
+          "line_start": 432,
+          "line_end": 432,
+          "anchor": "The Emergence of Industrial Societies: Part 2 (The Fontana E"
+        }
+      ],
+      "decision_note": "《工业社会的涌现：第二部分》：第 11 章参考文献条目。（来源：L432—L432；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/emergence-of-industrial-societies-cipolla.md"
+    },
+    {
+      "id": "book-typography-day-1966-publication",
+      "label": "《书籍字体排印 1815—1965》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "editor",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 一般书籍",
+          "line_start": 438,
+          "line_end": 438,
+          "anchor": "Book Typography 1815—1965: In Europe and the United States o"
+        }
+      ],
+      "decision_note": "《书籍字体排印 1815—1965》：第 11 章参考文献条目。（来源：L438—L438；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/book-typography-day-1966.md"
+    },
+    {
+      "id": "the-poster-in-history-gallo-publication",
+      "label": "《历史上的海报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 一般书籍",
+          "line_start": 444,
+          "line_end": 444,
+          "anchor": "The Poster in History"
+        }
+      ],
+      "decision_note": "《历史上的海报》：第 11 章参考文献条目。（来源：L444—L444；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/the-poster-in-history-gallo.md"
+    },
+    {
+      "id": "ephemeral-vistas-greenhalgh-publication",
+      "label": "《短暂的回顾：世博会、伟大展览和世界市场，1851—1939》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 一般书籍",
+          "line_start": 450,
+          "line_end": 456,
+          "anchor": "Ephemeral Vistas: The Expositions Universelles, Great Exhibi"
+        }
+      ],
+      "decision_note": "《短暂的回顾：世博会、伟大展览和世界市场，1851—1939》：第 11 章参考文献条目。（来源：L450—L456；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/ephemeral-vistas-greenhalgh.md"
+    },
+    {
+      "id": "history-of-industrial-design-1851-1918-publication",
+      "label": "《工业设计史，1851—1918》（第二卷）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 一般书籍",
+          "line_start": 462,
+          "line_end": 462,
+          "anchor": "History of Industrial Design, 1851—1918, Vol. 2"
+        }
+      ],
+      "decision_note": "《工业设计史，1851—1918》（第二卷）：第 11 章参考文献条目。（来源：L462—L462；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/history-of-industrial-design-1851-1918.md"
+    },
+    {
+      "id": "a-history-of-graphic-design-meggs-publication",
+      "label": "《平面设计史》（第三版）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 一般书籍",
+          "line_start": 468,
+          "line_end": 468,
+          "anchor": "A History of Graphic Design, 3rd. ed."
+        }
+      ],
+      "decision_note": "《平面设计史》（第三版）：第 11 章参考文献条目。（来源：L468—L468；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/a-history-of-graphic-design-meggs.md"
+    },
+    {
+      "id": "railways-economic-development-western-europe-publication",
+      "label": "《西欧的铁路与经济发展，1830—1914》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "editor",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 一般书籍",
+          "line_start": 474,
+          "line_end": 474,
+          "anchor": "Railways and the Economic Development of Western Europe, 183"
+        }
+      ],
+      "decision_note": "《西欧的铁路与经济发展，1830—1914》：第 11 章参考文献条目。（来源：L474—L474；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/railways-economic-development-western-europe.md"
+    },
+    {
+      "id": "the-poster-weill-publication",
+      "label": "《海报》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 一般书籍",
+          "line_start": 480,
+          "line_end": 480,
+          "anchor": "The Poster"
+        }
+      ],
+      "decision_note": "《海报》：第 11 章参考文献条目。（来源：L480—L480；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/the-poster-weill.md"
+    },
+    {
+      "id": "schneider-et-cie-dangio-publication",
+      "label": "《施耐德公司及其工程：国际国内的实践探索，1836—1949》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 法国",
+          "line_start": 486,
+          "line_end": 486,
+          "anchor": "Schneider et Cie et la Naissance de L'Ingenérie: Des Pratiqu"
+        }
+      ],
+      "decision_note": "《施耐德公司及其工程：国际国内的实践探索，1836—1949》：第 11 章参考文献条目。（来源：L486—L486；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/schneider-et-cie-dangio.md"
+    },
+    {
+      "id": "the-house-of-krupp-batty-publication",
+      "label": "《克虏伯之屋：武装纳粹的钢铁王朝》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 422,
+          "line_end": 492,
+          "anchor": "The House of Krupp; The Steel Dynasty That Armed the Nazis"
+        }
+      ],
+      "decision_note": "《克虏伯之屋：武装纳粹的钢铁王朝》：第 11 章参考文献条目。（来源：L422—L492；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/the-house-of-krupp-batty.md"
+    },
+    {
+      "id": "design-in-germany-1870-1918-publication",
+      "label": "《德国设计，1870—1918》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 498,
+          "line_end": 498,
+          "anchor": "Design in Germany 1870—1918"
+        }
+      ],
+      "decision_note": "《德国设计，1870—1918》：第 11 章参考文献条目。（来源：L498—L498；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/design-in-germany-1870-1918.md"
+    },
+    {
+      "id": "rise-of-popular-antimodernism-germany-publication",
+      "label": "《德国公众反现代主义的兴起：城市里的工匠大师，1873—1896》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 德国",
+          "line_start": 504,
+          "line_end": 504,
+          "anchor": "The Rise of Popular Antimodernism in Germany: The Urban Mast"
+        }
+      ],
+      "decision_note": "《德国公众反现代主义的兴起：城市里的工匠大师，1873—1896》：第 11 章参考文献条目。（来源：L504—L504；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/rise-of-popular-antimodernism-germany.md"
+    },
+    {
+      "id": "thonet-150-years-of-furniture-publication",
+      "label": "《索耐特：家具 150 年》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥匈帝国",
+          "line_start": 510,
+          "line_end": 510,
+          "anchor": "Thonet: 150 Years of Furniture"
+        }
+      ],
+      "decision_note": "《索耐特：家具 150 年》：第 11 章参考文献条目。（来源：L510—L510；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/thonet-150-years-of-furniture.md"
+    },
+    {
+      "id": "il-disegno-del-prodotto-industriale-publication",
+      "label": "《工业产品设计：意大利，1860—1980》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 514,
+          "line_end": 514,
+          "anchor": "Il Disegno del Prodotto Industriale: Italia, 1860—1980"
+        }
+      ],
+      "decision_note": "《工业产品设计：意大利，1860—1980》：第 11 章参考文献条目。（来源：L514—L514；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/il-disegno-del-prodotto-industriale.md"
+    },
+    {
+      "id": "italian-design-1870-to-the-present-publication",
+      "label": "《意大利设计：1870 年到当下》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 意大利",
+          "line_start": 516,
+          "line_end": 516,
+          "anchor": "Italian Design: 1870 to the Present"
+        }
+      ],
+      "decision_note": "《意大利设计：1870 年到当下》：第 11 章参考文献条目。（来源：L516—L516；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/italian-design-1870-to-the-present.md"
+    },
+    {
+      "id": "a-concise-history-of-greece-clogg-publication",
+      "label": "《希腊简史》（第二版）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "publication_place",
+        "publisher",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 希腊",
+          "line_start": 520,
+          "line_end": 520,
+          "anchor": "A Concise History of Greece, 2nd. ed."
+        }
+      ],
+      "decision_note": "《希腊简史》（第二版）：第 11 章参考文献条目。（来源：L520—L520；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/a-concise-history-of-greece-clogg.md"
+    },
+    {
+      "id": "fragile-innovation-yagou-publication",
+      "label": "《虚弱的创新：希腊设计史中的片段》",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_year",
+        "chicago_citation",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 希腊",
+          "line_start": 522,
+          "line_end": 522,
+          "anchor": "Fragile Innovation: Episodes in Greek Design History"
+        }
+      ],
+      "decision_note": "《虚弱的创新：希腊设计史中的片段》：第 11 章参考文献条目。（来源：L522—L522；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/fragile-innovation-yagou.md"
+    },
+    {
+      "id": "innovation-in-an-industrial-late-comer-publication",
+      "label": "《工业后来者中的创新：19 世纪的意大利》（著作章节）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents",
+        "publication_year",
+        "publisher",
+        "chicago_citation",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 526,
+          "line_end": 528,
+          "anchor": "Innovation in an Industrial Late-comer: Italy in the Ninetee"
+        }
+      ],
+      "decision_note": "《工业后来者中的创新：19 世纪的意大利》（著作章节）：第 11 章参考文献条目。（来源：L526—L528；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/innovation-in-an-industrial-late-comer.md"
+    },
+    {
+      "id": "a-primer-on-greek-type-design-publication",
+      "label": "《希腊字体设计入门》（著作章节）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "contents",
+        "publication_year",
+        "publication_place",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 530,
+          "line_end": 530,
+          "anchor": "A Primer on Greek Type Design"
+        }
+      ],
+      "decision_note": "《希腊字体设计入门》（著作章节）：第 11 章参考文献条目。（来源：L530—L530；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/a-primer-on-greek-type-design.md"
+    },
+    {
+      "id": "the-poster-as-art-collins-publication",
+      "label": "《作为艺术的海报：朱尔斯·谢雷特以及19世纪后期法国为艺术平等的斗争》（论文）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "volume_issue",
+        "publication_year",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 534,
+          "line_end": 534,
+          "anchor": "“The Poster as Art: Jules Chéret and the Struggle for the Eq"
+        }
+      ],
+      "decision_note": "《作为艺术的海报：朱尔斯·谢雷特以及19世纪后期法国为艺术平等的斗争》（论文）：第 11 章参考文献条目。（来源：L534—L534；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/the-poster-as-art-collins.md"
+    },
+    {
+      "id": "the-design-prototype-as-artistic-boundary-publication",
+      "label": "《作为艺术边界的设计原型：中欧应用艺术博物馆里对历史和产业的辩论，1860—1900》（论文）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "volume_issue",
+        "publication_year",
+        "chicago_citation"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 536,
+          "line_end": 536,
+          "anchor": "“The Design Prototype as Artistic Boundary: The Debate on Hi"
+        }
+      ],
+      "decision_note": "《作为艺术边界的设计原型：中欧应用艺术博物馆里对历史和产业的辩论，1860—1900》（论文）：第 11 章参考文献条目。（来源：L536—L536；字段 4 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/the-design-prototype-as-artistic-boundary.md"
+    },
+    {
+      "id": "a-history-of-twentieth-century-greek-advertising-publication",
+      "label": "《20 世纪希腊广告史》（学位论文）",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "publication_type",
+        "publication_year",
+        "publisher",
+        "chicago_citation",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 学位论文",
+          "line_start": 540,
+          "line_end": 540,
+          "anchor": "A History of Twentieth Century Greek Advertising"
+        }
+      ],
+      "decision_note": "《20 世纪希腊广告史》（学位论文）：第 11 章参考文献条目。（来源：L540—L540；字段 6 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/a-history-of-twentieth-century-greek-advertising.md"
+    },
+    {
+      "id": "greek-font-society-website-publication",
+      "label": "希腊字体学会网站",
+      "type_candidate": "publication",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "title_original",
+        "archive_url",
+        "publication_year",
+        "chicago_citation",
+        "bibliographic_boundary"
+      ],
+      "evidence": [
+        {
+          "section": "## 网络资料",
+          "line_start": 544,
+          "line_end": 544,
+          "anchor": "Greek Font Society"
+        }
+      ],
+      "decision_note": "希腊字体学会网站：第 11 章参考文献条目。（来源：L544—L544；字段 5 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/publications/greek-font-society-website.md"
+    }
+  ]
+}

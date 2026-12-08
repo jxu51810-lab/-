@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知识图谱 · 力导向布局 · 早期设计与文明的形成</title>
+<style>
+  :root{
+    --ink:#12233d; --navy:#17365d; --navy2:#2a5c96; --blue:#3d7ab8;
+    --blue-soft:#dce9f6; --line:#b9cde3; --hair:#e3ebf4;
+    --bg:#f2f5fa; --card:#ffffff; --muted:#6b7f99; --aux:#b8792e;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+    background:var(--bg); color:var(--ink); display:flex; flex-direction:column; overflow:hidden;
+  }
+  header{padding:12px 20px 0; flex:0 0 auto}
+  .titlerow{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap}
+  h1{font-size:19px; margin:0; letter-spacing:.5px; font-weight:600}
+  .sub{font-size:12px; color:var(--muted)}
+  .stats{display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--muted); margin:6px 0 9px}
+  .stats b{color:var(--navy); font-weight:600}
+
+  .toolbar{display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:7px 10px;
+    background:var(--card); border:1px solid var(--hair); border-radius:8px}
+  .search{position:relative}
+  .search input{width:230px; padding:6px 10px 6px 28px; font-size:12px; color:var(--ink);
+    border:1px solid var(--line); border-radius:6px; background:#fbfcfe; outline:none}
+  .search input:focus{border-color:var(--blue); box-shadow:0 0 0 3px rgba(61,122,184,.12)}
+  .search svg{position:absolute; left:8px; top:7px; width:14px; height:14px; stroke:var(--muted); fill:none; stroke-width:1.6}
+  .toggles{display:flex; gap:11px; font-size:12px; color:#33506f; flex-wrap:wrap}
+  .toggles label{display:flex; align-items:center; gap:5px; cursor:pointer; user-select:none}
+  .toggles input{accent-color:var(--blue); width:13px; height:13px; cursor:pointer}
+  .btn{font-size:12px; padding:5px 11px; border-radius:6px; cursor:pointer;
+    border:1px solid var(--line); background:#fff; color:#33506f}
+  .btn:hover{border-color:var(--blue); color:var(--blue)}
+  .btn.on{background:var(--blue-soft); border-color:var(--blue); color:var(--navy)}
+  .legend{display:flex; gap:15px; font-size:11.5px; color:var(--muted); padding:6px 2px 8px; flex-wrap:wrap; align-items:center}
+  .legend i{display:inline-block; width:24px; height:0; border-top-width:1.5px; margin-right:6px; vertical-align:3px}
+  .legend .dot{display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:5px; vertical-align:0}
+
+  main{flex:1 1 auto; display:flex; min-height:0; padding:0 20px}
+  #stage{position:relative; flex:1 1 auto; min-width:0; background:
+      radial-gradient(circle at 1px 1px, #dae3ef 1px, transparent 0) 0 0/22px 22px, var(--card);
+    border:1px solid var(--hair); border-radius:8px; overflow:hidden; cursor:grab}
+  #stage.dragging{cursor:grabbing}
+  svg{width:100%; height:100%; display:block; touch-action:none}
+  .node{cursor:pointer}
+  .node text{pointer-events:none; user-select:none}
+  .node:hover text{display:inline !important}
+  .faded{opacity:.10}
+  .dimmed{opacity:.18}
+  .sem{stroke:#17365d; stroke-width:1.7; fill:none; marker-end:url(#arrow)}
+  .sem.hot{stroke:#c2703f; stroke-width:2.6}
+  .mem{stroke:#a9c3dc; stroke-width:.9; stroke-dasharray:3 3.5; fill:none}
+  .auxl{stroke:#d9a35c; stroke-width:.9; stroke-dasharray:2 4; fill:none; opacity:.75}
+  .lay{stroke:#bfd2e6; stroke-width:1.6; fill:none}
+  .elab{font-size:9px; fill:#4a6b8f; font-weight:500}
+  .tstruct{font-weight:600; fill:#1b3557; paint-order:stroke; stroke:#fff; stroke-width:3.4px; stroke-linejoin:round}
+
+  aside{flex:0 0 318px; margin-left:14px; background:var(--card); border:1px solid var(--hair);
+    border-radius:8px; padding:15px 15px 20px; overflow-y:auto; font-size:12.5px; line-height:1.66}
+  aside h2{font-size:15px; margin:0 0 6px; color:var(--navy)}
+  aside h3{font-size:12px; margin:15px 0 5px; color:var(--muted); font-weight:600; letter-spacing:.4px}
+  aside p{margin:0 0 7px}
+  .hint{color:var(--muted); font-size:12px}
+  .badge{display:inline-block; padding:1px 7px; border-radius:20px; font-size:11px;
+    background:var(--blue-soft); color:var(--navy2); margin:0 4px 4px 0}
+  .kv{display:grid; grid-template-columns:76px 1fr; gap:3px 8px; font-size:12px; margin:0}
+  .kv dt{color:var(--muted)}
+  .kv dd{margin:0; color:#20364f; word-break:break-word}
+  .reledge{border-left:2px solid var(--line); padding:3px 0 3px 9px; margin:0 0 7px}
+  .reledge .p{color:var(--navy2); font-weight:600}
+  .reledge .s{color:var(--muted); font-size:11px}
+  .link{color:var(--blue); cursor:pointer; text-decoration:none; border-bottom:1px dotted var(--blue)}
+  .muted{color:var(--muted)}
+  code{font-family:"Cascadia Code",Consolas,monospace; font-size:11.5px; background:#eef3f9; padding:0 3px; border-radius:3px}
+
+  footer{flex:0 0 auto; padding:7px 20px 11px; font-size:11.5px; color:var(--muted)}
+  footer .box{background:var(--card); border:1px solid var(--hair); border-radius:6px; padding:5px 10px; display:inline-block}
+  .zoomtag{position:absolute; right:10px; bottom:8px; font-size:11px; color:var(--muted);
+    background:rgba(255,255,255,.86); border:1px solid var(--hair); border-radius:5px; padding:2px 7px}
+  .stagefoot{position:absolute; left:12px; bottom:8px; font-size:11px; color:var(--muted);
+    background:rgba(255,255,255,.9); border:1px dashed var(--line); border-radius:5px; padding:2px 8px}
+  .tip{position:absolute; pointer-events:none; background:rgba(23,54,93,.94); color:#fff;
+    font-size:11.5px; line-height:1.45; padding:5px 9px; border-radius:5px; max-width:250px;
+    opacity:0; transition:opacity .12s}
+  .tip.on{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div class="titlerow">
+    <h1>知识图谱 · 力导向布局</h1>
+    <span class="sub">my-agent 本地知识库 · <span id="chapRange">全部章节</span> · 数据生成于 <span id="genDate"></span></span>
+  </div>
+  <div class="stats" id="stats"></div>
+
+  <div class="toolbar">
+    <div class="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      <input id="q" type="search" placeholder="搜索知识元、类型、主题…">
+    </div>
+    <div class="toggles">
+      <label><input type="checkbox" id="tgEdge" checked> 正式关系</label>
+      <label><input type="checkbox" id="tgMember" checked> 主题归属</label>
+      <label><input type="checkbox" id="tgLayer" checked> 层级骨架</label>
+      <label><input type="checkbox" id="tgLabel"> 全部标签</label>
+    </div>
+    <button class="btn" id="btnRelayout">重新布局</button>
+    <button class="btn" id="btnFit">重置视图</button>
+  </div>
+
+  <div class="legend" id="legend"></div>
+</header>
+
+<main>
+  <div id="stage">
+    <svg id="svg"><g id="vp">
+      <g id="gLay"></g><g id="gMem"></g><g id="gSem"></g>
+      <g id="gElab"></g><g id="gNode"></g>
+    </g></svg>
+    <div class="zoomtag" id="zoomtag">100%</div>
+    <div class="stagefoot" id="stagefoot"></div>
+    <div class="tip" id="tip"></div>
+  </div>
+  <aside id="panel"></aside>
+</main>
+
+<footer><span class="box" id="footerNote"></span></footer>
+
+<script>
+const DATA = /*__DATA__*/;
+
+// 标题跟着 Domain 走（第 4 章入库后 domain 已改名，硬编码会留在旧名上）
+document.title = `知识图谱 · 力导向布局 · ${DATA.domain.title}`;
+// 章节范围从数据派生：第 4 章入库后此处自动变成「第 1–4 章」，不再写死
+(() => {
+  const el = document.getElementById("chapRange");
+  const chs = (DATA.stats && DATA.stats.chapters) || [];
+  if (!el || !chs.length) return;
+  const nums = chs.map(c => parseInt(String(c).replace(/\D/g, ""), 10)).filter(n => !isNaN(n));
+  if (!nums.length) { el.textContent = "全部章节"; return; }
+  const lo = Math.min(...nums), hi = Math.max(...nums);
+  el.textContent = lo === hi ? `第 ${lo} 章` : `第 ${lo}–${hi} 章`;
+})();
+
+const TYPE_LABEL = {term:"术语",person:"人物",work:"作品",place:"地点",procedure:"工艺",
+  publication:"出版物",event:"事件",culture:"文化",polity:"政体",institution:"机构"};
+const TYPE_COLOR = {term:"#7a8fa6",person:"#c2703f",work:"#8a6fae",place:"#4f8f6a",
+  procedure:"#a8863c",publication:"#2f7f8f",event:"#b4574f",culture:"#7a9a3d",
+  polity:"#4a6fa5",institution:"#8a5a7a"};
+const PRED_LABEL = {creation:"创作",preceded_by:"先于",named_after:"得名于",
+  discovered:"发现",technique_of:"工艺属于",collection:"收藏"};
+const STRUCT_COLOR = {domain:"#17365d",dimension:"#2a5c96",theme:"#3d7ab8",topic:"#5b8fc4"};
+
+const NS = "http://www.w3.org/2000/svg";
+const svg = document.getElementById("svg");
+const vp = document.getElementById("vp");
+const gLay = document.getElementById("gLay");
+const gMem = document.getElementById("gMem");
+const gSem = document.getElementById("gSem");
+const gElab = document.getElementById("gElab");
+const gNode = document.getElementById("gNode");
+const stage = document.getElementById("stage");
+const tip = document.getElementById("tip");
+const panel = document.getElementById("panel");
+
+const el = (t, a) => { const n = document.createElementNS(NS, t);
+  for (const k in a) n.setAttribute(k, a[k]); return n; };
+
+/* ---------------- 建图 ---------------- */
+const nodes = [], byId = new Map(), links = [];
+function addNode(o){ nodes.push(o); byId.set(o.id, o); return o; }
+
+// 结构层：domain → dimension → theme → topic
+const domain = DATA.domain;
+addNode({id:domain.id, kind:"domain", lvl:0, title:domain.title, r:18,
+  charge:355, fixedAtCenter:true, x:0, y:0, vx:0, vy:0, ref:domain});
+
+for (const d of DATA.dimensions){
+  addNode({id:d.id, kind:"dimension", lvl:1, title:d.title, r:12.5,
+    charge:232, x:0, y:0, vx:0, vy:0, ref:d});
+}
+for (const t of DATA.themes){
+  addNode({id:t.id, kind:"theme", lvl:2, title:t.title, r:11,
+    charge:259, x:0, y:0, vx:0, vy:0, ref:t});
+}
+for (const t of DATA.topics){
+  addNode({id:t.id, kind:"topic", lvl:3, title:t.title, r:13,
+    charge:205, x:0, y:0, vx:0, vy:0, ref:t});
+}
+for (const c of DATA.cards){
+  const ev = c.evidence_count || 0;
+  addNode({id:c.id, kind:"card", lvl:4, title:c.title, type:c.type,
+    r: Math.max(4, Math.min(11, 4 + Math.sqrt(ev) * 1.5)),
+    charge: 80 + ev * 4, x:0, y:0, vx:0, vy:0, ref:c});
+}
+
+// 边：layer / member / aux / relation
+function addLink(s, t, kind, k, L, extra){
+  if (!byId.has(s) || !byId.has(t)) return;
+  links.push(Object.assign({s, t, kind, k, L}, extra || {}));
+}
+for (const d of DATA.dimensions) addLink(domain.id, d.id, "layer", .88, 124);
+for (const d of DATA.dimensions) for (const m of d.members) addLink(d.id, m.id, "layer", .88, 119);
+for (const t of DATA.themes) for (const m of t.members) addLink(m.id, t.id, "layer", .88, 120);
+for (const t of DATA.topics) for (const m of t.members) addLink(t.id, m.id, "layer", .88, 116);
+
+for (const t of DATA.topics){
+  for (const m of t.members){
+    if (!byId.has(m.id) || byId.get(m.id).kind !== "card") continue;
+    const isPrimary = DATA.primary[m.id] === t.id;
+    addLink(t.id, m.id, isPrimary ? "member" : "aux",
+      isPrimary ? .80 : .20, isPrimary ? 38 : 70);
+  }
+}
+for (const e of DATA.edges) addLink(e.s, e.o, "sem", 1.02, 92, {edge:e});
+
+const deg = new Map(nodes.map(n => [n.id, 0]));
+for (const l of links) if (l.kind === "sem"){
+  deg.set(l.s, deg.get(l.s) + 1); deg.set(l.t, deg.get(l.t) + 1);
+}
+for (const n of nodes) n.deg = deg.get(n.id) || 0;
+
+/* ---------------- 初始种子：按层级分扇区 ---------------- */
+const SEED0 = 20261204;
+let seed = SEED0;
+const rnd = () => { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; };
+
+function seedLayout(){
+  seed = SEED0;   // 复位随机种子，保证每次布局可复现且尺度一致
+  for (const n of nodes){ n.vx = 0; n.vy = 0; }
+  const dom = byId.get(domain.id); dom.x = 0; dom.y = 0;
+
+  // 分析轴左右分置，整棵树横向生长以适配横版画幅
+  const dims = DATA.dimensions.map(d => byId.get(d.id));
+  dims.forEach((n, i) => {
+    const a = (i / dims.length) * Math.PI * 2;
+    n.x = Math.cos(a) * 116; n.y = Math.sin(a) * 116;
+  });
+  // 主题群：围绕所属分析轴呈扇形展开（不排成一条直线）
+  DATA.dimensions.forEach(d => {
+    const dn = byId.get(d.id);
+    const base = Math.atan2(dn.y, dn.x) || 0;
+    const ths = d.members.map(m => byId.get(m.id)).filter(Boolean);
+    ths.forEach((n, i) => {
+      const a = base + (i - (ths.length - 1) / 2) * (ths.length > 1 ? 2.55 : 0);
+      n.x = Math.cos(a) * 222;
+      n.y = Math.sin(a) * 222;
+    });
+  });
+  // 研究主题：围绕所属主题群呈扇形展开
+  DATA.themes.forEach(t => {
+    const tn = byId.get(t.id);
+    const base = Math.atan2(tn.y, tn.x) || 0;
+    const tps = t.members.map(m => byId.get(m.id)).filter(Boolean);
+    tps.forEach((n, i) => {
+      const a = base + (i - (tps.length - 1) / 2) * (tps.length > 1 ? .60 : 0);
+      n.x = tn.x + Math.cos(a) * 124;
+      n.y = tn.y + Math.sin(a) * 124;
+    });
+  });
+  DATA.topics.forEach(t => {
+    const tn = byId.get(t.id);
+    const cards = t.members.map(m => byId.get(m.id)).filter(n => n && n.kind === "card");
+    const base = Math.atan2(tn.y, tn.x);
+    cards.forEach((n, i) => {
+      const a = base + (i / Math.max(1, cards.length)) * Math.PI * 2;
+      const rad = 37 + (i % 4) * 13 + rnd() * 9;
+      n.x = tn.x + Math.cos(a) * rad;
+      n.y = tn.y + Math.sin(a) * rad;
+    });
+  });
+  for (const n of nodes){
+    if (!isFinite(n.x) || !isFinite(n.y)){ n.x = (rnd() - .5) * 400; n.y = (rnd() - .5) * 400; }
+  }
+}
+
+/* ---------------- 力模拟 ---------------- */
+const LINK_LEN = 11; // 结构标签净距补偿
+function step(alpha){
+  for (const n of nodes){ n.fx = 0; n.fy = 0; }
+
+  // 斥力 O(n²)：120 节点约 7k 对，足够
+  for (let i = 0; i < nodes.length; i++){
+    const a = nodes[i];
+    for (let j = i + 1; j < nodes.length; j++){
+      const b = nodes[j];
+      let dx = b.x - a.x, dy = b.y - a.y;
+      let d2 = dx * dx + dy * dy;
+      if (d2 < 1e-4){ dx = (rnd() - .5) * .6; dy = (rnd() - .5) * .6; d2 = dx * dx + dy * dy + 1e-4; }
+      const d = Math.sqrt(d2);
+      const ux = dx / d, uy = dy / d;
+      let f = (a.charge * b.charge) / d2;
+      if (f > 26) f = 26;
+      a.fx -= ux * f; a.fy -= uy * f;
+      b.fx += ux * f; b.fy += uy * f;
+      // 硬碰撞，防止标签与圆点重叠
+      const minD = a.r + b.r + LINK_LEN;
+      if (d < minD){
+        const push = (minD - d) * .25;
+        a.x -= ux * push; a.y -= uy * push;
+        b.x += ux * push; b.y += uy * push;
+      }
+    }
+  }
+
+  // 弹簧
+  for (const l of links){
+    const a = byId.get(l.s), b = byId.get(l.t);
+    let dx = b.x - a.x, dy = b.y - a.y;
+    let d = Math.sqrt(dx * dx + dy * dy) || .01;
+    const f = (d - l.L) / d * l.k;
+    const fx = dx * f, fy = dy * f;
+    a.fx += fx; a.fy += fy;
+    b.fx -= fx; b.fy -= fy;
+  }
+
+  // 向心 + 软边界（超界只加回拉，不硬截断，避免边缘结圈）
+  const R = 520;
+  for (const n of nodes){
+    n.fx -= n.x * .024;
+    n.fy -= n.y * .031;   // 纵向略强，适配横版画幅
+    const d = Math.hypot(n.x / 1.22, n.y);
+    if (d > R){
+      n.fx -= (n.x / 1.22) / d * (d - R) * .30;
+      n.fy -= (n.y / d) * (d - R) * .30;
+    }
+  }
+
+  // 积分
+  for (const n of nodes){
+    if (n.id === domain.id){ n.x = 0; n.y = 0; n.vx = 0; n.vy = 0; continue; }
+    n.vx = (n.vx + n.fx * .10 * alpha) * .86;
+    n.vy = (n.vy + n.fy * .10 * alpha) * .86;
+    const sp = Math.hypot(n.vx, n.vy);
+    if (sp > 8){ n.vx *= 8 / sp; n.vy *= 8 / sp; }
+    n.x += n.vx; n.y += n.vy;
+  }
+}
+
+function run(iters){
+  for (let i = 0; i < iters; i++){
+    step(Math.pow(1 - i / iters, 1.15));
+  }
+}
+
+/* ---------------- 渲染 ---------------- */
+const defs = el("defs", {});
+const marker = el("marker", {id:"arrow", viewBox:"0 0 10 10", refX:"9", refY:"5",
+  markerWidth:"6", markerHeight:"6", orient:"auto-start-reverse"});
+marker.appendChild(el("path", {d:"M 0 0 L 10 5 L 0 10 z", fill:"#17365d"}));
+defs.appendChild(marker);
+svg.insertBefore(defs, vp);
+
+function lineGeom(l, a, b){
+  if (l.kind === "sem"){
+    const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1;
+    l._el.setAttribute("x1", a.x + dx / d * (a.r + 2));
+    l._el.setAttribute("y1", a.y + dy / d * (a.r + 2));
+    l._el.setAttribute("x2", b.x - dx / d * (b.r + 7));
+    l._el.setAttribute("y2", b.y - dy / d * (b.r + 7));
+  } else {
+    l._el.setAttribute("x1", a.x); l._el.setAttribute("y1", a.y);
+    l._el.setAttribute("x2", b.x); l._el.setAttribute("y2", b.y);
+  }
+}
+
+// 动画时只改坐标，不重建 DOM（重建 255 个元素会掉帧）
+function updatePositions(){
+  for (const n of nodes){
+    n._c.setAttribute("cx", n.x); n._c.setAttribute("cy", n.y);
+    n._t.setAttribute("x", n.x);
+    n._t.setAttribute("y", n.y + n.r + (n.kind === "card" ? 10 : 15));
+  }
+  for (const l of links) lineGeom(l, byId.get(l.s), byId.get(l.t));
+  links.filter(l => l.kind === "sem").forEach((l, i) => {
+    const t = gElab.children[i]; if (!t) return;
+    const a = byId.get(l.s), b = byId.get(l.t);
+    t.setAttribute("x", (a.x + b.x) / 2);
+    t.setAttribute("y", (a.y + b.y) / 2 - 3);
+  });
+}
+
+function paint(){
+  gLay.innerHTML = ""; gMem.innerHTML = ""; gSem.innerHTML = ""; gElab.innerHTML = ""; gNode.innerHTML = "";
+
+  for (const l of links){
+    const a = byId.get(l.s), b = byId.get(l.t);
+    const line = el("line", {x1:a.x, y1:a.y, x2:b.x, y2:b.y});
+    if (l.kind === "layer"){ line.setAttribute("class", "lay"); gLay.appendChild(line); }
+    else if (l.kind === "member"){ line.setAttribute("class", "mem"); gMem.appendChild(line); }
+    else if (l.kind === "aux"){ line.setAttribute("class", "auxl"); gMem.appendChild(line); }
+    else {
+      line.setAttribute("class", "sem");
+      gSem.appendChild(line);
+
+      const tx = (a.x + b.x) / 2, ty = (a.y + b.y) / 2;
+      const t = el("text", {x:tx, y:ty - 3, class:"elab", "text-anchor":"middle"});
+      t.textContent = PRED_LABEL[l.edge.p] || l.edge.p;
+      gElab.appendChild(t);
+    }
+    l._el = line;
+    lineGeom(l, a, b);   // 正式关系缩短到圆边，避免箭头被节点盖住
+  }
+
+  for (const n of nodes){
+    const g = el("g", {class:"node", "data-id":n.id});
+    const c = el("circle", {r:n.r, cx:n.x, cy:n.y});
+    if (n.kind === "card"){
+      c.setAttribute("fill", TYPE_COLOR[n.type] || "#8899aa");
+      c.setAttribute("stroke", "#fff");
+      c.setAttribute("stroke-width", "1.3");
+    } else {
+      c.setAttribute("fill", STRUCT_COLOR[n.kind]);
+      c.setAttribute("stroke", n.kind === "domain" ? "#b8792e" : "#fff");
+      c.setAttribute("stroke-width", n.kind === "domain" ? "2.4" : "2");
+      if (n.kind === "domain") c.setAttribute("stroke-dasharray", "0");
+    }
+    g.appendChild(c);
+
+    const label = el("text", {x:n.x, y:n.y + n.r + (n.kind === "card" ? 10 : 15),
+      "text-anchor":"middle", class: n.kind === "card" ? "" : "tstruct",
+      "font-size": n.kind === "card" ? "9.5" : (n.kind === "domain" ? "12.5" : "10.5")});
+    if (n.kind === "card"){
+      label.setAttribute("fill", "#3a5169");
+      label.setAttribute("stroke", "#fff");
+      label.setAttribute("stroke-width", "2.6");
+      label.setAttribute("paint-order", "stroke");
+      label.setAttribute("stroke-linejoin", "round");
+    }
+    label.textContent = n.title;
+    g.appendChild(label);
+    n._g = g; n._c = c; n._t = label;
+    gNode.appendChild(g);
+  }
+  applyVisibility();
+}
+
+/* ---------------- 视图缩放 ---------------- */
+let vt = {x:0, y:0, k:1};
+function applyT(){ vp.setAttribute("transform", `translate(${vt.x},${vt.y}) scale(${vt.k})`);
+  document.getElementById("zoomtag").textContent = Math.round(vt.k * 100) + "%"; }
+
+function fitView(){
+  const W = stage.clientWidth, H = stage.clientHeight - 28;   // 给底部浮层留位
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (const n of nodes){
+    // 标签居中对齐，左右各按半宽预留，否则长标签会顶到画布边缘
+    const pad = n.kind === "card" ? 34 : 62;
+    x0 = Math.min(x0, n.x - n.r - pad); y0 = Math.min(y0, n.y - n.r - 12);
+    x1 = Math.max(x1, n.x + n.r + pad); y1 = Math.max(y1, n.y + n.r + 28);
+  }
+  const bw = x1 - x0, bh = y1 - y0;
+  const k = Math.min(W / bw, H / bh) * .97;
+  vt.k = Math.max(.18, Math.min(2.4, k));
+  vt.x = W / 2 - ((x0 + x1) / 2) * vt.k;
+  vt.y = H / 2 - ((y0 + y1) / 2) * vt.k;
+  applyT();
+}
+
+/* ---------------- 显示控制 ---------------- */
+const state = { tgEdge:true, tgMember:true, tgLayer:true, tgLabel:false,
+  q:"", sel:null, hideTypes:new Set() };
+
+function applyVisibility(){
+  const q = state.q.trim().toLowerCase();
+  const hits = new Set();
+  if (q){
+    for (const n of nodes){
+      const hay = [n.title, n.id, n.type ? TYPE_LABEL[n.type] : "",
+        n.kind !== "card" ? "" : (n.ref.name_en || ""), n.kind].join(" ").toLowerCase();
+      if (hay.includes(q)) hits.add(n.id);
+    }
+  }
+  // 命中的上下文：直接邻居 + 结构上级链，避免搜出来只剩一个孤点
+  const ctx = new Set();
+  if (q && hits.size){
+    for (const id of hits){
+      const n = byId.get(id);
+      if (!n) continue;
+      for (const l of links){
+        if (l.s === id) ctx.add(l.t);
+        else if (l.t === id) ctx.add(l.s);
+      }
+      let cur = n;
+      while (cur && cur.kind !== "card" && cur.lvl > 0){
+        const parent = nodes.find(p => p.kind !== "card" && p.lvl < cur.lvl &&
+          (p.ref.members || []).some(m => m.id === cur.id));
+        if (!parent) break;
+        ctx.add(parent.id); cur = parent;
+      }
+    }
+  }
+
+  for (const n of nodes){
+    let vis = true;
+    if (n.kind === "card" && state.hideTypes.has(n.type)) vis = false;
+    n._vis = vis;
+    n._g.style.display = vis ? "" : "none";
+    n._g.style.opacity = !q ? "" : hits.has(n.id) ? "1" : ctx.has(n.id) ? ".45" : ".07";
+
+    // 标签：结构节点恒显；卡片默认只显有正式关系或证据较厚的，其余悬停/搜索/选中时出现
+    const strong = n.kind !== "card" || n.deg > 0 || (n.ref.evidence_count || 0) >= 14;
+    const showLab = n.kind !== "card" ? true
+      : (state.tgLabel || strong || (q && hits.has(n.id)) || state.sel === n.id);
+    n._t.style.display = (vis && showLab) ? "" : "none";
+  }
+  for (const l of links){
+    const a = byId.get(l.s), b = byId.get(l.t);
+    let on = a._vis && b._vis;
+    if (l.kind === "sem") on = on && state.tgEdge;
+    if (l.kind === "member" || l.kind === "aux") on = on && state.tgMember;
+    if (l.kind === "layer") on = on && state.tgLayer;
+    l._el.style.display = on ? "" : "none";
+    if (q) l._el.style.opacity = (hits.has(l.s) || hits.has(l.t)) ? ".9" : ".06";
+    else l._el.style.opacity = "";
+    l._on = on;
+  }
+  // 谓词标签跟着正式关系走
+  const sem = links.filter(l => l.kind === "sem");
+  [...gElab.children].forEach((t, i) => {
+    const l = sem[i];
+    t.style.display = (state.tgEdge && l && l._on) ? "" : "none";
+    if (q && l) t.style.opacity = (hits.has(l.s) || hits.has(l.t)) ? "1" : ".05";
+    else t.style.opacity = "";
+  });
+}
+
+/* ---------------- 拖拽 / 缩放 ---------------- */
+let drag = null, pan = null;
+const toWorld = (ev) => {
+  const r = svg.getBoundingClientRect();
+  return { x: (ev.clientX - r.left - vt.x) / vt.k, y: (ev.clientY - r.top - vt.y) / vt.k };
+};
+
+svg.addEventListener("pointerdown", ev => {
+  const g = ev.target.closest(".node");
+  if (g){
+    const n = byId.get(g.dataset.id);
+    if (!n || n.id === domain.id) return;
+    drag = {n, moved:false};
+    svg.setPointerCapture(ev.pointerId);
+  } else {
+    pan = {sx:ev.clientX, sy:ev.clientY, ox:vt.x, oy:vt.y};
+    stage.classList.add("dragging");
+    svg.setPointerCapture(ev.pointerId);
+  }
+});
+svg.addEventListener("pointermove", ev => {
+  if (drag){
+    const p = toWorld(ev); drag.n.x = p.x; drag.n.y = p.y;
+    drag.n.vx = 0; drag.n.vy = 0; drag.moved = true;
+    paint();
+  } else if (pan){
+    vt.x = pan.ox + (ev.clientX - pan.sx);
+    vt.y = pan.oy + (ev.clientY - pan.sy);
+    applyT();
+  } else {
+    const g = ev.target.closest(".node");
+    if (g){
+      const n = byId.get(g.dataset.id);
+      if (n) showTip(ev, n);
+    } else hideTip();
+  }
+});
+svg.addEventListener("pointerup", ev => {
+  if (drag){
+    const {n, moved} = drag;
+    if (!moved) select(n.id);
+    else { n.fixed = true; run(140); }   // 拖完局部再平衡
+    drag = null;
+  }
+  pan = null; stage.classList.remove("dragging");
+});
+svg.addEventListener("pointercancel", () => { drag = null; pan = null; stage.classList.remove("dragging"); });
+
+svg.addEventListener("wheel", ev => {
+  ev.preventDefault();
+  const r = svg.getBoundingClientRect();
+  const mx = ev.clientX - r.left, my = ev.clientY - r.top;
+  const k0 = vt.k;
+  const k = Math.max(.15, Math.min(3.2, k0 * Math.pow(.999, ev.deltaY)));
+  vt.x = mx - (mx - vt.x) * (k / k0);
+  vt.y = my - (my - vt.y) * (k / k0);
+  vt.k = k; applyT();
+}, {passive:false});
+
+function showTip(ev, n){
+  const r = stage.getBoundingClientRect();
+  const sub = n.kind === "card" ? TYPE_LABEL[n.type] : "结构层";
+  tip.innerHTML = `${esc(n.title)}<br><span style="opacity:.7">${sub}${
+    n.kind === "card" ? " · 证据 " + (n.ref.evidence_count || 0) + " 行" : ""}</span>`;
+  tip.style.left = (ev.clientX - r.left + 14) + "px";
+  tip.style.top = (ev.clientY - r.top + 14) + "px";
+  tip.classList.add("on");
+}
+function hideTip(){ tip.classList.remove("on"); }
+
+/* ---------------- 详情面板 ---------------- */
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g,
+  c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function pathOf(n){
+  if (n.kind !== "card") return [];
+  const t = DATA.topics.find(x => x.id === DATA.primary[n.id]);
+  if (!t) return [];
+  const th = DATA.themes.find(x => x.members.some(m => m.id === t.id));
+  const dm = DATA.dimensions.find(x => x.members.some(m => m.id === (th && th.id)));
+  return [domain && domain.title, dm && dm.title, th && th.title, t.title].filter(Boolean);
+}
+
+function overviewHTML(){
+  const s = DATA.stats;
+  const types = Object.keys(s.by_type).sort((a, b) => s.by_type[b] - s.by_type[a]);
+  const max = Math.max(...types.map(t => s.by_type[t]));
+  const bars = types.map(t => `<div style="display:flex;align-items:center;gap:6px;margin:3px 0">
+      <span style="width:38px;color:var(--muted);font-size:11px">${TYPE_LABEL[t]}</span>
+      <span style="flex:1;height:6px;background:#eef3f9;border-radius:3px;overflow:hidden">
+        <span style="display:block;height:100%;width:${(s.by_type[t] / max * 100).toFixed(1)}%;
+          background:${TYPE_COLOR[t]}"></span></span>
+      <span style="width:20px;text-align:right;font-size:11px;color:#33506f">${s.by_type[t]}</span>
+    </div>`).join("");
+  const tops = DATA.topics.map(t => {
+    const c = t.members.filter(m => (byId.get(m.id) || {}).kind === "card").length;
+    return `<a class="link" data-go="${esc(t.id)}">${esc(t.title)}</a><span class="muted"> ${c}</span>`;
+  }).join("　");
+  return `<h3>类型分布</h3>${bars}
+    <h3>研究主题（${DATA.topics.length}）</h3><p style="line-height:2">${tops}</p>
+    <h3>口径</h3>
+    <p class="hint">正式关系 ${s.edges} 条；主题归属 ${s.memberships} 条，仅用于导航；
+      证据 ${s.evidence_rows} 行。${s.cards - s.edges > 0 ? "" : ""}</p>`;
+}
+
+function select(id){
+  state.sel = id;
+  applyVisibility();
+  const n = byId.get(id);
+  if (!n){ return; }
+  if (n.kind !== "card"){
+    const mem = (n.ref.members || []).map(m => byId.get(m.id)).filter(Boolean);
+    panel.innerHTML = `
+      <h2>${esc(n.title)}</h2>
+      <p class="hint">结构层 · ${({domain:"领域",dimension:"分析轴",theme:"主题群",topic:"研究主题"})[n.kind]}</p>
+      ${n.ref.note ? `<p>${esc(n.ref.note)}</p>` : ""}
+      ${n.ref.research_question ? `<h3>研究问题</h3><p>${esc(n.ref.research_question)}</p>` : ""}
+      <h3>下级成员（${mem.length}）</h3>
+      <p>${mem.map(m => `<a class="link" data-go="${esc(m.id)}">${esc(m.title)}</a>`).join("、") || '<span class="muted">无</span>'}</p>
+      <h3>上级路径</h3>
+      <p class="muted">${n.kind === "domain" ? "（根节点）" : (pathToStruct(n).slice(0, -1).join(" / ") || "—")}</p>
+      ${n.kind === "domain" ? overviewHTML() : ""}`;
+  } else {
+    const c = n.ref;
+    const rels = DATA.edges.filter(e => e.s === id || e.o === id);
+    panel.innerHTML = `
+      <h2>${esc(c.title)}</h2>
+      <p class="hint">${esc(c.name_en || "")}</p>
+      <p><span class="badge" style="background:${TYPE_COLOR[c.type]}22;color:${TYPE_COLOR[c.type]}">
+        ${TYPE_LABEL[c.type] || c.type}</span></p>
+      <h3>元数据</h3>
+      <dl class="kv">
+        <dt>证据状态</dt><dd>${esc(c.evidence_status)}</dd>
+        <dt>置信度</dt><dd>${esc(c.confidence)}</dd>
+        <dt>证据行</dt><dd>${c.evidence_count || 0}</dd>
+        <dt>来源行</dt><dd><code>${esc(c.span)}</code></dd>
+        <dt>更新</dt><dd>${esc(c.updated || "—")}</dd>
+      </dl>
+      <h3>描述</h3>
+      <p>${esc(c.desc) || '<span class="muted">卡片未提取描述段</span>'}</p>
+      <h3>所属路径</h3>
+      <p class="muted">${pathOf(n).join(" / ") || "—"}</p>
+      <h3>正式关系（${rels.length}）</h3>
+      ${rels.length ? rels.map(e => {
+        const other = e.s === id ? e.o : e.s;
+        const on = byId.get(other);
+        const dir = e.s === id ? "→" : "←";
+        return `<div class="reledge">
+          <div class="p">${dir} ${PRED_LABEL[e.p] || e.p}</div>
+          <div><a class="link" data-go="${esc(other)}">${esc(on ? on.title : other)}</a></div>
+          <div class="s">${esc(e.scope || "未标 claim_scope")} · ${esc(e.confidence || "—")} · ${esc(e.span || "")}</div>
+        </div>`;
+      }).join("") : '<p class="muted">无正式关系（主题归属不等于引用）</p>'}`;
+  }
+  panel.querySelectorAll("[data-go]").forEach(a =>
+    a.onclick = () => select(a.dataset.go));
+}
+
+function pathToStruct(n){
+  const out = [n.title];
+  let cur = n;
+  while (true){
+    const parent = nodes.find(p => p.kind !== "card" && p.lvl < cur.lvl &&
+      (p.ref.members || []).some(m => m.id === cur.id));
+    if (!parent) break;
+    out.unshift(parent.title); cur = parent;
+  }
+  return out;
+}
+
+/* ---------------- 工具条 ---------------- */
+document.getElementById("genDate").textContent = DATA.generated;
+const s = DATA.stats;
+document.getElementById("stats").innerHTML =
+  `<span>知识元 <b>${s.cards}</b></span><span>正式关系 <b>${s.edges}</b></span>` +
+  `<span>研究主题 <b>${s.topics}</b></span><span>主题群 <b>${s.themes}</b></span>` +
+  `<span>分析轴 <b>${s.dimensions}</b></span><span>领域 <b>${s.domains}</b></span>` +
+  `<span>证据行 <b>${s.evidence_rows}</b></span><span>未挂载 <b>${s.unmounted}</b></span>`;
+
+document.getElementById("stagefoot").textContent =
+  `${s.cards} 个知识元 · ${s.memberships} 条主题归属 · ${s.edges} 条正式关系`;
+
+document.getElementById("footerNote").innerHTML =
+  `力导向：正式关系为硬弹簧（长 118），主题归属为软弹簧（长 52），层级骨架居中牵引。` +
+  `92 张知识元没有正式关系，仅靠主题归属悬挂 —— 归属只用于导航，不代表相互引用。`;
+
+// 类型图例（可点击筛选）
+const types = Object.keys(s.by_type).sort((a, b) => s.by_type[b] - s.by_type[a]);
+document.getElementById("legend").innerHTML =
+  types.map(t => `<span data-type="${t}" style="cursor:pointer;user-select:none">
+      <span class="dot" style="background:${TYPE_COLOR[t]}"></span>${TYPE_LABEL[t]} ${s.by_type[t]}</span>`).join("") +
+  `<span style="margin-left:8px"><i style="border-top:1.7px solid #17365d"></i>正式关系</span>` +
+  `<span><i style="border-top:.9px dashed #a9c3dc"></i>主题归属</span>` +
+  `<span><i style="border-top:1.4px solid #cfdcea"></i>层级骨架</span>`;
+
+document.querySelectorAll("#legend [data-type]").forEach(sp => {
+  sp.onclick = () => {
+    const t = sp.dataset.type;
+    if (state.hideTypes.has(t)){ state.hideTypes.delete(t); sp.style.opacity = 1; }
+    else { state.hideTypes.add(t); sp.style.opacity = .34; }
+    applyVisibility();
+  };
+});
+
+const bindTg = (id, key) => {
+  const box = document.getElementById(id);
+  box.onchange = () => { state[key] = box.checked; applyVisibility(); };
+};
+bindTg("tgEdge", "tgEdge"); bindTg("tgMember", "tgMember");
+bindTg("tgLayer", "tgLayer"); bindTg("tgLabel", "tgLabel");
+
+let qt = null;
+document.getElementById("q").oninput = e => {
+  clearTimeout(qt);
+  qt = setTimeout(() => { state.q = e.target.value; applyVisibility(); }, 120);
+};
+
+let animating = false;
+function animateLayout(frames = 240){
+  if (animating) return;
+  seedLayout(); paint();
+  animating = true;
+  let i = 0;
+  (function loop(){
+    if (i >= frames){ animating = false; fitView(); return; }
+    for (let k = 0; k < 2 && i < frames; k++){
+      step(Math.pow(1 - i / frames, 1.15)); i++;
+    }
+    updatePositions();
+    requestAnimationFrame(loop);
+  })();
+}
+
+document.getElementById("btnRelayout").onclick = () => animateLayout(240);
+document.getElementById("btnFit").onclick = () => fitView();
+
+/* ---------------- 启动 ---------------- */
+seedLayout();
+run(340);
+paint();
+fitView();
+select(domain.id);   // 首屏右栏先给总览，不留白
+// 字体与侧栏布局稳定后再校一次，否则首帧尺寸偏小会导致出界
+requestAnimationFrame(fitView);
+setTimeout(fitView, 120);
+addEventListener("resize", fitView);
+</script>
+</body>
+</html>

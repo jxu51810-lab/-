@@ -1,0 +1,773 @@
+{
+  "batch": "ch9-I",
+  "cards": [
+    {
+      "slug": "theatre-poster",
+      "candidate_id": "theatre-poster-term",
+      "type": "term",
+      "title": "剧场海报",
+      "name_en": "Theatre poster",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L251、L257",
+      "location": "第9章，`## 大众传媒的成长`第九段与图 9.08 图注",
+      "sentence_summary": "19 世纪英国以多种字型排印的戏剧宣传海报，列举角色与演员、用不同字体描述场景；除标语外多由印刷工设计，艺术家很少介入。",
+      "description_zh": "剧场海报是源文所述「展示性的排版和传统木刻雕版海报设计」中最灵活的一类：「它们使用多种字型印制出各种字体」。为宣传新剧，海报常列举角色与演员名单，「接着在海报中的不同部分用不同的字体描述剧中场景」（图 9.08 为 1854 年皇家木偶剧院海报）。源文指出：「除了标语部分，海报大都是由印刷工设计的，因此艺术家和设计师很少关注海报的发展。」[S1，L251、L257]",
+      "description_en": "The theatre poster was the most flexible form of display typography: several typefaces at once, cast lists, and different faces describing scenes. Apart from the billing, posters were mostly designed by printers, so artists paid them little attention.",
+      "source_context": "剧场海报是本节讨论「印刷工的设计」与「学院派画家介入」之间落差的起点。",
+      "gaps": "源文未给海报的开数、印量与售价；「标语部分」由谁设计亦未说明。",
+      "confidence": "medium",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "剧场海报",
+          "span": "L251",
+          "claim": "源文使用该中文名。",
+          "scope": "entity_identity_only",
+          "quote": "剧场海报尤其如此"
+        },
+        {
+          "name": "definition",
+          "value": "以多种字型排印、宣传戏剧演出的木刻雕版海报",
+          "span": "L251",
+          "claim": "源文给出其排印方式与用途。",
+          "scope": "source_claim",
+          "quote": "它们使用多种字型印制出各种字体"
+        },
+        {
+          "name": "characteristics",
+          "value": "列举角色与演员名单，用不同字体分述剧中场景",
+          "span": "L251",
+          "claim": "源文给出内容结构。",
+          "scope": "source_claim",
+          "quote": "接着在海报中的不同部分用不同的字体描述剧中场景"
+        },
+        {
+          "name": "historical_context",
+          "value": "除标语外多由印刷工设计，艺术家与设计师很少关注",
+          "span": "L251",
+          "claim": "源文给出设计者身份与行业态度。",
+          "scope": "source_claim",
+          "quote": "除了标语部分，海报大都是由印刷工设计的"
+        },
+        {
+          "name": "examples",
+          "value": "皇家木偶剧院海报（1854，图 9.08）",
+          "span": "L257",
+          "claim": "图注给出实例。",
+          "scope": "bibliographic_fact",
+          "quote": "图 9.08：皇家木偶剧院，海报，1854 年"
+        }
+      ]
+    },
+    {
+      "slug": "frederick-walker",
+      "candidate_id": "frederick-walker-person",
+      "type": "person",
+      "title": "弗雷德里克·沃克",
+      "name_en": "Frederick Walker",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L251、L267",
+      "location": "第9章，`## 大众传媒的成长`第九段（姓名跨行，L251 末至 L267 首）",
+      "sentence_summary": "沃克（1840—1875）是传统学院派画家，认为海报可成为新艺术形式，为《白衣女郎》改编剧绘制宣传画，是皇家学院艺术家创作海报的第一例。",
+      "description_zh": "弗雷德里克·沃克（Frederick Walker，1840—1875 年）在源文中是「传统学院派画家」中的一个「例外」：「他认为海报可能发展成为一种新的艺术形式」。他在这方面的唯一贡献是为威尔基·柯林斯的《白衣女郎》改编剧绘制宣传画（图 9.09）；绘画「表现了一位神秘女郎从一幢建筑中走进漆黑的夜晚，之后另有人制作了海报的木刻雕版」。源文称「这是第一份由皇家学院（Royal Academy）艺术家创作的海报」。[S1，L251、L267]",
+      "description_en": "Frederick Walker (1840–1875), an academic painter, was the exception who thought the poster could become a new art form. His only work in the field was the image for the stage adaptation of The Woman in White (fig. 9.09), a woman stepping from a building into the night; someone else engraved the block. It was the first poster by a Royal Academy artist.",
+      "source_context": "沃克是本节「艺术家介入海报」线索的开端，与后文贝格斯塔夫兄弟形成对照。",
+      "gaps": "源文未给其国籍、所属画派与其它作品；「第一份由皇家学院艺术家创作的海报」是源文的判断，未给依据。",
+      "confidence": "medium",
+      "relations_note": "源文明写其「绘制的宣传画」，建 `creation` 边（沃克→《白衣女郎》海报，direct）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Frederick Walker",
+          "span": "L267",
+          "claim": "源文给出拉丁字母原名与生卒年。",
+          "scope": "entity_identity_only",
+          "quote": "克·沃克（Frederick Walker, 1840—1875年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1840—1875 年",
+          "span": "L267",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Frederick Walker, 1840—1875年"
+        },
+        {
+          "name": "occupation",
+          "value": "学院派画家",
+          "span": "L251",
+          "claim": "源文称其为「传统学院派画家」。",
+          "scope": "source_claim",
+          "quote": "传统学院派画家弗雷德里"
+        },
+        {
+          "name": "major_contributions",
+          "value": "为《白衣女郎》改编剧绘制海报宣传画（1871）",
+          "span": "L267",
+          "claim": "源文给出其唯一海报作品。",
+          "scope": "source_claim",
+          "quote": "沃克在这个领域的唯一贡献是为威尔基·柯林斯(Wilkie Collins)的《白衣女郎》(The Woman in White)改编剧绘制的宣传画"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "认为海报可能发展成为一种新的艺术形式",
+          "span": "L267",
+          "claim": "源文给出其主张。",
+          "scope": "source_claim",
+          "quote": "他认为海报可能发展成为一种新的艺术形式"
+        }
+      ]
+    },
+    {
+      "slug": "woman-in-white-poster",
+      "candidate_id": "woman-in-white-poster-work",
+      "type": "work",
+      "title": "《白衣女郎》木刻雕版海报",
+      "name_en": "The Woman in White poster",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L264、L267",
+      "location": "第9章，`## 大众传媒的成长`第九、十段与图 9.09 图注",
+      "sentence_summary": "1871 年为威尔基·柯林斯《白衣女郎》改编剧绘制的宣传海报，沃克作画、他人刻版，是第一份由皇家学院艺术家创作的海报。",
+      "description_zh": "这张木刻雕版海报（图 9.09，1871 年）为威尔基·柯林斯《白衣女郎》（The Woman in White）的改编剧而作，画面由弗雷德里克·沃克绘制：「一位神秘女郎从一幢建筑中走进漆黑的夜晚，之后另有人制作了海报的木刻雕版」。源文称它是「第一份由皇家学院（Royal Academy）艺术家创作的海报」，并指出其典型手法是「在叙事情景中突出戏剧化的场景」。[S1，L267、L264]",
+      "description_en": "This 1871 wood-engraved poster for the stage adaptation of Wilkie Collins's The Woman in White was drawn by Frederick Walker — a woman stepping from a building into the night — and engraved by another hand. The source calls it the first poster by a Royal Academy artist, its typical device a dramatic moment within a narrative scene.",
+      "source_context": "该海报是本节「图画与标题共同营造视觉效果」的正面例证，与皮尔斯肥皂的「买画加字」形成对照。",
+      "gaps": "源文未给海报尺寸、印量与刻版者姓名；「改编剧」的剧名与首演信息亦未写。",
+      "confidence": "medium",
+      "relations_note": "建 `creation` 边（沃克→海报，direct）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《白衣女郎》海报（The Woman in White）",
+          "span": "L264",
+          "claim": "图注给出作品名与形式。",
+          "scope": "entity_identity_only",
+          "quote": "图 9.09：弗雷德里克·沃克，《白衣女郎》，木刻雕版海报，1871 年"
+        },
+        {
+          "name": "date",
+          "value": "1871 年",
+          "span": "L264",
+          "claim": "图注给出年份。",
+          "scope": "basic_fact",
+          "quote": "木刻雕版海报，1871 年"
+        },
+        {
+          "name": "material_medium",
+          "value": "木刻雕版",
+          "span": "L264",
+          "claim": "图注点明版种。",
+          "scope": "source_claim",
+          "quote": "木刻雕版海报"
+        },
+        {
+          "name": "visual_features",
+          "value": "神秘女郎从一幢建筑中走进漆黑的夜晚",
+          "span": "L267",
+          "claim": "源文描述画面。",
+          "scope": "source_claim",
+          "quote": "沃克的绘画表现了一位神秘女郎从一幢建筑中走进漆黑的夜晚"
+        },
+        {
+          "name": "design_analysis",
+          "value": "在叙事情景中突出戏剧化场景，以神秘气氛吸引普通观众",
+          "span": "L267",
+          "claim": "源文给出手法与效果。",
+          "scope": "interpretive_claim",
+          "quote": "画面呈现出典型的19世纪海报风格，即在叙事情景中突出戏剧化的场景"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "第一份由皇家学院艺术家创作的海报；刻版另由他人完成",
+          "span": "L267",
+          "claim": "源文给出首创判断与分工。",
+          "scope": "source_claim",
+          "quote": "这是第一份由皇家学院（Royal Academy）艺术家创作的海报"
+        }
+      ]
+    },
+    {
+      "slug": "wilkie-collins",
+      "candidate_id": "wilkie-collins-person",
+      "type": "person",
+      "title": "威尔基·柯林斯",
+      "name_en": "Wilkie Collins",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L267",
+      "location": "第9章，`## 大众传媒的成长`第十段",
+      "sentence_summary": "英国作家，《白衣女郎》的作者，该小说的改编剧海报由沃克绘制。",
+      "description_zh": "威尔基·柯林斯（Wilkie Collins）在源文中只以《白衣女郎》（The Woman in White）作者的身份出现：沃克的海报是为该小说的改编剧而作。源文未给其生卒年、国籍与其它作品。[S1，L267]",
+      "description_en": "Wilkie Collins appears only as the author of The Woman in White, whose stage adaptation prompted Walker's poster.",
+      "source_context": "柯林斯是本章唯一被点名的文学家，其作用是为海报提供叙事来源。",
+      "gaps": "源文未给其生卒年（1824—1889）、国籍与其它小说；「改编剧」的改编者亦未写。",
+      "confidence": "low",
+      "relations_note": "《白衣女郎》原著作者关系属 `creation`，但源文未直接写「柯林斯写了《白衣女郎》」，只以「威尔基·柯林斯的《白衣女郎》」表示所属；且原著卡未建，故不建边。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Wilkie Collins",
+          "span": "L267",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "威尔基·柯林斯(Wilkie Collins)"
+        },
+        {
+          "name": "representative_works",
+          "value": "《白衣女郎》（The Woman in White）",
+          "span": "L267",
+          "claim": "源文以所属格给出其作品。",
+          "scope": "source_claim",
+          "quote": "威尔基·柯林斯(Wilkie Collins)的《白衣女郎》(The Woman in White)"
+        }
+      ]
+    },
+    {
+      "slug": "pears-soap",
+      "candidate_id": "pears-soap-institution",
+      "type": "institution",
+      "title": "皮尔斯肥皂公司",
+      "name_en": "Pears Soap",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L269、L279",
+      "location": "第9章，`## 大众传媒的成长`第十一段与图 9.10 图注",
+      "sentence_summary": "英国肥皂公司，购买米莱斯的《泡泡》后加上公司名制成海报，并在《伦敦新闻画报》刊登广告，是「买画加字」保守做法的典型。",
+      "description_zh": "皮尔斯肥皂（Pears Soap）公司在源文中是「这种保守做法的典型代表」：它从约翰·埃弗雷特·米莱斯爵士那里购买了一幅「内容感性的绘画」《泡泡》（Bubbles），「在购入这幅画之后将公司名添加上去制成宣传海报」（图 9.10），并把画用在《伦敦新闻画报》的广告上。源文用此例说明英国广告商「没有考虑到如何将图片和文字融合在一起」。[S1，L269、L279]",
+      "description_en": "Pears Soap is the source's example of the conservative practice: it bought Millais's sentimental painting Bubbles, added the company name to make a poster (fig. 9.10), and ran it as an advertisement in the Illustrated London News.",
+      "source_context": "皮尔斯是本节「广告商不懂图文整合」的第一个反例，与贝格斯塔夫兄弟的整幅设计形成对照。",
+      "gaps": "源文未给公司成立年份、创办人与销售数据；购买画作的金额与年份亦未写。",
+      "confidence": "medium",
+      "relations_note": "源文只写购买与加字，未写委托创作，不建 `commission` 边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "皮尔斯肥皂公司（Pears Soap）",
+          "span": "L269",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "皮尔斯肥皂（Pears Soap）公司"
+        },
+        {
+          "name": "institution_type",
+          "value": "肥皂制造商",
+          "span": "L269",
+          "claim": "源文自述其产品。",
+          "scope": "source_claim",
+          "quote": "皮尔斯肥皂（Pears Soap）公司"
+        },
+        {
+          "name": "business_practice",
+          "value": "购买学院派画作后添加公司名制成海报，并投放报刊广告",
+          "span": "L269",
+          "claim": "源文给出做法。",
+          "scope": "source_claim",
+          "quote": "在购入这幅画之后将公司名添加上去制成宣传海报（图9.10）"
+        },
+        {
+          "name": "products",
+          "value": "《泡泡》海报与报刊广告（图 9.10，1888）",
+          "span": "L279",
+          "claim": "图注给出海报名与年份。",
+          "scope": "bibliographic_fact",
+          "quote": "图 9.10：约翰·埃弗雷特·米莱斯，《皮尔斯公司的肥皂》，海报，1888 年"
+        }
+      ]
+    },
+    {
+      "slug": "bubbles-millais",
+      "candidate_id": "bubbles-millais-work",
+      "type": "work",
+      "title": "《泡泡》",
+      "name_en": "Bubbles",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L269、L279",
+      "location": "第9章，`## 大众传媒的成长`第十一段与图 9.10 图注",
+      "sentence_summary": "米莱斯的绘画，画一小男孩用陶土管吹肥皂泡；被皮尔斯公司买下后加公司名制成海报，图注作《皮尔斯公司的肥皂》，1888 年。",
+      "description_zh": "《泡泡》（Bubbles）是米莱斯一幅「内容感性的绘画」，「上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景」。皮尔斯公司购入后加上公司名制成宣传海报（图 9.10）；图注把成品称作《皮尔斯公司的肥皂》，年代记为 1888 年。源文未给原画的创作年份、尺寸与收藏地。[S1，L269、L279]",
+      "description_en": "Millais's sentimental painting Bubbles shows a boy blowing soap bubbles through a clay pipe. Pears bought it and added its name to make the poster captioned 'Pears' Soap' (1888).",
+      "source_context": "《泡泡》是「绘画被改造成广告」的典型案例，源文借此批评图文脱节。",
+      "gaps": "源文未给原画创作年份、尺寸、收藏地与版权交易细节；图注年份 1888 指海报而非原画，二者须区分。",
+      "confidence": "medium",
+      "relations_note": "建 `creation` 边（米莱斯→《泡泡》，direct）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《泡泡》（Bubbles）；海报图注作《皮尔斯公司的肥皂》",
+          "span": "L269",
+          "claim": "源文给出画名与海报名。",
+          "scope": "entity_identity_only",
+          "quote": "一幅内容感性的绘画《泡泡》（Bubbles）"
+        },
+        {
+          "name": "visual_features",
+          "value": "一个小男孩拿着一只陶土管吹肥皂泡",
+          "span": "L269",
+          "claim": "源文描述画面。",
+          "scope": "source_claim",
+          "quote": "上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景"
+        },
+        {
+          "name": "material_medium",
+          "value": "绘画（具体媒材源文未载）",
+          "span": "L269",
+          "claim": "源文只称「绘画」。",
+          "scope": "interpretive_claim",
+          "quote": "一幅内容感性的绘画"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "被皮尔斯公司购入并加字制成海报；图注年代 1888 指海报",
+          "span": "L279",
+          "claim": "源文给出改造事实与图注年份。",
+          "scope": "bibliographic_fact",
+          "quote": "《皮尔斯公司的肥皂》，海报，1888 年"
+        }
+      ]
+    },
+    {
+      "slug": "john-everett-millais",
+      "candidate_id": "john-everett-millais-person",
+      "type": "person",
+      "title": "约翰·埃弗雷特·米莱斯爵士",
+      "name_en": "Sir John Everett Millais",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L269、L279",
+      "location": "第9章，`## 大众传媒的成长`第十一段与图 9.10 图注",
+      "sentence_summary": "英国学院派画家，作《泡泡》，该画被皮尔斯肥皂公司买下制成广告海报。",
+      "description_zh": "约翰·埃弗雷特·米莱斯爵士（Sir John Everett Millais）在源文中是「声名卓著的学院派画家」之一，其绘画《泡泡》被皮尔斯公司买下用作广告（图 9.10）。源文未给其生卒年、所属画派与其它作品。[S1，L269]",
+      "description_en": "Sir John Everett Millais, a celebrated academic painter, painted Bubbles, which Pears bought for advertising (fig. 9.10).",
+      "source_context": "米莱斯是本节「广告商依赖学院派画作」这一现象的供给方。",
+      "gaps": "源文未给其生卒年（1829—1896）、国籍、皇家艺术学院身份与其它作品。",
+      "confidence": "low",
+      "relations_note": "建 `creation` 边（米莱斯→《泡泡》，direct）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Sir John Everett Millais",
+          "span": "L269",
+          "claim": "源文给出拉丁字母原名与爵位。",
+          "scope": "entity_identity_only",
+          "quote": "约翰·埃弗雷特·米莱斯爵士（Sir John Everett Millais）"
+        },
+        {
+          "name": "occupation",
+          "value": "学院派画家",
+          "span": "L269",
+          "claim": "源文称其为「声名卓著的学院派画家」。",
+          "scope": "source_claim",
+          "quote": "从声名卓著的学院派画家那里购买绘画"
+        },
+        {
+          "name": "representative_works",
+          "value": "《泡泡》（Bubbles）",
+          "span": "L269",
+          "claim": "源文给出其被引用的作品。",
+          "scope": "source_claim",
+          "quote": "一幅内容感性的绘画《泡泡》（Bubbles）"
+        }
+      ]
+    },
+    {
+      "slug": "new-frock",
+      "candidate_id": "new-frock-work",
+      "type": "work",
+      "title": "《新连衣裙》",
+      "name_en": "The New Frock",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L271",
+      "location": "第9章，`## 大众传媒的成长`第十二段",
+      "sentence_summary": "W. P. 弗里斯的学院派画作，画一女孩炫耀新衣，被改成阳光香皂广告，只加一句「真干净」。",
+      "description_zh": "《新连衣裙》（The New Frock）是 W. P. 弗里斯（W.P.Frith）的学院派画作，「展示了一位年轻女孩炫耀自己新衣服的情形」。这幅画「被重新制作成了『阳光香皂』（Sunlight Soap）的广告，只是在图画上直接加入了一句标语『真干净』（So Clean）」。源文用它说明广告商「设计出的海报形式单调乏味」。[S1，L271]",
+      "description_en": "W. P. Frith's academic painting The New Frock, showing a girl showing off a new dress, was remade as a Sunlight Soap advertisement with the single slogan 'So Clean' added.",
+      "source_context": "《新连衣裙》是「买画加标语」的第二个案例，比《泡泡》更简陋。",
+      "gaps": "源文未给原画创作年份、尺寸与收藏地；「阳光香皂」的公司信息亦未写。",
+      "confidence": "medium",
+      "relations_note": "源文未写弗里斯与广告改造者的关系，只称「学院派画作」，不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "《新连衣裙》（The New Frock）",
+          "span": "L271",
+          "claim": "源文给出中英文名。",
+          "scope": "entity_identity_only",
+          "quote": "学院派画作《新连衣裙》（The New Frock）"
+        },
+        {
+          "name": "visual_features",
+          "value": "一位年轻女孩炫耀自己新衣服",
+          "span": "L271",
+          "claim": "源文描述画面。",
+          "scope": "source_claim",
+          "quote": "它展示了一位年轻女孩炫耀自己新衣服的情形"
+        },
+        {
+          "name": "design_analysis",
+          "value": "被改为广告时只加一句标语「真干净」，图文未整合",
+          "span": "L271",
+          "claim": "源文给出改造方式与评价。",
+          "scope": "source_claim",
+          "quote": "只是在图画上直接加入了一句标语“真干净”（So Clean）"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "原画被重新制作为阳光香皂广告",
+          "span": "L271",
+          "claim": "源文给出用途变更。",
+          "scope": "source_claim",
+          "quote": "这幅画被重新制作成了“阳光香皂”（Sunlight Soap）的广告"
+        }
+      ]
+    },
+    {
+      "slug": "beggarstaff-brothers",
+      "candidate_id": "beggarstaff-brothers-term",
+      "type": "term",
+      "title": "贝格斯塔夫兄弟",
+      "name_en": "Beggarstaff Brothers",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L273",
+      "location": "第9章，`## 大众传媒的成长`第十三段",
+      "sentence_summary": "威廉·尼古尔森与内弟詹姆斯·普莱德的合作化名，1894—1899 年间以剪纸拼贴的彩色形状创立新型简约海报，作品不多但影响大。",
+      "description_zh": "贝格斯塔夫兄弟（Beggarstaff Brothers）是「两位学院派画家」威廉·尼古尔森与詹姆斯·普莱德的合作化名。做法是「剪裁出各种彩色形状并将其粘贴到平板上，创立了一种新型简约风格的海报」。1894 到 1899 年的合作期间，他们为剧场、博览会和商业产品制作海报，「但是总量不大」；作品「并不是都能付诸印刷，但是那些被印刷出来的作品立即就能在海内外设计师圈子里产生巨大影响」。1895 年为朗特里可可公司设计的海报「已经成为商业艺术的一个标志」。[S1，L273]",
+      "description_en": "The Beggarstaff Brothers was the joint pseudonym of William Nicholson and his brother-in-law James Pryde. Cutting coloured shapes and pasting them on board, they created a new, simplified poster between 1894 and 1899 — few in number, but widely influential; their 1895 Rowntree Cocoa poster became an icon of commercial art.",
+      "source_context": "贝格斯塔夫兄弟是本节的高点：从「买画加字」转向「为海报而设计」。",
+      "gaps": "源文未给化名的由来、两人具体分工与工作室；「总量不大」未给具体件数。",
+      "confidence": "medium",
+      "relations_note": "两人的合作关系属合伙，KDS 无对应谓词，记缺口；与朗特里海报的关系建 `creation` 边（合作作品，subject 记为合作体不便，改由尼古尔森卡与普莱德卡各建一条 inferred_attributive 边）。",
+      "fields": [
+        {
+          "name": "term_zh",
+          "value": "贝格斯塔夫兄弟",
+          "span": "L273",
+          "claim": "源文给出中文译名。",
+          "scope": "entity_identity_only",
+          "quote": "称自己为“贝格斯塔夫兄弟”（Beggarstaff Brothers）"
+        },
+        {
+          "name": "term_original",
+          "value": "Beggarstaff Brothers",
+          "span": "L273",
+          "claim": "源文附英文原名。",
+          "scope": "entity_identity_only",
+          "quote": "（Beggarstaff Brothers）"
+        },
+        {
+          "name": "definition",
+          "value": "威廉·尼古尔森与詹姆斯·普莱德的合作化名",
+          "span": "L273",
+          "claim": "源文给出两人身份。",
+          "scope": "source_claim",
+          "quote": "两位学院派画家威廉·尼古尔森（William Nicholson, 1872—1949年）和他的内弟詹姆斯·普莱德（James Pryde, 1866—1941年）"
+        },
+        {
+          "name": "characteristics",
+          "value": "剪裁彩色形状粘贴到平板上，形成简约风格",
+          "span": "L273",
+          "claim": "源文给出制作方法。",
+          "scope": "source_claim",
+          "quote": "创立了一种新型简约风格的海报"
+        },
+        {
+          "name": "historical_context",
+          "value": "1894—1899 年合作，作品不多但影响海内外",
+          "span": "L273",
+          "claim": "源文给出合作期与影响。",
+          "scope": "source_claim",
+          "quote": "从1894年到1899年的合作期间，他们为剧场、博览会和商业产品制作各种海报，但是总量不大"
+        },
+        {
+          "name": "examples",
+          "value": "朗特里可可公司海报（1895，彩图28）",
+          "span": "L273",
+          "claim": "源文给出代表作。",
+          "scope": "source_claim",
+          "quote": "1895年贝格斯塔夫兄弟为朗特里可可公司（Rowntree Cocoa）设计的海报"
+        }
+      ]
+    },
+    {
+      "slug": "william-nicholson",
+      "candidate_id": "william-nicholson-person",
+      "type": "person",
+      "title": "威廉·尼古尔森",
+      "name_en": "William Nicholson",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L273",
+      "location": "第9章，`## 大众传媒的增长`第十三段（实为 `## 大众传媒的成长`）",
+      "sentence_summary": "尼古尔森（1872—1949）是学院派画家，「贝格斯塔夫兄弟」成员之一，与内弟普莱德合作创作简约风格海报。",
+      "description_zh": "威廉·尼古尔森（William Nicholson，1872—1949 年）在源文中是「两位学院派画家」之一，与他的内弟詹姆斯·普莱德自称「贝格斯塔夫兄弟」，1894 到 1899 年间合作制作海报。源文未给其独立作品与其它身份。[S1，L273]",
+      "description_en": "William Nicholson (1872–1949), an academic painter, formed the Beggarstaff Brothers with his brother-in-law James Pryde and collaborated on posters from 1894 to 1899.",
+      "source_context": "尼古尔森是合作体中的第一位，源文只给姓名、生卒年与亲属关系。",
+      "gaps": "源文未给其国籍、其它作品与后来的木刻/绘画成就；「内弟」指普莱德是其妻弟，源文如此表述。",
+      "confidence": "low",
+      "relations_note": "与普莱德的姻亲关系属 kinship（源文写「他的内弟」），可建边；合作作品建 `creation` 边（inferred_attributive）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "William Nicholson",
+          "span": "L273",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "威廉·尼古尔森（William Nicholson, 1872—1949年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1872—1949 年",
+          "span": "L273",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "William Nicholson, 1872—1949年"
+        },
+        {
+          "name": "occupation",
+          "value": "学院派画家、海报设计师",
+          "span": "L273",
+          "claim": "源文称其为学院派画家并以海报作品表明设计身份。",
+          "scope": "source_claim",
+          "quote": "两位学院派画家威廉·尼古尔森"
+        },
+        {
+          "name": "family",
+          "value": "詹姆斯·普莱德的内兄（源文从普莱德角度称「内弟」）",
+          "span": "L273",
+          "claim": "源文给出姻亲关系。",
+          "scope": "source_claim",
+          "quote": "和他的内弟詹姆斯·普莱德"
+        }
+      ]
+    },
+    {
+      "slug": "james-pryde",
+      "candidate_id": "james-pryde-person",
+      "type": "person",
+      "title": "詹姆斯·普莱德",
+      "name_en": "James Pryde",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L273",
+      "location": "第9章，`## 大众传媒的成长`第十三段",
+      "sentence_summary": "普莱德（1866—1941）是学院派画家，尼古尔森的内弟，「贝格斯塔夫兄弟」成员之一。",
+      "description_zh": "詹姆斯·普莱德（James Pryde，1866—1941 年）在源文中是「两位学院派画家」中的另一位，是威廉·尼古尔森的内弟，二人以「贝格斯塔夫兄弟」之名合作海报。源文未给其独立作品。[S1，L273]",
+      "description_en": "James Pryde (1866–1941), an academic painter and Nicholson's brother-in-law, was the other half of the Beggarstaff Brothers.",
+      "source_context": "普莱德与尼古尔森并列出现，源文未区分二人在合作中的分工。",
+      "gaps": "源文未给其国籍、其它作品与戏剧绘画成就。",
+      "confidence": "low",
+      "relations_note": "与尼古尔森的姻亲关系建 kinship 边；合作作品建 `creation` 边（inferred_attributive）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "James Pryde",
+          "span": "L273",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "詹姆斯·普莱德（James Pryde, 1866—1941年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1941 年",
+          "span": "L273",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "James Pryde, 1866—1941年"
+        },
+        {
+          "name": "occupation",
+          "value": "学院派画家、海报设计师",
+          "span": "L273",
+          "claim": "源文称其为学院派画家。",
+          "scope": "source_claim",
+          "quote": "两位学院派画家威廉·尼古尔森（William Nicholson, 1872—1949年）和他的内弟詹姆斯·普莱德"
+        },
+        {
+          "name": "family",
+          "value": "威廉·尼古尔森的内弟",
+          "span": "L273",
+          "claim": "源文给出姻亲关系。",
+          "scope": "source_claim",
+          "quote": "和他的内弟詹姆斯·普莱德"
+        }
+      ]
+    },
+    {
+      "slug": "rowntree-cocoa-poster",
+      "candidate_id": "rowntree-cocoa-poster-work",
+      "type": "work",
+      "title": "朗特里可可公司海报",
+      "name_en": "Rowntree Cocoa poster",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L273",
+      "location": "第9章，`## 大众传媒的成长`第十三段",
+      "sentence_summary": "1895 年贝格斯塔夫兄弟为朗特里可可公司设计的海报（彩图28），一杯浓热可可与三位不同时代服饰的人形简图，成为商业艺术的标志。",
+      "description_zh": "这张 1895 年的海报由贝格斯塔夫兄弟为朗特里可可公司（Rowntree Cocoa）设计（彩图28），源文称它「已经成为商业艺术的一个标志」：内容「是一杯浓热的可可和三位具有上层阶级特征的人形简图」；三人服饰代表不同历史时期，「可可和人物之间的关系映射了三个人对于可可的价值取向，暗示了朗特里公司高质量的传统」。其「将人物简化为图形碎片以及素白色背景」的特征「预示着下个世纪海报设计的简洁趋势」。[S1，L273]",
+      "description_en": "The 1895 Rowntree Cocoa poster by the Beggarstaff Brothers (pl. 28) — a steaming cup and three simplified upper-class figures in dress of different periods — became an icon of commercial art, its figure-fragments and white ground foreshadowing next-century simplicity.",
+      "source_context": "该海报是本节唯一被完整解读图像的海报，也是「简约风格」的顶点。",
+      "gaps": "源文未给海报尺寸、印量与张贴范围；三人各自对应的年代未逐一说明。",
+      "confidence": "medium",
+      "relations_note": "建两条 `creation` 边（尼古尔森→海报、普莱德→海报，均 inferred_attributive：源文以合作体署名）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "朗特里可可公司海报（Rowntree Cocoa）",
+          "span": "L273",
+          "claim": "源文给出公司与产品名。",
+          "scope": "entity_identity_only",
+          "quote": "1895年贝格斯塔夫兄弟为朗特里可可公司（Rowntree Cocoa）设计的海报"
+        },
+        {
+          "name": "date",
+          "value": "1895 年",
+          "span": "L273",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "1895年"
+        },
+        {
+          "name": "visual_features",
+          "value": "一杯浓热的可可与三位上层阶级特征的人形简图，服饰分属不同历史时期",
+          "span": "L273",
+          "claim": "源文描述画面。",
+          "scope": "source_claim",
+          "quote": "其内容是一杯浓热的可可和三位具有上层阶级特征的人形简图（彩图28）"
+        },
+        {
+          "name": "design_analysis",
+          "value": "以人物简化为图形碎片与素白背景构成简约风格",
+          "span": "L273",
+          "claim": "源文给出风格判断。",
+          "scope": "interpretive_claim",
+          "quote": "贝格斯塔夫兄弟将人物简化为图形碎片以及素白色背景等设计特征"
+        },
+        {
+          "name": "academic_significance",
+          "value": "商业艺术的一个标志；预示下个世纪海报的简洁趋势",
+          "span": "L273",
+          "claim": "源文给出历史定位。",
+          "scope": "interpretive_claim",
+          "quote": "它已经成为商业艺术的一个标志"
+        }
+      ]
+    },
+    {
+      "slug": "dudley-hardy",
+      "candidate_id": "dudley-hardy-person",
+      "type": "person",
+      "title": "达德利·哈迪",
+      "name_en": "Dudley Hardy",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L273、L288",
+      "location": "第9章，`## 大众传媒的成长`第十三段末与第十五段",
+      "sentence_summary": "哈迪（1866—1922）是海报设计师，作品在伦敦街头常见，特点是加工单个人物形象使其具备图形展示效果，形式创新有限。",
+      "description_zh": "达德利·哈迪（Dudley Hardy，1866—1922 年）的海报「在伦敦街头更为常见」。其特点是「加工单个人物形象，使其具备图形展示效果」：如以「一位热情洋溢的女性张开双臂的形象」宣传《快活姑娘》（A Gaiety Girl），或以「一名充满活力的男性形象」呈现《族长》（The Chieftan）。源文评价：「除此之外，他对于海报的形式创新没有更多的贡献」（彩图29）。[S1，L273、L288]",
+      "description_en": "Dudley Hardy (1866–1922) was a common sight on London hoardings. His method was to work up a single figure into a graphic image — an exuberant woman for A Gaiety Girl, an energetic man for The Chieftan — but, the source says, he contributed little else in formal innovation.",
+      "source_context": "哈迪是本节最后一个英国案例，源文以「形式创新有限」收束。",
+      "gaps": "源文未给其国籍、训练与其它作品；两出戏剧的剧种与首演信息亦未写。",
+      "confidence": "medium",
+      "relations_note": "源文以「设计的海报」表述，建 `creation` 边（哈迪→两幅戏剧海报，inferred_attributive：源文只描述形象用途，未逐一点名作品）。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Dudley Hardy",
+          "span": "L273",
+          "claim": "源文给出拉丁字母原名。",
+          "scope": "entity_identity_only",
+          "quote": "达德利·哈迪（Dudley Hardy, 1866—1922年）"
+        },
+        {
+          "name": "birth_death",
+          "value": "1866—1922 年",
+          "span": "L273",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "Dudley Hardy, 1866—1922年"
+        },
+        {
+          "name": "occupation",
+          "value": "海报设计师",
+          "span": "L273",
+          "claim": "源文自述其行业。",
+          "scope": "source_claim",
+          "quote": "达德利·哈迪（Dudley Hardy, 1866—1922年）设计的海报"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "以单个人物形象的图形化处理为方法",
+          "span": "L288",
+          "claim": "源文给出其设计特点。",
+          "scope": "source_claim",
+          "quote": "哈迪的设计特点是加工单个人物形象，使其具备图形展示效果"
+        },
+        {
+          "name": "research_boundary",
+          "value": "形式创新有限，除人物形象外无更多贡献",
+          "span": "L288",
+          "claim": "源文给出限定评价。",
+          "scope": "interpretive_claim",
+          "quote": "除此之外，他对于海报的形式创新没有更多的贡献"
+        }
+      ]
+    },
+    {
+      "slug": "jules-cheret",
+      "candidate_id": "jules-cheret-person",
+      "type": "person",
+      "title": "朱尔斯·谢雷",
+      "name_en": "Jules Chéret",
+      "doc_id": "world-design-history-ch9",
+      "chapter_id": "ch9",
+      "citation": "《世界设计史》第9章，L273",
+      "location": "第9章，`## 大众传媒的成长`第十三段末",
+      "sentence_summary": "法国海报设计师，其设计在伦敦比哈迪更流行，被源文称作「蹩脚设计」。",
+      "description_zh": "朱尔斯·谢雷（Jules Chéret）在源文中是「法国海报设计师」，其设计在伦敦「更为流行」，但源文对这一流行的评价是「蹩脚设计」。源文未给其生卒年、作品与在法国的影响。[S1，L273]",
+      "description_en": "Jules Chéret, a French poster designer, was even more popular in London than Hardy — though the source calls his designs shoddy.",
+      "source_context": "谢雷只在一句中出现，作用是说明伦敦市场的趣味低于贝格斯塔夫兄弟的水准。",
+      "gaps": "源文未给其生卒年（1836—1932）、作品与色彩石版技术；「蹩脚设计」是源文译者的评价，未给理由。",
+      "confidence": "low",
+      "relations_note": "无。",
+      "fields": [
+        {
+          "name": "name_original",
+          "value": "Jules Chéret",
+          "span": "L273",
+          "claim": "源文只给中文译名，未附原文。",
+          "scope": "interpretive_claim",
+          "quote": "朱尔斯·谢雷（Jules Chéret）"
+        },
+        {
+          "name": "nationality",
+          "value": "法国",
+          "span": "L273",
+          "claim": "源文写作「法国海报设计师」。",
+          "scope": "source_claim",
+          "quote": "法国海报设计师朱尔斯·谢雷"
+        },
+        {
+          "name": "occupation",
+          "value": "海报设计师",
+          "span": "L273",
+          "claim": "源文自述其行业。",
+          "scope": "source_claim",
+          "quote": "法国海报设计师"
+        },
+        {
+          "name": "critiques",
+          "value": "其设计被源文称为「蹩脚设计」，但在伦敦更流行",
+          "span": "L273",
+          "claim": "源文给出评价与市场反应。",
+          "scope": "source_claim",
+          "quote": "更为流行的是法国海报设计师朱尔斯·谢雷（Jules Chéret）的蹩脚设计"
+        }
+      ]
+    }
+  ]
+}

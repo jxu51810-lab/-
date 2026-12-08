@@ -1,0 +1,10 @@
+# 证据表：“Typography in Bengal: Part I
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-roy-typography-in-bengal-001 | units/publications/roy-typography-in-bengal | title_original | world-design-history-ch16 | L451 | Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011). | bibliographic_fact | book_world-design-history | — |
+| evd-roy-typography-in-bengal-002 | units/publications/roy-typography-in-bengal | publication_type | world-design-history-ch16 | L451 | Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011). | entity_identity_only | book_world-design-history | — |
+| evd-roy-typography-in-bengal-003 | units/publications/roy-typography-in-bengal | chicago_citation | world-design-history-ch16 | L451 | Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011). | bibliographic_fact | book_world-design-history | — |
+| evd-roy-typography-in-bengal-004 | units/publications/roy-typography-in-bengal | bibliographic_boundary | world-design-history-ch16 | L451 | Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011). | entity_identity_only | book_world-design-history | — |
+| evd-roy-typography-in-bengal-005 | units/publications/roy-typography-in-bengal | publisher | world-design-history-ch16 | L451 | Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011). | bibliographic_fact | book_world-design-history | — |
+| evd-roy-typography-in-bengal-006 | units/publications/roy-typography-in-bengal | publication_year | world-design-history-ch16 | L451 | Roy, Shubho, “Typography in Bengal: Part I,” Rarh Design Magazine, blog.rarh.in (accessed December 30, 2011). | bibliographic_fact | book_world-design-history | — |

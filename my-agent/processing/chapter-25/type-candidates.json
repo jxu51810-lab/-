@@ -1,0 +1,1008 @@
+{
+  "manifest_version": 1,
+  "source_path": "../../sources/world-design-history-ch25/full.md",
+  "source_sha256": "468F8D9D36F858E867FCCF9C4DA80112A713E021287CA811E680CEA111B95778",
+  "source_line_count": 1134,
+  "note": "第 13 章：10 类共 50 张卡（term 50）。42 条 `##` 标题全为真小节；书影排字落在 `#` 层（L348、L358），两条均从 source-record 逐字反查。evidence.section 一律按 source-record 的 h2_real 回算；non_section_headings 由磁盘差集派生（本章为空）。文献综述/著作/论文/网络资料等史料层卡以 `bibliographic_fact` 为主，作者信息不写 CC-01 受监视字段。",
+  "non_section_headings": [],
+  "specimen_page_headings": [
+    "L584 # Mein1 Kaffee",
+    "L805 # K<|content_end|>"
+  ],
+  "candidates": [
+    {
+      "id": "ch25-section-01-term",
+      "label": "简介",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·简介",
+          "line_start": 5,
+          "line_end": 7,
+          "anchor": "## ·简介"
+        }
+      ],
+      "decision_note": "第 25 章「简介」小节（源文 L5）。（来源：L5—L7；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-01.md"
+    },
+    {
+      "id": "ch25-section-02-term",
+      "label": "捷克斯洛伐克",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## ·捷克斯洛伐克",
+          "line_start": 15,
+          "line_end": 15,
+          "anchor": "## ·捷克斯洛伐克"
+        }
+      ],
+      "decision_note": "第 25 章「捷克斯洛伐克」小节（源文 L15）。（来源：L15—L15；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-02.md"
+    },
+    {
+      "id": "ch25-section-03-term",
+      "label": "应用艺术的发展",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 应用艺术的发展",
+          "line_start": 17,
+          "line_end": 19,
+          "anchor": "## 应用艺术的发展"
+        }
+      ],
+      "decision_note": "第 25 章「应用艺术的发展」小节（源文 L17）。（来源：L17—L19；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-03.md"
+    },
+    {
+      "id": "ch25-section-04-term",
+      "label": "卡雷尔·泰格和德夫采勒",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 卡雷尔·泰格和德夫采勒",
+          "line_start": 55,
+          "line_end": 57,
+          "anchor": "## 卡雷尔·泰格和德夫采勒"
+        }
+      ],
+      "decision_note": "第 25 章「卡雷尔·泰格和德夫采勒」小节（源文 L55）。（来源：L55—L57；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-04.md"
+    },
+    {
+      "id": "ch25-section-05-term",
+      "label": "功能主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 功能主义",
+          "line_start": 71,
+          "line_end": 73,
+          "anchor": "## 功能主义"
+        }
+      ],
+      "decision_note": "第 25 章「功能主义」小节（源文 L71）。（来源：L71—L73；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-05.md"
+    },
+    {
+      "id": "ch25-section-06-term",
+      "label": "捷克汽车",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 捷克汽车",
+          "line_start": 139,
+          "line_end": 141,
+          "anchor": "## 捷克汽车"
+        }
+      ],
+      "decision_note": "第 25 章「捷克汽车」小节（源文 L139）。（来源：L139—L141；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-06.md"
+    },
+    {
+      "id": "ch25-section-07-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 平面设计",
+          "line_start": 154,
+          "line_end": 154,
+          "anchor": "## · 平面设计"
+        }
+      ],
+      "decision_note": "第 25 章「平面设计」小节（源文 L154）。（来源：L154—L154；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-07.md"
+    },
+    {
+      "id": "ch25-section-08-term",
+      "label": "独立前的平面艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 独立前的平面艺术",
+          "line_start": 156,
+          "line_end": 158,
+          "anchor": "## 独立前的平面艺术"
+        }
+      ],
+      "decision_note": "第 25 章「独立前的平面艺术」小节（源文 L156）。（来源：L156—L158；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-08.md"
+    },
+    {
+      "id": "ch25-section-09-term",
+      "label": "商业艺术和版面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 218 商业艺术和版面设计",
+          "line_start": 179,
+          "line_end": 181,
+          "anchor": "## 218 商业艺术和版面设计"
+        }
+      ],
+      "decision_note": "第 25 章「商业艺术和版面设计」小节（源文 L179）。（来源：L179—L181；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-09.md"
+    },
+    {
+      "id": "ch25-section-10-term",
+      "label": "先锋平面设计：从德夫采勒到超现实主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 先锋平面设计：从德夫采勒到超现实主义",
+          "line_start": 197,
+          "line_end": 199,
+          "anchor": "## 先锋平面设计：从德夫采勒到超现实主义"
+        }
+      ],
+      "decision_note": "第 25 章「先锋平面设计：从德夫采勒到超现实主义」小节（源文 L197）。（来源：L197—L199；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-10.md"
+    },
+    {
+      "id": "ch25-section-11-term",
+      "label": "功能主义平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 功能主义平面设计",
+          "line_start": 231,
+          "line_end": 233,
+          "anchor": "## 功能主义平面设计"
+        }
+      ],
+      "decision_note": "第 25 章「功能主义平面设计」小节（源文 L231）。（来源：L231—L233；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-11.md"
+    },
+    {
+      "id": "ch25-section-12-term",
+      "label": "波兰",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·波兰",
+          "line_start": 284,
+          "line_end": 286,
+          "anchor": "## ·波兰"
+        }
+      ],
+      "decision_note": "第 25 章「波兰」小节（源文 L284）。（来源：L284—L286；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-12.md"
+    },
+    {
+      "id": "ch25-section-13-term",
+      "label": "独立前，民族主义和艺术与工艺品的影响",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 独立前，民族主义和艺术与工艺品的影响",
+          "line_start": 290,
+          "line_end": 292,
+          "anchor": "## 独立前，民族主义和艺术与工艺品的影响"
+        }
+      ],
+      "decision_note": "第 25 章「独立前，民族主义和艺术与工艺品的影响」小节（源文 L290）。（来源：L290—L292；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-13.md"
+    },
+    {
+      "id": "ch25-section-14-term",
+      "label": "克拉科夫学校和对民族风格持续追求",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 克拉科夫学校和对民族风格持续追求",
+          "line_start": 312,
+          "line_end": 314,
+          "anchor": "## 克拉科夫学校和对民族风格持续追求"
+        }
+      ],
+      "decision_note": "第 25 章「克拉科夫学校和对民族风格持续追求」小节（源文 L312）。（来源：L312—L314；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-14.md"
+    },
+    {
+      "id": "ch25-section-15-term",
+      "label": "前卫的功能主义设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 前卫的功能主义设计",
+          "line_start": 336,
+          "line_end": 338,
+          "anchor": "## 前卫的功能主义设计"
+        }
+      ],
+      "decision_note": "第 25 章「前卫的功能主义设计」小节（源文 L336）。（来源：L336—L338；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-15.md"
+    },
+    {
+      "id": "ch25-section-16-term",
+      "label": "被忽视的工业设计专业",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 被忽视的工业设计专业",
+          "line_start": 365,
+          "line_end": 367,
+          "anchor": "## 被忽视的工业设计专业"
+        }
+      ],
+      "decision_note": "第 25 章「被忽视的工业设计专业」小节（源文 L365）。（来源：L365—L367；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-16.md"
+    },
+    {
+      "id": "ch25-section-17-term",
+      "label": "平面设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计",
+          "line_start": 373,
+          "line_end": 373,
+          "anchor": "## 平面设计"
+        }
+      ],
+      "decision_note": "第 25 章「平面设计」小节（源文 L373）。（来源：L373—L373；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-17.md"
+    },
+    {
+      "id": "ch25-section-18-term",
+      "label": "商业艺术和印刷术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 商业艺术和印刷术",
+          "line_start": 375,
+          "line_end": 377,
+          "anchor": "## 商业艺术和印刷术"
+        }
+      ],
+      "decision_note": "第 25 章「商业艺术和印刷术」小节（源文 L375）。（来源：L375—L377；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-18.md"
+    },
+    {
+      "id": "ch25-section-19-term",
+      "label": "奥地利",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·奥地利",
+          "line_start": 488,
+          "line_end": 490,
+          "anchor": "## ·奥地利"
+        }
+      ],
+      "decision_note": "第 25 章「奥地利」小节（源文 L488）。（来源：L488—L490；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-19.md"
+    },
+    {
+      "id": "ch25-section-20-term",
+      "label": "在维也纳建立社会主义文化",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 在维也纳建立社会主义文化",
+          "line_start": 496,
+          "line_end": 498,
+          "anchor": "## 在维也纳建立社会主义文化"
+        }
+      ],
+      "decision_note": "第 25 章「在维也纳建立社会主义文化」小节（源文 L496）。（来源：L496—L498；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-20.md"
+    },
+    {
+      "id": "ch25-section-21-term",
+      "label": "奥托·纽拉特的数据图像化",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 242 奥托·纽拉特的数据图像化",
+          "line_start": 504,
+          "line_end": 506,
+          "anchor": "## 242 奥托·纽拉特的数据图像化"
+        }
+      ],
+      "decision_note": "第 25 章「奥托·纽拉特的数据图像化」小节（源文 L504）。（来源：L504—L506；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-21.md"
+    },
+    {
+      "id": "ch25-section-22-term",
+      "label": "面向中产阶级的设计",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 面向中产阶级的设计",
+          "line_start": 527,
+          "line_end": 529,
+          "anchor": "## 面向中产阶级的设计"
+        }
+      ],
+      "decision_note": "第 25 章「面向中产阶级的设计」小节（源文 L527）。（来源：L527—L529；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-22.md"
+    },
+    {
+      "id": "ch25-section-23-term",
+      "label": "奥地利制造联盟",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥地利制造联盟",
+          "line_start": 551,
+          "line_end": 553,
+          "anchor": "## 奥地利制造联盟"
+        }
+      ],
+      "decision_note": "第 25 章「奥地利制造联盟」小节（源文 L551）。（来源：L551—L553；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-23.md"
+    },
+    {
+      "id": "ch25-section-24-term",
+      "label": "商业艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 商业艺术",
+          "line_start": 565,
+          "line_end": 567,
+          "anchor": "## 商业艺术"
+        }
+      ],
+      "decision_note": "第 25 章「商业艺术」小节（源文 L565）。（来源：L565—L567；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-24.md"
+    },
+    {
+      "id": "ch25-section-25-term",
+      "label": "匈牙利",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·匈牙利",
+          "line_start": 598,
+          "line_end": 600,
+          "anchor": "## ·匈牙利"
+        }
+      ],
+      "decision_note": "第 25 章「匈牙利」小节（源文 L598）。（来源：L598—L600；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-25.md"
+    },
+    {
+      "id": "ch25-section-26-term",
+      "label": "艺术和工业在奥匈帝国（双君主制）",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 艺术和工业在奥匈帝国（双君主制）",
+          "line_start": 602,
+          "line_end": 604,
+          "anchor": "## 艺术和工业在奥匈帝国（双君主制）"
+        }
+      ],
+      "decision_note": "第 25 章「艺术和工业在奥匈帝国（双君主制）」小节（源文 L602）。（来源：L602—L604；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-26.md"
+    },
+    {
+      "id": "ch25-section-27-term",
+      "label": "独立前的平面艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 独立前的平面艺术",
+          "line_start": 612,
+          "line_end": 614,
+          "anchor": "## 独立前的平面艺术"
+        }
+      ],
+      "decision_note": "第 25 章「独立前的平面艺术」小节（源文 L612）。（来源：L612—L614；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-27.md"
+    },
+    {
+      "id": "ch25-section-28-term",
+      "label": "在世界大战期间的应用艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 在世界大战期间的应用艺术",
+          "line_start": 618,
+          "line_end": 620,
+          "anchor": "## 在世界大战期间的应用艺术"
+        }
+      ],
+      "decision_note": "第 25 章「在世界大战期间的应用艺术」小节（源文 L618）。（来源：L618—L620；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-28.md"
+    },
+    {
+      "id": "ch25-section-29-term",
+      "label": "工业设计部门",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 工业设计部门",
+          "line_start": 636,
+          "line_end": 638,
+          "anchor": "## 工业设计部门"
+        }
+      ],
+      "decision_note": "第 25 章「工业设计部门」小节（源文 L636）。（来源：L636—L638；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-29.md"
+    },
+    {
+      "id": "ch25-section-30-term",
+      "label": "平面设计：先锋和商业",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 平面设计：先锋和商业",
+          "line_start": 648,
+          "line_end": 650,
+          "anchor": "## 平面设计：先锋和商业"
+        }
+      ],
+      "decision_note": "第 25 章「平面设计：先锋和商业」小节（源文 L648）。（来源：L648—L650；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-30.md"
+    },
+    {
+      "id": "ch25-section-31-term",
+      "label": "南斯拉夫",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## ·南斯拉夫",
+          "line_start": 680,
+          "line_end": 682,
+          "anchor": "## ·南斯拉夫"
+        }
+      ],
+      "decision_note": "第 25 章「南斯拉夫」小节（源文 L680）。（来源：L680—L682；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-31.md"
+    },
+    {
+      "id": "ch25-section-32-term",
+      "label": "1919年之前的商业和应用艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 1919年之前的商业和应用艺术",
+          "line_start": 686,
+          "line_end": 688,
+          "anchor": "## 1919年之前的商业和应用艺术"
+        }
+      ],
+      "decision_note": "第 25 章「1919年之前的商业和应用艺术」小节（源文 L686）。（来源：L686—L688；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-32.md"
+    },
+    {
+      "id": "ch25-section-33-term",
+      "label": "手工艺和设计的传统和现代主义",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 手工艺和设计的传统和现代主义",
+          "line_start": 707,
+          "line_end": 709,
+          "anchor": "## 手工艺和设计的传统和现代主义"
+        }
+      ],
+      "decision_note": "第 25 章「手工艺和设计的传统和现代主义」小节（源文 L707）。（来源：L707—L709；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-33.md"
+    },
+    {
+      "id": "ch25-section-34-term",
+      "label": "先锋艺术及其出版物",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 先锋艺术及其出版物",
+          "line_start": 729,
+          "line_end": 731,
+          "anchor": "## 先锋艺术及其出版物"
+        }
+      ],
+      "decision_note": "第 25 章「先锋艺术及其出版物」小节（源文 L729）。（来源：L729—L731；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-34.md"
+    },
+    {
+      "id": "ch25-section-35-term",
+      "label": "罗马尼亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 罗马尼亚",
+          "line_start": 754,
+          "line_end": 754,
+          "anchor": "## · 罗马尼亚"
+        }
+      ],
+      "decision_note": "第 25 章「罗马尼亚」小节（源文 L754）。（来源：L754—L754；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-35.md"
+    },
+    {
+      "id": "ch25-section-36-term",
+      "label": "前卫艺术",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 前卫艺术",
+          "line_start": 756,
+          "line_end": 758,
+          "anchor": "## 前卫艺术"
+        }
+      ],
+      "decision_note": "第 25 章「前卫艺术」小节（源文 L756）。（来源：L756—L758；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-36.md"
+    },
+    {
+      "id": "ch25-section-37-term",
+      "label": "爱沙尼亚和拉脱维亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## · 爱沙尼亚和拉脱维亚",
+          "line_start": 783,
+          "line_end": 785,
+          "anchor": "## · 爱沙尼亚和拉脱维亚"
+        }
+      ],
+      "decision_note": "第 25 章「爱沙尼亚和拉脱维亚」小节（源文 L783）。（来源：L783—L785；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-37.md"
+    },
+    {
+      "id": "ch25-section-38-term",
+      "label": "参考文献",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## · 参考文献",
+          "line_start": 819,
+          "line_end": 819,
+          "anchor": "## · 参考文献"
+        }
+      ],
+      "decision_note": "第 25 章「参考文献」小节（源文 L819）。（来源：L819—L819；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-38.md"
+    },
+    {
+      "id": "ch25-section-39-term",
+      "label": "文献综述",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 文献综述",
+          "line_start": 821,
+          "line_end": 823,
+          "anchor": "## 文献综述"
+        }
+      ],
+      "decision_note": "第 25 章「文献综述」小节（源文 L821）。（来源：L821—L823；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-39.md"
+    },
+    {
+      "id": "ch25-section-40-term",
+      "label": "著作",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作",
+          "line_start": 835,
+          "line_end": 835,
+          "anchor": "## 著作"
+        }
+      ],
+      "decision_note": "第 25 章「著作」小节（源文 L835）。（来源：L835—L835；字段 1 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-40.md"
+    },
+    {
+      "id": "ch25-section-41-term",
+      "label": "综合",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 综合",
+          "line_start": 837,
+          "line_end": 841,
+          "anchor": "## 综合"
+        }
+      ],
+      "decision_note": "第 25 章「综合」小节（源文 L837）。（来源：L837—L841；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-41.md"
+    },
+    {
+      "id": "ch25-section-42-term",
+      "label": "捷克斯洛伐克",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 捷克斯洛伐克",
+          "line_start": 875,
+          "line_end": 879,
+          "anchor": "## 捷克斯洛伐克"
+        }
+      ],
+      "decision_note": "第 25 章「捷克斯洛伐克」小节（源文 L875）。（来源：L875—L879；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-42.md"
+    },
+    {
+      "id": "ch25-section-43-term",
+      "label": "波兰",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 波兰",
+          "line_start": 1034,
+          "line_end": 1036,
+          "anchor": "## 波兰"
+        }
+      ],
+      "decision_note": "第 25 章「波兰」小节（源文 L1034）。（来源：L1034—L1036；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-43.md"
+    },
+    {
+      "id": "ch25-section-44-term",
+      "label": "奥地利",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 奥地利",
+          "line_start": 1057,
+          "line_end": 1059,
+          "anchor": "## 奥地利"
+        }
+      ],
+      "decision_note": "第 25 章「奥地利」小节（源文 L1057）。（来源：L1057—L1059；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-44.md"
+    },
+    {
+      "id": "ch25-section-45-term",
+      "label": "匈牙利",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 匈牙利",
+          "line_start": 1071,
+          "line_end": 1073,
+          "anchor": "## 匈牙利"
+        }
+      ],
+      "decision_note": "第 25 章「匈牙利」小节（源文 L1071）。（来源：L1071—L1073；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-45.md"
+    },
+    {
+      "id": "ch25-section-46-term",
+      "label": "南斯拉夫",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 南斯拉夫",
+          "line_start": 1086,
+          "line_end": 1088,
+          "anchor": "## 南斯拉夫"
+        }
+      ],
+      "decision_note": "第 25 章「南斯拉夫」小节（源文 L1086）。（来源：L1086—L1088；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-46.md"
+    },
+    {
+      "id": "ch25-section-47-term",
+      "label": "罗马尼亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 罗马尼亚",
+          "line_start": 1090,
+          "line_end": 1092,
+          "anchor": "## 罗马尼亚"
+        }
+      ],
+      "decision_note": "第 25 章「罗马尼亚」小节（源文 L1090）。（来源：L1090—L1092；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-47.md"
+    },
+    {
+      "id": "ch25-section-48-term",
+      "label": "爱沙尼亚",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 爱沙尼亚",
+          "line_start": 1094,
+          "line_end": 1096,
+          "anchor": "## 爱沙尼亚"
+        }
+      ],
+      "decision_note": "第 25 章「爱沙尼亚」小节（源文 L1094）。（来源：L1094—L1096；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-48.md"
+    },
+    {
+      "id": "ch25-section-49-term",
+      "label": "著作章节",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 著作章节",
+          "line_start": 1100,
+          "line_end": 1102,
+          "anchor": "## 著作章节"
+        }
+      ],
+      "decision_note": "第 25 章「著作章节」小节（源文 L1100）。（来源：L1100—L1102；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-49.md"
+    },
+    {
+      "id": "ch25-section-50-term",
+      "label": "论文",
+      "type_candidate": "term",
+      "status": "approved_for_drafting",
+      "field_candidates": [
+        "term_original",
+        "definition"
+      ],
+      "evidence": [
+        {
+          "section": "## 论文",
+          "line_start": 1110,
+          "line_end": 1112,
+          "anchor": "## 论文"
+        }
+      ],
+      "decision_note": "第 25 章「论文」小节（源文 L1110）。（来源：L1110—L1112；字段 2 条，均逐字回查源文。）",
+      "drafted_card": "knowledge/units/terms/ch25-section-50.md"
+    }
+  ]
+}

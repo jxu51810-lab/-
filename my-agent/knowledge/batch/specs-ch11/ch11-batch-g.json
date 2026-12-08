@@ -1,0 +1,1201 @@
+{
+  "batch": "ch11-g",
+  "cards": [
+    {
+      "slug": "viking-revival-style",
+      "candidate_id": "viking-revival-style-term",
+      "type": "term",
+      "title": "维京复兴风格（老北欧式／龙风格）",
+      "name_en": "Viking Revival, Old Nordic, or Dragon style",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L288",
+      "location": "第11章，`## · 斯堪的纳维亚`第二段",
+      "sentence_summary": "斯堪的纳维亚本土化历史主义风格；植根北欧浪漫主义文学，约 1850 年首次出现于装饰艺术。",
+      "description_zh": "虽然模仿了历史上的典范之作如哥特式、洛可可式和巴洛克式，斯堪的纳维亚仍然发展出了本土化的历史主义风格，被称作维京复兴风格、老北欧式或者龙风格（Viking Revival, Old Nordic, or Dragon style）。这种风格植根于北欧浪漫主义文学，大约在 1850 年首次出现在装饰艺术领域；对早期维京时期装饰物的兴趣最早出现在丹麦，此类主题出现于瓷器以及金匠们的作品上，到 19 世纪 70 年代这种风格在瑞典和挪威落地生根。[S1，L288]",
+      "description_en": "The Viking Revival (Old Nordic / Dragon style), Scandinavia's localised historicism rooted in Nordic Romantic literature, first appearing in the decorative arts around 1850.",
+      "source_context": "斯堪的纳维亚段的风格主轴；芬兰另有卡雷利亚风格。",
+      "gaps": "源文未给其代表作品清单与衰落期。",
+      "confidence": "medium",
+      "relations_note": "与 1888 北欧博览会主场馆（铁玻璃＋老北欧风格融合）在文字中互指；不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Viking Revival, Old Nordic, or Dragon style",
+          "span": "L288",
+          "claim": "源文给出三种英文称谓。",
+          "scope": "entity_identity_only",
+          "quote": "被称作维京复兴风格、老北欧式或者龙风格（Viking Revival, Old Nordic, or Dragon style）"
+        },
+        {
+          "name": "definition",
+          "value": "斯堪的纳维亚本土化的历史主义风格；模仿哥特式、洛可可式和巴洛克式典范但发展出本土形式",
+          "span": "L288",
+          "claim": "源文给出定义。",
+          "scope": "source_claim",
+          "quote": "斯堪的纳维亚仍然发展出了本土化的历史主义风格"
+        },
+        {
+          "name": "historical_context",
+          "value": "植根于北欧浪漫主义文学，约 1850 年首次出现在装饰艺术领域；兴趣最早出现于丹麦，19 世纪 70 年代在瑞典和挪威落地生根",
+          "span": "L288",
+          "claim": "源文给出其时空脉络。",
+          "scope": "source_claim",
+          "quote": "这种风格植根于北欧浪漫主义文学"
+        },
+        {
+          "name": "examples",
+          "value": "瓷器以及金匠们作品上的早期维京装饰主题",
+          "span": "L288",
+          "claim": "源文给出载体。",
+          "scope": "source_claim",
+          "quote": "此类主题出现于瓷器以及金匠们的作品上"
+        }
+      ]
+    },
+    {
+      "slug": "karelia-style",
+      "candidate_id": "karelia-style-term",
+      "type": "term",
+      "title": "卡雷利亚风格",
+      "name_en": "Karelia",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L288",
+      "location": "第11章，`## · 斯堪的纳维亚`第二段",
+      "sentence_summary": "芬兰的本土化历史主义风格；以芬兰东部卡雷利亚的广阔荒野得名，图案取自卡雷利亚文化的古老风格模式。",
+      "description_zh": "芬兰所发生的变化被称作卡雷利亚风格（Karelia），以芬兰东部卡雷利亚的广阔荒野而得名；它的图案以在卡雷利亚 文化中发现的古老的风格模式为基础。[S1，L288]（「卡雷利亚 文化」版面空格照录。）",
+      "description_en": "Karelia, the Finnish counterpart of the Viking Revival, named for the vast wilderness of eastern Finland and based on ancient patterns found in Karelian culture.",
+      "source_context": "与维京复兴风格并列的芬兰分支。",
+      "gaps": "源文未给其年代范围与代表作品。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "term_original",
+          "value": "Karelia",
+          "span": "L288",
+          "claim": "源文给出原词。",
+          "scope": "entity_identity_only",
+          "quote": "被称作卡雷利亚风格（Karelia）"
+        },
+        {
+          "name": "definition",
+          "value": "芬兰的本土化历史主义风格；以芬兰东部卡雷利亚的广阔荒野得名",
+          "span": "L288",
+          "claim": "源文给出定义与得名。",
+          "scope": "source_claim",
+          "quote": "芬兰所发生的变化被称作卡雷利亚风格（Karelia），以芬兰东部卡雷利亚的广阔荒野而得名"
+        },
+        {
+          "name": "characteristics",
+          "value": "图案以在卡雷利亚文化中发现的古老的风格模式为基础",
+          "span": "L288",
+          "claim": "源文给出图案来源（版面空格照录）。",
+          "scope": "source_claim",
+          "quote": "它的图案以在卡雷利亚 文化中发现的古老的风格模式为基础"
+        }
+      ]
+    },
+    {
+      "slug": "kensavik-carved-pine-chair-1900",
+      "candidate_id": "kensavik-pine-chair-1900-work",
+      "type": "work",
+      "title": "维京或龙风格雕绘松木椅",
+      "name_en": "Carved pine chair in Viking or Dragon style, 1900",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L294",
+      "location": "第11章，图 11.12 图注",
+      "sentence_summary": "拉斯·肯萨维可 1900 年（挪威）维京或龙风格雕绘松木椅（图 11.12）。",
+      "description_zh": "图 11.12 图注：「拉斯·肯萨维可，维京或龙风格雕绘松木椅，挪威，1900 年。」版权信息：Victoria and Albert Museum, London。[S1，L294]",
+      "description_en": "A carved pine chair in Viking or Dragon style by Lars Kensavik, Norway, 1900 (fig. 11.12).",
+      "source_context": "维京复兴风格的图证。",
+      "gaps": "信息仅来自图注：制作者「拉斯·肯萨维可」未立卡（生平未给）；无尺寸与馆藏号。",
+      "confidence": "low",
+      "relations_note": "制作者语义归关系层（人物未立卡，端点缺失）。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "维京或龙风格雕绘松木椅",
+          "span": "L294",
+          "claim": "图注给出器名。",
+          "scope": "entity_identity_only",
+          "quote": "维京或龙风格雕绘松木椅，挪威，1900 年"
+        },
+        {
+          "name": "year",
+          "value": "1900 年",
+          "span": "L294",
+          "claim": "图注给出年代。",
+          "scope": "basic_fact",
+          "quote": "维京或龙风格雕绘松木椅，挪威，1900 年"
+        },
+        {
+          "name": "material_medium",
+          "value": "松木（雕绘）",
+          "span": "L294",
+          "claim": "图注给出材料与工艺。",
+          "scope": "entity_identity_only",
+          "quote": "维京或龙风格雕绘松木椅"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "信息仅来自图注；制作者生平、尺寸与馆藏号未给",
+          "span": "L294",
+          "claim": "编辑对图注信息边界的登记。",
+          "scope": "source_claim",
+          "quote": "拉斯·肯萨维可，维京或龙风格雕绘松木椅"
+        }
+      ]
+    },
+    {
+      "slug": "nordic-industrial-agricultural-art-exhibition-1888",
+      "candidate_id": "nordic-exhibition-1888-event",
+      "type": "event",
+      "title": "北欧工业、农业和艺术博览会（1888）",
+      "name_en": "Nordic Industrial, Agricultural and Art Exhibition (1888)",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L298",
+      "location": "第11章，`## · 斯堪的纳维亚`第四段",
+      "sentence_summary": "1888 年哥本哈根世界性展览；厄若普设计主场馆融合铁玻璃与老北欧风格，展品仍大量运用历史性装饰。",
+      "description_zh": "面向所有斯堪的纳维亚国家的早期展览直到 1866 年才在斯德哥尔摩举办；其他展览随后举办，包括 1888 年在哥本哈根成功举办的世界性展览「北欧工业、农业和艺术博览会」（Nordic Industrial, Agricultural and Art Exhibition）。主场馆由丹麦设计师马丁·厄若普设计，将铁和玻璃这些更为现代的元素与老北欧风格融合在一起；也有独立的专为重工业提供的机器展馆。丹麦展出的工业产品包括铁和钢材质的手工工具、蒸汽机、建筑用半成品材料，以及农用铸铁机器；尽管此类物品的扩展意味着丹麦作为工业国家的强烈自我 意识，这些物品仍然大量运用了历史性装饰。[S1，L298]",
+      "description_en": "The 1888 Nordic Industrial, Agricultural and Art Exhibition in Copenhagen, its main hall by Martin Nyrop fusing iron and glass with Old Nordic style.",
+      "source_context": "斯堪的纳维亚段的核心展览；「造型与装饰如何融合」议题在水晶宫之后 40 年重演。",
+      "gaps": "源文未给展期与观展数据；「自我 意识」版面空格照录。",
+      "confidence": "medium",
+      "relations_note": "「厄若普设计主场馆」设计语义归关系层。",
+      "fields": [
+        {
+          "name": "event_original",
+          "value": "Nordic Industrial, Agricultural and Art Exhibition",
+          "span": "L298",
+          "claim": "源文给出英文原名。",
+          "scope": "entity_identity_only",
+          "quote": "“北欧工业、农业和艺术博览会”（Nordic Industrial, Agricultural and Art Exhibition）"
+        },
+        {
+          "name": "date",
+          "value": "1888 年",
+          "span": "L298",
+          "claim": "源文给出年份。",
+          "scope": "basic_fact",
+          "quote": "包括1888年在哥本哈根成功举办的世界性展览"
+        },
+        {
+          "name": "location",
+          "value": "哥本哈根",
+          "span": "L298",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "1888年在哥本哈根成功举办"
+        },
+        {
+          "name": "associated_works",
+          "value": "马丁·厄若普设计的主场馆（铁和玻璃与老北欧风格融合）；独立的重工业机器展馆",
+          "span": "L298",
+          "claim": "源文给出场馆。",
+          "scope": "source_claim",
+          "quote": "这次博览会的主场馆是由丹麦设计师马丁·厄若普（Martin Nyrop, 1849—1921年）设计"
+        },
+        {
+          "name": "academic_significance",
+          "value": "源文指出：水晶宫展览超过 40 年之后，「造型和装饰如何才能成功地融合在一起」的议题在此重演；展品仍大量运用历史性装饰",
+          "span": "L298",
+          "claim": "源文的诊断性判断（版面空格照录）。",
+          "scope": "interpretive_claim",
+          "quote": "这些物品仍然大量运用了历史性装饰，在水晶宫展览超过40年之后，提出了同样的关于造型和装饰如何才能成功地融合在一起的议题"
+        }
+      ]
+    },
+    {
+      "slug": "martin-nyrop",
+      "candidate_id": "martin-nyrop-person",
+      "type": "person",
+      "title": "马丁·厄若普",
+      "name_en": "Martin Nyrop",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L298",
+      "location": "第11章，`## · 斯堪的纳维亚`第四段",
+      "sentence_summary": "丹麦设计师；1888 年北欧博览会主场馆设计者，将铁和玻璃与现代元素同老北欧风格融合。",
+      "description_zh": "1888 年北欧工业、农业和艺术博览会的主场馆由丹麦设计师马丁·厄若普（Martin Nyrop, 1849—1921年）设计，将铁和玻璃这些更为现代的元素与老北欧风格融合在一起。[S1，L298]",
+      "description_en": "Martin Nyrop, Danish designer of the main hall at the 1888 Nordic Exhibition, fusing iron and glass with Old Nordic style.",
+      "source_context": "斯堪的纳维亚段的设计人物。",
+      "gaps": "源文未给其其他作品（哥本哈根市政厅等未提）。",
+      "confidence": "medium",
+      "relations_note": "设计语义归关系层。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "丹麦设计师",
+          "span": "L298",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "由丹麦设计师马丁·厄若普（Martin Nyrop, 1849—1921年）设计"
+        },
+        {
+          "name": "birth_death",
+          "value": "1849—1921 年",
+          "span": "L298",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "马丁·厄若普（Martin Nyrop, 1849—1921年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "设计 1888 年北欧博览会主场馆：铁和玻璃等现代元素与老北欧风格融合",
+          "span": "L298",
+          "claim": "源文给出其唯一被点名作品。",
+          "scope": "source_claim",
+          "quote": "将铁和玻璃这些更为现代的元素与老北欧风格融合在一起"
+        }
+      ]
+    },
+    {
+      "slug": "malling-hansen",
+      "candidate_id": "malling-hansen-person",
+      "type": "person",
+      "title": "马林·汉森",
+      "name_en": "H. J. R. Malling-Hansen",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L300",
+      "location": "第11章，`## · 斯堪的纳维亚`第五段",
+      "sentence_summary": "牧师；开发「写作球」（Skrivekugle），通常被认为是最早的打字机。",
+      "description_zh": "在哥本哈根及海外广受注意的丹麦产品是「写作球」（Skrivekugle），由一位名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年）开发，通常被认为是最早的打字机。[S1，L300]",
+      "description_en": "H. J. R. Malling-Hansen, a pastor whose Skrivekugle (writing ball) is usually regarded as the first typewriter.",
+      "source_context": "丹麦「办公室机器」案例。",
+      "gaps": "源文未给其神职地点。",
+      "confidence": "medium",
+      "relations_note": "开发语义归关系层。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "牧师；写作球开发者",
+          "span": "L300",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "由一位名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年）开发"
+        },
+        {
+          "name": "birth_death",
+          "value": "1835—1890 年",
+          "span": "L300",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年）"
+        },
+        {
+          "name": "major_contributions",
+          "value": "开发「写作球」（Skrivekugle），通常被认为是最早的打字机",
+          "span": "L300",
+          "claim": "源文给出其发明。",
+          "scope": "source_claim",
+          "quote": "通常被认为是最早的打字机"
+        }
+      ]
+    },
+    {
+      "slug": "skrivekugle",
+      "candidate_id": "skrivekugle-work",
+      "type": "work",
+      "title": "写作球",
+      "name_en": "Skrivekugle (Writing Ball)",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L300、L311",
+      "location": "第11章，`## · 斯堪的纳维亚`第五段及图 11.13 图注",
+      "sentence_summary": "最早版本始于 1870 年的打字机；黄铜制造、凸起字体机械插入杆，广泛出口，用到 1910 年。",
+      "description_zh": "写作球的最早版本始于 1870 年，之后出现了一些其他的样式（图 11.13）。最初它是为了给失聪和失明的人用的，实际上则作为一件适用于所有人的办公室机器而广泛出口。它与精确测量工具相类似，是用黄铜制造的，包含一堆有着凸起式字体的机械式插入杆，在注入墨水并按压时能在纸上打印出文字。尽管在设计上多少有些不同的美国模型更便宜且优于它，但写作球直到 1910 年时仍在一些欧洲办公室中被使用。[S1，L300]",
+      "description_en": "The Writing Ball, first version 1870, a brass instrument with projecting-type rods, widely exported and in European offices until about 1910.",
+      "source_context": "斯堪的纳维亚「以技术-逻辑模式」的代表作。",
+      "gaps": "图注 L308/L311 之间有意大利文书影行「Machine à écrire danoise.」；「美国模型」未指明。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "Skrivekugle（写作球）",
+          "span": "L300",
+          "claim": "源文给出原名与中译。",
+          "scope": "entity_identity_only",
+          "quote": "“写作球”（Skrivekugle）"
+        },
+        {
+          "name": "year",
+          "value": "最早版本始于 1870 年",
+          "span": "L300",
+          "claim": "源文给出年代。",
+          "scope": "basic_fact",
+          "quote": "该产品的最早版本始于1870年"
+        },
+        {
+          "name": "format",
+          "value": "打字机（通常被认为是最早的）",
+          "span": "L300",
+          "claim": "源文给出类型定位。",
+          "scope": "source_claim",
+          "quote": "通常被认为是最早的打字机"
+        },
+        {
+          "name": "technical_specification",
+          "value": "用黄铜制造；包含一堆有着凸起式字体的机械式插入杆，注入墨水并按压时能在纸上打印出文字",
+          "span": "L300",
+          "claim": "源文给出构造。",
+          "scope": "source_claim",
+          "quote": "是用黄铜制造的，包含一堆有着凸起式字体的机械式插入杆"
+        },
+        {
+          "name": "critiques",
+          "value": "美国模型（设计上多少有些不同）更便宜且优于它；但写作球直到 1910 年仍在欧洲办公室使用",
+          "span": "L300",
+          "claim": "源文给出竞争评价。",
+          "scope": "source_claim",
+          "quote": "但写作球直到1910年时仍然在一些欧洲办公室中被使用"
+        }
+      ]
+    },
+    {
+      "slug": "hagafors-chair-factory",
+      "candidate_id": "hagafors-chair-factory-institution",
+      "type": "institution",
+      "title": "哈格夫斯制椅厂",
+      "name_en": "Hagafors Chair Factory",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L314",
+      "location": "第11章，`## · 斯堪的纳维亚`第八段",
+      "sentence_summary": "被一些人认为是瑞典最古老的制椅厂；以温莎椅为基础生产伯奇伍德纺锤背椅，但该椅实际由奈舍制椅厂生产。",
+      "description_zh": "被一些人认为是瑞典此类工厂中最古老的哈格夫斯制椅厂（Hagafors Chair Factory），开始以在英格兰和美国受欢迎的温莎椅为基础生产伯奇伍德纺锤背椅（birchwood spindle-back chair），但它实际上是由后来成为斯堪的纳维亚最大的纺锤背椅生产商奈舍制椅厂（Nässjö Chair Factory）生产的。[S1，L314]",
+      "description_en": "Hagafors Chair Factory, by some accounts Sweden's oldest chair factory, began spindle-back production on the Windsor model — though the chair was actually made by Nässjö.",
+      "source_context": "瑞典机器制椅业的两厂之一；「被一些人认为」的归属两说由源文自己澄清。",
+      "gaps": "源文未给两厂创办年份。",
+      "confidence": "medium",
+      "relations_note": "与 nassjo-chair-factory 为同产品两说，两卡并列保留。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "哈格夫斯制椅厂（Hagafors Chair Factory）",
+          "span": "L314",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "哈格夫斯制椅厂（Hagafors Chair Factory）"
+        },
+        {
+          "name": "functions",
+          "value": "以温莎椅为基础生产伯奇伍德纺锤背椅（birchwood spindle-back chair）",
+          "span": "L314",
+          "claim": "源文给出其产品。",
+          "scope": "source_claim",
+          "quote": "开始以在英格兰和美国受欢迎的温莎椅为基础生产伯奇伍德纺锤背椅"
+        },
+        {
+          "name": "research_boundary",
+          "value": "「被一些人认为是瑞典此类工厂中最古老」为源文转述的两说之一；该椅实际由奈舍制椅厂生产（源文自澄清）",
+          "span": "L314",
+          "claim": "编辑对两说的登记。",
+          "scope": "source_claim",
+          "quote": "被一些人认为是瑞典此类工厂中最古老的哈格夫斯制椅厂（Hagafors Chair Factory）"
+        }
+      ]
+    },
+    {
+      "slug": "nassjo-chair-factory",
+      "candidate_id": "nassjo-chair-factory-institution",
+      "type": "institution",
+      "title": "奈舍制椅厂",
+      "name_en": "Nässjö Chair Factory",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L314、L316",
+      "location": "第11章，`## · 斯堪的纳维亚`第八至九段",
+      "sentence_summary": "后来成为斯堪的纳维亚最大的纺锤背椅生产商；产品先出口挪威丹麦，20 世纪中叶以「爱贝克斯椅」出口英国。",
+      "description_zh": "（伯奇伍德纺锤背椅）实际上是由后来成为斯堪的纳维亚最大的纺锤背椅生产商奈舍制椅厂（Nässjö Chair Factory）生产的。这些椅子首先出口到挪威和丹麦，在 20 世纪中叶，奈舍的产品以爱贝克斯椅（Ibex Chair）为名出口到了英国。[S1，L314]",
+      "description_en": "Nässjö Chair Factory, Scandinavia's largest spindle-back producer, exporting first to Norway and Denmark and later to Britain as the Ibex Chair.",
+      "source_context": "瑞典机器制椅业主力。",
+      "gaps": "源文未给其创办年份。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "奈舍制椅厂（Nässjö Chair Factory）",
+          "span": "L314",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "奈舍制椅厂（Nässjö Chair Factory）生产的"
+        },
+        {
+          "name": "products",
+          "value": "伯奇伍德纺锤背椅；20 世纪中叶以爱贝克斯椅（Ibex Chair）为名出口英国",
+          "span": "L314",
+          "claim": "源文给出其产品与出口名。",
+          "scope": "source_claim",
+          "quote": "奈舍的产品以爱贝克斯椅（Ibex Chair）为名出口到了英国"
+        },
+        {
+          "name": "academic_significance",
+          "value": "后来成为斯堪的纳维亚最大的纺锤背椅生产商；其鞍形座位纺锤背椅因简洁形式成为后来斯堪的纳维亚家具的原型",
+          "span": "L316",
+          "claim": "源文给出其行业地位。",
+          "scope": "source_claim",
+          "quote": "有着鞍形座位的纺锤背椅因为简洁的形式成为后来斯堪的纳维亚家具的原型"
+        }
+      ]
+    },
+    {
+      "slug": "fritz-hansen-company",
+      "candidate_id": "fritz-hansen-company-institution",
+      "type": "institution",
+      "title": "弗里茨·汉森公司",
+      "name_en": "Fritz Hansen & Co.",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L316",
+      "location": "第11章，`## · 斯堪的纳维亚`第九段",
+      "sentence_summary": "1872 年成立的丹麦家具工厂；优先采用批量化生产，与知名建筑师设计师建立广泛合作。",
+      "description_zh": "在优先采用批量化生产的很少几个丹麦家具工厂中有一家弗里茨·汉森的公司（Fritz Hansen & Co.），该公司成立于 1872 年。弗里茨·汉森公司与知名建筑师和设计师建立起了广泛的合作业务，最早期的家具款式中，与它们的瑞典同行的简洁性并行的是多种多样的普通椅子样式。[S1，L316]",
+      "description_en": "Fritz Hansen & Co., a Danish furniture factory founded in 1872, among the few to prioritise mass production and to collaborate widely with architects and designers.",
+      "source_context": "丹麦批量化家具代表（与 ch12 现代丹麦设计线衔接）。",
+      "gaps": "源文未给其早期合作者姓名。",
+      "confidence": "medium",
+      "relations_note": "「与建筑师设计师合作」为群体陈述，无可指端点，不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "弗里茨·汉森的公司（Fritz Hansen & Co.）",
+          "span": "L316",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "有一家弗里茨·汉森的公司（Fritz Hansen & Co.）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1872 年",
+          "span": "L316",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "该公司成立于1872年"
+        },
+        {
+          "name": "business_practice",
+          "value": "优先采用批量化生产（丹麦很少几个工厂之一）；与知名建筑师和设计师建立广泛的合作业务",
+          "span": "L316",
+          "claim": "源文给出其生产与合作方式。",
+          "scope": "source_claim",
+          "quote": "弗里茨·汉森公司与知名建筑师和设计师建立起了广泛的合作业务"
+        }
+      ]
+    },
+    {
+      "slug": "kosta",
+      "candidate_id": "kosta-institution",
+      "type": "institution",
+      "title": "科斯塔玻璃公司",
+      "name_en": "Kosta",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L318",
+      "location": "第11章，`## · 斯堪的纳维亚`第十段",
+      "sentence_summary": "1838 年起生产刻花玻璃的瑞典玻璃公司；几百名雇员的大公司，斯莫兰省玻璃产业群的代表。",
+      "description_zh": "早在 1838 年，瑞典玻璃公司科斯塔（Kosta）开始生产刻花玻璃，这种器型直到世纪末一直都占据着玻璃产品的主流；科斯塔是一家有着几百名雇员的大公司。在 19 世纪下半叶，70 家玻璃企业在瑞典成立，超过一半的公司是在该国东南部的斯莫兰省（Smaland）；他们以工业流程的方式生产模压 玻璃器，这满足了公众的日常需求。[S1，L318]",
+      "description_en": "Kosta, the Swedish glassworks cutting glass from 1838, a large firm of several hundred employees emblematic of Småland's glass cluster.",
+      "source_context": "斯堪的纳维亚玻璃工业的第一例。",
+      "gaps": "「模压 玻璃器」版面空格照录；「刻花玻璃器型」具体器种未给。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "科斯塔（Kosta）",
+          "span": "L318",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "瑞典玻璃公司科斯塔（Kosta）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1838 年起生产",
+          "span": "L318",
+          "claim": "源文给出起始年代。",
+          "scope": "basic_fact",
+          "quote": "早在1838年，瑞典玻璃公司科斯塔（Kosta）开始生产刻花玻璃"
+        },
+        {
+          "name": "products",
+          "value": "刻花玻璃（器型到世纪末占据主流）；工业流程的模压玻璃器",
+          "span": "L318",
+          "claim": "源文给出产品（版面空格照录）。",
+          "scope": "source_claim",
+          "quote": "开始生产刻花玻璃，这种器型直到世纪末一直都占据着玻璃产品的主流"
+        },
+        {
+          "name": "historical_context",
+          "value": "19 世纪下半叶瑞典成立 70 家玻璃企业、过半在斯莫兰省；通过向铜或铸铁范里吹气的工业化成型技术早在 19 世纪 20 年代已使用",
+          "span": "L318",
+          "claim": "源文给出行业背景。",
+          "scope": "source_claim",
+          "quote": "在19世纪下半叶，70家玻璃企业在瑞典成立"
+        }
+      ]
+    },
+    {
+      "slug": "reijmyre-glassworks",
+      "candidate_id": "reijmyre-glassworks-institution",
+      "type": "institution",
+      "title": "瑞米瑞玻璃厂",
+      "name_en": "Reijmyre Glassworks",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L318",
+      "location": "第11章，`## · 斯堪的纳维亚`第十段",
+      "sentence_summary": "瑞典的早期玻璃工厂之一（源文仅点名）。",
+      "description_zh": "其他早期的斯堪的纳维亚玻璃工厂有瑞典的瑞米瑞玻璃厂（Reijmyre Glassworks）和挪威的哈德兰玻璃厂（Hadeland Glassworks）。[S1，L318]",
+      "description_en": "Reijmyre Glassworks, one of the earlier Scandinavian glass factories named by the source.",
+      "source_context": "玻璃工厂清单点名条目。",
+      "gaps": "源文仅点名，无创办年份、地点与产品细节。",
+      "confidence": "low",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "瑞米瑞玻璃厂（Reijmyre Glassworks）",
+          "span": "L318",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "瑞典的瑞米瑞玻璃厂（Reijmyre Glassworks）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅以清单点名该厂：创办年份、地点与产品均未给",
+          "span": "L318",
+          "claim": "编辑对信息缺口的登记。",
+          "scope": "source_claim",
+          "quote": "其他早期的斯堪的纳维亚玻璃工厂有瑞典的瑞米瑞玻璃厂（Reijmyre Glassworks）"
+        }
+      ]
+    },
+    {
+      "slug": "hadeland-glassworks",
+      "candidate_id": "hadeland-glassworks-institution",
+      "type": "institution",
+      "title": "哈德兰玻璃厂",
+      "name_en": "Hadeland Glassworks",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L318",
+      "location": "第11章，`## · 斯堪的纳维亚`第十段",
+      "sentence_summary": "挪威的早期玻璃工厂之一（源文仅点名）。",
+      "description_zh": "其他早期的斯堪的纳维亚玻璃工厂有瑞典的瑞米瑞玻璃厂和挪威的哈德兰玻璃厂（Hadeland Glassworks）。[S1，L318]",
+      "description_en": "Hadeland Glassworks, Norway's early glass factory named by the source.",
+      "source_context": "玻璃工厂清单点名条目。",
+      "gaps": "源文仅点名，无创办年份、地点与产品细节。",
+      "confidence": "low",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "哈德兰玻璃厂（Hadeland Glassworks）",
+          "span": "L318",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "挪威的哈德兰玻璃厂（Hadeland Glassworks）"
+        },
+        {
+          "name": "research_boundary",
+          "value": "源文仅以清单点名该厂：创办年份、地点与产品均未给",
+          "span": "L318",
+          "claim": "编辑对信息缺口的登记。",
+          "scope": "source_claim",
+          "quote": "和挪威的哈德兰玻璃厂（Hadeland Glassworks）"
+        }
+      ]
+    },
+    {
+      "slug": "iittala",
+      "candidate_id": "iittala-institution",
+      "type": "institution",
+      "title": "李塔拉",
+      "name_en": "Iittala",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L318",
+      "location": "第11章，`## · 斯堪的纳维亚`第十段",
+      "sentence_summary": "1881 年成立的芬兰玻璃公司；建立起强大声誉并延续至今。",
+      "description_zh": "在 19 世纪后期，成立于 1881 年的芬兰公司李塔拉（Iittala）建立起强大的声誉，一直到现在。[S1，L318]",
+      "description_en": "Iittala, the Finnish glass company founded in 1881, whose strong reputation endures to the present.",
+      "source_context": "芬兰玻璃工业代表。",
+      "gaps": "源文未给其产品与地点。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "李塔拉（Iittala）",
+          "span": "L318",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "成立于1881年的芬兰公司李塔拉（Iittala）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1881 年",
+          "span": "L318",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "成立于1881年的芬兰公司李塔拉（Iittala）"
+        },
+        {
+          "name": "academic_significance",
+          "value": "建立起强大的声誉，一直到现在",
+          "span": "L318",
+          "claim": "源文给出其声誉评价。",
+          "scope": "source_claim",
+          "quote": "建立起强大的声誉，一直到现在"
+        }
+      ]
+    },
+    {
+      "slug": "orrefors",
+      "candidate_id": "orrefors-institution",
+      "type": "institution",
+      "title": "欧瑞诗",
+      "name_en": "Orrefors",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L318",
+      "location": "第11章，`## · 斯堪的纳维亚`第十段",
+      "sentence_summary": "1898 年成立的瑞典玻璃公司；最终成为该国玻璃工厂中的主导企业。",
+      "description_zh": "最终成为该国玻璃工厂中主导企业的瑞典公司欧瑞诗（Orrefors）成立于 1898 年。[S1，L318]",
+      "description_en": "Orrefors, founded 1898, eventually the dominant Swedish glassworks.",
+      "source_context": "瑞典玻璃工业的后期主导者。",
+      "gaps": "源文未给其产品细节。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "欧瑞诗（Orrefors）",
+          "span": "L318",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "瑞典公司欧瑞诗（Orrefors）成立于1898年"
+        },
+        {
+          "name": "founding_year",
+          "value": "1898 年",
+          "span": "L318",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "瑞典公司欧瑞诗（Orrefors）成立于1898年"
+        },
+        {
+          "name": "academic_significance",
+          "value": "最终成为该国（瑞典）玻璃工厂中主导企业",
+          "span": "L318",
+          "claim": "源文给出其地位。",
+          "scope": "source_claim",
+          "quote": "最终成为该国玻璃工厂中主导企业的瑞典公司欧瑞诗（Orrefors）"
+        }
+      ]
+    },
+    {
+      "slug": "rorstrand",
+      "candidate_id": "rorstrand-institution",
+      "type": "institution",
+      "title": "罗斯兰厂",
+      "name_en": "Rörstrand",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L320",
+      "location": "第11章，`## · 斯堪的纳维亚`第十一段",
+      "sentence_summary": "1726 年成立于斯德哥尔摩附近的早期瓷器厂；与塞夫勒、梅森竞争，并与古斯塔夫斯贝尔在 1860—1900 年快速发展。",
+      "description_zh": "斯堪的纳维亚的早期瓷器厂罗斯兰厂（Rörstrand）1726 年在斯德哥尔摩附近成立，皇家瓷器厂 1775 年成立于哥本哈根，它们是更广为人知的制造商法国的塞夫勒（Sèvres）和德国的梅森（Meissen）的竞争对手。古斯塔夫斯贝尔公司与罗斯兰公司一起，在 1860 年至 1900 年间获得快速发展。[S1，L320]",
+      "description_en": "Rörstrand, an early porcelain works founded near Stockholm in 1726, rival to Sèvres and Meissen.",
+      "source_context": "斯堪的纳维亚瓷器工业的起点。",
+      "gaps": "源文未给其产品细节。",
+      "confidence": "medium",
+      "relations_note": "阿拉比为其芬兰子公司（子公司语义，见 arabia-porcelain-factory 卡）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "罗斯兰厂（Rörstrand）",
+          "span": "L320",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "早期瓷器厂罗斯兰厂（Rörstrand）1726年在斯德哥尔摩附近成立"
+        },
+        {
+          "name": "founding_year",
+          "value": "1726 年",
+          "span": "L320",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "罗斯兰厂（Rörstrand）1726年在斯德哥尔摩附近成立"
+        },
+        {
+          "name": "location",
+          "value": "斯德哥尔摩附近",
+          "span": "L320",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "1726年在斯德哥尔摩附近成立"
+        },
+        {
+          "name": "academic_significance",
+          "value": "与塞夫勒、梅森竞争；1860—1900 年间与古斯塔夫斯贝尔一起获得快速发展",
+          "span": "L320",
+          "claim": "源文给出其竞争与成长。",
+          "scope": "source_claim",
+          "quote": "它们是更广为人知的制造商法国的塞夫勒（Sèvres）和德国的梅森（Meissen）的竞争对手"
+        }
+      ]
+    },
+    {
+      "slug": "royal-porcelain-factory-copenhagen",
+      "candidate_id": "royal-porcelain-copenhagen-institution",
+      "type": "institution",
+      "title": "皇家瓷器厂（哥本哈根）",
+      "name_en": "Den Kongelige Porcelaensfabrik",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L320",
+      "location": "第11章，`## · 斯堪的纳维亚`第十一段",
+      "sentence_summary": "1775 年成立于哥本哈根的早期瓷器厂；与塞夫勒、梅森竞争。",
+      "description_zh": "皇家瓷器厂（Den Kongelige Porcelaensfabrik）1775 年成立于哥本哈根，与罗斯兰厂同为塞夫勒和梅森的竞争对手。[S1，L320]",
+      "description_en": "Den Kongelige Porcelaensfabrik, founded in Copenhagen in 1775, a rival to Sèvres and Meissen.",
+      "source_context": "丹麦瓷器工业起点。",
+      "gaps": "源文未给其产品细节。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "皇家瓷器厂（Den Kongelige Porcelaensfabrik）",
+          "span": "L320",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "皇家瓷器厂（Den Kongelige Porcelaensfabrik）1775年成立于哥本哈根"
+        },
+        {
+          "name": "founding_year",
+          "value": "1775 年",
+          "span": "L320",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "1775年成立于哥本哈根"
+        },
+        {
+          "name": "location",
+          "value": "哥本哈根",
+          "span": "L320",
+          "claim": "源文给出地点。",
+          "scope": "basic_fact",
+          "quote": "1775年成立于哥本哈根"
+        }
+      ]
+    },
+    {
+      "slug": "gustavsberg-porcelain-factory",
+      "candidate_id": "gustavsberg-porcelain-institution",
+      "type": "institution",
+      "title": "古斯塔夫斯贝尔瓷器厂",
+      "name_en": "Gustavsberg Porcelain Factory",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L320",
+      "location": "第11章，`## · 斯堪的纳维亚`第十一段",
+      "sentence_summary": "19 世纪远超创办期的著名陶瓷厂；1860—1900 年快速发展，900~1,000 名雇员，瑞典最大工业企业之一。",
+      "description_zh": "19 世纪远远超过其创办时期的著名陶瓷厂有瑞典的古斯塔夫斯贝尔瓷器厂（Gustavsberg Porcelain Factory）和 1853 年成立于丹麦的宾-格兰达公司。古斯塔夫斯贝尔公司与罗斯兰公司一起，在 1860 年至 1900 年间获得快速发展，它拥有 900~1,000 名雇员，是瑞典最大的工业企业之一。[S1，L320]",
+      "description_en": "Gustavsberg Porcelain Factory, which far outgrew its founding era, expanding 1860–1900 with 900–1,000 employees into one of Sweden's largest industrial firms.",
+      "source_context": "瑞典瓷器工业主力。",
+      "gaps": "创办年份源文未给（只说「19 世纪远远超过其创办时期」）。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "古斯塔夫斯贝尔瓷器厂（Gustavsberg Porcelain Factory）",
+          "span": "L320",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "瑞典的古斯塔夫斯贝尔瓷器厂（Gustavsberg Porcelain Factory）"
+        },
+        {
+          "name": "functions",
+          "value": "陶瓷/瓷器生产",
+          "span": "L320",
+          "claim": "源文给出类型。",
+          "scope": "basic_fact",
+          "quote": "著名陶瓷厂有瑞典的古斯塔夫斯贝尔瓷器厂"
+        },
+        {
+          "name": "academic_significance",
+          "value": "1860—1900 年间与罗斯兰一起快速发展；拥有 900~1,000 名雇员，是瑞典最大的工业企业之一",
+          "span": "L320",
+          "claim": "源文给出其规模。",
+          "scope": "source_claim",
+          "quote": "它拥有900~1,000名雇员，是瑞典最大的工业企业之一"
+        }
+      ]
+    },
+    {
+      "slug": "bing-grondahl",
+      "candidate_id": "bing-grondahl-institution",
+      "type": "institution",
+      "title": "宾-格兰达公司",
+      "name_en": "Bing & Grøndahl",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L320",
+      "location": "第11章，`## · 斯堪的纳维亚`第十一段",
+      "sentence_summary": "1853 年成立于丹麦的著名陶瓷厂。",
+      "description_zh": "19 世纪远远超过其创办时期的著名陶瓷厂有……1853 年成立于丹麦的宾-格兰达公司（Bing & Grøndahl）。[S1，L320]",
+      "description_en": "Bing & Grøndahl, the Danish ceramics firm founded in 1853.",
+      "source_context": "与古斯塔夫斯贝尔并列。",
+      "gaps": "源文未给其产品与规模。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "宾-格兰达公司（Bing & Grøndahl）",
+          "span": "L320",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "1853年成立于丹麦的宾-格兰达公司（Bing & Grøndahl）"
+        },
+        {
+          "name": "founding_year",
+          "value": "1853 年",
+          "span": "L320",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "1853年成立于丹麦的宾-格兰达公司"
+        },
+        {
+          "name": "functions",
+          "value": "陶瓷生产（丹麦）",
+          "span": "L320",
+          "claim": "源文给出类型。",
+          "scope": "basic_fact",
+          "quote": "著名陶瓷厂"
+        }
+      ]
+    },
+    {
+      "slug": "arabia-porcelain-factory",
+      "candidate_id": "arabia-porcelain-institution",
+      "type": "institution",
+      "title": "阿拉比瓷器厂",
+      "name_en": "Arabia",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L320",
+      "location": "第11章，`## · 斯堪的纳维亚`第十一段",
+      "sentence_summary": "1874 年成立的罗斯兰子公司；最初为俄罗斯市场前哨，后创 own 特色（强烈颜色装饰花瓶系列）。",
+      "description_zh": "在芬兰，作为罗斯兰子公司的阿拉比瓷器厂（Arabia）于 1874 年成立。最初是作为俄罗斯市场的前哨，但阿拉比瓷器厂最终创造了自己的特色，其例证就是比如在 19 世纪 80 年代和 20 世纪初期这段时间里系列化生产的有着强烈颜色的装饰花瓶（图 11.14）。[S1，L320]",
+      "description_en": "Arabia, Rörstrand's Finnish subsidiary founded in 1874 as a Russian-market outpost, later developing its own identity with strongly coloured decorative vases.",
+      "source_context": "芬兰陶瓷工业代表。",
+      "gaps": "「强烈颜色的装饰花瓶」仅以图 11.14 为证。",
+      "confidence": "medium",
+      "relations_note": "母公司 rorstrand（子公司语义归关系层）。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "阿拉比瓷器厂（Arabia）",
+          "span": "L320",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "阿拉比瓷器厂（Arabia）于1874年成立"
+        },
+        {
+          "name": "founding_year",
+          "value": "1874 年",
+          "span": "L320",
+          "claim": "源文给出成立年份。",
+          "scope": "basic_fact",
+          "quote": "阿拉比瓷器厂（Arabia）于1874年成立"
+        },
+        {
+          "name": "historical_context",
+          "value": "作为罗斯兰子公司成立；最初是俄罗斯市场的前哨，最终创造了自己的特色",
+          "span": "L320",
+          "claim": "源文给出其定位转变。",
+          "scope": "source_claim",
+          "quote": "最初是作为俄罗斯市场的前哨，但阿拉比瓷器厂最终创造了自己的特色"
+        },
+        {
+          "name": "products",
+          "value": "19 世纪 80 年代和 20 世纪初期系列化生产的有着强烈颜色的装饰花瓶",
+          "span": "L320",
+          "claim": "源文给出其特色产品。",
+          "scope": "source_claim",
+          "quote": "系列化生产的有着强烈颜色的装饰花瓶（图11.14）"
+        }
+      ]
+    },
+    {
+      "slug": "arabia-decorative-vase-1902",
+      "candidate_id": "arabia-vase-1902-work",
+      "type": "work",
+      "title": "阿拉比陶花瓶",
+      "name_en": "Arabia ceramic flower vase, Helsinki, 1902",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L328",
+      "location": "第11章，图 11.14 图注",
+      "sentence_summary": "阿拉比 1902 年（赫尔辛基）陶花瓶（图 11.14）。",
+      "description_zh": "图 11.14 图注：「阿拉比陶瓷，陶花瓶，赫尔辛基，1902 年。」版权信息：Victoria and Albert Museum, London。[S1，L328]",
+      "description_en": "An Arabia ceramic flower vase of 1902 (Helsinki), illustrated as figure 11.14.",
+      "source_context": "阿拉比「强烈颜色装饰花瓶」的图证。",
+      "gaps": "信息仅来自图注；无尺寸与馆藏号。",
+      "confidence": "low",
+      "relations_note": "生产者 arabia-porcelain-factory 在文字中互指；生产语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "陶花瓶",
+          "span": "L328",
+          "claim": "图注给出器名。",
+          "scope": "entity_identity_only",
+          "quote": "陶花瓶，赫尔辛基，1902 年"
+        },
+        {
+          "name": "year",
+          "value": "1902 年",
+          "span": "L328",
+          "claim": "图注给出年代。",
+          "scope": "basic_fact",
+          "quote": "陶花瓶，赫尔辛基，1902 年"
+        },
+        {
+          "name": "material_medium",
+          "value": "陶（陶瓷）",
+          "span": "L328",
+          "claim": "图注给出材料。",
+          "scope": "entity_identity_only",
+          "quote": "阿拉比陶瓷，陶花瓶"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "信息仅来自图注；器形细节、尺寸与馆藏号未给",
+          "span": "L328",
+          "claim": "编辑对图注信息边界的登记。",
+          "scope": "source_claim",
+          "quote": "阿拉比陶瓷，陶花瓶，赫尔辛基，1902 年"
+        }
+      ]
+    },
+    {
+      "slug": "fiskars",
+      "candidate_id": "fiskars-institution",
+      "type": "institution",
+      "title": "菲斯卡厂",
+      "name_en": "Fiskars",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L322",
+      "location": "第11章，`## · 斯堪的纳维亚`第十二段",
+      "sentence_summary": "芬兰铁器工厂；1832 年建芬兰第一家餐具厂，1837 年机器工作室造出芬兰第一台蒸汽机，犁具超百万副。",
+      "description_zh": "其中之一是菲斯卡厂（Fiskars），一家最初生产钉子、刀具、锄头、铁轮和其他铁制品的公司。从 19 世纪 30 年代开始，菲斯卡扩展到其他领域，在村子里创建了一批以其名字命名的工作室；1832 年建起芬兰第一家餐具厂，除刀具外还有餐叉和剪刀。五年后（1837 年），它的机器工作室制造出芬兰第一台蒸汽机；公司的犁具工作室通过所生产的超过一百万副犁具对芬兰农业产生了巨大影响。[S1，L322]",
+      "description_en": "Fiskars, the Finnish ironworks whose 1832 cutlery mill was Finland's first, whose machine shop built Finland's first steam engine in 1837, and whose plough works made over a million ploughs.",
+      "source_context": "芬兰「非典型手工艺」的铁器工业代表。",
+      "gaps": "创办年代源文未给（只说 17 世纪铁器工厂群之一）；「工 厂」版面空格照录。",
+      "confidence": "medium",
+      "relations_note": "不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "菲斯卡厂（Fiskars）",
+          "span": "L322",
+          "claim": "源文给出名称。",
+          "scope": "entity_identity_only",
+          "quote": "其中之一是菲斯卡厂（Fiskars）"
+        },
+        {
+          "name": "products",
+          "value": "钉子、刀具、锄头、铁轮及其他铁制品；餐具（刀具、餐叉、剪刀）；芬兰第一台蒸汽机；超过一百万副犁具",
+          "span": "L322",
+          "claim": "源文列举产品。",
+          "scope": "source_claim",
+          "quote": "一家最初生产钉子、刀具、锄头、铁轮和其他铁制品的公司"
+        },
+        {
+          "name": "business_practice",
+          "value": "19 世纪 30 年代起扩展到其他领域，在村子里创建一批以其名字命名的工作室（餐具厂、机器工作室、犁具工作室）",
+          "span": "L322",
+          "claim": "源文给出其组织方式。",
+          "scope": "source_claim",
+          "quote": "在村子里创建了一批以其名字命名的工作室"
+        },
+        {
+          "name": "historical_context",
+          "value": "许多芬兰铁器工厂在 17 世纪（瑞典统治时期）建立，因广阔森林和国家南部丰沛水力而受益；菲斯卡 1832 年建芬兰第一家餐具厂、1837 年造芬兰第一台蒸汽机",
+          "span": "L322",
+          "claim": "源文给出其时代背景（版面空格照录）。",
+          "scope": "source_claim",
+          "quote": "这些工 厂因广阔的森林和国家南部的丰沛水力而受益"
+        }
+      ]
+    },
+    {
+      "slug": "lars-magnus-ericsson",
+      "candidate_id": "lars-magnus-ericsson-person",
+      "type": "person",
+      "title": "拉斯·马格纳斯·爱立信",
+      "name_en": "Lars Magnus Ericsson",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L332、L334、L336",
+      "location": "第11章，`## · 斯堪的纳维亚`第十三至十五段",
+      "sentence_summary": "自力更生的设计师；1878 年起生产通讯设备，改进贝尔与西门子电话机，解决技术与形式两方面问题。",
+      "description_zh": "瑞典人拉斯·马格纳斯·爱立信（Lars Magnus Ericsson, 1846—1926年）创造了一种有着更多「技术-逻辑」模式的通讯产品生产方式；随着贝尔 1876 年对电话的发明，爱立信公司 1878 年开始生产它自己的通讯设备。他改进了美国贝尔公司和德国西门子-哈尔斯克公司的电话机，生产出有着高标准处理方式和华丽装饰设计的样机；爱立信是一位自力更生的设计师，解决了电话机的技术和形式两方面的问题，一些样机的外壳以民间艺术的形式装饰。他还促成早期电话交换机的设计，并与合作者开发自动连接交换机。[S1，L332、L334]",
+      "description_en": "Lars Magnus Ericsson, self-made designer who improved Bell's and Siemens & Halske's telephones, solving both technical and formal problems, some housings decorated in folk-art style.",
+      "source_context": "斯堪的纳维亚段压轴人物；电话机设计史的核心案例。",
+      "gaps": "「接收器与发射机以单体方式结合的设想并不是他的发明」为源文的归属澄清；L336 行尾切裂至 L360。",
+      "confidence": "medium",
+      "relations_note": "与 alexander-graham-bell、siemens-halske（均已建卡）在文字中互指；改进语义归关系层。",
+      "fields": [
+        {
+          "name": "occupation",
+          "value": "通讯产品制造商；自力更生的设计师",
+          "span": "L334",
+          "claim": "源文给出身份。",
+          "scope": "basic_fact",
+          "quote": "爱立信是一位自力更生的设计师"
+        },
+        {
+          "name": "birth_death",
+          "value": "1846—1926 年",
+          "span": "L332",
+          "claim": "源文给出生卒年。",
+          "scope": "basic_fact",
+          "quote": "拉斯·马格纳斯·爱立信（Lars Magnus Ericsson, 1846—1926年）"
+        },
+        {
+          "name": "nationality",
+          "value": "瑞典",
+          "span": "L332",
+          "claim": "源文给出国籍。",
+          "scope": "basic_fact",
+          "quote": "瑞典人拉斯·马格纳斯·爱立信"
+        },
+        {
+          "name": "major_contributions",
+          "value": "1878 年起生产自己的通讯设备；改进美国贝尔公司与德国西门子-哈尔斯克公司的电话机；促成早期电话交换机设计并合作开发自动连接交换机",
+          "span": "L332",
+          "claim": "源文列举其事业（版面空格照录）。",
+          "scope": "source_claim",
+          "quote": "他还促成了早期电话交换机的设计"
+        },
+        {
+          "name": "contribution_scope",
+          "value": "生产出有着高标准处理方式和华丽装饰设计的样机，将该电话与其竞争者区分开来；一些样机的外壳以民间艺术的形式进行装饰",
+          "span": "L334",
+          "claim": "源文给出其设计取向。",
+          "scope": "source_claim",
+          "quote": "比如，一些样机的外壳就是以民间艺术的形式进行装饰"
+        }
+      ]
+    },
+    {
+      "slug": "lm-ericsson-company",
+      "candidate_id": "lm-ericsson-company-institution",
+      "type": "institution",
+      "title": "爱立信公司",
+      "name_en": "L. M. Ericsson & Co.",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L332、L334、L341、L357",
+      "location": "第11章，`## · 斯堪的纳维亚`第十三至十五段及书影、图 11.15",
+      "sentence_summary": "1878 年起生产通讯设备；90 年代中期约 500 名雇员，斯堪的纳维亚电话机主要供货商，产品被高度模仿。",
+      "description_zh": "爱立信公司 1878 年开始生产它自己的通讯设备；爱立信的设计被其他公司高度模仿，他是第一批在世界市场上推销这种设计器具的人之一。到 19 世纪 90 年代中期，爱立信公司有大约 500 名雇员，在国内及出口市场上树立了稳固的地位，成为斯堪的纳维亚电话机的主要供货商；随着本土市场饱和，在英国和俄罗斯也建厂，还在拉丁美洲、南非和中国建立早期影响。书影 L341 为其广告传单（「L. M. ERICSSON & CO., Telegraphic Address: MIKKOFOR, STOCKHOLM.」），图 11.15 为爱立信电话机广告传单（1893 年）。[S1，L332、L334、L341、L357]",
+      "description_en": "L. M. Ericsson & Co., producing its own telecom equipment from 1878, with about 500 employees by the mid-1890s and Scandinavia's main telephone supplier.",
+      "source_context": "与 L341 书影（一级标题，candidates 脚本已反查）和图 11.15 图注互证。",
+      "gaps": "L336 行尾「使该公司能够提供更」跨书影切裂接 L360「低的用户占用率。」，照录；「瑞典电话公司」未具名。",
+      "confidence": "medium",
+      "relations_note": "创办者 lars-magnus-ericsson 另卡；不建边。",
+      "fields": [
+        {
+          "name": "official_name",
+          "value": "L. M. ERICSSON & CO.（爱立信公司）",
+          "span": "L341",
+          "claim": "书影给出公司名。",
+          "scope": "entity_identity_only",
+          "quote": "L. M. ERICSSON & CO., Telegraphic Address: \"MIKKOFOR, STOCKHOLM.\" STOCKHOLM."
+        },
+        {
+          "name": "products",
+          "value": "自己的通讯设备（1878 年起）；电话机；早期电话交换机与自动连接交换机；广告传单所列 Telephone-Telegraph-Fire-alarm Apparatus、Multiple Switchboards、Testing Instruments",
+          "span": "L332",
+          "claim": "源文与书影共同给出产品线。",
+          "scope": "source_claim",
+          "quote": "爱立信公司1878年开始生产它自己的通讯设备"
+        },
+        {
+          "name": "business_practice",
+          "value": "第一批在世界市场上推销其设计的器具的公司之一；到 19 世纪 90 年代中期约 500 名雇员；在英国、俄罗斯建厂，在拉丁美洲、南非和中国建立早期影响",
+          "span": "L334",
+          "claim": "源文给出其市场策略。",
+          "scope": "source_claim",
+          "quote": "它在其他国家包括英国和俄罗斯也建立起工厂"
+        },
+        {
+          "name": "academic_significance",
+          "value": "爱立信的设计被其他公司高度模仿；其标准迫使外国竞争者改进产品；电话机质量优于进口贝尔电话机从而挡住外国竞争者",
+          "span": "L332",
+          "claim": "源文给出竞争评价。",
+          "scope": "source_claim",
+          "quote": "事实上，爱立信的设计被其他公司高度模仿"
+        }
+      ]
+    },
+    {
+      "slug": "ericsson-telephone-1893",
+      "candidate_id": "ericsson-telephone-1893-work",
+      "type": "work",
+      "title": "爱立信电话机（广告传单）",
+      "name_en": "Ericsson telephone, advertising leaflet, 1893",
+      "doc_id": "world-design-history-ch11",
+      "chapter_id": "ch11",
+      "citation": "《世界设计史》第11章，L357",
+      "location": "第11章，图 11.15 图注",
+      "sentence_summary": "爱立信电话机广告传单，1893 年（图 11.15；同页书影 L341—L355）。",
+      "description_zh": "图 11.15 图注：「爱立信电话机，广告传单，1893年。」版权信息：Amoret Tanner/Alamy。[S1，L357]（同页书影 L341—L355 为该传单文字：产品清单、目录说明等，均照录于 lm-ericsson-company 卡。）",
+      "description_en": "An Ericsson telephone advertising leaflet of 1893 (fig. 11.15), whose specimen text occupies L341–L355.",
+      "source_context": "「标准处理方式与华丽装饰设计」的图证。",
+      "gaps": "信息仅来自图注；传单内文为书影排字（L341 一级标题已由 candidates 脚本反查）。",
+      "confidence": "low",
+      "relations_note": "生产者 lm-ericsson-company 在文字中互指；生产语义归关系层。",
+      "fields": [
+        {
+          "name": "title_original",
+          "value": "爱立信电话机，广告传单",
+          "span": "L357",
+          "claim": "图注给出器名与体裁。",
+          "scope": "entity_identity_only",
+          "quote": "图11.15：爱立信电话机，广告传单，1893年"
+        },
+        {
+          "name": "year",
+          "value": "1893 年",
+          "span": "L357",
+          "claim": "图注给出年代。",
+          "scope": "basic_fact",
+          "quote": "广告传单，1893年"
+        },
+        {
+          "name": "instance_boundary",
+          "value": "信息仅来自图注＋同页书影；电话机型号与传单印数未给",
+          "span": "L357",
+          "claim": "编辑对图注信息边界的登记。",
+          "scope": "source_claim",
+          "quote": "图11.15：爱立信电话机，广告传单，1893年"
+        }
+      ]
+    }
+  ]
+}
